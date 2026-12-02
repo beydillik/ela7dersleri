@@ -85,6 +85,9 @@ with sync_playwright() as pw:
     SENDE = [a["soru"] for k in D["kavramlar"] for f in ("cozum", "sende") for a in (k.get(f) or {}).get("adimlar", []) if a.get("soru")]
     for _ in range(120):
         if page.query_selector("#htBox") or page.query_selector("#kisaBox"): break
+        if page.query_selector(".iz-stage") and page.is_disabled("[data-next]"):   # İzle (animasyon): bu testin konusu değil; izlendi say (araclar/izle/test_izle.py ayrı)
+            page.evaluate(f"localStorage.setItem('ela7:{KOD}:izle:{KONU}', '-1')"); page.click("[data-prev]") if page.is_enabled("[data-prev]") else None
+            page.reload(); page.wait_for_selector("#panel .stage"); page.click("[data-tab=ogren]"); ileri(300); continue
         hz = page.query_selector("[data-hz-atla]")   # Hazır mısın?: bu testin konusu değil, geç
         if hz: hz.click(); ileri(100); continue
         bos = page.query_selector(".coz-adim li.bos")   # Sıra sende: boş adımdaki soruyu doğru cevapla

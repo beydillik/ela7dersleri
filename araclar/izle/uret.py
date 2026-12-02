@@ -1,0 +1,87 @@
+"""İzle (anlatımlı animasyon) verisini üretir ve doğrular.
+
+Kullanım:  python3 -I araclar/izle/uret.py <kod> <konu> [<konu>…]
+Veri:      araclar/izle/<kod>/<konu>.py  → IZLE sözlüğü (baslik, bolumler)
+Çıktı:     public/<kod>/izle/<konu>.json ve konu dosyasına "izle": true
+Hata varsa hiçbir şey yazılmaz. Ayrıntı: docs/izle.md
+"""
+import json, os, re, sys, runpy
+
+KOK = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+EYLEM = {"s", "ac", "kapa", "vurgu", "sinif", "yol", "sure"}
+EN_COK_KELIME = 32          # Chrome uzun cümleyi kesebiliyor; adım cümleleri kısa
+BOLUM_SN = (12, 60)         # bölüm başına tahmini süre aralığı (sn)
+
+
+def kelime(s):
+    return len(re.findall(r"[\wçğıöşüÇĞİÖŞÜâîû]+", s))
+
+
+def denetle(kod, konu, V):
+    h = []
+    if not V.get("baslik"): h.append("baslik yok")
+    bl = V.get("bolumler") or []
+    if not 2 <= len(bl) <= 7: h.append(f"bölüm sayısı {len(bl)} (2–7 olmalı)")
+    for i, b in enumerate(bl, 1):
+        yer = f"bölüm {i}"
+        sv = b.get("sahne", "")
+        if not sv.startswith("<svg") or "viewBox" not in sv: h.append(f"{yer}: sahne svg değil")
+        if '"' in sv: h.append(f"{yer}: sahnede çift tırnak")
+        idler = set(re.findall(r"id='([^']+)'", sv))
+        tik = set(re.findall(r"id='([^']+)'[^>]*data-tik", sv)) | set(re.findall(r"data-tik[^>]*id='([^']+)'", sv))
+        def var(id_, ne):
+            if id_ not in idler: h.append(f"{yer}: {ne} '{id_}' sahnede yok")
+        def eylem(ad, ne):
+            for k in ad:
+                if k not in EYLEM: h.append(f"{yer} {ne}: bilinmeyen alan {k}")
+            for k in ("ac", "kapa", "vurgu"):
+                for x in ad.get(k, []): var(x, k)
+            for x in ad.get("sinif", {}): var(x, "sinif")
+            if "yol" in ad:
+                var(ad["yol"].get("n", ""), "yol nesnesi")
+                for p in ad["yol"].get("p", []):
+                    var(p if isinstance(p, str) else p.get("p", ""), "yol")
+        if b.get("bas"): eylem(b["bas"], "bas")
+        ads = b.get("adimlar") or []
+        if not 2 <= len(ads) <= 9: h.append(f"{yer}: adım sayısı {len(ads)} (2–9)")
+        sn = 0
+        for j, ad in enumerate(ads, 1):
+            if not ad.get("s"): h.append(f"{yer} adım {j}: anlatım yok"); continue
+            if kelime(ad["s"]) > EN_COK_KELIME: h.append(f"{yer} adım {j}: {kelime(ad['s'])} kelime (en çok {EN_COK_KELIME})")
+            sn += max(1.8, kelime(ad["s"]) * .43 + .3) + .45
+            eylem(ad, f"adım {j}")
+        if not BOLUM_SN[0] <= sn <= BOLUM_SN[1]: h.append(f"{yer}: tahmini {sn:.0f} sn ({BOLUM_SN[0]}–{BOLUM_SN[1]})")
+        q = b.get("sor") or {}
+        if not q.get("soru") or not q.get("ipucu"): h.append(f"{yer}: soru/ipucu yok")
+        if "hedef" in q:
+            if q["hedef"] not in tik: h.append(f"{yer}: hedef '{q['hedef']}' dokunulabilir (data-tik) değil")
+            if not q.get("ad"): h.append(f"{yer}: hedefin adı (ad) yok")
+            if len(tik) < 3: h.append(f"{yer}: dokunulabilir öge 3'ten az")
+        elif len(q.get("secenekler", [])) != 2 or q.get("dogru") not in (0, 1): h.append(f"{yer}: 2 seçenek ve dogru 0/1 olmalı")
+        b["_sn"] = round(sn)
+    return h
+
+
+def main():
+    if len(sys.argv) < 3: sys.exit(__doc__)
+    kod, konular = sys.argv[1], sys.argv[2:]
+    yaz, hata = [], []
+    for konu in konular:
+        V = runpy.run_path(os.path.join(KOK, "araclar", "izle", kod, konu + ".py"))["IZLE"]
+        V = json.loads(json.dumps(V))
+        h = denetle(kod, konu, V)
+        hata += [f"{konu}: {x}" for x in h]
+        print(f"{konu}: {len(V['bolumler'])} bölüm | adım {[len(b['adimlar']) for b in V['bolumler']]} | tahmini sn {[b['_sn'] for b in V['bolumler']]} (toplam ≈{sum(b['_sn'] for b in V['bolumler'])}) | soru türü {['dokun' if 'hedef' in b['sor'] else 'seçmeli' for b in V['bolumler']]}")
+        for b in V["bolumler"]: b.pop("_sn", None)
+        kd = os.path.join(KOK, "public", kod, "konular", konu + ".json")
+        d = json.load(open(kd, encoding="utf-8")); d["izle"] = True
+        yaz += [(os.path.join(KOK, "public", kod, "izle", konu + ".json"), V, None), (kd, d, 1)]
+    if hata:
+        print("HATA:", *hata, sep="\n"); sys.exit(1)
+    for yol, d, ind in yaz:
+        os.makedirs(os.path.dirname(yol), exist_ok=True)
+        open(yol, "w", encoding="utf-8").write(json.dumps(d, ensure_ascii=False, indent=ind, separators=None if ind else (",", ":")) + "\n")
+    print("Yazıldı.")
+
+
+main()

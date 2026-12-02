@@ -1767,3 +1767,57 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .on-adim-tablo th { white-space: nowrap; font-weight: 700; }
 .on-adim-tablo td.ek { font-size: 13.5px; }
 @media (max-width: 640px) { .on-adim-tablo tr { display: grid; grid-template-columns: 1fr auto; } .on-adim-tablo td.ek { grid-column: 1 / -1; border-top: 0; } }
+
+/* ---------- İzle: anlatımlı animasyon (pilot: Fen u3k1, u3k2; 3 Aralık 2026) ---------- */
+.iz { display: grid; gap: 10px; }
+.iz-ust { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: .95rem; }
+.iz-bas { color: var(--muted); }
+.iz-noktalar { margin-left: auto; display: flex; gap: 6px; }
+.iz-nokta { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--line); background: var(--surface); padding: 0; cursor: pointer; }
+.iz-nokta.gecti { background: #2f9e6e; border-color: #2f9e6e; }
+.iz-nokta.simdi { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.iz-nokta:disabled { cursor: default; opacity: .55; }
+.iz-sahne { position: relative; border-radius: 18px; overflow: hidden; background: #1b2340; max-width: 760px; width: 100%; margin: 0 auto; }
+.iz-sahne > svg { display: block; width: 100%; height: auto; }
+.iz-sahne text { font-family: var(--body); }
+.iz-robot { position: absolute; right: 8px; bottom: 6px; width: clamp(34px, 8%, 58px); aspect-ratio: 1; pointer-events: none; }
+.iz-robot svg { width: 100%; height: 100%; }
+.iz-baslat { position: absolute; inset: 0; margin: auto; width: max-content; height: max-content; display: flex; align-items: center; gap: 10px;
+  font: 700 1.25rem var(--body); color: #fff; background: var(--accent); border: 0; border-radius: 999px; padding: 14px 26px; cursor: pointer; box-shadow: 0 6px 20px rgba(0,0,0,.35); }
+.iz-baslat span { font-size: 1.05rem; }
+.iz-altyazi { max-width: 760px; width: 100%; margin: 0 auto; background: var(--surface-2); border-radius: 12px; padding: 10px 14px; font-size: 1.1rem; min-height: 2.6em; }
+.iz-altyazi:empty { display: none; }
+.iz-kontrol { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+.iz-soru { max-width: 760px; width: 100%; margin: 0 auto; }
+.iz-sec { display: flex; gap: 10px; flex-wrap: wrap; margin: 8px 0; }
+.iz-sec-b { flex: 1 1 220px; font-size: 1.05rem; padding: 12px 14px; text-align: left; }
+.iz-sec-b.dogru { background: #d3f4e3; border-color: #2f9e6e; color: #14532d; }
+.iz-ok { color: #2f9e6e; font-weight: 700; margin: 6px 0; }
+.iz-no { color: #c2410c; font-weight: 600; margin: 6px 0; }
+/* Sahne ögeleri */
+.iz-sahne .iz-gizli:not(.iz-acik), .iz-sahne .iz-kapali { opacity: 0; }
+.iz-sahne .iz-gizli, .iz-sahne .iz-kapali, .iz-sahne .iz-acik { transition: opacity .5s ease; }
+.iz-sahne .iz-vurgu { filter: drop-shadow(0 0 5px #ffd166) drop-shadow(0 0 2px #ffffff); }
+.iz-sahne .iz-vurgu-yazi text, .iz-sahne text.iz-vurgu-yazi { fill: #ffd166 !important; }
+.iz-sahne .iz-vurgu-yazi line { stroke: #ffd166; }
+.iz-sahne .iz-iyi { filter: drop-shadow(0 0 8px #57d68d); }
+.iz-sahne .iz-kotu { filter: drop-shadow(0 0 8px #ff6b6b); }
+.iz-sahne .iz-yanlis { filter: drop-shadow(0 0 6px #ff4d4d); }
+.iz-sahne svg.iz-dokun [data-tik] { cursor: pointer; }
+.iz-sahne svg.iz-dokun [data-tik]:hover { filter: drop-shadow(0 0 4px #9ad1ff); }
+.iz-sahne .bulamac .lok-ic { fill: #c9a227; }
+.iz-sahne .kucuk .lok-ic { transform: scale(.6); transform-box: fill-box; transform-origin: center; }
+@media (prefers-reduced-motion: no-preference) {
+  .iz-sahne .iz-vurgu { animation: izNabiz .8s ease-in-out infinite alternate; }
+  .iz-sahne .iz-sik { animation: izSik .45s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+  .iz-sahne .iz-kipir { animation: izKipir .35s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+  .iz-sahne .iz-yavas { animation: izKipir 2.4s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+  .iz-robot.konusuyor { animation: izKonus .5s ease-in-out infinite alternate; }
+  .iz-sahne .iz-yanlis { animation: izSalla .3s ease-in-out 2; }
+}
+@keyframes izNabiz { from { opacity: .7; } to { opacity: 1; } }
+@keyframes izSik { from { transform: scale(1, 1); } to { transform: scale(.9, 1.07); } }
+@keyframes izKipir { from { transform: translateX(-2px) scaleY(1); } to { transform: translateX(2px) scaleY(.94); } }
+@keyframes izKonus { from { transform: translateY(0) rotate(-2deg); } to { transform: translateY(-4px) rotate(2deg); } }
+@keyframes izSalla { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
+@media (min-width: 900px) { .iz-stage .iz-sahne { max-width: 720px; } }
