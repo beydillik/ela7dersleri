@@ -57,6 +57,21 @@ animasyonla verilsin; ardından Öğren eskisi gibi kavram kartlarıyla devam et
   Gemini'de fiyat ses süresine bağlı: talimattaki "yavaş oku" süreyi ve fiyatı artırır. Üretilen mp3 depoda kalır; yeniden üretim yalnız metin ya da
   model/ses/talimat değişince (anahtar değişirse dersin bütün cümleleri yeniden üretilir). Google'ın listesine göre 3.8 TTS fiyatları 1 Ocak 2027'de ikiye katlanıyor.
 
+## Ara Durak → Hatırla ve İzle (3 Aralık 2026)
+- Kapsanan konulardan en az biri İzle'liyse Ara Durak'ta **🎬 Hatırla ve İzle** sekmesi çıkar ve varsayılan açılış odur (zorunlu değil; Hatırla'ya geçilebilir).
+- Her bölüm için önce **soru** (animasyon oynamadan, bölümün başlangıç sahnesinde; `tekrarSahne: <bölüm no>` verilirse o bölümün sahnesinde — kendi sahnesi cevabı ele veriyorsa, ör. u3k1 mide).
+  İlk seferde doğru → **özet** (`ozet: [adım sıraları]`; yoksa "Akılda kalsın" adımları + son adım). Değilse bölüm baştan oynar, soru yeniden sorulur.
+- Hız: Veli hızının 1,15 katı (1,1 × 1,15 ≈ 1,25), animasyon süreleri ve adım araları da. Yeni ses gerekmez (konunun kendi cümleleri).
+- Kayıt `izle-tekrar` (kaynakKonu, izBolum, sonuc, sonra, tam, sureSn). Konunun İzle ilerlemesine (`izle:<konu>`) yazmaz.
+- Yeni İzle'li konu yazarken: her bölüme 2–3 adımlık `ozet` (bilgiyi taşıyan adımlar, "Akılda kalsın" dahil); soru bölümün başlangıç sahnesinde cevabı ele veriyorsa `tekrarSahne`.
+- Test: `python3 araclar/izle/test_izle_tekrar.py <kod> <durak>`.
+
+## Ses kuralları (3 Aralık 2026)
+- **Ses yalnız onaylı konuda üretilir:** konu dosyasında `"sesHazir": true` (Kemal animasyonu onaylayınca eklenir). İşaretsiz İzle'li konu tarayıcı sesiyle çalışır; taslak metne para ödenmez.
+- Ses seçimi (model, ses, talimat) değişirse dersin bütün sesi yeniden üretilir; **hız** (`bot.ses.hiz`, varsayılan 1,1; Veli Paneli → Ayarlar → Robot okuma hızı cihaz bazında) ücretsizdir.
+- Her dosyanın başında en az 250 ms sessizlik (`uret.py` kendiliğinden; var olanlar için `uret.py --bas`): ses çıkışı uyanırken ilk hece yutulmasın.
+- Dokunma sorusunda yalnız `data-tik` organlar dokunuş alır (CSS); üstteki lokma, damla, etiket dokunuşu yutmaz.
+
 ## Kontrol
 - `python3 araclar/izle/test_izle.py <kod> <konu> [--resim /tmp/iz]` (Playwright; sahte ses ve saat): bölümler ayrı adım, kendiliğinden başlama, Devam kilidi,
   yanlış→ipucu, alt yazı, Kuark işareti, kart okuma ve kilidi, kare ve klip, ses listesi uyumu, kayıt, yeniden açılış. `--resim` ile her bölüm sonunun ekran görüntüsüne bak (yazı çakışması, taşma).

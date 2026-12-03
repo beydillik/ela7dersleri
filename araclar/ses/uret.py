@@ -51,7 +51,7 @@ def h_of(anah, metin):
 
 
 def gerekli(kod):
-    """{h: metin} — dersin bütün İzle'li konuları için çalınacak cümleler. Ses ayarı yoksa (None, {})."""
+    """{h: metin} — dersin "sesHazir": true işaretli İzle'li konuları için çalınacak cümleler. Ses ayarı yoksa (None, {})."""
     ders = json.load(open(os.path.join(KOK, "public", kod, "ders.json"), encoding="utf-8"))
     cfg = (ders.get("bot") or {}).get("ses")
     if not cfg: return None, {}
@@ -59,6 +59,7 @@ def gerekli(kod):
     for kd in sorted(glob.glob(os.path.join(KOK, "public", kod, "konular", "*.json"))):
         d = json.load(open(kd, encoding="utf-8"))
         if not d.get("izle"): continue
+        if not d.get("sesHazir"): continue   # ses yalnız Kemal animasyonu onaylayınca: konu dosyasında "sesHazir": true (taslak metne para ödenmesin)
         iz = os.path.join(KOK, "public", kod, "izle", d["id"] + ".json")
         if not os.path.exists(iz): continue
         V = json.load(open(iz, encoding="utf-8"))

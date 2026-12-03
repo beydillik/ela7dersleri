@@ -1811,6 +1811,9 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .iz-sahne .iz-iyi { filter: drop-shadow(0 0 8px #57d68d); }
 .iz-sahne .iz-kotu { filter: drop-shadow(0 0 8px #ff6b6b); }
 .iz-sahne .iz-yanlis { filter: drop-shadow(0 0 6px #ff4d4d); }
+/* dokunma sorusunda yalnız organlar dokunuş alır: üstteki lokma, etiket, damla gibi şekiller dokunuşu yutmasın */
+.iz-sahne svg.iz-dokun * { pointer-events: none; }
+.iz-sahne svg.iz-dokun [data-tik], .iz-sahne svg.iz-dokun [data-tik] * { pointer-events: auto; }
 .iz-sahne svg.iz-dokun [data-tik] { cursor: pointer; }
 .iz-sahne svg.iz-dokun [data-tik]:hover { filter: drop-shadow(0 0 4px #9ad1ff); }
 .iz-sahne .bulamac .lok-ic { fill: #c9a227; }
@@ -1879,3 +1882,10 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .ses-input { flex: 1 1 260px; }
 .ses-form [hidden] { display: none; }
 .ses-tablo td { white-space: normal; }
+/* Ara Durak → Hatırla ve İzle */
+.izt-baslik { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 12px 0 6px; }
+.izt-sayac { margin-left: auto; font-weight: 600; opacity: .7; }
+.izt-geri:empty { display: none; }
+.izt-alt { justify-content: flex-end; margin-top: 10px; }
+.rp-hiz { margin-top: 10px; align-items: center; justify-content: space-between; cursor: default; }
+.rp-hiz select { font: inherit; padding: 6px 8px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: inherit; flex: none; }

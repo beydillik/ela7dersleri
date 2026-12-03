@@ -77,6 +77,7 @@ IZLE = {
                    "kotu", ac=["i-paket", "t-paket"], vurgu=["i-paket"]),
                 ad("Akılda kalsın: Her besinden yeterince ye, paketli gıdayı azalt.", "iyi", vurgu=["i-tabak"]),
             ],
+            "ozet": [3, 4],   # Ara Durak "Hatırla ve İzle": doğru cevaptan sonra oynanan adımlar
             "sor": {"soru": "Hangisi mide rahatsızlıklarına neden olabilir?",
                     "secenekler": ["Paketli ve ayaküstü yemekler", "Yeterli protein ve vitamin"], "dogru": 0,
                     "ipucu": "Karakterin yüzü hangisinde asıldı?"},
@@ -92,6 +93,7 @@ IZLE = {
                    "iyi", ac=["i-su", "t-su", "i-saat", "t-saat"], kapa=["i-atla", "t-atla"], vurgu=["i-su", "i-saat"], sinif={"mide": "-iz-sik"}),
                 ad("Akılda kalsın: Su iç, öğün atlama.", vurgu=["i-su", "i-saat"]),
             ],
+            "ozet": [2, 3],   # Ara Durak "Hatırla ve İzle": doğru cevaptan sonra oynanan adımlar
             "sor": {"soru": "Sindirim organlarının sağlıklı çalışmasına hangisi yardım eder?",
                     "secenekler": ["Kahvaltıyı atlayıp atıştırmak", "Düzenli öğünler ve yeterli su"], "dogru": 1,
                     "ipucu": "Ruhi'nin yaptığı mı, yapması gereken mi? Soru “yardım eder” diyor."},
@@ -108,6 +110,7 @@ IZLE = {
                 ad("Düzenli spor yapmak ruh hâlini iyileştirir ve insanı stresten uzaklaştırabilir.", "iyi", kapa=["i-stres", "t-stres"], vurgu=["i-kos"]),
                 ad("Akılda kalsın: Hareket et, bağırsak çalışsın.", sinif={"bagirsak": "+iz-kipir"}, vurgu=["bagirsak"]),
             ],
+            "ozet": [0, 2, 4],   # Ara Durak "Hatırla ve İzle": doğru cevaptan sonra oynanan adımlar
             "sor": {"soru": "Düzenli egzersiz bağırsak hareketlerini nasıl etkiler?",
                     "secenekler": ["Artırır", "Yavaşlatır"], "dogru": 0,
                     "ipucu": "Koşan çocuk gelince bağırsak nasıl kıpırdadı?"},
@@ -123,6 +126,7 @@ IZLE = {
                 ad("Ne yapalım? Ekranı azalt, kalk ve hareket et.", "iyi", ac=["i-kos", "t-kos"],
                    vurgu=["i-kos"], sinif={"bagirsak": "-iz-yavas +iz-kipir"}),
             ],
+            "ozet": [0, 3],   # Ara Durak "Hatırla ve İzle": doğru cevaptan sonra oynanan adımlar
             "sor": {"soru": "Uzun süre ekran başında hareketsiz kalmak bağırsak hareketlerini nasıl etkiler?",
                     "secenekler": ["Artırır", "Yavaşlatır"], "dogru": 1,
                     "ipucu": "Bu soru ekranı soruyor, egzersizi değil. Bağırsak hızlı mı kıpırdadı, yavaş mı?"},

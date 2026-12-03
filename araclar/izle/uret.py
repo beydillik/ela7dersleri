@@ -25,6 +25,14 @@ def denetle(kod, konu, V):
     for i, b in enumerate(bl, 1):
         yer = f"bölüm {i}"
         sv = b.get("sahne", "")
+        oz = b.get("ozet")   # Ara Durak "Hatırla ve İzle": doğru cevaptan sonra oynanan adım sıraları (yoksa "Akılda kalsın" + son adım)
+        if oz is not None and (not oz or sorted(set(oz)) != oz or not all(isinstance(x, int) and 0 <= x < len(b.get("adimlar") or []) for x in oz)):
+            h.append(f"{yer}: ozet artan, geçerli adım sıraları olmalı")
+        ts = b.get("tekrarSahne")   # Ara Durak sorusu bu bölümün sahnesinde sorulur (kendi sahnesi cevabı ele veriyorsa)
+        if ts is not None:
+            if not (isinstance(ts, int) and 0 <= ts < len(bl)): h.append(f"{yer}: tekrarSahne geçersiz")
+            elif (b.get("sor") or {}).get("hedef") and not re.search(r"id='" + re.escape(b["sor"]["hedef"]) + r"'[^>]*data-tik|data-tik[^>]*id='" + re.escape(b["sor"]["hedef"]) + "'", bl[ts].get("sahne", "")):
+                h.append(f"{yer}: tekrarSahne'de hedef '{b['sor']['hedef']}' dokunulabilir değil")
         if not sv.startswith("<svg") or "viewBox" not in sv: h.append(f"{yer}: sahne svg değil")
         if '"' in sv: h.append(f"{yer}: sahnede çift tırnak")
         idler = set(re.findall(r"id='([^']+)'", sv))

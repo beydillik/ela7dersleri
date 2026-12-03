@@ -56,10 +56,11 @@ def _cevapla1(page, kap, q):
 with sync_playwright() as pw:
     b = pw.chromium.launch(); ctx = b.new_context(viewport={"width": 390, "height": 900})
     page = ctx.new_page(); hatalar = []
-    page.on("console", lambda m: hatalar.append(m.text) if m.type == "error" and "ERR_" not in m.text else None)
+    page.on("console", lambda m: hatalar.append(m.text) if m.type == "error" and "ERR_" not in m.text and "404" not in m.text else None)
     page.on("pageerror", lambda e: hatalar.append("PAGEERROR " + str(e)))
     page.route("**/fonts.g*/**", lambda r: r.abort())
     page.route("**/ortak/bulut.js", lambda r: r.fulfill(body="", content_type="text/javascript"))
+    page.route("**/ses/*.mp3", lambda r: r.fulfill(status=404, body=""))   # gerçek robot sesi sahte saatte bitmez: tarayıcı sesine (sahte) düşsün
     # Ela'nın kullanım modu: kart bekleme, şık bekleme, yanlış sonrası bekleme, Öğren kilidi açık
     AYAR = {"mod": "ozel", "sikBekle": True, "oyunKilit": True, "ogrenKilit": True, "hataDur": True, "kartBekle": True, "hedefliTekrar": False, "tamamEsik": 75}
     if ONADIM in ("acik", "kapali"): AYAR["onAdim"] = {KOD: ONADIM}

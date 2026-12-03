@@ -189,6 +189,7 @@ IZLE = {
                 {"s": "Besinlerin kana geçebilecek kadar küçük parçalara ayrılmasına sindirim denir.", "ac": ["t-sind"], "vurgu": ["t-sind"]},
                 {"s": "Akılda kalsın: Fiziksel sindirim böler, kimyasal sindirim ayrıştırır.", "vurgu": ["t-fiz", "t-kim"]},
             ],
+            "ozet": [5, 6],   # Ara Durak "Hatırla ve İzle": doğru cevaptan sonra oynanan adımlar
             "sor": {"soru": "Besinleri enzimler ve su yardımıyla yapı taşlarına ayıran sindirim hangisidir?",
                     "secenekler": ["Fiziksel sindirim", "Kimyasal sindirim"], "dogru": 1,
                     "ipucu": "Enzimler ve su hangi sindirimde görev yapıyordu? Anlatımı hatırla."},
@@ -205,6 +206,7 @@ IZLE = {
                 {"s": "Yemek borusu da kas hareketleriyle lokmayı mideye taşır.", "ac": ["e-boru"], "vurgu": ["boru"], "yol": {"n": "lokma", "p": ["boru"]}},
                 {"s": "Dikkat! Yutakta ve yemek borusunda sindirim olmaz. Bu ikisi sadece taşır.", "vurgu": ["yutak", "boru"]},
             ],
+            "ozet": [3, 6],   # Ara Durak "Hatırla ve İzle": doğru cevaptan sonra oynanan adımlar
             "sor": {"soru": "Sindirimin başladığı organa dokun.", "hedef": "agiz", "ad": "Ağız",
                     "ipucu": "Yolculuğun ilk durağını düşün."},
         },
@@ -233,6 +235,8 @@ IZLE = {
                  "kapa": ["vinyet", "dboru", "l-bulamac", "l-ince", "dakis", "mbulamac"], "ac": ["e-agiz", "e-yutak", "e-boru", "e-mide", "lokma"],
                  "yol": {"n": "lokma", "p": ["y-mide1", "y-mide2"]}, "isaret": "mide"},
             ],
+            "tekrarSahne": 1,   # mide sahnesinde mide ayrıntılı çizili: Ara Durak sorusu düz vücut sahnesinde
+            "ozet": [2, 5, 7],   # Ara Durak "Hatırla ve İzle": doğru cevaptan sonra oynanan adımlar
             "sor": {"soru": "Proteinlerin kimyasal sindirimi hangi organda başlar? Dokun.", "hedef": "mide", "ad": "Mide",
                     "ipucu": "Ağızda karbohidratların sindirimi başlıyordu. Proteinler için anlatımda yakından baktığımız organı düşün."},
         },
@@ -252,6 +256,7 @@ IZLE = {
                 {"s": "İç yüzeyindeki parmak gibi çıkıntılara villus denir. Villuslar yüzeyi genişletir; sindirilen besinleri hızla emip kana geçirir.", "ac": ["villus"], "vurgu": ["villus"]},
                 {"s": "Akılda kalsın: Sindirim ağızda başlar, ince bağırsakta tamamlanır.", "ac": ["e-agiz"], "vurgu": ["agiz", "ince"]},
             ],
+            "ozet": [0, 4, 6],   # Ara Durak "Hatırla ve İzle": doğru cevaptan sonra oynanan adımlar
             "sor": {"soru": "Sindirimin tamamlandığı organa dokun.", "hedef": "ince", "ad": "İnce bağırsak",
                     "ipucu": "Soru başladığı yeri değil, bittiği yeri soruyor."},
         },
@@ -270,6 +275,7 @@ IZLE = {
                  "yol": {"n": "lokma", "p": ["yutak", "boru", "y-mide1", "y-mide2", "ince", "kalin"]}},
                 {"s": "Karaciğer ve pankreas ise sindirime yardımcı olan organlardır.", "ac": YARDIMCI, "vurgu": ["karaciger", "pankreas"]},
             ],
+            "ozet": [1, 3, 4],   # Ara Durak "Hatırla ve İzle": doğru cevaptan sonra oynanan adımlar
             "sor": {"soru": "Suyun, bazı mineral ve vitaminlerin emildiği organa dokun.", "hedef": "kalin", "ad": "Kalın bağırsak",
                     "ipucu": "Mavi su damlalarını nerede gördün?"},
         },
