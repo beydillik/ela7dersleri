@@ -132,6 +132,9 @@
   const sha1hex = async s => [...new Uint8Array(await crypto.subtle.digest("SHA-1", new TextEncoder().encode(s)))].slice(0, 8).map(x => x.toString(16).padStart(2, "0")).join("");
   const SES = {
     liste: undefined, au: null, calisan: 0, eksik: new Set(),
+    // Okuma hızı: ders.json → bot.ses.hiz (varsayılan 1,1; Kemal 3 Aralık 2026). Dosyayı yeniden üretmez: tarayıcı hızlandırır, ses tonu korunur.
+    // o.hizKat çağırana özel ek çarpan (ör. Ara Durak tekrarı).
+    hiz() { const h = +(((S.ders || {}).bot || {}).ses || {}).hiz; return h > 0.5 && h < 2 ? h : 1.1; },
     async yukle() {
       if (SES.liste !== undefined) return SES.liste;
       try { const r = await fetch("ses/liste.json", { cache: "no-cache" }); SES.liste = r.ok ? await r.json() : null; } catch (e) { SES.liste = null; }
@@ -155,7 +158,7 @@
         if (!tts.voice) return sessiz();
         let basladi = false;
         const u = new SpeechSynthesisUtterance(mathSay(m));
-        u.voice = tts.voice; u.lang = tts.voice.lang.replace("_", "-"); u.rate = o.hiz || .95;
+        u.voice = tts.voice; u.lang = tts.voice.lang.replace("_", "-"); u.rate = (o.hiz || .95) * (o.hizKat || 1);
         u.onstart = () => { basladi = true; if (o.basladi) o.basladi(); };
         u.onend = u.onerror = () => { if (c === SES.calisan) setTimeout(() => bit(true), 200); };
         speechSynthesis.cancel(); speechSynthesis.speak(u);
@@ -170,6 +173,7 @@
         au.onended = () => { if (c === SES.calisan) setTimeout(() => bit(true), 150); };
         au.onerror = dus;
         au.src = url;
+        au.preservesPitch = true; au.defaultPlaybackRate = au.playbackRate = SES.hiz() * (o.hizKat || 1);   // src değişince hız sıfırlanır: her seferinde yeniden
         const p = au.play(); if (p && p.then) p.then(() => { if (o.basladi) o.basladi(); }, dus);
       });
       return () => { if (c === SES.calisan) SES.dur(); };
@@ -1278,7 +1282,7 @@
       robot.classList.add("konusuyor");
       altK.textContent = plain(ad.s); altK.hidden = !alt;
       let ses = false, anim = !ad.yol;
-      const ileri = () => { if (ses && anim) { a++; sonra(adimOyna, 450); } };
+      const ileri = () => { if (ses && anim) { a++; sonra(adimOyna, 300); } };   // 250 ms baş sessizliği dosyada (uret.py)
       if (ad.yol) sonra(() => { anim = true; ileri(); }, sure);
       const c = calisan;
       SES.konus(ad.s, { sessiz: () => { if (c === calisan) altK.hidden = false; },   // ses yoksa alt yazı kendiliğinden açılır

@@ -1,6 +1,7 @@
 """Robot seslerini OpenRouter ile üretir (İzle 2. tur, 3 Aralık 2026). GitHub Action çalıştırır: .github/workflows/ses.yml
 
 Kullanım:
+  python3 araclar/ses/uret.py --bas        var olan dosyaların başına 250 ms sessizlik (API'siz)
   python3 araclar/ses/uret.py              eksik sesleri üret (OPENROUTER_API_KEY gerekir), liste.json yaz, artık dosyaları sil
   python3 araclar/ses/uret.py --say        yalnız say: kaç cümle gerekli, kaçı eksik, tahmini karakter (anahtar gerekmez)
 
@@ -85,6 +86,22 @@ def pcm_wav(pcm, hz=24000):   # ham PCM (16 bit, tek kanal; Gemini TTS 24 kHz) �
     return b"RIFF" + struct.pack("<I", 36 + len(pcm)) + b"WAVEfmt " + struct.pack("<IHHIIHH", 16, 1, 1, hz, hz * 2, 2, 16) + b"data" + struct.pack("<I", len(pcm)) + pcm
 
 
+BAS_MS = 250   # her dosyanın başında en az bu kadar sessizlik (Kemal: ilk kelimenin başı yutuluyordu; ses çıkışı uyanırken ilk ~0,1 sn kayboluyor)
+
+
+def bas_sessizlik(yol):
+    """Baştaki sessizlik BAS_MS'den kısaysa tamamlar (tekrar çalıştırmak zararsız). Değiştiyse True."""
+    import re
+    o = subprocess.run(["ffmpeg", "-hide_banner", "-i", yol, "-af", "silencedetect=n=-40dB:d=0.02", "-f", "null", "-"], capture_output=True, text=True).stderr
+    m = re.findall(r"silence_(start|end): ([\d.]+)", o)
+    bas = float(m[1][1]) * 1000 if len(m) > 1 and m[0] == ("start", "0") else 0.0
+    ek = int(BAS_MS - bas)
+    if ek < 20: return False
+    gecici = yol + ".tmp.mp3"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", yol, "-af", f"adelay={ek}:all=1", "-ac", "1", "-b:a", "64k", gecici], check=True)
+    os.replace(gecici, yol); return True
+
+
 def uret_bir(cfg, metin, hedef):
     son_hata = None
     for bicim in ("mp3", "wav", "pcm"):
@@ -99,7 +116,7 @@ def uret_bir(cfg, metin, hedef):
                         f.write(veri); ham = f.name
                     # hepsi aynı biçime: tek kanal, 64 kbps mp3 (tarayıcıların hepsi çalar, dosya küçük)
                     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", ham, "-ac", "1", "-b:a", "64k", hedef], check=True)
-                    os.unlink(ham)
+                    os.unlink(ham); bas_sessizlik(hedef)
                     return
                 except urllib.error.HTTPError as e:
                     son_hata = f"HTTP {e.code}: {e.read()[:300]!r}"
@@ -112,6 +129,9 @@ def uret_bir(cfg, metin, hedef):
 
 
 def main():
+    if "--bas" in sys.argv:   # var olan dosyaların başına sessizlik (API'siz, ücretsiz)
+        n = sum(bas_sessizlik(p) for p in glob.glob(os.path.join(KOK, "public", "*", "ses", "*.mp3")))
+        print(f"Baş sessizliği eklenen dosya: {n}"); return
     say = "--say" in sys.argv
     dersler = sorted(os.path.basename(os.path.dirname(p)) for p in glob.glob(os.path.join(KOK, "public", "*", "ders.json")))
     anah_var = bool(os.environ.get("OPENROUTER_API_KEY"))
