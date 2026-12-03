@@ -1780,7 +1780,15 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .iz-sahne { position: relative; border-radius: 18px; overflow: hidden; background: #1b2340; max-width: 760px; width: 100%; margin: 0 auto; }
 .iz-sahne > svg { display: block; width: 100%; height: auto; }
 .iz-sahne text { font-family: var(--body); }
-.iz-robot { position: absolute; right: 8px; bottom: 6px; width: clamp(34px, 8%, 58px); aspect-ratio: 1; pointer-events: none; }
+.iz-robot { position: absolute; left: calc(100% - clamp(34px, 8%, 58px) - 8px); top: calc(100% - clamp(34px, 8%, 58px) - 6px); width: clamp(34px, 8%, 58px); aspect-ratio: 1; pointer-events: none; z-index: 2; }
+/* Kuark işaret eder (2. tur): hedefin yanına süzülür, ok hedefe bakar */
+@media (prefers-reduced-motion: no-preference) { .iz-robot { transition: left 1s ease-in-out, top 1s ease-in-out; } }
+.iz-robot::after { content: ""; position: absolute; border: 8px solid transparent; opacity: 0; transition: opacity .3s; filter: drop-shadow(0 0 3px rgba(0,0,0,.5)); }
+.iz-robot.isaret::after { opacity: 1; }
+.iz-robot.ok-sag::after { top: 50%; right: -11px; margin-top: -8px; border-left: 11px solid #ffd166; border-right: 0; }
+.iz-robot.ok-sol::after { top: 50%; left: -11px; margin-top: -8px; border-right: 11px solid #ffd166; border-left: 0; }
+.iz-robot.ok-ust::after { left: 50%; top: -11px; margin-left: -8px; border-bottom: 11px solid #ffd166; border-top: 0; }
+.iz-robot.ok-alt::after { left: 50%; bottom: -11px; margin-left: -8px; border-top: 11px solid #ffd166; border-bottom: 0; }
 .iz-robot svg { width: 100%; height: 100%; }
 .iz-baslat { position: absolute; inset: 0; margin: auto; width: max-content; height: max-content; display: flex; align-items: center; gap: 10px;
   font: 700 1.25rem var(--body); color: #fff; background: var(--accent); border: 0; border-radius: 999px; padding: 14px 26px; cursor: pointer; box-shadow: 0 6px 20px rgba(0,0,0,.35); }
@@ -1821,3 +1829,52 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 @keyframes izKonus { from { transform: translateY(0) rotate(-2deg); } to { transform: translateY(-4px) rotate(2deg); } }
 @keyframes izSalla { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
 @media (min-width: 900px) { .iz-stage .iz-sahne { max-width: 720px; } }
+.iz-stage .kicker .iz-bas { color: var(--muted); font-weight: 600; }
+.iz-alt-b[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); }
+/* Kamera (yakın çekim): <g class='iz-kamera' style='--yakin: scale(3) translate(…)'> + sınıf yakin */
+.iz-sahne .iz-kamera { transform-origin: 0 0; }
+.iz-sahne .iz-kamera.yakin { transform: var(--yakin); }
+@media (prefers-reduced-motion: no-preference) { .iz-sahne .iz-kamera { transition: transform 1.6s cubic-bezier(.45,0,.25,1); } }
+/* Mide yakın çekimi: kaslar çalkalar, salgı damlar, protein zinciri kopar, kapı açılır */
+.iz-sahne .pz { transition: transform 1.2s ease .9s; }
+.iz-sahne .kirik .pz { transform: translate(var(--dx), var(--dy)); }
+.iz-sahne .pz-bag { transition: opacity .4s ease .9s; }
+.iz-sahne .kirik .pz-bag { opacity: 0; }
+.iz-sahne .pilor-ic { transform-box: fill-box; transform-origin: center; transition: transform 1s ease; transform: scale(.25); }
+.iz-sahne .acik .pilor-ic { transform: scale(1); }
+@media (prefers-reduced-motion: no-preference) {
+  .iz-sahne .iz-calkala { animation: izCalkala 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: 40% 45%; }
+  .iz-sahne .iz-dondur { animation: izDondur 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .iz-sahne .iz-damla .dm { animation: izDamla 1.8s ease-in infinite; transform-box: fill-box; }
+  .iz-sahne .iz-damla .dm:nth-child(2n) { animation-delay: .6s; }
+  .iz-sahne .iz-damla .dm:nth-child(3n) { animation-delay: 1.2s; }
+  .iz-sahne .iz-dalga { animation: izDalga .9s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+}
+@keyframes izCalkala { 0%, 100% { transform: scale(1, 1) rotate(0); } 30% { transform: scale(.94, 1.05) rotate(-2deg); } 65% { transform: scale(1.04, .95) rotate(1.5deg); } }
+@keyframes izDondur { 0%, 100% { transform: rotate(0) translate(0, 0); } 50% { transform: rotate(14deg) translate(1px, -1px); } }
+@keyframes izDamla { 0% { transform: translate(0, 0); opacity: 0; } 20% { opacity: 1; } 100% { transform: translate(var(--dx, 0), var(--dy, 3px)); opacity: 0; } }
+@keyframes izDalga { from { transform: scale(1, 1); } to { transform: scale(1.25, .85); } }
+/* İzle'li konunun kavram kartı (2. tur): animasyon karesi + Kuark okur */
+.iz-kart .info-grid { grid-template-columns: minmax(220px, 360px) 1fr; }
+.iz-kare { display: grid; gap: 8px; justify-items: center; }
+.iz-kare > svg { width: 100%; max-width: 180px; height: auto; }
+.iz-kare .iz-sahne.iz-mini { border-radius: 14px; }
+.iz-kare .iz-klip .iz-kontrol .btn { padding: 6px 10px; font-size: .9rem; }
+.iz-kare .iz-klip-kutu { width: 100%; }
+.iz-klip-b { justify-self: center; }
+.iz-kart [data-okc] { border-radius: 6px; transition: background-color .25s, box-shadow .25s; }
+.iz-kart [data-okc].okunuyor { background: #fff3b0; box-shadow: 0 0 0 3px #fff3b0; color: #1b2340; }
+:root[data-theme="dark"] .iz-kart [data-okc].okunuyor { background: #6b5a14; box-shadow: 0 0 0 3px #6b5a14; color: #fff; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .iz-kart [data-okc].okunuyor { background: #6b5a14; box-shadow: 0 0 0 3px #6b5a14; color: #fff; } }
+.iz-oku.okuyor { background: var(--accent-soft); }
+@media (prefers-reduced-motion: no-preference) { .iz-oku.dikkat { animation: izNabiz .7s ease-in-out infinite alternate; } }
+.iz-oku.dikkat { box-shadow: 0 0 0 3px var(--accent); }
+@media (max-width: 899px) { .iz-kart .info-grid { grid-template-columns: 1fr; } .iz-kare { max-width: 420px; justify-self: center; width: 100%; } }
+
+/* Veli Paneli → Ses (İzle 2. tur) */
+.ses-form { display: grid; gap: 12px; max-width: 640px; }
+.ses-form label { display: grid; gap: 4px; }
+.ses-form label > span { font-weight: 600; font-size: .95rem; }
+.ses-form select, .ses-form textarea, .ses-input { font: inherit; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: inherit; min-width: 0; }
+.ses-input { flex: 1 1 260px; }
+.ses-tablo td { white-space: normal; }

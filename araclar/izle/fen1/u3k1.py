@@ -87,6 +87,88 @@ GOVDE = (
     + "</svg>"
 )
 
+# ---------- Sahne 3: mide, yüksek kaliteli yakın çekim (2. tur, 3 Aralık 2026) ----------
+# Gövde sahnesinin aynısı; basit mide yerine katmanlı mide çizilir ve bütün gövde bir "kamera" grubuna alınır.
+# Kamera yakınlaşınca (sınıf yakin) mide ekranı doldurur: ekran = 3 × (gövde − (137.3, 106)). Ekran etiketleri kameranın dışında.
+# Görsel basitleştirmeler (kitap dışı, anlatımda iddia edilmez): protein zincirinin kopması, mide çıkışının (kapının) açılması.
+MIDE_BASIT = "<path id='mide' data-tik='1' d='M178,134 C204,122 232,136 228,162 C224,186 196,190 184,176 C176,166 186,156 194,152 C186,148 178,142 178,134 Z' fill='#e76f51'/>"
+_SVG_AC = "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Mide: yakın çekim'>"
+_ZEMIN = "<rect width='400' height='300' rx='22' fill='#1b2340'/>"
+_ANUS = "<circle id='anus' data-tik='1' cx='177' cy='286' r='5' fill='#b5838d'/>"
+assert MIDE_BASIT in GOVDE and _ZEMIN in GOVDE and _ANUS in GOVDE
+
+MIDE_DEFS = (
+    "<defs><linearGradient id='mgd' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#f7a083'/><stop offset='.55' stop-color='#e2694c'/><stop offset='1' stop-color='#a93b29'/></linearGradient>"
+    "<radialGradient id='mgi' cx='.5' cy='.45' r='.65'><stop offset='0' stop-color='#c2556a'/><stop offset='1' stop-color='#6a1f33'/></radialGradient>"
+    "<radialGradient id='vin' cx='205' cy='154' r='66' gradientUnits='userSpaceOnUse'><stop offset='.42' stop-color='#1b2340' stop-opacity='0'/><stop offset='.8' stop-color='#161c38' stop-opacity='.9'/><stop offset='1' stop-color='#141a33' stop-opacity='.97'/></radialGradient>"
+    "<linearGradient id='bgd' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#f0d27a'/><stop offset='1' stop-color='#b8892f'/></linearGradient>"
+    "<linearGradient id='dbg' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#d98f3e'/><stop offset='.5' stop-color='#f7c77e'/><stop offset='1' stop-color='#d98f3e'/></linearGradient></defs>"
+)
+_BORU_D = "M170.5,96 C171,112 174,126 176.8,140"
+_DIS = "M176,140 C174,128 184,118 198,117 C214,116 228,126 231,142 C234,160 228,178 214,186 C204,191 194,190 189,184 L186,181 C190,176 196,172 199,166 C202,158 196,150 188,148 C182,147 178,145 176,140 Z"
+_IC = "M180,141 C179,131 187,123 198,122 C211,121 223,129 226,143 C229,159 224,174 212,181 C204,185 196,184 192,180 C195,174 201,168 203,161 C205,152 198,145 189,143 C185,143 181,143 180,141 Z"
+_KIVRIM = ["M190,129 C195,126 199,132 204,129 C209,126 213,132 219,130", "M204,140 C208,137 212,143 216,140 C219,138 222,142 224,141",
+           "M207,152 C211,149 215,155 219,152 C221,150 223,154 225,153", "M205,164 C209,161 213,167 217,164 C219,163 221,166 222,165",
+           "M198,176 C202,173 206,179 210,176 C212,175 214,177 216,176"]
+_KAS = ["M200,119.4 C215,119 227,128 229.6,143 C232,160 226,177 213,184.6", "M201,121.6 C213,121.4 224,130 226.6,144 C229,159 223,174 212,182.2"]
+
+def _boncuk(xs, ys):
+    return "".join(f"<circle cx='{x}' cy='{y}' r='1.6' fill='#ffd166' stroke='#fff' stroke-width='.3'/>" for x, y in zip(xs, ys))
+def _bag(x1, y1, x2, y2, sinif=""):
+    return f"<line{(' class=' + chr(39) + sinif + chr(39)) if sinif else ''} x1='{x1}' y1='{y1}' x2='{x2}' y2='{y2}' stroke='#ffd166' stroke-width='.7'/>"
+_PX = [207, 209.5, 212, 214.5, 217, 219.5, 222]
+_PY = [150, 148.8, 150, 151.2, 150, 148.8, 150]
+PROTEIN = (
+    "<g id='protein' class='iz-gizli'>"
+    + _bag(_PX[1], _PY[1], _PX[2], _PY[2], "pz-bag") + _bag(_PX[4], _PY[4], _PX[5], _PY[5], "pz-bag")
+    + "<g class='pz' style='--dx:-3px;--dy:-2.5px'>" + _bag(_PX[0], _PY[0], _PX[1], _PY[1]) + _boncuk(_PX[:2], _PY[:2]) + "</g>"
+    + "<g class='pz' style='--dx:0px;--dy:3px'>" + _bag(_PX[2], _PY[2], _PX[3], _PY[3]) + _bag(_PX[3], _PY[3], _PX[4], _PY[4]) + _boncuk(_PX[2:5], _PY[2:5]) + "</g>"
+    + "<g class='pz' style='--dx:3px;--dy:-2px'>" + _bag(_PX[5], _PY[5], _PX[6], _PY[6]) + _boncuk(_PX[5:], _PY[5:]) + "</g></g>"
+)
+_DAMLA = [(205, 123.6, "0px", "3px"), (224, 140, "-3px", "0px"), (225.6, 156, "-3.2px", "0px"), (219, 175, "-2.4px", "-2.4px"), (188, 126, "1px", "3px"), (204.6, 163, "3px", "0px")]
+MIDE_DETAY = (
+    "<rect id='vinyet' class='iz-gizli' x='120' y='96' width='170' height='125' fill='url(#vin)'/>"
+    f"<g id='dboru' class='iz-gizli'><path d='{_BORU_D}' stroke='#c87a35' stroke-width='8.5' fill='none' stroke-linecap='round'/>"
+    f"<path d='{_BORU_D}' stroke='url(#dbg)' stroke-width='7' fill='none' stroke-linecap='round'/>"
+    "<path d='M170.6,98 C171.1,112 174,126 176.6,139' stroke='#8a3f22' stroke-width='1.6' fill='none' stroke-linecap='round' opacity='.7'/></g>"
+    f"<g id='mide' data-tik='1'><path d='{_DIS}' fill='url(#mgd)' stroke='#7d2a1c' stroke-width='.9'/>"
+    + "".join(f"<path d='{k}' fill='none' stroke='#ffc2ad' stroke-width='.5' stroke-dasharray='2.5 1.6' opacity='.55'/>" for k in _KAS)
+    + f"<path d='{_IC}' fill='url(#mgi)' stroke='#8e2b3d' stroke-width='.5'/>"
+    + "".join(f"<path d='{k}' fill='none' stroke='#f08a98' stroke-width='.7' stroke-linecap='round' opacity='.8'/>" for k in _KIVRIM)
+    + "<ellipse cx='207' cy='123' rx='8' ry='3' transform='rotate(-10 207 123)' fill='#fff' opacity='.28'/></g>"
+    "<g id='pilor'><ellipse cx='187.6' cy='182.6' rx='3.4' ry='2.4' fill='#9b3446' stroke='#ffb3a0' stroke-width='.5'/>"
+    "<ellipse class='pilor-ic' cx='187.6' cy='182.6' rx='2.3' ry='1.5' fill='#2a0a12'/></g>"
+    "<g id='mparca' class='iz-gizli'><path d='M203,155 l3.4,-1.6 l1.6,3 l-3.2,1.5 Z' fill='#e63946'/><path d='M211,147 l3,-.6 l.8,3.2 l-3.2,.6 Z' fill='#f1e3c8'/>"
+    "<path d='M215,160 l3.2,.4 l-.6,3.2 l-3,-.6 Z' fill='#e63946'/><path d='M205,166 l3,-1 l1,3 l-3,1 Z' fill='#f1e3c8'/>"
+    "<path d='M217,152 l2.8,-1.4 l1.4,2.6 l-2.8,1.4 Z' fill='#f1e3c8'/><path d='M209,172 l3,.2 l-.4,3 l-3,-.4 Z' fill='#e63946'/></g>"
+    "<g id='ozsu' class='iz-gizli iz-damla'>"
+    + "".join(f"<circle class='dm' cx='{x}' cy='{y}' r='1.3' fill='#8fdcff' stroke='#fff' stroke-width='.3' style='--dx:{dx};--dy:{dy}'/>" for x, y, dx, dy in _DAMLA)
+    + "</g>" + PROTEIN +
+    "<g id='mbulamac' class='iz-gizli'><path d='M202,171 C206,163 217,157 223,163 C228,169 222,179 212,180 C205,181 199,177 202,171 Z' fill='url(#bgd)' stroke='#fff3c4' stroke-width='.4'/>"
+    "<circle cx='209' cy='168' r='.9' fill='#8a6420'/><circle cx='215' cy='172' r='.8' fill='#8a6420'/><circle cx='219' cy='165' r='.7' fill='#8a6420'/><circle cx='206' cy='175' r='.7' fill='#8a6420'/></g>"
+    f"<path id='y-dboru' d='M170.5,98 C171,112 174,126 176.8,140 C182,146 192,150 204,156' fill='none' stroke='none'/>"
+    "<path id='y-dpilor' d='M204,176 C198,180 192,182 187.6,182.6 C183,184 178,187 172,190' fill='none' stroke='none'/>"
+    "<g id='dlokma' class='iz-gizli' transform='translate(170.5 98)'><ellipse class='iz-dalga' rx='5.2' ry='5.6' fill='none' stroke='#ffd59a' stroke-width='1.4' opacity='.8'/>"
+    "<ellipse rx='3.3' ry='3.8' fill='#a7c957' stroke='#fff' stroke-width='.6'/></g>"
+    "<g id='dakis' class='iz-gizli' transform='translate(204 176)'><ellipse rx='2.6' ry='2' fill='#e3bf55' stroke='#fff' stroke-width='.4'/></g>"
+)
+
+def _ekran(id_, x1, y1, x2, y2, tx, ty, satirlar):
+    t = "".join(f"<text x='{tx}' y='{ty + 16 * i}' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>{s_}</text>" for i, s_ in enumerate(satirlar))
+    return f"<g id='{id_}' class='iz-gizli'><line x1='{x1}' y1='{y1}' x2='{x2}' y2='{y2}' stroke='#9fb0e0' stroke-width='1.5'/>{t}</g>"
+EKRAN_ETIKET = (
+    _ekran("l-boru", 66, 52, 102, 52, 38, 46, ["Yemek", "borusu"])
+    + _ekran("l-kas", 324, 134, 292, 138, 354, 130, ["Mide", "kasları"])
+    + _ekran("l-ozsu", 322, 74, 262, 114, 350, 56, ["Mide öz suyu", "(enzimler)"])
+    + _ekran("l-protein", 326, 198, 258, 136, 354, 206, ["Protein"])
+    + _ekran("l-bulamac", 300, 262, 240, 206, 334, 276, ["Bulamaç"])
+    + _ekran("l-ince", 76, 246, 102, 251, 46, 236, ["İnce", "bağırsağa"])
+)
+_ic = GOVDE.split(_ZEMIN, 1)[1].rsplit("</svg>", 1)[0].replace(MIDE_BASIT, "").replace(_ANUS, _ANUS + MIDE_DETAY)
+MIDE = (_SVG_AC + MIDE_DEFS + _ZEMIN
+        + "<g id='kamera' class='iz-kamera' style='--yakin: scale(3) translate(-137.3px, -106px)'>" + _ic + "</g>"
+        + EKRAN_ETIKET + "</svg>")
+
 YOL = ["e-agiz", "e-yutak", "e-boru", "e-mide", "e-ince", "e-kalin", "e-anus"]
 YARDIMCI = ["e-karaciger", "e-safra", "e-pankreas"]
 
@@ -128,17 +210,31 @@ IZLE = {
         },
         {
             "baslik": "Mide",
-            "sahne": GOVDE,
+            "sahne": MIDE,
             "bas": {"ac": ["e-agiz", "e-yutak", "e-boru", "lokma"], "sinif": {"lokma": "+kucuk"}, "yol": {"n": "lokma", "p": ["boru"]}},
             "adimlar": [
-                {"s": "Lokma mideye ulaştı.", "ac": ["e-mide"], "vurgu": ["mide"], "yol": {"n": "lokma", "p": ["y-mide1"]}},
-                {"s": "Midenin kasları kasılıp gevşer ve besini ezer. Bu, fiziksel sindirimdir.", "sinif": {"mide": "+iz-sik"}},
-                {"s": "Mide öz suyundaki enzimler de proteinlerin kimyasal sindirimini başlatır.", "sinif": {"mide": "-iz-sik"}, "vurgu": ["mide"]},
-                {"s": "Akılda kalsın: Proteinlerin kimyasal sindirimi midede başlar.", "vurgu": ["mide", "e-mide"]},
-                {"s": "Besin burada bulamaç, yani yumuşak bir karışım hâline gelir ve ince bağırsağa gönderilir.", "sinif": {"lokma": "+bulamac"}, "yol": {"n": "lokma", "p": ["y-mide2"]}},
+                {"s": "Lokma yemek borusundan mideye geliyor. Şimdi mideye yakından bakalım.",
+                 "sinif": {"kamera": "+yakin"}, "kapa": ["e-agiz", "e-yutak", "e-boru", "lokma"], "ac": ["vinyet", "dboru", "dlokma", "l-boru"],
+                 "yol": {"n": "dlokma", "p": ["y-dboru"]}, "isaret": "dboru", "sure": 4600},
+                {"s": "Yemek borusu, kas hareketleriyle lokmayı mideye iletti.", "kapa": ["dlokma", "l-boru"], "ac": ["mparca"], "isaret": "mparca"},
+                {"s": "Midedeki kaslar kasılıp gevşer. Bu hareketle besinler küçük parçalara ayrılır. Bu, fiziksel sindirimdir.",
+                 "ac": ["l-kas"], "sinif": {"mide": "+iz-calkala", "mparca": "+iz-dondur"}, "vurgu": ["l-kas"], "isaret": "l-kas"},
+                {"s": "Midede mide öz suyu bulunur. Bu sıvının içinde enzimler vardır.", "ac": ["ozsu", "l-ozsu"], "vurgu": ["l-ozsu"], "isaret": "ozsu"},
+                {"s": "Mide öz suyundaki enzimlerle proteinlerin kimyasal sindirimi başlar. Yani proteinler küçük yapı taşlarına ayrılmaya başlar.",
+                 "ac": ["protein", "l-protein"], "sinif": {"protein": "+kirik"}, "vurgu": ["l-protein"], "isaret": "protein"},
+                {"s": "Akılda kalsın: Proteinlerin kimyasal sindirimi midede başlar.", "vurgu": ["mide", "l-protein"], "isaret": "protein"},
+                {"s": "Böylece besinler bulamaç, yani yumuşak bir karışım hâline gelir.",
+                 "kapa": ["mparca", "protein", "ozsu", "l-kas", "l-ozsu", "l-protein"], "ac": ["mbulamac", "l-bulamac"],
+                 "sinif": {"mide": "-iz-calkala"}, "vurgu": ["l-bulamac"], "isaret": "mbulamac"},
+                {"s": "Bulamaç hâline gelen besinler buradan ince bağırsağa gönderilir.",
+                 "sinif": {"pilor": "+acik"}, "ac": ["dakis", "l-ince"], "yol": {"n": "dakis", "p": ["y-dpilor"]}, "isaret": "pilor"},
+                {"s": "Mide, yemek borusu ile ince bağırsak arasındadır.",
+                 "sinif": {"kamera": "-yakin", "lokma": "+bulamac", "pilor": "-acik"},
+                 "kapa": ["vinyet", "dboru", "l-bulamac", "l-ince", "dakis", "mbulamac"], "ac": ["e-agiz", "e-yutak", "e-boru", "e-mide", "lokma"],
+                 "yol": {"n": "lokma", "p": ["y-mide1", "y-mide2"]}, "isaret": "mide"},
             ],
             "sor": {"soru": "Proteinlerin kimyasal sindirimi hangi organda başlar? Dokun.", "hedef": "mide", "ad": "Mide",
-                    "ipucu": "Lokma yemek borusundan sonra hangi organa geldi?"},
+                    "ipucu": "Ağızda karbohidratların sindirimi başlıyordu. Proteinler için anlatımda yakından baktığımız organı düşün."},
         },
         {
             "baslik": "İnce bağırsak ve yardımcı organlar",
@@ -178,4 +274,14 @@ IZLE = {
                     "ipucu": "Mavi su damlalarını nerede gördün?"},
         },
     ],
+    # Kavram kartı: animasyonun karesi (bolum, ilk `kadar` adım uygulanmış, vurgu parlar) + "Animasyonda izle" = adimlar[klip[0]:klip[1]]
+    "kartlar": {
+        "Sindirim": {"bolum": 0, "kadar": 6, "vurgu": ["t-sind"], "klip": [1, 6]},
+        "Ağız": {"bolum": 1, "kadar": 4, "vurgu": ["agiz", "e-agiz"], "klip": [1, 4]},
+        "Yutak ve Yemek Borusu": {"bolum": 1, "kadar": 7, "vurgu": ["yutak", "boru"], "klip": [4, 7]},
+        "Mide": {"bolum": 2, "kadar": 6, "vurgu": ["mide"], "klip": [2, 8]},
+        "İnce Bağırsak": {"bolum": 3, "kadar": 6, "vurgu": ["ince", "villus"], "klip": [4, 6]},
+        "Kalın Bağırsak ve Anüs": {"bolum": 4, "kadar": 3, "vurgu": ["kalin", "anus"], "klip": [0, 3]},
+        "Karaciğer ve Pankreas": {"bolum": 3, "kadar": 4, "vurgu": ["karaciger", "pankreas"], "klip": [0, 4]},
+    },
 }

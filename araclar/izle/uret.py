@@ -2,13 +2,13 @@
 
 Kullanım:  python3 -I araclar/izle/uret.py <kod> <konu> [<konu>…]
 Veri:      araclar/izle/<kod>/<konu>.py  → IZLE sözlüğü (baslik, bolumler)
-Çıktı:     public/<kod>/izle/<konu>.json ve konu dosyasına "izle": true
+Çıktı:     public/<kod>/izle/<konu>.json ve konu dosyasına "izle": <bölüm sayısı> (her bölüm ayrı Öğren adımı)
 Hata varsa hiçbir şey yazılmaz. Ayrıntı: docs/izle.md
 """
 import json, os, re, sys, runpy
 
 KOK = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-EYLEM = {"s", "ac", "kapa", "vurgu", "sinif", "yol", "sure"}
+EYLEM = {"s", "ac", "kapa", "vurgu", "sinif", "yol", "sure", "isaret"}
 EN_COK_KELIME = 32          # Chrome uzun cümleyi kesebiliyor; adım cümleleri kısa
 BOLUM_SN = (12, 60)         # bölüm başına tahmini süre aralığı (sn)
 
@@ -37,6 +37,7 @@ def denetle(kod, konu, V):
             for k in ("ac", "kapa", "vurgu"):
                 for x in ad.get(k, []): var(x, k)
             for x in ad.get("sinif", {}): var(x, "sinif")
+            if ad.get("isaret"): var(ad["isaret"], "isaret")
             if "yol" in ad:
                 var(ad["yol"].get("n", ""), "yol nesnesi")
                 for p in ad["yol"].get("p", []):
@@ -59,6 +60,23 @@ def denetle(kod, konu, V):
             if len(tik) < 3: h.append(f"{yer}: dokunulabilir öge 3'ten az")
         elif len(q.get("secenekler", [])) != 2 or q.get("dogru") not in (0, 1): h.append(f"{yer}: 2 seçenek ve dogru 0/1 olmalı")
         b["_sn"] = round(sn)
+    # kavram kartı kareleri: her kavramın karesi olmalı (kavram adı birebir), adım ve ögeler var olmalı
+    kd = json.load(open(os.path.join(KOK, "public", kod, "konular", konu + ".json"), encoding="utf-8"))
+    adlar = [k["ad"] for k in kd["kavramlar"]]
+    kk = V.get("kartlar") or {}
+    for ad_ in adlar:
+        if ad_ not in kk: h.append(f"kart karesi yok: {ad_}")
+    for ad_, k in kk.items():
+        yer = f"kart '{ad_}'"
+        if ad_ not in adlar: h.append(f"{yer}: konuda böyle kavram yok"); continue
+        if not 0 <= k.get("bolum", -1) < len(bl): h.append(f"{yer}: bolum hatalı"); continue
+        b = bl[k["bolum"]]; n = len(b.get("adimlar", []))
+        if not 0 <= k.get("kadar", -1) <= n: h.append(f"{yer}: kadar 0–{n} olmalı")
+        idler = set(re.findall(r"id='([^']+)'", b.get("sahne", "")))
+        for x in k.get("vurgu", []):
+            if x not in idler: h.append(f"{yer}: vurgu '{x}' sahnede yok")
+        kl = k.get("klip")
+        if kl is not None and not (isinstance(kl, list) and len(kl) == 2 and 0 <= kl[0] < kl[1] <= n): h.append(f"{yer}: klip [ilk, son] 0 ≤ ilk < son ≤ {n} olmalı")
     return h
 
 
@@ -74,7 +92,7 @@ def main():
         print(f"{konu}: {len(V['bolumler'])} bölüm | adım {[len(b['adimlar']) for b in V['bolumler']]} | tahmini sn {[b['_sn'] for b in V['bolumler']]} (toplam ≈{sum(b['_sn'] for b in V['bolumler'])}) | soru türü {['dokun' if 'hedef' in b['sor'] else 'seçmeli' for b in V['bolumler']]}")
         for b in V["bolumler"]: b.pop("_sn", None)
         kd = os.path.join(KOK, "public", kod, "konular", konu + ".json")
-        d = json.load(open(kd, encoding="utf-8")); d["izle"] = True
+        d = json.load(open(kd, encoding="utf-8")); d["izle"] = len(V["bolumler"])
         yaz += [(os.path.join(KOK, "public", kod, "izle", konu + ".json"), V, None), (kd, d, 1)]
     if hata:
         print("HATA:", *hata, sep="\n"); sys.exit(1)

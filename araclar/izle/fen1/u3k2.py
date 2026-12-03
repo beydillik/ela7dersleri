@@ -128,4 +128,12 @@ IZLE = {
                     "ipucu": "Bu soru ekranı soruyor, egzersizi değil. Bağırsak hızlı mı kıpırdadı, yavaş mı?"},
         },
     ],
+    "kartlar": {
+        "Dengeli Beslenme": {"bolum": 0, "kadar": 3, "vurgu": ["i-tabak"], "klip": [1, 3]},
+        "Hazır ve Paketli Gıdalar": {"bolum": 0, "kadar": 4, "vurgu": ["i-paket"], "klip": [3, 5]},
+        "Su ve Düzenli Öğünler": {"bolum": 1, "kadar": 3, "vurgu": ["i-su", "i-saat"], "klip": [0, 4]},
+        "Düzenli Egzersiz": {"bolum": 2, "kadar": 2, "vurgu": ["i-kos"], "klip": [0, 2]},
+        "Stres": {"bolum": 2, "kadar": 3, "vurgu": ["i-stres"], "klip": [2, 4]},
+        "Ekran Başında Hareketsizlik": {"bolum": 3, "kadar": 1, "vurgu": ["i-ekran"], "klip": [0, 3]},
+    },
 }

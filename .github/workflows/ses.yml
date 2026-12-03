@@ -1,0 +1,47 @@
+# Robot sesleri (İzle 2. tur, 3 Aralık 2026): taslak dalına İzle/konu/ders.json değişikliği gelince eksik cümlelerin sesini
+# OpenRouter ile üretir ve taslak dalına geri yazar. Anahtar: depo → Settings → Secrets and variables → Actions → OPENROUTER_API_KEY.
+# Yalnız eksik ya da değişmiş cümleler üretilir; bir çalışmada en çok SES_EN_COK cümle. Ayrıntı: araclar/ses/uret.py, docs/izle.md
+name: Robot sesleri
+
+on:
+  push:
+    branches: [taslak]
+    paths:
+      - "public/*/izle/**"
+      - "public/*/konular/**"
+      - "public/*/ders.json"
+      - "araclar/ses/**"
+      - ".github/workflows/ses.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: robot-sesleri
+  cancel-in-progress: false
+
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: taslak
+      - name: ffmpeg
+        run: which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Eksik sesleri üret
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          SES_EN_COK: "400"
+        run: python3 araclar/ses/uret.py
+      - name: Taslağa kaydet
+        run: |
+          git config user.name "ela7-ses"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A public/*/ses
+          if git diff --cached --quiet; then echo "Yeni ses yok."; exit 0; fi
+          git commit -m "Robot sesleri: eksik cümleler üretildi"
+          for i in 1 2 3; do git pull --rebase origin taslak && git push origin HEAD:taslak && exit 0; sleep 5; done
+          exit 1

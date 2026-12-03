@@ -113,9 +113,70 @@
   const rx = s => fx(esc(s).replace(EN_RE, (m, t) => `<span class="en" lang="en" role="button" tabindex="0" data-say-en="${t}">${t}</span>`));
   const plain = s => String(s ?? "").replace(EN_RE, "$1").replace(US_RE, (m, u) => [...u].map(c => USTK[c]).join("")).replace(DV_RE, (m, d) => d.replace(/\d/g, "$&\u0305")).replace(FR_RE, (m, s_, w, a, b) => `${s_}${w ? w + " " : ""}${a}/${b}`);
   document.addEventListener("click", e => {
-    const e1 = e.target.closest("[data-say-en]"); if (e1) { e.stopPropagation(); tts.sayEn(e1.dataset.sayEn, e1.hasAttribute("data-slow")); return; }
-    const b = e.target.closest("[data-say]"); if (b) tts.say(b.dataset.say);
+    const e1 = e.target.closest("[data-say-en]"); if (e1) { e.stopPropagation(); SES.dur(); tts.sayEn(e1.dataset.sayEn, e1.hasAttribute("data-slow")); return; }
+    const b = e.target.closest("[data-say]"); if (b) { SES.dur(); tts.say(b.dataset.say); }
   }, true);
+
+  // ---------- Ses: önceden üretilmiş robot sesi → yoksa tarayıcı sesi → yoksa okuma süresi (İzle 2. tur, 3 Aralık 2026) ----------
+  // Ses dosyaları GitHub Action ile OpenRouter'dan bir kez üretilir (araclar/ses/uret.py, .github/workflows/ses.yml).
+  // Liste `<kod>/ses/liste.json` = {anahtar, uzanti, dosyalar: {h: 1}}; dosya `<kod>/ses/<h>.<uzanti>`; h = sha1(anahtar + "\n" + metin) ilk 16 hex.
+  // Metin ve cümle bölme kuralı araclar/ses/uret.py ile birebir aynı olmalı (sesMetin, sesCumleler, kartCumleler).
+  const sesMetin = s => plain(s).replace(/\s+/g, " ").trim();
+  const sesCumleler = s => {
+    const t = String(s || "").trim().split(/\s+/).filter(Boolean), out = []; let c = [];
+    t.forEach((w, i) => { c.push(w); const n = t[i + 1]; if (/[.!?…]["”)]?$/.test(w) && (!n || /^[A-ZÇĞİÖŞÜÂÎÛ0-9"“(]/.test(n))) { out.push(c.join(" ")); c = []; } });
+    if (c.length) out.push(c.join(" "));
+    return out;
+  };
+  const kartCumleler = k => [`${k.ad}.`, ...sesCumleler(k.aciklama), ...sesCumleler(k.ek || ""), `Akılda kalsın: ${String(k.akilda || "").trim().replace(/[.!?…]+$/, "")}.`];
+  const sha1hex = async s => [...new Uint8Array(await crypto.subtle.digest("SHA-1", new TextEncoder().encode(s)))].slice(0, 8).map(x => x.toString(16).padStart(2, "0")).join("");
+  const SES = {
+    liste: undefined, au: null, calisan: 0, eksik: new Set(),
+    async yukle() {
+      if (SES.liste !== undefined) return SES.liste;
+      try { const r = await fetch("ses/liste.json", { cache: "no-cache" }); SES.liste = r.ok ? await r.json() : null; } catch (e) { SES.liste = null; }
+      return SES.liste;
+    },
+    async dosya(m) {
+      const L = await SES.yukle();
+      if (!L || !L.anahtar || !(window.crypto && crypto.subtle)) return null;
+      const h = await sha1hex(L.anahtar + "\n" + m);
+      if (L.dosyalar && L.dosyalar[h]) return `ses/${h}.${L.uzanti || "mp3"}`;
+      SES.eksik.add(m); return null;   // bilinmeyen cümle: tarayıcı sesi (Action bir sonraki gönderimde üretir)
+    },
+    // Metni okur. o.bitti(sesli) okuma bitince; o.sessiz() hiç ses çıkmayacaksa (alt yazı göster); o.basladi() ses başlayınca.
+    konus(metin, o = {}) {
+      SES.dur();
+      const c = SES.calisan, m = sesMetin(metin), sure = o.sure || Math.max(1500, kelimeSay(m) * 430 + 300);
+      let bitti1 = false;
+      const bit = sesli => { if (bitti1 || c !== SES.calisan) return; bitti1 = true; if (o.bitti) o.bitti(sesli); };
+      const sessiz = () => { if (o.sessiz) o.sessiz(); setTimeout(() => bit(false), sure); };
+      const tarayici = () => {
+        if (!tts.voice) return sessiz();
+        let basladi = false;
+        const u = new SpeechSynthesisUtterance(mathSay(m));
+        u.voice = tts.voice; u.lang = tts.voice.lang.replace("_", "-"); u.rate = o.hiz || .95;
+        u.onstart = () => { basladi = true; if (o.basladi) o.basladi(); };
+        u.onend = u.onerror = () => { if (c === SES.calisan) setTimeout(() => bit(true), 200); };
+        speechSynthesis.cancel(); speechSynthesis.speak(u);
+        setTimeout(() => { if (!basladi && !bitti1 && c === SES.calisan) { speechSynthesis.cancel(); sessiz(); } }, 2500);   // ses başlamadı (izin yok)
+        setTimeout(() => bit(true), sure * 2.5 + 4000);   // onend gelmeyen tarayıcılar
+      };
+      SES.dosya(m).then(url => {
+        if (c !== SES.calisan) return;
+        if (!url) return tarayici();
+        const au = SES.au || (SES.au = new Audio());
+        let dustu = false; const dus = () => { if (!dustu && c === SES.calisan) { dustu = true; tarayici(); } };
+        au.onended = () => { if (c === SES.calisan) setTimeout(() => bit(true), 150); };
+        au.onerror = dus;
+        au.src = url;
+        const p = au.play(); if (p && p.then) p.then(() => { if (o.basladi) o.basladi(); }, dus);
+      });
+      return () => { if (c === SES.calisan) SES.dur(); };
+    },
+    dur() { SES.calisan++; if (SES.au) { SES.au.onended = SES.au.onerror = null; SES.au.pause(); } tts.stop(); }
+  };
+  window.ela7Ses = SES;   // test ve hata ayıklama (eksik cümleler: ela7Ses.eksik)
 
   // ---------- Durum ----------
   const S = { ders: null, konu: null, data: null, unit: 0, tab: "ogren", cache: {} };
@@ -197,10 +258,11 @@
       "hata-acele": "Yanlıştan sonra açıklamayı okumadan ileri düğmesine dokundu (robot uyardı)",
       "sinav-inceleme": "Sınav Provası'ndan sonra yanlışlarını tek tek incelemeyi bitirdi", "sinav-yeniden": "Sınav Provası'nın yanlışlarını yeniden çözdü (dogru/toplam)",
       mod: "Bu cihazda kullanım modu değişti (Veli Paneli'nden; kullanimModu, once)",
-      izle: "Öğren'in İzle (animasyon) adımında bir bölüm ve sonundaki soru bitti (izBolum, toplam, sonuc 1 ilk denemede / 2 ikinci / 0 gösterildi, sureSn bölümde geçen süre, sesli: sesli mi izledi)",
+      izle: "Öğren'in İzle (animasyon) adımında bir bölüm ve sonundaki soru bitti (izBolum, toplam, sonuc 1 ilk denemede / 2 ikinci / 0 gösterildi, sureSn bölümde geçen süre, sesli: en az bir cümle sesli okundu mu, altyazi: alt yazı açık mıydı, tekrar: bölüm daha önce bitmişti). 3 Aralık 2026 2. turdan beri her bölüm ayrı Öğren adımı",
       "izle-bitti": "İzle adımındaki bütün bölümler ilk kez bitti",
+      "izle-klip": "İzle'li konunun kavram kartında \"Animasyonda izle\" ile o kavramın animasyon parçasını izledi (kavram, izBolum)",
       menu: "Ela konu menüsünü daralttı ya da açık bıraktı (secim: dar / acik; bu cihazda saklanır)",
-      "kart-bekle": "Odaklı mod: Öğren'de bilgi kartı okuma süresi dolmadan 'Sonraki'ye dokundu",
+      "kart-bekle": "Odaklı mod: Öğren'de bilgi kartı okuma süresi dolmadan 'Sonraki'ye dokundu (izle: true → İzle'li konuda Kuark kartı okumayı bitirmeden dokundu)",
       "hedefli-tekrar": "Odaklı mod: testte tamamlanma eşiğinin altında kalınca yanlış yapılan kavramların kısa tekrarı gösterildi (kavramlar, oran)",
       "yazili-ac": "Yazılıya Hazırlık bölümü açıldı (konu: yazili:<id>)", "yazili-madde": "Yazılıya Hazırlık'ta bir sorunun bir maddesi bitti (tur: yazili-meb / yazili-ikiz; oran: işaretlenen parça oranı; otomatik: otomatik bulunan oran)",
       "yazili-prova": "Prova yazılısı puanlandı (mod: ekran / sinav (sınav modu) / kagit; sureDk ekranda geçen süre)", "yazili-kuark": "Kuark'ın Hatası / Cevabını Düzelt turu bitti (dogru/toplam, ilk1; tamamladi: tam cevabı kendisi tamamladığı madde sayısı)", "yazili-kart": "Kısa Cevap Kartları'nda bir kart (sonuc 1 ilk denemede doğru şık, 2 ipucuyla/ikinci denemede, 0 gösterildi; tekrar: turda ikinci kez gelen)", "yazili-basamak": "Basamaklı maddede kalıpla yazma (basamak 3) kontrol edildi (oran)", "yazili-yazdir": "Prova soru kâğıdı, cevap anahtarı, sınav öncesi özet ya da bölüm çalışma kâğıdı yazdırıldı (mod: kagit / anahtar / ozet / ck-hatirla / ck-meb / ck-tekrar / ck-kuark; surum: ipuclu / sinav; konu: kazanım kodu ya da hepsi)", "yazili-sure": "Sınav modunda süre doldu, prova kendiliğinden puanlamaya geçti", "yazili-tekrar": "Konu Tekrarı bitti: konunun MEB soruları + benzerleri (kazanim, oran ortalaması, soru sayısı)", "ogren-ht": "Öğren'de Hatırla ve Tekrarla (bu konunun boşluklu cümleleri) turu bitti (ilk: ilk denemede doğru kelime, toplam, tur: 1 ya da 2, tamam:false: eşik altı, ikinci tura geçildi)", "ogren-kisa": "Öğren'de Kısa Cevap sorusu kontrol edildi (oran: puan getiren parçaların oranı, ipucu: ipucu kaç kez açıldı, serbest: kalıpsız deneme)", "ogren-kisa-oku": "Kısa Cevap'ta \"Bu soru senden ne istiyor?\" doğru seçildi (yanlis: önceki yanlış seçim, sureSn)", "hizli-tik": "Hızlı tık koruması: Hatırla ve Tekrarla'da cümleyi okumaya yetmeyecek kadar kısa sürede seçilen şık sayılmadı (sureSn, esikSn)", "konu-kagit": "Konu çalışma kâğıdı yazdırıldı (surum: ipuclu / sinav)", "ipucu-sec": "Kalıplı yazma ipucunda bir parçanın doğru cümlesi seçildi (parca: cümle başı; dogru 1 ilk dokunuşta, 0 yanlıştan sonra ya da gösterildi)", "ne-bul": "Okuma pilotu: iki seçenekli 'Bu soru senden ne istiyor?' adımı (sonuc 1 ilk seçimde, 2 ikinci seçimde; sureSn: soru açılınca doğru seçene kadar)", "kal-yer": "Ders açılınca kaldığı yer önerildi (tur: devam / siradaki / ilk; sekme)", "kalp-bul": "Dikkat pilotu: sorunun kalbini (asıl sorulan kısmı) bulma (sonuc 1 ilk dokunuşta, 2 ikinci dokunuşta, 0 gösterildi; yanlis: yanlış dokunuş sayısı; sureSn: soru açılınca bulana kadar)", "kalp-seri": "Dikkat pilotu: sorunun kalbini 5 kez üst üste ilk dokunuşta buldu; sonraki 3 soru bulmasız", "onadim": "Soru öncesi adım (kademeli) o derste kendiliğinden değişti (durum: kapali = son 'pencere' adımın en az %75'i ilk seferde bulundu; acik = adım kapalıyken son 'pencere' sorunun ilk deneme doğruluğu %60'ın altına düştü; oran)", "yazili-htekrar": "Hatırladığını Tekrarla'da bir konu bitti (ilk: ilk denemede doğru kelime, toplam)", "yazili-oku": "“Bu soru senden ne istiyor?” doğru seçildi (yanlis: önceki yanlış seçim sayısı)",
@@ -352,7 +414,7 @@
   // Veli ayarları (Veli Paneli'nden değiştirilir; bağlı cihazda buluttan gelir). Varsayılan = Normal mod.
   // Ayarı hiç yapılmamış ve bağlı olmayan cihaz (öğretmen, arkadaş) her zaman Normal moddadır.
   const AYAR_VARSAYILAN = { mod: "normal", robotUyari: true, sikBekle: false, oyunKilit: false, ogrenKilit: false, hataDur: true, sinavAnlik: true,
-    kartBekle: false, hedefliTekrar: false, tamamEsik: 80, menu: "acik", onAdim: {}, isaretler: [] };
+    kartBekle: false, hedefliTekrar: false, tamamEsik: 80, menu: "acik", onAdim: {}, isaretler: [], kuarkIsaret: true };
   // Bağlı (Ela'nın) cihazında, veli henüz mod seçmemişse (ayarda "mod" alanı yoksa) varsayılan Destekli'dir (Kemal'in kararı, 25 Ekim 2026).
   // Bağlı olmayan cihaz (öğretmen, arkadaş) ayarı yoksa Normal'dir.
   const ayarCoz = (a, bagli) => { a = a || {}; const eski = bagli && !a.mod;
@@ -895,8 +957,9 @@
 
   // ---------- Öğren (adım adım) ----------
   function buildSteps(d, isinma) {
-    const bas = d.izle ? { t: "izle" } : { t: "giris" };   // izle: anlatımlı animasyon giriş adımının yerine gelir (pilot: Fen u3k1, u3k2)
-    const steps = d.hazirlik && d.hazirlik.maddeler && d.hazirlik.maddeler.length ? [{ t: "hazir" }, bas] : [bas];
+    // izle: anlatımlı animasyon giriş adımının yerine gelir; her bölüm ayrı Öğren adımı (pilot: Fen u3k1, u3k2; 2. tur, 3 Aralık 2026)
+    const bas = izSayi(d) ? Array.from({ length: izSayi(d) }, (_, b) => ({ t: "izle", b })) : [{ t: "giris" }];
+    const steps = d.hazirlik && d.hazirlik.maddeler && d.hazirlik.maddeler.length ? [{ t: "hazir" }, ...bas] : bas;
     if (isinma) steps.unshift({ t: "isinma" });
     d.kavramlar.forEach((k, i) => {
       steps.push({ t: "bilgi", k: i });
@@ -925,7 +988,7 @@
     const steps = buildSteps(d, isinmaVar);
     let pos = Math.min(store.get(posKey, 0), steps.length - 1);
     const qstate = {}, kartGoruldu = new Set();
-    let adimT0 = simdi(), hizliGecis = 0;
+    let adimT0 = simdi(), hizliGecis = 0, oto = false;   // oto: adıma dokunuşla gelindi (tarayıcı sesi ancak dokunuştan sonra açar)
     // Adımdan çıkarken süreyi kaydet; bilgi kartı okunacak kadar açık kalmadan geçildiyse "hizli-gecis" bayrağı.
     const adimBirak = yeni => {
       const st = steps[pos], sn = (simdi() - adimT0) / 1000; adimT0 = simdi();
@@ -938,7 +1001,7 @@
     };
 
     root.innerHTML = `<div class="stepper"><div class="progress"><span id="pgTxt"></span><div class="bar"><i id="pgBar"></i></div></div><div id="stage"></div></div>`;
-    const go = p => { tts.stop(); p = Math.max(0, Math.min(steps.length - 1, p)); adimBirak(p); pos = p; store.set(posKey, pos); draw(); $("#stage").scrollIntoView({ block: "nearest", behavior: "smooth" }); };
+    const go = p => { SES.dur(); p = Math.max(0, Math.min(steps.length - 1, p)); adimBirak(p); pos = p; store.set(posKey, pos); oto = true; draw(); $("#stage").scrollIntoView({ block: "nearest", behavior: "smooth" }); };
 
     function nav(nextLabel, nextEnabled = true, extra = "") {
       return `<div class="stage-nav"><button class="btn ghost" data-prev ${pos === 0 ? "disabled" : ""}>Geri</button>${extra}
@@ -958,8 +1021,8 @@
       } else if (st.t === "hazir") {
         html = `<div class="stage hz"><div id="hzBox" class="stage-body"></div>${nav("Konuya başla")}</div>`;
       } else if (st.t === "izle") {
-        const gordu = store.get(key("izle:" + S.konu), 0) === -1;
-        html = `<div class="stage iz-stage"><div class="kicker">İzle · ${esc(d.baslik)}</div><div id="izBox"></div>${nav("Kavram kartlarına geç", gordu)}</div>`;
+        const n = izSayi(d), son = st.b === n - 1;
+        html = `<div class="stage iz-stage"><div class="kicker">İzle · Bölüm ${st.b + 1} / ${n}<span class="iz-bas" id="izBas"></span></div><div id="izBox"></div>${nav(son ? "Kavram kartlarına geç" : "Devam", izBitti(S.konu, st.b))}</div>`;
       } else if (st.t === "cozum") {
         const k = d.kavramlar[st.k], c = k[st.f], sende = st.f === "sende";
         const doldu = qstate[pos] && qstate[pos].bitti;
@@ -973,6 +1036,17 @@
           <div class="chips">${d.kavramlar.map(k => `<span class="chip"${isEn() ? ` lang="en" role="button" tabindex="0" data-say-en="${esc(k.ad)}"` : ""}>${k.svg}${esc(k.ad)}</span>`).join("")}</div>
           <div class="row">${listenBtn(d.baslik + ". " + d.giris)}</div>
           ${nav("Başlayalım")}</div>`;
+      } else if (st.t === "bilgi" && izSayi(d)) {   // İzle'li konu: kart Kuark sesiyle okunur, resim animasyonun işaretli karesi
+        const k = d.kavramlar[st.k];
+        let i = 0; const cs = s => sesCumleler(s).map(c => `<span data-okc="${++i}">${rx(c)}</span>`).join(" ");
+        const ac = cs(k.aciklama), ek = cs(k.ek || "");
+        html = `<div class="stage iz-kart"><div class="info-grid"><div class="iz-kare" id="izKare">${k.svg}</div><div class="stage-body">
+          <div class="kicker">Kavram ${st.k + 1} / ${d.kavramlar.length}</div>
+          <h3 style="color:${esc(k.renk || "inherit")}"><span data-okc="0">${esc(k.ad)}</span></h3>
+          <p class="big">${ac}</p>${ek ? `<p class="ek">${ek}</p>` : ""}
+          <div class="row"><span class="key"><b>Akılda kalsın</b><span data-okc="${i + 1}">${rx(k.akilda)}</span></span>
+          <button type="button" class="listen iz-oku" data-kart-oku>${ICON.ses}Kuark okusun</button></div>
+          </div></div>${nav(k.soru ? "Anladım, soru gelsin" : "Devam")}</div>`;
       } else if (st.t === "bilgi") {
         const k = d.kavramlar[st.k];
         html = `<div class="stage"><div class="info-grid">${k.svg}<div class="stage-body">
@@ -1027,7 +1101,8 @@
       if (prev) prev.onclick = () => go(pos - 1);
       if (next) next.onclick = () => go(pos + 1);
       // Odaklı mod (kartBekle): bilgi kartı ilk kez açıldığında "Sonraki", kart okunacak kadar (4–15 sn) kapalı kalır. Öğren bir kez bittiyse beklemez.
-      if (st.t === "bilgi" && next && ayar().kartBekle && !kartGoruldu.has(pos) && !store.get(key("ogren-bitti:" + S.konu), false) && !document.body.classList.contains("sinif")) {
+      if (st.t === "bilgi" && izSayi(d)) kartOkuKur(stage, d, d.kavramlar[st.k], next, () => go(pos + 1), oto);
+      if (st.t === "bilgi" && !izSayi(d) && next && ayar().kartBekle && !kartGoruldu.has(pos) && !store.get(key("ogren-bitti:" + S.konu), false) && !document.body.classList.contains("sinif")) {
         const k = d.kavramlar[st.k], ms = Math.round(Math.min(15000, Math.max(4000, okumaEsik(kelimeSay([k.aciklama, k.ek || "", k.akilda])) * 1000)));
         if (!d.dikkat) { next.classList.add("kilitli"); next.setAttribute("aria-disabled", "true"); }   // dikkat: görünür kilit/çubuk yok
         $(".stage-nav", stage).insertAdjacentHTML("beforebegin", d.dikkat ? `<div class="kb-not sessiz" hidden><span>Önce kartı oku. “Akılda kalsın” kısmını kendine söyle, sonra geç.</span></div>` : `<div class="kb-not" style="--kb-sure:${ms}ms"><span>Kartı dikkatle oku. “Akılda kalsın” kısmını kendine söyle; düğme birazdan açılır.</span><i class="kb-cubuk" aria-hidden="true"></i></div>`);
@@ -1051,7 +1126,8 @@
       }
       $$("[data-reveal]", stage).forEach(b => b.onclick = () => { $(".ans", b).hidden = false; $(".q-mark", b).hidden = true; });
       if (st.t === "hazir") renderHazirlik($("#hzBox", stage), d.hazirlik, () => go(pos + 1));
-      if (st.t === "izle") izleOynat($("#izBox", stage), S.konu, d, () => { const n = $("[data-next]", stage); if (n) n.disabled = false; });
+      if (st.t === "izle") izleOynat($("#izBox", stage), S.konu, d, st.b, { oto: oto && !izBitti(S.konu, st.b), basYer: $("#izBas", stage),
+        onDone: () => { const n = $("[data-next]", stage); if (n) n.disabled = false; } });
       if (st.t === "isinma") S.isinma[S.konu].forEach((x, j) => {
         const k = "is" + j; qstate[k] = qstate[k] || { wrong: [], result: undefined };
         wireQuestion($(`[data-iq="${j}"] .q`, stage), x.q, { state: qstate[k], kavram: x.kavram, eski: true, onDone: r => {
@@ -1074,173 +1150,255 @@
       $$("[data-goto]", stage).forEach(b => b.onclick = () => gitSekme(b.dataset.goto));
       const rs = $("[data-restart]", stage); if (rs) rs.onclick = () => { for (const k in qstate) delete qstate[k]; go(0); };
     }
-    draw();
+    oto = false; draw();
   }
 
-  // ---------- İzle: anlatımlı animasyon (pilot: Fen u3k1, u3k2; Kemal, 3 Aralık 2026) ----------
-  // Konu dosyasında `izle: true` varsa Öğren'in giriş adımının yerine gelir; veri `izle/<konu>.json` (üretici: araclar/izle/).
-  // Biçim: {baslik, bolumler:[{baslik, sahne: svg, adimlar:[{s: anlatım, ac:[id], kapa:[id], vurgu:[id], sinif:{id:"+a -b"},
-  //   yol:{n: nesne id, p:[yol id | {p, a, b}]}, sure?: ms}], sor:{soru, hedef: id, ad, ipucu} | {soru, secenekler[2], dogru, ipucu}}]}
-  // Kuark her adımı sesli anlatır (ses yoksa alt yazı); sahnedeki ögeler açılır, parlar, hareket eder. Bölüm sonunda tek soru.
-  // İlk izleyişte bölümler sırayla ve atlanmadan; bütün bölümler bitince (store izle:<konu> = -1) Öğren'in Devam'ı açılır.
-  const IZ_HIZ = 0.95;
-  async function izleOynat(box, konu, d, onDone) {
+  // ---------- İzle: anlatımlı animasyon (pilot: Fen u3k1, u3k2; Kemal, 3 Aralık 2026; 2. tur aynı gün) ----------
+  // Konu dosyasında `izle: <bölüm sayısı>` varsa Öğren'in giriş adımının yerine her bölüm ayrı bir Öğren adımı olur; veri `izle/<konu>.json`
+  // (üretici araclar/izle/uret.py, rehber docs/izle.md). Biçim: {baslik, bolumler:[{baslik, sahne: svg, bas?, adimlar:[{s, ac, kapa, vurgu,
+  //   sinif, yol, isaret?, sure?}], sor}], kartlar:{kavram adı: {bolum, kadar, vurgu, klip:[ilk, son]}}}
+  // Kuark her adımı sesli anlatır (SES: önceden üretilmiş robot sesi → tarayıcı sesi → alt yazı) ve anlattığı yeri işaret eder
+  // (ayar kuarkIsaret). Bölüm sonunda tek soru; ilk izleyişte Öğren'in Devam'ı soru cevaplanınca açılır (store izle:<konu>).
+  const izSayi = d => typeof d.izle === "number" ? d.izle : d.izle ? 1 : 0;
+  const izBitti = (konu, b) => { const v = store.get(key("izle:" + konu), 0); return v === -1 || b < v; };
+  async function izVeri(konu) {
     S.izleVeri = S.izleVeri || {};
     if (S.izleVeri[konu] === undefined) {
-      box.innerHTML = `<p class="ek">Yükleniyor…</p>`;
       try { const r = await fetch("izle/" + konu + ".json", { cache: "no-cache" }); S.izleVeri[konu] = r.ok ? await r.json() : null; } catch (e) { S.izleVeri[konu] = null; }
     }
-    const V = S.izleVeri[konu];
-    if (!box.isConnected) return;
-    if (!V) { box.innerHTML = robotDer(rx(d.giris)); onDone(); return; }   // veri gelmezse eski giriş metni
-    const iKey = key("izle:" + konu), bot = (S.ders && S.ders.bot) || {};
-    const sesKey = "ela7:izle-yazi";
-    let yazi = !tts.voice || store.get(sesKey, false);
-    let b = Math.max(0, Math.min(V.bolumler.length - 1, store.get(iKey, 0) === -1 ? 0 : store.get(iKey, 0)));
-    let a = 0, durum = "bekle", calisan = 0, t0 = 0, rafId = 0, zaman = [];
-    const temizle = () => { calisan++; zaman.forEach(clearTimeout); zaman = []; cancelAnimationFrame(rafId); tts.stop(); };
-    const sonra = (fn, ms) => { const c = calisan; zaman.push(setTimeout(() => { if (c === calisan && box.isConnected) fn(); }, ms)); };
-    const tamam = () => store.get(iKey, 0) === -1;
+    return S.izleVeri[konu];
+  }
+  const IZ_ALT = "ela7:izle-altyazi";   // alt yazı tercihi (cihazda; varsayılan kapalı)
+  const izYazi = e => e.tagName === "text" || (e.querySelector("text") && !e.querySelector("path, circle, rect, ellipse, polygon"));
+  // Sahneye eylemlerin anında etkisi (kare çizimi, duraklat/baştan): aç/kapa, sınıf, nesneyi yolun sonuna koy.
+  function izAnlik(sv, ad) {
+    const el = id => sv.querySelector("#" + CSS.escape(id));
+    (ad.kapa || []).forEach(id => { const e = el(id); if (e) { e.classList.remove("iz-acik"); e.classList.add("iz-kapali"); } });
+    (ad.ac || []).forEach(id => { const e = el(id); if (e) { e.classList.remove("iz-kapali"); e.classList.add("iz-acik"); } });
+    Object.entries(ad.sinif || {}).forEach(([id, s]) => { const e = el(id); if (e) s.split(/\s+/).forEach(c => c && e.classList[c[0] === "-" ? "remove" : "add"](c.slice(1))); });
+    if (ad.yol) {
+      const son = [...(ad.yol.p || [])].reverse().map(s => typeof s === "string" ? { p: s, a: 0, b: 1 } : { a: 0, b: 1, ...s }).find(s => el(s.p));
+      const n = el(ad.yol.n);
+      if (son && n) { const p = el(son.p), pt = p.getPointAtLength(p.getTotalLength() * son.b); n.setAttribute("transform", `translate(${pt.x.toFixed(1)} ${pt.y.toFixed(1)})`); }
+    }
+  }
+  // Kuark'ı hedefin yanına götürür (ok hedefe bakar): sağ/sol (yakın kenar önce), sığmazsa alt, üst; hiçbiri sığmazsa en yakın yer.
+  // Hedef yoksa köşesine döner (soru gelince: cevabı göstermesin).
+  function izIsaret(sahne, hedef) {
+    const r = $(".iz-robot", sahne); if (!r) return;
+    const R = sahne.getBoundingClientRect(), w = r.offsetWidth || 40, H = R.height || 1, W = R.width || 1;
+    const koy = (x, y, ok) => { r.style.left = (x / W * 100).toFixed(2) + "%"; r.style.top = (y / H * 100).toFixed(2) + "%";
+      r.classList.remove("isaret", "ok-sol", "ok-sag", "ok-ust", "ok-alt"); if (ok) r.classList.add("isaret", "ok-" + ok); };
+    const t = hedef && ayar().kuarkIsaret !== false ? hedef.getBoundingClientRect() : null;
+    if (!t || !(t.width || t.height)) return koy(W - w - 8, H - w - 6, null);
+    const L = t.left - R.left, Rt = t.right - R.left, T = t.top - R.top, B = t.bottom - R.top, cx = (L + Rt) / 2, cy = (T + B) / 2, g = 8;
+    const sag = { x: Rt + g, y: cy - w / 2, ok: "sol" }, sol = { x: L - w - g, y: cy - w / 2, ok: "sag" };
+    const alt = { x: cx - w / 2, y: B + g, ok: "ust" }, ust = { x: cx - w / 2, y: T - w - g, ok: "alt" };
+    const aday = cx < W / 2 ? [sag, sol, alt, ust] : [sol, sag, alt, ust];
+    const c = aday.find(c => c.x >= 4 && c.x <= W - w - 4 && c.y >= 4 && c.y <= H - w - 4) || aday[0];
+    koy(Math.max(4, Math.min(W - w - 4, c.x)), Math.max(4, Math.min(H - w - 4, c.y)), c.ok);
+  }
+  function izHedef(sv, ad) {
+    const el = id => id && sv.querySelector("#" + CSS.escape(id));
+    if ("isaret" in ad) return el(ad.isaret) || null;
+    const v = (ad.vurgu || []).map(el).filter(Boolean);
+    return v.find(e => !izYazi(e)) || v[0] || (ad.yol && el(ad.yol.n)) || undefined;   // undefined: yerinde kal
+  }
 
-    function iskelet() {
-      const bol = V.bolumler[b];
-      box.innerHTML = `<div class="iz">
-        <div class="iz-ust"><b>Bölüm ${b + 1} / ${V.bolumler.length}</b><span class="iz-bas">${esc(bol.baslik)}</span>
-          <span class="iz-noktalar">${V.bolumler.map((x, i) => `<button type="button" class="iz-nokta${i < b || tamam() ? " gecti" : ""}${i === b ? " simdi" : ""}" data-izb="${i}" ${tamam() || i <= b ? "" : "disabled"} aria-label="Bölüm ${i + 1}"></button>`).join("")}</span></div>
-        <div class="iz-sahne">${bol.sahne}<div class="iz-robot" aria-hidden="true">${bot.svg || ""}</div>
-          <button type="button" class="iz-baslat" data-iz="baslat">▶<span>${b === 0 && !tamam() ? "İzlemeye başla" : "Bölümü başlat"}</span></button></div>
-        <div class="iz-altyazi" ${yazi ? "" : "hidden"}></div>
-        <div class="iz-kontrol"><button type="button" class="btn ghost" data-iz="dur" disabled>⏸ Duraklat</button>
-          <button type="button" class="btn ghost" data-iz="bastan" disabled>↺ Bölümü baştan</button>
-          <button type="button" class="btn ghost" data-iz="ses" ${tts.voice ? "" : "hidden"}>${yazi ? "🔊 Sesli izle" : "🔇 Yazıyla izle"}</button></div>
-        <div class="iz-soru" hidden></div></div>`;
-      $$("[data-izb]", box).forEach(x => x.onclick = () => { temizle(); b = +x.dataset.izb; a = 0; durum = "bekle"; iskelet(); });
-      $("[data-iz=baslat]", box).onclick = () => { $("[data-iz=baslat]", box).remove(); oynat(0); };
-      $("[data-iz=dur]", box).onclick = () => durum === "oynuyor" ? durdur() : oynat(a);
-      $("[data-iz=bastan]", box).onclick = () => { $(".iz-soru", box).hidden = true; oynat(0); };
-      $("[data-iz=ses]", box).onclick = () => { yazi = !yazi; store.set(sesKey, yazi); $("[data-iz=ses]", box).textContent = yazi ? "🔊 Sesli izle" : "🔇 Yazıyla izle";
-        $(".iz-altyazi", box).hidden = !yazi; if (durum === "oynuyor") oynat(a); };
-      sahneKur(0);
+  // Bir bölümü oynatır. o.oto: hemen başla (dokunuşla gelindi); o.klip [ilk, son]: kartta kısa parça (soru yok); o.onDone: soru bitti.
+  async function izleOynat(box, konu, d, b, o = {}) {
+    if (!box.isConnected) return;
+    box.innerHTML = `<p class="ek">Yükleniyor…</p>`;
+    const V = await izVeri(konu);
+    if (!box.isConnected) return;
+    if (!V || !V.bolumler[b]) { box.innerHTML = robotDer(rx(d.giris)); if (o.onDone) o.onDone(); return; }   // veri gelmezse eski giriş metni
+    const bol = V.bolumler[b], bot = (S.ders && S.ders.bot) || {}, iKey = key("izle:" + konu), klip = o.klip;
+    const ilk = klip ? klip[0] : 0, sonA = klip ? klip[1] : bol.adimlar.length;
+    if (o.basYer) o.basYer.textContent = " · " + bol.baslik;
+    let alt = store.get(IZ_ALT, false), a = ilk, durum = "bekle", calisan = 0, t0 = 0, rafId = 0, zaman = [], sesli = false;
+    const temizle = () => { calisan++; zaman.forEach(clearTimeout); zaman = []; cancelAnimationFrame(rafId); SES.dur(); };
+    const sonra = (fn, ms) => { const c = calisan; zaman.push(setTimeout(() => { if (c === calisan && box.isConnected) fn(); }, ms)); };
+    const bitti = () => izBitti(konu, b);
+    box.innerHTML = `<div class="iz${klip ? " iz-klip" : ""}">
+      <div class="iz-sahne">${bol.sahne}<div class="iz-robot" aria-hidden="true">${bot.svg || ""}</div>
+        ${o.oto ? "" : `<button type="button" class="iz-baslat" data-iz="baslat">▶<span>${klip ? "Animasyonda izle" : bitti() ? "Bölümü tekrar izle" : b === 0 ? "İzlemeye başla" : "Bölümü başlat"}</span></button>`}</div>
+      <div class="iz-altyazi" hidden></div>
+      <div class="iz-kontrol"><button type="button" class="btn ghost" data-iz="dur" disabled>⏸ Duraklat</button>
+        <button type="button" class="btn ghost" data-iz="bastan" disabled>↺ ${klip ? "Tekrar izle" : "Bölümü baştan"}</button>
+        <button type="button" class="btn ghost iz-alt-b" data-iz="alt" aria-pressed="${alt}">💬 Alt yazı: ${alt ? "açık" : "kapalı"}</button></div>
+      ${klip ? "" : `<div class="iz-soru" hidden></div>`}</div>`;
+    const sahne = $(".iz-sahne", box), altK = $(".iz-altyazi", box), robot = $(".iz-robot", sahne);
+    const sv = () => $(".iz-sahne svg", box);
+    const el = id => sv().querySelector("#" + CSS.escape(id));
+    const isaret = h => { if (h !== undefined) { izIsaret(sahne, h); sonra(() => izIsaret(sahne, h), 1300); } };   // kamera/geçiş bitince yeniden ölç
+    const bas = $("[data-iz=baslat]", box);
+    if (bas) bas.onclick = () => { bas.remove(); oynat(ilk); };
+    $("[data-iz=dur]", box).onclick = () => durum === "oynuyor" ? durdur() : oynat(a);
+    $("[data-iz=bastan]", box).onclick = () => { const q = $(".iz-soru", box); if (q) q.hidden = true; oynat(ilk); };
+    $("[data-iz=alt]", box).onclick = e => { alt = !alt; store.set(IZ_ALT, alt); e.currentTarget.setAttribute("aria-pressed", alt); e.currentTarget.textContent = `💬 Alt yazı: ${alt ? "açık" : "kapalı"}`; altK.hidden = !alt || !altK.textContent; };
+    function uygula(ad, sure) {   // hareketli uygulama (oynarken)
+      $$(".iz-vurgu, .iz-vurgu-yazi", sahne).forEach(e => e.classList.remove("iz-vurgu", "iz-vurgu-yazi"));
+      const { yol, ...anlik } = ad; izAnlik(sv(), anlik);
+      (ad.vurgu || []).forEach(id => { const e = el(id); if (e) e.classList.add(izYazi(e) ? "iz-vurgu-yazi" : "iz-vurgu"); });
+      isaret(izHedef(sv(), ad));
+      if (!yol) return;
+      const ss = (yol.p || []).map(s => typeof s === "string" ? { p: s, a: 0, b: 1 } : { a: 0, b: 1, ...s }).filter(s => el(s.p));
+      if (!ss.length || !el(yol.n)) return;
+      const uz = ss.map(s => el(s.p).getTotalLength() * Math.abs(s.b - s.a)), top = uz.reduce((x, y) => x + y, 0) || 1;
+      const nk = (s, f) => { const p = el(s.p); return p.getPointAtLength(p.getTotalLength() * (s.a + (s.b - s.a) * f)); };
+      const t1 = performance.now(), c = calisan;
+      const adim = now => {
+        if (c !== calisan || !box.isConnected) return;
+        let f = Math.min(1, (now - t1) / sure), m = f * top, i = 0;
+        while (i < uz.length - 1 && m > uz[i]) { m -= uz[i]; i++; }
+        const pt = nk(ss[i], uz[i] ? Math.min(1, m / uz[i]) : 1);
+        el(yol.n).setAttribute("transform", `translate(${pt.x.toFixed(1)} ${pt.y.toFixed(1)})`);
+        if (f < 1) rafId = requestAnimationFrame(adim);
+      };
+      rafId = requestAnimationFrame(adim);
     }
-    const el = id => box.querySelector(".iz-sahne svg #" + CSS.escape(id));
-    const yolNokta = (seg) => { const p = el(seg.p); const L = p.getTotalLength(); return f => p.getPointAtLength(L * (seg.a + (seg.b - seg.a) * f)); };
-    const segler = y => (y.p || []).map(s => typeof s === "string" ? { p: s, a: 0, b: 1 } : { a: 0, b: 1, ...s }).filter(s => el(s.p));
-    const koy = (n, pt) => { const e = el(n); if (e) e.setAttribute("transform", `translate(${pt.x.toFixed(1)} ${pt.y.toFixed(1)})`); };
-    function uygula(ad, hizli, sure) {
-      $$(".iz-vurgu, .iz-vurgu-yazi", box).forEach(e => e.classList.remove("iz-vurgu", "iz-vurgu-yazi"));
-      (ad.kapa || []).forEach(id => { const e = el(id); if (e) { e.classList.remove("iz-acik"); e.classList.add("iz-kapali"); } });
-      (ad.ac || []).forEach(id => { const e = el(id); if (e) { e.classList.remove("iz-kapali"); e.classList.add("iz-acik"); } });
-      Object.entries(ad.sinif || {}).forEach(([id, s]) => { const e = el(id); if (e) s.split(/\s+/).forEach(c => c && e.classList[c[0] === "-" ? "remove" : "add"](c.slice(1))); });
-      // yazı (etiket) vurgusu sarı renk; parıltı yazıyı bulanıklaştırıyor
-      const yaziMi = e => e.tagName === "text" || (e.querySelector("text") && !e.querySelector("path, circle, rect, ellipse, polygon"));
-      if (!hizli) (ad.vurgu || []).forEach(id => { const e = el(id); if (e) e.classList.add(yaziMi(e) ? "iz-vurgu-yazi" : "iz-vurgu"); });
-      if (ad.yol) {
-        const ss = segler(ad.yol); if (!ss.length) return;
-        const fs = ss.map(yolNokta), uz = ss.map(s => el(s.p).getTotalLength() * Math.abs(s.b - s.a)), top = uz.reduce((x, y) => x + y, 0) || 1;
-        if (hizli) { koy(ad.yol.n, fs[fs.length - 1](1)); return; }
-        const bas = performance.now(), c = calisan;
-        const adim = now => {
-          if (c !== calisan || !box.isConnected) return;
-          let f = Math.min(1, (now - bas) / sure), m = f * top, i = 0;
-          while (i < uz.length - 1 && m > uz[i]) { m -= uz[i]; i++; }
-          koy(ad.yol.n, fs[i](uz[i] ? Math.min(1, m / uz[i]) : 1));
-          if (f < 1) rafId = requestAnimationFrame(adim);
-        };
-        rafId = requestAnimationFrame(adim);
-      }
+    function sahneKur(kadar) {   // sahneyi baştan çizip `kadar` adımın etkisini anında uygular
+      const yeni = document.createElement("div"); yeni.innerHTML = bol.sahne; sv().replaceWith(yeni.firstElementChild);
+      if (bol.bas) izAnlik(sv(), bol.bas);
+      for (let i = 0; i < kadar; i++) izAnlik(sv(), bol.adimlar[i]);
     }
-    function sahneKur(kadar) {   // sahneyi baştan çizip `kadar` adımın etkisini anında uygular (duraklat/baştan için)
-      const sv = $(".iz-sahne svg", box), yeni = document.createElement("div"); yeni.innerHTML = V.bolumler[b].sahne;
-      sv.replaceWith(yeni.firstElementChild);
-      if (V.bolumler[b].bas) uygula(V.bolumler[b].bas, true);   // bas: bölüm açılırken anında uygulanan durum (önceki bölümlerin etiketleri, nesnenin yeri)
-      for (let i = 0; i < kadar; i++) uygula(V.bolumler[b].adimlar[i], true);
-    }
-    const sureTahmin = s => Math.max(1800, kelimeSay(s) * (yazi ? 520 : 430) + (yazi ? 1600 : 300));
-    function oynat(bas) {
-      temizle(); durum = "oynuyor"; a = bas; if (bas === 0) t0 = simdi();
-      sahneKur(bas);
-      $("[data-iz=dur]", box).disabled = false; $("[data-iz=dur]", box).textContent = "⏸ Duraklat"; $("[data-iz=bastan]", box).disabled = false;
+    const sureTahmin = s => Math.max(1800, kelimeSay(s) * 430 + 300);
+    function oynat(x) {
+      temizle(); durum = "oynuyor"; a = x; if (x === ilk) t0 = simdi();
+      sahneKur(x);
+      const dur = $("[data-iz=dur]", box); dur.disabled = false; dur.textContent = "⏸ Duraklat"; $("[data-iz=bastan]", box).disabled = false;
       adimOyna();
     }
-    function durdur() { temizle(); durum = "durdu"; $(".iz-robot", box).classList.remove("konusuyor"); $("[data-iz=dur]", box).textContent = "▶ Devam et"; }
-    function konus(metin, bitti) {
-      const alt = $(".iz-altyazi", box), sure = sureTahmin(metin);
-      alt.textContent = plain(metin);
-      if (yazi || !tts.voice) { sonra(bitti, sure); return; }
-      let basladi = false, bitti1 = false; const bit = () => { if (!bitti1) { bitti1 = true; bitti(); } };
-      const u = new SpeechSynthesisUtterance(mathSay(plain(metin)));
-      u.voice = tts.voice; u.lang = tts.voice.lang.replace("_", "-"); u.rate = IZ_HIZ;
-      const c = calisan;
-      u.onstart = () => { basladi = true; };
-      u.onend = u.onerror = () => { if (c === calisan && box.isConnected) sonra(bit, 250); };
-      speechSynthesis.cancel(); speechSynthesis.speak(u);
-      sonra(() => { if (!basladi) { alt.hidden = false; sonra(bit, sure); } }, 2500);   // ses başlamadıysa alt yazıyla devam
-      sonra(bit, sure * 2.5 + 4000);   // onend gelmezse (bazı tarayıcılar) yine de ilerle
-    }
+    function durdur() { temizle(); durum = "durdu"; robot.classList.remove("konusuyor"); $("[data-iz=dur]", box).textContent = "▶ Devam et"; }
     function adimOyna() {
-      const bol = V.bolumler[b], ad = bol.adimlar[a];
-      if (!ad) return soruGoster();
+      const ad = a < sonA ? bol.adimlar[a] : null;
+      if (!ad) return klip ? klipBitti() : soruGoster();
       const sure = ad.sure || sureTahmin(ad.s);
-      uygula(ad, false, sure);
-      $(".iz-robot", box).classList.add("konusuyor");
+      uygula(ad, sure);
+      robot.classList.add("konusuyor");
+      altK.textContent = plain(ad.s); altK.hidden = !alt;
       let ses = false, anim = !ad.yol;
       const ileri = () => { if (ses && anim) { a++; sonra(adimOyna, 450); } };
       if (ad.yol) sonra(() => { anim = true; ileri(); }, sure);
-      konus(ad.s, () => { ses = true; ileri(); });
+      const c = calisan;
+      SES.konus(ad.s, { sessiz: () => { if (c === calisan) altK.hidden = false; },   // ses yoksa alt yazı kendiliğinden açılır
+        bitti: s => { if (c !== calisan) return; if (s) sesli = true; ses = true; ileri(); } });
+    }
+    function klipBitti() {
+      durum = "bitti"; robot.classList.remove("konusuyor"); $("[data-iz=dur]", box).disabled = true; altK.hidden = true;
+      if (o.onDone) o.onDone();
     }
     function soruGoster() {
       durum = "soru"; temizle();
-      $$(".iz-vurgu, .iz-vurgu-yazi", box).forEach(e => e.classList.remove("iz-vurgu", "iz-vurgu-yazi"));   // parıltı cevabı ele vermesin
-      $(".iz-robot", box).classList.remove("konusuyor");
-      $("[data-iz=dur]", box).disabled = true;
-      const bol = V.bolumler[b], q = bol.sor, kutu = $(".iz-soru", box);
-      let yanlis = 0, bitti = false;
+      $$(".iz-vurgu, .iz-vurgu-yazi", sahne).forEach(e => e.classList.remove("iz-vurgu", "iz-vurgu-yazi"));   // parıltı cevabı ele vermesin
+      robot.classList.remove("konusuyor"); izIsaret(sahne, null);   // Kuark köşesine döner: cevabı göstermesin
+      $("[data-iz=dur]", box).disabled = true; altK.hidden = true;
+      const q = bol.sor, kutu = $(".iz-soru", box);
+      let yanlis = 0, tamam = false;
       kutu.hidden = false;
       kutu.innerHTML = `${robotDer(`<b>Soru:</b> ${rx(q.soru)}${q.hedef ? " <small>(Resimde dokun.)</small>" : ""}`, "kucuk")}
         ${q.secenekler ? `<div class="iz-sec">${q.secenekler.map((s, i) => `<button type="button" class="btn iz-sec-b" data-izs="${i}">${rx(s)}</button>`).join("")}</div>` : ""}
         <div class="iz-geri" aria-live="polite"></div><div class="iz-son"></div>`;
-      if (!yazi && tts.voice) tts.say(plain(q.soru));
-      const sahne = $(".iz-sahne svg", box);
-      if (q.hedef) sahne.classList.add("iz-dokun");
+      SES.konus(q.soru);
+      const svg = sv();
+      if (q.hedef) { svg.classList.add("iz-dokun"); $$("[id^='e-'], [id^='l-']", svg).forEach(e => e.classList.add("iz-kapali")); }   // organ adları cevabı ele vermesin
       const sonuc = (dogru, hedefEl) => {
-        if (bitti) return;
+        if (tamam) return;
         if (dogru) {
-          bitti = true;
-          const r = yanlis === 0 ? 1 : 2;
+          tamam = true;
           $(".iz-geri", kutu).innerHTML = `<p class="iz-ok">✓ ${yanlis === 0 ? "Dikkatle izledin!" : "İpucunu iyi kullandın!"}</p>`;
-          kapan(r);
+          kapan(yanlis === 0 ? 1 : 2);
         } else if (++yanlis === 1) {
           $(".iz-geri", kutu).innerHTML = `<p class="iz-no">Tam değil. ${rx(q.ipucu || "Anlatımı hatırla.")}</p>`;
           if (hedefEl) { hedefEl.classList.add("iz-yanlis"); setTimeout(() => hedefEl.classList.remove("iz-yanlis"), 900); }
         } else {
-          bitti = true;
-          const ad = q.hedef ? (q.ad || q.hedef) : q.secenekler[q.dogru];
-          $(".iz-geri", kutu).innerHTML = `<p class="iz-no">Doğrusu: <b>${rx(ad)}</b>. Birlikte öğrendik.</p>`;
+          tamam = true;
+          $(".iz-geri", kutu).innerHTML = `<p class="iz-no">Doğrusu: <b>${rx(q.hedef ? (q.ad || q.hedef) : q.secenekler[q.dogru])}</b>. Birlikte öğrendik.</p>`;
           if (q.hedef) { const h = el(q.hedef); if (h) h.classList.add("iz-vurgu"); }
-          else { const bb = $(`[data-izs="${q.dogru}"]`, kutu); if (bb) bb.classList.add("dogru"); }
+          else { const x = $(`[data-izs="${q.dogru}"]`, kutu); if (x) x.classList.add("dogru"); }
           kapan(0);
         }
       };
       function kapan(r) {
-        sahne.classList.remove("iz-dokun");
+        svg.classList.remove("iz-dokun");
         $$("[data-izs]", kutu).forEach(x => x.disabled = true);
-        KAYIT.olay("izle", { izBolum: b + 1, toplam: V.bolumler.length, sonuc: r, sureSn: Math.round((simdi() - t0) / 1000), sesli: !yazi });
-        const son = b === V.bolumler.length - 1;
-        if (!tamam()) store.set(iKey, son ? -1 : Math.max(store.get(iKey, 0), b + 1));
+        const son = b === V.bolumler.length - 1, once = bitti();
+        KAYIT.olay("izle", { izBolum: b + 1, toplam: V.bolumler.length, sonuc: r, sureSn: Math.round((simdi() - t0) / 1000), sesli, altyazi: alt, tekrar: once });
+        if (!once) store.set(iKey, son ? -1 : Math.max(store.get(iKey, 0), b + 1));
         if (son && !store.get(key("izle-bitti:" + konu), false)) { store.set(key("izle-bitti:" + konu), true); KAYIT.olay("izle-bitti", { toplam: V.bolumler.length }); }
-        $(".iz-son", kutu).innerHTML = son
-          ? robotDer(`Animasyon bitti. Şimdi aynı bilgileri kartlarda göreceksin. Kartları dikkatle oku; anlamadığın bir şey olursa bölümü tekrar izleyebilirsin.`, "kucuk")
-          : `<div class="row"><button type="button" class="btn primary" data-iz="sonraki">Sonraki bölüm ▶</button></div>`;
-        const sb = $("[data-iz=sonraki]", kutu);
-        if (sb) sb.onclick = () => { temizle(); b++; a = 0; durum = "bekle"; iskelet(); $("[data-iz=baslat]", box).remove(); oynat(0); };
-        $$(".iz-nokta", box).forEach((x, i) => { if (i <= b + 1 || tamam()) x.disabled = false; if (i === b) x.classList.add("gecti"); });
-        if (son || tamam()) onDone();
+        $(".iz-son", kutu).innerHTML = robotDer(son ? `Animasyon bitti. Şimdi aynı bilgileri kartlarda göreceksin; kartları da ben okuyacağım.` : `Aşağıdaki <b>Devam</b> düğmesine dokun; sıradaki bölüm başlasın.`, "kucuk");
+        if (o.onDone) o.onDone();
       }
       $$("[data-izs]", kutu).forEach(x => x.onclick = () => sonuc(+x.dataset.izs === q.dogru, null));
-      if (q.hedef) $$("[data-tik]", sahne).forEach(x => x.onclick = () => sonuc(x.id === q.hedef, x));
+      if (q.hedef) $$("[data-tik]", svg).forEach(x => x.onclick = () => sonuc(x.id === q.hedef, x));
     }
-    iskelet();
-    if (tamam()) onDone();
+    if (bol.bas) izAnlik(sv(), bol.bas);
+    if (klip) for (let i = 0; i < ilk; i++) izAnlik(sv(), bol.adimlar[i]);
+    requestAnimationFrame(() => izIsaret(sahne, null));
+    if (o.oto) oynat(ilk);
+  }
+
+  // Kavram kartının resmi: animasyonun ilgili karesi (organ işaretli) + "Animasyonda izle" (o kavramın kısa parçası).
+  async function izKare(box, konu, d, k) {
+    const V = await izVeri(konu), kk = V && V.kartlar && V.kartlar[k.ad];
+    if (!kk || !box.isConnected) return;
+    const bol = V.bolumler[kk.bolum], bot = (S.ders && S.ders.bot) || {};
+    const ciz = () => {
+      box.innerHTML = `<div class="iz-sahne iz-mini">${bol.sahne}<div class="iz-robot" aria-hidden="true">${bot.svg || ""}</div></div>
+        ${kk.klip ? `<button type="button" class="btn ghost iz-klip-b" data-iz-klip>▶ Animasyonda izle</button>` : ""}`;
+      const sahne = $(".iz-sahne", box), sv = $("svg", sahne);
+      if (bol.bas) izAnlik(sv, bol.bas);
+      for (let i = 0; i < kk.kadar; i++) izAnlik(sv, bol.adimlar[i]);
+      $$(".iz-calkala, .iz-dondur, .iz-kipir", sv).forEach(e => e.classList.remove("iz-calkala", "iz-dondur", "iz-kipir"));   // durağan kare kıpırdamasın
+      const vs = (kk.vurgu || []).map(id => sv.querySelector("#" + CSS.escape(id))).filter(Boolean);
+      vs.forEach(e => e.classList.add(izYazi(e) ? "iz-vurgu-yazi" : "iz-vurgu"));
+      requestAnimationFrame(() => izIsaret(sahne, vs.find(e => !izYazi(e)) || vs[0] || null));
+      const kb = $("[data-iz-klip]", box);
+      if (kb) kb.onclick = () => {
+        KAYIT.olay("izle-klip", { kavram: k.ad, izBolum: kk.bolum + 1 });
+        const ob = document.querySelector("[data-kart-oku]"); if (ob) ob.classList.remove("okuyor");
+        box.innerHTML = `<div class="iz-klip-kutu"></div><button type="button" class="btn ghost iz-klip-b" data-iz-kare>⬚ Kareye dön</button>`;
+        $("[data-iz-kare]", box).onclick = () => { SES.dur(); ciz(); };
+        izleOynat($(".iz-klip-kutu", box), konu, d, kk.bolum, { klip: kk.klip, oto: true });
+      };
+    };
+    ciz();
+  }
+
+  // İzle'li konuda bilgi kartı: Kuark kartı cümle cümle okur, okunan cümle sarı. İlk okumada Devam okuma bitince açılır
+  // (bekleme çubuğunun yerine; Öğren bir kez bittiyse beklemez). Dokunuşla gelinmediyse (sayfa yenilendi) "Kuark okusun"a dokunulur.
+  function kartOkuKur(stage, d, k, next, ileri, oto) {
+    const okKey = key("kart-okundu:" + S.konu), okundu = store.get(okKey, {}), kilit = !okundu[k.ad] && !store.get(key("ogren-bitti:" + S.konu), false);
+    izKare($("#izKare", stage), S.konu, d, k);
+    const L = kartCumleler(k), btn = $("[data-kart-oku]", stage);
+    let acik = !kilit;
+    if (kilit && next) {
+      next.classList.add("kilitli"); next.setAttribute("aria-disabled", "true");
+      $(".stage-nav", stage).insertAdjacentHTML("beforebegin", `<div class="kb-not sessiz iz-kart-not" hidden><span>Kuark kartı okuyor. Sen de yazıyı takip et; okuma bitince devam edebilirsin.</span></div>`);
+      next.onclick = () => {
+        if (acik) return ileri();
+        KAYIT.olay("kart-bekle", { kavram: k.ad, izle: true });
+        const n = $(".iz-kart-not", stage); if (n) { n.hidden = false; n.classList.remove("salla"); void n.offsetWidth; n.classList.add("salla"); }
+        if (btn && !btn.classList.contains("okuyor")) btn.classList.add("dikkat");
+      };
+    }
+    const isle = i => $$("[data-okc]", stage).forEach(e => e.classList.toggle("okunuyor", +e.dataset.okc === i));
+    const oku = () => {
+      let i = 0; btn.classList.add("okuyor"); btn.classList.remove("dikkat");
+      const tek = () => {
+        if (!stage.isConnected) return;
+        isle(i);
+        if (i >= L.length) {
+          btn.classList.remove("okuyor");
+          if (!acik) { acik = true; okundu[k.ad] = 1; store.set(okKey, okundu); if (next && next.isConnected) { next.classList.remove("kilitli"); next.removeAttribute("aria-disabled"); } const n = $(".iz-kart-not", stage); if (n) n.hidden = true; }
+          return;
+        }
+        SES.konus(L[i], { bitti: () => { i++; tek(); } });
+      };
+      tek();
+    };
+    btn.onclick = () => { SES.dur(); oku(); };
+    if (oto) oku(); else if (kilit) btn.classList.add("dikkat");
   }
 
   function wireWrite(scope, y) {
@@ -4526,18 +4684,18 @@
     const olaylar = VELI.olaylar, vb = VELI.bulut;
     const kodlar = DERS_LISTE.map(x => x[0]).filter(k => VELI.dersler[k]);
     try { VELI.sekme = sessionStorage.getItem("ela7:veli-sekme") || "genel"; } catch (e) {}
-    if (VELI.sekme !== "genel" && !kodlar.includes(VELI.sekme)) VELI.sekme = "genel";
+    if (VELI.sekme !== "genel" && VELI.sekme !== "ses" && !kodlar.includes(VELI.sekme)) VELI.sekme = "genel";
     const ust = vb ? `${vb.liste.length > 1 ? `<select id="vbOgr" aria-label="Öğrenci">${vb.liste.map(o => `<option value="${esc(o.id)}" ${o.id === vb.ogr.id ? "selected" : ""}>${esc(o.takmaAd)}</option>`).join("")}</select>` : `<span><b>${esc(vb.ogr.takmaAd)}</b></span>`}
         <span>Bulut · ${(vb.ogr.cihazlar || []).length} bağlı cihaz</span><span class="pill">${esc(vb.m.veli().email)}</span><button class="btn ghost vb-cik" id="vbCik">Çıkış</button>`
       : `<span>Bu cihaz</span><span class="pill">Kayıt ${KAYIT_GUN} gün tutulur</span><button class="btn ghost vb-cik" id="vbGiris">Veli girişi</button>`;
     c.innerHTML = `<section class="konu-head"><div class="meta">${ust}</div>
-      <div class="tabs" role="tablist"><button class="tab" role="tab" data-vs="genel">Genel</button>${kodlar.map(k => `<button class="tab" role="tab" data-vs="${k}"><i class="rp-nokta" style="background:${dersRenk(k)}"></i>${esc(dersAd(k))}</button>`).join("")}</div></section>
+      <div class="tabs" role="tablist"><button class="tab" role="tab" data-vs="genel">Genel</button>${kodlar.map(k => `<button class="tab" role="tab" data-vs="${k}"><i class="rp-nokta" style="background:${dersRenk(k)}"></i>${esc(dersAd(k))}</button>`).join("")}<button class="tab" role="tab" data-vs="ses">🔊 Ses</button></div></section>
       <div class="panel" id="panel"></div>`;
     if (vb) {
       $("#vbCik").onclick = async () => { await vb.m.cikis(); yerelKaynak(); bootVeli(); };
       if ($("#vbOgr")) $("#vbOgr").onchange = e => { try { sessionStorage.setItem("ela7:veli-ogr", e.target.value); } catch (x) {} veliBulut(c, vb.m); };
     } else $("#vbGiris").onclick = () => { try { sessionStorage.removeItem("ela7:pin-ok"); } catch (e) {} bootVeli(); };
-    const sec = s => { VELI.sekme = s; try { sessionStorage.setItem("ela7:veli-sekme", s); } catch (e) {} $$("[data-vs]").forEach(b => b.setAttribute("aria-selected", b.dataset.vs === s)); (s === "genel" ? veliGenel : veliDers)($("#panel"), olaylar, kodlar, s); };
+    const sec = s => { VELI.sekme = s; try { sessionStorage.setItem("ela7:veli-sekme", s); } catch (e) {} $$("[data-vs]").forEach(b => b.setAttribute("aria-selected", b.dataset.vs === s)); if (s === "ses") veliSes($("#panel"), kodlar); else (s === "genel" ? veliGenel : veliDers)($("#panel"), olaylar, kodlar, s); };
     $$("[data-vs]").forEach(b => b.onclick = () => sec(b.dataset.vs));
     sec(VELI.sekme);
   }
@@ -4752,6 +4910,106 @@
     $("#ozetYaz", p).onclick = () => ozetYazdir(olaylar, kodlar);
   }
 
+  // ---------- Veli Paneli → Ses: robot seslerini dene (OpenRouter; İzle 2. tur, 3 Aralık 2026) ----------
+  // Anahtar yalnız bu cihazda (localStorage "or-anahtar:ela7"; "ela7:" ile başlamadığı için buluta eşitlenmez, yedeğe ve analiz paketine girmez).
+  // Asıl üretim GitHub Action'da (araclar/ses/uret.py); seçim ders.json → bot.ses'e Claude tarafından işlenir ("Seçimi kopyala").
+  const OR_API = "https://openrouter.ai/api/v1", OR_KEY = "or-anahtar:ela7", SES_SECIM = "ela7:ses-secim";
+  const SES_MODELLER = ["google/gemini-3.8-flash-tts", "google/gemini-3.8-flash-lite-tts", "elevenlabs/eleven-v4", "elevenlabs/eleven-v4-turbo",
+    "elevenlabs/eleven-multilingual-v2", "microsoft/mai-voice-2.1-flash", "mistralai/voxtral-mini-tts-2603", "x-ai/grok-voice-tts-1.0"];
+  const sesBul = (o, ad) => {   // keşif yanıtında {voice: {enum: [...]}} benzeri alanı bulur (yapı sağlayıcıya göre değişebilir)
+    if (!o || typeof o !== "object") return null;
+    for (const [k, v] of Object.entries(o)) {
+      if (k === ad && v) { if (Array.isArray(v) && v.every(x => typeof x === "string")) return v; if (Array.isArray(v.enum)) return v.enum; if (Array.isArray(v.values)) return v.values; }
+      const r = sesBul(v, ad); if (r) return r;
+    }
+    return null;
+  };
+  const pcmWav = (buf, hz = 24000) => { const n = buf.byteLength, h = new DataView(new ArrayBuffer(44)), w = (i, s) => [...s].forEach((c, j) => h.setUint8(i + j, c.charCodeAt(0)));
+    w(0, "RIFF"); h.setUint32(4, 36 + n, true); w(8, "WAVEfmt "); h.setUint32(16, 16, true); h.setUint16(20, 1, true); h.setUint16(22, 1, true);
+    h.setUint32(24, hz, true); h.setUint32(28, hz * 2, true); h.setUint16(32, 2, true); h.setUint16(34, 16, true); w(36, "data"); h.setUint32(40, n, true);
+    return new Blob([h.buffer, buf], { type: "audio/wav" }); };
+  function veliSes(p, kodlar) {
+    const robotlar = kodlar.map(k => ({ kod: k, d: VELI.dersler[k] })).filter(x => x.d && x.d.bot && x.d.bot.ad);
+    const secim = store.get(SES_SECIM, {}), anah = () => { try { return localStorage.getItem(OR_KEY) || ""; } catch (e) { return ""; } };
+    const varsay = r => ({ model: "google/gemini-3.8-flash-tts", ses: "Puck", talimat: "Sıcak, neşeli ve sabırlı bir robot öğretmen gibi konuş. 12 yaşında bir çocuğa anlatıyorsun: Türkçe, net ve biraz yavaş oku.", ...(r.d.bot.ses || {}), ...(secim[r.kod] || {}) });
+    const ilkR = robotlar.find(r => r.kod === "fen1") || robotlar[0];
+    p.innerHTML = `<section><div class="sec-title"><h3>Robot sesleri</h3><span>Animasyon ve kart anlatımları</span></div>
+        <p class="ek">Robotlar animasyonlarda ve kartlarda önceden üretilmiş bir sesle konuşur; böylece her tarayıcıda aynı ses duyulur. Sesler GitHub otomasyonuyla bir kez üretilip siteye eklenir. Ses dosyası olmayan cümlede tarayıcının sesi kullanılır. Bu sayfada yalnız deneme yaparsın.</p>
+        <table class="rp-tablo ses-tablo"><thead><tr><th>Robot</th><th>Ders</th><th>Şu anki ses</th></tr></thead><tbody>
+        ${robotlar.map(r => `<tr><td>${esc(r.d.bot.ad)}</td><td>${esc(dersAd(r.kod))}</td><td>${r.d.bot.ses ? `${esc(r.d.bot.ses.model)} · <b>${esc(r.d.bot.ses.ses)}</b>` : "Tarayıcı sesi"}</td></tr>`).join("")}</tbody></table></section>
+      <section><div class="sec-title"><h3>OpenRouter anahtarı</h3><span>Yalnız bu cihazda saklanır</span></div>
+        <p class="ek">Anahtar yalnız bu tarayıcıda durur; siteye, buluta ya da GitHub'a gönderilmez. Bu iş için ayrı ve harcama sınırı konmuş bir anahtar kullan. Sesleri asıl üreten otomasyonun anahtarı GitHub'da ayrıca durur.</p>
+        <div class="row"><input type="password" id="orKey" class="ses-input" placeholder="${anah() ? "Kayıtlı (değiştirmek için yeni anahtarı yapıştır)" : "sk-or-…"}" autocomplete="off">
+        <button class="btn" id="orKaydet">Kaydet</button>${anah() ? `<button class="btn ghost" id="orSil">Anahtarı sil</button>` : ""}</div><p class="ek" id="orMsg" role="status"></p></section>
+      <section><div class="sec-title"><h3>Ses dene</h3><span>Her deneme bakiyeden çok az harcar</span></div>
+        <div class="ses-form">
+          <label><span>Robot</span><select id="sRobot">${robotlar.map(r => `<option value="${r.kod}" ${r === ilkR ? "selected" : ""}>${esc(r.d.bot.ad)} · ${esc(dersAd(r.kod))}</option>`).join("")}</select></label>
+          <label><span>Model</span><select id="sModel"></select></label>
+          <div class="row"><button class="btn ghost" id="sListe">Bütün ses modellerini listele</button></div>
+          <label><span>Ses</span><input id="sSes" class="ses-input" list="sSesL" autocomplete="off"><datalist id="sSesL"></datalist></label>
+          <label><span>Konuşma tarzı (talimat; her model dikkate almayabilir)</span><textarea id="sTalimat" rows="2"></textarea></label>
+          <label><span>Örnek cümle</span><textarea id="sMetin" rows="2">Midedeki kaslar kasılıp gevşer. Besinler ezilir ve karışır. Bu, fiziksel sindirimdir.</textarea></label>
+          <div class="row"><button class="btn primary" id="sDinle">▶ Dinle</button><button class="btn" id="sKopya">Seçimi kopyala</button></div>
+          <p class="ek" id="sMsg" role="status"></p><audio id="sAudio" controls hidden></audio>
+          <p class="ek">Beğendiğin sesi <b>Seçimi kopyala</b> ile kopyala ve Claude'a yapıştır. Ders dosyasına işlenir; otomasyon o robotun bütün cümlelerini yeni sesle üretir.</p>
+        </div></section>`;
+    const $p = s => $(s, p), msg = t => $p("#sMsg").textContent = t;
+    let modeller = SES_MODELLER.slice();
+    const modelCiz = sec_ => { if (sec_ && !modeller.includes(sec_)) modeller.unshift(sec_); $p("#sModel").innerHTML = modeller.map(m => `<option ${m === sec_ ? "selected" : ""}>${esc(m)}</option>`).join(""); };
+    const kesif = {};
+    async function sesler(model) {
+      if (!kesif[model]) { try { const r = await fetch(`${OR_API}/audio/speech/models/${model}`); kesif[model] = r.ok ? await r.json() : {}; } catch (e) { kesif[model] = {}; } }
+      const v = sesBul(kesif[model], "voice") || [];
+      $p("#sSesL").innerHTML = v.map(x => `<option value="${esc(x)}">`).join("");
+      return v;
+    }
+    const robot = () => robotlar.find(r => r.kod === $p("#sRobot").value);
+    const yukle = () => { const v = varsay(robot()); modelCiz(v.model); $p("#sSes").value = v.ses; $p("#sTalimat").value = v.talimat || ""; sesler(v.model); };
+    const sakla = () => { const s = store.get(SES_SECIM, {}); s[robot().kod] = { model: $p("#sModel").value, ses: $p("#sSes").value.trim(), talimat: $p("#sTalimat").value.trim() }; store.set(SES_SECIM, s); };
+    yukle();
+    $p("#sRobot").onchange = yukle;
+    $p("#sModel").onchange = async () => { const v = await sesler($p("#sModel").value); if (v.length && !v.includes($p("#sSes").value)) $p("#sSes").value = v[0]; sakla(); };
+    $p("#sSes").onchange = sakla; $p("#sTalimat").onchange = sakla;
+    $p("#sListe").onclick = async () => {
+      msg("Modeller getiriliyor…");
+      try { const r = await fetch(`${OR_API}/models?output_modalities=speech`); const j = await r.json();
+        modeller = [...new Set([...SES_MODELLER, ...(j.data || []).map(x => x.id)])]; modelCiz($p("#sModel").value); msg(`${modeller.length} ses modeli listelendi.`);
+      } catch (e) { msg("Modeller getirilemedi (internet bağlantısını kontrol et)."); }
+    };
+    $p("#orKaydet").onclick = () => { const v = $p("#orKey").value.trim(); if (!/^sk-or-/.test(v)) { $p("#orMsg").textContent = "Anahtar “sk-or-” ile başlamalı."; return; }
+      try { localStorage.setItem(OR_KEY, v); } catch (e) {} veliSes(p, kodlar); $("#orMsg", p).textContent = "Kaydedildi (yalnız bu cihazda)."; };
+    if ($p("#orSil")) $p("#orSil").onclick = () => { try { localStorage.removeItem(OR_KEY); } catch (e) {} veliSes(p, kodlar); };
+    $p("#sDinle").onclick = async () => {
+      const k = anah(); if (!k) { msg("Önce OpenRouter anahtarını kaydet."); return; }
+      const model = $p("#sModel").value, voice = $p("#sSes").value.trim(), metin = $p("#sMetin").value.trim(), tal = $p("#sTalimat").value.trim();
+      if (!voice || !metin) { msg("Ses ve örnek cümle gerekli."); return; }
+      sakla(); msg("Ses üretiliyor…"); $p("#sDinle").disabled = true;
+      const bicimler = (sesBul(kesif[model], "response_format") || ["mp3", "wav", "pcm"]).filter(x => ["mp3", "wav", "pcm"].includes(x)).sort((a, b) => ["mp3", "wav", "pcm"].indexOf(a) - ["mp3", "wav", "pcm"].indexOf(b));
+      let son = "";
+      try {
+        for (const bicim of bicimler.length ? bicimler : ["mp3", "wav", "pcm"]) {
+          for (const talimatli of tal ? [true, false] : [false]) {
+            const r = await fetch(`${OR_API}/audio/speech`, { method: "POST", headers: { Authorization: "Bearer " + k, "Content-Type": "application/json", "X-Title": "Ela7 ses denemesi" },
+              body: JSON.stringify({ model, input: metin, voice, response_format: bicim, ...(talimatli ? { instructions: tal } : {}) }) });
+            if (r.ok) {
+              const buf = await r.arrayBuffer(), blob = bicim === "pcm" ? pcmWav(buf) : new Blob([buf], { type: bicim === "mp3" ? "audio/mpeg" : "audio/wav" });
+              const au = $p("#sAudio"); au.hidden = false; au.src = URL.createObjectURL(blob); au.play().catch(() => {});
+              msg(`Çalıyor: ${model} · ${voice}${talimatli ? "" : tal ? " (talimatsız; model talimatı kabul etmedi)" : ""}.`); return;
+            }
+            son = `${r.status} ${(await r.text()).slice(0, 160)}`;
+            if (r.status === 401 || r.status === 402 || r.status === 403) { msg(`OpenRouter reddetti (${r.status}): anahtarı ya da bakiyeyi kontrol et.`); return; }
+          }
+        }
+        msg(`Ses üretilemedi: ${son}`);
+      } catch (e) { msg("Bağlantı hatası: " + e.message); }
+      finally { $p("#sDinle").disabled = false; }
+    };
+    $p("#sKopya").onclick = async () => {
+      const r = robot(), t = `Ses seçimi — ${r.d.bot.ad} (${r.kod}): model ${$p("#sModel").value}, ses ${$p("#sSes").value.trim()}, talimat: ${$p("#sTalimat").value.trim() || "yok"}`;
+      try { await navigator.clipboard.writeText(t); msg("Kopyalandı. Claude'a yapıştır: " + t); } catch (e) { msg("Kopyalanamadı; şu satırı elle kopyala: " + t); }
+    };
+  }
+
   function veliGenel(p, olaylar, kodlar) {
     const s7 = olaylar.filter(o => o.ts >= simdi() - 7 * 864e5), dag = aktifDagit(olaylar), ay = VELI.ayar(), vb = VELI.bulut, bagli = BULUT.bilgi();
     const ayarKilit = !vb && bagli;   // bağlı cihazda ayarlar veli hesabından gelir
@@ -4779,6 +5037,7 @@
            ["kartBekle", "Bilgi kartı okunmadan geçilmesin", "Öğren'de her bilgi kartı ilk açıldığında “Sonraki” düğmesi kart okunacak kadar (4–15 sn) kapalı kalır. Öğren bir kez bittiyse beklemez."],
            ["hedefliTekrar", "Testten sonra hedefli kısa tekrar", "Konu testinde ilk denemede tamamlanma eşiğinin altında kalınca yalnız yanlış yapılan kavramların kartları gösterilir; okuduktan sonra testi yeniden çözer."],
            ["hataDur", "Yanlıştan sonra açıklamayı okut", "Cevabı gösterilen yanlışta (Test, Tarama, Sınav Provası) ilerleme düğmesi açıklamanın uzunluğuna göre 5–12 sn kapalı kalır; Ela “Neden yanlış yaptın?” sorusunu cevaplayınca geçer."],
+           ["kuarkIsaret", "Animasyonda robot anlattığı yeri işaret etsin", "İzle adımında ders robotu (ör. Kuark) anlattığı organın yanına süzülüp onu gösterir; soru gelince köşesine döner. Dikkatini dağıtıyorsa kapat."],
            ["sinavAnlik", "Sınav Provası'nda cevabı hemen göster", "Açıksa her sorudan sonra doğru mu yanlış mı ve açıklaması görünür. Kapalıysa okuldaki gibi sonuçlar sınavın sonunda; yanlışlar sonuç sayfasında tek tek incelenir. Yeni başlayan provada geçerli olur."]].map(([k, a, t]) => `<label class="rp-sw"><input type="checkbox" data-ayar="${k}" ${ay[k] ? "checked" : ""} ${ayarKilit ? "disabled" : ""}><span><b>${a}</b><small>${t}</small></span></label>`).join("")}
       </div></section>
       ${vb ? `<section><div class="sec-title"><h3>Cihazlar</h3><span>${esc(vb.ogr.takmaAd)} için ${(vb.ogr.cihazlar || []).length} bağlı cihaz</span></div>

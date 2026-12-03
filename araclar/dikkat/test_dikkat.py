@@ -80,6 +80,7 @@ with sync_playwright() as pw:
     adim = int(page.inner_text("#pgTxt").split("/")[1].split()[0])
     # Türkçe/Matematik: "Hazır mısın?" (hazirlik) ve kavramlardaki "Birlikte çözelim" (cozum) / "Sıra sende" (sende) birer adımdır
     ek_adim = (1 if (D.get("hazirlik") or {}).get("maddeler") else 0) + sum(bool(k.get("cozum")) + bool(k.get("sende")) for k in D["kavramlar"])
+    iz = D.get("izle"); ek_adim += (iz - 1) if type(iz) is int and iz > 1 else 0   # İzle: her animasyon bölümü ayrı adım (giriş adımının yerine)
     beklenen = 1 + 2 * len(D["kavramlar"]) + 3 + ek_adim + (1 if DIL_EN else 0)
     ok(f"Öğren: ara 'Hatırlayalım' adımı yok (adım sayısı {adim})", adim == beklenen, f"beklenen {beklenen}")
     SENDE = [a["soru"] for k in D["kavramlar"] for f in ("cozum", "sende") for a in (k.get(f) or {}).get("adimlar", []) if a.get("soru")]
@@ -148,9 +149,12 @@ with sync_playwright() as pw:
                     if all(any(re.fullmatch(r"[a-d]\) " + re.escape(duz(o)), e) for e in ekran) for o in x["secenekler"]): q = x; break
             if not cevapla(page, "#qbox", q): page.locator("#qbox .opt:not([disabled])", has_text=tam(duz(q["secenekler"][q["dogru"]]))).first.click()
             ileri(50)
+        if page.query_selector(".iz-kart [data-kart-oku]") and page.get_attribute("[data-next]", "aria-disabled") == "true":   # İzle'li konu: Kuark kartı okuyor (araclar/izle/test_izle.py ayrı)
+            if not page.query_selector("[data-kart-oku].okuyor"): page.click("[data-kart-oku]")
+            ileri(4000); continue
         nx = page.query_selector("[data-next]:not([disabled])")
         if nx:
-            if ilk_kart and page.query_selector(".kb-not.sessiz"):
+            if ilk_kart and not page.query_selector(".iz-kart") and page.query_selector(".kb-not.sessiz"):
                 ilk_kart = False
                 ok("Bilgi kartı: görünür kilit ve çubuk yok", page.query_selector(".kb-cubuk") is None and "kilitli" not in (nx.get_attribute("class") or ""))
                 nx.click(); ileri(50)

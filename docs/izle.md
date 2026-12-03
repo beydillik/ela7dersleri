@@ -3,22 +3,35 @@
 Kemal'in isteği: Ela bilgi kısımlarını okumadan hızla geçiyor. Konunun temeli, ders robotunun sesli anlatımı ve SVG
 animasyonla verilsin; ardından Öğren eskisi gibi kavram kartlarıyla devam etsin.
 
-## Ela'nın gördüğü
-- Öğren'in ilk adımı **İzle** (eski "Bu konuda neler var?" giriş adımının yerine; konu `izle: true` ise).
-- 4–5 kısa bölüm (her biri ≈20–40 sn). Robot (Kuark) her cümleyi okur; sahnede organ/ikonlar belirir, parlar, hareket eder.
-- Her bölüm sonunda tek soru: resimde dokunma (`hedef`) ya da iki seçenek. 2 hak; ilk yanlışta ipucu, ikincide doğrusu gösterilir.
-  Soru gelince bütün parıltılar söner (cevabı ele vermesin).
-- İlk izleyişte bölümler sırayla, atlanmadan; "Kavram kartlarına geç" sonda açılır. İzledikten sonra bölümler serbest (noktalar), Devam hemen açık.
-- Duraklat / Bölümü baştan / Yazıyla izle (ses kapalı, alt yazı). Ses hiç başlamazsa 2,5 sn sonra kendiliğinden alt yazıya geçer.
-- Konuya ilk kez başlarken "▶ İzlemeye başla" düğmesi (tarayıcılar sesi ancak dokunuştan sonra açar).
+## Ela'nın gördüğü (2. tur, 3 Aralık 2026)
+- Öğren'in ilk adımları **İzle** bölümleri: her bölüm **ayrı bir Öğren adımı** (u3k1'de 18 → 22 adım). Eski "Bu konuda neler var?" giriş adımının yerine.
+  Kemal'in gerekçesi: bölüm sonunda "Sonraki bölüm" ile "Kavram kartlarına geç" yan yana duruyordu, Ela atlayabilirdi. Artık tek düğme Öğren'in **Devam**'ı.
+- Bölüm sonunda tek soru: resimde dokunma (`hedef`) ya da iki seçenek. 2 hak; ilk yanlışta ipucu, ikincide doğrusu. Soru gelince parıltılar söner ve Kuark köşesine döner.
+- İlk izleyişte Devam soru cevaplanınca açılır; Devam'a basınca sonraki bölüm **kendiliğinden başlar**. İlk bölümde (ve sayfa yenilenince) "▶ İzlemeye başla" düğmesi
+  (tarayıcı sesi ancak dokunuştan sonra açar). Bitmiş bölüme geri gelince "Bölümü tekrar izle", Devam açık.
+- Ses animasyonda hep açık. **💬 Alt yazı: açık/kapalı** (varsayılan kapalı, cihazda `ela7:izle-altyazi`). Ses çıkmazsa alt yazı kendiliğinden açılır.
+- **Kuark işaret eder:** anlattığı yerin yanına süzülür, sarı ok hedefe bakar (sağ/sol, sığmazsa alt/üst). Hedef: adımın `isaret`'i, yoksa ilk şekil `vurgu`'su,
+  yoksa hareket eden nesne. Veli Paneli → Ayarlar → "Animasyonda robot anlattığı yeri işaret etsin" (`kuarkIsaret`, varsayılan açık).
+- **Kavram kartı (İzle'li konuda):** Kuark kartı cümle cümle okur, okunan cümle sarı. İlk okumada Devam okuma bitince açılır (bekleme çubuğunun yerine; Öğren bir kez
+  bittiyse beklemez; erken dokunuşta kısa not). Sayfa yenilenince kendiliğinden okumaz, "Kuark okusun" düğmesi yanıp söner.
+  Resim yerine animasyonun o kavramı anlatan **karesi** (organ parlar, Kuark gösterir) ve **▶ Animasyonda izle** (o kavramın 10–30 sn'lik parçası, soru yok; "Kareye dön").
+  Animasyonun tamamı kart kart tekrarlanmaz (Öğren'i uzatır).
 
 ## Veri
 `araclar/izle/<kod>/<konu>.py` → `IZLE = {baslik, bolumler:[…]}`; `python3 -I araclar/izle/uret.py <kod> <konu…>` doğrular,
-`public/<kod>/izle/<konu>.json` yazar ve konu dosyasına `"izle": true` ekler (hata varsa yazmaz).
+`public/<kod>/izle/<konu>.json` yazar ve konu dosyasına `"izle": <bölüm sayısı>` ekler (hata varsa yazmaz).
 - Bölüm: `baslik`, `sahne` (SVG, `viewBox='0 0 400 300'`, tek tırnak), isteğe bağlı `bas` (bölüm açılırken anında uygulanan eylemler:
   önceki bölümün etiketleri, nesnenin yeri), `adimlar`, `sor`.
 - Adım: `s` (anlatım, ≤32 kelime) + eylemler: `ac`/`kapa` [id], `vurgu` [id] (şekil parlar, yazı sarı olur), `sinif` {id: "+a -b"},
-  `yol` {n: nesne id, p: [yol id | {p, a, b}]} (nesne yol(lar) boyunca anlatım süresince hareket eder), `sure` (ms, isteğe bağlı).
+  `yol` {n: nesne id, p: [yol id | {p, a, b}]} (nesne yol(lar) boyunca anlatım süresince hareket eder), `sure` (ms, isteğe bağlı),
+  `isaret` (Kuark'ın göstereceği öge; `null` = yerinde kal).
+- `kartlar` {kavram adı: {bolum, kadar, vurgu, klip: [ilk, son]}}: kartın karesi = `bolum`'ün ilk `kadar` adımı uygulanmış sahne, `vurgu` parlar;
+  "Animasyonda izle" = `adimlar[ilk:son]`. Her kavramın karesi olmalı (üretici denetler). Konu dosyasına `"izle": <bölüm sayısı>` yazılır.
+- **Kamera (yakın çekim):** sahnenin içeriği `<g id='kamera' class='iz-kamera' style='--yakin: scale(3) translate(-137.3px, -106px)'>` içinde;
+  `sinif {kamera: "+yakin"}` yakınlaşır, `-yakin` uzaklaşır (1,6 sn). Yakında ekran = 3 × (gövde − öteleme). Ekran etiketleri kameranın dışında çizilir;
+  gövde etiketleri yakınlaşırken kapatılır (3 kat büyürler). Örnek: u3k1 3. bölüm (`MIDE`): katmanlı mide (degrade, kas lifleri, kıvrımlar), kenar karartması
+  (`vinyet`), yemek borusunda dalga (`iz-dalga`), çalkalama (`iz-calkala`, `iz-dondur`), öz suyu damlaları (`iz-damla` + `.dm` `--dx/--dy`), kopan protein
+  zinciri (`.pz` `--dx/--dy`, `.pz-bag`, sınıf `kirik`), mide çıkışı (`pilor`, `.pilor-ic`, sınıf `acik`).
 - Sahne sınıfları: `iz-gizli` (başta görünmez), `iz-sik` (kasılıp gevşeme), `iz-kipir` / `iz-yavas` (hızlı/yavaş kıpırdama),
   `iz-iyi` / `iz-kotu` (yeşil/kırmızı parıltı), lokmada `kucuk`, `bulamac`. Hareket eden nesne `<g id='…' transform='translate(x y)'>`
   içinde, kendi merkezi 0,0'da çizilir; yol `<path>`'leri dönüşümsüz (mutlak koordinat).
@@ -26,13 +39,25 @@ animasyonla verilsin; ardından Öğren eskisi gibi kavram kartlarıyla devam et
 - Anlatım kitaptan (sayfa kuralı: `[s. N]` sayfanın sonu); kitap dışı basitleştirme varsa veri dosyasında yorumla belirt.
 - İpucu cevabı söylemez (renk, "…dan sonraki durak", organın tanımı gibi ele veren ifadeler yok).
 
+## Ses (OpenRouter; 2. tur)
+- Robot sesi bir kez üretilir, siteye dosya olarak eklenir; her tarayıcıda aynı ses. Sırası: ses dosyası → tarayıcı sesi (bilinmeyen cümle) → okuma süresi + alt yazı (`SES`, defter.js).
+- Ayar: `ders.json` → `bot.ses` = {model, ses, talimat}. Pilot: Kuark = `google/gemini-3.8-flash-tts`, ses `Puck` (Kemal Veli Paneli → Ses'te dinleyip değiştirebilir).
+- Üretim: `.github/workflows/ses.yml` (taslak dalına İzle/konu/ders.json değişikliği gelince) → `araclar/ses/uret.py`: yalnız eksik/değişmiş cümleler, en çok 400 cümle/çalışma;
+  OpenRouter `POST /api/v1/audio/speech` (mp3, olmazsa wav/pcm → ffmpeg ile tek kanal 64 kbps mp3). Dosyalar `public/<kod>/ses/<h>.mp3`, liste `ses/liste.json`.
+  h = sha1(model|ses|talimat + "\n" + metin) ilk 16 hex; ses değişince hepsi yeniden üretilir, kullanılmayan dosyalar silinir. Anahtar: GitHub secret `OPENROUTER_API_KEY`.
+- Metinler: İzle anlatım adımları + bölüm soruları + İzle'li konuların kart cümleleri. Cümle bölme kuralı JS (`sesMetin`, `sesCumleler`, `kartCumleler`) ve
+  Python'da (`ses_metin`, `ses_cumleler`, `kart_cumleler`) birebir; test_izle.py sitenin istediği her cümlenin listede olduğunu denetler.
+- `python3 araclar/ses/uret.py --say`: kaç cümle gerekli/eksik (anahtar gerekmez).
+- Veli Paneli → **🔊 Ses**: OpenRouter anahtarı yalnız o cihazda (`or-anahtar:ela7`; buluta, yedeğe, analiz paketine girmez), ses modellerini listele, ses seç,
+  örnek cümleyle dinle, "Seçimi kopyala" → Claude `bot.ses`'e işler.
+
 ## Kontrol
-- `python3 araclar/izle/test_izle.py <kod> <konu> [--resim /tmp/iz] [--yazi]` (Playwright; sahte ses ve saat): her bölüm, yanlış→ipucu,
-  doğru, Devam kilidi, kayıt, yeniden açılış. `--resim` ile her bölüm sonunun ekran görüntüsüne bak (yazı çakışması, taşma).
+- `python3 araclar/izle/test_izle.py <kod> <konu> [--resim /tmp/iz]` (Playwright; sahte ses ve saat): bölümler ayrı adım, kendiliğinden başlama, Devam kilidi,
+  yanlış→ipucu, alt yazı, Kuark işareti, kart okuma ve kilidi, kare ve klip, ses listesi uyumu, kayıt, yeniden açılış. `--resim` ile her bölüm sonunun ekran görüntüsüne bak (yazı çakışması, taşma).
   Sahte saatte CSS geçişleri ilerlemez: görüntüde yeni açılan yazı soluk görünebilir, hata değildir.
 - Anlatımın kitapla uyumunu, cevapları ve ipuçlarını **ayrı bir alt ajan** kontrol eder.
 - `araclar/dikkat/test_dikkat.py` İzle adımını izlendi sayıp geçer.
 
 ## Kayıt
-`izle` (izBolum, toplam, sonuc 1/2/0, sureSn, sesli) ve `izle-bitti`. Kemal'le bakılacak: animasyonlu konularda Öğren kavram sorularının
+`izle` (izBolum, toplam, sonuc 1/2/0, sureSn, sesli, altyazi, tekrar), `izle-bitti`, `izle-klip` (kartta "Animasyonda izle"), `kart-bekle` (izle: true). Kemal'le bakılacak: animasyonlu konularda Öğren kavram sorularının
 ve Test'in ilk deneme doğruluğu, `hizli-gecis` oranı (animasyonsuz komşu konularla; kontrol grubu yok, eğilim olarak).
