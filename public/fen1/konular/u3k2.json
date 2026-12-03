@@ -34,8 +34,8 @@
    "ad": "Hazır ve Paketli Gıdalar",
    "renk": "#ef476f",
    "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M20 30 L24 92 H60 L64 30 Z' fill='#ef476f'/><path d='M20 30 l4 -6 l4 6 l4 -6 l4 6 l4 -6 l4 6 l4 -6 l4 6 l4 -6 l4 6' stroke='#ef476f' stroke-width='3' fill='none'/><path d='M24 92 l4 6 l4 -6 l4 6 l4 -6 l4 6 l4 -6 l4 6 l4 -6' stroke='#ef476f' stroke-width='3' fill='none'/><circle cx='42' cy='60' r='12' fill='#ffd166'/><path d='M36 58 q6 -6 12 0' stroke='#e9a23b' stroke-width='2' fill='none'/><path d='M90 26 L110 60 H70 Z' fill='#ffd166' stroke='#ffd166' stroke-width='4' stroke-linejoin='round'/><path d='M90 38 V50' stroke='#1b2340' stroke-width='4' stroke-linecap='round'/><circle cx='90' cy='55' r='2.2' fill='#1b2340'/><text x='90' y='78' font-size='11' fill='#ff6b6b' text-anchor='middle' font-family='sans-serif'>az</text><text x='90' y='90' font-size='11' fill='#ff6b6b' text-anchor='middle' font-family='sans-serif'>tüket</text><text x='44' y='112' font-size='9' fill='#f5f6fa' text-anchor='middle' font-family='sans-serif'>paketli gıda</text></svg>",
-   "aciklama": "Aşırı yağlı, çok baharatlı, paketli gıdalar ile hazır ve ayaküstü yemekler sindirim sistemine zarar verebilir.",
-   "ek": "Bu yiyecekler mide rahatsızlıklarına ve aşırı kilo almaya neden olabilir.",
+   "aciklama": "Aşırı yağlı, çok baharatlı, paketli gıdalar ile hazır ve ayaküstü yemekler yemek mide rahatsızlıklarına ve aşırı kilo almaya neden olabilir.",
+   "ek": "Paketli gıdalardan uzak durmak sindirim sistemi sağlığını olumlu etkiler.",
    "akilda": "Paketli gıdayı azalt",
    "soru": {
     "soru": "Aşırı yağlı ve paketli gıdalar neye neden olabilir?",
@@ -111,7 +111,7 @@
    "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='60' cy='64' r='30' fill='#b388ff'/><path d='M46 58 l8 3 M74 58 l-8 3' stroke='#1b2340' stroke-width='3' stroke-linecap='round'/><circle cx='50' cy='66' r='3.5' fill='#1b2340'/><circle cx='70' cy='66' r='3.5' fill='#1b2340'/><path d='M48 82 q4 -5 8 0 q4 5 8 0 q4 -5 8 0' stroke='#1b2340' stroke-width='3' fill='none' stroke-linecap='round'/><path d='M90 44 q5 8 0 12 q-5 -4 0 -12z' fill='#8ecae6'/><path d='M34 26 l6 6 l-6 4 l8 6 M60 16 l-4 8 l6 2 l-4 8 M86 26 l-6 6 l6 4 l-8 6' stroke='#ffd166' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/><text x='60' y='110' font-size='9' fill='#f5f6fa' text-anchor='middle' font-family='sans-serif'>stres</text></svg>",
    "aciklama": "Stres, sindirim sistemi organlarını etkileyerek vücutta birçok rahatsızlığa neden olur.",
    "ek": "Düzenli spor yapmak ruh hâlini olumlu etkiler ve insanları stresten uzaklaştırabilir.",
-   "akilda": "Stres mideyi de yorar",
+   "akilda": "Stres sindirim organlarını etkiler",
    "soru": {
     "soru": "Stresten uzaklaşmak için kitap ne öneriyor?",
     "secenekler": [

@@ -50,6 +50,12 @@ animasyonla verilsin; ardından Öğren eskisi gibi kavram kartlarıyla devam et
 - `python3 araclar/ses/uret.py --say`: kaç cümle gerekli/eksik (anahtar gerekmez).
 - Veli Paneli → **🔊 Ses**: OpenRouter anahtarı yalnız o cihazda (`or-anahtar:ela7`; buluta, yedeğe, analiz paketine girmez), ses modellerini listele, ses seç,
   örnek cümleyle dinle, "Seçimi kopyala" → Claude `bot.ses`'e işler.
+  Ses listesi açılır menüdür: OpenRouter `/models?output_modalities=speech` → `supported_voices` (anahtar gerekmez); gelmezse Gemini'nin 30 hazır sesi
+  Türkçe etiketle (parlak, neşeli…), liste hiç yoksa elle yazma kutusu. Model fiyatı altta (Gemini: dakika başı; ElevenLabs: milyon karakter başı).
+  Aynı model+ses+talimat+cümle sayfa açıkken yeniden dinlenirse istek gitmez (harcamaz).
+- **Maliyet (3 Aralık 2026 ölçümü):** fen1 u3k1+u3k2 = 118 cümle, 876 sn ses, $0,198 (Gemini 3.8 Flash TTS; ses saniyesi 25 jeton, $9/M).
+  Gemini'de fiyat ses süresine bağlı: talimattaki "yavaş oku" süreyi ve fiyatı artırır. Üretilen mp3 depoda kalır; yeniden üretim yalnız metin ya da
+  model/ses/talimat değişince (anahtar değişirse dersin bütün cümleleri yeniden üretilir). Google'ın listesine göre 3.8 TTS fiyatları 1 Ocak 2027'de ikiye katlanıyor.
 
 ## Kontrol
 - `python3 araclar/izle/test_izle.py <kod> <konu> [--resim /tmp/iz]` (Playwright; sahte ses ve saat): bölümler ayrı adım, kendiliğinden başlama, Devam kilidi,

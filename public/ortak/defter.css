@@ -1877,4 +1877,5 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .ses-form label > span { font-weight: 600; font-size: .95rem; }
 .ses-form select, .ses-form textarea, .ses-input { font: inherit; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: inherit; min-width: 0; }
 .ses-input { flex: 1 1 260px; }
+.ses-form [hidden] { display: none; }
 .ses-tablo td { white-space: normal; }

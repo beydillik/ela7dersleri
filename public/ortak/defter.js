@@ -4916,6 +4916,11 @@
   const OR_API = "https://openrouter.ai/api/v1", OR_KEY = "or-anahtar:ela7", SES_SECIM = "ela7:ses-secim";
   const SES_MODELLER = ["google/gemini-3.8-flash-tts", "google/gemini-3.8-flash-lite-tts", "elevenlabs/eleven-v4", "elevenlabs/eleven-v4-turbo",
     "elevenlabs/eleven-multilingual-v2", "microsoft/mai-voice-2.1-flash", "mistralai/voxtral-mini-tts-2603", "x-ai/grok-voice-tts-1.0"];
+  // Gemini TTS'in 30 hazır sesi (OpenRouter /models → supported_voices gelmezse yedek). Tanımlar Google'ın kendi etiketleri, Türkçeye çevrildi.
+  const GEMINI_SESLER = { Zephyr: "parlak", Puck: "neşeli", Charon: "bilgilendirici", Kore: "kararlı", Fenrir: "heyecanlı", Leda: "genç", Orus: "kararlı", Aoede: "ferah",
+    Callirrhoe: "rahat", Autonoe: "parlak", Enceladus: "nefesli", Iapetus: "net", Umbriel: "rahat", Algieba: "yumuşak", Despina: "yumuşak", Erinome: "net", Algenib: "kalın",
+    Rasalgethi: "bilgilendirici", Laomedeia: "neşeli", Achernar: "yumuşak", Alnilam: "kararlı", Schedar: "dengeli", Gacrux: "olgun", Pulcherrima: "atılgan", Achird: "samimi",
+    Zubenelgenubi: "gündelik", Vindemiatrix: "nazik", Sadachbia: "canlı", Sadaltager: "bilgili", Sulafat: "sıcak" };
   const sesBul = (o, ad) => {   // keşif yanıtında {voice: {enum: [...]}} benzeri alanı bulur (yapı sağlayıcıya göre değişebilir)
     if (!o || typeof o !== "object") return null;
     for (const [k, v] of Object.entries(o)) {
@@ -4941,12 +4946,14 @@
         <p class="ek">Anahtar yalnız bu tarayıcıda durur; siteye, buluta ya da GitHub'a gönderilmez. Bu iş için ayrı ve harcama sınırı konmuş bir anahtar kullan. Sesleri asıl üreten otomasyonun anahtarı GitHub'da ayrıca durur.</p>
         <div class="row"><input type="password" id="orKey" class="ses-input" placeholder="${anah() ? "Kayıtlı (değiştirmek için yeni anahtarı yapıştır)" : "sk-or-…"}" autocomplete="off">
         <button class="btn" id="orKaydet">Kaydet</button>${anah() ? `<button class="btn ghost" id="orSil">Anahtarı sil</button>` : ""}</div><p class="ek" id="orMsg" role="status"></p></section>
-      <section><div class="sec-title"><h3>Ses dene</h3><span>Her deneme bakiyeden çok az harcar</span></div>
+      <section><div class="sec-title"><h3>Ses dene</h3><span>Her yeni deneme bakiyeden çok az harcar; aynı seçimi yeniden dinlemek harcamaz</span></div>
         <div class="ses-form">
           <label><span>Robot</span><select id="sRobot">${robotlar.map(r => `<option value="${r.kod}" ${r === ilkR ? "selected" : ""}>${esc(r.d.bot.ad)} · ${esc(dersAd(r.kod))}</option>`).join("")}</select></label>
           <label><span>Model</span><select id="sModel"></select></label>
           <div class="row"><button class="btn ghost" id="sListe">Bütün ses modellerini listele</button></div>
-          <label><span>Ses</span><input id="sSes" class="ses-input" list="sSesL" autocomplete="off"><datalist id="sSesL"></datalist></label>
+          <label><span>Ses</span><select id="sSes"></select></label>
+          <label id="sSesElK" hidden><span>Ses adı ya da kimliği (bu model için liste gelmedi)</span><input id="sSesEl" class="ses-input" autocomplete="off"></label>
+          <p class="ek" id="sFiyat"></p>
           <label><span>Konuşma tarzı (talimat; her model dikkate almayabilir)</span><textarea id="sTalimat" rows="2"></textarea></label>
           <label><span>Örnek cümle</span><textarea id="sMetin" rows="2">Midedeki kaslar kasılıp gevşer. Besinler ezilir ve karışır. Bu, fiziksel sindirimdir.</textarea></label>
           <div class="row"><button class="btn primary" id="sDinle">▶ Dinle</button><button class="btn" id="sKopya">Seçimi kopyala</button></div>
@@ -4956,34 +4963,48 @@
     const $p = s => $(s, p), msg = t => $p("#sMsg").textContent = t;
     let modeller = SES_MODELLER.slice();
     const modelCiz = sec_ => { if (sec_ && !modeller.includes(sec_)) modeller.unshift(sec_); $p("#sModel").innerHTML = modeller.map(m => `<option ${m === sec_ ? "selected" : ""}>${esc(m)}</option>`).join(""); };
-    const kesif = {};
-    async function sesler(model) {
-      if (!kesif[model]) { try { const r = await fetch(`${OR_API}/audio/speech/models/${model}`); kesif[model] = r.ok ? await r.json() : {}; } catch (e) { kesif[model] = {}; } }
-      const v = sesBul(kesif[model], "voice") || [];
-      $p("#sSesL").innerHTML = v.map(x => `<option value="${esc(x)}">`).join("");
-      return v;
+    const dinlenen = {};   // model|ses|talimat|cümle → çalınmış ses (sayfa açıkken aynı seçimi yeniden dinlemek harcamaz)
+    const kesif = {};   // model kimliği → OpenRouter /models kaydı (supported_voices, pricing); anahtar gerekmez
+    let kesifSoz = null;
+    const kesifYukle = () => kesifSoz || (kesifSoz = fetch(`${OR_API}/models?output_modalities=speech`).then(r => r.ok ? r.json() : {}).then(j => { (j.data || []).forEach(m => kesif[m.id] = m); return j.data || []; }).catch(() => []));
+    const sesAd = () => $p("#sSesElK").hidden ? $p("#sSes").value : $p("#sSesEl").value.trim();
+    async function sesler(model, istenen) {
+      await kesifYukle();
+      const m = kesif[model] || {}, ham = m.supported_voices || sesBul(m, "voice") || (/^google\/gemini/.test(model) ? Object.keys(GEMINI_SESLER) : []);
+      const v = ham.map(x => typeof x === "string" ? { id: x, ad: x } : { id: x.id || x.voice_id || x.name, ad: x.name || x.id || x.voice_id }).filter(x => x.id);
+      const sec_ = v.some(x => x.id === istenen) ? istenen : (v[0] || {}).id;
+      $p("#sSes").innerHTML = v.map(x => `<option value="${esc(x.id)}" ${x.id === sec_ ? "selected" : ""}>${esc(x.ad)}${GEMINI_SESLER[x.id] && /^google\//.test(model) ? ` · ${GEMINI_SESLER[x.id]}` : ""}</option>`).join("");
+      $p("#sSes").closest("label").hidden = !v.length; $p("#sSesElK").hidden = !!v.length;
+      if (!v.length) $p("#sSesEl").value = istenen || "";
+      const f = m.pricing || {}, gir = +f.prompt, cik = +f.completion;
+      $p("#sFiyat").textContent = cik ? (/gemini/.test(model) ? `Fiyat: dakikası yaklaşık $${(cik * 1500).toFixed(4)} (ses saniyede 25 jeton; yavaş okuma süreyi ve fiyatı artırır).` : `Fiyat: giriş ${(gir * 1e6).toFixed(2)} $/M, çıkış ${(cik * 1e6).toFixed(2)} $/M.`)
+        : gir ? `Fiyat: ${(gir * 1e6).toFixed(0)} $ / milyon karakter (okuma hızı fiyatı değiştirmez).` : "";
+      return v.map(x => x.id);
     }
     const robot = () => robotlar.find(r => r.kod === $p("#sRobot").value);
-    const yukle = () => { const v = varsay(robot()); modelCiz(v.model); $p("#sSes").value = v.ses; $p("#sTalimat").value = v.talimat || ""; sesler(v.model); };
-    const sakla = () => { const s = store.get(SES_SECIM, {}); s[robot().kod] = { model: $p("#sModel").value, ses: $p("#sSes").value.trim(), talimat: $p("#sTalimat").value.trim() }; store.set(SES_SECIM, s); };
+    const yukle = () => { const v = varsay(robot()); modelCiz(v.model); $p("#sTalimat").value = v.talimat || ""; sesler(v.model, v.ses); };
+    const sakla = () => { const s = store.get(SES_SECIM, {}); s[robot().kod] = { model: $p("#sModel").value, ses: sesAd(), talimat: $p("#sTalimat").value.trim() }; store.set(SES_SECIM, s); };
     yukle();
     $p("#sRobot").onchange = yukle;
-    $p("#sModel").onchange = async () => { const v = await sesler($p("#sModel").value); if (v.length && !v.includes($p("#sSes").value)) $p("#sSes").value = v[0]; sakla(); };
-    $p("#sSes").onchange = sakla; $p("#sTalimat").onchange = sakla;
+    $p("#sModel").onchange = async () => { await sesler($p("#sModel").value, sesAd()); sakla(); };
+    $p("#sSes").onchange = sakla; $p("#sSesEl").onchange = sakla; $p("#sTalimat").onchange = sakla;
     $p("#sListe").onclick = async () => {
       msg("Modeller getiriliyor…");
-      try { const r = await fetch(`${OR_API}/models?output_modalities=speech`); const j = await r.json();
-        modeller = [...new Set([...SES_MODELLER, ...(j.data || []).map(x => x.id)])]; modelCiz($p("#sModel").value); msg(`${modeller.length} ses modeli listelendi.`);
-      } catch (e) { msg("Modeller getirilemedi (internet bağlantısını kontrol et)."); }
+      const d = await kesifYukle();
+      if (!d.length) { kesifSoz = null; msg("Modeller getirilemedi (internet bağlantısını kontrol et)."); return; }
+      modeller = [...new Set([...SES_MODELLER, ...d.map(x => x.id)])]; modelCiz($p("#sModel").value); msg(`${modeller.length} ses modeli listelendi.`);
     };
     $p("#orKaydet").onclick = () => { const v = $p("#orKey").value.trim(); if (!/^sk-or-/.test(v)) { $p("#orMsg").textContent = "Anahtar “sk-or-” ile başlamalı."; return; }
       try { localStorage.setItem(OR_KEY, v); } catch (e) {} veliSes(p, kodlar); $("#orMsg", p).textContent = "Kaydedildi (yalnız bu cihazda)."; };
     if ($p("#orSil")) $p("#orSil").onclick = () => { try { localStorage.removeItem(OR_KEY); } catch (e) {} veliSes(p, kodlar); };
     $p("#sDinle").onclick = async () => {
       const k = anah(); if (!k) { msg("Önce OpenRouter anahtarını kaydet."); return; }
-      const model = $p("#sModel").value, voice = $p("#sSes").value.trim(), metin = $p("#sMetin").value.trim(), tal = $p("#sTalimat").value.trim();
+      const model = $p("#sModel").value, voice = sesAd(), metin = $p("#sMetin").value.trim(), tal = $p("#sTalimat").value.trim();
       if (!voice || !metin) { msg("Ses ve örnek cümle gerekli."); return; }
-      sakla(); msg("Ses üretiliyor…"); $p("#sDinle").disabled = true;
+      sakla();
+      const ok = [model, voice, tal, metin].join("\n"), au0 = $p("#sAudio");
+      if (dinlenen[ok]) { au0.hidden = false; au0.src = dinlenen[ok]; au0.currentTime = 0; au0.play().catch(() => {}); msg(`Çalıyor (kayıttan, ücretsiz): ${model} · ${voice}.`); return; }
+      msg("Ses üretiliyor…"); $p("#sDinle").disabled = true;
       const bicimler = (sesBul(kesif[model], "response_format") || ["mp3", "wav", "pcm"]).filter(x => ["mp3", "wav", "pcm"].includes(x)).sort((a, b) => ["mp3", "wav", "pcm"].indexOf(a) - ["mp3", "wav", "pcm"].indexOf(b));
       let son = "";
       try {
@@ -4993,7 +5014,7 @@
               body: JSON.stringify({ model, input: metin, voice, response_format: bicim, ...(talimatli ? { instructions: tal } : {}) }) });
             if (r.ok) {
               const buf = await r.arrayBuffer(), blob = bicim === "pcm" ? pcmWav(buf) : new Blob([buf], { type: bicim === "mp3" ? "audio/mpeg" : "audio/wav" });
-              const au = $p("#sAudio"); au.hidden = false; au.src = URL.createObjectURL(blob); au.play().catch(() => {});
+              const au = $p("#sAudio"); au.hidden = false; au.src = dinlenen[ok] = URL.createObjectURL(blob); au.play().catch(() => {});
               msg(`Çalıyor: ${model} · ${voice}${talimatli ? "" : tal ? " (talimatsız; model talimatı kabul etmedi)" : ""}.`); return;
             }
             son = `${r.status} ${(await r.text()).slice(0, 160)}`;
@@ -5005,7 +5026,7 @@
       finally { $p("#sDinle").disabled = false; }
     };
     $p("#sKopya").onclick = async () => {
-      const r = robot(), t = `Ses seçimi — ${r.d.bot.ad} (${r.kod}): model ${$p("#sModel").value}, ses ${$p("#sSes").value.trim()}, talimat: ${$p("#sTalimat").value.trim() || "yok"}`;
+      const r = robot(), t = `Ses seçimi — ${r.d.bot.ad} (${r.kod}): model ${$p("#sModel").value}, ses ${sesAd()}, talimat: ${$p("#sTalimat").value.trim() || "yok"}`;
       try { await navigator.clipboard.writeText(t); msg("Kopyalandı. Claude'a yapıştır: " + t); } catch (e) { msg("Kopyalanamadı; şu satırı elle kopyala: " + t); }
     };
   }
