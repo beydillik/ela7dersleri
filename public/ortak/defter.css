@@ -1857,6 +1857,14 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 @keyframes izDondur { 0%, 100% { transform: rotate(0) translate(0, 0); } 50% { transform: rotate(14deg) translate(1px, -1px); } }
 @keyframes izDamla { 0% { transform: translate(0, 0); opacity: 0; } 20% { opacity: 1; } 100% { transform: translate(var(--dx, 0), var(--dy, 3px)); opacity: 0; } }
 @keyframes izDalga { from { transform: scale(1, 1); } to { transform: scale(1.25, .85); } }
+/* Kalp yakın çekimi (Fen u3k3): kalp atışı (kasılıp gevşeme) ve damarda akış yönü (kesikli çizgi yol yönünde akar) */
+.iz-sahne .iz-akis { stroke-dasharray: 3 6; }
+@media (prefers-reduced-motion: no-preference) {
+  .iz-sahne .iz-atis { animation: izAtis 1.1s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 55%; }
+  .iz-sahne .iz-akis { animation: izAkis .9s linear infinite; }
+}
+@keyframes izAtis { 0%, 50%, 100% { transform: scale(1); } 12% { transform: scale(.9); } 24% { transform: scale(1.02); } 36% { transform: scale(.94); } }
+@keyframes izAkis { to { stroke-dashoffset: -9; } }
 /* İzle'li konunun kavram kartı (2. tur): animasyon karesi + Kuark okur */
 .iz-kart .info-grid { grid-template-columns: minmax(220px, 360px) 1fr; }
 .iz-kare { display: grid; gap: 8px; justify-items: center; }

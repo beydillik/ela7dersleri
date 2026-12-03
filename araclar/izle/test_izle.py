@@ -115,7 +115,9 @@ with sync_playwright() as pw:
     ok("Klip bitti, soru sorulmadı, 'Kareye dön' var", page.is_visible("[data-iz-kare]") and not page.query_selector("#izKare .iz-soru"))
     page.click("[data-iz-kare]"); page.clock.run_for(200)
     ok("Kareye dönüldü", page.is_visible("[data-iz-klip]"))
-    if LISTE:
+    if LISTE and not D.get("sesHazir"):
+        print("   (bilgi) konu sesHazir değil: ses üretilmez, tarayıcı sesi kullanılır; ses listesi denetimi atlandı")
+    elif LISTE:
         eksik = page.evaluate("[...window.ela7Ses.eksik]")
         ok(f"Ses listesi uyumu: sitenin istediği her cümle üreticinin listesinde ({len(GEREKLI)} cümle)", not eksik, " | ".join(eksik[:3]))
         ok("Ses dosyası istendi (yoksa tarayıcı sesine düştü)", len(mp3) > 0)

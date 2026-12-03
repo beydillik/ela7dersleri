@@ -35,6 +35,9 @@ animasyonla verilsin; ardından Öğren eskisi gibi kavram kartlarıyla devam et
 - Sahne sınıfları: `iz-gizli` (başta görünmez), `iz-sik` (kasılıp gevşeme), `iz-kipir` / `iz-yavas` (hızlı/yavaş kıpırdama),
   `iz-iyi` / `iz-kotu` (yeşil/kırmızı parıltı), lokmada `kucuk`, `bulamac`. Hareket eden nesne `<g id='…' transform='translate(x y)'>`
   içinde, kendi merkezi 0,0'da çizilir; yol `<path>`'leri dönüşümsüz (mutlak koordinat).
+- Kalp yakın çekimi (Fen u3k3, 3 Aralık 2026): `iz-atis` (kalp atışı: kasılıp gevşeme), `iz-akis` (kesikli çizgi, yolun yönünde akar: damarda kanın akış yönü; yol kalpten
+  dışarı çizilirse kan dışarı akar). Hareket eden nesnenin içinde iki renk grubu (`…-k` kırmızı, `…-m` mavi) `ac`/`kapa` ile değişir (kan oksijen alınca/bırakınca).
+  `yol` yalnız `<path>` alır: görünür damar bir `<g>` ise ayrıca görünmez bir yol (`y-…`) çiz.
 - Dokunulabilir ögeler `data-tik='1'`; `sor.hedef` bunlardan biri, `sor.ad` görünen adı.
 - Anlatım kitaptan (sayfa kuralı: `[s. N]` sayfanın sonu); kitap dışı basitleştirme varsa veri dosyasında yorumla belirt.
 - İpucu cevabı söylemez (renk, "…dan sonraki durak", organın tanımı gibi ele veren ifadeler yok).
