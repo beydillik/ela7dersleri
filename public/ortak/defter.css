@@ -1865,6 +1865,11 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 }
 @keyframes izAtis { 0%, 50%, 100% { transform: scale(1); } 12% { transform: scale(.9); } 24% { transform: scale(1.02); } 36% { transform: scale(.94); } }
 @keyframes izAkis { to { stroke-dashoffset: -9; } }
+/* Damarda akış hızı (Fen u3k6): .iz-agir yavaş, .iz-hizli hızlı (içindeki .iz-akis çizgileri) */
+@media (prefers-reduced-motion: no-preference) {
+  .iz-sahne .iz-agir .iz-akis { animation-duration: 2.4s; }
+  .iz-sahne .iz-hizli .iz-akis { animation-duration: .3s; }
+}
 /* İzle'li konunun kavram kartı (2. tur): animasyon karesi + Kuark okur */
 .iz-kart .info-grid { grid-template-columns: minmax(220px, 360px) 1fr; }
 .iz-kare { display: grid; gap: 8px; justify-items: center; }
