@@ -85,3 +85,16 @@ animasyonla verilsin; ardından Öğren eskisi gibi kavram kartlarıyla devam et
 ## Kayıt
 `izle` (izBolum, toplam, sonuc 1/2/0, sureSn, sesli, altyazi, tekrar), `izle-bitti`, `izle-klip` (kartta "Animasyonda izle"), `kart-bekle` (izle: true). Kemal'le bakılacak: animasyonlu konularda Öğren kavram sorularının
 ve Test'in ilk deneme doğruluğu, `hizli-gecis` oranı (animasyonsuz komşu konularla; kontrol grubu yok, eğilim olarak).
+
+## Konu → 🎬 Hızlı Tekrar ve 🎬 Animasyonlar (4 Aralık 2026, Kemal'in kararı)
+Amaç: Ela ödevden önce yalnız ödevin konusunu hızlıca tekrar etsin (bütün üniteye bakınca ödeve zaman kalmıyor ve yoruluyor).
+- **Akış: önce animasyon, sonra soru** (Kemal: "hemen soruyla başlarsak birkaç bilemeyince morali bozulur"; Matematik gibi zor derslerde daha da önemli).
+  Bölüm 1,15 × veli hızıyla (≈1,25) oynar, sonra bölümün sorusu (2 hak, ilk yanlışta ipucu, ikincide doğrusu). Yanlışta bölüm zorla baştan oynamaz.
+- Başlangıç ekranı: "Hepsini izle" ya da bölüm seç (ödev bir bölümle ilgiliyse). İlk dokunuştan önce hiçbir şey oynamaz. Bitişte "x sorunun y tanesini ilk seferde bildin", "Baştan izle".
+- **Konu sekmesi** `hizli` (yalnız `izle` alanı olan konularda). Sekme hatırlanmaz: konu normal açılınca eski sekmesiyle gelir.
+- **Adres:** `#<konu>/hizli` (ör. `fen1/#u3k10/hizli`; veli WhatsApp'tan gönderebilir).
+- **Animasyonlar listesi** `#animasyon`: ders.json `"animasyon": true` → başlıkta "🎬 Animasyonlar" düğmesi. Ünite ünite İzle'li konular, bölüm sayısı, "Öğren'de izlendi ✓"; satır → konunun Hızlı Tekrar'ı.
+  `araclar/izle/uret.py` bir derse ilk İzle'yi yazınca `"animasyon": true`'yu ders.json'a kendiliğinden ekler (`"donem"` satırından sonra). Listede robot konu sorularını cevaplamaz ("önce konu seç").
+- Öğren ilerlemesine (`izle:<konu>`, `ogren-bitti`) ve tamamlanma işaretine yazmaz. Yeni ses/animasyon gerekmez.
+- Kayıt: `izle-tekrar` (`hizli: true`, `bolum: "hizli"`), `hizli-basla` (izBolum), `hizli-bitti` (toplam, ilk, sureSn); Veli Paneli olay listesinde görünür.
+- Test: `python3 araclar/izle/test_hizli.py <kod> <konu> [<izlesiz konu>] [<animasyonsuz ders>]` (ör. `fen1 u3k10 u1k1 tr1`).

@@ -229,7 +229,7 @@
       cihaz: "Cihaz kimliği (tarayıcıya özgü rastgele)", oturum: "Oturum kimliği (30 dk ara → yeni oturum)",
       ders: "Ders kodu (tr1 Türkçe, mat1 Matematik, fen1 Fen, ing1 İngilizce MEB, own1 İngilizce Own It, sos1 Sosyal, din1 Din Kültürü, bil1 Teknoloji ve Tasarım)",
       konu: "Konu kimliği (u1k2 = 1. ünite 2. konu; u1t1 = 1. ünite Ara Durak 1; atolye:<metin> = Okuma Atölyesi)", konuBaslik: "Konunun adı",
-      bolum: "Ekran: ogren (Öğren), bak (Konuya Bak), tekrar (Tekrar oyunları), test (Test), okuma (Oku ve Dinle), izle / hatirla / tarama / oyunlar (Ara Durak; izle = Hatırla ve İzle), atolye, rapor",
+      bolum: "Ekran: ogren (Öğren), bak (Konuya Bak), tekrar (Tekrar oyunları), test (Test), okuma (Oku ve Dinle), izle / hatirla / tarama / oyunlar (Ara Durak; izle = Hatırla ve İzle), hizli (konudaki Hızlı Tekrar), animasyon (Animasyonlar listesi), atolye, rapor",
       olay: "Olay türü (aşağıdaki 'olaylar' listesi)",
       soru: "Soru metninin başı (en çok 60 harf)", tur: "Soru türü: secim (şıklı), nokta (sayı doğrusunda seçme), girdi (sayı yazma); test olaylarında test / tarama",
       sonuc: "1 = ilk denemede doğru, 2 = ipucuyla ya da ikinci denemede doğru, 0 = iki yanlıştan sonra cevap gösterildi",
@@ -258,13 +258,14 @@
       "test-basla": "Test ya da Ara Durak taraması başladı", "test-bitti": "Test ya da tarama bitti (ilk1/ilk2/ilk0 ilk deneme sonuçları)",
       "oyun-ac": "Tekrar oyunu açıldı", oyun: "Oyun turu bitti (yanlis = yanlış dokunuş sayısı)", "oyun-rastgele": "Oyunda 1,5 sn'den kısa arayla art arda yanlış dokunuş",
       robot: "Robot (Hece, Kuark…) bir uyarı ya da yönlendirme gösterdi", "robot-cevap": "Ela robot mesajındaki bir düğmeye dokundu",
-      "robot-soru": "Ela robota (yapay zekâ) bir soru yazdı", "izle-tekrar": "Ara Durak Hatırla ve İzle'de bir animasyon bölümü (kaynakKonu, izBolum/toplam; sonuc: animasyonu izlemeden önce sorulan sorunun sonucu 1 ilk seferde, 2 ipucuyla, 0 gösterildi; 1 ise kısa özet izlendi; değilse bölüm baştan izlendi (tam: true) ve soru yeniden soruldu, sonra: o ikinci sonuç; sureSn)", hatirla: "Ara Durak Hatırla'da kartı açıp kendi değerlendirdi (sonuc 1 hatırladım, 0 hatırlamadım; kaynakKonu kavramın konusu)", "atolye-tur": "Okuma Atölyesi turu bitti", "rapor-ac": "Veli raporu açıldı", "sinav-basla": "Sınav Provası başladı", "sinav-bitti": "Sınav Provası bitti (dogru/toplam/bos, sureDk)",
+      "robot-soru": "Ela robota (yapay zekâ) bir soru yazdı", "izle-tekrar": "Ara Durak Hatırla ve İzle'de bir animasyon bölümü (kaynakKonu, izBolum/toplam; sonuc: animasyonu izlemeden önce sorulan sorunun sonucu 1 ilk seferde, 2 ipucuyla, 0 gösterildi; 1 ise kısa özet izlendi; değilse bölüm baştan izlendi (tam: true) ve soru yeniden soruldu, sonra: o ikinci sonuç; sureSn; hizli: true → konudaki Hızlı Tekrar: önce bölüm 1,25 kat hızla izlendi, sonra soru; sonra/tam yok)", hatirla: "Ara Durak Hatırla'da kartı açıp kendi değerlendirdi (sonuc 1 hatırladım, 0 hatırlamadım; kaynakKonu kavramın konusu)", "atolye-tur": "Okuma Atölyesi turu bitti", "rapor-ac": "Veli raporu açıldı", "sinav-basla": "Sınav Provası başladı", "sinav-bitti": "Sınav Provası bitti (dogru/toplam/bos, sureDk)",
       "hata-neden": "Cevabı gösterilen yanlıştan sonra Ela 'Neden yanlış yaptın?' sorusuna cevap verdi (sureSn: yanlıştan seçime kadar geçen süre)",
       "hata-acele": "Yanlıştan sonra açıklamayı okumadan ileri düğmesine dokundu (robot uyardı)",
       "sinav-inceleme": "Sınav Provası'ndan sonra yanlışlarını tek tek incelemeyi bitirdi", "sinav-yeniden": "Sınav Provası'nın yanlışlarını yeniden çözdü (dogru/toplam)",
       mod: "Bu cihazda kullanım modu değişti (Veli Paneli'nden; kullanimModu, once)",
       izle: "Öğren'in İzle (animasyon) adımında bir bölüm ve sonundaki soru bitti (izBolum, toplam, sonuc 1 ilk denemede / 2 ikinci / 0 gösterildi, sureSn bölümde geçen süre, sesli: en az bir cümle sesli okundu mu, altyazi: alt yazı açık mıydı, tekrar: bölüm daha önce bitmişti). 3 Aralık 2026 2. turdan beri her bölüm ayrı Öğren adımı",
       "izle-bitti": "İzle adımındaki bütün bölümler ilk kez bitti",
+      "hizli-basla": "Konudaki 🎬 Hızlı Tekrar başladı (izBolum: başladığı bölüm, toplam)", "hizli-bitti": "Hızlı Tekrar bitti (toplam: cevaplanan bölüm sorusu, ilk: ilk seferde doğru, sureSn)",
       "izle-klip": "İzle'li konunun kavram kartında \"Animasyonda izle\" ile o kavramın animasyon parçasını izledi (kavram, izBolum)",
       menu: "Ela konu menüsünü daralttı ya da açık bıraktı (secim: dar / acik; bu cihazda saklanır)",
       "kart-bekle": "Odaklı mod: Öğren'de bilgi kartı okuma süresi dolmadan 'Sonraki'ye dokundu (izle: true → İzle'li konuda Kuark kartı okumayı bitirmeden dokundu)",
@@ -1213,6 +1214,7 @@
   // Bir bölümü oynatır. o.oto: hemen başla (dokunuşla gelindi); o.klip [ilk, son]: kartta kısa parça (soru yok); o.onDone: soru bitti.
   // Ara Durak tekrarı (Hatırla ve İzle): o.hizKat ses + animasyon hız çarpanı; o.sira klipte yalnız oynanacak adımlar (ötekiler anında uygulanır);
   // o.soruOnce: animasyon oynamadan bölüm sonu sahnesinde soru sorulur, ilerleme yazılmaz, cevap o.onCevap(1/2/0)'a gider.
+  // o.tekrar (konudaki Hızlı Tekrar): bölüm oynar, sonra soru; ilerleme yazılmaz, cevap o.onCevap'a gider.
   async function izleOynat(box, konu, d, b, o = {}) {
     if (!box.isConnected) return;
     box.innerHTML = `<p class="ek">Yükleniyor…</p>`;
@@ -1330,7 +1332,7 @@
       function kapan(r) {
         svg.classList.remove("iz-dokun");
         $$("[data-izs]", kutu).forEach(x => x.disabled = true);
-        if (o.soruOnce) { if (o.onCevap) o.onCevap(r); return; }   // Ara Durak tekrarı: kaydı çağıran tutar
+        if (o.soruOnce || o.tekrar) { if (o.onCevap) o.onCevap(r); return; }   // Ara Durak tekrarı ve Hızlı Tekrar: ilerleme yazılmaz, kaydı çağıran tutar
         const son = b === V.bolumler.length - 1, once = bitti();
         KAYIT.olay("izle", { izBolum: b + 1, toplam: V.bolumler.length, sonuc: r, sureSn: Math.round((simdi() - t0) / 1000), sesli, altyazi: alt, tekrar: once });
         if (!once) store.set(iKey, son ? -1 : Math.max(store.get(iKey, 0), b + 1));
@@ -2649,6 +2651,69 @@
       ileri(() => setTab("hatirla"), "Hatırla'ya geç");
     }
     bolum(0);
+  }
+
+  // ---------- Konu → 🎬 Hızlı Tekrar ve 🎬 Animasyonlar (4 Aralık 2026, Kemal'in kararı) ----------
+  // Ödevden önce hızlı tekrar: önce bölümün animasyonu (1,25 kat), sonra bölümün sorusu (2 hak, ipucu; yanlışta zorla tekrar yok:
+  // "hemen soruyla başlarsak birkaç bilemeyince morali bozulur"). Öğren ilerlemesine ve tamamlanma işaretine yazmaz; yeni ses yok.
+  // Adres: #<konu>/hizli (sekme hatırlanmaz). Liste: #animasyon (ders.json "animasyon": true → başlıkta düğme; araclar/izle/uret.py ekler).
+  async function renderHizli(root) {
+    const id = S.konu, d = S.data, V = await izVeri(id);
+    if (!root.isConnected || S.konu !== id) return;
+    if (!V) { root.innerHTML = robotDer("Bu konunun animasyonu açılamadı. Sayfayı yenile.", "kucuk"); return; }
+    const n = V.bolumler.length, sonuc = {};
+    let t0 = 0;
+    root.innerHTML = `<section class="izt hzt"><div class="hzt-sec">${robotDer(`Bu konunun animasyonlarını <b>biraz daha hızlı</b> izleyeceğiz. Her bölümün sonunda tek bir soru var. İstersen hepsini izle, istersen bir bölüm seç.`, "buyuk")}
+      <div class="row hzt-hepsi"><button class="btn primary" data-hz-bas="0">▶ Hepsini izle (${n} bölüm)</button></div>
+      <div class="hzt-bolumler">${V.bolumler.map((b, i) => `<button class="btn ghost" data-hz-bas="${i}">${i + 1}. ${esc(b.baslik)}</button>`).join("")}</div></div>
+      <div class="kicker izt-baslik" id="hztBas"></div><div id="hztBox"></div><div class="izt-geri" id="hztGeri" aria-live="polite"></div>
+      <div class="row izt-alt"><button class="btn primary" id="hztDevam" hidden>Devam</button></div></section>`;
+    const box = $("#hztBox", root), geri = $("#hztGeri", root), devam = $("#hztDevam", root);
+    const bas = i => { $("#hztBas", root).innerHTML = `Bölüm ${i + 1} / ${n}: ${esc(V.bolumler[i].baslik)}<span class="izt-sayac">🎬 Hızlı Tekrar</span>`; };
+    function bolum(i) {
+      if (i >= n) return bitis();
+      const b0 = simdi(); bas(i); devam.hidden = true; geri.innerHTML = "";
+      izleOynat(box, id, d, i, { oto: true, tekrar: true, hizKat: IZT_HIZ, onCevap: r => {
+        if (!(i in sonuc)) { sonuc[i] = r; KAYIT.olay("izle-tekrar", { kaynakKonu: id, izBolum: i + 1, toplam: n, sonuc: r, hizli: true, sureSn: Math.round((simdi() - b0) / 1000) }); }
+        devam.textContent = i + 1 < n ? "Sonraki bölüm" : "Bitir"; devam.hidden = false;
+        devam.onclick = () => { devam.hidden = true; bolum(i + 1); };
+      } });
+    }
+    function bitis() {
+      SES.dur(); const k = Object.keys(sonuc).length, ilk = Object.values(sonuc).filter(r => r === 1).length;
+      KAYIT.olay("hizli-bitti", { toplam: k, ilk, sureSn: Math.round((simdi() - t0) / 1000) });
+      $("#hztBas", root).textContent = "Hızlı Tekrar bitti"; box.innerHTML = "";
+      geri.innerHTML = robotDer(`Tekrarı bitirdin! ${k} sorunun <b>${ilk}</b> tanesini ilk seferde bildin. ${ilk === k ? "Harika dikkat!" : "İpuçlarını da iyi kullandın."} Artık hazırsın.`, "buyuk");
+      devam.textContent = "Baştan izle"; devam.hidden = false; devam.onclick = () => renderHizli(root);
+    }
+    $$("[data-hz-bas]", root).forEach(x => x.onclick = () => {
+      $(".hzt-sec", root).remove(); t0 = simdi(); const b = +x.dataset.hzBas;
+      KAYIT.olay("hizli-basla", { izBolum: b + 1, toplam: n }); bolum(b);
+    });
+  }
+
+  async function openAnimasyon() {
+    SES.dur(); yazilidanCik();
+    S.konu = "animasyon"; S.data = null; S.durakAsil = null; S.botBaslik = "Animasyonlar"; renderNav();
+    if (location.hash.slice(1) !== "animasyon") history.replaceState(null, "", "#animasyon");
+    $$(".head-actions a").forEach(a => a.getAttribute("href") === "#animasyon" ? a.setAttribute("aria-pressed", "true") : a.removeAttribute("aria-pressed"));
+    $("#content").innerHTML = `<section class="konu-head"><div class="meta"><span>${esc(S.ders.ders)}</span><span class="pill">Hızlı tekrar</span></div>
+      <h2>🎬 Animasyonlar</h2></section><div class="panel" id="panel"><p class="ek">Yükleniyor…</p></div>`;
+    S.seritGuncelle && S.seritGuncelle(); S.onKonu && S.onKonu();
+    KAYIT.olay("konu-ac");
+    const konular = allTopics().filter(k => k.hazir && !isDurak(k));
+    await yukleKonular(konular.map(k => k.id));
+    if (S.konu !== "animasyon") return;
+    const izli = konular.filter(k => S.cache[k.id] && izSayi(S.cache[k.id]));
+    const p = $("#panel");
+    if (!izli.length) { p.innerHTML = robotDer("Bu derste henüz animasyonlu konu yok.", "kucuk"); return; }
+    const uniteler = [...new Set(izli.map(k => k.ui))];
+    p.innerHTML = `${robotDer("Ödevinden ya da dersten önce hızlıca tekrar et. <b>Konuyu seç</b>; animasyonu izle, her bölümün sonundaki soruyu cevapla.", "buyuk")}
+      ${uniteler.map(ui => `<section class="anim-unite"><div class="eyebrow">${esc(S.ders.uniteler[ui].ad)}</div>
+        <div class="anim-liste">${izli.filter(k => k.ui === ui).map(k => { const c = S.cache[k.id], n = izSayi(c);
+          return `<button type="button" class="anim-satir" data-anim="${esc(k.id)}"><span class="anim-no">${konuNoOf(k.id)}</span>
+            <span class="anim-ad"><b>${esc(k.baslik)}</b><small>${n} bölüm${izBitti(k.id, n - 1) ? " · Öğren'de izlendi ✓" : ""}</small></span><span class="anim-oyna">▶</span></button>`; }).join("")}</div></section>`).join("")}`;
+    $$("[data-anim]", p).forEach(b => b.onclick = () => { S.hizliAc = true; openKonu(b.dataset.anim, true); });
   }
 
   // Soru listesi: kapsanan konuların kendi sorularından (zorlanılan kavramlar önce, konulara dağıtılarak) + yeni sorular, sırayla karışık.
@@ -4448,6 +4513,7 @@
 
     let busy = false;
     async function send(text) {
+      if (S.konu === "animasyon") { input.value = ""; add("me", text); add("bot", `Önce listeden bir konu seç; o konudaki sorularını cevaplarım.`); return; }
       if (busy) return; busy = true; input.value = "";
       const h = hist[S.konu] = hist[S.konu] || [];
       h.push({ rol: "user", metin: text }); add("me", text); KAYIT.olay("robot-soru", { metin: kisa(text, 80) });
@@ -4776,7 +4842,7 @@
       : o.olay === "test-bitti" ? `<b>${o.tur === "tarama" ? "Tarama" : "Test"} bitti: ${o.ilk1}/${o.toplam} ilk denemede, ${o.sureDk} dk</b>` : o.olay === "test-basla" ? `${o.tur === "tarama" ? "Tarama" : "Test"} başladı (${o.toplam} soru)`
       : o.olay === "oyun" ? `Oyun bitti: ${esc(o.oyun)}${o.yanlis !== undefined ? ` · ${o.yanlis} yanlış dokunuş` : ""}${o.sureSn ? ` · ${o.sureSn} sn` : ""}` : o.olay === "oyun-ac" ? `Oyun: ${esc(o.oyun)}`
       : o.olay === "oyun-rastgele" ? `<b class="rp-k">Rastgele dokunuş (${esc(o.oyun)})</b>` : o.olay === "atlama" ? `<b class="rp-k">Öğren bitmeden Test'e geçti</b>`
-      : o.olay === "ogren-bitti" ? `<b>Öğren bitti</b>` : o.olay === "atolye-tur" ? `Okuma Atölyesi S${o.seviye}: ${o.dogru}/${o.toplam}`
+      : o.olay === "ogren-bitti" ? `<b>Öğren bitti</b>` : o.olay === "hizli-bitti" ? `<b>🎬 Hızlı Tekrar bitti: ${o.ilk}/${o.toplam} bölüm sorusu ilk seferde</b>` : o.olay === "hizli-basla" ? `🎬 Hızlı Tekrar başladı (${o.izBolum}. bölümden)` : o.olay === "atolye-tur" ? `Okuma Atölyesi S${o.seviye}: ${o.dogru}/${o.toplam}`
       : o.olay === "sinav-basla" ? `Sınav Provası başladı (${o.toplam} soru)` : o.olay === "sinav-bitti" ? `<b>Sınav Provası bitti: ${o.dogru}/${o.toplam} doğru${o.bos ? `, ${o.bos} boş` : ""}, ${o.sureDk} dk</b>`
       : o.olay === "sinav-soru" ? `${o.yeniden ? "Yeniden çözme" : "Sınav"} ${o.sonuc ? "✓" : o.bos ? "–" : "✗"} ${esc(o.soru || "")} <small>${esc((o.tur || "").replace("sinav-", ""))}${o.cevap ? ` · cevabı: ${esc(o.cevap)}` : ""}</small>`
       : o.olay === "hatirla" ? `Hatırla: ${esc(o.kavram)} → ${o.sonuc ? "hatırladım" : `<b class="rp-k">hatırlamadım</b>`}`
@@ -5329,7 +5395,7 @@
 
   function setTab(t) {
     const once = S.tab;
-    SES.dur(); S.tab = t; store.set(key("sekme:" + S.konu), t); // sekme her konu için ayrı hatırlanır
+    SES.dur(); S.tab = t; if (t !== "hizli") store.set(key("sekme:" + S.konu), t); // sekme her konu için ayrı hatırlanır (Hızlı Tekrar hariç)
     if (once !== t || !S.sekmeKayit) KAYIT.olay("sekme"); S.sekmeKayit = true;
     // Öğren bitmeden Test'e geçildiyse robot kibarca yönlendirir (veli ayarı "ogrenKilit" açıksa Test zaten kilitli)
     if (t === "test" && S.data && !isDurak(S.data) && !ogrenBitti(S.konu) && !document.body.classList.contains("sinif")) {
@@ -5340,7 +5406,7 @@
     if (S.durakAsil) S.data = t === "oyunlar" ? durakOyunVerisi(S.durakAsil) : S.durakAsil;   // Ara Durak oyunları birleşik veriyle çalışır
     $$(".tab").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === t));
     const p = $("#panel");
-    ({ ogren: renderOgren, bak: renderBak, tekrar: renderTekrar, test: renderTest, okuma: renderOkuma, hatirla: renderHatirla, izle: renderIzleTekrar, tarama: renderTarama, sinav: renderSinav, oyunlar: renderTekrar })[t](p);
+    ({ ogren: renderOgren, bak: renderBak, tekrar: renderTekrar, test: renderTest, okuma: renderOkuma, hatirla: renderHatirla, izle: renderIzleTekrar, hizli: renderHizli, tarama: renderTarama, sinav: renderSinav, oyunlar: renderTekrar })[t](p);
     S.seritGuncelle && S.seritGuncelle();
   }
 
@@ -5365,12 +5431,13 @@
         <button class="tab" role="tab" data-tab="ogren">${ICON.ogren}Öğren</button>
         <button class="tab" role="tab" data-tab="bak">${ICON.bak}Konuya Bak</button>
         <button class="tab" role="tab" data-tab="tekrar">${ICON.tekrar}Tekrar</button>
-        <button class="tab" role="tab" data-tab="test">${ICON.test}Test</button>${d.okuma ? `<button class="tab" role="tab" data-tab="okuma">${ICON.okuma}Oku ve Dinle</button>` : ""}</div></section>
+        <button class="tab" role="tab" data-tab="test">${ICON.test}Test</button>${d.okuma ? `<button class="tab" role="tab" data-tab="okuma">${ICON.okuma}Oku ve Dinle</button>` : ""}${izSayi(d) ? `<button class="tab" role="tab" data-tab="hizli">🎬 Hızlı Tekrar</button>` : ""}</div></section>
       <div class="panel" id="panel"></div>`;
     $$(".tab").forEach(b => b.onclick = () => setTab(b.dataset.tab));
     const db = $("[data-donus]"); if (db) db.onclick = () => { const id = S.donus; S.donus = null; openKonu(id, true); };
     const vb = $("[data-vade]"); if (vb) vb.onclick = () => openKonu(vb.dataset.vade, true);
     let sk = store.get(key("sekme:" + S.konu), "ogren"); if (sk === "okuma" && !d.okuma) sk = "ogren";
+    if (S.hizliAc) { S.hizliAc = false; if (izSayi(d)) sk = "hizli"; }   // #<konu>/hizli ya da Animasyonlar listesinden
     setTab(sk); // hiç açılmamış konu Öğren'den başlar
     S.onKonu && S.onKonu();
   }
@@ -5409,7 +5476,7 @@
     const t = allTopics().find(k => k.id === id && k.hazir); if (!t) return;
     yazilidanCik(); SES.dur();
     S.konu = id; S.unit = t.ui; S.botBaslik = null; renderNav(); store.set(key("son"), id);
-    $$(".head-actions a[href='#atolye']").forEach(a => a.removeAttribute("aria-pressed"));
+    $$(".head-actions a[href='#atolye'], .head-actions a[href='#animasyon']").forEach(a => a.removeAttribute("aria-pressed"));
     if (location.hash.slice(1) !== id) history.replaceState(null, "", "#" + id);
     try {
       if (!S.cache[id]) { const r = await fetch("konular/" + id + ".json", { cache: "no-cache" }); if (!r.ok) throw 0; S.cache[id] = await r.json(); }
@@ -5631,23 +5698,27 @@
     const applyClass = on => { document.body.classList.toggle("sinif", on); sb.setAttribute("aria-pressed", on); };
     applyClass(store.get("ela7:sinif", false));
     sb.onclick = () => { const on = !document.body.classList.contains("sinif"); store.set("ela7:sinif", on); applyClass(on); if (S.data && $("#panel")) setTab(S.tab); };
-    const yol = h => h === "rapor" ? openRapor() : h === "gunluk" && isEn() ? openGunluk() : h === "defter" && isEn() ? openDefter() : h === "atolye" && S.ders.atolye ? openAtolye() : yaziliVar() && yaziliBul(h) ? openYazili(yaziliBul(h).id) : openKonu(h, true);
+    const hizliYol = h => { const m = /^(u\d{1,2}k\d{1,2})\/hizli$/.exec(h || ""); return m ? m[1] : null; };
+    const yol = h => hizliYol(h) ? (S.hizliAc = true, openKonu(hizliYol(h), true)) : h === "animasyon" && S.ders.animasyon ? openAnimasyon() : h === "rapor" ? openRapor() : h === "gunluk" && isEn() ? openGunluk() : h === "defter" && isEn() ? openDefter() : h === "atolye" && S.ders.atolye ? openAtolye() : yaziliVar() && yaziliBul(h) ? openYazili(yaziliBul(h).id) : openKonu(h, true);
     addEventListener("hashchange", () => yol(location.hash.slice(1)));
     if (isEn()) $(".head-actions").insertAdjacentHTML("afterbegin", `<a class="head-btn" href="#gunluk">Günün Tekrarı</a><a class="head-btn" href="#defter">Kelime Defterim</a>`);
     if (S.ders.atolye) $(".head-actions").insertAdjacentHTML("afterbegin", `<a class="head-btn" href="#atolye">${ICON.okuma}Okuma Atölyesi</a>`);
+    if (S.ders.animasyon) $(".head-actions").insertAdjacentHTML("afterbegin", `<a class="head-btn" href="#animasyon">🎬 Animasyonlar</a>`);
     if (yaziliVar()) { const l = S.ders.yazili, tek = l.length === 1 || !l.some(y => y.hash);
       (tek ? [l[l.length - 1]] : l).slice().reverse().forEach(y => $(".head-actions").insertAdjacentHTML("afterbegin", `<a class="head-btn yz-btn" href="#${tek ? "yazili" : yaziliHash(y)}">${ICON.test}${esc(y.dugme || "Yazılıya Hazırlık")}</a>`)); }
     $$(".head-actions a").forEach(l => l.onclick = e => { const h = l.getAttribute("href").slice(1); if (location.hash.slice(1) === h) { e.preventDefault(); yol(h); } });
     const ready = allTopics().filter(k => k.hazir);
     // Adreste konu varsa o açılır. Yoksa "kaldığın yer": son çalışılan konu; o tamamlandıysa sıradaki tamamlanmamış konu (11 Kasım 2026, Kemal'in kararı).
-    const hashKonu = ready.find(k => k.id === location.hash.slice(1));
+    const hashId = hizliYol(location.hash.slice(1)) || location.hash.slice(1);
+    if (hizliYol(location.hash.slice(1))) S.hizliAc = true;
+    const hashKonu = ready.find(k => k.id === hashId);
     const kal = !hashKonu && ready.length ? kaldiginYer(ready) : null;
     if (kal && kal.sekme) store.set(key("sekme:" + kal.k.id), kal.sekme);
     const first = hashKonu ? hashKonu.id : kal ? kal.k.id : null;
     setupYan(); renderNav(); setupBot(); setupSerit();
     const ozel = location.hash.slice(1);
     KDB.temizle();
-    if (ozel === "rapor" || (isEn() && (ozel === "gunluk" || ozel === "defter")) || (S.ders.atolye && ozel === "atolye") || (yaziliVar() && yaziliBul(ozel))) yol(ozel);
+    if (ozel === "rapor" || (S.ders.animasyon && ozel === "animasyon") || (isEn() && (ozel === "gunluk" || ozel === "defter")) || (S.ders.atolye && ozel === "atolye") || (yaziliVar() && yaziliBul(ozel))) yol(ozel);
     else { document.documentElement.classList.remove("yz-yukle"); if (first) openKonu(first, false).then(() => kal && kalYerNot(kal)); else $("#content").innerHTML = `<div class="notice">Henüz eklenmiş konu yok.</div>`; }
     // KOC.plan (oturum başı "önce şuna bakalım mı?" önerisi) kaldırıldı: tek öneri "kaldığın yer" notudur; tekrar zamanı gelen Ara Durak başlıktaki şeritte ve menü rozetinde görünür.
     if (BULUT.bilgi()) {

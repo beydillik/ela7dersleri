@@ -4,6 +4,7 @@
  "sinif": "7. Sınıf",
  "donem": "1. Dönem",
  "okuPilot": true,
+ "animasyon": true,
  "bot": {
   "ad": "Kuark",
   "ses": {"model": "google/gemini-3.8-flash-lite-tts", "ses": "Puck", "talimat": "Sıcak, neşeli ve sabırlı bir robot öğretmen gibi konuş. 12 yaşında bir çocuğa anlatıyorsun: Türkçe, net ve doğal oku.", "hiz": 1.1},

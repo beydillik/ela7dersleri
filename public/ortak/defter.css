@@ -1915,3 +1915,17 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .izt-alt { justify-content: flex-end; margin-top: 10px; }
 .rp-hiz { margin-top: 10px; align-items: center; justify-content: space-between; cursor: default; }
 .rp-hiz select { font: inherit; padding: 6px 8px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: inherit; flex: none; }
+
+/* 🎬 Hızlı Tekrar (konu sekmesi) ve Animasyonlar listesi (#animasyon) — 4 Aralık 2026 */
+.hzt-hepsi { margin: 10px 0 8px; }
+.hzt-bolumler { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 6px; }
+.hzt-bolumler .btn { font-size: .92rem; }
+.anim-unite { margin: 18px 0 6px; }
+.anim-liste { display: grid; gap: 8px; margin-top: 6px; }
+.anim-satir { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; padding: 10px 14px; border-radius: 14px;
+  border: 2px solid var(--line); background: var(--surface); color: inherit; font: inherit; cursor: pointer; }
+.anim-satir:hover, .anim-satir:focus-visible { border-color: var(--accent); outline: none; }
+.anim-no { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; background: var(--accent); color: #fff; }
+.anim-ad { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.anim-ad small { opacity: .7; }
+.anim-oyna { flex: none; font-size: 1.1rem; color: var(--accent); }
