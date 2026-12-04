@@ -1870,6 +1870,19 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
   .iz-sahne .iz-agir .iz-akis { animation-duration: 2.4s; }
   .iz-sahne .iz-hizli .iz-akis { animation-duration: .3s; }
 }
+/* Solunum (Fen u3k7): .sis = soluk alma (akciğer ve kaburgalar genişler, diyafram düzleşir); .iz-nefes sakin, .iz-nefes-h hızlı sürekli nefes */
+.iz-sahne .akc-sis { transform-box: fill-box; transform-origin: 50% 0%; transition: transform 1.3s ease-in-out; }
+.iz-sahne .sis .akc-sis { transform: scale(1.05, 1.07); }
+.iz-sahne .dyf { transform-box: fill-box; transform-origin: 50% 100%; transition: transform 1.3s ease-in-out; }
+.iz-sahne .sis .dyf { transform: scaleY(.3); }
+@media (prefers-reduced-motion: no-preference) {
+  .iz-sahne .iz-nefes .akc-sis { animation: izNefesA 4s ease-in-out infinite; }
+  .iz-sahne .iz-nefes .dyf { animation: izNefesD 4s ease-in-out infinite; }
+  .iz-sahne .iz-nefes-h .akc-sis { animation: izNefesA 1.1s ease-in-out infinite; }
+  .iz-sahne .iz-nefes-h .dyf { animation: izNefesD 1.1s ease-in-out infinite; }
+}
+@keyframes izNefesA { 0%, 100% { transform: scale(1, 1); } 40% { transform: scale(1.05, 1.07); } }
+@keyframes izNefesD { 0%, 100% { transform: scaleY(1); } 40% { transform: scaleY(.3); } }
 /* İzle'li konunun kavram kartı (2. tur): animasyon karesi + Kuark okur */
 .iz-kart .info-grid { grid-template-columns: minmax(220px, 360px) 1fr; }
 .iz-kare { display: grid; gap: 8px; justify-items: center; }
