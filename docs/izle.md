@@ -62,11 +62,11 @@ animasyonla verilsin; ardından Öğren eskisi gibi kavram kartlarıyla devam et
 
 ## Ara Durak → Hatırla ve İzle (3 Aralık 2026)
 - Kapsanan konulardan en az biri İzle'liyse Ara Durak'ta **🎬 Hatırla ve İzle** sekmesi çıkar ve varsayılan açılış odur (zorunlu değil; Hatırla'ya geçilebilir).
-- Her bölüm için önce **soru** (animasyon oynamadan, bölümün başlangıç sahnesinde; `tekrarSahne: <bölüm no>` verilirse o bölümün sahnesinde — kendi sahnesi cevabı ele veriyorsa, ör. u3k1 mide).
-  İlk seferde doğru → **özet** (`ozet: [adım sıraları]`; yoksa "Akılda kalsın" adımları + son adım). Değilse bölüm baştan oynar, soru yeniden sorulur.
+- **4 Aralık 2026'dan beri önce özet, sonra soru** (Kemal'in onayı; her yerde tek kural: önce izle, sonra soru — hemen soruyla başlayınca birkaç bilemeyen Ela'nın morali bozuluyor). Her bölümde önce **özet** oynar (`ozet: [adım sıraları]`; yoksa "Akılda kalsın" adımları + son adım; oynanmayan adımlar sahneye anında uygulanır), sonda bölümün **sorusu** gelir (Hızlı Tekrar'daki gibi bölüm sonu sahnesinde; parıltı kapanır, dokunma sorusunda `e-`/`l-` yazıları gizlenir). İlk seferde doğru değilse (ipucuyla doğru dahil) bölümün tamamı oynar, soru yeniden sorulur.
+  - Eski akış (3–4 Aralık): soru animasyonsuz, başlangıç sahnesinde (`tekrarSahne`) sorulurdu. `tekrarSahne` artık Ara Durak'ta kullanılmıyor; verideki alan zararsız, motorda `soruOnce` seçeneği duruyor.
 - Hız: Veli hızının 1,15 katı (1,1 × 1,15 ≈ 1,25), animasyon süreleri ve adım araları da. Yeni ses gerekmez (konunun kendi cümleleri).
-- Kayıt `izle-tekrar` (kaynakKonu, izBolum, sonuc, sonra, tam, sureSn). Konunun İzle ilerlemesine (`izle:<konu>`) yazmaz.
-- Yeni İzle'li konu yazarken: her bölüme 2–3 adımlık `ozet` (bilgiyi taşıyan adımlar, "Akılda kalsın" dahil); soru bölümün başlangıç sahnesinde cevabı ele veriyorsa `tekrarSahne`.
+- Kayıt `izle-tekrar` (kaynakKonu, izBolum, sonuc = özetten sonraki ilk cevap, sonra, tam, sureSn; 3–4 Aralık kayıtlarında sonuc animasyonsuz sorulan sorunundur). Konunun İzle ilerlemesine (`izle:<konu>`) yazmaz.
+- Yeni İzle'li konu yazarken: her bölüme 2–3 adımlık `ozet` (bilgiyi taşıyan adımlar, "Akılda kalsın" dahil). Özet sorunun cevabını tek başına söylemek zorunda değil: bilemezse bölümün tamamı oynar. Bölüm sonu sahnesi cevabı ele vermemeli (zaten Öğren'deki İzle kuralı).
 - Test: `python3 araclar/izle/test_izle_tekrar.py <kod> <durak>`.
 
 ## Ses kuralları (3 Aralık 2026)

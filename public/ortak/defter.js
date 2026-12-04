@@ -258,7 +258,7 @@
       "test-basla": "Test ya da Ara Durak taraması başladı", "test-bitti": "Test ya da tarama bitti (ilk1/ilk2/ilk0 ilk deneme sonuçları)",
       "oyun-ac": "Tekrar oyunu açıldı", oyun: "Oyun turu bitti (yanlis = yanlış dokunuş sayısı)", "oyun-rastgele": "Oyunda 1,5 sn'den kısa arayla art arda yanlış dokunuş",
       robot: "Robot (Hece, Kuark…) bir uyarı ya da yönlendirme gösterdi", "robot-cevap": "Ela robot mesajındaki bir düğmeye dokundu",
-      "robot-soru": "Ela robota (yapay zekâ) bir soru yazdı", "izle-tekrar": "Ara Durak Hatırla ve İzle'de bir animasyon bölümü (kaynakKonu, izBolum/toplam; sonuc: animasyonu izlemeden önce sorulan sorunun sonucu 1 ilk seferde, 2 ipucuyla, 0 gösterildi; 1 ise kısa özet izlendi; değilse bölüm baştan izlendi (tam: true) ve soru yeniden soruldu, sonra: o ikinci sonuç; sureSn; hizli: true → konudaki Hızlı Tekrar: önce bölüm 1,25 kat hızla izlendi, sonra soru; sonra/tam yok)", hatirla: "Ara Durak Hatırla'da kartı açıp kendi değerlendirdi (sonuc 1 hatırladım, 0 hatırlamadım; kaynakKonu kavramın konusu)", "atolye-tur": "Okuma Atölyesi turu bitti", "rapor-ac": "Veli raporu açıldı", "sinav-basla": "Sınav Provası başladı", "sinav-bitti": "Sınav Provası bitti (dogru/toplam/bos, sureDk)",
+      "robot-soru": "Ela robota (yapay zekâ) bir soru yazdı", "izle-tekrar": "Ara Durak Hatırla ve İzle'de bir animasyon bölümü (kaynakKonu, izBolum/toplam; 4 Aralık 2026'dan beri önce kısa özet izlenir, sonra soru: sonuc 1 ilk seferde, 2 ipucuyla, 0 gösterildi; 1 değilse bölüm baştan izlendi (tam: true) ve soru yeniden soruldu, sonra: o ikinci sonuç; 3–4 Aralık 2026 kayıtlarında soru özetten önce, animasyonsuz sorulmuştu; sureSn; hizli: true → konudaki Hızlı Tekrar: önce bölüm 1,25 kat hızla izlendi, sonra soru; sonra/tam yok)", hatirla: "Ara Durak Hatırla'da kartı açıp kendi değerlendirdi (sonuc 1 hatırladım, 0 hatırlamadım; kaynakKonu kavramın konusu)", "atolye-tur": "Okuma Atölyesi turu bitti", "rapor-ac": "Veli raporu açıldı", "sinav-basla": "Sınav Provası başladı", "sinav-bitti": "Sınav Provası bitti (dogru/toplam/bos, sureDk)",
       "hata-neden": "Cevabı gösterilen yanlıştan sonra Ela 'Neden yanlış yaptın?' sorusuna cevap verdi (sureSn: yanlıştan seçime kadar geçen süre)",
       "hata-acele": "Yanlıştan sonra açıklamayı okumadan ileri düğmesine dokundu (robot uyardı)",
       "sinav-inceleme": "Sınav Provası'ndan sonra yanlışlarını tek tek incelemeyi bitirdi", "sinav-yeniden": "Sınav Provası'nın yanlışlarını yeniden çözdü (dogru/toplam)",
@@ -1213,7 +1213,8 @@
 
   // Bir bölümü oynatır. o.oto: hemen başla (dokunuşla gelindi); o.klip [ilk, son]: kartta kısa parça (soru yok); o.onDone: soru bitti.
   // Ara Durak tekrarı (Hatırla ve İzle): o.hizKat ses + animasyon hız çarpanı; o.sira klipte yalnız oynanacak adımlar (ötekiler anında uygulanır);
-  // o.soruOnce: animasyon oynamadan bölüm sonu sahnesinde soru sorulur, ilerleme yazılmaz, cevap o.onCevap(1/2/0)'a gider.
+  // o.soruOnce: animasyon oynamadan başlangıç sahnesinde soru sorulur, ilerleme yazılmaz, cevap o.onCevap(1/2/0)'a gider (4 Aralık 2026'dan beri kullanılmıyor).
+  // o.sira + o.tekrar: Ara Durak özeti (yalnız seçili adımlar oynar, sonda soru).
   // o.tekrar (konudaki Hızlı Tekrar): bölüm oynar, sonra soru; ilerleme yazılmaz, cevap o.onCevap'a gider.
   async function izleOynat(box, konu, d, b, o = {}) {
     if (!box.isConnected) return;
@@ -2608,8 +2609,9 @@
   }
 
   // ---------- Ara Durak → Hatırla ve İzle (3 Aralık 2026, Kemal'in onayı) ----------
-  // Kapsanan İzle'li konuların her bölümü için: önce bölümün sorusu (animasyonsuz; hatırlayarak), sonra
-  // ilk seferde doğruysa kısa özet (izle verisinde bolum.ozet; yoksa "Akılda kalsın" + son adım), değilse bölümün tamamı ve soru yeniden.
+  // Kapsanan İzle'li konuların her bölümü için (4 Aralık 2026'dan beri, Kemal'in onayı: her yerde önce izle, sonra soru):
+  // önce kısa özet (izle verisinde bolum.ozet; yoksa "Akılda kalsın" + son adım; oynanmayan adımlar sahneye anında), sonda bölümün sorusu;
+  // ilk seferde doğru değilse bölümün tamamı oynar ve soru yeniden sorulur. Soru, Hızlı Tekrar'daki gibi bölüm sonu sahnesinde.
   // Tekrar hızlı: ses ve animasyon normal hızın 1,15 katı (1,1 × 1,15 ≈ 1,25). Yeni ses gerekmez: hepsi konunun kendi cümleleri.
   const IZT_HIZ = 1.15;
   const durakIzleVar = d => (d.kapsar || []).some(id => S.cache[id] && S.cache[id].izle);
@@ -2620,7 +2622,7 @@
     if (!root.isConnected) return;
     if (!liste.length) { root.innerHTML = robotDer("Bu durağın konularında animasyon yok.", "kucuk"); return; }
     const sonuc = [];
-    root.innerHTML = `<section class="izt">${robotDer(`Konuların animasyonlarını hatırlayalım. Önce <b>sorunun cevabını aklından bul</b>; bilirsen kısa bir özet izlersin, bilemezsen o bölümü birlikte baştan izleriz. Bu tekrar biraz daha hızlı.`, "buyuk")}
+    root.innerHTML = `<section class="izt">${robotDer(`Konuların animasyonlarını hatırlayalım. Her bölümün önce <b>kısa özetini</b> izleyeceksin, sonra tek bir soru gelecek. Bilemezsen o bölümü birlikte baştan izleriz. Bu tekrar biraz daha hızlı.`, "buyuk")}
       <div class="kicker izt-baslik" id="iztBas"></div><div id="iztBox"></div><div class="izt-geri" id="iztGeri" aria-live="polite"></div>
       <div class="row izt-alt"><button class="btn primary" id="iztDevam" hidden>Devam</button></div></section>`;
     const box = $("#iztBox", root), geri = $("#iztGeri", root), devam = $("#iztDevam", root);
@@ -2629,19 +2631,14 @@
     const kaydet = (x, r, sonra, tam, t0) => { sonuc.push(r); KAYIT.olay("izle-tekrar", { kaynakKonu: x.id, izBolum: x.b + 1, toplam: x.V.bolumler.length, sonuc: r, sonra, tam, sureSn: Math.round((simdi() - t0) / 1000) }); };
     function bolum(i) {
       if (i >= liste.length) return bitis();
-      const x = liste[i], t0 = simdi();
-      bas(x, "Hatırla"); devam.hidden = true; geri.innerHTML = "";
-      izleOynat(box, x.id, x.k, x.b, { oto: true, soruOnce: true, hizKat: IZT_HIZ, onCevap: r => {
-        if (r === 1) {
-          geri.innerHTML = robotDer("Harika, hatırladın! Şimdi kısa özetini izle.", "kucuk");
-          setTimeout(() => { if (!box.isConnected) return; bas(x, "Özet"); izleOynat(box, x.id, x.k, x.b, { oto: true, klip: [0, x.bol.adimlar.length], sira: izOzet(x.bol), hizKat: IZT_HIZ,
-            onDone: () => { kaydet(x, 1, null, false, t0); ileri(() => bolum(i + 1), i + 1 < liste.length ? "Sonraki bölüm" : "Bitir"); } }); }, 1400);
-          return;
-        }
+      const x = liste[i], t0 = simdi(), son = i + 1 < liste.length ? "Sonraki bölüm" : "Bitir";
+      bas(x, "Özet"); devam.hidden = true; geri.innerHTML = "";
+      izleOynat(box, x.id, x.k, x.b, { oto: true, tekrar: true, sira: izOzet(x.bol), hizKat: IZT_HIZ, onCevap: r => {
+        if (r === 1) { kaydet(x, 1, null, false, t0); geri.innerHTML = robotDer("Harika, hatırladın!", "kucuk"); ileri(() => bolum(i + 1), son); return; }
         geri.innerHTML = robotDer("Bu bölümü birlikte baştan izleyelim; sonra soruyu yeniden soracağım.", "kucuk");
-        setTimeout(() => { if (!box.isConnected) return; bas(x, "Baştan izle"); izleOynat(box, x.id, x.k, x.b, { oto: true, klip: [0, x.bol.adimlar.length], hizKat: IZT_HIZ,
-          onDone: () => { geri.innerHTML = ""; bas(x, "Tekrar soru"); izleOynat(box, x.id, x.k, x.b, { oto: true, soruOnce: true, hizKat: IZT_HIZ,
-            onCevap: r2 => { kaydet(x, r, r2, true, t0); ileri(() => bolum(i + 1), i + 1 < liste.length ? "Sonraki bölüm" : "Bitir"); } }); } }); }, 1800);
+        setTimeout(() => { if (!box.isConnected) return; geri.innerHTML = ""; bas(x, "Baştan izle");
+          izleOynat(box, x.id, x.k, x.b, { oto: true, tekrar: true, hizKat: IZT_HIZ,
+            onCevap: r2 => { kaydet(x, r, r2, true, t0); ileri(() => bolum(i + 1), son); } }); }, 1800);
       } });
     }
     function bitis() {

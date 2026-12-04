@@ -1,7 +1,7 @@
 """Ara Durak → Hatırla ve İzle testi (Playwright; 3 Aralık 2026). Önce: cd public && python3 -m http.server 8765 &
 Kullanım: python3 araclar/izle/test_izle_tekrar.py <kod> <durak>   (ör. fen1 u3t1)
-Denetler: İzle'li konusu olan durakta sekme var ve varsayılan açılış; her bölümde önce soru (animasyon oynamadan);
-ilk bölüm doğru → yalnız özet adımları okunur; ikinci bölüm iki yanlış → bölüm baştan oynar, soru yeniden sorulur;
+Denetler: İzle'li konusu olan durakta sekme var ve varsayılan açılış; her bölümde önce özet (yalnız özet adımları okunur), sonra soru
+(4 Aralık 2026); ilk bölüm doğru → sonraki bölüm; ikinci bölüm iki yanlış → bölüm baştan oynar, soru yeniden sorulur;
 tekrar hızı (1,15 kat); bitişte sayım ve Hatırla'ya geçiş; izle-tekrar kaydı; ilerleme (izle:<konu>) yazılmaz; konsol hatası yok."""
 import json, os, sys
 from playwright.sync_api import sync_playwright
@@ -49,16 +49,19 @@ with sync_playwright() as pw:
     page.add_init_script(SES)
     page.goto(f"http://localhost:8765/{KOD}/#{DURAK}"); page.wait_for_selector("#panel")
     ok("Hatırla ve İzle sekmesi var ve varsayılan açık", page.is_visible("[data-tab=izle]") and page.get_attribute("[data-tab=izle]", "aria-selected") == "true")
-    page.wait_for_selector(".iz-soru:not([hidden])")
-    ok("Bölüm 1: önce soru, animasyon oynamadı (adım cümlesi okunmadı)", not any(a["s"] in page.evaluate("window.__soz") for a in BL[0][2]["adimlar"]))
-    page.evaluate("window.__soz = []")
-    cevapla(page, BL[0][2]); page.wait_for_selector("#iztDevam:not([hidden])", timeout=60000)
+    page.wait_for_selector(".iz-soru:not([hidden])", timeout=60000)
     soz = page.evaluate("window.__soz"); oz = BL[0][2].get("ozet")
     oynanan = [i for i, a in enumerate(BL[0][2]["adimlar"]) if any(a["s"] == s for s in soz)]
-    ok(f"Bölüm 1 doğru → yalnız özet adımları okundu {oynanan}", oynanan == oz, f"beklenen {oz}")
+    ok(f"Bölüm 1: soru gelmeden önce yalnız özet adımları okundu {oynanan}", oz and oynanan == oz, f"beklenen {oz}")
+    ok("Bölüm 1: sekmede 'Özet' yazıyor", "Özet" in page.inner_text("#iztBas"))
     hz = page.evaluate("window.__hiz")
-    ok("Tekrar hızı 1,15 kat", all(abs(h - .95 * 1.15) < 1e-6 for h in hz[-len(oynanan):]), str(hz[-3:]))
-    page.click("#iztDevam"); page.wait_for_selector(".iz-soru:not([hidden])")
+    ok("Tekrar hızı 1,15 kat", all(abs(h - .95 * 1.15) < 1e-6 for h in hz), str(hz[-3:]))
+    cevapla(page, BL[0][2]); page.wait_for_selector("#iztDevam:not([hidden])", timeout=20000)
+    ok("Bölüm 1 doğru → bölüm baştan oynamadı", "Baştan" not in page.inner_text("#iztBas"))
+    page.evaluate("window.__soz = []")
+    page.click("#iztDevam"); page.wait_for_selector(".iz-soru:not([hidden])", timeout=60000)
+    oz2 = BL[1][2].get("ozet"); soz = page.evaluate("window.__soz")
+    ok("Bölüm 2: önce özet, sonra soru", oz2 and [i for i, a in enumerate(BL[1][2]["adimlar"]) if any(a["s"] == s for s in soz)] == oz2)
     page.evaluate("window.__soz = []")
     cevapla(page, BL[1][2], False); page.wait_for_timeout(300); cevapla(page, BL[1][2], False)
     page.wait_for_selector(".iz-soru:not([hidden])", state="detached", timeout=10000)
@@ -67,7 +70,7 @@ with sync_playwright() as pw:
     ok("Bölüm 2 iki yanlış → bölümün bütün adımları oynadı, soru yeniden geldi", all(any(a["s"] == s for s in soz) for a in BL[1][2]["adimlar"]))
     cevapla(page, BL[1][2]); page.wait_for_selector("#iztDevam:not([hidden])", timeout=20000); page.click("#iztDevam")
     for id_, i, bl in BL[2:]:
-        page.wait_for_selector(".iz-soru:not([hidden])", timeout=20000); cevapla(page, bl)
+        page.wait_for_selector(".iz-soru:not([hidden])", timeout=90000); cevapla(page, bl)
         try: page.wait_for_selector("#iztDevam:not([hidden])", timeout=60000)
         except Exception:
             print("TAKILDI", repr([id_, i, page.inner_text("#iztBas"), page.inner_text("#iztGeri")[:100], page.evaluate("window.__soz.slice(-3)"), page.inner_text(".iz-soru")[:200] if page.query_selector(".iz-soru") else None])); raise
