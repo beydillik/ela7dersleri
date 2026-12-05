@@ -98,3 +98,9 @@ Amaç: Ela ödevden önce yalnız ödevin konusunu hızlıca tekrar etsin (büt�
 - Öğren ilerlemesine (`izle:<konu>`, `ogren-bitti`) ve tamamlanma işaretine yazmaz. Yeni ses/animasyon gerekmez.
 - Kayıt: `izle-tekrar` (`hizli: true`, `bolum: "hizli"`), `hizli-basla` (izBolum), `hizli-bitti` (toplam, ilk, sureSn); Veli Paneli olay listesinde görünür.
 - Test: `python3 araclar/izle/test_hizli.py <kod> <konu> [<izlesiz konu>] [<animasyonsuz ders>]` (ör. `fen1 u3k10 u1k1 tr1`).
+
+## Sesli kart — bütün dersler (5 Aralık 2026)
+- Kemal'in onayı: Öğren'de her kavram kartını dersin robotu okur, okunan cümle sarı; ilk okumada Devam okuma bitince açılır (Öğren bir kez bittiyse ve sınıf modunda beklemez). İzle'li konuda her zaman; ötekilerde Veli Paneli → Ayarlar → "Kavram kartlarını robot okusun" (`kartOku`, varsayılan açık). Kapalıysa eski düzen (Dinle düğmesi, `kartBekle`).
+- İzle'siz konuda kartın kendi çizimi kalır; ses tarayıcıdan (ücretsiz). Düğme yazısı robotun adıyla ("Lekle okusun").
+- İngilizce derslerde kavram adı ve `{{…}}` parçaları en-US sesiyle (SES.konus → karma). `sesCumleler` `{{…}}` ve `[[…]]` içinde cümle bölmez (Fen'in ses dosyalarıyla uyum korunur: `uret.py --say` eksik 0).
+- Test: `python3 araclar/izle/test_kart_oku.py <kod> <konu>` (açık + kapalı ayar).

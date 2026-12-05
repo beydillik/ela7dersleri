@@ -124,11 +124,12 @@
   const sesMetin = s => plain(s).replace(/\s+/g, " ").trim();
   const sesCumleler = s => {
     const t = String(s || "").trim().split(/\s+/).filter(Boolean), out = []; let c = [];
-    t.forEach((w, i) => { c.push(w); const n = t[i + 1]; if (/[.!?…]["”)]?$/.test(w) && (!n || /^[A-ZÇĞİÖŞÜÂÎÛ0-9"“(]/.test(n))) { out.push(c.join(" ")); c = []; } });
+    const acik = x => (x.split("{{").length - x.split("}}").length) || (x.split("[[").length - x.split("]]").length);   // {{İngilizce}} ve [[kesir]] içinde bölme
+    t.forEach((w, i) => { c.push(w); const n = t[i + 1]; if (/[.!?…]["”)\]}]*$/.test(w) && (!n || /^[A-ZÇĞİÖŞÜÂÎÛ0-9"“({]/.test(n)) && !acik(c.join(" "))) { out.push(c.join(" ")); c = []; } });
     if (c.length) out.push(c.join(" "));
     return out;
   };
-  const kartCumleler = k => [`${k.ad}.`, ...sesCumleler(k.aciklama), ...sesCumleler(k.ek || ""), `Akılda kalsın: ${String(k.akilda || "").trim().replace(/[.!?…]+$/, "")}.`];
+  const kartCumleler = k => [isEn() ? `{{${k.ad}}}.` : `${k.ad}.`, ...sesCumleler(k.aciklama), ...sesCumleler(k.ek || ""), `Akılda kalsın: ${String(k.akilda || "").trim().replace(/[.!?…]+$/, "")}.`];
   const sha1hex = async s => [...new Uint8Array(await crypto.subtle.digest("SHA-1", new TextEncoder().encode(s)))].slice(0, 8).map(x => x.toString(16).padStart(2, "0")).join("");
   const SES = {
     liste: undefined, au: null, calisan: 0, eksik: new Set(),
@@ -157,6 +158,7 @@
       const sessiz = () => { if (o.sessiz) o.sessiz(); setTimeout(() => bit(false), sure); };
       const tarayici = () => {
         if (!tts.voice) return sessiz();
+        if (/\{\{/.test(metin)) return karma();
         let basladi = false;
         const u = new SpeechSynthesisUtterance(mathSay(m));
         u.voice = tts.voice; u.lang = tts.voice.lang.replace("_", "-"); u.rate = (o.hiz || .95) * (o.hizKat || 1);
@@ -165,6 +167,18 @@
         speechSynthesis.cancel(); speechSynthesis.speak(u);
         setTimeout(() => { if (!basladi && !bitti1 && c === SES.calisan) { speechSynthesis.cancel(); sessiz(); } }, 2500);   // ses başlamadı (izin yok)
         setTimeout(() => bit(true), sure * 2.5 + 4000);   // onend gelmeyen tarayıcılar
+      };
+      const karma = () => {   // Türkçe + {{İngilizce}} (İngilizce derslerin kartları): parçalar sırayla, İngilizcesi ABD sesiyle
+        const P = String(metin).split(EN_RE).map((p, i) => ({ en: i % 2 === 1, t: (i % 2 ? plain(p) : mathSay(plain(p))).trim() })).filter(p => /[\p{L}\p{N}]/u.test(p.t));
+        if (!P.length) return sessiz();
+        speechSynthesis.cancel(); let basladi = false;
+        P.forEach((p, j) => { const v = p.en ? (tts.en || tts.voice) : tts.voice, u = new SpeechSynthesisUtterance(p.t);
+          u.voice = v; u.lang = v.lang.replace("_", "-"); u.rate = (p.en ? .85 : (o.hiz || .95)) * (o.hizKat || 1);
+          if (j === 0) u.onstart = () => { basladi = true; if (o.basladi) o.basladi(); };
+          if (j === P.length - 1) u.onend = u.onerror = () => { if (c === SES.calisan) setTimeout(() => bit(true), 200); };
+          speechSynthesis.speak(u); });
+        setTimeout(() => { if (!basladi && !bitti1 && c === SES.calisan) { speechSynthesis.cancel(); sessiz(); } }, 2500);
+        setTimeout(() => bit(true), sure * 2.5 + 4000);
       };
       SES.dosya(m).then(url => {
         if (c !== SES.calisan) return;
@@ -420,7 +434,7 @@
   // Veli ayarları (Veli Paneli'nden değiştirilir; bağlı cihazda buluttan gelir). Varsayılan = Normal mod.
   // Ayarı hiç yapılmamış ve bağlı olmayan cihaz (öğretmen, arkadaş) her zaman Normal moddadır.
   const AYAR_VARSAYILAN = { mod: "normal", robotUyari: true, sikBekle: false, oyunKilit: false, ogrenKilit: false, hataDur: true, sinavAnlik: true,
-    kartBekle: false, hedefliTekrar: false, tamamEsik: 80, menu: "acik", onAdim: {}, isaretler: [], kuarkIsaret: true, sesHiz: 0 };
+    kartBekle: false, hedefliTekrar: false, tamamEsik: 80, menu: "acik", onAdim: {}, isaretler: [], kuarkIsaret: true, kartOku: true, sesHiz: 0 };
   // Bağlı (Ela'nın) cihazında, veli henüz mod seçmemişse (ayarda "mod" alanı yoksa) varsayılan Destekli'dir (Kemal'in kararı, 25 Ekim 2026).
   // Bağlı olmayan cihaz (öğretmen, arkadaş) ayarı yoksa Normal'dir.
   const ayarCoz = (a, bagli) => { a = a || {}; const eski = bagli && !a.mod;
@@ -1051,15 +1065,17 @@
           <h3 style="color:${esc(k.renk || "inherit")}"><span data-okc="0">${esc(k.ad)}</span></h3>
           <p class="big">${ac}</p>${ek ? `<p class="ek">${ek}</p>` : ""}
           <div class="row"><span class="key"><b>Akılda kalsın</b><span data-okc="${i + 1}">${rx(k.akilda)}</span></span>
-          <button type="button" class="listen iz-oku" data-kart-oku>${ICON.ses}Kuark okusun</button></div>
+          <button type="button" class="listen iz-oku" data-kart-oku>${ICON.ses}${esc(botAd())} okusun</button></div>
           </div></div>${nav(k.soru ? "Anladım, soru gelsin" : "Devam")}</div>`;
       } else if (st.t === "bilgi") {
-        const k = d.kavramlar[st.k];
-        html = `<div class="stage"><div class="info-grid">${k.svg}<div class="stage-body">
+        const k = d.kavramlar[st.k], oku = kartOkuVar(d);   // sesli kart (5 Aralık 2026): robot kartı okur, okunan cümle sarı
+        let i = 0; const cs = s => oku ? sesCumleler(s).map(c => `<span data-okc="${++i}">${rx(c)}</span>`).join(" ") : rx(s);
+        const ac = cs(k.aciklama), ek = k.ek ? cs(k.ek) : "";
+        html = `<div class="stage${oku ? " iz-kart" : ""}"><div class="info-grid">${k.svg}<div class="stage-body">
           <div class="kicker">Kavram ${st.k + 1} / ${d.kavramlar.length}</div>
-          <h3 style="color:${esc(k.renk || "inherit")}"${isEn() ? ' lang="en"' : ""}>${adHTML(k, true)}</h3>
-          <p class="big">${rx(k.aciklama)}</p>${formulHTML(k.formul)}${k.ek ? `<p class="ek">${rx(k.ek)}</p>` : ""}${ornekHTML(k)}
-          <div class="row"><span class="key"><b>Akılda kalsın</b>${rx(k.akilda)}</span>${listenBtn(kSay(k))}</div>
+          <h3 style="color:${esc(k.renk || "inherit")}"${isEn() ? ' lang="en"' : ""}>${oku ? `<span data-okc="0">${esc(k.ad)}</span>${isEn() ? enBtns(k.ad, true) + recBtn(k.ad) : ""}` : adHTML(k, true)}</h3>
+          <p class="big">${ac}</p>${formulHTML(k.formul)}${ek ? `<p class="ek">${ek}</p>` : ""}${ornekHTML(k)}
+          <div class="row"><span class="key"><b>Akılda kalsın</b>${oku ? `<span data-okc="${i + 1}">${rx(k.akilda)}</span>` : rx(k.akilda)}</span>${oku ? `<button type="button" class="listen iz-oku" data-kart-oku>${ICON.ses}${esc(botAd())} okusun</button>` : listenBtn(kSay(k))}</div>
           </div></div>${k.sayiDogrusu ? `<div class="sd-wrap">${sdHTML(k.sayiDogrusu)}</div>` : ""}${nav(k.cozum ? "Bir örnekle bakalım" : k.soru ? "Anladım, soru gelsin" : "Devam")}</div>`;
       } else if (st.t === "soru") {
         const k = d.kavramlar[st.k];
@@ -1107,8 +1123,8 @@
       if (prev) prev.onclick = () => go(pos - 1);
       if (next) next.onclick = () => go(pos + 1);
       // Odaklı mod (kartBekle): bilgi kartı ilk kez açıldığında "Sonraki", kart okunacak kadar (4–15 sn) kapalı kalır. Öğren bir kez bittiyse beklemez.
-      if (st.t === "bilgi" && izSayi(d)) kartOkuKur(stage, d, d.kavramlar[st.k], next, () => go(pos + 1), oto);
-      if (st.t === "bilgi" && !izSayi(d) && next && ayar().kartBekle && !kartGoruldu.has(pos) && !store.get(key("ogren-bitti:" + S.konu), false) && !document.body.classList.contains("sinif")) {
+      if (st.t === "bilgi" && kartOkuVar(d)) kartOkuKur(stage, d, d.kavramlar[st.k], next, () => go(pos + 1), oto);
+      if (st.t === "bilgi" && !kartOkuVar(d) && next && ayar().kartBekle && !kartGoruldu.has(pos) && !store.get(key("ogren-bitti:" + S.konu), false) && !document.body.classList.contains("sinif")) {
         const k = d.kavramlar[st.k], ms = Math.round(Math.min(15000, Math.max(4000, okumaEsik(kelimeSay([k.aciklama, k.ek || "", k.akilda])) * 1000)));
         if (!d.dikkat) { next.classList.add("kilitli"); next.setAttribute("aria-disabled", "true"); }   // dikkat: görünür kilit/çubuk yok
         $(".stage-nav", stage).insertAdjacentHTML("beforebegin", d.dikkat ? `<div class="kb-not sessiz" hidden><span>Önce kartı oku. “Akılda kalsın” kısmını kendine söyle, sonra geç.</span></div>` : `<div class="kb-not" style="--kb-sure:${ms}ms"><span>Kartı dikkatle oku. “Akılda kalsın” kısmını kendine söyle; düğme birazdan açılır.</span><i class="kb-cubuk" aria-hidden="true"></i></div>`);
@@ -1166,6 +1182,9 @@
   // Kuark her adımı sesli anlatır (SES: önceden üretilmiş robot sesi → tarayıcı sesi → alt yazı) ve anlattığı yeri işaret eder
   // (ayar kuarkIsaret). Bölüm sonunda tek soru; ilk izleyişte Öğren'in Devam'ı soru cevaplanınca açılır (store izle:<konu>).
   const izSayi = d => typeof d.izle === "number" ? d.izle : d.izle ? 1 : 0;
+  // Sesli kart (5 Aralık 2026, Kemal'in onayı): bütün derslerde kavram kartını ders robotu okur (İzle'li konuda her zaman; ötekilerde ayar kartOku, varsayılan açık).
+  const kartOkuVar = d => !!izSayi(d) || ayar().kartOku !== false;
+  const botAd = () => ((S.ders || {}).bot || {}).ad || "Robot";
   const izBitti = (konu, b) => { const v = store.get(key("izle:" + konu), 0); return v === -1 || b < v; };
   async function izVeri(konu) {
     S.izleVeri = S.izleVeri || {};
@@ -1384,13 +1403,13 @@
   // İzle'li konuda bilgi kartı: Kuark kartı cümle cümle okur, okunan cümle sarı. İlk okumada Devam okuma bitince açılır
   // (bekleme çubuğunun yerine; Öğren bir kez bittiyse beklemez). Dokunuşla gelinmediyse (sayfa yenilendi) "Kuark okusun"a dokunulur.
   function kartOkuKur(stage, d, k, next, ileri, oto) {
-    const okKey = key("kart-okundu:" + S.konu), okundu = store.get(okKey, {}), kilit = !okundu[k.ad] && !store.get(key("ogren-bitti:" + S.konu), false);
-    izKare($("#izKare", stage), S.konu, d, k);
+    const okKey = key("kart-okundu:" + S.konu), okundu = store.get(okKey, {}), kilit = !okundu[k.ad] && !store.get(key("ogren-bitti:" + S.konu), false) && !document.body.classList.contains("sinif");
+    if (izSayi(d)) izKare($("#izKare", stage), S.konu, d, k);
     const L = kartCumleler(k), btn = $("[data-kart-oku]", stage);
     let acik = !kilit;
     if (kilit && next) {
       next.classList.add("kilitli"); next.setAttribute("aria-disabled", "true");
-      $(".stage-nav", stage).insertAdjacentHTML("beforebegin", `<div class="kb-not sessiz iz-kart-not" hidden><span>Kuark kartı okuyor. Sen de yazıyı takip et; okuma bitince devam edebilirsin.</span></div>`);
+      $(".stage-nav", stage).insertAdjacentHTML("beforebegin", `<div class="kb-not sessiz iz-kart-not" hidden><span>${esc(botAd())} kartı okuyor. Sen de yazıyı takip et; okuma bitince devam edebilirsin.</span></div>`);
       next.onclick = () => {
         if (acik) return ileri();
         KAYIT.olay("kart-bekle", { kavram: k.ad, izle: true });
@@ -5182,6 +5201,7 @@
            ["hedefliTekrar", "Testten sonra hedefli kısa tekrar", "Konu testinde ilk denemede tamamlanma eşiğinin altında kalınca yalnız yanlış yapılan kavramların kartları gösterilir; okuduktan sonra testi yeniden çözer."],
            ["hataDur", "Yanlıştan sonra açıklamayı okut", "Cevabı gösterilen yanlışta (Test, Tarama, Sınav Provası) ilerleme düğmesi açıklamanın uzunluğuna göre 5–12 sn kapalı kalır; Ela “Neden yanlış yaptın?” sorusunu cevaplayınca geçer."],
            ["kuarkIsaret", "Animasyonda robot anlattığı yeri işaret etsin", "İzle adımında ders robotu (ör. Kuark) anlattığı organın yanına süzülüp onu gösterir; soru gelince köşesine döner. Dikkatini dağıtıyorsa kapat."],
+           ["kartOku", "Kavram kartlarını robot okusun", "Öğren'de her kavram kartını dersin robotu sesli okur, okunan cümle sarı olur; ilk okumada “Devam” okuma bitince açılır (Öğren bir kez bittiyse beklemez). İzle'li konularda her zaman açık. Kapalıysa eski düzen: “Dinle” düğmesi ve (açıksa) okuma beklemesi."],
            ["sinavAnlik", "Sınav Provası'nda cevabı hemen göster", "Açıksa her sorudan sonra doğru mu yanlış mı ve açıklaması görünür. Kapalıysa okuldaki gibi sonuçlar sınavın sonunda; yanlışlar sonuç sayfasında tek tek incelenir. Yeni başlayan provada geçerli olur."]].map(([k, a, t]) => `<label class="rp-sw"><input type="checkbox" data-ayar="${k}" ${ay[k] ? "checked" : ""} ${ayarKilit ? "disabled" : ""}><span><b>${a}</b><small>${t}</small></span></label>`).join("")}
       </div>
         <label class="rp-sw rp-hiz"><span><b>Robot okuma hızı</b><small>Robotların önceden üretilmiş seslerinin hızı (animasyon ve kartlar). Ses yeniden üretilmez, ücretsiz değişir; ses tonu korunur. Ara Durak tekrarında bunun 1,15 katı.</small></span>
