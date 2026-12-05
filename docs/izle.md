@@ -133,3 +133,9 @@ Amaç: Ela ödevden önce yalnız ödevin konusunu hızlıca tekrar etsin (büt�
 - Kontrolün bulduğu genel hata: İzle seçmeli sorularında şıklar karışmıyor ve u3k1–u3k4'te doğru şık hep ilkti. u3k5–u3k7'de doğru şık yer değiştiriyor (`dogru: 1`); yeni konularda da dağıt.
 - İpucu kalıbı: "… söz eden cümleyi hatırla." (yer göstermez, şıkkı elemez). "Pusula" robot adı; pusula konusu geçen yerde ipucunda robot adını kullanma.
 - Kitap hangi ürünün/ham maddenin nereden geldiğini söylemiyorsa haritaya ad yazma; nokta + "kabaca gösteriyoruz".
+
+## Sosyal İzle notları (u3k8–u3k9, 5 Aralık 2026)
+- u3k1–u3k4'ün seçmeli sorularında doğru şık dağıtıldı (15 sorunun 8'inde `dogru: 1`); sos1 3. ünitede artık bütün İzle soruları karışık sırada. Ses henüz üretilmediği için yeniden ses gerekmedi.
+- Avrupa ülkesine dokunma (u3k8 2. bölüm): `dunya()` üstüne aynı renkte, etiketsiz `ulke()` elipsleri (`data-tik`); elçinin oku ve ülke adı son adımda kapanır, renk cevabı ele vermez.
+- Kıyafetle dokunma (u3k9 3. bölüm): `kisi(..., id_=, tik=True)` ile üç görevli (kavuk / fes / Avrupa şapkası); soruyu bilen yalnız anlatımda vurgulanan figürü tanır. Bu yüzden aynı konunun başka bölümlerinde fesi yalnız Tanzimat figürlerinde kullan, yeni orduya `kep` ver.
+- Bir bölümde tam ekran örtü grubu (`imar`, `belv`) varsa: `bant()` ve sonra açılacak `kutu()`lar örtüden SONRA yazılır, yoksa örtünün altında kalır.

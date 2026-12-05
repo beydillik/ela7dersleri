@@ -412,7 +412,7 @@ IZLE = {
             ],
             "ozet": [1, 3, 5],
             "sor": {"soru": "Bir beyliğin gelişmesini ve güçlenmesini doğrudan etkileyen önemli unsurlardan biri hangisidir?",
-                    "secenekler": ["Kurulduğu yer", "Beyliğin adı"], "dogru": 0,
+                    "secenekler": ["Beyliğin adı", "Kurulduğu yer"], "dogru": 1,
                     "ipucu": "Pusula, Osmanlı'yı haritada gösterdikten sonra neyin önemli olduğunu söyledi? Hatırla."},
         },
         {
@@ -493,7 +493,7 @@ IZLE = {
             ],
             "ozet": [0, 3, 6],
             "sor": {"soru": "Yavuz Dönemi'nde Mısır'ın fethiyle kutsal toprakların yanında neyin denetimi de sağlandı?",
-                    "secenekler": ["Önemli ticaret yollarının", "Avrupa'daki kalelerin"], "dogru": 0,
+                    "secenekler": ["Avrupa'daki kalelerin", "Önemli ticaret yollarının"], "dogru": 1,
                     "ipucu": "Pusula Mısır'dan sonra kutsal toprakların yanında bir şey daha saydı. Neydi?"},
         },
         {

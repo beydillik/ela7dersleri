@@ -372,8 +372,8 @@ IZLE = {
             ],
             "ozet": [3, 4, 6],
             "sor": {"soru": "Dulkadiroğulları, Osmanlı'ya katılan nasıl bir beylik oldu?",
-                    "secenekler": ["Son Anadolu beyliği", "İlk Anadolu beyliği"], "dogru": 0,
-                    "ipucu": "Turnadağ, Mısır Seferi'nden hemen önceydi; Osmanlı'nın kuruluşundan çok sonra. Hatırla."},
+                    "secenekler": ["İlk Anadolu beyliği", "Son Anadolu beyliği"], "dogru": 1,
+                    "ipucu": "Turnadağ Savaşı'ndan söz eden cümleyi hatırla."},
         },
         {
             "baslik": "Siyasi ve ekonomik sonuçlar",
@@ -448,7 +448,7 @@ IZLE = {
             ],
             "ozet": [2, 4, 7],
             "sor": {"soru": "Osmanlı denizlerde üstün olmayı neden önemli buluyordu?",
-                    "secenekler": ["Fetihler kalıcı olsun, ticaret yolları güvende olsun diye", "Kutsal emanetleri İstanbul'a getirmek için"], "dogru": 0,
+                    "secenekler": ["Kutsal emanetleri İstanbul'a getirmek için", "Fetihler kalıcı olsun, ticaret yolları güvende olsun diye"], "dogru": 1,
                     "ipucu": "Pusula denizde üstünlük için iki amaç söyledi. O amaçları hatırla."},
         },
         {

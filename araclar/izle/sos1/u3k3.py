@@ -373,7 +373,7 @@ IZLE = {
             ],
             "ozet": [1, 2, 5],
             "sor": {"soru": "Hazreti Muhammed'in İstanbul'un fethedileceğini müjdelemesi fethin hangi nedenidir?",
-                    "secenekler": ["Dinî neden", "Ekonomik neden"], "dogru": 0,
+                    "secenekler": ["Ekonomik neden", "Dinî neden"], "dogru": 1,
                     "ipucu": "Pusula hadisin fetih için nasıl bir dayanak olduğunu söyledi. Hatırla."},
         },
         {
@@ -428,7 +428,7 @@ IZLE = {
             ],
             "ozet": [1, 3, 6],
             "sor": {"soru": "Doğu Roma Avrupa'dan askerî yardım isteyince ne oldu?",
-                    "secenekler": ["Şehre az sayıda Haçlı askeri geldi", "Büyük bir Haçlı ordusu geldi"], "dogru": 0,
+                    "secenekler": ["Büyük bir Haçlı ordusu geldi", "Şehre az sayıda Haçlı askeri geldi"], "dogru": 1,
                     "ipucu": "Pusula Avrupa'dan gelen yardımın büyük mü küçük mü olduğunu söyledi. Hatırla."},
         },
         {

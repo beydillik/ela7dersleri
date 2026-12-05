@@ -267,7 +267,7 @@ IZLE = {
             ],
             "ozet": [2, 4, 5],
             "sor": {"soru": "Türkmenlerin ve Ahilerin desteği Osmanlı'ya ne sağladı?",
-                    "secenekler": ["Askerî gücünü artırdı ve düzeni sağladı", "Denizcilik faaliyetlerini başlattı"], "dogru": 0,
+                    "secenekler": ["Denizcilik faaliyetlerini başlattı", "Askerî gücünü artırdı ve düzeni sağladı"], "dogru": 1,
                     "ipucu": "Pusula çadırları ve esnaf tezgâhını gösterdikten sonra bu desteğin sonucunu söyledi. Hatırla."},
         },
         {
@@ -341,7 +341,7 @@ IZLE = {
             ],
             "ozet": [1, 3, 4],
             "sor": {"soru": "İstimalet politikasında farklı din ve kültürlere nasıl davranıldı?",
-                    "secenekler": ["Saygı gösterildi", "Tek bir dine geçmeleri istendi"], "dogru": 0,
+                    "secenekler": ["Tek bir dine geçmeleri istendi", "Saygı gösterildi"], "dogru": 1,
                     "ipucu": "İstimalet halkla barışı amaçlıyordu. Pusula halkın inanç güvenliğinden söz ederken ne dedi?"},
         },
         {
