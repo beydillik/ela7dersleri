@@ -136,8 +136,10 @@
   const kartCumleler = k => [isEn() ? `{{${k.ad}}}.` : `${k.ad}.`, ...sesCumleler(k.aciklama), ...sesCumleler(k.ek || ""), `Akılda kalsın: ${String(k.akilda || "").trim().replace(/[.!?…]+$/, "")}.`];
   // Dersin tarayıcı sesi (Veli Paneli → Robot sesleri): ayar dersSes[kod] = {hiz, ses: "Ahmet" | "Emel"}; varsayılan Ahmet (Kemal'in ses denemesi).
   // Edge'in doğal sesleri perde (pitch) ayarını yok sayıyor; robotları ücretsiz tarafta ayıran yalnız ses ve hız.
+  // Dersin varsayılan tarayıcı sesi: ders.json → bot.tarayiciSes (ör. Sosyal "Emel": Ela Sosyal'e Emel'le başladı; 6 Aralık 2026). Veli seçimi önce gelir.
   const dersSes = (kod = S.ders && S.ders.kod) => ((ayar().dersSes || {})[kod]) || {};
-  const dersSesV = (kod = S.ders && S.ders.kod, secim) => { const ad = secim || dersSes(kod).ses || "Ahmet";
+  const dersSesVars = kod => { const d = (S.ders && S.ders.kod === kod) ? S.ders : (typeof VELI !== "undefined" && VELI.dersler[kod]); return (d && d.bot && d.bot.tarayiciSes) || "Ahmet"; };
+  const dersSesV = (kod = S.ders && S.ders.kod, secim) => { const ad = secim || dersSes(kod).ses || dersSesVars(kod);
     return ("speechSynthesis" in window && speechSynthesis.getVoices().find(v => /^tr/i.test(v.lang.replace("_", "-")) && v.name.includes(ad))) || tts.voice; };
   const sha1hex = async s => [...new Uint8Array(await crypto.subtle.digest("SHA-1", new TextEncoder().encode(s)))].slice(0, 8).map(x => x.toString(16).padStart(2, "0")).join("");
   const SES = {
@@ -5242,10 +5244,10 @@
            ["kartOku", "Kavram kartlarını robot okusun", "Öğren'de her kavram kartını dersin robotu sesli okur, okunan cümle sarı olur; ilk okumada “Devam” okuma bitince açılır (Öğren bir kez bittiyse beklemez). İzle'li konularda her zaman açık. Kapalıysa eski düzen: “Dinle” düğmesi ve (açıksa) okuma beklemesi."],
            ["sinavAnlik", "Sınav Provası'nda cevabı hemen göster", "Açıksa her sorudan sonra doğru mu yanlış mı ve açıklaması görünür. Kapalıysa okuldaki gibi sonuçlar sınavın sonunda; yanlışlar sonuç sayfasında tek tek incelenir. Yeni başlayan provada geçerli olur."]].map(([k, a, t]) => `<label class="rp-sw"><input type="checkbox" data-ayar="${k}" ${ay[k] ? "checked" : ""} ${ayarKilit ? "disabled" : ""}><span><b>${a}</b><small>${t}</small></span></label>`).join("")}
       </div>
-        <div class="rp-dses"><b>Robot sesleri (ders ders)</b><small>Hız: o dersin bütün sesleri (animasyondaki ücretli ses ve kartlardaki tarayıcı sesi; ses yeniden üretilmez, ücretsiz değişir). Tarayıcı sesi: kartlarda ve ücretli sesi olmayan yerlerde (Edge: Ahmet ya da Emel). Ücretli ses yalnız Fen, Matematik ve Sosyal animasyonlarında. Ara Durak ve Hızlı Tekrar'da hızın 1,15 katı.</small>
+        <div class="rp-dses"><b>Robot sesleri (ders ders)</b><small>Hız: o dersin bütün sesleri (animasyondaki ücretli ses ve kartlardaki tarayıcı sesi; ses yeniden üretilmez, ücretsiz değişir). Tarayıcı sesi: kartlarda ve ücretli sesi olmayan yerlerde (Edge: Ahmet ya da Emel). Ücretli ses yalnız Fen ve Matematik animasyonlarında (Sosyal Edge Emel sesiyle). Ara Durak ve Hızlı Tekrar'da hızın 1,15 katı.</small>
           <table class="rp-dses-t"><tbody>${DERS_LISTE.map(([kod, ad]) => { const ds = (ay.dersSes || {})[kod] || {};
             return `<tr><td>${esc(ad)}</td><td><select data-dses="${kod}:hiz" ${ayarKilit ? "disabled" : ""}>${[[0, "Varsayılan (1,1)"], [0.9, "0,9"], [1, "1,0"], [1.1, "1,1"], [1.2, "1,2"], [1.3, "1,3"], [1.4, "1,4"]].map(([v, t]) => `<option value="${v}" ${(+ds.hiz || 0) === v ? "selected" : ""}>${t}</option>`).join("")}</select></td>
-              <td><select data-dses="${kod}:ses" ${ayarKilit ? "disabled" : ""}>${["Ahmet", "Emel"].map(v => `<option ${(ds.ses || "Ahmet") === v ? "selected" : ""}>${v}</option>`).join("")}</select></td>
+              <td><select data-dses="${kod}:ses" ${ayarKilit ? "disabled" : ""}>${["Ahmet", "Emel"].map(v => `<option ${(ds.ses || dersSesVars(kod)) === v ? "selected" : ""}>${v}</option>`).join("")}</select></td>
               <td><button type="button" class="btn ghost" data-dses-dinle="${kod}">▶ Dinle</button></td></tr>`; }).join("")}</tbody></table></div></section>
       ${vb ? `<section><div class="sec-title"><h3>Cihazlar</h3><span>${esc(vb.ogr.takmaAd)} için ${(vb.ogr.cihazlar || []).length} bağlı cihaz</span></div>
         <div class="vk-kart"><p class="ek">Ela'nın çalıştığı her cihazı (taslak ve canlı site ayrı sayılır) bir kez bağla. Bağlı olmayan cihazlar (ör. öğretmenler) buluta bir şey göndermez.</p>
@@ -5266,7 +5268,7 @@
       ds[kod] = { ...(ds[kod] || {}), [alan]: alan === "hiz" ? +x.value : x.value };
       await VELI.ayarYaz({ ...a, dersSes: ds }); veliGenel(p, olaylar, kodlar); });
     $$("[data-dses-dinle]", p).forEach(x => x.onclick = () => {   // tarayıcı sesiyle örnek (seçili ses ve hız)
-      const kod = x.dataset.dsesDinle, ds = (VELI.ayar().dersSes || {})[kod] || {}, v = dersSesV(kod, ds.ses || "Ahmet");
+      const kod = x.dataset.dsesDinle, ds = (VELI.ayar().dersSes || {})[kod] || {}, v = dersSesV(kod, ds.ses || dersSesVars(kod));
       if (!v) return; speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(mathSay("Merhaba Ela! I. Murad Dönemi'nde Edirne fethedildi. Hazırsan başlayalım."));
       u.voice = v; u.lang = v.lang.replace("_", "-"); u.rate = (+ds.hiz > 0.5 ? +ds.hiz : 1.1); speechSynthesis.speak(u); });

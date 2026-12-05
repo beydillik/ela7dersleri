@@ -139,3 +139,8 @@ Amaç: Ela ödevden önce yalnız ödevin konusunu hızlıca tekrar etsin (büt�
 - Avrupa ülkesine dokunma (u3k8 2. bölüm): `dunya()` üstüne aynı renkte, etiketsiz `ulke()` elipsleri (`data-tik`); elçinin oku ve ülke adı son adımda kapanır, renk cevabı ele vermez.
 - Kıyafetle dokunma (u3k9 3. bölüm): `kisi(..., id_=, tik=True)` ile üç görevli (kavuk / fes / Avrupa şapkası); soruyu bilen yalnız anlatımda vurgulanan figürü tanır. Bu yüzden aynı konunun başka bölümlerinde fesi yalnız Tanzimat figürlerinde kullan, yeni orduya `kep` ver.
 - Bir bölümde tam ekran örtü grubu (`imar`, `belv`) varsa: `bant()` ve sonra açılacak `kutu()`lar örtüden SONRA yazılır, yoksa örtünün altında kalır.
+
+## Sosyal İzle notları (u3k10–u3k12, 6 Aralık 2026)
+- **Sosyal ücretli ses kullanmaz** (Kemal'in kararı): Ela Sosyal'e Edge Emel sesiyle başladı; `sos1/ders.json` → `bot.ses` kaldırıldı, yerine `bot.tarayiciSes: "Emel"` (dersin varsayılan tarayıcı sesi; Veli Paneli → Robot sesleri seçimi önce gelir). `sesHazir` Sosyal'de anlamsız: `araclar/ses/uret.py` `bot.ses`'i olmayan dersi atlar.
+- Divan üyeleri gibi sıralı figür satırında dokunma sorusu: ipucu sıraya ("…dan hemen sonra") değil göreve dayansın; hedef tek başına farklı biçimde (ör. tek grup figür) çizilmesin.
+- Seçmeli soruda sahnede açık kalan basamak/kart bir şıkkın adını taşıyorsa (Darülfünun) çeldiriciyi ekranda olmayan bir adla değiştir ya da ögeyi kapat.
