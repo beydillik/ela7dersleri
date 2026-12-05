@@ -33,7 +33,7 @@ def ses_cumleler(s):
         n = t[i + 1] if i + 1 < len(t) else None
         j = " ".join(c)
         acik = (j.count("{{") - j.count("}}")) or (j.count("[[") - j.count("]]"))   # {{İngilizce}} ve [[kesir]] içinde bölme (defter.js ile aynı)
-        if re.search(r"[.!?…][\"”)\]}]*$", w) and (n is None or re.match(r"[A-ZÇĞİÖŞÜÂÎÛ0-9\"“({]", n)) and not acik and not re.fullmatch(r"X?(IX|IV|V?I{0,3})\.", w):   # "I. Murad": Roma rakamından sonra bölme
+        if (re.search(r"[.!?…][\"”)\]}]*$", w) or re.search(r"\((?:SB |WB )?s\.\s?\d[^()]*\)$", j)) and (n is None or re.match(r"[A-ZÇĞİÖŞÜÂÎÛ0-9\"“({]", n)) and not acik and not re.fullmatch(r"X?(IX|IV|V?I{0,3})\.", w) and not re.fullmatch(r"\(?(s|ss|vb|vs|örn|bkz|yy|Dr|Prof|No|SB|WB)\.", w, re.I) and not re.match(r"\((s|SB|WB)\b", n or ""):   # "I. Murad": Roma rakamından sonra bölme
             out.append(" ".join(c)); c = []
     if c: out.append(" ".join(c))
     return out

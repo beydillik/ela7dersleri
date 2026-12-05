@@ -1934,3 +1934,5 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .rp-dses-t { border-collapse: collapse; margin-top: 6px; }
 .rp-dses-t td { padding: 4px 10px 4px 0; }
 .rp-dses-t select { font: inherit; padding: 4px 8px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: inherit; }
+/* Kart sesi açık/kapalı anahtarı (5 Aralık 2026) */
+.iz-oku[aria-pressed="false"] { opacity: .75; border-style: dashed; }

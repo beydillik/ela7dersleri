@@ -51,6 +51,7 @@
   // Roma rakamlı hükümdar adları: "I. Murad" → "Birinci Murad" (Edge/Piper sesleri yanlış okuyordu; Kemal, 5 Aralık 2026)
   const ROMA_SIRA = { I: "Birinci", II: "İkinci", III: "Üçüncü", IV: "Dördüncü", V: "Beşinci", VI: "Altıncı", VII: "Yedinci", VIII: "Sekizinci", IX: "Dokuzuncu", X: "Onuncu", XI: "On birinci", XII: "On ikinci" };
   const mathSay = s => String(s)
+    .replace(/\s*\((?:SB |WB )?s\.\s?\d[^)]*\)/g, "")   // sayfa notu sesli okunmaz (5 Aralık 2026)
     .replace(/(^|[\s("“])(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.(?=\s+[A-ZÇĞİÖŞÜ])/g, (m, o, r) => o + ROMA_SIRA[r])
     .replace(/(\d*),(\d*)\[\[d:(\d+)\]\]/g, (m, a, b, c) => `${a || "0"} virgül ${b ? b + " " : ""}devreden ${c}`).replace(/\[\[d:(\d+)\]\]/g, " devreden $1")
     .replace(/\[\[u:(\d+|n)\]\]/g, " üssü $1")
@@ -128,7 +129,7 @@
   const sesCumleler = s => {
     const t = String(s || "").trim().split(/\s+/).filter(Boolean), out = []; let c = [];
     const acik = x => (x.split("{{").length - x.split("}}").length) || (x.split("[[").length - x.split("]]").length);   // {{İngilizce}} ve [[kesir]] içinde bölme
-    t.forEach((w, i) => { c.push(w); const n = t[i + 1]; if (/[.!?…]["”)\]}]*$/.test(w) && (!n || /^[A-ZÇĞİÖŞÜÂÎÛ0-9"“({]/.test(n)) && !acik(c.join(" ")) && !/^(X{0,1}(IX|IV|V?I{0,3}))\.$/.test(w)) { out.push(c.join(" ")); c = []; } });
+    t.forEach((w, i) => { c.push(w); const n = t[i + 1]; if ((/[.!?…]["”)\]}]*$/.test(w) || /\((?:SB |WB )?s\.\s?\d[^()]*\)$/.test(c.join(" "))) && (!n || /^[A-ZÇĞİÖŞÜÂÎÛ0-9"“({]/.test(n)) && !acik(c.join(" ")) && !/^(X{0,1}(IX|IV|V?I{0,3}))\.$/.test(w) && !/^\(?(s|ss|vb|vs|örn|bkz|yy|Dr|Prof|No|SB|WB)\.$/i.test(w) && !/^\((s|SB|WB)\b/.test(n || "")) { out.push(c.join(" ")); c = []; } });
     if (c.length) out.push(c.join(" "));
     return out;
   };
@@ -136,7 +137,7 @@
   // Dersin tarayıcı sesi (Veli Paneli → Robot sesleri): ayar dersSes[kod] = {hiz, ses: "Ahmet" | "Emel"}; varsayılan Ahmet (Kemal'in ses denemesi).
   // Edge'in doğal sesleri perde (pitch) ayarını yok sayıyor; robotları ücretsiz tarafta ayıran yalnız ses ve hız.
   const dersSes = (kod = S.ders && S.ders.kod) => ((ayar().dersSes || {})[kod]) || {};
-  const dersSesV = (kod = S.ders && S.ders.kod) => { const ad = dersSes(kod).ses || "Ahmet";
+  const dersSesV = (kod = S.ders && S.ders.kod, secim) => { const ad = secim || dersSes(kod).ses || "Ahmet";
     return ("speechSynthesis" in window && speechSynthesis.getVoices().find(v => /^tr/i.test(v.lang.replace("_", "-")) && v.name.includes(ad))) || tts.voice; };
   const sha1hex = async s => [...new Uint8Array(await crypto.subtle.digest("SHA-1", new TextEncoder().encode(s)))].slice(0, 8).map(x => x.toString(16).padStart(2, "0")).join("");
   const SES = {
@@ -281,7 +282,7 @@
       "test-basla": "Test ya da Ara Durak taraması başladı", "test-bitti": "Test ya da tarama bitti (ilk1/ilk2/ilk0 ilk deneme sonuçları)",
       "oyun-ac": "Tekrar oyunu açıldı", oyun: "Oyun turu bitti (yanlis = yanlış dokunuş sayısı)", "oyun-rastgele": "Oyunda 1,5 sn'den kısa arayla art arda yanlış dokunuş",
       robot: "Robot (Hece, Kuark…) bir uyarı ya da yönlendirme gösterdi", "robot-cevap": "Ela robot mesajındaki bir düğmeye dokundu",
-      "robot-soru": "Ela robota (yapay zekâ) bir soru yazdı", "izle-tekrar": "Ara Durak Hatırla ve İzle'de bir animasyon bölümü (kaynakKonu, izBolum/toplam; 4 Aralık 2026'dan beri önce kısa özet izlenir, sonra soru: sonuc 1 ilk seferde, 2 ipucuyla, 0 gösterildi; 1 değilse bölüm baştan izlendi (tam: true) ve soru yeniden soruldu, sonra: o ikinci sonuç; 3–4 Aralık 2026 kayıtlarında soru özetten önce, animasyonsuz sorulmuştu; sureSn; hizli: true → konudaki Hızlı Tekrar: önce bölüm 1,25 kat hızla izlendi, sonra soru; sonra/tam yok)", hatirla: "Ara Durak Hatırla'da kartı açıp kendi değerlendirdi (sonuc 1 hatırladım, 0 hatırlamadım; kaynakKonu kavramın konusu)", "atolye-tur": "Okuma Atölyesi turu bitti", "rapor-ac": "Veli raporu açıldı", "sinav-basla": "Sınav Provası başladı", "sinav-bitti": "Sınav Provası bitti (dogru/toplam/bos, sureDk)",
+      "robot-soru": "Ela robota (yapay zekâ) bir soru yazdı", "kart-ses": "Kavram kartında robot sesi açıldı ya da kapatıldı (durum: acik / kapali; cihazda hatırlanır)", "izle-tekrar": "Ara Durak Hatırla ve İzle'de bir animasyon bölümü (kaynakKonu, izBolum/toplam; 4 Aralık 2026'dan beri önce kısa özet izlenir, sonra soru: sonuc 1 ilk seferde, 2 ipucuyla, 0 gösterildi; 1 değilse bölüm baştan izlendi (tam: true) ve soru yeniden soruldu, sonra: o ikinci sonuç; 3–4 Aralık 2026 kayıtlarında soru özetten önce, animasyonsuz sorulmuştu; sureSn; hizli: true → konudaki Hızlı Tekrar: önce bölüm 1,25 kat hızla izlendi, sonra soru; sonra/tam yok)", hatirla: "Ara Durak Hatırla'da kartı açıp kendi değerlendirdi (sonuc 1 hatırladım, 0 hatırlamadım; kaynakKonu kavramın konusu)", "atolye-tur": "Okuma Atölyesi turu bitti", "rapor-ac": "Veli raporu açıldı", "sinav-basla": "Sınav Provası başladı", "sinav-bitti": "Sınav Provası bitti (dogru/toplam/bos, sureDk)",
       "hata-neden": "Cevabı gösterilen yanlıştan sonra Ela 'Neden yanlış yaptın?' sorusuna cevap verdi (sureSn: yanlıştan seçime kadar geçen süre)",
       "hata-acele": "Yanlıştan sonra açıklamayı okumadan ileri düğmesine dokundu (robot uyardı)",
       "sinav-inceleme": "Sınav Provası'ndan sonra yanlışlarını tek tek incelemeyi bitirdi", "sinav-yeniden": "Sınav Provası'nın yanlışlarını yeniden çözdü (dogru/toplam)",
@@ -1074,7 +1075,7 @@
           <h3 style="color:${esc(k.renk || "inherit")}"><span data-okc="0">${esc(k.ad)}</span></h3>
           <p class="big">${ac}</p>${ek ? `<p class="ek">${ek}</p>` : ""}
           <div class="row"><span class="key"><b>Akılda kalsın</b><span data-okc="${i + 1}">${rx(k.akilda)}</span></span>
-          <button type="button" class="listen iz-oku" data-kart-oku>${ICON.ses}${esc(botAd())} okusun</button></div>
+          <button type="button" class="listen iz-oku" data-kart-oku aria-pressed="true">${ICON.ses}Ses açık</button></div>
           </div></div>${nav(k.soru ? "Anladım, soru gelsin" : "Devam")}</div>`;
       } else if (st.t === "bilgi") {
         const k = d.kavramlar[st.k], oku = kartOkuVar(d);   // sesli kart (5 Aralık 2026): robot kartı okur, okunan cümle sarı
@@ -1084,7 +1085,7 @@
           <div class="kicker">Kavram ${st.k + 1} / ${d.kavramlar.length}</div>
           <h3 style="color:${esc(k.renk || "inherit")}"${isEn() ? ' lang="en"' : ""}>${oku ? `<span data-okc="0">${esc(k.ad)}</span>${isEn() ? enBtns(k.ad, true) + recBtn(k.ad) : ""}` : adHTML(k, true)}</h3>
           <p class="big">${ac}</p>${formulHTML(k.formul)}${ek ? `<p class="ek">${ek}</p>` : ""}${ornekHTML(k)}
-          <div class="row"><span class="key"><b>Akılda kalsın</b>${oku ? `<span data-okc="${i + 1}">${rx(k.akilda)}</span>` : rx(k.akilda)}</span>${oku ? `<button type="button" class="listen iz-oku" data-kart-oku>${ICON.ses}${esc(botAd())} okusun</button>` : listenBtn(kSay(k))}</div>
+          <div class="row"><span class="key"><b>Akılda kalsın</b>${oku ? `<span data-okc="${i + 1}">${rx(k.akilda)}</span>` : rx(k.akilda)}</span>${oku ? `<button type="button" class="listen iz-oku" data-kart-oku aria-pressed="true">${ICON.ses}Ses açık</button>` : listenBtn(kSay(k))}</div>
           </div></div>${k.sayiDogrusu ? `<div class="sd-wrap">${sdHTML(k.sayiDogrusu)}</div>` : ""}${nav(k.cozum ? "Bir örnekle bakalım" : k.soru ? "Anladım, soru gelsin" : "Devam")}</div>`;
       } else if (st.t === "soru") {
         const k = d.kavramlar[st.k];
@@ -1410,7 +1411,7 @@
   }
 
   // İzle'li konuda bilgi kartı: Kuark kartı cümle cümle okur, okunan cümle sarı. İlk okumada Devam okuma bitince açılır
-  // (bekleme çubuğunun yerine; Öğren bir kez bittiyse beklemez). Dokunuşla gelinmediyse (sayfa yenilendi) "Kuark okusun"a dokunulur.
+  // (bekleme çubuğunun yerine; Öğren bir kez bittiyse beklemez). Dokunuşla gelinmediyse (sayfa yenilendi) ses düğmesine ("Dinlemek için dokun") dokunulur.
   function kartOkuKur(stage, d, k, next, ileri, oto) {
     const okKey = key("kart-okundu:" + S.konu), okundu = store.get(okKey, {}), kilit = !okundu[k.ad] && !store.get(key("ogren-bitti:" + S.konu), false) && !document.body.classList.contains("sinif");
     if (izSayi(d)) izKare($("#izKare", stage), S.konu, d, k);
@@ -1427,22 +1428,39 @@
       };
     }
     const isle = i => $$("[data-okc]", stage).forEach(e => e.classList.toggle("okunuyor", +e.dataset.okc === i));
+    // Ses açık / kapalı (5 Aralık 2026, Kemal: "… okusun" düğmesi anlamsızdı; dokununca baştan okuyordu). Seçim cihazda (ela7:kartSes).
+    // Kapalıyken ilk okumada Devam, kart okunacak kadar (4–15 sn) bekler; açılınca kart baştan okunur.
+    const t0 = simdi(), acKilit = () => { if (acik) return; acik = true; okundu[k.ad] = 1; store.set(okKey, okundu);
+      if (next && next.isConnected) { next.classList.remove("kilitli"); next.removeAttribute("aria-disabled"); } const n = $(".iz-kart-not", stage); if (n) n.hidden = true; };
+    let calisma = 0, zaman = 0;
+    const sesAcik = () => store.get("ela7:kartSes", true) !== false;
+    const etiket = (ac, bekle) => { btn.innerHTML = `${ac ? ICON.ses : "🔇 "}${bekle ? "Dinlemek için dokun" : ac ? "Ses açık" : "Ses kapalı"}`;
+      btn.setAttribute("aria-pressed", ac ? "true" : "false"); btn.title = ac ? `${botAd()} kartı okuyor. Kapatmak için dokun.` : `Sesi açınca ${botAd()} kartı okur.`;
+      btn.classList.toggle("sessiz", !ac); };
+    const sureliAc = () => { clearTimeout(zaman); if (acik) return;   // ses kapalı: okuma süresi kadar sonra Devam açılır
+      const ms = Math.min(15000, Math.max(4000, okumaEsik(kelimeSay(L.join(" "))) * 1000)) - (simdi() - t0);
+      zaman = setTimeout(() => { if (stage.isConnected) acKilit(); }, Math.max(0, ms));
+      const n = $(".iz-kart-not span", stage); if (n) n.textContent = "Kartı kendin oku. “Akılda kalsın” kısmını kendine söyle; düğme birazdan açılır."; };
+    const dur = () => { calisma++; SES.dur(); isle(-1); btn.classList.remove("okuyor"); };
     const oku = () => {
-      let i = 0; btn.classList.add("okuyor"); btn.classList.remove("dikkat");
+      const c = ++calisma; let i = 0; clearTimeout(zaman); btn.classList.add("okuyor"); btn.classList.remove("dikkat"); etiket(true);
+      const n = $(".iz-kart-not span", stage); if (n) n.textContent = `${botAd()} kartı okuyor. Sen de yazıyı takip et; okuma bitince devam edebilirsin.`;
       const tek = () => {
-        if (!stage.isConnected) return;
+        if (!stage.isConnected || c !== calisma) return;
         isle(i);
-        if (i >= L.length) {
-          btn.classList.remove("okuyor");
-          if (!acik) { acik = true; okundu[k.ad] = 1; store.set(okKey, okundu); if (next && next.isConnected) { next.classList.remove("kilitli"); next.removeAttribute("aria-disabled"); } const n = $(".iz-kart-not", stage); if (n) n.hidden = true; }
-          return;
-        }
+        if (i >= L.length) { btn.classList.remove("okuyor"); acKilit(); return; }
         SES.konus(L[i], { bitti: () => { i++; tek(); } });
       };
       tek();
     };
-    btn.onclick = () => { SES.dur(); oku(); };
-    if (oto) oku(); else if (kilit) btn.classList.add("dikkat");
+    btn.onclick = () => {
+      if (btn.classList.contains("okuyor")) { store.set("ela7:kartSes", false); dur(); etiket(false); KAYIT.olay("kart-ses", { durum: "kapali", kavram: k.ad }); sureliAc(); return; }
+      if (!sesAcik()) { store.set("ela7:kartSes", true); KAYIT.olay("kart-ses", { durum: "acik", kavram: k.ad }); }
+      SES.dur(); oku();
+    };
+    if (!sesAcik()) { etiket(false); sureliAc(); }
+    else if (oto) oku();
+    else { etiket(true, true); if (kilit) btn.classList.add("dikkat"); }   // dokunuşla gelinmedi (sayfa yenilendi): tarayıcı sesi için bir dokunuş gerekir
   }
 
   function wireWrite(scope, y) {
@@ -5237,7 +5255,7 @@
       ds[kod] = { ...(ds[kod] || {}), [alan]: alan === "hiz" ? +x.value : x.value };
       await VELI.ayarYaz({ ...a, dersSes: ds }); veliGenel(p, olaylar, kodlar); });
     $$("[data-dses-dinle]", p).forEach(x => x.onclick = () => {   // tarayıcı sesiyle örnek (seçili ses ve hız)
-      const kod = x.dataset.dsesDinle, ds = (VELI.ayar().dersSes || {})[kod] || {}, v = dersSesV(kod);
+      const kod = x.dataset.dsesDinle, ds = (VELI.ayar().dersSes || {})[kod] || {}, v = dersSesV(kod, ds.ses || "Ahmet");
       if (!v) return; speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(mathSay("Merhaba Ela! I. Murad Dönemi'nde Edirne fethedildi. Hazırsan başlayalım."));
       u.voice = v; u.lang = v.lang.replace("_", "-"); u.rate = (+ds.hiz > 0.5 ? +ds.hiz : 1.1); speechSynthesis.speak(u); });
