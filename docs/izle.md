@@ -126,3 +126,10 @@ Amaç: Ela ödevden önce yalnız ödevin konusunu hızlıca tekrar etsin (büt�
 - Anlatımda "Hz." yazılmaz, "Hazreti" yazılır: cümle bölücü "Hz."dan sonra bölüyor (ekrandaki SVG yazısında serbest).
 - Yaka/bölge adı gibi `y-` kimlikli etiket dokunma sorusunun cevabını ele veriyorsa son adımda `kapa` ile kapatılır (yalnız `e-`/`l-` kendiliğinden gizlenir).
 - Test betikleri (test_izle, test_izle_tekrar, test_hizli, test_kart_oku) sesli metni `sesad()` ile karşılaştırır: "II. Mehmed" → "İkinci Mehmed" (motorun `mathSay`'i ile aynı).
+
+## Sosyal İzle notları (u3k5–u3k7, 5 Aralık 2026)
+- `_harita.py`'ye dünya eklendi: `dunya(P, kl, tik=())` (okyanus zemini + çok kaba kıtalar + iç denizler; `tik` ile kıtalar dokunulabilir `r-kam/gam/afr/avr/avu`), `kisi()` (sapka: migfer, kavuk, fes, sapka, kep), `kutu()`, `bant()`, `gemi_g()` (yol boyunca giden gemi), `yolok()` (görünmez yol `y-<id>` + kesikli iz `<id>`). Avrasya tek parça: Avrupa'yı dokunma hedefi yapma (Asya da savunulabilir olur).
+- Dünya turu gibi kenardan taşan yol: `yol` birden çok parça alır (`["y-mac1", "y-mac2"]`); gemi sağ kenardan sol kenara atlar.
+- Kontrolün bulduğu genel hata: İzle seçmeli sorularında şıklar karışmıyor ve u3k1–u3k4'te doğru şık hep ilkti. u3k5–u3k7'de doğru şık yer değiştiriyor (`dogru: 1`); yeni konularda da dağıt.
+- İpucu kalıbı: "… söz eden cümleyi hatırla." (yer göstermez, şıkkı elemez). "Pusula" robot adı; pusula konusu geçen yerde ipucunda robot adını kullanma.
+- Kitap hangi ürünün/ham maddenin nereden geldiğini söylemiyorsa haritaya ad yazma; nokta + "kabaca gösteriyoruz".

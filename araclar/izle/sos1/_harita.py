@@ -169,3 +169,84 @@ def tik(x, y, id_):
             f"<path d='M{x - 4},{y} L{x - 1},{y + 3.5} L{x + 4.5},{y - 3.5}' stroke='#fff' stroke-width='2.2' fill='none' stroke-linecap='round'/></g>")
 
 
+
+
+# ---------- dünya (u3k5–u3k7; 5 Aralık 2026) — kıtalar çok kaba, yalnız gösterim ----------
+K_AMERIKA = [(-168, 66), (-150, 70), (-125, 70), (-95, 72), (-80, 68), (-64, 60), (-56, 52), (-66, 45), (-70, 41.5), (-76, 35), (-81, 31), (-80, 25.5),
+             (-82.5, 28), (-84, 30), (-90, 30), (-97, 27), (-97.5, 21), (-91, 18.5), (-87, 21.4), (-88, 16), (-83.5, 11), (-79.5, 9), (-77.5, 8),
+             (-80, 7.4), (-85.5, 10.5), (-92, 14.5), (-105, 19.8), (-110, 23.5), (-114.5, 30), (-118, 34), (-123.5, 39), (-124.5, 47), (-130, 54.5),
+             (-140, 59.8), (-152, 59), (-165, 60), (-168, 66)]
+G_AMERIKA = [(-77.5, 8), (-72, 12), (-63, 10.5), (-55, 5.8), (-50, 0), (-41, -2.8), (-35, -7), (-39, -15), (-41, -22), (-48, -26), (-53.5, -34),
+             (-58, -38.5), (-65, -42), (-68, -50.5), (-70, -54.5), (-75, -50), (-73.5, -40), (-71.5, -30), (-70.5, -18), (-76, -14), (-81.2, -5.5),
+             (-80, -0.5), (-79.5, 8.8)]
+AFRIKA = [(-17, 21), (-16.2, 28), (-10, 30.5), (-6, 35.8), (10, 37.2), (11, 33.5), (20, 31.5), (30, 31.3), (32.5, 31.2), (34.3, 28), (43.3, 12.5), (51.2, 11.8),
+          (48, 4.5), (41.5, -2), (40, -10.5), (40.5, -16), (35.5, -24), (32.8, -28.5), (27.5, -33.8), (20, -34.8), (18.4, -34.2), (17.5, -30),
+          (15, -27), (11.8, -17), (13.2, -8.5), (9.3, -1), (9.5, 4), (5, 5.8), (-4, 5.1), (-8, 4.4), (-13, 8.3), (-16.8, 13.5), (-17.4, 15),
+          (-16.5, 19.6)]
+AVRASYA = [(-10, 36), (-9.4, 43), (-1.8, 43.4), (-1.2, 46.2), (-4.5, 48.4), (2, 51), (5, 53.2), (8.5, 54), (8.2, 57.2), (10.5, 59), (5.5, 59), (5, 62),
+           (14, 68), (20, 70), (30, 70), (41, 67), (45, 68.4), (60, 69), (70, 73), (80, 73), (100, 77), (113, 74), (130, 71.5), (150, 71), (170, 70),
+           (180, 66), (180, 64), (170, 60), (163, 55), (156.5, 51), (142, 53.5), (135, 44), (129.5, 35.2), (126.5, 37.5), (122, 40), (121.5, 31),
+           (119, 25), (110.5, 21), (108.5, 11.5), (105, 8.5), (100.5, 13), (103.5, 1.4), (98.5, 8), (98, 16), (94, 18.5), (92, 22.5), (87, 21.5),
+           (80.2, 15.5), (77.5, 8), (73, 17), (72.6, 21.3), (67.5, 24), (62, 25.2), (57.2, 25.8), (56.4, 23.8), (59.8, 22.4), (52.2, 16), (45, 12.8),
+           (43.2, 13), (39, 21.5), (35, 28), (34, 31.2), (32, 31.3), (20, 31.6), (10.5, 34), (-6, 35.9)]
+BRITANYA = [(-5.7, 50.1), (1.4, 51.2), (1.7, 52.7), (-0.2, 54.4), (-1.8, 57.6), (-3.2, 58.6), (-5.1, 58.6), (-6.2, 56.6), (-4.8, 54.8), (-3.1, 53.6),
+            (-4.8, 52.8), (-5.3, 51.7)]
+IRLANDA = [(-6, 52.1), (-6.2, 54.4), (-8.2, 55.2), (-10, 53.6), (-10.3, 51.8), (-8, 51.6)]
+AVUSTRALYA = [(114, -22), (122, -18), (129.5, -15), (131, -12.2), (137, -12), (136, -15), (140.5, -17.5), (142.5, -10.8), (146, -18.5), (153.4, -25.5),
+              (152, -33), (146.5, -38.8), (140.5, -38), (135.5, -34.8), (131, -31.5), (124, -33.5), (115.6, -34), (113.2, -26)]
+GRONLAND = [(-54, 60.5), (-43, 60), (-32, 66.5), (-20, 70.5), (-18, 78), (-30, 83), (-60, 82), (-72, 78), (-58, 74.5), (-52, 68)]
+MADAGASKAR = [(44, -25), (47.2, -25.2), (50.3, -15.5), (49.3, -12), (44.2, -16.5)]
+JAPONYA = [(130.5, 31.2), (135, 33.6), (140, 35.2), (141.8, 40), (141, 45.3), (139.5, 42.5), (139, 38), (135.5, 35.5), (131, 34.2)]
+
+
+def dunya(P, kl, tik=()):
+    """Okyanus zemini + kaba kıtalar + iç denizler. tik: dokunulabilir kıtalar ('kam','gam','afr','avr','avu') → id r-<ad>."""
+    def kara(ad, pts, w=".9"):
+        t = f" id='r-{ad}' data-tik='1'" if ad in tik else ""
+        return f"<path{t} d='{yol_d(P, pts)}' fill='{KARA}' stroke='{KIYI}' stroke-width='{w}' stroke-linejoin='round'/>"
+    return (f"<clipPath id='{kl}'><rect width='400' height='300' rx='22'/></clipPath>"
+            f"<g clip-path='url(#{kl})'><rect width='400' height='300' fill='{DENIZ}'/>"
+            + kara("kam", K_AMERIKA) + kara("gam", G_AMERIKA) + kara("avr", AVRASYA) + kara("afr", AFRIKA) + kara("avu", AVUSTRALYA)
+            + kara("", BRITANYA, ".7") + kara("", IRLANDA, ".7") + kara("", GRONLAND, ".7") + kara("", MADAGASKAR, ".7") + kara("", JAPONYA, ".7")
+            + "".join(f"<path d='{yol_d(P, d)}' fill='{DENIZ}' stroke='{KIYI}' stroke-width='.6' stroke-linejoin='round'/>"
+                      for d in (AKDENIZ, KARADENIZ, MARMARA, KIZILDENIZ, BASRA_K, HAZAR)))
+
+
+def kisi(x, y, govde, s=1.0, sapka=None, id_=None, tik=False, gizli=False, ek=""):
+    """Yüzsüz simge kişi (ayaklar x, y). sapka: migfer / kavuk / sarik / sapka (Avrupa şapkası) / taclı değil."""
+    i = f" id='{id_}'" if id_ else ""
+    t = " data-tik='1'" if tik else ""
+    c = " class='iz-gizli'" if gizli else ""
+    sp = {"migfer": "<path d='M-8,-33 Q0,-46 8,-33 Z' fill='#9aa4b8' stroke='#1b2340' stroke-width='1'/>",
+          "kavuk": "<path d='M-8,-35 Q-9,-48 0,-49 Q9,-48 8,-35 Z' fill='#f4f6fb' stroke='#1b2340' stroke-width='1'/><path d='M-8,-36 L8,-36' stroke='#d9a441' stroke-width='2'/>",
+          "fes": "<path d='M-6,-35 L-5,-44 L5,-44 L6,-35 Z' fill='#c0392b' stroke='#1b2340' stroke-width='1'/>",
+          "sapka": "<path d='M-12,-35 L12,-35 M-7,-35 L-6,-44 L6,-44 L7,-35' fill='#2d2d3a' stroke='#2d2d3a' stroke-width='2.4'/>",
+          "kep": "<path d='M-8,-35 Q0,-44 8,-35 L11,-34 Z' fill='#5c677d' stroke='#1b2340' stroke-width='1'/>"}.get(sapka, "")
+    return (f"<g{i}{t}{c} transform='translate({x} {y}) scale({s})'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='{govde}' stroke='#1b2340' stroke-width='1'/>"
+            f"<circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/>{sp}{ek}</g>")
+
+
+def kutu(id_, x, y, w, satirlar, renk="#ffd166", boy=11, gizli=True):
+    h = 12 + 15 * len(satirlar)
+    c = " class='iz-gizli'" if gizli else ""
+    t = "".join(f"<text x='{x + w / 2}' y='{y + 18 + 15 * i}' text-anchor='middle' fill='{'#fff' if i else renk}' font-size='{boy}' font-weight='700'>{s}</text>"
+                for i, s in enumerate(satirlar))
+    return f"<g id='{id_}'{c}><rect x='{x}' y='{y}' width='{w}' height='{h}' rx='9' fill='#1b2340' fill-opacity='.9' stroke='{renk}'/>{t}</g>"
+
+
+def bant(baslik):
+    return "<rect width='400' height='24' fill='#1b2340' fill-opacity='.85'/>" + lbl("t-bas", 200, 17, [baslik], boy=13, renk="#ffd166", gizli=False)
+
+
+def gemi_g(id_, x, y, s=1.0, gizli=True):
+    """Hareket eden gemi: <g id transform=translate> içinde, merkez 0,0."""
+    c = " class='iz-gizli'" if gizli else ""
+    return f"<g id='{id_}'{c} transform='translate({x:.1f} {y:.1f})'>{gemi(0, 0, s)}</g>"
+
+
+def yolok(P, id_, pts, renk="#fff", w=2.2, gizli=True):
+    """Görünmez yol (y-<id_>) + kesikli iz (id_), aynı noktalar: gemi yol boyunca giderken iz açılır."""
+    d = yol_d(P, pts, kapali=False)
+    c = " class='iz-gizli'" if gizli else ""
+    return (f"<path id='y-{id_}' d='{d}' fill='none' stroke='none'/>"
+            f"<path id='{id_}'{c} d='{d}' fill='none' stroke='{renk}' stroke-width='{w}' stroke-dasharray='5 4' stroke-linecap='round'/>")
