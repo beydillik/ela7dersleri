@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ses denemesi · Ela'nın Ders Defteri</title>
+<style>
+  :root { --zemin: #f6f3ec; --kart: #fff; --yazi: #1f2430; --ince: #6b7280; --vurgu: #1d6fa3; --yesil: #2f8f4e; --cizgi: #e3ddd0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--zemin); color: var(--yazi); }
+  main { max-width: 1100px; margin: 0 auto; padding: 24px 16px 60px; }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; } h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+  p.ek { color: var(--ince); margin: 4px 0 12px; }
+  .kart { background: var(--kart); border: 1px solid var(--cizgi); border-radius: 14px; padding: 16px; margin: 12px 0; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { border-bottom: 1px solid var(--cizgi); padding: 8px 6px; text-align: left; vertical-align: middle; }
+  th { font-size: .85rem; color: var(--ince); font-weight: 600; }
+  td.c { font-size: .95rem; max-width: 380px; }
+  button { font: inherit; border: 1px solid var(--cizgi); background: #fff; border-radius: 999px; padding: 4px 12px; cursor: pointer; }
+  button:hover { border-color: var(--vurgu); } button.calan { background: var(--vurgu); color: #fff; border-color: var(--vurgu); }
+  .kaynak { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--cizgi); }
+  .kaynak b { min-width: 260px; } .kaynak small { color: var(--ince); min-width: 150px; }
+  .kaynak label { margin-left: auto; display: flex; align-items: center; gap: 6px; font-size: .9rem; }
+  .ayar { display: grid; grid-template-columns: 160px 1fr 60px; gap: 8px 12px; align-items: center; max-width: 620px; }
+  select, input[type=range] { width: 100%; font: inherit; }
+  textarea { width: 100%; min-height: 110px; font: 14px/1.4 ui-monospace, monospace; border-radius: 10px; border: 1px solid var(--cizgi); padding: 10px; }
+  .not { background: #fff7e0; border: 1px solid #f0d58a; border-radius: 10px; padding: 10px 12px; font-size: .92rem; }
+  .bekle { color: var(--ince); font-style: italic; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Ses denemesi</h1>
+  <p class="ek">Aynı 5 Sosyal cümlesini farklı seslerle dinleyin. Ela'yla birlikte her ses için puan verin (1 = hiç, 5 = çok iyi). En altta seçiminizi kopyalayıp Claude'a gönderin.</p>
+  <div class="not">Önerilen dinleme: önce 1. ve 2. cümle (tarih, sayı ve "I. Murad" okunuşu zor), sonra 5. cümle (robotun konuşma tonu).</div>
+
+  <h2>1) Hazır dosyalar (Gemini ve Piper)</h2>
+  <div class="kart" id="dosyalar"><p class="bekle">Yükleniyor… (Örnekler GitHub'da üretiliyorsa birkaç dakika sonra sayfayı yenileyin.)</p></div>
+
+  <h2>2) Tarayıcının kendi sesi, canlı (Edge: Ahmet, Emel)</h2>
+  <div class="kart">
+    <p class="ek">Ücretsiz. Perde ve hız sürgüleriyle robota özel bir ses arayın. Sürgüyü değiştirince ses değişmiyorsa bu ses perde ayarını desteklemiyor demektir; onu da puanınıza yazın.</p>
+    <div class="ayar">
+      <span>Ses</span><select id="tSes"></select><span></span>
+      <span>Perde (pitch)</span><input type="range" id="tPerde" min="0.5" max="1.5" step="0.05" value="1"><span id="tPerdeD">1,00</span>
+      <span>Hız</span><input type="range" id="tHiz" min="0.7" max="1.4" step="0.05" value="0.95"><span id="tHizD">0,95</span>
+    </div>
+    <table style="margin-top:12px"><tbody id="tCumle"></tbody></table>
+    <div class="kaynak"><b id="tAd">Tarayıcı sesi</b><small>ücretsiz</small>
+      <label>Puan <select data-puan="tarayici"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label></div>
+  </div>
+
+  <h2>3) Seçiminiz</h2>
+  <div class="kart">
+    <p class="ek">Notunuz (isteğe bağlı): Ela ne dedi, hangisi robota daha çok yakıştı?</p>
+    <textarea id="not" placeholder="Örn. Ela Piper robotu sevdi ama 'I. Murad'ı yanlış okudu."></textarea>
+    <p><button id="kopyala">Seçimi kopyala</button> <span id="kopyaD" class="ek"></span></p>
+    <textarea id="ozet" readonly></textarea>
+  </div>
+</main>
+<script>
+(() => {
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const puan = {}; let CUMLELER = [], au = new Audio(), calan = null;
+  const dur = () => { au.pause(); speechSynthesis.cancel(); if (calan) calan.classList.remove("calan"); calan = null; };
+  const isaretle = b => { dur(); calan = b; b.classList.add("calan"); };
+  au.onended = () => { if (calan) calan.classList.remove("calan"); calan = null; };
+  const puanSec = id => `<label>Puan <select data-puan="${id}"><option value="">–</option>${[1,2,3,4,5].map(n => `<option>${n}</option>`).join("")}</select></label>`;
+
+  // 1) Dosyalar
+  fetch("ses/liste.json", { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject()).then(L => {
+    CUMLELER = L.cumleler; tarayiciCiz();
+    if (!L.kaynaklar.length) { $("#dosyalar").innerHTML = `<p class="bekle">Henüz dosya yok.</p>`; return; }
+    $("#dosyalar").innerHTML = L.kaynaklar.map(k => `<div class="kaynak"><b>${k.ad}</b><small>${k.ucret}</small>
+      ${L.cumleler.map((c, i) => `<button data-mp3="ses/${k.id}-${i}.mp3" title="${c.replace(/"/g, "&quot;")}">${i + 1}. cümle</button>`).join("")}${puanSec(k.id)}</div>`).join("");
+    $$("[data-mp3]").forEach(b => b.onclick = () => { isaretle(b); au.src = b.dataset.mp3; au.play().catch(() => b.classList.remove("calan")); });
+    puanBagla();
+  }).catch(() => {
+    CUMLELER = ["26 Ağustos 1071'de Malazgirt Savaşı yapıldı. Bu savaştan sonra Anadolu'da Türk beylikleri kuruldu.",
+      "Orhan Bey Dönemi'nde Bursa fethedildi ve başkent oldu. I. Murad Dönemi'nde Edirne fethedildi ve başkent oldu.",
+      "Fatih Sultan Mehmed 1453'te İstanbul'u fethetti ve şehir başkent oldu.",
+      "Tarih, bir milletin ortak hafızasıdır. Akılda kalsın: Tarih, ortak hafızamız.",
+      "Harika, dikkatle dinledin! Şimdi soruya geçelim: Osmanlı Beyliği nerede kuruldu?"];
+    tarayiciCiz();
+  });
+
+  // 2) Tarayıcı sesi
+  const sesler = () => speechSynthesis.getVoices().filter(v => /^tr/i.test(v.lang));
+  const sesDoldur = () => {
+    const S = sesler(), sec = $("#tSes"), eski = sec.value;
+    sec.innerHTML = S.length ? S.map(v => `<option value="${v.name}">${v.name}</option>`).join("") : `<option value="">Türkçe ses bulunamadı</option>`;
+    const iyi = S.find(v => v.name === eski) || S.find(v => /Ahmet/.test(v.name)) || S.find(v => /Emel/.test(v.name)) || S[0];
+    if (iyi) sec.value = iyi.name; adYaz();
+  };
+  const adYaz = () => { $("#tAd").textContent = `Tarayıcı · ${$("#tSes").value || "?"} · perde ${$("#tPerde").value} · hız ${$("#tHiz").value}`; ozetYaz(); };
+  if ("speechSynthesis" in window) { sesDoldur(); speechSynthesis.onvoiceschanged = sesDoldur; }
+  ["#tPerde", "#tHiz"].forEach(s => $(s).oninput = () => { $(s + "D").textContent = (+$(s).value).toFixed(2).replace(".", ","); adYaz(); });
+  $("#tSes").onchange = adYaz;
+  function tarayiciCiz() {
+    $("#tCumle").innerHTML = CUMLELER.map((c, i) => `<tr><td class="c">${i + 1}. ${c}</td><td><button data-oku="${i}">▶ Oku</button></td></tr>`).join("");
+    $$("[data-oku]").forEach(b => b.onclick = () => {
+      const v = sesler().find(x => x.name === $("#tSes").value); if (!v) return;
+      isaretle(b); const u = new SpeechSynthesisUtterance(CUMLELER[+b.dataset.oku]);
+      u.voice = v; u.lang = v.lang; u.pitch = +$("#tPerde").value; u.rate = +$("#tHiz").value;
+      u.onend = u.onerror = () => { b.classList.remove("calan"); if (calan === b) calan = null; };
+      speechSynthesis.speak(u);
+    });
+    puanBagla();
+  }
+
+  // 3) Özet
+  function puanBagla() { $$("[data-puan]").forEach(s => s.onchange = () => { puan[s.dataset.puan] = s.value; ozetYaz(); }); }
+  function ozetYaz() {
+    const satir = Object.entries(puan).filter(([, v]) => v).sort((a, b) => b[1] - a[1]).map(([k, v]) => `- ${k === "tarayici" ? $("#tAd").textContent : k}: ${v}/5`);
+    $("#ozet").value = `Ses denemesi sonucu\n${satir.join("\n") || "- (puan verilmedi)"}\nTarayıcı ayarı: ${$("#tAd").textContent}\nNot: ${$("#not").value.trim() || "-"}`;
+  }
+  $("#not").oninput = ozetYaz;
+  $("#kopyala").onclick = () => { ozetYaz(); navigator.clipboard.writeText($("#ozet").value).then(() => $("#kopyaD").textContent = "Kopyalandı. Claude'a yapıştır.", () => { $("#ozet").select(); $("#kopyaD").textContent = "Metni seçtim: Ctrl+C ile kopyala."; }); };
+  ozetYaz();
+})();
+</script>
+</body>
+</html>
