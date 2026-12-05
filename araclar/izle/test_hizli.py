@@ -6,6 +6,11 @@ hizli-basla, hizli-bitti kayıtları; İzle ilerlemesi (izle:<konu>) ve Öğren 
 İzle'siz konuda sekme yok; animasyonsuz derste düğme yok; konsol hatası yok."""
 import json, os, sys
 from playwright.sync_api import sync_playwright
+import re as _re
+_ROMA = {"I": "Birinci", "II": "İkinci", "III": "Üçüncü", "IV": "Dördüncü", "V": "Beşinci", "VI": "Altıncı", "VII": "Yedinci", "VIII": "Sekizinci",
+         "IX": "Dokuzuncu", "X": "Onuncu", "XI": "On birinci", "XII": "On ikinci"}
+def sesad(s):   # defter.js mathSay ile aynı: "II. Mehmed" sesli okumada "İkinci Mehmed"
+    return _re.sub(r"(^|[\s(\"“])(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.(?=\s+[A-ZÇĞİÖŞÜ])", lambda m: m.group(1) + _ROMA[m.group(2)], s)
 
 KOD, KONU = sys.argv[1], sys.argv[2]
 IZSIZ = sys.argv[3] if len(sys.argv) > 3 else None
@@ -54,11 +59,11 @@ with sync_playwright() as pw:
     page.click(f".anim-satir[data-anim='{KONU}']"); page.wait_for_selector(".hzt-sec")
     ok("Listeden konu → Hızlı Tekrar sekmesi seçili", page.get_attribute("[data-tab=hizli]", "aria-selected") == "true")
     page.wait_for_timeout(400)
-    ok("Başlamadan oynamıyor (adım cümlesi yok)", not any(a["s"] in page.evaluate("window.__soz") for a in BL[0]["adimlar"]))
+    ok("Başlamadan oynamıyor (adım cümlesi yok)", not any(sesad(a["s"]) in page.evaluate("window.__soz") for a in BL[0]["adimlar"]))
     ok(f"Bölüm seçimi: {N} bölüm düğmesi + Hepsini izle", page.locator("[data-hz-bas]").count() == N + 1)
     page.click("[data-hz-bas='0']"); page.wait_for_selector(".iz-soru:not([hidden])", timeout=90000)
     soz = page.evaluate("window.__soz")
-    ok("Bölüm 1: önce bütün adımlar oynadı, sonra soru", all(a["s"] in soz for a in BL[0]["adimlar"]) and soz[-1] == BL[0]["sor"]["soru"])
+    ok("Bölüm 1: önce bütün adımlar oynadı, sonra soru", all(sesad(a["s"]) in soz for a in BL[0]["adimlar"]) and soz[-1] == sesad(BL[0]["sor"]["soru"]))
     hz = page.evaluate("window.__hiz")
     ok("Hız 1,15 kat", all(abs(h - 1.1 * 1.15) < 1e-6 for h in hz[:len(BL[0]["adimlar"])]), str(hz[:3]))
     cevapla(page, BL[0]); page.wait_for_selector("#hztDevam:not([hidden])", timeout=10000)
@@ -70,7 +75,7 @@ with sync_playwright() as pw:
     cevapla(page, BL[1], False); page.wait_for_selector("#hztDevam:not([hidden])", timeout=10000)
     page.wait_for_timeout(800)
     soz = page.evaluate("window.__soz")
-    ok("İki yanlış → doğrusu gösterildi, bölüm baştan oynamadı", "Doğrusu" in page.inner_text(".iz-geri") and not any(a["s"] in soz for a in BL[1]["adimlar"]))
+    ok("İki yanlış → doğrusu gösterildi, bölüm baştan oynamadı", "Doğrusu" in page.inner_text(".iz-geri") and not any(sesad(a["s"]) in soz for a in BL[1]["adimlar"]))
     page.click("#hztDevam")
     for i in range(2, N):
         page.wait_for_selector(".iz-soru:not([hidden])", timeout=90000); cevapla(page, BL[i])

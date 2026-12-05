@@ -5,6 +5,11 @@ okunan cümleler: kavram adı, açıklama, "Akılda kalsın"; okunan cümle sar�
 en-US sesiyle; Veli ayarı kartOku: false → eski düzen (Dinle düğmesi, okuma yok); konsol hatası yok."""
 import json, os, sys
 from playwright.sync_api import sync_playwright
+import re as _re
+_ROMA = {"I": "Birinci", "II": "İkinci", "III": "Üçüncü", "IV": "Dördüncü", "V": "Beşinci", "VI": "Altıncı", "VII": "Yedinci", "VIII": "Sekizinci",
+         "IX": "Dokuzuncu", "X": "Onuncu", "XI": "On birinci", "XII": "On ikinci"}
+def sesad(s):   # defter.js mathSay ile aynı: "II. Mehmed" sesli okumada "İkinci Mehmed"
+    return _re.sub(r"(^|[\s(\"“])(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.(?=\s+[A-ZÇĞİÖŞÜ])", lambda m: m.group(1) + _ROMA[m.group(2)], s)
 
 KOD, KONU = sys.argv[1], sys.argv[2]
 KOK = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
@@ -60,7 +65,7 @@ with sync_playwright() as pw:
             page.wait_for_function("() => !document.querySelector('[data-next]').hasAttribute('aria-disabled')", timeout=30000)
             ok("Okuma bitince Devam açıldı", True)
             soz = page.evaluate("window.__soz"); metin = " ".join(t for t, _ in soz)
-            ok("Kavram adı okundu", k["ad"].split()[0].strip("{}") in metin, metin[:120])
+            ok("Kavram adı okundu", sesad(k["ad"]).split()[0].strip("{}") in metin, metin[:120])
             ok("'Akılda kalsın' okundu", "Akılda kalsın" in metin)
             if EN:
                 en = [t for t, l in soz if l == "en-US"]

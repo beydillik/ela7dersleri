@@ -120,3 +120,9 @@ Amaç: Ela ödevden önce yalnız ödevin konusunu hızlıca tekrar etsin (büt�
 ## Sesli geri bildirim (5 Aralık 2026, Kemal'in isteği)
 - Bölüm sorusunda robot cevabı sesle de karşılar (Öğren, Hızlı Tekrar, Ara Durak tekrarı; ortak `soruGoster`): doğru → "Evet, doğru bildin! Dikkatle izledin." (ipucuyla: "Evet, doğru! İpucunu iyi kullandın."); 1. yanlış → "Hayır, bu değil. <ipucu>"; 2. yanlış → "Hayır. Doğrusu: <cevap>." Ekranda aynı yazı. Ayrı "neden" cümlesi yok (Kemal: doğrusunu söylemek yeterli).
 - Metinler JS `izGeri` ve Python `izle_geri` (araclar/ses/uret.py) ile birebir; `sesHazir` konularda Gemini sesi üretilir (fen1: 98 yeni cümle, ≈5.800 karakter).
+
+## Sosyal İzle notları (u3k3–u3k4, 5 Aralık 2026)
+- İstanbul planı (`istanbul()` u3k3.py): sadeleştirilmiş, ekran koordinatlı (Haliç, Boğaz, Galata, hisarlar, surlar); kızakla karadan yürütme `yol` ile.
+- Anlatımda "Hz." yazılmaz, "Hazreti" yazılır: cümle bölücü "Hz."dan sonra bölüyor (ekrandaki SVG yazısında serbest).
+- Yaka/bölge adı gibi `y-` kimlikli etiket dokunma sorusunun cevabını ele veriyorsa son adımda `kapa` ile kapatılır (yalnız `e-`/`l-` kendiliğinden gizlenir).
+- Test betikleri (test_izle, test_izle_tekrar, test_hizli, test_kart_oku) sesli metni `sesad()` ile karşılaştırır: "II. Mehmed" → "İkinci Mehmed" (motorun `mathSay`'i ile aynı).

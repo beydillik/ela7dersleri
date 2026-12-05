@@ -5,6 +5,11 @@ Denetler: İzle'li konusu olan durakta sekme var ve varsayılan açılış; her 
 tekrar hızı (1,15 kat); bitişte sayım ve Hatırla'ya geçiş; izle-tekrar kaydı; ilerleme (izle:<konu>) yazılmaz; konsol hatası yok."""
 import json, os, sys
 from playwright.sync_api import sync_playwright
+import re as _re
+_ROMA = {"I": "Birinci", "II": "İkinci", "III": "Üçüncü", "IV": "Dördüncü", "V": "Beşinci", "VI": "Altıncı", "VII": "Yedinci", "VIII": "Sekizinci",
+         "IX": "Dokuzuncu", "X": "Onuncu", "XI": "On birinci", "XII": "On ikinci"}
+def sesad(s):   # defter.js mathSay ile aynı: "II. Mehmed" sesli okumada "İkinci Mehmed"
+    return _re.sub(r"(^|[\s(\"“])(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.(?=\s+[A-ZÇĞİÖŞÜ])", lambda m: m.group(1) + _ROMA[m.group(2)], s)
 
 KOD, DURAK = sys.argv[1], sys.argv[2]
 KOK = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
@@ -51,7 +56,7 @@ with sync_playwright() as pw:
     ok("Hatırla ve İzle sekmesi var ve varsayılan açık", page.is_visible("[data-tab=izle]") and page.get_attribute("[data-tab=izle]", "aria-selected") == "true")
     page.wait_for_selector(".iz-soru:not([hidden])", timeout=60000)
     soz = page.evaluate("window.__soz"); oz = BL[0][2].get("ozet")
-    oynanan = [i for i, a in enumerate(BL[0][2]["adimlar"]) if any(a["s"] == s for s in soz)]
+    oynanan = [i for i, a in enumerate(BL[0][2]["adimlar"]) if any(sesad(a["s"]) == s for s in soz)]
     ok(f"Bölüm 1: soru gelmeden önce yalnız özet adımları okundu {oynanan}", oz and oynanan == oz, f"beklenen {oz}")
     ok("Bölüm 1: sekmede 'Özet' yazıyor", "Özet" in page.inner_text("#iztBas"))
     hz = page.evaluate("window.__hiz")
@@ -61,13 +66,13 @@ with sync_playwright() as pw:
     page.evaluate("window.__soz = []")
     page.click("#iztDevam"); page.wait_for_selector(".iz-soru:not([hidden])", timeout=60000)
     oz2 = BL[1][2].get("ozet"); soz = page.evaluate("window.__soz")
-    ok("Bölüm 2: önce özet, sonra soru", oz2 and [i for i, a in enumerate(BL[1][2]["adimlar"]) if any(a["s"] == s for s in soz)] == oz2)
+    ok("Bölüm 2: önce özet, sonra soru", oz2 and [i for i, a in enumerate(BL[1][2]["adimlar"]) if any(sesad(a["s"]) == s for s in soz)] == oz2)
     page.evaluate("window.__soz = []")
     cevapla(page, BL[1][2], False); page.wait_for_timeout(300); cevapla(page, BL[1][2], False)
     page.wait_for_selector(".iz-soru:not([hidden])", state="detached", timeout=10000)
     page.wait_for_selector(".iz-soru:not([hidden])", timeout=90000)
     soz = page.evaluate("window.__soz")
-    ok("Bölüm 2 iki yanlış → bölümün bütün adımları oynadı, soru yeniden geldi", all(any(a["s"] == s for s in soz) for a in BL[1][2]["adimlar"]))
+    ok("Bölüm 2 iki yanlış → bölümün bütün adımları oynadı, soru yeniden geldi", all(any(sesad(a["s"]) == s for s in soz) for a in BL[1][2]["adimlar"]))
     cevapla(page, BL[1][2]); page.wait_for_selector("#iztDevam:not([hidden])", timeout=20000); page.click("#iztDevam")
     for id_, i, bl in BL[2:]:
         page.wait_for_selector(".iz-soru:not([hidden])", timeout=90000); cevapla(page, bl)

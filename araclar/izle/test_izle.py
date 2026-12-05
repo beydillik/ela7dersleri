@@ -8,6 +8,11 @@ Ses listesi uyumu: araclar/ses/uret.py'nin çıkardığı cümlelerle sahte bir 
 --resim: her bölüm sonunun ve ilk kartın ekran görüntüsü (yazı çakışması, taşma için bak; sahte saatte CSS geçişleri ilerlemez)."""
 import json, os, runpy, sys
 from playwright.sync_api import sync_playwright
+import re as _re
+_ROMA = {"I": "Birinci", "II": "İkinci", "III": "Üçüncü", "IV": "Dördüncü", "V": "Beşinci", "VI": "Altıncı", "VII": "Yedinci", "VIII": "Sekizinci",
+         "IX": "Dokuzuncu", "X": "Onuncu", "XI": "On birinci", "XII": "On ikinci"}
+def sesad(s):   # defter.js mathSay ile aynı: "II. Mehmed" sesli okumada "İkinci Mehmed"
+    return _re.sub(r"(^|[\s(\"“])(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.(?=\s+[A-ZÇĞİÖŞÜ])", lambda m: m.group(1) + _ROMA[m.group(2)], s)
 
 KOD, KONU = sys.argv[1], sys.argv[2]
 RESIM = sys.argv[sys.argv.index("--resim") + 1] if "--resim" in sys.argv else None
@@ -104,7 +109,7 @@ with sync_playwright() as pw:
         if page.locator("[data-next]").get_attribute("aria-disabled") != "true": break
     k0 = D["kavramlar"][0]
     soz = page.evaluate("window.__soz")[soz0:]
-    ok("Kart Kuark sesiyle okundu (ad + akılda kalsın)", any(k0["ad"] in x for x in soz) and any("Akılda kalsın" in x for x in soz), str(soz[:3]))
+    ok("Kart Kuark sesiyle okundu (ad + akılda kalsın)", any(sesad(k0["ad"]) in x for x in soz) and any("Akılda kalsın" in x for x in soz), str(soz[:3]))
     ok("Okuma bitince Devam açıldı, sarı kalmadı", page.locator("[data-next]").get_attribute("aria-disabled") != "true" and not page.query_selector(".iz-kart [data-okc].okunuyor"))
     page.clock.run_for(300)
     ok("Kartta animasyon karesi (sahne + Kuark) ve 'Animasyonda izle'", page.query_selector("#izKare .iz-sahne svg[viewBox='0 0 400 300']") is not None and page.is_visible("[data-iz-klip]"))
