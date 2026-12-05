@@ -60,7 +60,7 @@ with sync_playwright() as pw:
     soz = page.evaluate("window.__soz")
     ok("Bölüm 1: önce bütün adımlar oynadı, sonra soru", all(a["s"] in soz for a in BL[0]["adimlar"]) and soz[-1] == BL[0]["sor"]["soru"])
     hz = page.evaluate("window.__hiz")
-    ok("Hız 1,15 kat", all(abs(h - .95 * 1.15) < 1e-6 for h in hz[:len(BL[0]["adimlar"])]), str(hz[:3]))
+    ok("Hız 1,15 kat", all(abs(h - 1.1 * 1.15) < 1e-6 for h in hz[:len(BL[0]["adimlar"])]), str(hz[:3]))
     cevapla(page, BL[0]); page.wait_for_selector("#hztDevam:not([hidden])", timeout=10000)
     ok("Doğru → 'Sonraki bölüm'", page.inner_text("#hztDevam") == "Sonraki bölüm")
     page.click("#hztDevam"); page.wait_for_selector(".iz-soru:not([hidden])", timeout=90000)

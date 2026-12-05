@@ -48,7 +48,10 @@
     if (z === 1) return ({ 1: "da", 2: "de", 3: "da", 4: "ta", 5: "de", 6: "ta", 7: "te", 8: "de", 9: "da" })[d] || "da";
     if (z >= 2) return z === 2 ? "de" : "de";
     return ({ 0: "da", 1: "de", 2: "de", 3: "te", 4: "te", 5: "te", 6: "da", 7: "de", 8: "de", 9: "da" })[d]; };
+  // Roma rakamlı hükümdar adları: "I. Murad" → "Birinci Murad" (Edge/Piper sesleri yanlış okuyordu; Kemal, 5 Aralık 2026)
+  const ROMA_SIRA = { I: "Birinci", II: "İkinci", III: "Üçüncü", IV: "Dördüncü", V: "Beşinci", VI: "Altıncı", VII: "Yedinci", VIII: "Sekizinci", IX: "Dokuzuncu", X: "Onuncu", XI: "On birinci", XII: "On ikinci" };
   const mathSay = s => String(s)
+    .replace(/(^|[\s("“])(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.(?=\s+[A-ZÇĞİÖŞÜ])/g, (m, o, r) => o + ROMA_SIRA[r])
     .replace(/(\d*),(\d*)\[\[d:(\d+)\]\]/g, (m, a, b, c) => `${a || "0"} virgül ${b ? b + " " : ""}devreden ${c}`).replace(/\[\[d:(\d+)\]\]/g, " devreden $1")
     .replace(/\[\[u:(\d+|n)\]\]/g, " üssü $1")
     .replace(/\[\[(-?)(?:(\d+) )?([-−]?\d+)\/(-?\d+)\]\]/g, (m, sg, w, a, b) => `${sg ? "eksi " : ""}${w ? w + " tam " : ""}${b.replace("-", "eksi ")}'${BULUNMA(b.replace("-", ""))} ${a.replace(/[-−]/, "eksi ")}`)
@@ -125,17 +128,23 @@
   const sesCumleler = s => {
     const t = String(s || "").trim().split(/\s+/).filter(Boolean), out = []; let c = [];
     const acik = x => (x.split("{{").length - x.split("}}").length) || (x.split("[[").length - x.split("]]").length);   // {{İngilizce}} ve [[kesir]] içinde bölme
-    t.forEach((w, i) => { c.push(w); const n = t[i + 1]; if (/[.!?…]["”)\]}]*$/.test(w) && (!n || /^[A-ZÇĞİÖŞÜÂÎÛ0-9"“({]/.test(n)) && !acik(c.join(" "))) { out.push(c.join(" ")); c = []; } });
+    t.forEach((w, i) => { c.push(w); const n = t[i + 1]; if (/[.!?…]["”)\]}]*$/.test(w) && (!n || /^[A-ZÇĞİÖŞÜÂÎÛ0-9"“({]/.test(n)) && !acik(c.join(" ")) && !/^(X{0,1}(IX|IV|V?I{0,3}))\.$/.test(w)) { out.push(c.join(" ")); c = []; } });
     if (c.length) out.push(c.join(" "));
     return out;
   };
   const kartCumleler = k => [isEn() ? `{{${k.ad}}}.` : `${k.ad}.`, ...sesCumleler(k.aciklama), ...sesCumleler(k.ek || ""), `Akılda kalsın: ${String(k.akilda || "").trim().replace(/[.!?…]+$/, "")}.`];
+  // Dersin tarayıcı sesi (Veli Paneli → Robot sesleri): ayar dersSes[kod] = {hiz, ses: "Ahmet" | "Emel"}; varsayılan Ahmet (Kemal'in ses denemesi).
+  // Edge'in doğal sesleri perde (pitch) ayarını yok sayıyor; robotları ücretsiz tarafta ayıran yalnız ses ve hız.
+  const dersSes = (kod = S.ders && S.ders.kod) => ((ayar().dersSes || {})[kod]) || {};
+  const dersSesV = (kod = S.ders && S.ders.kod) => { const ad = dersSes(kod).ses || "Ahmet";
+    return ("speechSynthesis" in window && speechSynthesis.getVoices().find(v => /^tr/i.test(v.lang.replace("_", "-")) && v.name.includes(ad))) || tts.voice; };
   const sha1hex = async s => [...new Uint8Array(await crypto.subtle.digest("SHA-1", new TextEncoder().encode(s)))].slice(0, 8).map(x => x.toString(16).padStart(2, "0")).join("");
   const SES = {
     liste: undefined, au: null, calisan: 0, eksik: new Set(),
     // Okuma hızı: ders.json → bot.ses.hiz (varsayılan 1,1; Kemal 3 Aralık 2026). Dosyayı yeniden üretmez: tarayıcı hızlandırır, ses tonu korunur.
     // o.hizKat çağırana özel ek çarpan (ör. Ara Durak tekrarı).
-    hiz() { const v = +ayar().sesHiz; if (v > 0.5 && v < 2) return v;   // Veli Paneli → Ayarlar → Robot okuma hızı (0 = dersin ayarı)
+    hiz() { const ds = dersSes(), d = +ds.hiz; if (d > 0.5 && d < 2) return d;   // Veli Paneli → Robot sesleri: ders ders hız (5 Aralık 2026)
+      const v = +ayar().sesHiz; if (v > 0.5 && v < 2) return v;   // eski tek ayar (geriye uyum)
       const h = +(((S.ders || {}).bot || {}).ses || {}).hiz; return h > 0.5 && h < 2 ? h : 1.1; },
     async yukle() {
       if (SES.liste !== undefined) return SES.liste;
@@ -160,8 +169,8 @@
         if (!tts.voice) return sessiz();
         if (/\{\{/.test(metin)) return karma();
         let basladi = false;
-        const u = new SpeechSynthesisUtterance(mathSay(m));
-        u.voice = tts.voice; u.lang = tts.voice.lang.replace("_", "-"); u.rate = (o.hiz || .95) * (o.hizKat || 1);
+        const u = new SpeechSynthesisUtterance(mathSay(m)), tv = dersSesV();
+        u.voice = tv; u.lang = tv.lang.replace("_", "-"); u.rate = (o.hiz || SES.hiz()) * (o.hizKat || 1);
         u.onstart = () => { basladi = true; if (o.basladi) o.basladi(); };
         u.onend = u.onerror = () => { if (c === SES.calisan) setTimeout(() => bit(true), 200); };
         speechSynthesis.cancel(); speechSynthesis.speak(u);
@@ -172,8 +181,8 @@
         const P = String(metin).split(EN_RE).map((p, i) => ({ en: i % 2 === 1, t: (i % 2 ? plain(p) : mathSay(plain(p))).trim() })).filter(p => /[\p{L}\p{N}]/u.test(p.t));
         if (!P.length) return sessiz();
         speechSynthesis.cancel(); let basladi = false;
-        P.forEach((p, j) => { const v = p.en ? (tts.en || tts.voice) : tts.voice, u = new SpeechSynthesisUtterance(p.t);
-          u.voice = v; u.lang = v.lang.replace("_", "-"); u.rate = (p.en ? .85 : (o.hiz || .95)) * (o.hizKat || 1);
+        P.forEach((p, j) => { const v = p.en ? (tts.en || tts.voice) : dersSesV(), u = new SpeechSynthesisUtterance(p.t);
+          u.voice = v; u.lang = v.lang.replace("_", "-"); u.rate = (p.en ? .85 : (o.hiz || SES.hiz())) * (o.hizKat || 1);
           if (j === 0) u.onstart = () => { basladi = true; if (o.basladi) o.basladi(); };
           if (j === P.length - 1) u.onend = u.onerror = () => { if (c === SES.calisan) setTimeout(() => bit(true), 200); };
           speechSynthesis.speak(u); });
@@ -5204,8 +5213,11 @@
            ["kartOku", "Kavram kartlarını robot okusun", "Öğren'de her kavram kartını dersin robotu sesli okur, okunan cümle sarı olur; ilk okumada “Devam” okuma bitince açılır (Öğren bir kez bittiyse beklemez). İzle'li konularda her zaman açık. Kapalıysa eski düzen: “Dinle” düğmesi ve (açıksa) okuma beklemesi."],
            ["sinavAnlik", "Sınav Provası'nda cevabı hemen göster", "Açıksa her sorudan sonra doğru mu yanlış mı ve açıklaması görünür. Kapalıysa okuldaki gibi sonuçlar sınavın sonunda; yanlışlar sonuç sayfasında tek tek incelenir. Yeni başlayan provada geçerli olur."]].map(([k, a, t]) => `<label class="rp-sw"><input type="checkbox" data-ayar="${k}" ${ay[k] ? "checked" : ""} ${ayarKilit ? "disabled" : ""}><span><b>${a}</b><small>${t}</small></span></label>`).join("")}
       </div>
-        <label class="rp-sw rp-hiz"><span><b>Robot okuma hızı</b><small>Robotların önceden üretilmiş seslerinin hızı (animasyon ve kartlar). Ses yeniden üretilmez, ücretsiz değişir; ses tonu korunur. Ara Durak tekrarında bunun 1,15 katı.</small></span>
-          <select data-ayar-sec="sesHiz" ${ayarKilit ? "disabled" : ""}>${[[0, "Dersin ayarı (1,1)"], [1, "1,0 (normal)"], [1.1, "1,1"], [1.2, "1,2"], [1.3, "1,3"]].map(([v, t]) => `<option value="${v}" ${+ay.sesHiz === v ? "selected" : ""}>${t}</option>`).join("")}</select></label></section>
+        <div class="rp-dses"><b>Robot sesleri (ders ders)</b><small>Hız: o dersin bütün sesleri (animasyondaki ücretli ses ve kartlardaki tarayıcı sesi; ses yeniden üretilmez, ücretsiz değişir). Tarayıcı sesi: kartlarda ve ücretli sesi olmayan yerlerde (Edge: Ahmet ya da Emel). Ücretli ses yalnız Fen, Matematik ve Sosyal animasyonlarında. Ara Durak ve Hızlı Tekrar'da hızın 1,15 katı.</small>
+          <table class="rp-dses-t"><tbody>${DERS_LISTE.map(([kod, ad]) => { const ds = (ay.dersSes || {})[kod] || {};
+            return `<tr><td>${esc(ad)}</td><td><select data-dses="${kod}:hiz" ${ayarKilit ? "disabled" : ""}>${[[0, "Varsayılan (1,1)"], [0.9, "0,9"], [1, "1,0"], [1.1, "1,1"], [1.2, "1,2"], [1.3, "1,3"], [1.4, "1,4"]].map(([v, t]) => `<option value="${v}" ${(+ds.hiz || 0) === v ? "selected" : ""}>${t}</option>`).join("")}</select></td>
+              <td><select data-dses="${kod}:ses" ${ayarKilit ? "disabled" : ""}>${["Ahmet", "Emel"].map(v => `<option ${(ds.ses || "Ahmet") === v ? "selected" : ""}>${v}</option>`).join("")}</select></td>
+              <td><button type="button" class="btn ghost" data-dses-dinle="${kod}">▶ Dinle</button></td></tr>`; }).join("")}</tbody></table></div></section>
       ${vb ? `<section><div class="sec-title"><h3>Cihazlar</h3><span>${esc(vb.ogr.takmaAd)} için ${(vb.ogr.cihazlar || []).length} bağlı cihaz</span></div>
         <div class="vk-kart"><p class="ek">Ela'nın çalıştığı her cihazı (taslak ve canlı site ayrı sayılır) bir kez bağla. Bağlı olmayan cihazlar (ör. öğretmenler) buluta bir şey göndermez.</p>
           <div class="row">${vb.buCihaz ? "" : `<button class="btn primary" id="vbBagla">Bu cihazı ${esc(vb.ogr.takmaAd)} için bağla</button>`}<button class="btn" id="vbKod">Başka cihaz için kod üret</button>${(vb.ogr.cihazlar || []).length ? `<button class="btn ghost" id="vbSifirla">Bütün cihaz bağlantılarını kaldır</button>` : ""}</div>
@@ -5220,6 +5232,15 @@
     $("#rpJson").onclick = indirBtn("json"); $("#rpCsv").onclick = indirBtn("csv");
     $$("[data-ayar]", p).forEach(x => x.onchange = async () => { await VELI.ayarYaz(ayarDegis(VELI.ayar(), x.dataset.ayar, x.checked)); veliGenel(p, olaylar, kodlar); });
     $$("[data-ayar-sec]", p).forEach(x => x.onchange = async () => { await VELI.ayarYaz({ ...VELI.ayar(), [x.dataset.ayarSec]: +x.value }); veliGenel(p, olaylar, kodlar); });
+    $$("[data-dses]", p).forEach(x => x.onchange = async () => {   // ders ders robot sesi
+      const [kod, alan] = x.dataset.dses.split(":"), a = VELI.ayar(), ds = { ...(a.dersSes || {}) };
+      ds[kod] = { ...(ds[kod] || {}), [alan]: alan === "hiz" ? +x.value : x.value };
+      await VELI.ayarYaz({ ...a, dersSes: ds }); veliGenel(p, olaylar, kodlar); });
+    $$("[data-dses-dinle]", p).forEach(x => x.onclick = () => {   // tarayıcı sesiyle örnek (seçili ses ve hız)
+      const kod = x.dataset.dsesDinle, ds = (VELI.ayar().dersSes || {})[kod] || {}, v = dersSesV(kod);
+      if (!v) return; speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(mathSay("Merhaba Ela! I. Murad Dönemi'nde Edirne fethedildi. Hazırsan başlayalım."));
+      u.voice = v; u.lang = v.lang.replace("_", "-"); u.rate = (+ds.hiz > 0.5 ? +ds.hiz : 1.1); speechSynthesis.speak(u); });
     if (!ayarKilit) gelisimBagla(p, olaylar, kodlar, () => veliGenel(p, olaylar, kodlar));
     else $("#ozetYaz", p).onclick = () => ozetYazdir(olaylar, kodlar);
     if (vb) {

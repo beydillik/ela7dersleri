@@ -31,7 +31,9 @@ def ses_cumleler(s):
     for i, w in enumerate(t):
         c.append(w)
         n = t[i + 1] if i + 1 < len(t) else None
-        if re.search(r"[.!?…][\"”)]?$", w) and (n is None or re.match(r"[A-ZÇĞİÖŞÜÂÎÛ0-9\"“(]", n)):
+        j = " ".join(c)
+        acik = (j.count("{{") - j.count("}}")) or (j.count("[[") - j.count("]]"))   # {{İngilizce}} ve [[kesir]] içinde bölme (defter.js ile aynı)
+        if re.search(r"[.!?…][\"”)\]}]*$", w) and (n is None or re.match(r"[A-ZÇĞİÖŞÜÂÎÛ0-9\"“({]", n)) and not acik and not re.fullmatch(r"X?(IX|IV|V?I{0,3})\.", w):   # "I. Murad": Roma rakamından sonra bölme
             out.append(" ".join(c)); c = []
     if c: out.append(" ".join(c))
     return out
@@ -50,8 +52,10 @@ def h_of(anah, metin):
     return hashlib.sha1((anah + "\n" + metin).encode("utf-8")).hexdigest()[:16]
 
 
-def gerekli(kod):
-    """{h: metin} — dersin "sesHazir": true işaretli İzle'li konuları için çalınacak cümleler. Ses ayarı yoksa (None, {})."""
+def gerekli(kod, kartlar=False):
+    """{h: metin} — dersin "sesHazir": true işaretli İzle'li konularının animasyon cümleleri (anlatım + bölüm soruları).
+    Kavram kartları 5 Aralık 2026'dan beri tarayıcı sesiyle okunur (Kemal: ücretli ses yalnız animasyonda); kartlar=True
+    yalnız kart cümlelerini verir (ders.json bot.ses.kartlar == "koru" ise var olan kart sesleri silinmez, yenisi üretilmez). Ses ayarı yoksa (None, {})."""
     ders = json.load(open(os.path.join(KOK, "public", kod, "ders.json"), encoding="utf-8"))
     cfg = (ders.get("bot") or {}).get("ses")
     if not cfg: return None, {}
@@ -63,8 +67,8 @@ def gerekli(kod):
         iz = os.path.join(KOK, "public", kod, "izle", d["id"] + ".json")
         if not os.path.exists(iz): continue
         V = json.load(open(iz, encoding="utf-8"))
-        metinler = [a["s"] for b in V["bolumler"] for a in b["adimlar"]] + [b["sor"]["soru"] for b in V["bolumler"]]
-        metinler += [c for k in d["kavramlar"] for c in kart_cumleler(k)]
+        if kartlar: metinler = [c for k in d["kavramlar"] for c in kart_cumleler(k)]
+        else: metinler = [a["s"] for b in V["bolumler"] for a in b["adimlar"]] + [b["sor"]["soru"] for b in V["bolumler"]]
         for t in metinler:
             t = ses_metin(t)
             if "[[" in t: print(f"uyarı: {kod} {d['id']}: [[ ]] içeren metin ses üreticide düz okunur: {t[:50]}")
@@ -155,9 +159,10 @@ def main():
                 print(f"  ✓ {m[h][:70]}")
             except RuntimeError as e:
                 hatalar.append(f"{kod}: {m[h][:50]} → {e}"); print(f"  ✗ {m[h][:50]} → {e}")
-        for h in var - set(m):   # ses değişti ya da metin değişti: artık kullanılmayan dosyalar
+        koru = set(gerekli(kod, kartlar=True)[1]) if cfg.get("kartlar") == "koru" else set()   # Fen: önceden üretilmiş kart sesleri kalır
+        for h in var - set(m) - koru:   # ses değişti ya da metin değişti: artık kullanılmayan dosyalar
             os.unlink(os.path.join(klasor, h + ".mp3")); var.discard(h)
-        liste = {"anahtar": anahtar(cfg), "uzanti": "mp3", "dosyalar": {h: 1 for h in sorted(var & set(m))}}
+        liste = {"anahtar": anahtar(cfg), "uzanti": "mp3", "dosyalar": {h: 1 for h in sorted(var & (set(m) | koru))}}
         open(os.path.join(klasor, "liste.json"), "w", encoding="utf-8").write(json.dumps(liste, ensure_ascii=False, indent=0) + "\n")
     print(f"Üretilen: {toplam_uretilen}" + (f" · hata: {len(hatalar)}" if hatalar else ""))
     if hatalar and not toplam_uretilen: sys.exit(1)

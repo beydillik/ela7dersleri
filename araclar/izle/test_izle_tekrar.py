@@ -55,7 +55,7 @@ with sync_playwright() as pw:
     ok(f"Bölüm 1: soru gelmeden önce yalnız özet adımları okundu {oynanan}", oz and oynanan == oz, f"beklenen {oz}")
     ok("Bölüm 1: sekmede 'Özet' yazıyor", "Özet" in page.inner_text("#iztBas"))
     hz = page.evaluate("window.__hiz")
-    ok("Tekrar hızı 1,15 kat", all(abs(h - .95 * 1.15) < 1e-6 for h in hz), str(hz[-3:]))
+    ok("Tekrar hızı 1,15 kat", all(abs(h - 1.1 * 1.15) < 1e-6 for h in hz), str(hz[-3:]))
     cevapla(page, BL[0][2]); page.wait_for_selector("#iztDevam:not([hidden])", timeout=20000)
     ok("Bölüm 1 doğru → bölüm baştan oynamadı", "Baştan" not in page.inner_text("#iztBas"))
     page.evaluate("window.__soz = []")

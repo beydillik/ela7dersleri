@@ -104,3 +104,10 @@ Amaç: Ela ödevden önce yalnız ödevin konusunu hızlıca tekrar etsin (büt�
 - İzle'siz konuda kartın kendi çizimi kalır; ses tarayıcıdan (ücretsiz). Düğme yazısı robotun adıyla ("Lekle okusun").
 - İngilizce derslerde kavram adı ve `{{…}}` parçaları en-US sesiyle (SES.konus → karma). `sesCumleler` `{{…}}` ve `[[…]]` içinde cümle bölmez (Fen'in ses dosyalarıyla uyum korunur: `uret.py --say` eksik 0).
 - Test: `python3 araclar/izle/test_kart_oku.py <kod> <konu>` (açık + kapalı ayar).
+
+## Ses kararı ve ders ders ses ayarı (5 Aralık 2026)
+- Ses denemesi (Kemal + Ela): Gemini 5/5, Edge Ahmet (hız 1,1) 4/5, Piper (fahrettin, dfki, fettah; düz ve rötuşlu) 1–3/5 → **Piper elendi** (deneme Action'ı ve dosyaları silindi; `public/deneme/ses.html` Gemini + tarayıcı karşılaştırması olarak kaldı). Gemini dışındaki bütün sesler "I. Murad"ı yanlış okudu.
+- Edge'in doğal sesleri **perde (pitch) ayarını yok sayıyor** (Kemal denedi); ücretsiz tarafta robotları ayıran yalnız ses (Ahmet / Emel) ve hız.
+- **Ücretli ses (Gemini) yalnız animasyonda** (İzle, Hızlı Tekrar, Ara Durak tekrarı) ve yalnız **Fen, Matematik, Sosyal** derslerinde (`bot.ses` yalnız bu üçünde; tr1 ve bil1'den kaldırıldı). **Kavram kartları her konuda tarayıcı sesiyle** (İzle'li konularda da). `uret.py` kart cümlesi üretmez; fen1'de `bot.ses.kartlar: "koru"` → önceden üretilmiş kart sesleri silinmez ve çalınır. Fen 3. ünitede 676 cümlenin 292'si kart cümlesiydi (yeni konularda ses maliyeti ≈ %43 daha az).
+- **Veli Paneli → Ayarlar → Robot sesleri (ders ders):** hız (0,9–1,4; ücretli sese ve tarayıcı sesine birlikte) ve tarayıcı sesi (Ahmet / Emel; varsayılan Ahmet, hız 1,1), "▶ Dinle". Ayar `dersSes[kod] = {hiz, ses}`, bağlı cihazlara buluttan gider. Eski tek `sesHiz` ayarı geriye uyum için okunur.
+- **Roma rakamı:** tarayıcı sesine giden metinde "I. Murad" → "Birinci Murad" (`mathSay`, I–XII). Cümle bölücü (JS `sesCumleler` ve Python `ses_cumleler`, birebir) Roma rakamından sonra bölmez. Gemini dosyalarının anahtarı değişmedi.

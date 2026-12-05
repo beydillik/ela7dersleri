@@ -16,7 +16,9 @@ V = json.load(open(os.path.join(KOK, "public", KOD, "izle", KONU + ".json"), enc
 D = json.load(open(os.path.join(KOK, "public", KOD, "konular", KONU + ".json"), encoding="utf-8"))
 SU = runpy.run_path(os.path.join(KOK, "araclar", "ses", "uret.py"), run_name="test")
 CFG, GEREKLI = SU["gerekli"](KOD)
-LISTE = {"anahtar": SU["anahtar"](CFG), "uzanti": "mp3", "dosyalar": {h: 1 for h in GEREKLI}} if CFG else None
+KART = SU["gerekli"](KOD, kartlar=True)[1]   # kart cümleleri: 5 Aralık 2026'dan beri tarayıcı sesiyle ("kartlar": "koru" → var olanlar listede kalır)
+KORU = (CFG or {}).get("kartlar") == "koru"
+LISTE = {"anahtar": SU["anahtar"](CFG), "uzanti": "mp3", "dosyalar": {h: 1 for h in (list(GEREKLI) + (list(KART) if KORU else []))}} if CFG else None
 SONUC = []
 def ok(ad, k, ek=""):
     SONUC.append(bool(k)); print(("✓ " if k else "✗ ") + ad + (f"  [{ek}]" if ek and not k else ""))
@@ -118,7 +120,7 @@ with sync_playwright() as pw:
     if LISTE and not D.get("sesHazir"):
         print("   (bilgi) konu sesHazir değil: ses üretilmez, tarayıcı sesi kullanılır; ses listesi denetimi atlandı")
     elif LISTE:
-        eksik = page.evaluate("[...window.ela7Ses.eksik]")
+        eksik = [e for e in page.evaluate("[...window.ela7Ses.eksik]") if e not in set(KART.values())]   # kartlar tarayıcı sesiyle: eksik sayılmaz
         ok(f"Ses listesi uyumu: sitenin istediği her cümle üreticinin listesinde ({len(GEREKLI)} cümle)", not eksik, " | ".join(eksik[:3]))
         ok("Ses dosyası istendi (yoksa tarayıcı sesine düştü)", len(mp3) > 0)
     # ---------- yeniden açılış

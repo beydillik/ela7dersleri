@@ -32,19 +32,17 @@
 <body>
 <main>
   <h1>Ses denemesi</h1>
-  <p class="ek">Aynı 5 Sosyal cümlesini farklı seslerle dinleyin. Ela'yla birlikte her ses için puan verin (1 = hiç, 5 = çok iyi). En altta seçiminizi kopyalayıp Claude'a gönderin.</p>
-  <div class="not">Önerilen dinleme: önce 1. ve 2. cümle (tarih, sayı ve "I. Murad" okunuşu zor), sonra 5. cümle (robotun konuşma tonu).</div>
+  <p class="ek">5 Aralık 2026 denemesi bitti: Gemini 5/5, Edge Ahmet (hız 1,1) 4/5, Piper elendi. Bu sayfa ücretli ses ile tarayıcı sesini karşılaştırmak için duruyor. Not: sitede tarayıcı sesine giden "I. Murad" artık "Birinci Murad" diye okunur; bu sayfadaki canlı okuma çevirisizdir.</p>
 
-  <h2>1) Hazır dosyalar (Gemini ve Piper)</h2>
+  <h2>1) Ücretli ses (Gemini)</h2>
   <div class="kart" id="dosyalar"><p class="bekle">Yükleniyor… (Örnekler GitHub'da üretiliyorsa birkaç dakika sonra sayfayı yenileyin.)</p></div>
 
   <h2>2) Tarayıcının kendi sesi, canlı (Edge: Ahmet, Emel)</h2>
   <div class="kart">
-    <p class="ek">Ücretsiz. Perde ve hız sürgüleriyle robota özel bir ses arayın. Sürgüyü değiştirince ses değişmiyorsa bu ses perde ayarını desteklemiyor demektir; onu da puanınıza yazın.</p>
+    <p class="ek">Ücretsiz. Edge'in doğal sesleri perde ayarını yok saydığı için yalnız ses ve hız seçilir. Seçtiğiniz ayarı Veli Paneli → Robot sesleri'nde ders ders kaydedin.</p>
     <div class="ayar">
       <span>Ses</span><select id="tSes"></select><span></span>
-      <span>Perde (pitch)</span><input type="range" id="tPerde" min="0.5" max="1.5" step="0.05" value="1"><span id="tPerdeD">1,00</span>
-      <span>Hız</span><input type="range" id="tHiz" min="0.7" max="1.4" step="0.05" value="0.95"><span id="tHizD">0,95</span>
+      <span>Hız</span><input type="range" id="tHiz" min="0.8" max="1.5" step="0.05" value="1.1"><span id="tHizD">1,10</span>
     </div>
     <table style="margin-top:12px"><tbody id="tCumle"></tbody></table>
     <div class="kaynak"><b id="tAd">Tarayıcı sesi</b><small>ücretsiz</small>
@@ -93,16 +91,16 @@
     const iyi = S.find(v => v.name === eski) || S.find(v => /Ahmet/.test(v.name)) || S.find(v => /Emel/.test(v.name)) || S[0];
     if (iyi) sec.value = iyi.name; adYaz();
   };
-  const adYaz = () => { $("#tAd").textContent = `Tarayıcı · ${$("#tSes").value || "?"} · perde ${$("#tPerde").value} · hız ${$("#tHiz").value}`; ozetYaz(); };
+  const adYaz = () => { $("#tAd").textContent = `Tarayıcı · ${$("#tSes").value || "?"} · hız ${$("#tHiz").value}`; ozetYaz(); };
   if ("speechSynthesis" in window) { sesDoldur(); speechSynthesis.onvoiceschanged = sesDoldur; }
-  ["#tPerde", "#tHiz"].forEach(s => $(s).oninput = () => { $(s + "D").textContent = (+$(s).value).toFixed(2).replace(".", ","); adYaz(); });
+  ["#tHiz"].forEach(s => $(s).oninput = () => { $(s + "D").textContent = (+$(s).value).toFixed(2).replace(".", ","); adYaz(); });
   $("#tSes").onchange = adYaz;
   function tarayiciCiz() {
     $("#tCumle").innerHTML = CUMLELER.map((c, i) => `<tr><td class="c">${i + 1}. ${c}</td><td><button data-oku="${i}">▶ Oku</button></td></tr>`).join("");
     $$("[data-oku]").forEach(b => b.onclick = () => {
       const v = sesler().find(x => x.name === $("#tSes").value); if (!v) return;
       isaretle(b); const u = new SpeechSynthesisUtterance(CUMLELER[+b.dataset.oku]);
-      u.voice = v; u.lang = v.lang; u.pitch = +$("#tPerde").value; u.rate = +$("#tHiz").value;
+      u.voice = v; u.lang = v.lang; u.rate = +$("#tHiz").value;
       u.onend = u.onerror = () => { b.classList.remove("calan"); if (calan === b) calan = null; };
       speechSynthesis.speak(u);
     });
