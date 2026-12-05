@@ -205,6 +205,14 @@
     },
     dur() { SES.calisan++; if (SES.au) { SES.au.onended = SES.au.onerror = null; SES.au.pause(); } tts.stop(); }
   };
+  // İzle bölüm sorusunda robotun sesli geri bildirimi (5 Aralık 2026, Kemal'in isteği). Ekrandaki yazıyla aynı; Python eşi: araclar/ses/uret.py izle_geri.
+  // Gemini sesi her metin için ayrı dosya: metin birebir aynı kalmalı.
+  function izGeri(q, durum) {
+    if (durum === "dogru") return "Evet, doğru bildin! Dikkatle izledin.";
+    if (durum === "dogru-ipucu") return "Evet, doğru! İpucunu iyi kullandın.";
+    if (durum === "yanlis") return `Hayır, bu değil. ${q.ipucu || "Anlatımı hatırla."}`;
+    return `Hayır. Doğrusu: ${plain(q.hedef ? (q.ad || q.hedef) : q.secenekler[q.dogru])}.`;
+  }
   window.ela7Ses = SES;   // test ve hata ayıklama (eksik cümleler: ela7Ses.eksik)
 
   // ---------- Durum ----------
@@ -1346,14 +1354,17 @@
         if (tamam) return;
         if (dogru) {
           tamam = true;
-          $(".iz-geri", kutu).innerHTML = `<p class="iz-ok">✓ ${yanlis === 0 ? "Dikkatle izledin!" : "İpucunu iyi kullandın!"}</p>`;
+          const g = izGeri(q, yanlis === 0 ? "dogru" : "dogru-ipucu");
+          $(".iz-geri", kutu).innerHTML = `<p class="iz-ok">✓ ${rx(g)}</p>`; SES.konus(g, { hizKat: hk });
           kapan(yanlis === 0 ? 1 : 2);
         } else if (++yanlis === 1) {
-          $(".iz-geri", kutu).innerHTML = `<p class="iz-no">Tam değil. ${rx(q.ipucu || "Anlatımı hatırla.")}</p>`;
+          const g = izGeri(q, "yanlis");
+          $(".iz-geri", kutu).innerHTML = `<p class="iz-no">${rx(g)}</p>`; SES.konus(g, { hizKat: hk });
           if (hedefEl) { hedefEl.classList.add("iz-yanlis"); setTimeout(() => hedefEl.classList.remove("iz-yanlis"), 900); }
         } else {
           tamam = true;
-          $(".iz-geri", kutu).innerHTML = `<p class="iz-no">Doğrusu: <b>${rx(q.hedef ? (q.ad || q.hedef) : q.secenekler[q.dogru])}</b>. Birlikte öğrendik.</p>`;
+          const g = izGeri(q, "dogrusu");
+          $(".iz-geri", kutu).innerHTML = `<p class="iz-no">${rx(g)} Birlikte öğrendik.</p>`; SES.konus(g, { hizKat: hk });
           if (q.hedef) { const h = el(q.hedef); if (h) h.classList.add("iz-vurgu"); }
           else { const x = $(`[data-izs="${q.dogru}"]`, kutu); if (x) x.classList.add("dogru"); }
           kapan(0);

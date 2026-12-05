@@ -77,11 +77,11 @@ with sync_playwright() as pw:
         if "hedef" in q:
             yanlis = next(x for x in page.locator(".iz-sahne svg [data-tik]").evaluate_all("e => e.map(x => x.id)") if x != q["hedef"])
             page.locator(f".iz-sahne svg #{yanlis}").dispatch_event("click")
-            ok(f"Bölüm {i + 1}: yanlışta ipucu", "Tam değil" in page.inner_text(".iz-geri"))
+            ok(f"Bölüm {i + 1}: yanlışta ipucu", "Hayır, bu değil" in page.inner_text(".iz-geri"))
             page.locator(f".iz-sahne svg #{q['hedef']}").dispatch_event("click")
         else:
             page.click(f"[data-izs='{1 - q['dogru']}']")
-            ok(f"Bölüm {i + 1}: yanlışta ipucu", "Tam değil" in page.inner_text(".iz-geri"))
+            ok(f"Bölüm {i + 1}: yanlışta ipucu", "Hayır, bu değil" in page.inner_text(".iz-geri"))
             page.click(f"[data-izs='{q['dogru']}']")
         ok(f"Bölüm {i + 1}: doğru cevap kabul, Devam açık", "✓" in page.inner_text(".iz-geri") and not page.is_disabled("[data-next]"))
         if i < n - 1:

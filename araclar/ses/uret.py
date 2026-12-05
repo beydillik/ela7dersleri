@@ -48,6 +48,13 @@ def anahtar(cfg):
     return "|".join([cfg.get("model", ""), cfg.get("ses", ""), cfg.get("talimat", "")])
 
 
+def izle_geri(q):
+    """İzle bölüm sorusunun sesli geri bildirimleri (defter.js izGeri ile birebir; 5 Aralık 2026)."""
+    cevap = (q.get("ad") or q["hedef"]) if q.get("hedef") else q["secenekler"][q["dogru"]]
+    return ["Evet, doğru bildin! Dikkatle izledin.", "Evet, doğru! İpucunu iyi kullandın.",
+            f"Hayır, bu değil. {q.get('ipucu') or 'Anlatımı hatırla.'}", f"Hayır. Doğrusu: {cevap}."]
+
+
 def h_of(anah, metin):
     return hashlib.sha1((anah + "\n" + metin).encode("utf-8")).hexdigest()[:16]
 
@@ -68,7 +75,7 @@ def gerekli(kod, kartlar=False):
         if not os.path.exists(iz): continue
         V = json.load(open(iz, encoding="utf-8"))
         if kartlar: metinler = [c for k in d["kavramlar"] for c in kart_cumleler(k)]
-        else: metinler = [a["s"] for b in V["bolumler"] for a in b["adimlar"]] + [b["sor"]["soru"] for b in V["bolumler"]]
+        else: metinler = [a["s"] for b in V["bolumler"] for a in b["adimlar"]] + [t for b in V["bolumler"] for t in [b["sor"]["soru"]] + izle_geri(b["sor"])]
         for t in metinler:
             t = ses_metin(t)
             if "[[" in t: print(f"uyarı: {kod} {d['id']}: [[ ]] içeren metin ses üreticide düz okunur: {t[:50]}")
