@@ -27,6 +27,25 @@ ROTUS = {
 }
 
 
+# Ana dalda olmayan sesler: depo geçmişindeki sürümlerden (fahrettin 2083514 commit'inde; diğerleri PR dallarında olabilir)
+HF = "https://huggingface.co/rhasspy/piper-voices/resolve/{ref}/tr/tr_TR/{ad}/medium/{v}{uz}"
+REFS = ["2083514c726ed4e54d15dbf8d86285d6059642f0", "refs%2Fpr%2F5", "refs%2Fpr%2F6", "main"]
+
+
+def yedek_indir(v, dizin):
+    import urllib.request
+    ad = v.split("-")[1]
+    for ref in REFS:
+        try:
+            for uz in (".onnx.json", ".onnx"):
+                urllib.request.urlretrieve(HF.format(ref=ref, ad=ad, v=v, uz=uz), os.path.join(dizin, v + uz))
+            print("Piper sesi yedek adresten:", v, ref); return
+        except Exception as e:
+            for uz in (".onnx.json", ".onnx"):
+                if os.path.exists(os.path.join(dizin, v + uz)): os.unlink(os.path.join(dizin, v + uz))
+            print("  denendi:", ref, e)
+
+
 def mp3(kaynak, hedef, filtre=None):
     k = ["ffmpeg", "-y", "-loglevel", "error", "-i", kaynak]
     if filtre: k += ["-af", filtre]
@@ -50,6 +69,7 @@ def main():
     for v in PIPER:
         r = subprocess.run([sys.executable, "-m", "piper.download_voices", "--download-dir", sesdir, v], capture_output=True, text=True)
         model = os.path.join(sesdir, v + ".onnx")
+        if not os.path.exists(model): yedek_indir(v, sesdir)
         if not os.path.exists(model): print("Piper sesi indirilemedi:", v, r.stderr[-300:]); continue
         ad = v.split("-")[1].capitalize()
         for i, c in enumerate(CUMLELER):
