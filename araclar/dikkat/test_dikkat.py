@@ -82,6 +82,9 @@ with sync_playwright() as pw:
     # Türkçe/Matematik: "Hazır mısın?" (hazirlik) ve kavramlardaki "Birlikte çözelim" (cozum) / "Sıra sende" (sende) birer adımdır
     ek_adim = (1 if (D.get("hazirlik") or {}).get("maddeler") else 0) + sum(bool(k.get("cozum")) + bool(k.get("sende")) for k in D["kavramlar"])
     iz = D.get("izle"); ek_adim += (iz - 1) if type(iz) is int and iz > 1 else 0   # İzle: her animasyon bölümü ayrı adım (giriş adımının yerine)
+    DERS_J = json.load(open(os.path.join(KOK, "public", KOD, "ders.json"), encoding="utf-8"))
+    if DERS_J.get("ogrenSade"): ek_adim -= sum(1 for k in D["kavramlar"] if k.get("sende") and k.get("soru"))   # sade Öğren: "Sıra sende" olan kavramda ayrıca soru yok
+    if (DERS_J.get("beceri") or {}).get("once") == KONU and (D.get("hazirlik") or {}).get("maddeler"): ek_adim -= 1   # beceri önündeyse Hazır mısın? yok
     beklenen = 1 + 2 * len(D["kavramlar"]) + 3 + ek_adim + (1 if DIL_EN else 0)
     ok(f"Öğren: ara 'Hatırlayalım' adımı yok (adım sayısı {adim})", adim == beklenen, f"beklenen {beklenen}")
     SENDE = [a["soru"] for k in D["kavramlar"] for f in ("cozum", "sende") for a in (k.get(f) or {}).get("adimlar", []) if a.get("soru")]

@@ -1,4 +1,4 @@
-# Beceri Atölyesi — Matematik Faz 1 (6 Aralık 2026)
+# Beceri Atölyesi — Matematik Faz 1 (6 Aralık 2026; 2. tur aynı gün)
 
 Ela tam sayılarda toplama ve çıkarmayı bilmiyor, işlemi tahminle seçiyor (Kemal, 6 Aralık 2026). Amaç: mantığını tam anlamasa da kuralı
 uygulayarak çözebilmesi. Matematik planının ilk fazı (sonra: İşlem Dedektifi, kesir kuralları, 1. tema İzle "Pisi çözüyor").
@@ -35,3 +35,23 @@ uygulayarak çözebilmesi. Matematik planının ilk fazı (sonra: İşlem Dedekt
 ## Test
 `python3 araclar/beceri/test_beceri.py` (yerel sunucu 8765; 37 kontrol: düğme, kilitler, adımlar, teşhisler, sayı doğrusu, tur sonu, seviye açma,
 adımların kapanması/açılması, olaylar, robot bağlamı, dar ekran, Veli Paneli).
+
+## 2. tur (6 Aralık 2026, Kemal'in geri bildirimi)
+- **Beceri konunun önünde:** Ara Durak geriye tekrar yaptırır, beceri konuya hazırlar. Menüde ilgili konunun hemen önünde 🧮 satırı
+  (`ders.json` → `beceri.once`, `beceri.ad`), ✓ son seviye geçilince, "tekrar zamanı" 3 → 10 → 30 gün (başarısız tekrar → 2 gün; `ela7:mat1:beceri` → `tekrar`).
+  Becerisi önünde olan konuda Öğren'de Hazır mısın? yok (beceri hazırlıyor); Konuya Bak'taki "Önce Hatırla" duruyor.
+- **Eşik %75** (iki turda 16 soruda 12 doğru; %70 ile aynı sonuç). Bir seviyede 4 tur geçilemezse "Önce birlikte bakalım": Pisi iki örneği
+  adım adım çözer (`runCozum`), sonra tur. Animasyon gelince yerine o seviyenin İzle bölümü.
+- **İşaret sayının parçası:** kartta ★ satırı (İşaretsiz sayı artıdır: 5 = +5; parantez sayıyı korur). Her soruda **sayı kapsülü** satırı
+  (işaret sayıya yapışık, işaretsiz artıda soluk "+", işlem işareti gri ve dışarıda). Çıkarmada çevirince **↓ ikinci satır**: değişen işaretler
+  fosforlu, Pisi yeni satıra iner. Adım 1 seçenekleri de kapsüllü.
+- **0. seviye "Sayıyı tanı"** (hesap yok, 8 soru): işlemdeki iki sayıya dokun (işlem işaretine dokununca uyarı; dokunulan sayı kapsüle döner),
+  "… sayının işareti ne?" (çoğu işaretsiz artı), "Sarı çerçeveli işaret sayının işareti mi, işlem işareti mi?" (−, + ve (+5) işaretleri).
+  1. seviye 0. seviye geçilince açılır (ilerlemesi olan seviye hep açık).
+- **Matematik Öğren sade** (`ders.json` → `"ogrenSade": true, "isinma": false, "eskiKonu": false`; bütün mat1 konuları): bilgi kartları aynen;
+  Isınma yok, Test'te "Eski konudan" yok, "Sıra sende" olan kavramda ayrıca kavram sorusu yok (sende'nin ilk boş adımı kavramın sonucu sayılır),
+  ara Hatırlayalım yok. 1. tema 25–31 → 20–24 adım, bütün mat1 776 → 666. Eski kayıtlı adım (`adim:<konu>`) bir kez aynı adıma taşınır
+  (`ogrenPos`, `adim-v:<konu>`), kaldırılan adımdaysa sıradaki karşılığına.
+- **Konuya Bak slayt (bütün dersler):** giriş (+ çalışma kâğıdı, Önce Hatırla) → kavramlar ikişer → gruplar + Biliyor musun → (Kelime Duvarı) →
+  Akılda Kalsın + Merak Kutusu. Önceki/Sonraki, noktalar (dar ekranda yalnız sayı), "Hepsini tek sayfada göster" (`ela7:bak-hepsi`),
+  sınıf modunda tek sayfa, baskıda hepsi. "Sıradaki" son slaytta görünür. Ara Durak'tan "Konuda bak" doğru slaytı açar. Olay `bak-slayt`.

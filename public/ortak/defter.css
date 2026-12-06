@@ -1969,3 +1969,51 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 @keyframes bc-yuru { to { stroke-dashoffset: 0; } }
 @media (prefers-reduced-motion: reduce) { .bc-ok-yol { animation: none; stroke-dashoffset: 0; } }
 .bc-not { margin-top: 4px; }
+/* Sayı kapsülü, gizli artı, dönüşüm satırları, Sayıyı tanı (6 Aralık 2026, 2. tur) */
+.bc-kap { display: inline-flex; align-items: baseline; gap: 1px; padding: 0 .28em; border-radius: .5em; background: var(--surface-2); box-shadow: inset 0 0 0 2px currentColor; font-weight: 800; font-variant-numeric: tabular-nums; white-space: nowrap; line-height: 1.25; }
+.bc-kap.bc-neg { background: var(--neg-soft); color: var(--neg); }
+.bc-kap.bc-pos { background: var(--pos-soft); color: var(--pos); }
+.bc-isr.bc-gizli { opacity: .45; }
+.bc-kap.parla .bc-isr, .bc-op.parla { background: #ffe066; color: #5c4400; border-radius: 4px; padding: 0 2px; opacity: 1; animation: bc-parla 1.2s ease-out 2; }
+@keyframes bc-parla { 50% { box-shadow: 0 0 0 5px rgba(255, 224, 102, .6); } }
+.bc-op { display: inline-block; color: var(--muted); font-weight: 700; margin: 0 .15em; }
+.bc-donusum { display: grid; justify-items: center; gap: 2px; }
+.bc-satir { position: relative; font-family: var(--display); font-size: clamp(24px, 4.6vw, 34px); padding: 4px 8px 4px 52px; }
+.bc-satir .bc-pisi { position: absolute; left: 0; top: 50%; width: 40px; height: 40px; margin-top: -20px; visibility: hidden; }
+.bc-satir.yeni .bc-pisi, .bc-donusum .bc-satir:last-child .bc-pisi { visibility: visible; animation: bc-in .6s ease-out; }
+.bc-satir .bc-pisi svg { width: 40px; height: 40px; display: block; }
+.bc-satir.yeni { animation: bc-in .6s ease-out; }
+@keyframes bc-in { from { opacity: 0; transform: translateY(-18px); } to { opacity: 1; transform: none; } }
+.bc-ok-asagi { font-size: 26px; font-weight: 800; color: var(--accent); animation: bc-in .5s ease-out; }
+.bc-ok-asagi small { font-size: 13px; color: var(--muted); font-weight: 600; }
+.bc-opts .opt .bc-kap { font-size: 1.05em; }
+.bc-tani-soru { font-size: 1.1em; text-align: center; margin: 0; }
+.bc-toklar { display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: wrap; }
+.bc-tok { font: inherit; font-weight: 800; border: 2px dashed transparent; background: none; color: var(--ink); border-radius: 12px; padding: 2px 8px; }
+.bc-toklar.dokun .bc-tok { border-color: var(--line); cursor: pointer; }
+.bc-tok.bad { border-color: var(--bad); background: var(--bad-soft); animation: shake .35s; }
+.bc-tok.bulundu { border-color: transparent; }
+.bc-tok-op { color: var(--muted); }
+.isaretli { outline: 3px solid #f5c400; outline-offset: 2px; background: #fff3b0; color: #5c4400; border-radius: 6px; }
+.bc-tisr.isaretli { padding: 0 3px; }
+.bc-kart li.bc-k0 .bc-no { background: #f5c400; color: #3a2c00; }
+.bc-sev-btn { display: grid; gap: 6px; justify-items: end; }
+.topic.beceri { border-style: dashed; }
+.topic.beceri .num { font-size: 15px; }
+@media (prefers-reduced-motion: reduce) { .bc-satir.yeni, .bc-ok-asagi, .bc-satir .bc-pisi, .bc-kap.parla .bc-isr, .bc-op.parla { animation: none; } }
+/* Konuya Bak slaytları (bütün dersler) */
+.bak-slaytlar { display: grid; gap: 18px; }
+.bak-slaytlar:not(.hepsi) .bak-slayt { animation: bc-in .35s ease-out; }
+.bak-slayt { display: grid; gap: 18px; }
+.bak-nav { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 10px; padding: 10px 0; }
+.bak-nav[hidden] { display: none; }
+.bak-orta { display: grid; justify-items: center; gap: 4px; }
+.bak-noktalar { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
+.bak-nokta { width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--accent); background: transparent; padding: 0; }
+.bak-nokta[aria-current="true"] { background: var(--accent); }
+.bak-say { color: var(--muted); font-variant-numeric: tabular-nums; }
+.bak-hepsi { display: inline-flex; gap: 6px; align-items: center; color: var(--muted); font-size: .9em; margin-bottom: 8px; }
+@media (prefers-reduced-motion: reduce) { .bak-slaytlar .bak-slayt { animation: none !important; } }
+@media (max-width: 480px) { .bak-noktalar { display: none; } }
+.bak-son-degil > .siradaki { display: none; }
+@media print { .bak-slayt[hidden] { display: grid !important; } .bak-nav, .bak-hepsi { display: none !important; } }

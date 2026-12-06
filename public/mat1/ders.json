@@ -3,7 +3,10 @@
  "ders": "Matematik",
  "sinif": "7. Sınıf",
  "donem": "1. Dönem",
- "beceri": {"botKonu": "u1k6"},
+ "beceri": {"botKonu": "u1k6", "once": "u1k6", "ad": "Toplama ve Çıkarma"},
+ "ogrenSade": true,
+ "isinma": false,
+ "eskiKonu": false,
  "tema": {
   "ad": "mat",
   "desen": "sayi",
