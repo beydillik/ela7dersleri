@@ -90,10 +90,19 @@ with sync_playwright() as pw:
     ok("tr1'de dedektif satırı yok", page.locator("[data-dedektif]").count() == 0)
     page.goto(f"{URL}/mat1/#u1k12"); page.wait_for_timeout(1200)
     sira = page.evaluate("[...document.querySelectorAll('.yan-konular .topic')].map(b => b.dataset.id || (b.hasAttribute('data-dedektif') ? 'DT' : b.hasAttribute('data-beceri') ? 'BC' : '?'))")
-    ok("menüde 🕵️ satırı u1k12'nin hemen önünde (🧮 u1k6'nın önünde)", "DT" in sira and sira[sira.index("DT") + 1] == "u1k12" and sira[sira.index("BC") + 1] == "u1k6", str(sira))
+    ok("menüde 🧮 u1k6'nın önünde, 🕵️ u1k6'nın hemen arkasında", "DT" in sira and sira[sira.index("DT") - 1] == "u1k6" and sira[sira.index("BC") + 1] == "u1k6", str(sira))
+    ok("Matematik konusunda Tekrar sekmesi yok, Konuya Bak → Test", page.locator(".tab[data-tab='tekrar']").count() == 0 and page.locator(".tab[data-tab='test']").count() == 1)
+    page.click(".tab[data-tab='bak']"); page.wait_for_timeout(400)
+    ok("Konuya Bak'ın sıradakisi Test", "Test" in page.inner_text(".siradaki") if page.locator(".siradaki").count() else False)
+    page.goto(f"{URL}/mat1/#u1t3"); page.wait_for_timeout(1000)
+    ok("Matematik Ara Durak'ta Oyunlar sekmesi yok", page.locator(".tab[data-tab='oyunlar']").count() == 0 and page.locator(".tab[data-tab='tarama']").count() == 1)
+    page.goto(f"{URL}/fen1/#u3k1"); page.wait_for_timeout(1000)
+    ok("Fen'de Tekrar sekmesi duruyor", page.locator(".tab[data-tab='tekrar']").count() == 1)
+    page.goto(f"{URL}/mat1/#u1k6"); page.wait_for_timeout(1000)
     page.click(".yan-konular [data-dedektif]"); page.wait_for_timeout(700)
     ok("#dedektif açıldı, başlık", page.url.endswith("#dedektif") and "İşlem Dedektifi" in page.inner_text(".konu-head h2"))
     ok("Dedektifin kartı 4 satır", page.locator(".panel .dt-kart li").count() == 4)
+    ok("menüde dedektifin altında 4 seviye satırı (yalnız 0. açık)", page.locator(".yan-alt [data-dsevgit]").count() == 4 and page.locator(".yan-alt [data-dsevgit]:not([disabled])").count() == 1)
     ok("4 seviye, yalnız 0. açık", page.locator(".sev-kart").count() == 4 and page.locator("[data-dsev]").count() == 1 and page.locator("[data-dsev='0']").count() == 1)
     ok("Beceri 3. seviye geçilmedi → öneri ve bağlantı", page.locator(".dt-oneri a[href='#beceri']").count() == 1)
 
@@ -103,6 +112,7 @@ with sync_playwright() as pw:
     page.wait_for_timeout(4200)
     ok("anlatım biter, 'Tura başla' çıkar, kayıt anlat", page.locator("[data-an-tur]:visible").count() == 1 and kayit(page).get("anlat", {}).get("0") is True)
     page.click("[data-an-tur]"); page.wait_for_timeout(400)
+    ok("turda menüde bulunulan seviye işaretli (0)", page.get_attribute(".yan-alt [data-dsevgit='0']", "aria-current") == "true")
     for i in range(8):
         t = page.inner_text(".dt-ifade-buyuk"); v = tani_cevap(t)
         if i == 0:
@@ -161,6 +171,10 @@ with sync_playwright() as pw:
     k = kayit(page)
     ok("son seviye geçti → tekrar zamanı kuruldu (3 gün)", k["sev"]["3"]["gecti"] and k.get("tekrar", {}).get("n") == 0)
     page.click("[data-ana]"); page.wait_for_timeout(400)
+    ok("menüde seviyeler ✓ ve hiçbiri işaretli değil (seviye listesi)", page.locator(".yan-alt .tik-tamam").count() == 4 and page.locator(".yan-alt [aria-current='true']").count() == 0)
+    page.click(".yan-alt [data-dsevgit='2']"); page.wait_for_timeout(500)
+    ok("menüden seviyeye dokununca o seviye açılır", "2. seviye" in page.text_content(".dt-stage .kicker") and page.get_attribute(".yan-alt [data-dsevgit='2']", "aria-current") == "true")
+    page.click("[data-dt-bitir]"); page.wait_for_timeout(400)
     ok("menüde dedektif ✓", page.locator("[data-dedektif] .tik-tamam").count() == 1)
 
     # ---- Olaylar
@@ -185,7 +199,8 @@ with sync_playwright() as pw:
     page.click("[data-sdedektif]"); page.wait_for_timeout(600)
     ok("satır dedektif turunu açar (karışık seviye)", page.url.endswith("#dedektif") and "3. seviye" in page.text_content(".dt-stage .kicker"))
     page.goto(f"{URL}/mat1/#beceri"); page.wait_for_timeout(800)
-    ok("Beceri sayfasında 'Sıradaki beceri: İşlem Dedektifi' bağlantısı", page.locator(".dt-bag a[href='#dedektif']").count() == 1)
+    ok("Beceri sayfasında 'Konudan sonra: İşlem Dedektifi' bağlantısı", page.locator(".dt-bag a[href='#dedektif']").count() == 1 and "Konudan sonra" in page.inner_text(".dt-bag"))
+    ok("Beceri açıkken menüde 5 seviye satırı", page.locator(".yan-alt [data-bsevgit]").count() == 5)
 
     # ---- Dar ekran
     page.goto(f"{URL}/mat1/#dedektif"); page.wait_for_timeout(700)

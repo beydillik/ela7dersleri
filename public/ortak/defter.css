@@ -2050,3 +2050,8 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .dt-bag { margin-top: 16px; }
 .dt-bag .anim-satir { text-decoration: none; color: inherit; }
 .dt-oneri .row { margin-top: 6px; }
+/* Menüde becerinin seviyeleri (beceri açıkken) */
+.yan-alt { display: grid; gap: 4px; margin: 2px 0 6px 18px; padding-left: 8px; border-left: 2px dashed var(--line); }
+.topic.alt { font-size: .92em; padding-top: 6px; padding-bottom: 6px; }
+.topic.alt .num { font-size: 13px; }
+.topic.alt[disabled] { opacity: .55; }

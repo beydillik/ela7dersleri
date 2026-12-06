@@ -67,9 +67,10 @@ adımların kapanması/açılması, olaylar, robot bağlamı, dar ekran, Veli Pa
   hepsi geçildiyse karışık; animasyonda Hızlı Tekrar), her parçanın sonunda "Sıradaki: … →" ve "x / n". Olaylar `tekrar-sira`, `tekrar-sira-bitti`.
 
 ## İşlem Dedektifi (Faz 2, 6 Aralık 2026; tam sayı bağlamları)
-Ela problemde hangi işlemi yapacağını tahminle seçiyor. Dedektif hesaptan **önce** sorar. `mat1/#dedektif`; `ders.json` → `"dedektif": {"once": "u1k12", "ad", "botKonu": "u1k6"}`.
-Menüde u1k12'nin önünde 🕵️ satırı (Beceri gibi), Animasyon ve Beceri sayfasında ve "Sırayla tekrar et"te bir parça, Beceri sayfasının altında
-"Sıradaki beceri" bağlantısı. Başlıkta ayrı düğme yok. Beceri 3. seviye (Çıkarmayı çevir) geçilmediyse seviye sayfasında öneri (kilit değil).
+Ela problemde hangi işlemi yapacağını tahminle seçiyor. Dedektif hesaptan **önce** sorar. `mat1/#dedektif`; `ders.json` → `"dedektif": {"sonra": "u1k6", "ad", "botKonu": "u1k6"}`
+(`sonra`: konunun arkasında; `once` da çalışır). **Yer (Kemal, 6 Aralık 2026 gece):** beceri konudan önce hazırlar → konu → Dedektif konudan sonra o konunun
+problemleriyle çalıştırır. Tam sayı parçası u1k6'nın arkasında; sonraki parçalar kendi konularının arkasında ayrı satır (çarpma/bölme → u1k7, kesirli → u1k11,
+karışık → u1k12). Animasyon ve Beceri sayfasında ve "Sırayla tekrar et"te konudan sonra bir parça, Beceri sayfasının altında "Konudan sonra" bağlantısı. Başlıkta ayrı düğme yok. Beceri 3. seviye (Çıkarmayı çevir) geçilmediyse seviye sayfasında öneri (kilit değil).
 - **Kitabın kalıbı:** son durum = başlangıç + değişim ((−4) + (+2), s. 63; (−175) + 100, s. 67); fark = büyükten küçüğü çıkar ((+10) − (−6), s. 66);
   işaret kelimeleri s. 20 (altı, borç, gider, zarar → eksi; üstü, alacak, gelir, kâr → artı). Değişimi eksi olan problemde geri bildirimde
   "Bunu 3 − 5 diye de yazabilirsin; sonuç aynı." notu (öğretmen böyle yazarsa çelişmesin).
@@ -93,3 +94,9 @@ Menüde u1k12'nin önünde 🕵️ satırı (Beceri gibi), Animasyon ve Beceri s
 - **Sonra (aynı beceriye):** kesir bağlamları ve çarpma/bölme ("eşit gruplar, …'inin …'si → çarpma; paylaştırma, kaç tane sığar → bölme"),
   işaret çarpımı ve payda kapısı bitince; u1k12'den önce tamamlanır.
 - **Test:** `python3 araclar/beceri/test_dedektif.py` (39 kontrol).
+
+## Menüde seviyeler ve Matematik'te Tekrar yok (6 Aralık 2026 gece, Kemal)
+- **Seviye satırları:** Beceri ya da Dedektif açıkken menüde satırının altında seviyeler (✓ geçti, ◐ başladı, kilitli); turda, anlatımda, animasyonda bulunulan
+  seviye işaretli (`S.bcSev`, `S.dtSev`; `sevAltHTML`). Satıra dokununca o seviye açılır (ilk girişte anlatım/animasyon kuralı geçerli).
+- **`ders.json` → `"tekrarYok": true` (mat1):** konuda Tekrar sekmesi (Hafıza Kartları, Eşleştir, Gruplayalım) ve Ara Durak'ta Oyunlar sekmesi yok
+  (Kemal: matematiği ezbere çeviriyor, Ela zorlanıyor). Akış Öğren → Konuya Bak → Test; test sonucunda "Konuya Bak'a dön". Eski kayıtlı "tekrar" sekmesi Öğren'e döner.
