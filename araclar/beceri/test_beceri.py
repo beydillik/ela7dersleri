@@ -4,7 +4,7 @@ Denetler: başlıkta düğme (mat1'de var, tr1'de yok); seviye kartları ve kili
 seçimde kartın satırı yanar; tuş takımı; hata adımı teşhisi (isaret, islem, cevir, hesap) ve kartın satırı; iki yanlışta doğrusu; sayı doğrusu
 geri bildirimi (yürüyen ok); tur sonu ve kayıt (ela7:mat1:beceri); iki turda %80 → sonraki seviye açılır; 6 soru art arda doğru adım → adımlar
 kapanır; kapalıyken 4 sorunun 2'si yanlış → geri açılır; olaylar (beceri-soru, beceri-tur, beceri-adim); robot u1k6 bağlamıyla sorulur;
-Veli Paneli'nde Beceri Atölyesi bölümü; konsol hatası yok."""
+Veli Paneli'nde Beceri Atölyesi bölümü; konsol hatası yok. (İşlem Dedektifi: test_dedektif.py)"""
 import json, re, sys
 from playwright.sync_api import sync_playwright
 
@@ -308,7 +308,7 @@ with sync_playwright() as pw:
     for i in range(8):
         soru_coz(page); page.click("[data-bc-ileri]"); page.wait_for_timeout(250)
     page.wait_for_timeout(400)
-    ok("tur sonunda 'Sıradaki: u1k6 animasyonu' ve sayaç 1 / 2", page.locator(".sira-ileri").count() == 1 and "Tam Sayılarla Toplama" in page.inner_text(".sira-ileri") and "1 / 2" in page.inner_text(".sira-say"), page.inner_text(".sira-say") if page.locator(".sira-say").count() else "")
+    ok("tur sonunda 'Sıradaki: u1k6 animasyonu' ve sayaç 1 / 3 (beceri, u1k6, İşlem Dedektifi)", page.locator(".sira-ileri").count() == 1 and "Tam Sayılarla Toplama" in page.inner_text(".sira-ileri") and "1 / 3" in page.inner_text(".sira-say"), page.inner_text(".sira-say") if page.locator(".sira-say").count() else "")
     page.click(".sira-ileri"); page.wait_for_timeout(1500)
     ok("sıradaki parça u1k6 Hızlı Tekrar (5 bölüm)", "u1k6" in page.url and page.locator("[data-hz-bas]").count() == 6, page.url)
     page.goto(f"{URL}/fen1/#animasyon"); page.wait_for_timeout(2500)

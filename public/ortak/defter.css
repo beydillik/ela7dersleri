@@ -2032,3 +2032,21 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .anim-satir.beceri .anim-no { font-size: 18px; }
 .sira-say { align-self: center; }
 @media (prefers-reduced-motion: reduce) { .bc-anlat-gorsel > * { animation: none; } }
+/* İşlem Dedektifi (Matematik Faz 2, 6 Aralık 2026) */
+.dt-problem { position: relative; border: 2px solid var(--line); border-radius: 16px; background: var(--surface); padding: 14px 52px 14px 16px; font-size: 1.12em; line-height: 1.55; }
+.dt-problem p { margin: 0 0 6px; }
+.dt-problem .dt-soru { margin: 0; font-weight: 600; }
+.dt-problem mark, .dt-soru mark { background: #ffe066; color: #3a2c00; border-radius: 4px; padding: 0 3px; }
+.dt-oku { position: absolute; top: 10px; right: 10px; }
+.dt-k { color: var(--accent); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.dt-uc .opt { flex: 1 1 150px; font-variant-numeric: tabular-nums; }
+.dt-ifade-buyuk { font-family: var(--display); font-size: clamp(22px, 4.6vw, 32px); font-weight: 700; text-align: center; padding: 8px 0; }
+.dt-ifade { font-size: .8em; font-weight: 700; }
+.dt-anlam { margin-top: 6px; }
+.dt-kart-mask { font-size: 26px; line-height: 1; }
+.dt-hesap { display: grid; gap: 10px; border-top: 2px dashed var(--line); padding-top: 12px; }
+.dt-hesap[hidden] { display: none; }
+.dt-hesap-islem { font-size: clamp(26px, 5vw, 38px); padding: 4px 0; }
+.dt-bag { margin-top: 16px; }
+.dt-bag .anim-satir { text-decoration: none; color: inherit; }
+.dt-oneri .row { margin-top: 6px; }

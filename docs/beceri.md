@@ -65,3 +65,31 @@ adımların kapanması/açılması, olaylar, robot bağlamı, dar ekran, Veli Pa
 - **🎬 Animasyon ve Beceri sayfası** (`#animasyon`; becerisi olan derste başlık "Animasyon ve Beceri", Fen'de "Animasyonlar"): ders sırasıyla beceri
   satırları (konunun önünde) ve animasyonlu konular. **▶ Sırayla tekrar et**: hepsi arka arkaya açılır (beceride en yüksek açık seviyeden bir tur,
   hepsi geçildiyse karışık; animasyonda Hızlı Tekrar), her parçanın sonunda "Sıradaki: … →" ve "x / n". Olaylar `tekrar-sira`, `tekrar-sira-bitti`.
+
+## İşlem Dedektifi (Faz 2, 6 Aralık 2026; tam sayı bağlamları)
+Ela problemde hangi işlemi yapacağını tahminle seçiyor. Dedektif hesaptan **önce** sorar. `mat1/#dedektif`; `ders.json` → `"dedektif": {"once": "u1k12", "ad", "botKonu": "u1k6"}`.
+Menüde u1k12'nin önünde 🕵️ satırı (Beceri gibi), Animasyon ve Beceri sayfasında ve "Sırayla tekrar et"te bir parça, Beceri sayfasının altında
+"Sıradaki beceri" bağlantısı. Başlıkta ayrı düğme yok. Beceri 3. seviye (Çıkarmayı çevir) geçilmediyse seviye sayfasında öneri (kilit değil).
+- **Kitabın kalıbı:** son durum = başlangıç + değişim ((−4) + (+2), s. 63; (−175) + 100, s. 67); fark = büyükten küçüğü çıkar ((+10) − (−6), s. 66);
+  işaret kelimeleri s. 20 (altı, borç, gider, zarar → eksi; üstü, alacak, gelir, kâr → artı). Değişimi eksi olan problemde geri bildirimde
+  "Bunu 3 − 5 diye de yazabilirsin; sonuç aynı." notu (öğretmen böyle yazarsa çelişmesin).
+- **Dedektifin kartı:** 1) Her sayıya işaretini ver 2) Son durum: başlangıç + değişim 3) Fark: büyükten küçüğü çıkar (fark hep artıdır)
+  4) Önce tahmin et, sonra hesapla. Hesap adımında yan kart Pisi'nin kural kartına döner.
+- **Seviyeler:** 0 İşaretini bul (8 soru: "deniz seviyesinin 8 metre altı" → tuşla −8), 1 Son durum, 2 Fark, 3 Karışık (3 + 3). Tur 6 problem;
+  bir turda %75 ile sonraki seviye; son seviyeden sonra tekrar zamanı 3 → 10 → 30 gün. Her seviyeye ilk girişte "Pisi anlatıyor" (tarayıcı sesi).
+- **Problem akışı:** problem metni (işaret kelimesi altı çizili, soru kısmı sarı; robot okur, 🔊 ile yeniden) → **1. Ne soruluyor?** (Son durum /
+  Fark; iki şık, tek yanlışta doğrusu gösterilir) → **2. İşlemi seç** (üç kitap yazımı: doğru, değişimin ya da başlangıcın işareti ters / fark
+  için küçükten büyüğü ya da toplama; iki yanlışta gösterilir) → **3. Tahmin** (daha sıcak/soğuk, yukarıda/aşağıda, çok/az para…; fark artı) →
+  **4. Hesap** (tuş takımı; kapsül + farkta çevirme satırı; yanlışta Beceri'nin `bcHata`/`bcIpucu`'su) → anlam satırı ("−17 m → deniz seviyesinin
+  17 metre altı"), tahminin tuttuğu, sayı doğrusu.
+- **Bağlamlar:** sıcaklık, asansör/kat (zemin 0, otopark eksi), deniz seviyesi (dalgıç, martı/balık), okul kartı (yükledi/harcadı, borç), yarışma
+  puanı. Sayılar küçük (para onluk). Turda aynı bağlam en çok 2 kez, son 30 problem tekrar gelmez.
+- **Sonuç:** 1 = bütün adımlar ilk seferde, 2 = cevap bulundu, 0 = işlem ya da cevap gösterildi. Seviye açma 1 + 2 ile.
+- **Kayıt:** `ela7:mat1:dedektif` = `{sev: {no: {turlar, gecti}}, son, tekrar, anlat}` (buluta eşitlenir). Olaylar `dedektif-ac`, `-anlat`, `-basla`,
+  `-adim-sec` (adim: neden / ifade / tahmin), `-soru` (tip, baglam, islem, cevap, sonuc, hata: "neden,ifade,tahmin,hesap:<adım>" sırayla),
+  `-tur`. `bolum` ve `konu` = `dedektif`. Veli Paneli → Matematik: seviye turları, son 30 günde ilk yanlışın adımı.
+- **Bakılacak:** hangi adım baskın (ne soruluyor mu, işlem yazımı mı, hesap mı); fark sorularında `ifade` hatası "sira" mı (küçükten büyüğü);
+  tahmin adımı gereksizleşirse kademeli kapatma (Beceri'deki gibi) düşünülebilir. Eşikler kalibre değil.
+- **Sonra (aynı beceriye):** kesir bağlamları ve çarpma/bölme ("eşit gruplar, …'inin …'si → çarpma; paylaştırma, kaç tane sığar → bölme"),
+  işaret çarpımı ve payda kapısı bitince; u1k12'den önce tamamlanır.
+- **Test:** `python3 araclar/beceri/test_dedektif.py` (39 kontrol).
