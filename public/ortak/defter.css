@@ -643,7 +643,7 @@ sup.us { font-size: .68em; font-weight: 800; vertical-align: super; line-height:
 .kp-ok { grid-column: span 2; font-size: 19px; }
 .fb .dc { color: var(--ink); font-family: var(--display); font-size: 1.15em; }
 /* Adım adım çözüm */
-.cozum { display: grid; gap: 12px; }
+.cozum { display: grid; gap: 12px; align-content: start; }
 .problem { background: var(--surface-2); border-radius: 14px; padding: 12px 16px; font-weight: 700; font-size: 1.08em; }
 .adimlar { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .adim { display: grid; grid-template-columns: 38px 1fr; gap: 12px; align-items: start; background: var(--surface); border: 2px solid var(--line); border-radius: 14px; padding: 10px 12px; animation: adimGel .25s ease-out; }

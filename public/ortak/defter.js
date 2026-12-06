@@ -61,6 +61,10 @@
     .replace(/(\d)[\s\u00a0]?°C/g, "$1 derece").replace(/(\d)[\s\u00a0]m\b/g, "$1 metre").replace(/\s*→\s*/g, ", ")
     .replace(/\s<\s/g, " küçüktür ").replace(/\s>\s/g, " büyüktür ").replace(/\s=\s/g, " eşittir ")
     .replace(/(\d)\s[-−]\s/g, "$1 eksi ").replace(/(\d|\))\s\+\s/g, "$1 artı ").replace(/\s[×·]\s/g, " çarpı ").replace(/\s÷\s/g, " bölü ");
+  // Tarayıcı sesi: cancel() ile hemen ardından speak() bazı tarayıcılarda (Edge doğal sesler, Chrome) yeni cümlenin ilk hecesini yutuyor
+  // ("Doğru" → "ğru"; Kemal, 6 Aralık 2026). Kesip 150 ms sonra başlatılır; arada yeni istek gelirse eskisi başlamaz.
+  let sesSira = 0;
+  const sesBaslat = fn => { const n = ++sesSira; speechSynthesis.cancel(); setTimeout(() => { if (n === sesSira) fn(); }, 150); };
   const tts = {
     voice: null, en: null,
     init() {
@@ -87,21 +91,20 @@
     // Karışık metni parçalara ayırıp sırayla okur.
     say(text) {
       if (!tts.voice && !tts.en) return;
-      speechSynthesis.cancel();
-      String(text).split(EN_RE).forEach((part, i) => {
+      sesBaslat(() => String(text).split(EN_RE).forEach((part, i) => {
         const en = i % 2 === 1;
         if (!en) part = mathSay(part);
         part = part.trim(); if (!part || !/[\p{L}\p{N}]/u.test(part)) return;
         const v = en ? (tts.en || tts.voice) : (tts.voice || tts.en);
         tts.utter(part, v, en ? .85 : .95);
-      });
+      }));
     },
     // Yalnızca İngilizce metin (kelime, örnek cümle). slow: yavaş okuma.
     sayEn(text, slow) {
       if (!tts.en) return;
-      speechSynthesis.cancel(); tts.utter(String(text).replace(EN_RE, "$1"), tts.en, slow ? .6 : .85);
+      sesBaslat(() => tts.utter(String(text).replace(EN_RE, "$1"), tts.en, slow ? .6 : .85));
     },
-    stop() { if ("speechSynthesis" in window) speechSynthesis.cancel(); }
+    stop() { if ("speechSynthesis" in window) { sesSira++; speechSynthesis.cancel(); } }
   };
   const listenBtn = text => `<button class="listen" data-say="${esc(text)}" ${tts.voice ? "" : "hidden"}>${ICON.ses}Dinle</button>`;
   // İngilizce dinleme düğmeleri: normal hız ve yavaş (kaplumbağa)
@@ -176,20 +179,20 @@
         u.voice = tv; u.lang = tv.lang.replace("_", "-"); u.rate = (o.hiz || SES.hiz()) * (o.hizKat || 1);
         u.onstart = () => { basladi = true; if (o.basladi) o.basladi(); };
         u.onend = u.onerror = () => { if (c === SES.calisan) setTimeout(() => bit(true), 200); };
-        speechSynthesis.cancel(); speechSynthesis.speak(u);
-        setTimeout(() => { if (!basladi && !bitti1 && c === SES.calisan) { speechSynthesis.cancel(); sessiz(); } }, 2500);   // ses başlamadı (izin yok)
+        sesBaslat(() => { if (c === SES.calisan) speechSynthesis.speak(u); });
+        setTimeout(() => { if (!basladi && !bitti1 && c === SES.calisan) { speechSynthesis.cancel(); sessiz(); } }, 2650);   // ses başlamadı (izin yok)
         setTimeout(() => bit(true), sure * 2.5 + 4000);   // onend gelmeyen tarayıcılar
       };
       const karma = () => {   // Türkçe + {{İngilizce}} (İngilizce derslerin kartları): parçalar sırayla, İngilizcesi ABD sesiyle
         const P = String(metin).split(EN_RE).map((p, i) => ({ en: i % 2 === 1, t: (i % 2 ? plain(p) : mathSay(plain(p))).trim() })).filter(p => /[\p{L}\p{N}]/u.test(p.t));
         if (!P.length) return sessiz();
-        speechSynthesis.cancel(); let basladi = false;
-        P.forEach((p, j) => { const v = p.en ? (tts.en || tts.voice) : dersSesV(), u = new SpeechSynthesisUtterance(p.t);
+        let basladi = false;
+        sesBaslat(() => { if (c === SES.calisan) P.forEach((p, j) => { const v = p.en ? (tts.en || tts.voice) : dersSesV(), u = new SpeechSynthesisUtterance(p.t);
           u.voice = v; u.lang = v.lang.replace("_", "-"); u.rate = (p.en ? .85 : (o.hiz || SES.hiz())) * (o.hizKat || 1);
           if (j === 0) u.onstart = () => { basladi = true; if (o.basladi) o.basladi(); };
           if (j === P.length - 1) u.onend = u.onerror = () => { if (c === SES.calisan) setTimeout(() => bit(true), 200); };
-          speechSynthesis.speak(u); });
-        setTimeout(() => { if (!basladi && !bitti1 && c === SES.calisan) { speechSynthesis.cancel(); sessiz(); } }, 2500);
+          speechSynthesis.speak(u); }); });
+        setTimeout(() => { if (!basladi && !bitti1 && c === SES.calisan) { speechSynthesis.cancel(); sessiz(); } }, 2650);
         setTimeout(() => bit(true), sure * 2.5 + 4000);
       };
       SES.dosya(m).then(url => {
@@ -2716,11 +2719,11 @@
       const dur = () => { calan = -1; clearTimeout(zaman); tts.stop(); isaretle(-1); };
       const oku = (n, devam) => {
         if (!tts.en || n >= cs.length) { dur(); return; }
-        calan = n; isaretle(n); speechSynthesis.cancel();
-        const txt = cs[n].en, u = tts.utter(txt, tts.en, yavas ? .6 : .85);
+        calan = n; isaretle(n);
+        const txt = cs[n].en;
         let gitti = false;
         const sonraki = () => { if (gitti || calan !== n) return; gitti = true; clearTimeout(zaman); if (devam) setTimeout(() => calan === n && oku(n + 1, true), 350); else isaretle(-1); };
-        u.onend = sonraki;
+        sesBaslat(() => { if (calan === n) tts.utter(txt, tts.en, yavas ? .6 : .85).onend = sonraki; });
         zaman = setTimeout(sonraki, (txt.split(/\s+/).length * 520 + 1200) / (yavas ? .6 : .85)); // bazı seslerde onend gelmeyebilir
       };
       const git = n => { dur(); bi = n; store.set(key("okuma:" + S.konu), n); ciz(); };
@@ -2814,7 +2817,7 @@
     is.forEach(p => { g += `<circle cx="${Lx}" cy="${Y(p.x)}" r="7.5" fill="${esc(renk(p.renk))}" class="sd-pt"/>`;
       if (p.etiket) g += `<text x="${Lx + 16}" y="${Y(p.x) + 6}" class="sd-ptl" text-anchor="start" fill="${esc(renk(p.renk))}">${esc(p.etiket)}</text>`; });
     if (pick) tam.forEach(v => { g += `<g class="sd-hit" data-x="${v}" role="button" tabindex="0" aria-label="${sayiYaz(v)}"><rect x="0" y="${Y(v) - U / 2}" width="${W}" height="${U}" fill="transparent"/><circle cx="${Lx}" cy="${Y(v)}" r="11" class="sd-ring"/></g>`; });
-    return `<svg class="sd sd-dikey" viewBox="0 0 ${W} ${H}" style="max-width:${W}px" role="img" aria-label="Dikey sayı doğrusu">${defs}${g}</svg>`;
+    return `<svg class="sd sd-dikey" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="width:${W}px;max-width:100%" role="img" aria-label="Dikey sayı doğrusu">${defs}${g}</svg>`;
   }
 
   // Tuş takımı: tablette klavye açılmadan, büyük tuşlarla sayı yazma (eksi işareti ve virgül dahil)
@@ -5805,9 +5808,9 @@
       await VELI.ayarYaz({ ...a, dersSes: ds }); veliGenel(p, olaylar, kodlar); });
     $$("[data-dses-dinle]", p).forEach(x => x.onclick = () => {   // tarayıcı sesiyle örnek (seçili ses ve hız)
       const kod = x.dataset.dsesDinle, ds = (VELI.ayar().dersSes || {})[kod] || {}, v = dersSesV(kod, ds.ses || dersSesVars(kod));
-      if (!v) return; speechSynthesis.cancel();
+      if (!v) return;
       const u = new SpeechSynthesisUtterance(mathSay("Merhaba Ela! I. Murad Dönemi'nde Edirne fethedildi. Hazırsan başlayalım."));
-      u.voice = v; u.lang = v.lang.replace("_", "-"); u.rate = (+ds.hiz > 0.5 ? +ds.hiz : 1.1); speechSynthesis.speak(u); });
+      u.voice = v; u.lang = v.lang.replace("_", "-"); u.rate = (+ds.hiz > 0.5 ? +ds.hiz : 1.1); sesBaslat(() => speechSynthesis.speak(u)); });
     if (!ayarKilit) gelisimBagla(p, olaylar, kodlar, () => veliGenel(p, olaylar, kodlar));
     else $("#ozetYaz", p).onclick = () => ozetYazdir(olaylar, kodlar);
     if (vb) {
