@@ -100,3 +100,16 @@ karışık → u1k12). Animasyon ve Beceri sayfasında ve "Sırayla tekrar et"te
   seviye işaretli (`S.bcSev`, `S.dtSev`; `sevAltHTML`). Satıra dokununca o seviye açılır (ilk girişte anlatım/animasyon kuralı geçerli).
 - **`ders.json` → `"tekrarYok": true` (mat1):** konuda Tekrar sekmesi (Hafıza Kartları, Eşleştir, Gruplayalım) ve Ara Durak'ta Oyunlar sekmesi yok
   (Kemal: matematiği ezbere çeviriyor, Ela zorlanıyor). Akış Öğren → Konuya Bak → Test; test sonucunda "Konuya Bak'a dön". Eski kayıtlı "tekrar" sekmesi Öğren'e döner.
+
+## Uzman geri bildirimi sonrası (7 Aralık 2026; Kemal onayladı)
+Brifing → bağımsız uzman (ortaokul matematik öğretmeni + DEHB öğrenme uzmanı) değerlendirmesi. Yapılanlar:
+1. Dedektif'te fark kuralı "büyük sayıdan küçük sayıyı **işaretleriyle** çıkar" (Beceri kartındaki "işaretsiz bak, büyükten küçüğü çıkar" ile karışmasın; martıda 10 − 6 = 4 hatası).
+2. Beceri 1. ve 2. seviyede 8 sorudan 2'si öbür türden (aynı/farklı işaret ayırt edilsin; "Aynı mı, farklı mı?" adımı ezbere dönmesin). Kartta iki satır da kullanılır.
+3. Dedektif'te fark problemlerinde tahmin adımı yok (fark hep artı); son durumda kalır.
+4. "Önce birlikte bakalım" 2 başarısız turda (`BC_TAKILDI = 2`).
+5. Tur sonu: "En çok zorlandığın yer" yerine "Sıradaki hedefin".
+6. Tuzak ifade: "borcunu ödedi" artı (kitap s. 67: borcu silmek → (−100) + 75); 0. seviyede ve okul kartı problemlerinde.
+7. Kart başlıklarında işlemin adı ("Toplama ve çıkarmada"): u1k7'de çarpma kuralı ("aynıysa artı") gelince karışmasın.
+Ertelenenler (kayda göre): sonucun işaretini soran ek adım, kayan pencere eşiği; "başlangıç neydi?" problem tipi ve "ikinci sayı" → "eksiden sonraki sayı" sözü (u1k12 ile). Reddedilen: oturum başı ısınma (Kasım kararı: konsantrasyonu düşürüyor). Okuma "eksi üç" kalır (öğretmen büyük olasılıkla böyle okuyor).
+Plana eklenenler: denk kesir (genişletme/sadeleştirme) "Kesir parçaları"na; u1k7 becerisinde ilk adım "Bu toplama mı, çarpma mı?" ve karışık seviyede ikisi; çarpım tablosu akıcılığı (Ela katları sayarak buluyor) u1k7'den önce; payda kapısında paydaların ~%40'ı zaten eşit; u1k10 "üs = kaç kez çarpılır", u1k12'den önce "İşlem sırası"; animasyon u1k8 öncelikli, u1k7 animasyonsuz (statik örüntü kartı).
+Ela'nın baştan çalışma sırası: önce tam sayı hattı u1k1 → u1k3 → u1k6 → u1k7 → Ara Durak 3, sonra rasyonel u1k2 → u1k4 → u1k5 → u1k8 → u1k9 → u1k10 → u1k11 → u1k12.

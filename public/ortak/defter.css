@@ -2055,3 +2055,5 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .topic.alt { font-size: .92em; padding-top: 6px; padding-bottom: 6px; }
 .topic.alt .num { font-size: 13px; }
 .topic.alt[disabled] { opacity: .55; }
+.bc-kart-alt { display: block; color: var(--muted); font-size: .82em; font-weight: 600; }
+.bc-kart-bas b + .bc-kart-alt { margin-left: auto; }

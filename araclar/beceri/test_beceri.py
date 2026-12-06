@@ -238,10 +238,10 @@ with sync_playwright() as pw:
     ok("sonraki soruda adım geri geldi", page.locator(".bc-adim").count() == 1)
 
     ok("geri bildirim sesli okundu", page.evaluate("window.__soz.length") > 0)
-    # ---- 4 tur geçilemeyince "Önce birlikte bakalım"
+    # ---- 2+ tur geçilemeyince "Önce birlikte bakalım" (BC_TAKILDI = 2)
     page.evaluate("""() => { const k = JSON.parse(localStorage.getItem('ela7:mat1:beceri')); k.sev['3'] = {turlar: [1,2,3,4].map(t => ({t, d:4, n:8, i:3})), gecti: false}; localStorage.setItem('ela7:mat1:beceri', JSON.stringify(k)); }""")
     page.goto(f"{URL}/mat1/#u1k1"); page.wait_for_timeout(500); page.goto(f"{URL}/mat1/#beceri"); page.wait_for_timeout(800)
-    ok("4 turda geçemeyince seviye kartında 'Önce birlikte bakalım'", page.locator("[data-bbirlikte='3']").count() == 1)
+    ok("2+ turda geçemeyince seviye kartında 'Önce birlikte bakalım'", page.locator("[data-bbirlikte='3']").count() == 1)
     page.click("[data-bbirlikte='3']"); page.wait_for_timeout(800)
     ok("'Önce birlikte bakalım' 3. seviyenin animasyonunu (Çıkarmayı çevir) oynatır", page.locator(".bc-izle #bcIz .iz-sahne").count() == 1 and page.text_content(".bc-izle .kicker").count("Çıkarmayı çevir") == 2, page.text_content(".bc-izle .kicker") if page.locator(".bc-izle .kicker").count() else "")
     iz_soru(page, 1)

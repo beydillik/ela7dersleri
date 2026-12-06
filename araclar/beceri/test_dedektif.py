@@ -204,7 +204,7 @@ with sync_playwright() as pw:
 
     # ---- Dar ekran
     page.goto(f"{URL}/mat1/#dedektif"); page.wait_for_timeout(700)
-    page.click("[data-dsev='3']"); atla(page)
+    page.locator("[data-dsev='3']").dispatch_event("click"); atla(page)   # açık kalan robot paneli tıklamayı örtebilir
     page.set_viewport_size({"width": 390, "height": 800}); page.wait_for_timeout(300)
     adim_dogru(page); adim_dogru(page); adim_dogru(page)
     page.screenshot(path="/tmp/dedektif_dar.png", full_page=True)
