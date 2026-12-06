@@ -89,7 +89,7 @@ with sync_playwright() as pw:
     page.goto(f"{URL}/tr1/"); page.wait_for_timeout(800)
     ok("tr1'de dedektif satırı yok", page.locator("[data-dedektif]").count() == 0)
     page.goto(f"{URL}/mat1/#u1k12"); page.wait_for_timeout(1200)
-    sira = page.evaluate("[...document.querySelectorAll('.yan-konular .topic')].map(b => b.dataset.id || (b.hasAttribute('data-dedektif') ? 'DT' : b.hasAttribute('data-beceri') ? 'BC' : '?'))")
+    sira = page.evaluate("[...document.querySelectorAll('.yan-konular .topic')].map(b => b.dataset.id || (b.hasAttribute('data-dedektif') ? 'DT' : b.dataset.beceri === 'toplama' ? 'BC' : b.hasAttribute('data-beceri') ? 'BC-' + b.dataset.beceri : '?'))")
     ok("menüde 🧮 u1k6'nın önünde, 🕵️ u1k6'nın hemen arkasında", "DT" in sira and sira[sira.index("DT") - 1] == "u1k6" and sira[sira.index("BC") + 1] == "u1k6", str(sira))
     ok("Matematik konusunda Tekrar sekmesi yok, Konuya Bak → Test", page.locator(".tab[data-tab='tekrar']").count() == 0 and page.locator(".tab[data-tab='test']").count() == 1)
     page.click(".tab[data-tab='bak']"); page.wait_for_timeout(400)
@@ -200,11 +200,12 @@ with sync_playwright() as pw:
     ok("satır dedektif turunu açar (karışık seviye)", page.url.endswith("#dedektif") and "3. seviye" in page.text_content(".dt-stage .kicker"))
     page.goto(f"{URL}/mat1/#beceri"); page.wait_for_timeout(800)
     ok("Beceri sayfasında 'Konudan sonra: İşlem Dedektifi' bağlantısı", page.locator(".dt-bag a[href='#dedektif']").count() == 1 and "Konudan sonra" in page.inner_text(".dt-bag"))
-    ok("Beceri açıkken menüde 5 seviye satırı", page.locator(".yan-alt [data-bsevgit]").count() == 5)
+    ok("Beceri açıkken menüde 4 seviye satırı (Sayıyı tanı u1k1 becerisinde)", page.locator(".yan-alt [data-bsevgit]").count() == 4)
 
     # ---- Dar ekran
     page.goto(f"{URL}/mat1/#dedektif"); page.wait_for_timeout(700)
     page.locator("[data-dsev='3']").dispatch_event("click"); atla(page)   # açık kalan robot paneli tıklamayı örtebilir
+    page.evaluate("document.querySelectorAll('.bot-panel').forEach(p => p.hidden = true)")   # robot paneli açık kalırsa dar ekranda düğmeleri örter
     page.set_viewport_size({"width": 390, "height": 800}); page.wait_for_timeout(300)
     adim_dogru(page); adim_dogru(page); adim_dogru(page)
     page.screenshot(path="/tmp/dedektif_dar.png", full_page=True)

@@ -113,3 +113,25 @@ Brifing → bağımsız uzman (ortaokul matematik öğretmeni + DEHB öğrenme u
 Ertelenenler (kayda göre): sonucun işaretini soran ek adım, kayan pencere eşiği; "başlangıç neydi?" problem tipi ve "ikinci sayı" → "eksiden sonraki sayı" sözü (u1k12 ile). Reddedilen: oturum başı ısınma (Kasım kararı: konsantrasyonu düşürüyor). Okuma "eksi üç" kalır (öğretmen büyük olasılıkla böyle okuyor).
 Plana eklenenler: denk kesir (genişletme/sadeleştirme) "Kesir parçaları"na; u1k7 becerisinde ilk adım "Bu toplama mı, çarpma mı?" ve karışık seviyede ikisi; çarpım tablosu akıcılığı (Ela katları sayarak buluyor) u1k7'den önce; payda kapısında paydaların ~%40'ı zaten eşit; u1k10 "üs = kaç kez çarpılır", u1k12'den önce "İşlem sırası"; animasyon u1k8 öncelikli, u1k7 animasyonsuz (statik örüntü kartı).
 Ela'nın baştan çalışma sırası: önce tam sayı hattı u1k1 → u1k3 → u1k6 → u1k7 → Ara Durak 3, sonra rasyonel u1k2 → u1k4 → u1k5 → u1k8 → u1k9 → u1k10 → u1k11 → u1k12.
+
+## Birden çok beceri ve u1k1 becerisi "Artı ve eksi gerçek hayatta" (7 Aralık 2026)
+- **Motor:** `ders.json` → `"beceriler": [{id, once, ad, botKonu, izle?, hazirlikKalsin?}]` (eski tek `"beceri"` nesnesi de çalışır = id `toplama`). Adres: toplama `#beceri`
+  (eski adres), öbürleri `#beceri-<id>`. Kayıt: `ela7:mat1:beceri` (toplama), `ela7:mat1:beceri-<id>`. Tanımlar motorda `BC_TANIM` (seviyeler, kart, anlatım, başlık,
+  giriş/bitiş sözü); etkin beceri `S.bc`, `bcSec(id)`. Seviye düğmelerinin `data-bsev` / `data-banlat` / `data-bizle` / `data-bbirlikte` değeri artık seviye **no**'su (sıra değil).
+  Olaylara `bc` alanı eklenir (alan yoksa toplama). Başlıktaki "🧮 Beceri Atölyesi" düğmesi ders sırasıyla bitmemiş ilk beceriyi açar. Menüde her beceri kendi konusunun önünde;
+  Animasyon ve Beceri sayfasında ve "Sırayla tekrar et"te ayrı parça; beceri sayfasının altında öbür becerilere bağlantı; Veli Paneli'nde her beceri ayrı bölüm.
+- **u1k1 becerisi** (`id: isaret`, u1k1'in önünde, robot u1k1 bağlamıyla): kart 1) Altı, borç, gider, zarar → eksi (azaldıysa da: düştü, kaybetti, harcadı, aşağı indi)
+  2) Üstü, alacak, gelir, kâr → artı (arttıysa da: yükseldi, kazandı, yükledi, borcunu ödedi) 3) Deniz seviyesi, zemin kat, 0 °C başlangıç çizgisi: 0; sıfırın işareti yoktur;
+  eksiler (negatif) solda, artılar (pozitif) sağda ★) İşaret sayının parçasıdır (toplamadaki sözle aynı). Kalın kısımlar u1k1 kartıyla birebir.
+  - **1. seviye Kelimeden sayıya:** 8 ifade (4 eksi, 3 artı, 1 sıfır; üretici İşlem Dedektifi'nin 0. seviyesiyle ortak `dtTaniUret`). Kademeli adım "‹kelime› hangi işareti verir?"
+    (sıfırda yok; 6 art arda → kapanır, kapalıyken 4'te 2 yanlış → açılır), sonra tuşla tam sayı. Hata: `kelime` (işaret ters), `sifir`, `sayi`. Doğruda kapsül;
+    konum ifadesinde sayı doğrusunda nokta (|sayı| ≤ 12), değişim ifadesinde (`degisim: true`: düştü, kazandı…) nokta yok, "Bu bir değişim" notu (uzman kontrolü: değişimi konum gibi göstermesin).
+  - **2. seviye Sayıyı tanı:** toplama becerisinin eski 0. seviyesi buraya taşındı (ilk girişte u1k6 animasyonunun 1–2. bölümü). Eski kayıttaki 0. seviye bir kez 2. seviyeye taşınır.
+    Toplama becerisi artık 1. seviyeden başlar (1. seviye kendiliğinden açık).
+  - Beceri tamam = iki seviye de geçildi (toplamada son seviye). Tekrar zamanı 3 → 10 → 30 gün. "Önce birlikte bakalım" yerine "Pisi bir daha anlatsın".
+  - `hazirlikKalsin: true`: u1k1'in Hazır mısın?'ı (sayı doğrusu, karşılaştırma, fark) kalır; beceri başka şeyi hazırlıyor.
+- **Düzeltilen eski hata:** `bcKayit.get()` `anlat` alanını döndürmüyordu; "Pisi anlatıyor" her girişte yeniden açılıyor ve tur sonunda kayıt siliniyordu. Artık yalnız ilk girişte.
+- Ortak üreticide ifadeler netleşti ("X TL gider yazıldı", "X TL alacağı var", "X TL kâr etti", "0 °C (sıfır derece)"); "0 °C'un" → "0 °C'nin" (Dedektif dahil).
+- **Test:** `python3 araclar/beceri/test_beceri_isaret.py`; `test_beceri.py` 1. ve 2. seviyede ilk soru türünü tura yeniden başlayarak seçiyor (8 sorunun 2'si öbür türden olduğu için eskiden ara sıra düşüyordu).
+- **Uzman kontrolünde açık kalanlar (Kemal'e soruldu):** Sayıyı tanı'nın u1k1 öncesinde değil toplama becerisinin başında olması önerildi (işlem görülmeden çift eksi yükü);
+  parantezsiz "5 − 3"te sarı çerçeve sorusu; dikey bağlamlarda dikey sayı doğrusu.
