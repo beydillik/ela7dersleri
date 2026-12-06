@@ -10,7 +10,10 @@ import re as _re
 _ROMA = {"I": "Birinci", "II": "İkinci", "III": "Üçüncü", "IV": "Dördüncü", "V": "Beşinci", "VI": "Altıncı", "VII": "Yedinci", "VIII": "Sekizinci",
          "IX": "Dokuzuncu", "X": "Onuncu", "XI": "On birinci", "XII": "On ikinci"}
 def sesad(s):   # defter.js mathSay ile aynı: "II. Mehmed" sesli okumada "İkinci Mehmed"
-    return _re.sub(r"(^|[\s(\"“])(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.(?=\s+[A-ZÇĞİÖŞÜ])", lambda m: m.group(1) + _ROMA[m.group(2)], s)
+    s = _re.sub(r"(^|[\s(\"“])(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.(?=\s+[A-ZÇĞİÖŞÜ])", lambda m: m.group(1) + _ROMA[m.group(2)], s)
+    # işaretli sayılar (Matematik İzle sorularında): mathSay'in işaret kuralları
+    s = _re.sub(r"(^|[\s(=:,;])[-−](\d)", r"\1eksi \2", s); s = _re.sub(r"(^|[\s(=:,;])\+(\d)", r"\1artı \2", s)
+    s = _re.sub(r"\s=\s", " eşittir ", s); s = _re.sub(r"(\d)\s[-−]\s", r"\1 eksi ", s); return _re.sub(r"(\d|\))\s\+\s", r"\1 artı ", s)
 
 KOD, KONU = sys.argv[1], sys.argv[2]
 IZSIZ = sys.argv[3] if len(sys.argv) > 3 else None
@@ -62,8 +65,9 @@ with sync_playwright() as pw:
     ok("Başlamadan oynamıyor (adım cümlesi yok)", not any(sesad(a["s"]) in page.evaluate("window.__soz") for a in BL[0]["adimlar"]))
     ok(f"Bölüm seçimi: {N} bölüm düğmesi + Hepsini izle", page.locator("[data-hz-bas]").count() == N + 1)
     page.click("[data-hz-bas='0']"); page.wait_for_selector(".iz-soru:not([hidden])", timeout=90000)
+    page.wait_for_timeout(400)   # tarayıcı sesi 150 ms sonra başlar (sesBaslat)
     soz = page.evaluate("window.__soz")
-    ok("Bölüm 1: önce bütün adımlar oynadı, sonra soru", all(sesad(a["s"]) in soz for a in BL[0]["adimlar"]) and soz[-1] == sesad(BL[0]["sor"]["soru"]))
+    ok("Bölüm 1: önce bütün adımlar oynadı, sonra soru", all(sesad(a["s"]) in soz for a in BL[0]["adimlar"]) and soz[-1] == sesad(BL[0]["sor"]["soru"]), str(soz[-1:]) + " ≠ " + sesad(BL[0]["sor"]["soru"]))
     hz = page.evaluate("window.__hiz")
     ok("Hız 1,15 kat", all(abs(h - 1.1 * 1.15) < 1e-6 for h in hz[:len(BL[0]["adimlar"])]), str(hz[:3]))
     cevapla(page, BL[0]); page.wait_for_selector("#hztDevam:not([hidden])", timeout=10000)
@@ -99,7 +103,7 @@ with sync_playwright() as pw:
     page.goto(f"http://localhost:8765/{KOD}/#u0k0"); page.goto(f"http://localhost:8765/{KOD}/#{KONU}"); page.wait_for_selector("[data-tab=hizli]")
     page.wait_for_timeout(300)
     ok("Konu yeniden açılınca Hızlı Tekrar'da açılmıyor", page.get_attribute("[data-tab=hizli]", "aria-selected") != "true")
-    page.goto(f"http://localhost:8765/{KOD}/#{KONU}/hizli"); page.reload(); page.wait_for_selector(".hzt-sec")
+    page.goto("about:blank"); page.goto(f"http://localhost:8765/{KOD}/#{KONU}/hizli"); page.wait_for_selector(".hzt-sec")   # aynı belgede hash değişimi + reload yarışırdı
     ok("#konu/hizli bağlantısı Hızlı Tekrar'ı açıyor", page.get_attribute("[data-tab=hizli]", "aria-selected") == "true")
     page.click("#botFab") if page.is_visible("#botFab") else None
     if IZSIZ:

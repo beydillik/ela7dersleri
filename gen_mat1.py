@@ -9732,3 +9732,8 @@ if __name__ == "__main__":
     r = subprocess.run([sys.executable, "-I", "araclar/dikkat/uret.py", "mat1"])
     if r.returncode:
         sys.exit("UYARI: dikkat paketi uygulanamadı; paketli konular şu an paketsiz. bolge.py'yi düzeltip `python3 -I araclar/dikkat/uret.py mat1` çalıştır.")
+    # İzle (araclar/izle/mat1/): yukarıdaki yazım konudaki "izle" alanını da siler; İzle'li konulara yeniden uygula (docs/izle.md).
+    import glob, os
+    iz = sorted(os.path.basename(f)[:-3] for f in glob.glob("araclar/izle/mat1/u*.py"))
+    if iz and subprocess.run([sys.executable, "-I", "araclar/izle/uret.py", "mat1", *iz]).returncode:
+        sys.exit("UYARI: İzle uygulanamadı; `python3 -I araclar/izle/uret.py mat1 " + " ".join(iz) + "` çalıştır.")

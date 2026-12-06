@@ -144,3 +144,17 @@ Amaç: Ela ödevden önce yalnız ödevin konusunu hızlıca tekrar etsin (büt�
 - **Sosyal ücretli ses kullanmaz** (Kemal'in kararı): Ela Sosyal'e Edge Emel sesiyle başladı; `sos1/ders.json` → `bot.ses` kaldırıldı, yerine `bot.tarayiciSes: "Emel"` (dersin varsayılan tarayıcı sesi; Veli Paneli → Robot sesleri seçimi önce gelir). `sesHazir` Sosyal'de anlamsız: `araclar/ses/uret.py` `bot.ses`'i olmayan dersi atlar.
 - Divan üyeleri gibi sıralı figür satırında dokunma sorusu: ipucu sıraya ("…dan hemen sonra") değil göreve dayansın; hedef tek başına farklı biçimde (ör. tek grup figür) çizilmesin.
 - Seçmeli soruda sahnede açık kalan basamak/kart bir şıkkın adını taşıyorsa (Darülfünun) çeldiriciyi ekranda olmayan bir adla değiştir ya da ögeyi kapat.
+
+## Matematik İzle: u1k6 "Pisi çözüyor" (6 Aralık 2026)
+- 5 bölüm (≈3 dk): işaret sayının parçası (−4 − 5), gizli artı ((−4) − (+5)), aynı işaret ((−3) + (−4)), farklı işaret ((−7) + 3; ters işaretliler → 0), çıkarmayı çevir ((−4) + (−5)). Sözler Beceri Atölyesi'ndeki Pisi'nin kural kartıyla (`BC_KART`) birebir; örnek sayılar kitap dışı, kurallar u1k6 (s. 65, 66, 69).
+- **Pisi sahnenin içinde:** kök svg'de `data-robot='ic'` → köşedeki robot gizli (CSS `:has`; iki Pisi olmasın). Pisi `pisi` nesnesi: kapsülün yanına süzülür (`kay`), okla aşağı iner, sayı doğrusunda birim birim zıplar (`zipla`: her birim bir yay). Sayı doğrusu −9…9, `X(v) = 200 + 18v`.
+- Kapsül, gizli artı (soluk +) ve fosforlu değişen işaretler Beceri Atölyesi'ndeki gösterimle aynı (`sayi()`, `kapsul()`); renkler mavi eksi / turuncu artı / altın sıfır.
+- Dokunma sorusu yeni bir örnekte (bölüm sonunda "Şimdi sıra sende" adımıyla açılır): bölüm 1 "8 − (−3)"te sayının işareti olan eksi, bölüm 2 "−6 + 3"te gizli artılı sayı.
+- Anlatımda sayılar sözle ("eksi dört"); soru ve şıklarda semboller (tarayıcı sesi `mathSay` ile okur; ücretli ses `sesHazir` gelince dinlenip kontrol edilmeli).
+- `gen_mat1.py` konu dosyalarını yeniden yazınca `izle` alanı silinir: betik sonunda `araclar/izle/uret.py mat1 <İzle'li konular>` kendiliğinden yeniden çalışır.
+
+## Beceri Atölyesi ↔ İzle (6 Aralık 2026)
+- `ders.json` → `beceri.izle = {"konu": "u1k6", "seviye": {"0": [0, 1], "1": [2], "2": [3], "3": [4], "4": [3, 4]}}` (bölüm sıraları 0'dan).
+- Seviye kartında **▶ Önce izle**; seviyeye **ilk girişte** "Pisi anlatıyor" yerine seviyenin bölümleri (önce izle, sonra soru); **Önce birlikte bakalım** (4 turda geçilemeyince) bölümleri oynatır, sonra "Şimdi sen dene: tur başlat" ve "Bir örneği adım adım çöz" (eski iki örnekli çözüm). "🔊 Pisi anlatsın" duruyor. Animasyonu olmayan seviyede eski akış.
+- Oynatma Hızlı Tekrar gibi (`izleOynat` `tekrar: true`): Öğren ilerlemesine yazmaz. Kayıt `beceri-izle` (seviye, neden: once / ilk / birlikte, izBolum, sonuc, sureSn).
+- Test: `python3 araclar/beceri/test_beceri.py` (ilk giriş animasyonu, iki bölüm sorusu, "Pisi anlatsın", birlikte bakalım → animasyon + örnek çözüm).

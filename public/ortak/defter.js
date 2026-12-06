@@ -295,7 +295,7 @@
       "test-basla": "Test ya da Ara Durak taraması başladı", "test-bitti": "Test ya da tarama bitti (ilk1/ilk2/ilk0 ilk deneme sonuçları)",
       "oyun-ac": "Tekrar oyunu açıldı", oyun: "Oyun turu bitti (yanlis = yanlış dokunuş sayısı)", "oyun-rastgele": "Oyunda 1,5 sn'den kısa arayla art arda yanlış dokunuş",
       robot: "Robot (Hece, Kuark…) bir uyarı ya da yönlendirme gösterdi", "robot-cevap": "Ela robot mesajındaki bir düğmeye dokundu",
-      "bak-slayt": "Konuya Bak'ta slayt değişti (adim / toplam)", "beceri-anlat": "Beceri Atölyesi: Pisi seviyeyi anlattı (ilk girişte ya da 'anlatsın' düğmesiyle)", "tekrar-sira": "Animasyon ve Beceri sayfasında 'Sırayla tekrar et' başladı (toplam parça)", "tekrar-sira-bitti": "Sırayla tekrar bitti", "beceri-birlikte": "Beceri Atölyesi: 4 turda geçilemeyen seviyede 'Önce birlikte bakalım' açıldı (Pisi iki örneği adım adım çözer)", "beceri-ac": "Matematik Beceri Atölyesi açıldı", "beceri-basla": "Beceri Atölyesi turu başladı (seviye 0 sayıyı tanı, 1 aynı işaret, 2 farklı işaret, 3 çıkarmayı çevirme, 4 karışık)", "beceri-soru": "Beceri Atölyesi sorusu (soru, cevap, sonuc 1/2/0; seviye 0'da tur: dokun / isaret / hangi ve hata: tani; hata: yanlış cevapların adımı — cevir: çıkarmayı toplamaya çevirmedi, islem: aynı işarette çıkardı ya da farklı işarette topladı, isaret: sayı doğru işaret yanlış, hesap: kural doğru hesap yanlış; adimli: kademeli adımlar soruldu mu, sureSn)", "beceri-adim-sec": "Beceri Atölyesi kademeli adım cevabı (adim: cevir / isaret, sonuc 1 ilk seferde, 2 ikinci)", "beceri-adim": "Beceri Atölyesi kademeli adımlar o seviyede kapandı (6 soru art arda doğru) ya da geri açıldı (son 4 sorunun 2'si ilk denemede yanlış)", "beceri-tur": "Beceri Atölyesi turu bitti (dogru, ilk, toplam, sureDk, hatalar)", "robot-soru": "Ela robota (yapay zekâ) bir soru yazdı", "kart-ses": "Kavram kartında robot sesi açıldı ya da kapatıldı (durum: acik / kapali; cihazda hatırlanır)", "izle-tekrar": "Ara Durak Hatırla ve İzle'de bir animasyon bölümü (kaynakKonu, izBolum/toplam; 4 Aralık 2026'dan beri önce kısa özet izlenir, sonra soru: sonuc 1 ilk seferde, 2 ipucuyla, 0 gösterildi; 1 değilse bölüm baştan izlendi (tam: true) ve soru yeniden soruldu, sonra: o ikinci sonuç; 3–4 Aralık 2026 kayıtlarında soru özetten önce, animasyonsuz sorulmuştu; sureSn; hizli: true → konudaki Hızlı Tekrar: önce bölüm 1,25 kat hızla izlendi, sonra soru; sonra/tam yok)", hatirla: "Ara Durak Hatırla'da kartı açıp kendi değerlendirdi (sonuc 1 hatırladım, 0 hatırlamadım; kaynakKonu kavramın konusu)", "atolye-tur": "Okuma Atölyesi turu bitti", "rapor-ac": "Veli raporu açıldı", "sinav-basla": "Sınav Provası başladı", "sinav-bitti": "Sınav Provası bitti (dogru/toplam/bos, sureDk)",
+      "bak-slayt": "Konuya Bak'ta slayt değişti (adim / toplam)", "beceri-anlat": "Beceri Atölyesi: Pisi seviyeyi anlattı (ilk girişte ya da 'anlatsın' düğmesiyle)", "tekrar-sira": "Animasyon ve Beceri sayfasında 'Sırayla tekrar et' başladı (toplam parça)", "tekrar-sira-bitti": "Sırayla tekrar bitti", "beceri-birlikte": "Beceri Atölyesi: Pisi iki örneği adım adım çözdü (animasyonu olmayan seviyede 'Önce birlikte bakalım'; animasyonlu seviyede İzle'den sonra 'Bir örneği adım adım çöz')", "beceri-izle": "Beceri Atölyesi: seviyenin animasyon bölümü izlendi ve sorusu cevaplandı (seviye, neden: once 'Önce izle' / ilk seviyeye ilk giriş / birlikte 4 turda geçilemeyince; kaynakKonu, izBolum, sonuc 1 ilk seferde, 2 ipucuyla, 0 gösterildi; sureSn)", "beceri-ac": "Matematik Beceri Atölyesi açıldı", "beceri-basla": "Beceri Atölyesi turu başladı (seviye 0 sayıyı tanı, 1 aynı işaret, 2 farklı işaret, 3 çıkarmayı çevirme, 4 karışık)", "beceri-soru": "Beceri Atölyesi sorusu (soru, cevap, sonuc 1/2/0; seviye 0'da tur: dokun / isaret / hangi ve hata: tani; hata: yanlış cevapların adımı — cevir: çıkarmayı toplamaya çevirmedi, islem: aynı işarette çıkardı ya da farklı işarette topladı, isaret: sayı doğru işaret yanlış, hesap: kural doğru hesap yanlış; adimli: kademeli adımlar soruldu mu, sureSn)", "beceri-adim-sec": "Beceri Atölyesi kademeli adım cevabı (adim: cevir / isaret, sonuc 1 ilk seferde, 2 ikinci)", "beceri-adim": "Beceri Atölyesi kademeli adımlar o seviyede kapandı (6 soru art arda doğru) ya da geri açıldı (son 4 sorunun 2'si ilk denemede yanlış)", "beceri-tur": "Beceri Atölyesi turu bitti (dogru, ilk, toplam, sureDk, hatalar)", "robot-soru": "Ela robota (yapay zekâ) bir soru yazdı", "kart-ses": "Kavram kartında robot sesi açıldı ya da kapatıldı (durum: acik / kapali; cihazda hatırlanır)", "izle-tekrar": "Ara Durak Hatırla ve İzle'de bir animasyon bölümü (kaynakKonu, izBolum/toplam; 4 Aralık 2026'dan beri önce kısa özet izlenir, sonra soru: sonuc 1 ilk seferde, 2 ipucuyla, 0 gösterildi; 1 değilse bölüm baştan izlendi (tam: true) ve soru yeniden soruldu, sonra: o ikinci sonuç; 3–4 Aralık 2026 kayıtlarında soru özetten önce, animasyonsuz sorulmuştu; sureSn; hizli: true → konudaki Hızlı Tekrar: önce bölüm 1,25 kat hızla izlendi, sonra soru; sonra/tam yok)", hatirla: "Ara Durak Hatırla'da kartı açıp kendi değerlendirdi (sonuc 1 hatırladım, 0 hatırlamadım; kaynakKonu kavramın konusu)", "atolye-tur": "Okuma Atölyesi turu bitti", "rapor-ac": "Veli raporu açıldı", "sinav-basla": "Sınav Provası başladı", "sinav-bitti": "Sınav Provası bitti (dogru/toplam/bos, sureDk)",
       "hata-neden": "Cevabı gösterilen yanlıştan sonra Ela 'Neden yanlış yaptın?' sorusuna cevap verdi (sureSn: yanlıştan seçime kadar geçen süre)",
       "hata-acele": "Yanlıştan sonra açıklamayı okumadan ileri düğmesine dokundu (robot uyardı)",
       "sinav-inceleme": "Sınav Provası'ndan sonra yanlışlarını tek tek incelemeyi bitirdi", "sinav-yeniden": "Sınav Provası'nın yanlışlarını yeniden çözdü (dogru/toplam)",
@@ -687,7 +687,7 @@
         <div class="sev-bilgi"><div class="sev-ad"><b>${esc(sv.ad)}</b>${durum}</div><small>${sv.aciklama} Örnek: ${sv.ornek}</small>
           ${acik && si.oran !== null ? `<div class="sev-bar" aria-hidden="true"><i style="width:${Math.round(si.oran * 100)}%"></i><b style="left:${BC_ESIK * 100}%"></b></div>` : ""}
           <span class="sev-not">${bilgi}</span></div>
-        ${acik ? `<div class="bc-sev-btn"><button class="btn${s.gecti ? " ghost" : " primary"}" data-bsev="${i}">Tur başlat</button><button class="btn ghost bc-anlat-btn" data-banlat="${i}">🔊 ${esc(botAd())} anlatsın</button>${!s.gecti && si.tur >= BC_TAKILDI && !sv.tani ? `<button class="btn ghost" data-bbirlikte="${i}">Önce birlikte bakalım</button>` : ""}</div>` : ""}</div>`;
+        ${acik ? `<div class="bc-sev-btn"><button class="btn${s.gecti ? " ghost" : " primary"}" data-bsev="${i}">Tur başlat</button>${bcIzleL(sv) ? `<button class="btn ghost" data-bizle="${i}">▶ Önce izle</button>` : ""}<button class="btn ghost bc-anlat-btn" data-banlat="${i}">🔊 ${esc(botAd())} anlatsın</button>${!s.gecti && si.tur >= BC_TAKILDI && !sv.tani ? `<button class="btn ghost" data-bbirlikte="${i}">Önce birlikte bakalım</button>` : ""}</div>` : ""}</div>`;
     };
     const zaman = bcZaman(k);
     root.innerHTML = `${zaman ? `<section>${robotDer("Tekrar zamanı! Karışık seviyeden bir tur yaparsan kural aklında kalır.")}</section>` : ""}<section>${robotDer("Burada her gün biraz alıştırma yapacağız. Hep aynı kartı kullanıyoruz: önce kurala bak, sonra hesapla. Cevabını tuşlarla yaz. Bir tur 8 soru.", "buyuk")}</section>
@@ -695,10 +695,13 @@
       <div class="sev-liste">${BC_SEV.map(kart).join("")}</div>`;
     $$("[data-bsev]", root).forEach(b => b.onclick = () => bcBasla(root, +b.dataset.bsev));
     $$("[data-banlat]", root).forEach(b => b.onclick = () => bcAnlat(root, +b.dataset.banlat, () => bcTur(root, +b.dataset.banlat)));
-    $$("[data-bbirlikte]", root).forEach(b => b.onclick = () => bcBirlikte(root, +b.dataset.bbirlikte));
+    $$("[data-bbirlikte]", root).forEach(b => b.onclick = () => bcYardim(root, +b.dataset.bbirlikte));
+    $$("[data-bizle]", root).forEach(b => b.onclick = () => bcIzle(root, +b.dataset.bizle, "once", () => bcTur(root, +b.dataset.bizle)));
   }
   // Seviyeye ilk girişte Pisi anlatır (sonra seviye kartındaki "🔊 … anlatsın" ile); kayıt k.anlat[no]
-  const bcBasla = (root, si) => { const k = bcKayit.get(), no = BC_SEV[si].no; if ((k.anlat || {})[no]) return bcTur(root, si); bcAnlat(root, si, () => bcTur(root, si)); };
+  const bcBasla = (root, si) => { const k = bcKayit.get(), no = BC_SEV[si].no; if ((k.anlat || {})[no]) return bcTur(root, si);
+    if (bcIzleL(BC_SEV[si])) return bcIzle(root, si, "ilk", () => bcTur(root, si));
+    bcAnlat(root, si, () => bcTur(root, si)); };
   // Pisi anlatıyor: örnek üzerinde cümle cümle; okunan cümle alt yazıda, önemli sözler fosforlu (<mark>), kartın satırı ve örneğin parçası yanar.
   // Ses yoksa cümleler süreyle ilerler. Cümleler sabit: ileride ücretli sesle üretilebilir.
   const bcSd = (x, y) => `<div class="sd-wrap bc-yuru">${sdHTML({ min: Math.min(-3, x - 1, x + y - 1), max: Math.max(3, x + 1, x + y + 1), isaretler: [{ x, etiket: "Başla", renk: "#8a94a6" }, { x: x + y, renk: "#1f9e85" }], oklar: [{ bas: x, son: x + y, etiket: `${sayiYaz(y, true)} → ${y < 0 ? "sola" : "sağa"}`, renk: y < 0 ? "#2364c7" : "#d9480f" }] })}</div>`;
@@ -759,7 +762,44 @@
   const bcTamam = k => !!(k.sev[BC_SEV[BC_SEV.length - 1].no] || {}).gecti;
   const bcZaman = k => bcTamam(k) && k.tekrar && Date.now() >= k.tekrar.sonraki;
   const bcMenuDurum = () => { const k = bcKayit.get(); return { tamam: bcTamam(k), zaman: bcZaman(k), basladi: Object.values(k.sev).some(s => (s.turlar || []).length) }; };
-  // "Önce birlikte bakalım": seviyede 4 tur geçilemezse Pisi iki örneği adım adım çözer (animasyon gelince yerine İzle)
+  // Beceri ↔ İzle (6 Aralık 2026): ders.json beceri.izle = {konu, seviye: {no: [bölüm sıraları]}}. Seviyenin bölümleri "▶ Önce izle"de,
+  // seviyeye ilk girişte (Pisi anlatıyor yerine) ve "Önce birlikte bakalım"da (iki örneğin adım adım çözümü yerine) oynar: önce bölüm, sonra
+  // bölümün sorusu (Hızlı Tekrar gibi; Öğren ilerlemesine yazmaz). neden: "once" | "ilk" | "birlikte". Kayıt beceri-izle.
+  const bcIzleL = sv => { const z = S.ders.beceri && S.ders.beceri.izle, l = z && z.seviye && z.seviye[sv.no]; return l && l.length ? l : null; };
+  const bcYardim = (root, si) => bcIzleL(BC_SEV[si]) ? bcIzle(root, si, "birlikte", () => bcTur(root, si)) : bcBirlikte(root, si);
+  function bcIzle(root, si, neden, sonra) {
+    const sv = BC_SEV[si], L = bcIzleL(sv), konu = S.ders.beceri.izle.konu, d = (S.cache && S.cache[konu]) || { giris: "" };
+    const giris = neden === "birlikte" ? "Bu seviye biraz zorladı, sorun değil. Kısa animasyonu birlikte izleyelim; sonra yeniden deneriz."
+      : neden === "ilk" ? "Yeni seviye! Önce kısa animasyonu izle, sonunda bir soru var. Sonra tura başlarız." : "Kısa animasyonu izle, sonunda bir soru var. Sonra tura başlarız.";
+    root.innerHTML = `<div class="stage bc-stage bc-izle"><div class="kicker">${esc(botAd())} gösteriyor · ${sv.tani ? "0" : sv.no}. seviye: ${esc(sv.ad)}<span class="bc-iz-say"></span><span class="bc-iz-bas"></span></div>
+      ${robotDer(giris, "kucuk")}<div id="bcIz"></div><div class="izt-geri" aria-live="polite"></div>
+      <div class="row"><button class="btn primary" data-bi-ileri hidden></button><button class="btn ghost" data-bi-ornek hidden>Bir örneği adım adım çöz</button>
+        <button class="btn ghost" data-bi-atla>${neden === "birlikte" ? "Atla, tur başlat" : "Atla, tura başla"}</button><button class="btn ghost" data-bi-ana>Seviyelere dön</button></div></div>`;
+    const box = $("#bcIz", root), ileri = $("[data-bi-ileri]", root), basY = $(".bc-iz-bas", root);
+    const anlatildi = () => { const k = bcKayit.get(); if (!(k.anlat || {})[sv.no]) { k.anlat = { ...(k.anlat || {}), [sv.no]: true }; bcKayit.set(k); } };
+    const cik = fn => () => { SES.dur(); fn(); };
+    $("[data-bi-atla]", root).onclick = cik(() => { anlatildi(); sonra(); });
+    $("[data-bi-ana]", root).onclick = cik(() => bcAna(root));
+    $("[data-bi-ornek]", root).onclick = cik(() => bcBirlikte(root, si));
+    const bitis = () => {
+      anlatildi(); $("[data-bi-atla]", root).hidden = true;
+      ileri.textContent = neden === "birlikte" ? "Şimdi sen dene: tur başlat" : "Tura başla"; ileri.hidden = false; ileri.onclick = cik(sonra);
+      if (neden === "birlikte") $("[data-bi-ornek]", root).hidden = false;
+    };
+    function bolum(j) {
+      if (j >= L.length) return bitis();
+      const t0 = simdi(); ileri.hidden = true; $(".bc-iz-say", root).textContent = L.length > 1 ? ` · Bölüm ${j + 1} / ${L.length}` : "";
+      izleOynat(box, konu, d, L[j], { oto: true, tekrar: true, basYer: basY,
+        onDone: bitis,   // animasyon verisi gelmezse
+        onCevap: r => {
+          KAYIT.olay("beceri-izle", { seviye: sv.no, neden, kaynakKonu: konu, izBolum: L[j] + 1, sonuc: r, sureSn: Math.round((simdi() - t0) / 1000) });
+          if (j + 1 >= L.length) return bitis();
+          ileri.textContent = "Sonraki bölüm"; ileri.hidden = false; ileri.onclick = () => { ileri.hidden = true; bolum(j + 1); };
+        } });
+    }
+    bolum(0);
+  }
+  // "Önce birlikte bakalım" (animasyonu olmayan seviyede; animasyonlu seviyede İzle'den sonra "Bir örneği adım adım çöz"): Pisi iki örneği adım adım çözer
   function bcBirlikte(root, si) {
     const sv = BC_SEV[si], ornekler = bcTurUret(sv.no, { son: [] }).slice(0, 2);
     KAYIT.olay("beceri-birlikte", { seviye: sv.no });
@@ -972,7 +1012,7 @@
         <p class="ek">Bu seviyede ${si2.tur} tur · bu turda ${yuzde(si2.oran)} doğru${s.gecti ? "" : ` · sonraki seviye için bir turda ${yuzde(BC_ESIK)}`}.</p>
         <div class="row">${yeniAcildi && sonraki ? `<button class="btn primary" data-yeni>${sonraki.no}. seviyeyi dene</button>` : ""}<button class="btn${yeniAcildi && sonraki ? " ghost" : " primary"}" data-tekrar>Bir tur daha</button>${!s.gecti && si2.tur >= BC_TAKILDI && !sv.tani ? `<button class="btn ghost" data-birlikte>Önce birlikte bakalım</button>` : ""}<button class="btn ghost" data-ana>Seviyelere dön</button></div></div>`;
       SES.konus(mesaj);
-      const bbt = $("[data-birlikte]", root); if (bbt) bbt.onclick = () => { SES.dur(); bcBirlikte(root, si); };
+      const bbt = $("[data-birlikte]", root); if (bbt) bbt.onclick = () => { SES.dur(); bcYardim(root, si); };
       siraDugme($(".stage .row", root), "beceri");
       $("[data-tekrar]", root).onclick = () => { SES.dur(); bcTur(root, si); };
       $("[data-ana]", root).onclick = () => { SES.dur(); bcAna(root); };

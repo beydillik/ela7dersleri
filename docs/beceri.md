@@ -41,7 +41,7 @@ adımların kapanması/açılması, olaylar, robot bağlamı, dar ekran, Veli Pa
   (`ders.json` → `beceri.once`, `beceri.ad`), ✓ son seviye geçilince, "tekrar zamanı" 3 → 10 → 30 gün (başarısız tekrar → 2 gün; `ela7:mat1:beceri` → `tekrar`).
   Becerisi önünde olan konuda Öğren'de Hazır mısın? yok (beceri hazırlıyor); Konuya Bak'taki "Önce Hatırla" duruyor.
 - **Eşik %75** (iki turda 16 soruda 12 doğru; %70 ile aynı sonuç). Bir seviyede 4 tur geçilemezse "Önce birlikte bakalım": Pisi iki örneği
-  adım adım çözer (`runCozum`), sonra tur. Animasyon gelince yerine o seviyenin İzle bölümü.
+  adım adım çözer (`runCozum`), sonra tur. 6 Aralık 2026'dan beri animasyonlu seviyede önce o seviyenin İzle bölümü (docs/izle.md → "Beceri Atölyesi ↔ İzle").
 - **İşaret sayının parçası:** kartta ★ satırı (İşaretsiz sayı artıdır: 5 = +5; parantez sayıyı korur). Her soruda **sayı kapsülü** satırı
   (işaret sayıya yapışık, işaretsiz artıda soluk "+", işlem işareti gri ve dışarıda). Çıkarmada çevirince **↓ ikinci satır**: değişen işaretler
   fosforlu, Pisi yeni satıra iner. Adım 1 seçenekleri de kapsüllü.

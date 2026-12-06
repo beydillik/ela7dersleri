@@ -1790,6 +1790,8 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .iz-robot.ok-ust::after { left: 50%; top: -11px; margin-left: -8px; border-bottom: 11px solid #ffd166; border-top: 0; }
 .iz-robot.ok-alt::after { left: 50%; bottom: -11px; margin-left: -8px; border-top: 11px solid #ffd166; border-bottom: 0; }
 .iz-robot svg { width: 100%; height: 100%; }
+/* Robot sahnenin içinde oynuyorsa (Matematik "Pisi çözüyor": kök svg data-robot='ic') köşedeki robot gizlenir: iki Pisi olmasın */
+.iz-sahne:has(svg[data-robot='ic']) > .iz-robot { display: none; }
 .iz-baslat { position: absolute; inset: 0; margin: auto; width: max-content; height: max-content; display: flex; align-items: center; gap: 10px;
   font: 700 1.25rem var(--body); color: #fff; background: var(--accent); border: 0; border-radius: 999px; padding: 14px 26px; cursor: pointer; box-shadow: 0 6px 20px rgba(0,0,0,.35); }
 .iz-baslat span { font-size: 1.05rem; }
