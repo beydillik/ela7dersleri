@@ -1936,3 +1936,36 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .rp-dses-t select { font: inherit; padding: 4px 8px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: inherit; }
 /* Kart sesi açık/kapalı anahtarı (5 Aralık 2026) */
 .iz-oku[aria-pressed="false"] { opacity: .75; border-style: dashed; }
+
+/* ---------- Beceri Atölyesi (Matematik Faz 1, 6 Aralık 2026) ---------- */
+.bc-neg { color: var(--neg); }
+.bc-pos { color: var(--pos); }
+.bc-s { font-variant-numeric: tabular-nums; font-weight: 700; white-space: nowrap; }
+.bc-kart { border: 2px solid var(--line); border-radius: 16px; background: var(--surface); padding: 12px 14px; }
+.bc-kart-bas { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.bc-kart-mask svg { width: 34px; height: 34px; display: block; }
+.bc-kart ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.bc-kart li { display: grid; grid-template-columns: 30px 1fr; gap: 8px; align-items: start; padding: 6px 8px; border-radius: 10px; transition: background .25s, box-shadow .25s; }
+.bc-kart li small { display: block; color: var(--muted); font-variant-numeric: tabular-nums; margin-top: 2px; }
+.bc-kart li.soluk { opacity: .45; }
+.bc-kart li.yanik { background: var(--gold-soft); box-shadow: inset 0 0 0 2px var(--hint); opacity: 1; }
+.bc-no { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 800; }
+.bc-govde { display: grid; gap: 16px; }
+@media (min-width: 900px) { .bc-govde { grid-template-columns: minmax(0, 1fr) 280px; align-items: start; } .bc-kart.yan { position: sticky; top: 72px; } }
+.bc-sol { display: grid; gap: 12px; min-width: 0; }
+.bc-islem { font-family: var(--display); font-size: clamp(30px, 6vw, 44px); font-weight: 800; text-align: center; padding: 10px 0; font-variant-numeric: tabular-nums; }
+.bc-soru { display: inline-block; min-width: 1.4em; border-bottom: 4px dashed var(--line); color: var(--muted); }
+.bc-soru.tamam { border-bottom-color: var(--ok); }
+.bc-adim { border-left: 4px solid var(--accent-soft); padding: 4px 0 4px 12px; display: grid; gap: 8px; }
+.bc-adim p { margin: 0; }
+.bc-opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.bc-opts .opt { flex: 1 1 180px; font-size: 1.1em; }
+.bc-adim-geri { font-weight: 600; }
+.bc-yaz .kp { margin: 0 auto; }
+.bc-yaz-not { text-align: center; margin: 0 0 6px; }
+.bc-sd { display: grid; gap: 4px; }
+.bc-sd .ek { margin: 0; }
+.bc-ok-yol { stroke-dasharray: 1; stroke-dashoffset: 1; animation: bc-yuru 1.1s .2s ease-out forwards; }
+@keyframes bc-yuru { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .bc-ok-yol { animation: none; stroke-dashoffset: 0; } }
+.bc-not { margin-top: 4px; }

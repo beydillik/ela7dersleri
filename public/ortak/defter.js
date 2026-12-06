@@ -262,7 +262,7 @@
       v: "Kayıt biçimi sürümü (1)", k: "Olayın benzersiz kimliği", ts: "Zaman damgası (ms)", t: "Yerel tarih-saat (YYYY-AA-GGTss:dd:ss)",
       cihaz: "Cihaz kimliği (tarayıcıya özgü rastgele)", oturum: "Oturum kimliği (30 dk ara → yeni oturum)",
       ders: "Ders kodu (tr1 Türkçe, mat1 Matematik, fen1 Fen, ing1 İngilizce MEB, own1 İngilizce Own It, sos1 Sosyal, din1 Din Kültürü, bil1 Teknoloji ve Tasarım)",
-      konu: "Konu kimliği (u1k2 = 1. ünite 2. konu; u1t1 = 1. ünite Ara Durak 1; atolye:<metin> = Okuma Atölyesi)", konuBaslik: "Konunun adı",
+      konu: "Konu kimliği (u1k2 = 1. ünite 2. konu; u1t1 = 1. ünite Ara Durak 1; atolye:<metin> = Okuma Atölyesi; beceri = Matematik Beceri Atölyesi)", konuBaslik: "Konunun adı",
       bolum: "Ekran: ogren (Öğren), bak (Konuya Bak), tekrar (Tekrar oyunları), test (Test), okuma (Oku ve Dinle), izle / hatirla / tarama / oyunlar (Ara Durak; izle = Hatırla ve İzle), hizli (konudaki Hızlı Tekrar), animasyon (Animasyonlar listesi), atolye, rapor",
       olay: "Olay türü (aşağıdaki 'olaylar' listesi)",
       soru: "Soru metninin başı (en çok 60 harf)", tur: "Soru türü: secim (şıklı), nokta (sayı doğrusunda seçme), girdi (sayı yazma); test olaylarında test / tarama",
@@ -276,7 +276,7 @@
       oyun: "Oyun adı (kart, eslestir, grupla, dinle, kur, cumle, resim, hata, gunluk)", oge: "Oyundaki öğe sayısı",
       mesaj: "Robotun gösterdiği mesajın türü", metin: "Mesaj ya da robota sorulan sorunun başı", secim: "Robot mesajında Ela'nın dokunduğu düğme",
       ilkSoru: "Oturum özetinde: tekrar gelenler hariç soru sayısı (ilk deneme yüzdesinin paydası)", ilk1: "Testte ilk denemede doğru sayısı", ilk2: "Testte ipucuyla/ikinci denemede doğru sayısı", ilk0: "Testte cevabı gösterilen (sonra tekrar gelen) soru sayısı",
-      tekrarSoru: "Testte yeniden gelen soru sayısı", sureDk: "Test süresi (dk)", seviye: "Okuma Atölyesi seviyesi", dogru: "Doğru sayısı",
+      tekrarSoru: "Testte yeniden gelen soru sayısı", sureDk: "Test süresi (dk)", seviye: "Okuma Atölyesi ya da Beceri Atölyesi seviyesi", dogru: "Doğru sayısı",
       neden: "Ela'nın seçtiği yanlış nedeni: bilmiyordum, yanlis-okudum (soruyu yanlış okudum), karistirdim (iki şeyi karıştırdım), acele (acele ettim)",
       mod: "Sınav Provası biçimi: anlik (her soruda sonuç hemen) ya da sonda (sonuçlar sınav sonunda)", yeniden: "true: Sınav Provası'ndan sonra yanlışları yeniden çözerken verilen cevap",
       hazir: "hata-acele olayında: okuma beklemesi bitmişti, yalnızca neden seçilmemişti",
@@ -292,7 +292,7 @@
       "test-basla": "Test ya da Ara Durak taraması başladı", "test-bitti": "Test ya da tarama bitti (ilk1/ilk2/ilk0 ilk deneme sonuçları)",
       "oyun-ac": "Tekrar oyunu açıldı", oyun: "Oyun turu bitti (yanlis = yanlış dokunuş sayısı)", "oyun-rastgele": "Oyunda 1,5 sn'den kısa arayla art arda yanlış dokunuş",
       robot: "Robot (Hece, Kuark…) bir uyarı ya da yönlendirme gösterdi", "robot-cevap": "Ela robot mesajındaki bir düğmeye dokundu",
-      "robot-soru": "Ela robota (yapay zekâ) bir soru yazdı", "kart-ses": "Kavram kartında robot sesi açıldı ya da kapatıldı (durum: acik / kapali; cihazda hatırlanır)", "izle-tekrar": "Ara Durak Hatırla ve İzle'de bir animasyon bölümü (kaynakKonu, izBolum/toplam; 4 Aralık 2026'dan beri önce kısa özet izlenir, sonra soru: sonuc 1 ilk seferde, 2 ipucuyla, 0 gösterildi; 1 değilse bölüm baştan izlendi (tam: true) ve soru yeniden soruldu, sonra: o ikinci sonuç; 3–4 Aralık 2026 kayıtlarında soru özetten önce, animasyonsuz sorulmuştu; sureSn; hizli: true → konudaki Hızlı Tekrar: önce bölüm 1,25 kat hızla izlendi, sonra soru; sonra/tam yok)", hatirla: "Ara Durak Hatırla'da kartı açıp kendi değerlendirdi (sonuc 1 hatırladım, 0 hatırlamadım; kaynakKonu kavramın konusu)", "atolye-tur": "Okuma Atölyesi turu bitti", "rapor-ac": "Veli raporu açıldı", "sinav-basla": "Sınav Provası başladı", "sinav-bitti": "Sınav Provası bitti (dogru/toplam/bos, sureDk)",
+      "beceri-ac": "Matematik Beceri Atölyesi açıldı", "beceri-basla": "Beceri Atölyesi turu başladı (seviye 1 aynı işaret, 2 farklı işaret, 3 çıkarmayı çevirme, 4 karışık)", "beceri-soru": "Beceri Atölyesi sorusu (soru, cevap, sonuc 1/2/0, hata: yanlış cevapların adımı — cevir: çıkarmayı toplamaya çevirmedi, islem: aynı işarette çıkardı ya da farklı işarette topladı, isaret: sayı doğru işaret yanlış, hesap: kural doğru hesap yanlış; adimli: kademeli adımlar soruldu mu, sureSn)", "beceri-adim-sec": "Beceri Atölyesi kademeli adım cevabı (adim: cevir / isaret, sonuc 1 ilk seferde, 2 ikinci)", "beceri-adim": "Beceri Atölyesi kademeli adımlar o seviyede kapandı (6 soru art arda doğru) ya da geri açıldı (son 4 sorunun 2'si ilk denemede yanlış)", "beceri-tur": "Beceri Atölyesi turu bitti (dogru, ilk, toplam, sureDk, hatalar)", "robot-soru": "Ela robota (yapay zekâ) bir soru yazdı", "kart-ses": "Kavram kartında robot sesi açıldı ya da kapatıldı (durum: acik / kapali; cihazda hatırlanır)", "izle-tekrar": "Ara Durak Hatırla ve İzle'de bir animasyon bölümü (kaynakKonu, izBolum/toplam; 4 Aralık 2026'dan beri önce kısa özet izlenir, sonra soru: sonuc 1 ilk seferde, 2 ipucuyla, 0 gösterildi; 1 değilse bölüm baştan izlendi (tam: true) ve soru yeniden soruldu, sonra: o ikinci sonuç; 3–4 Aralık 2026 kayıtlarında soru özetten önce, animasyonsuz sorulmuştu; sureSn; hizli: true → konudaki Hızlı Tekrar: önce bölüm 1,25 kat hızla izlendi, sonra soru; sonra/tam yok)", hatirla: "Ara Durak Hatırla'da kartı açıp kendi değerlendirdi (sonuc 1 hatırladım, 0 hatırlamadım; kaynakKonu kavramın konusu)", "atolye-tur": "Okuma Atölyesi turu bitti", "rapor-ac": "Veli raporu açıldı", "sinav-basla": "Sınav Provası başladı", "sinav-bitti": "Sınav Provası bitti (dogru/toplam/bos, sureDk)",
       "hata-neden": "Cevabı gösterilen yanlıştan sonra Ela 'Neden yanlış yaptın?' sorusuna cevap verdi (sureSn: yanlıştan seçime kadar geçen süre)",
       "hata-acele": "Yanlıştan sonra açıklamayı okumadan ileri düğmesine dokundu (robot uyardı)",
       "sinav-inceleme": "Sınav Provası'ndan sonra yanlışlarını tek tek incelemeyi bitirdi", "sinav-yeniden": "Sınav Provası'nın yanlışlarını yeniden çözdü (dogru/toplam)",
@@ -358,7 +358,7 @@
       const ts = simdi(), o = this.oturum(ts);
       const ev = { v: KAYIT_V, k: `${cihazId}-${ts}-${++OT.seq}`, ts, t: yerelZaman(ts), cihaz: cihazId, oturum: o.id,
         ders: S.ders ? S.ders.kod : "", konu: S.konu || "", konuBaslik: S.data ? S.data.baslik || "" : S.botBaslik || "",
-        bolum: S.konu && String(S.konu).startsWith("atolye") ? "atolye" : S.tab || "", olay, ...ek };
+        bolum: S.konu && String(S.konu).startsWith("atolye") ? "atolye" : S.konu === "beceri" ? "beceri" : S.tab || "", olay, ...ek };
       OT.kuyruk.push(ev); this.bosalt();
       BULUT.kirli = true; if (BULUT_TETIK.includes(olay)) BULUT.planla(1500);
       return ev;
@@ -379,7 +379,7 @@
   // =================================================================
   const MOTOR_URL = (document.currentScript && document.currentScript.src) || location.href;
   const BULUT_HARIC = /^ela7:(cihaz|oturum|pin|bulut|bulut-anlik|bulut-say|temizlik|sinif|ayar|veli-sekme|bot-onay|menu-el)$|:sekme:|:oyun$/;
-  const BULUT_TETIK = ["test-bitti", "sinav-bitti", "ogren-bitti", "atolye-tur"];
+  const BULUT_TETIK = ["test-bitti", "sinav-bitti", "ogren-bitti", "atolye-tur", "beceri-tur"];
   const BULUT_PARCA = 800;   // oturum belgesi başına en çok olay
   const BULUT = {
     m: null, zam: null, is: null, kirli: false,
@@ -537,6 +537,268 @@
   };
   // Dersin robotu anlatıcı: giriş ve yönerge metinleri robotun konuşma balonunda görünür (Hece, Kuark, Pisi…).
   // cls: "buyuk" (konu girişi), "kucuk" (oyun ve kısa yönergeler).
+  // ---------- Beceri Atölyesi (Matematik Faz 1, 6 Aralık 2026; ders.json "beceri": {"botKonu": "u1k6"} → adres #beceri) ----------
+  // Tam sayılarda toplama ve çıkarma: tek kural kartı (Pisi'nin 3 adımı; u1k6 ve öğretmenin "işaretler aynıysa topla" kuralıyla aynı),
+  // 4 seviye, üretici (sorular her turda yeniden), cevap tuş takımıyla (şık yok: tahmin edilemez), sayı doğrusunda yürüyen geri bildirim.
+  // Kademeli adım (Kemal'in seçimi (a)): soru önce "çevir" (çıkarmada) ve "işaretler aynı mı?" adımlarıyla gelir; seviyede son 6 sorunun
+  // adımları ilk seferde doğruysa adım kapanır, kapalıyken son 4 sorunun 2'si ilk denemede yanlışsa geri açılır.
+  // Yanlış cevapta hata adımı bulunur (cevir / islem / isaret / hesap) ve kartın o satırı yanar. Kayıt cihazda: ela7:<kod>:beceri (buluta eşitlenir).
+  const BC_TUR = 8, BC_ESIK = 0.8, BC_MIN_TUR = 2, BC_ADIM_KAPAN = 6, BC_ADIM_PENCERE = 4, BC_ADIM_HATA = 2;
+  const BC_SEV = [
+    { no: 1, ad: "Aynı işaret", ornek: "(−3) + (−4)", aciklama: "İki sayının işareti aynı. Topla, işareti koru.", satir: [2] },
+    { no: 2, ad: "Farklı işaret", ornek: "(−7) + 3", aciklama: "İşaretler farklı. İşaretsiz bak: büyükten küçüğü çıkar, büyüğün işaretini koy.", satir: [3] },
+    { no: 3, ad: "Çıkarmayı çevir", ornek: "5 − (−2)", aciklama: "Önce çıkarmayı toplamaya çevir, sonra kurala bak.", satir: [1, 2, 3] },
+    { no: 4, ad: "Karışık", ornek: "−6 − 4 ve 8 + (−11)", aciklama: "Toplama ve çıkarma karışık, sayılar biraz daha büyük.", satir: [1, 2, 3] }
+  ];
+  const BC_KART = [
+    { n: 1, b: "Çıkarma varsa toplamaya çevir.", k: "İkinci sayının işaretini değiştir.", o: "5 − (−3) = 5 + (+3)" },
+    { n: 2, b: "İşaretler aynıysa topla.", k: "İşareti koru.", o: "(−3) + (−4) = −7" },
+    { n: 3, b: "İşaretler farklıysa işaretsiz bak, büyükten küçüğü çıkar.", k: "Büyüğün işaretini koy.", o: "(−7) + 3 = −4" }
+  ];
+  const bcKayit = {
+    get() { const k = store.get(key("beceri"), null) || {}; return { sev: k.sev || {}, adim: k.adim || {}, son: k.son || [] }; },
+    set(v) { store.set(key("beceri"), v); }
+  };
+  const bcRast = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+  // Sayı yazımı: renkli span (negatif mavi, pozitif turuncu). parantez: negatifse (ya da isaretli ise) parantez içinde
+  const bcSay = (v, o = {}) => { const t = sayiYaz(v, o.isaretli), p = o.parantez && (v < 0 || o.isaretli) ? `(${t})` : t;
+    return `<span class="bc-s ${v < 0 ? "bc-neg" : v > 0 ? "bc-pos" : ""}">${p}</span>`; };
+  const bcDuz = (v, o = {}) => { const t = sayiYaz(v, o.isaretli); return o.parantez && (v < 0 || o.isaretli) ? `(${t})` : t; };
+  // Soru: {a, b, op}; toplamaya çevrilmiş hâli x + y; sonuç r
+  const bcCoz = p => { const x = p.a, y = p.op === "-" ? -p.b : p.b; return { x, y, r: x + y, ayni: Math.sign(x) === Math.sign(y) }; };
+  const bcYaz = (p, html = true) => { const f = html ? bcSay : bcDuz; return `${f(p.a)} ${p.op === "-" ? "−" : "+"} ${f(p.b, { parantez: true })}`; };
+  const bcCevYaz = (p, html = true) => { const c = bcCoz(p), f = html ? bcSay : bcDuz; return `${f(c.x)} + ${f(c.y, { parantez: true, isaretli: true })}`; };
+  const bcAnahtar = p => `${p.a}${p.op}${p.b}`;
+  function bcUret(no, yasak) {
+    const sinir = no === 4 ? 12 : 9;
+    for (let d = 0; d < 200; d++) {
+      const s = () => bcRast(1, sinir), sg = () => Math.random() < .5 ? -1 : 1;
+      let p;
+      if (no === 1) { const g = Math.random() < .7 ? -1 : 1; p = { a: g * s(), b: g * s(), op: "+" }; }      // çoğu eksi: artı + artı zaten biliniyor
+      else if (no === 2) { const g = sg(); p = { a: g * s(), b: -g * s(), op: "+" }; if (Math.abs(p.a) === Math.abs(p.b) && Math.random() < .8) continue; }
+      else if (no === 3) { p = { a: sg() * s(), b: sg() * s(), op: "-" }; if (p.a > 0 && p.b > 0 && p.a > p.b && Math.random() < .7) continue; }   // 7 − 2 gibi kolayları az
+      else { p = { a: sg() * s(), b: sg() * s(), op: Math.random() < .5 ? "-" : "+" }; if (p.a > 0 && p.b > 0 && (p.op === "+" ? Math.random() < .8 : p.a > p.b && Math.random() < .7)) continue; }
+      if (!yasak.has(bcAnahtar(p))) return p;
+    }
+    return { a: -3, b: 5, op: "+" };
+  }
+  function bcTurUret(no, k) {
+    const yasak = new Set(k.son), l = [];
+    while (l.length < BC_TUR) { const p = bcUret(no, yasak); yasak.add(bcAnahtar(p)); l.push(p); }
+    if (no === 4 && !l.some(p => p.op === "-")) l[bcRast(0, BC_TUR - 1)].op = "-";
+    if (no === 4 && !l.some(p => p.op === "+")) l[bcRast(0, BC_TUR - 1)].op = "+";
+    return l;
+  }
+  // Yanlış cevabın hangi adımda olduğu: cevir (çıkarmayı çevirmedi) · islem (aynı işarette çıkardı / farklıda topladı) · isaret · hesap
+  // cevirDogru: bu soruda "çevir" adımı ilk seferde doğru seçildi → a + b cevabı çevirme değil toplama/çıkarma karışıklığıdır (iki teşhis aynı sayıya düşer)
+  function bcHata(p, v, cevirDogru) {
+    const c = bcCoz(p), ax = Math.abs(c.x), ay = Math.abs(c.y);
+    if (p.op === "-" && v === p.a + p.b && p.b !== 0 && !cevirDogru) return "cevir";
+    if (c.ayni ? Math.abs(v) === Math.abs(ax - ay) : Math.abs(v) === ax + ay) return "islem";
+    if (v === -c.r && c.r !== 0) return "isaret";
+    return "hesap";
+  }
+  const bcBuyuk = c => Math.abs(c.x) >= Math.abs(c.y) ? c.x : c.y;
+  function bcIpucu(p, h) {
+    const c = bcCoz(p), b = bcBuyuk(c);
+    if (h === "cevir") return { satir: 1, m: `Çıkarmayı toplamaya çevirmeyi unuttun. İkinci sayının işaretini değiştir: ${bcYaz(p, false)} = ${bcCevYaz(p, false)}.` };
+    if (h === "islem") return c.ayni ? { satir: 2, m: "İşaretler aynı. Burada çıkarma değil, toplama yapılır." }
+      : { satir: 3, m: "İşaretler farklı. Burada toplama değil, büyükten küçüğü çıkarma yapılır." };
+    if (h === "isaret") return c.ayni ? { satir: 2, m: `Sayıyı doğru buldun ama işareti yanlış. İşaretler aynıysa ortak işaret korunur: ${c.x < 0 ? "eksi" : "artı"}.` }
+      : { satir: 3, m: `Sayıyı doğru buldun ama işareti yanlış. İşaretsiz bakınca büyük olan ${Math.abs(b)}, yani ${bcDuz(b)}; sonuç onun işaretini alır.` };
+    if (!c.ayni && c.r === 0) return { satir: 3, m: `İki sayı ters işaretli ve işaretsiz bakınca eşit (${Math.abs(c.x)}). Sola ne kadar gidersen sağa da o kadar gelirsin.` };
+    return c.ayni ? { satir: 2, m: `Hesabı bir daha yap. Kurala göre ${Math.abs(c.x)} ve ${Math.abs(c.y)} sayılarını topla.` }
+      : { satir: 3, m: `Hesabı bir daha yap. Kurala göre büyük sayıdan (${Math.max(Math.abs(c.x), Math.abs(c.y))}) küçük sayıyı (${Math.min(Math.abs(c.x), Math.abs(c.y))}) çıkar.` };
+  }
+  const bcAdimDurum = (k, no) => { const a = k.adim[no] || { acik: true, son: [], nson: [] }; a.son = a.son || []; a.nson = a.nson || []; return a; };
+  function bcKartHTML(sv, yan) {
+    const kullan = new Set(sv ? sv.satir : [1, 2, 3]);
+    return `<div class="bc-kart${yan ? " yan" : ""}" aria-label="Pisi'nin kural kartı"><div class="bc-kart-bas">${S.ders.bot && S.ders.bot.svg ? `<span class="bc-kart-mask" aria-hidden="true">${S.ders.bot.svg}</span>` : ""}<b>Pisi'nin kural kartı</b></div>
+      <ol>${BC_KART.map(s => `<li data-satir="${s.n}" class="${kullan.has(s.n) ? "" : "soluk"}"><span class="bc-no">${s.n}</span><span><b>${s.b}</b> ${s.k}${yan ? "" : `<small>${s.o}</small>`}</span></li>`).join("")}</ol></div>`;
+  }
+  // Sayı doğrusu: başlangıç noktası + yürüyüş oku (toplamaya çevrilmiş hâliyle)
+  function bcDogru(p) {
+    const c = bcCoz(p), lo = Math.min(0, c.x, c.r), hi = Math.max(0, c.x, c.r);
+    const min = Math.min(lo - 1, -3), max = Math.max(hi + 1, 3), rk = c.y < 0 ? "var(--neg)" : "var(--pos)";
+    const sd = sdHTML({ min, max, isaretler: [{ x: c.x, etiket: "Başla", renk: "#8a94a6" }, { x: c.r, renk: "#1f9e85" }],
+      oklar: [{ bas: c.x, son: c.r, etiket: `${sayiYaz(c.y, true)} → ${c.y < 0 ? "sola" : "sağa"}`, renk: c.y < 0 ? "#2364c7" : "#d9480f" }] });
+    return `<div class="bc-sd"><p class="ek">${bcSay(c.x)} noktasından başla, <b class="${c.y < 0 ? "bc-neg" : "bc-pos"}">${Math.abs(c.y)}</b> birim ${c.y < 0 ? "<b class='bc-neg'>sola</b>" : "<b class='bc-pos'>sağa</b>"} git: ${bcSay(c.r)}.</p><div class="sd-wrap bc-yuru" style="--bc-ok:${rk}">${sd}</div></div>`;
+  }
+  const bcYuruBaslat = el => $$(".bc-yuru path[marker-end]", el).forEach(p => { p.setAttribute("pathLength", "1"); p.classList.add("bc-ok-yol"); });
+
+  function openBeceri() {
+    SES.dur(); tts.stop(); yazilidanCik();
+    S.konu = "beceri"; S.data = null; S.durakAsil = null; S.botBaslik = "Beceri Atölyesi"; renderNav();
+    if (location.hash.slice(1) !== "beceri") history.replaceState(null, "", "#beceri");
+    $$(".head-actions a").forEach(a => a.getAttribute("href") === "#beceri" ? a.setAttribute("aria-pressed", "true") : a.removeAttribute("aria-pressed"));
+    $("#content").innerHTML = `<section class="konu-head bc-head"><div class="meta"><span>${esc(S.ders.ders)}</span><span class="pill">Her gün 5–8 dakika</span></div>
+      <h2>🧮 Beceri Atölyesi: Tam Sayılarla Toplama ve Çıkarma</h2></section><div class="panel" id="panel"></div>`;
+    bcAna($("#panel"));
+    S.seritGuncelle && S.seritGuncelle(); S.onKonu && S.onKonu();
+    KAYIT.olay("beceri-ac");
+  }
+
+  function bcAna(root) {
+    const k = bcKayit.get();
+    const kart = (sv, i) => {
+      const acik = i === 0 || !!(k.sev[BC_SEV[i - 1].no] || {}).gecti, s = k.sev[sv.no] || {}, si = sonIki(s, BC_MIN_TUR), ad = bcAdimDurum(k, sv.no);
+      const durum = s.gecti ? `<span class="sev-rozet">✓ Geçtin</span>` : !acik ? `<span class="sev-rozet kilit">Kilitli</span>` : "";
+      const bilgi = !acik ? `${BC_SEV[i - 1].ad} seviyesinde 2 tur ve ${yuzde(BC_ESIK)} doğruya ulaşınca açılır.`
+        : si.tur === 0 ? "Henüz tur yok. Hadi başlayalım!"
+        : `${si.tur} tur · son ${Math.min(si.tur, BC_MIN_TUR)} turda ${yuzde(si.oran)} doğru${s.gecti ? "" : si.tur < BC_MIN_TUR ? " · bir tur daha" : si.oran < BC_ESIK ? ` · hedef ${yuzde(BC_ESIK)}` : ""}${!ad.acik ? " · kuralı kafandan uyguluyorsun" : ""}`;
+      return `<div class="sev-kart${acik ? "" : " kilitli"}${s.gecti ? " gecti" : ""}">
+        <div class="sev-no">${sv.no}</div>
+        <div class="sev-bilgi"><div class="sev-ad"><b>${esc(sv.ad)}</b>${durum}</div><small>${sv.aciklama} Örnek: ${sv.ornek}</small>
+          ${acik && si.oran !== null ? `<div class="sev-bar" aria-hidden="true"><i style="width:${Math.round(si.oran * 100)}%"></i><b style="left:${BC_ESIK * 100}%"></b></div>` : ""}
+          <span class="sev-not">${bilgi}</span></div>
+        ${acik ? `<button class="btn${s.gecti ? " ghost" : " primary"}" data-bsev="${i}">Tur başlat</button>` : ""}</div>`;
+    };
+    root.innerHTML = `<section>${robotDer("Burada her gün biraz alıştırma yapacağız. Hep aynı kartı kullanıyoruz: önce kurala bak, sonra hesapla. Cevabını tuşlarla yaz. Bir tur 8 soru.", "buyuk")}</section>
+      <section>${bcKartHTML(null, false)}</section>
+      <div class="sev-liste">${BC_SEV.map(kart).join("")}</div>`;
+    $$("[data-bsev]", root).forEach(b => b.onclick = () => bcTur(root, +b.dataset.bsev));
+  }
+
+  function bcTur(root, si) {
+    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = bcTurUret(sv.no, k0);
+    const st = { i: 0, sonuc: [], t0: simdi() };
+    KAYIT.olay("beceri-basla", { seviye: sv.no });
+    const ciz = () => {
+      const p = liste[st.i], c = bcCoz(p), k = bcKayit.get(), ad = bcAdimDurum(k, sv.no);
+      const q = { tries: 0, bitti: false, t: simdi(), hata: [], cevirDogru: false, temizle: false };
+      root.innerHTML = `<div class="stage bc-stage"><div class="progress"><span>Soru ${st.i + 1} / ${liste.length}</span><div class="bar"><i style="width:${(st.i + 1) / liste.length * 100}%"></i></div></div>
+        <div class="kicker">Beceri Atölyesi · ${sv.no}. seviye: ${esc(sv.ad)}</div>
+        <div class="bc-govde"><div class="bc-sol">
+          <div class="bc-islem" aria-label="İşlem">${bcYaz(p)} = <span class="bc-soru">?</span></div>
+          <div class="bc-adimlar"></div>
+          <div class="bc-yaz" hidden><p class="ek bc-yaz-not">${ad.acik ? "Şimdi hesapla ve cevabını yaz." : "Kurala bak, hesapla ve cevabını yaz."}</p>${keypadHTML({})}</div>
+          <div class="fb" hidden aria-live="polite"></div>
+          <div class="bc-alt"></div>
+          <div class="row bc-ileri" hidden><button class="btn primary" data-bc-ileri>${st.i === liste.length - 1 ? "Turu bitir" : "Sonraki soru"}</button></div>
+        </div>${bcKartHTML(sv, true)}</div>
+        <div class="row"><button class="btn ghost" data-bc-bitir>Seviyelere dön</button></div></div>`;
+      const adimKutu = $(".bc-adimlar", root), yaz = $(".bc-yaz", root), fb = $(".fb", root), txt = $(".kp-txt", root), ekran = $(".kp-ekran", root);
+      const yak = n => { $$(".bc-kart li", root).forEach(li => li.classList.toggle("yanik", +li.dataset.satir === n)); };
+      const yazAc = () => { yaz.hidden = false; ekran.focus({ preventScroll: true }); yaz.scrollIntoView({ block: "nearest", behavior: "smooth" }); };
+      // Adım adımı: kademeli (ad.acik). Çıkarmada önce "çevir", sonra "işaretler aynı mı?"
+      const adimlar = [];
+      if (ad.acik) {
+        if (p.op === "-") {
+          // yanlış seçenek = tipik hata: ikinci sayının işaretini çevirmeden toplamak (7 − (−2) → 7 + (−2))
+          adimlar.push({ s: `<b>1. adım:</b> Çıkarmayı toplamaya çevir. Hangisi doğru?`, sec: shuffle([[bcCevYaz(p), 1], [`${bcSay(p.a)} + ${bcSay(p.b, { parantez: true, isaretli: true })}`, 0]]), satir: 1,
+            ipucu: "İkinci sayının işaretini değiştir: eksi ise artı, artı ise eksi olur.", sonra: `Doğru: ${bcCevYaz(p)}` });
+        }
+        adimlar.push({ s: `<b>${p.op === "-" ? "2" : "1"}. adım:</b> İşaretlere bak: ${bcSay(c.x, { isaretli: true })} ve ${bcSay(c.y, { isaretli: true })}. Aynı mı, farklı mı?`,
+          sec: [["Aynı → topla", c.ayni ? 1 : 0], ["Farklı → çıkar", c.ayni ? 0 : 1]], satir: c.ayni ? 2 : 3,
+          ipucu: `Birinci sayı ${c.x < 0 ? "eksi" : "artı"}, ikinci sayı ${c.y < 0 ? "eksi" : "artı"}.`,
+          sonra: !c.ayni && c.r === 0 ? `Farklı işaret ve işaretsiz bakınca ikisi de ${Math.abs(c.x)}. ${Math.abs(c.x)} − ${Math.abs(c.y)} = 0. Sıfırın işareti yok.` : c.ayni ? `Aynı işaret: ${Math.abs(c.x)} + ${Math.abs(c.y)}, işaret ${c.x < 0 ? "eksi" : "artı"}.` : `Farklı işaret: işaretsiz bakınca büyük olan ${Math.abs(bcBuyuk(c))}, yani ${bcDuz(bcBuyuk(c))}. ${Math.max(Math.abs(c.x), Math.abs(c.y))} − ${Math.min(Math.abs(c.x), Math.abs(c.y))}, işaret ${bcBuyuk(c) < 0 ? "eksi" : "artı"}.` });
+      }
+      let ai = 0, adimHepsiIlk = true;
+      const adimCiz = () => {
+        if (ai >= adimlar.length) { yazAc(); return; }
+        const a = adimlar[ai]; let deneme = 0;
+        adimKutu.insertAdjacentHTML("beforeend", `<div class="bc-adim"><p>${a.s}</p><div class="opts bc-opts">${a.sec.map(([t, d], j) => `<button class="opt" type="button" data-bd="${d}" data-j="${j}">${t}</button>`).join("")}</div><p class="bc-adim-geri" hidden></p></div>`);
+        const kutu = adimKutu.lastElementChild, geri = $(".bc-adim-geri", kutu);
+        $$(".opt", kutu).forEach(b => b.onclick = () => {
+          if (b.disabled) return;
+          if (b.dataset.bd === "1") {
+            $$(".opt", kutu).forEach(x => x.disabled = true); b.classList.add("right");
+            geri.hidden = false; geri.innerHTML = `✓ ${a.sonra}`; yak(a.satir);
+            KAYIT.olay("beceri-adim-sec", { seviye: sv.no, adim: a.satir === 1 ? "cevir" : "isaret", sonuc: deneme === 0 ? 1 : 2 });
+            if (a.satir === 1 && deneme === 0) q.cevirDogru = true;
+            ai++; setTimeout(adimCiz, 350); return;
+          }
+          deneme++; adimHepsiIlk = false; b.classList.add("wrong"); b.disabled = true; yak(a.satir);
+          if (deneme >= 2) {   // iki şık var: ikinci yanlış olmaz, yine de koru
+            $$(".opt", kutu).forEach(x => { x.disabled = true; if (x.dataset.bd === "1") x.classList.add("right"); });
+            geri.hidden = false; geri.innerHTML = a.sonra; ai++; setTimeout(adimCiz, 600); return;
+          }
+          geri.hidden = false; geri.innerHTML = `<b>Kartın ${a.satir}. satırına bak.</b> ${a.ipucu}`;
+          SES.konus(`Kartın ${a.satir}. satırına bak. ${a.ipucu}`);
+        });
+      };
+      // Tuş takımı (wireMathQuestion'ın sadeleştirilmiş eşi: tek tam sayı)
+      let buf = "";
+      const yazCiz = () => { txt.textContent = buf.replace(/^-/, "−"); };
+      const bitir = res => {
+        q.bitti = true; buf = String(c.r); yazCiz(); ekran.classList.remove("yanlis"); ekran.classList.add(res === 0 ? "goster" : "dogru");
+        $$(".kp-k, .kp-ok", root).forEach(b => b.disabled = true);
+        $(".bc-soru", root).innerHTML = bcSay(c.r); $(".bc-soru", root).classList.add("tamam");
+        const ovgu = res === 1 ? pick(["Doğru! Kuralı dikkatle uyguladın.", "Doğru! Acele etmeden düşündün.", "Doğru! Kartı iyi kullandın."]) : res === 2 ? pick(["Doğru! İpucunu iyi kullandın.", "Doğru! İkinci denemede buldun, pes etmedin."]) : "Olsun, şimdi birlikte gördük.";
+        fb.hidden = false; fb.className = res === 0 ? "fb show" : "fb ok";
+        fb.innerHTML = `<div><b>${ovgu}</b>${res === 0 ? ` Doğru cevap: <b class="dc">${sayiYaz(c.r)}</b>` : ""}</div>${p.op === "-" ? `<div>Çevirdik: ${bcYaz(p)} = ${bcCevYaz(p)} = ${bcSay(c.r)}</div>` : ""}`;
+        $(".bc-alt", root).innerHTML = bcDogru(p); bcYuruBaslat(root);
+        if (res > 0) SES.konus(ovgu);
+        const sure = Math.round((simdi() - q.t) / 1000);
+        st.sonuc[st.i] = { r: res, h: q.hata[0] || null, adim: adimlar.length ? (adimHepsiIlk ? 1 : 0) : null };
+        KAYIT.olay("beceri-soru", { seviye: sv.no, soru: bcYaz(p, false), cevap: c.r, sonuc: res, hata: q.hata.length ? q.hata.join(",") : undefined, adimli: !!adimlar.length, sureSn: sure });
+        // kademeli adım sayaçları
+        const kk = bcKayit.get(), a2 = bcAdimDurum(kk, sv.no);
+        if (adimlar.length) { a2.son = [...a2.son, adimHepsiIlk && res === 1 ? 1 : 0].slice(-BC_ADIM_KAPAN); if (a2.son.length >= BC_ADIM_KAPAN && a2.son.every(x => x === 1)) { a2.acik = false; a2.nson = []; st.adimKapandi = true; KAYIT.olay("beceri-adim", { seviye: sv.no, durum: "kapandi" }); } }
+        else { a2.nson = [...a2.nson, res === 1 ? 1 : 0].slice(-BC_ADIM_PENCERE); if (a2.nson.filter(x => x === 0).length >= BC_ADIM_HATA) { a2.acik = true; a2.son = []; a2.nson = []; st.adimAcildi = true; KAYIT.olay("beceri-adim", { seviye: sv.no, durum: "acildi" }); } }
+        kk.adim[sv.no] = a2; kk.son = [...kk.son, bcAnahtar(p)].slice(-24); bcKayit.set(kk);
+        const ileri = $(".bc-ileri", root); ileri.hidden = false;
+        if (st.adimKapandi && !st.adimNot) { st.adimNot = 1; ileri.insertAdjacentHTML("beforebegin", `<div class="bc-not">${robotDer("Harika! Adımları art arda doğru seçtin. Artık adımları sormuyorum, kuralı kafandan uygula. Kart hep yanında.")}</div>`); }
+        if (st.adimAcildi && !st.adimNot2) { st.adimNot2 = 1; ileri.insertAdjacentHTML("beforebegin", `<div class="bc-not">${robotDer("Birkaç soruda zorlandın. Adımları yeniden birlikte yapalım, sonra yine kendin yaparsın.")}</div>`); }
+        $("[data-bc-ileri]", root).focus({ preventScroll: true });
+      };
+      const kontrol = () => {
+        if (q.bitti) return;
+        if (!buf || buf === "-") { fb.hidden = false; fb.className = "fb hint"; fb.innerHTML = "<div><b>Önce cevabını yaz.</b> Tuşlara dokunarak sayıyı yaz.</div>"; return; }
+        const v = parseInt(buf, 10);
+        if (v === c.r) return bitir(q.tries === 0 ? 1 : 2);
+        const h = bcHata(p, v, q.cevirDogru), ip = bcIpucu(p, h); q.hata.push(h); q.tries++;
+        ekran.classList.add("shake", "yanlis"); setTimeout(() => ekran.classList.remove("shake"), 400); yak(ip.satir);
+        if (q.tries >= 2) return bitir(0);
+        fb.hidden = false; fb.className = "fb hint";
+        fb.innerHTML = `<div><b>Henüz değil.</b> ${esc(ip.m)}</div><div class="ek">Kartta yanan satıra bak, sonra yeniden yaz.</div>`;
+        SES.konus(ip.m);
+        q.temizle = true;   // yanlış cevap ekranda kalır; ilk yeni tuşta silinir (süreyle silinmez: hızlı yazanın tuşu kaybolmasın)
+      };
+      const bas = t => {
+        if (q.bitti) return;
+        if (t === "ok") return kontrol();
+        if (q.temizle) { q.temizle = false; buf = ""; }
+        if (t === "sil") buf = buf.slice(0, -1);
+        else if (t === "−" || t === "-") buf = buf.startsWith("-") ? buf.slice(1) : "-" + buf;
+        else if (/^\d$/.test(t) && buf.replace("-", "").length < 3) buf = (buf === "0" ? "" : buf === "-0" ? "-" : buf) + t;
+        ekran.classList.remove("yanlis"); yazCiz();
+      };
+      $$(".kp-k[data-k=',']", root).forEach(b => b.remove());   // tam sayı: virgül tuşu yok
+      $(".kp-tus", root).addEventListener("click", e => { const b = e.target.closest("[data-k]"); if (b && !b.disabled) bas(b.dataset.k); });
+      ekran.addEventListener("keydown", e => { const m = { Enter: "ok", Backspace: "sil" }[e.key] || e.key; if (/^[\d\-−]$/.test(m) || m === "ok" || m === "sil") { e.preventDefault(); bas(m); } });
+      ekran.addEventListener("click", () => ekran.focus());
+      $("[data-bc-ileri]", root).onclick = () => { SES.dur(); if (st.i < liste.length - 1) { st.i++; ciz(); root.scrollIntoView({ block: "start", behavior: "smooth" }); } else turSonu(); };
+      $("[data-bc-bitir]", root).onclick = () => { SES.dur(); bcAna(root); };
+      adimCiz();
+    };
+    const turSonu = () => {
+      const kk = bcKayit.get(), s = kk.sev[sv.no] = kk.sev[sv.no] || { turlar: [], gecti: false };
+      const n = liste.length, c = v => st.sonuc.filter(x => x && x.r === v).length, d = c(1) + c(2);
+      const hs = {}; st.sonuc.forEach(x => { if (x && x.h) hs[x.h] = (hs[x.h] || 0) + 1; });
+      s.turlar = [...s.turlar, { t: Date.now(), d, n, i: c(1), h: hs }].slice(-10);
+      const si2 = sonIki(s, BC_MIN_TUR), yeniAcildi = !s.gecti && si2.tur >= BC_MIN_TUR && si2.oran >= BC_ESIK;
+      if (yeniAcildi) s.gecti = true;
+      bcKayit.set(kk);
+      KAYIT.olay("beceri-tur", { seviye: sv.no, dogru: d, ilk: c(1), toplam: n, sureDk: Math.round((simdi() - st.t0) / 6000) / 10, hatalar: Object.keys(hs).length ? hs : undefined });
+      const sonraki = BC_SEV[si + 1], oran = d / n;
+      const HATA_AD = { cevir: "çıkarmayı çevirmek (1. satır)", islem: "toplama mı çıkarma mı (2. ve 3. satır)", isaret: "sonucun işareti", hesap: "hesap" };
+      const enCok = Object.entries(hs).sort((a, b) => b[1] - a[1])[0];
+      const mesaj = yeniAcildi ? (sonraki ? `Harika! ${sv.ad} seviyesini geçtin, ${sonraki.no}. seviye açıldı: ${sonraki.ad}.` : "Harika! Dört seviyeyi de geçtin. Tam sayılarla toplama ve çıkarma artık senin işin.")
+        : oran >= BC_ESIK ? (si2.tur < BC_MIN_TUR ? "Çok iyi! Bir tur daha böyle yaparsan sonraki seviye açılacak." : "Çok iyi! Kuralı dikkatle uyguladın.")
+        : `İyi çalıştın. ${enCok ? `En çok zorlandığın yer: ${HATA_AD[enCok[0]]}. ` : ""}Bir tur daha yaparsan daha kolay gelecek.`;
+      root.innerHTML = `<div class="stage"><div class="kicker">Beceri Atölyesi · ${sv.no}. seviye · Tur sonucu</div><h3>${yeniAcildi ? "Yeni seviye açıldı!" : oran >= BC_ESIK ? "Kuralı uyguladın!" : "Tur bitti!"}</h3>${robotDer(mesaj)}
+        <div class="done-stats"><div class="stat"><b>${c(1)}</b><span>ilk denemede doğru</span></div><div class="stat"><b>${c(2)}</b><span>ipucuyla doğru</span></div><div class="stat"><b>${c(0)}</b><span>birlikte öğrendik</span></div></div>
+        <p class="ek">Bu seviyede ${si2.tur} tur · son ${Math.min(si2.tur, BC_MIN_TUR)} turda ${yuzde(si2.oran)} doğru${s.gecti ? "" : ` · sonraki seviye için 2 tur ve ${yuzde(BC_ESIK)}`}.</p>
+        <div class="row">${yeniAcildi && sonraki ? `<button class="btn primary" data-yeni>${sonraki.no}. seviyeyi dene</button>` : ""}<button class="btn${yeniAcildi && sonraki ? " ghost" : " primary"}" data-tekrar>Bir tur daha</button><button class="btn ghost" data-ana>Seviyelere dön</button></div></div>`;
+      SES.konus(mesaj);
+      $("[data-tekrar]", root).onclick = () => { SES.dur(); bcTur(root, si); };
+      $("[data-ana]", root).onclick = () => { SES.dur(); bcAna(root); };
+      const yb = $("[data-yeni]", root); if (yb) yb.onclick = () => { SES.dur(); bcTur(root, si + 1); };
+      root.scrollIntoView({ block: "start", behavior: "smooth" });
+    };
+    ciz();
+  }
   // 🔊 düğmesi metni robotun sesiyle okur: HTML'den düz metne çevrilir, {{İngilizce}} parçalar korunur (İngilizce sesle okunur).
   const balonOku = h => String(h).replace(/<span class="en"[^>]*>(.*?)<\/span>/g, "{{$1}}").replace(/<(button|svg)[\s\S]*?<\/\1>/g, " ").replace(/<[^>]+>/g, " ")
     .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/\s+/g, " ").trim();
@@ -3436,7 +3698,7 @@
     get() { const k = store.get(key("atolye"), null) || {}; return { sev: k.sev || {}, metin: k.metin || {} }; },
     set(v) { store.set(key("atolye"), v); }
   };
-  const sonIki = s => { const t = (s && s.turlar || []).slice(-ATOLYE_MIN_TUR), d = t.reduce((a, x) => a + x.d, 0), n = t.reduce((a, x) => a + x.n, 0); return { tur: (s && s.turlar || []).length, oran: n ? d / n : null }; };
+  const sonIki = (s, m = ATOLYE_MIN_TUR) => { const t = (s && s.turlar || []).slice(-m), d = t.reduce((a, x) => a + x.d, 0), n = t.reduce((a, x) => a + x.n, 0); return { tur: (s && s.turlar || []).length, oran: n ? d / n : null }; };
   const sevAcik = (A, k, i) => i === 0 || !!(k.sev[A.seviyeler[i - 1].no] || {}).gecti;
   const yuzde = x => "%" + Math.round(x * 100);
   const sEk = (n, ek) => "S" + n + ({ i: { 1: "'i", 2: "'yi", 3: "'ü", 4: "'ü" }, de: { 1: "'de", 2: "'de", 3: "'te", 4: "'te" } }[ek][n] || "");
@@ -4576,7 +4838,7 @@
       const w = add("bot wait", `${b.ad} düşünüyor…`);
       try {
         const r = await fetch("/api/sor", { method: "POST", headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ ders: S.ders.kod, konu: S.konu, mesajlar: h.slice(-8) }) });
+          body: JSON.stringify({ ders: S.ders.kod, konu: S.konu === "beceri" ? ((S.ders.beceri || {}).botKonu || "u1k6") : S.konu, mesajlar: h.slice(-8) }) });
         const j = await r.json().catch(() => ({}));
         w.remove();
         if (!r.ok || !j.cevap) throw new Error(j.hata || "hata");
@@ -4898,7 +5160,7 @@
       : o.olay === "test-bitti" ? `<b>${o.tur === "tarama" ? "Tarama" : "Test"} bitti: ${o.ilk1}/${o.toplam} ilk denemede, ${o.sureDk} dk</b>` : o.olay === "test-basla" ? `${o.tur === "tarama" ? "Tarama" : "Test"} başladı (${o.toplam} soru)`
       : o.olay === "oyun" ? `Oyun bitti: ${esc(o.oyun)}${o.yanlis !== undefined ? ` · ${o.yanlis} yanlış dokunuş` : ""}${o.sureSn ? ` · ${o.sureSn} sn` : ""}` : o.olay === "oyun-ac" ? `Oyun: ${esc(o.oyun)}`
       : o.olay === "oyun-rastgele" ? `<b class="rp-k">Rastgele dokunuş (${esc(o.oyun)})</b>` : o.olay === "atlama" ? `<b class="rp-k">Öğren bitmeden Test'e geçti</b>`
-      : o.olay === "ogren-bitti" ? `<b>Öğren bitti</b>` : o.olay === "hizli-bitti" ? `<b>🎬 Hızlı Tekrar bitti: ${o.ilk}/${o.toplam} bölüm sorusu ilk seferde</b>` : o.olay === "hizli-basla" ? `🎬 Hızlı Tekrar başladı (${o.izBolum}. bölümden)` : o.olay === "atolye-tur" ? `Okuma Atölyesi S${o.seviye}: ${o.dogru}/${o.toplam}`
+      : o.olay === "ogren-bitti" ? `<b>Öğren bitti</b>` : o.olay === "hizli-bitti" ? `<b>🎬 Hızlı Tekrar bitti: ${o.ilk}/${o.toplam} bölüm sorusu ilk seferde</b>` : o.olay === "hizli-basla" ? `🎬 Hızlı Tekrar başladı (${o.izBolum}. bölümden)` : o.olay === "atolye-tur" ? `Okuma Atölyesi S${o.seviye}: ${o.dogru}/${o.toplam}` : o.olay === "beceri-tur" ? `🧮 Beceri Atölyesi ${o.seviye}. seviye: ${o.dogru}/${o.toplam} (ilk denemede ${o.ilk})`
       : o.olay === "sinav-basla" ? `Sınav Provası başladı (${o.toplam} soru)` : o.olay === "sinav-bitti" ? `<b>Sınav Provası bitti: ${o.dogru}/${o.toplam} doğru${o.bos ? `, ${o.bos} boş` : ""}, ${o.sureDk} dk</b>`
       : o.olay === "sinav-soru" ? `${o.yeniden ? "Yeniden çözme" : "Sınav"} ${o.sonuc ? "✓" : o.bos ? "–" : "✗"} ${esc(o.soru || "")} <small>${esc((o.tur || "").replace("sinav-", ""))}${o.cevap ? ` · cevabı: ${esc(o.cevap)}` : ""}</small>`
       : o.olay === "hatirla" ? `Hatırla: ${esc(o.kavram)} → ${o.sonuc ? "hatırladım" : `<b class="rp-k">hatırlamadım</b>`}`
@@ -5300,12 +5562,23 @@
         <td>${x.testIlk ? `<b>${x.testIlk.ilk1}/${x.testIlk.toplam}</b> <small>${tarihK(x.testIlk.tarih)}</small>${x.testSon ? ` → <b>${x.testSon.ilk1}/${x.testSon.toplam}</b> <small>${x.testSon.kez}. kez</small>` : ""}` : x.testYarim ? "yarım" : "—"}</td>
         <td>${x.zorlandigi.length ? x.zorlandigi.map(z => `<span class="rp-etiket">${esc(z)}</span>`).join(" ") : "—"}</td><td>${x.sonIs ? gunAdi(x.sonIs) : "—"}</td></tr>`;
     const at = kod === "tr1" || d.atolye ? VELI.oku(`ela7:${kod}:atolye`) : null;
+    // Beceri Atölyesi (Matematik Faz 1): seviye turları, kademeli adım durumu, son 30 günün hata adımları
+    const bc = d.beceri ? VELI.oku(`ela7:${kod}:beceri`) : null;
+    const bcHtml = (() => { if (!d.beceri) return "";
+      const SAD = { 1: "Aynı işaret", 2: "Farklı işaret", 3: "Çıkarmayı çevir", 4: "Karışık" }, HAD = { cevir: "çevirmedi (1. satır)", islem: "toplama/çıkarma karıştı", isaret: "sonucun işareti", hesap: "hesap hatası" };
+      const ev = s30.filter(o => o.olay === "beceri-soru"), hs = {}; ev.forEach(o => String(o.hata || "").split(",").filter(Boolean).slice(0, 1).forEach(h => hs[h] = (hs[h] || 0) + 1));
+      const ilk = ev.filter(o => o.sonuc === 1).length;
+      const kut = [1, 2, 3, 4].map(n => { const s = (bc && bc.sev || {})[n], a = (bc && bc.adim || {})[n], tl = (s && s.turlar) || [];
+        return kutucuk(`${n}. ${SAD[n]}`, tl.length ? `${tl.length} tur${s.gecti ? " · geçti ✓" : ""} · son: ${tl[tl.length - 1].d}/${tl[tl.length - 1].n} (ilk denemede ${tl[tl.length - 1].i ?? "?"})${a && a.acik === false ? " · adımlar kapandı" : ""}` : "henüz tur yok"); }).join("");
+      return `<section><div class="sec-title"><h3>🧮 Beceri Atölyesi</h3><span>Tam sayılarla toplama ve çıkarma</span></div><div class="rp-kutular">${kut}</div>
+        <p class="ek">Son 30 gün: ${ev.length} soru, ${ev.length ? Math.round(ilk / ev.length * 100) : 0}% ilk denemede doğru.${Object.keys(hs).length ? ` İlk yanlışın adımı: ${Object.entries(hs).sort((a, b) => b[1] - a[1]).map(([h, n]) => `${HAD[h] || h} ${n}`).join(", ")}.` : ""}</p></section>`; })();
     p.innerHTML = `<section><div class="sec-title"><h3>${esc(dersAd(kod))} · son 7 gün</h3></div>${ozetKutular(s7)}</section>
       <section><div class="sec-title"><h3>Konular</h3><span>${tamam} / ${toplamK} konu tamamlandı (son test ilk denemede ${yuzdeEsik(esikOf(VELI.ayar()))} ve üstü)</span></div>
         <div class="rp-ilerleme" aria-hidden="true"><i style="width:${toplamK ? tamam / toplamK * 100 : 0}%;background:${dersRenk(kod)}"></i></div>
         ${uniteler.map(u => `<h4 class="rp-unite">${esc(u)}</h4><div class="rp-tablo-wrap"><table class="rp-tablo rp-konu"><thead><tr><th>Konu</th><th>Öğren</th><th>Test: ilk çözüş → son</th><th>Zorlandığı kavramlar</th><th>Son çalışma</th></tr></thead><tbody>${ks.filter(x => x.unite === u).map(satir).join("")}</tbody></table></div>`).join("") || `<div class="notice">Hazır konu yok.</div>`}
         <p class="ek">İşaretler: <span class="tik tik-tamam">✓</span> tamamlandı (son test ilk denemede ${yuzdeEsik(esikOf(VELI.ayar()))}+), <span class="tik tik-ogrendi">✓</span> Öğren bitti, <span class="tik tik-yarim"></span> yarım. Test sonuçları "ilk denemede doğru / soru sayısı". Zorlandığı kavramlar: Öğren sorularında ilk denemede bulamadığı ve testlerde cevabı gösterilen kavramlar.</p></section>
       ${at ? `<section><div class="sec-title"><h3>Okuma Atölyesi</h3></div><div class="rp-kutular">${Object.entries(at.sev || {}).map(([n, s]) => kutucuk(`S${n}`, `${(s.turlar || []).length} tur${s.gecti ? " · geçti ✓" : ""}${(s.turlar || []).length ? ` · son: ${s.turlar[s.turlar.length - 1].d}/${s.turlar[s.turlar.length - 1].n}` : ""}`)).join("") || `<p class="ek">Henüz tur yok.</p>`}</div></section>` : ""}
+      ${bcHtml}
       <section><div class="sec-title"><h3>Yanlış yapılan sorular</h3><span>Son 30 gün</span></div>${zorSorular(s30)}</section>
       <section><div class="sec-title"><h3>Yanlışların nedeni</h3><span>Son 30 gün · Ela'nın kendi seçimi</span></div>${nedenHTML(s30)}</section>
       <section><div class="sec-title"><h3>Oturumlar</h3><span>Son 7 gün · bu ders</span></div>${oturumListesi(s7, false)}</section>
@@ -5545,7 +5818,7 @@
     const t = allTopics().find(k => k.id === id && k.hazir); if (!t) return;
     yazilidanCik(); SES.dur();
     S.konu = id; S.unit = t.ui; S.botBaslik = null; renderNav(); store.set(key("son"), id);
-    $$(".head-actions a[href='#atolye'], .head-actions a[href='#animasyon']").forEach(a => a.removeAttribute("aria-pressed"));
+    $$(".head-actions a[href='#atolye'], .head-actions a[href='#animasyon'], .head-actions a[href='#beceri']").forEach(a => a.removeAttribute("aria-pressed"));
     if (location.hash.slice(1) !== id) history.replaceState(null, "", "#" + id);
     try {
       if (!S.cache[id]) { const r = await fetch("konular/" + id + ".json", { cache: "no-cache" }); if (!r.ok) throw 0; S.cache[id] = await r.json(); }
@@ -5768,11 +6041,12 @@
     applyClass(store.get("ela7:sinif", false));
     sb.onclick = () => { const on = !document.body.classList.contains("sinif"); store.set("ela7:sinif", on); applyClass(on); if (S.data && $("#panel")) setTab(S.tab); };
     const hizliYol = h => { const m = /^(u\d{1,2}k\d{1,2})\/hizli$/.exec(h || ""); return m ? m[1] : null; };
-    const yol = h => hizliYol(h) ? (S.hizliAc = true, openKonu(hizliYol(h), true)) : h === "animasyon" && S.ders.animasyon ? openAnimasyon() : h === "rapor" ? openRapor() : h === "gunluk" && isEn() ? openGunluk() : h === "defter" && isEn() ? openDefter() : h === "atolye" && S.ders.atolye ? openAtolye() : yaziliVar() && yaziliBul(h) ? openYazili(yaziliBul(h).id) : openKonu(h, true);
+    const yol = h => hizliYol(h) ? (S.hizliAc = true, openKonu(hizliYol(h), true)) : h === "animasyon" && S.ders.animasyon ? openAnimasyon() : h === "rapor" ? openRapor() : h === "gunluk" && isEn() ? openGunluk() : h === "defter" && isEn() ? openDefter() : h === "atolye" && S.ders.atolye ? openAtolye() : h === "beceri" && S.ders.beceri ? openBeceri() : yaziliVar() && yaziliBul(h) ? openYazili(yaziliBul(h).id) : openKonu(h, true);
     addEventListener("hashchange", () => yol(location.hash.slice(1)));
     if (isEn()) $(".head-actions").insertAdjacentHTML("afterbegin", `<a class="head-btn" href="#gunluk">Günün Tekrarı</a><a class="head-btn" href="#defter">Kelime Defterim</a>`);
     if (S.ders.atolye) $(".head-actions").insertAdjacentHTML("afterbegin", `<a class="head-btn" href="#atolye">${ICON.okuma}Okuma Atölyesi</a>`);
     if (S.ders.animasyon) $(".head-actions").insertAdjacentHTML("afterbegin", `<a class="head-btn" href="#animasyon">🎬 Animasyonlar</a>`);
+    if (S.ders.beceri) $(".head-actions").insertAdjacentHTML("afterbegin", `<a class="head-btn" href="#beceri">🧮 Beceri Atölyesi</a>`);
     if (yaziliVar()) { const l = S.ders.yazili, tek = l.length === 1 || !l.some(y => y.hash);
       (tek ? [l[l.length - 1]] : l).slice().reverse().forEach(y => $(".head-actions").insertAdjacentHTML("afterbegin", `<a class="head-btn yz-btn" href="#${tek ? "yazili" : yaziliHash(y)}">${ICON.test}${esc(y.dugme || "Yazılıya Hazırlık")}</a>`)); }
     $$(".head-actions a").forEach(l => l.onclick = e => { const h = l.getAttribute("href").slice(1); if (location.hash.slice(1) === h) { e.preventDefault(); yol(h); } });
@@ -5787,7 +6061,7 @@
     setupYan(); renderNav(); setupBot(); setupSerit();
     const ozel = location.hash.slice(1);
     KDB.temizle();
-    if (ozel === "rapor" || (S.ders.animasyon && ozel === "animasyon") || (isEn() && (ozel === "gunluk" || ozel === "defter")) || (S.ders.atolye && ozel === "atolye") || (yaziliVar() && yaziliBul(ozel))) yol(ozel);
+    if (ozel === "rapor" || (S.ders.animasyon && ozel === "animasyon") || (isEn() && (ozel === "gunluk" || ozel === "defter")) || (S.ders.atolye && ozel === "atolye") || (S.ders.beceri && ozel === "beceri") || (yaziliVar() && yaziliBul(ozel))) yol(ozel);
     else { document.documentElement.classList.remove("yz-yukle"); if (first) openKonu(first, false).then(() => kal && kalYerNot(kal)); else $("#content").innerHTML = `<div class="notice">Henüz eklenmiş konu yok.</div>`; }
     // KOC.plan (oturum başı "önce şuna bakalım mı?" önerisi) kaldırıldı: tek öneri "kaldığın yer" notudur; tekrar zamanı gelen Ara Durak başlıktaki şeritte ve menü rozetinde görünür.
     if (BULUT.bilgi()) {
