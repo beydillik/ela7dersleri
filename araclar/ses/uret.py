@@ -83,8 +83,16 @@ def gerekli(kod, kartlar=False):
     return cfg, m
 
 
+def okunus(s):
+    """Ücretli sese giden metin: işaretli sayılar sözle (defter.js mathSay'in işaret kuralları; Matematik İzle soruları "8 − (−3)").
+    Yalnız API'ye giden metni değiştirir; dosya anahtarı (h_of) ilk metinden, bu yüzden var olan sesler etkilenmez."""
+    s = re.sub(r"(^|[\s(=:,;])[-−](\d)", r"\1eksi \2", s); s = re.sub(r"(^|[\s(=:,;])\+(\d)", r"\1artı \2", s)
+    s = re.sub(r"\s=\s", " eşittir ", s); s = re.sub(r"(\d)\s[-−]\s", r"\1 eksi ", s)
+    return re.sub(r"(\d|\))\s\+\s", r"\1 artı ", s)
+
+
 def istek(cfg, metin, bicim, talimat=True):
-    govde = {"model": cfg["model"], "input": metin, "voice": cfg["ses"], "response_format": bicim}
+    govde = {"model": cfg["model"], "input": okunus(metin), "voice": cfg["ses"], "response_format": bicim}
     if talimat and cfg.get("talimat"): govde["instructions"] = cfg["talimat"]
     r = urllib.request.Request(API, data=json.dumps(govde).encode("utf-8"), method="POST", headers={
         "Authorization": "Bearer " + os.environ["OPENROUTER_API_KEY"], "Content-Type": "application/json",

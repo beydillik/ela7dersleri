@@ -150,7 +150,8 @@ Amaç: Ela ödevden önce yalnız ödevin konusunu hızlıca tekrar etsin (büt�
 - **Pisi sahnenin içinde:** kök svg'de `data-robot='ic'` → köşedeki robot gizli (CSS `:has`; iki Pisi olmasın). Pisi `pisi` nesnesi: kapsülün yanına süzülür (`kay`), okla aşağı iner, sayı doğrusunda birim birim zıplar (`zipla`: her birim bir yay). Sayı doğrusu −9…9, `X(v) = 200 + 18v`.
 - Kapsül, gizli artı (soluk +) ve fosforlu değişen işaretler Beceri Atölyesi'ndeki gösterimle aynı (`sayi()`, `kapsul()`); renkler mavi eksi / turuncu artı / altın sıfır.
 - Dokunma sorusu yeni bir örnekte (bölüm sonunda "Şimdi sıra sende" adımıyla açılır): bölüm 1 "8 − (−3)"te sayının işareti olan eksi, bölüm 2 "−6 + 3"te gizli artılı sayı.
-- Anlatımda sayılar sözle ("eksi dört"); soru ve şıklarda semboller (tarayıcı sesi `mathSay` ile okur; ücretli ses `sesHazir` gelince dinlenip kontrol edilmeli).
+- Anlatımda sayılar sözle ("eksi dört"); soru ve şıklarda semboller. Tarayıcı sesi `mathSay` ile okur; ücretli sese giden metin `araclar/ses/uret.py` → `okunus()` ile aynı işaret kurallarından geçer ("8 − (−3)" → "8 eksi (eksi 3)"; dosya anahtarı ilk metinden, var olan sesler etkilenmez).
+- `sesHazir` üretilen konularda veri dosyasına yazılır (`IZLE["sesHazir"] = True`); `uret.py` konu JSON'una taşır (gen_mat1.py yeniden yazınca kaybolmasın). u1k6: 6 Aralık 2026'da Kemal onayladı.
 - `gen_mat1.py` konu dosyalarını yeniden yazınca `izle` alanı silinir: betik sonunda `araclar/izle/uret.py mat1 <İzle'li konular>` kendiliğinden yeniden çalışır.
 
 ## Beceri Atölyesi ↔ İzle (6 Aralık 2026)

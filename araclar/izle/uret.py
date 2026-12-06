@@ -101,6 +101,7 @@ def main():
         for b in V["bolumler"]: b.pop("_sn", None)
         kd = os.path.join(KOK, "public", kod, "konular", konu + ".json")
         d = json.load(open(kd, encoding="utf-8")); d["izle"] = len(V["bolumler"])
+        if V.pop("sesHazir", False): d["sesHazir"] = True   # veri dosyasında onay (üretilen konularda, ör. gen_mat1.py, konu JSON'u yeniden yazılınca kaybolmasın)
         yaz += [(os.path.join(KOK, "public", kod, "izle", konu + ".json"), V, None), (kd, d, 1)]
     if hata:
         print("HATA:", *hata, sep="\n"); sys.exit(1)
