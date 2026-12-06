@@ -277,7 +277,6 @@ BOLUM5 = {
 
 IZLE = {
     "baslik": "Pisi çözüyor: tam sayılarla toplama ve çıkarma",
-    "sesHazir": True,   # Kemal'in onayı (6 Aralık 2026): Pisi'nin Gemini sesi üretilir
     "bolumler": [BOLUM1, BOLUM2, BOLUM3, BOLUM4, BOLUM5],
     "kartlar": {
         "Toplama Bir Yolculuktur": {"bolum": 1, "kadar": 4, "vurgu": ["pisi", "d-p5"], "klip": [3, 4]},

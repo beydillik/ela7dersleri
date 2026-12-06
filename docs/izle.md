@@ -159,3 +159,6 @@ Amaç: Ela ödevden önce yalnız ödevin konusunu hızlıca tekrar etsin (büt�
 - Seviye kartında **▶ Önce izle**; seviyeye **ilk girişte** "Pisi anlatıyor" yerine seviyenin bölümleri (önce izle, sonra soru); **Önce birlikte bakalım** (4 turda geçilemeyince) bölümleri oynatır, sonra "Şimdi sen dene: tur başlat" ve "Bir örneği adım adım çöz" (eski iki örnekli çözüm). "🔊 Pisi anlatsın" duruyor. Animasyonu olmayan seviyede eski akış.
 - Oynatma Hızlı Tekrar gibi (`izleOynat` `tekrar: true`): Öğren ilerlemesine yazmaz. Kayıt `beceri-izle` (seviye, neden: once / ilk / birlikte, izBolum, sonuc, sureSn).
 - Test: `python3 araclar/beceri/test_beceri.py` (ilk giriş animasyonu, iki bölüm sorusu, "Pisi anlatsın", birlikte bakalım → animasyon + örnek çözüm).
+
+## Matematik ses kararı (6 Aralık 2026, akşam)
+- Kemal: Pisi'nin Gemini sesi (Flash Lite, Leda) yabancı aksanlı; Edge Ahmet/Emel çok daha iyi. **mat1'de ücretli ses yok**: `bot.ses` kaldırıldı, `public/mat1/ses/` silindi, u1k6 `sesHazir` geri alındı. Varsayılan tarayıcı sesi Ahmet (hız 1,1); Veli Paneli → Robot sesleri'nden Emel seçilebilir. Ücretli ses artık yalnız Fen'de.
