@@ -2017,3 +2017,16 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 @media (max-width: 480px) { .bak-noktalar { display: none; } }
 .bak-son-degil > .siradaki { display: none; }
 @media print { .bak-slayt[hidden] { display: grid !important; } .bak-nav, .bak-hepsi { display: none !important; } }
+/* Pisi anlatıyor, sırayla tekrar (6 Aralık 2026, 3. tur) */
+.bc-anlat-gorsel { min-height: 120px; display: grid; place-items: center; }
+.bc-anlat-gorsel > * { animation: bc-in .45s ease-out; }
+.bc-anlat-metin mark, .bc-anlat mark { background: #ffe066; color: #3a2c00; border-radius: 4px; padding: 0 3px; }
+.bc-anlat-nokta { display: flex; gap: 6px; justify-content: center; }
+.bc-anlat-nokta span { width: 10px; height: 10px; border-radius: 50%; background: var(--line); }
+.bc-anlat-nokta span.su { background: var(--accent); transform: scale(1.3); }
+.bc-anlat-nokta span.gecti { background: var(--ok); }
+.bc-satir.eski { opacity: .55; }
+.bc-satir.eski .bc-pisi { visibility: hidden !important; }
+.anim-satir.beceri .anim-no { font-size: 18px; }
+.sira-say { align-self: center; }
+@media (prefers-reduced-motion: reduce) { .bc-anlat-gorsel > * { animation: none; } }

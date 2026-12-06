@@ -55,3 +55,13 @@ adımların kapanması/açılması, olaylar, robot bağlamı, dar ekran, Veli Pa
 - **Konuya Bak slayt (bütün dersler):** giriş (+ çalışma kâğıdı, Önce Hatırla) → kavramlar ikişer → gruplar + Biliyor musun → (Kelime Duvarı) →
   Akılda Kalsın + Merak Kutusu. Önceki/Sonraki, noktalar (dar ekranda yalnız sayı), "Hepsini tek sayfada göster" (`ela7:bak-hepsi`),
   sınıf modunda tek sayfa, baskıda hepsi. "Sıradaki" son slaytta görünür. Ara Durak'tan "Konuda bak" doğru slaytı açar. Olay `bak-slayt`.
+
+## 3. tur (6 Aralık 2026, Kemal'in geri bildirimi)
+- **Seviye tek turda açılır** (bir turda %75; `BC_MIN_TUR = 1`). Eski kayıtta eşiği geçmiş turu olan seviye açılışta geçilmiş sayılır.
+- **Pisi anlatıyor:** her seviyeye ilk girişte (sonra seviye kartındaki "🔊 Pisi anlatsın") 4–5 cümlelik anlatım (`BC_ANLAT`): örnek üzerinde kapsül,
+  okla dönüşüm, sayı doğrusu; alt yazıda önemli sözler fosforlu, kartın satırı yanar; ses yoksa süreyle ilerler; "Baştan dinle", "Atla". Kayıt `k.anlat`,
+  olay `beceri-anlat`. Soru sırasında adım soruları ve 0. seviye soruları da sesli (Veli Paneli → kartları robot okusun kapalıysa okunmaz).
+  Ses şimdilik tarayıcı sesi; cümleler sabit olduğu için ileride Pisi'nin ücretli sesiyle üretilebilir.
+- **🎬 Animasyon ve Beceri sayfası** (`#animasyon`; becerisi olan derste başlık "Animasyon ve Beceri", Fen'de "Animasyonlar"): ders sırasıyla beceri
+  satırları (konunun önünde) ve animasyonlu konular. **▶ Sırayla tekrar et**: hepsi arka arkaya açılır (beceride en yüksek açık seviyeden bir tur,
+  hepsi geçildiyse karışık; animasyonda Hızlı Tekrar), her parçanın sonunda "Sıradaki: … →" ve "x / n". Olaylar `tekrar-sira`, `tekrar-sira-bitti`.

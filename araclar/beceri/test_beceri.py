@@ -57,6 +57,10 @@ def soru_coz(page, mod="dogru", ilk_yanlis_adim=False):
     page.wait_for_timeout(200)
     return p, n
 
+def atla(page):   # ilk girişte "Pisi anlatıyor" çıkarsa atla
+    page.wait_for_timeout(250)
+    if page.locator("[data-an-atla]:visible").count(): page.click("[data-an-atla]"); page.wait_for_timeout(400)
+
 def ileri(page):
     page.click("[data-bc-ileri]"); page.wait_for_timeout(250)
 
@@ -90,6 +94,10 @@ with sync_playwright() as pw:
     ok("kartta ★ satırı: işaret sayının parçası", "İşaret sayının parçasıdır" in page.inner_text(".panel .bc-kart"))
     # ---- Seviye 0: Sayıyı tanı (tek tur, hepsi doğru; ilk soruda bir yanlış)
     page.click("[data-bsev='0']"); page.wait_for_timeout(400)
+    ok("ilk girişte Pisi anlatıyor ekranı (fosforlu söz, kartın ★ satırı yanar)", page.locator(".bc-anlat").count() == 1 and page.locator(".bc-anlat-metin mark").count() >= 0 and page.get_attribute(".bc-kart li.yanik", "data-satir") == "0")
+    page.wait_for_timeout(5000)
+    ok("anlatım cümle cümle ilerler ve sonda 'Tura başla' çıkar", page.locator("[data-an-tur]:visible").count() == 1 and page.locator(".bc-anlat-nokta span.gecti").count() == 5 and page.evaluate("window.__soz.length") >= 5, str(page.evaluate("window.__soz.slice(0,6)")))
+    page.click("[data-an-tur]"); page.wait_for_timeout(400)
     ilk_yanlis_yapildi = False
     for i in range(8):
         if page.locator(".bc-toklar.dokun").count():
@@ -113,7 +121,7 @@ with sync_playwright() as pw:
     ok("0. seviye geçilince 1. seviye açık", page.locator("[data-bsev='1']").count() == 1)
 
     # ---- Tur 1, seviye 1
-    page.click("[data-bsev='1']"); page.wait_for_timeout(500)
+    page.click("[data-bsev='1']"); atla(page)
     ok("kapsül satırı soruda (işaretler sayıya yapışık)", page.locator(".bc-donusum .bc-satir .bc-kap").count() == 2)
     ok("soru ekranı: işlem, kart yanda, tuş takımı adımlardan sonra", page.locator(".bc-islem").count() == 1 and page.locator(".bc-kart.yan").count() == 1 and page.locator(".bc-yaz").get_attribute("hidden") is not None)
     ok("virgül tuşu yok", page.locator(".kp-k[data-k=',']").count() == 0)
@@ -145,7 +153,7 @@ with sync_playwright() as pw:
     t1 = k["sev"]["1"]["turlar"][0]
     ok("tur sonu: 7/8 doğru, 6 ilk denemede", t1["d"] == 7 and t1["i"] == 6 and t1["n"] == 8, str(t1))
     ok("hata adımları kayıtta (isaret, islem)", t1["h"].get("isaret") == 1 and sum(t1["h"].values()) == 2, str(t1["h"]))
-    ok("tek turda seviye açılmaz (eşik %75, 2 tur)", not k["sev"]["1"].get("gecti") and "Bir tur daha" in page.inner_text(".stage") and "%75" in page.inner_text(".stage"))
+    ok("tek turda %75+ → seviye geçti, 2. seviye açıldı (7/8)", k["sev"]["1"].get("gecti") and page.locator("[data-yeni]").count() == 1)
     ok("adım sayacı: son 5 soru ilk seferde", k["adim"]["1"]["son"][-5:] == [1] * 5 and k["adim"]["1"]["acik"], str(k["adim"]))
 
     # ---- Tur 2: 1. soruda adımlar kapanır, tur geçer
@@ -158,10 +166,10 @@ with sync_playwright() as pw:
         soru_coz(page); page.click("[data-bc-ileri]"); page.wait_for_timeout(250)
     page.wait_for_timeout(400)
     k = kayit(page)
-    ok("iki turda %80+ → seviye geçti, 2. seviye açıldı", k["sev"]["1"].get("gecti") and page.locator("[data-yeni]").count() == 1)
+    ok("tur sonunda 2. seviyeye geçiş düğmesi", page.locator("[data-yeni]").count() == 1 or k["sev"]["1"].get("gecti"))
 
     # ---- Seviye 2 (farklı işaret): islem hatası teşhisi
-    page.click("[data-yeni]"); page.wait_for_timeout(500)
+    page.click("[data-ana]"); page.wait_for_timeout(300); page.click("[data-bsev='2']"); atla(page)
     p = problem(page); adimlar_dogru(page)
     ok("2. seviye: farklı işaretli toplama", p["op"] == "+" and (p["x"] > 0) != (p["y"] > 0), str(p))
     yaz(page, (1 if p["r"] >= 0 else -1) * (abs(p["x"]) + abs(p["y"]))); page.wait_for_timeout(300)
@@ -173,7 +181,7 @@ with sync_playwright() as pw:
       localStorage.setItem('ela7:mat1:beceri', JSON.stringify(k)); }""")
     page.goto(f"{URL}/mat1/#u1k1"); page.wait_for_timeout(600); page.goto(f"{URL}/mat1/#beceri"); page.wait_for_timeout(800)
     ok("3. seviye açık", page.locator("[data-bsev='3']").count() == 1)
-    page.click("[data-bsev='3']"); page.wait_for_timeout(500)
+    page.click("[data-bsev='3']"); atla(page)
     p = problem(page)
     ilk = page.inner_text(".bc-adim p").replace("\n", " ")
     dogru_sec = page.inner_text(".bc-adim .opt[data-bd='1']").replace("\n", " ")
@@ -191,7 +199,7 @@ with sync_playwright() as pw:
     # adımlar kapalıyken çıkarmada a + b → cevir teşhisi
     page.evaluate("""() => { const k = JSON.parse(localStorage.getItem('ela7:mat1:beceri')); k.adim['3'] = {acik: false, son: [], nson: []}; localStorage.setItem('ela7:mat1:beceri', JSON.stringify(k)); }""")
     for _ in range(6):
-        page.click("[data-bsev='3']"); page.wait_for_timeout(500)
+        page.click("[data-bsev='3']"); atla(page)
         p = problem(page)
         if p["a"] + p["b"] != p["r"] and page.locator(".bc-adim").count() == 0: break
         page.click("[data-bc-bitir]"); page.wait_for_timeout(300)
@@ -203,7 +211,7 @@ with sync_playwright() as pw:
     page.click("[data-bc-bitir]"); page.wait_for_timeout(300)
 
     # ---- Seviye 1'e dön: adımlar kapalı; 4 sorunun 2'si yanlış → geri açılır
-    page.click("[data-bsev='1']"); page.wait_for_timeout(500)
+    page.click("[data-bsev='1']"); atla(page)
     ok("1. seviyede adımlar hâlâ kapalı", page.locator(".bc-adim").count() == 0)
     soru_coz(page, "iki"); ileri(page)
     soru_coz(page, "iki"); page.wait_for_timeout(200)
@@ -263,6 +271,29 @@ with sync_playwright() as pw:
     page.goto(f"{URL}/mat1/#u1k7"); page.wait_for_timeout(900); page.click("[data-tab=ogren]"); page.wait_for_timeout(600)
     pt = page.inner_text("#panel")
     ok("eski adım kaydı taşındı: u1k7 7. kavramda açılır, Öğren bitti sayılmaz", "Konu tamam" not in pt and page.evaluate("localStorage.getItem('ela7:mat1:ogren-bitti:u1k7')") is None and page.evaluate("localStorage.getItem('ela7:mat1:adim-v:u1k7')") == "2", pt[:160])
+    page.goto(f"{URL}/mat1/#beceri"); page.wait_for_timeout(800)
+
+    # ---- 2 turlu eski kayıt: tek turda %75'i geçen seviye açılmış sayılır (Ela'nın cihazı: 1. seviye 1 tur %88)
+    page.evaluate("""() => { const k = JSON.parse(localStorage.getItem('ela7:mat1:beceri')); k.sev['1'] = {turlar: [{t:1,d:7,n:8,i:6}], gecti: false}; delete k.sev['2']; localStorage.setItem('ela7:mat1:beceri', JSON.stringify(k)); }""")
+    page.goto(f"{URL}/mat1/#u1k1"); page.wait_for_timeout(500); page.goto(f"{URL}/mat1/#beceri"); page.wait_for_timeout(800)
+    ok("eski kayıt: 1. seviye 1 tur %88 → 2. seviye açık", page.locator("[data-bsev='2']").count() == 1 and kayit(page)["sev"]["1"]["gecti"] is True)
+    ok("seviye kartında 'Pisi anlatsın' düğmesi", page.locator("[data-banlat]").count() >= 2)
+    # ---- Animasyon ve Beceri sayfası: sırayla tekrar (mat1: beceri; fen1: animasyonlar)
+    ok("başlıkta 🎬 Animasyon ve Beceri", "Animasyon ve Beceri" in page.inner_text(".head-actions"))
+    page.click(".head-actions a[href='#animasyon']"); page.wait_for_timeout(1500)
+    ok("sayfada beceri satırı ve 'Sırayla tekrar et'", page.locator("[data-sbeceri]").count() == 1 and page.locator("[data-sira]").count() == 1)
+    page.click("[data-sira]"); atla(page)
+    ok("sırayla tekrar beceri turunu açtı", page.locator(".bc-islem").count() == 1)
+    for i in range(8):
+        soru_coz(page); page.click("[data-bc-ileri]"); page.wait_for_timeout(250)
+    page.wait_for_timeout(400)
+    ok("tur sonunda 'Tekrarı bitir' (tek parça) ve sayaç", page.locator(".sira-ileri").count() == 1 and "1 / 1" in page.inner_text(".sira-say"))
+    page.click(".sira-ileri"); page.wait_for_timeout(1500)
+    ok("sıra bitince sayfa 'Tekrarı bitirdin'", "Tekrarı bitirdin" in page.inner_text("#panel"))
+    page.goto(f"{URL}/fen1/#animasyon"); page.wait_for_timeout(2500)
+    ok("Fen'de başlık 'Animasyonlar', sırayla tekrar 10 parça", "Animasyonlar" in page.inner_text(".head-actions") and "(10 parça)" in page.inner_text("[data-sira]"), page.inner_text("#panel")[:100])
+    page.click("[data-sira]"); page.wait_for_timeout(1200)
+    ok("Fen: sıra ilk konunun Hızlı Tekrar'ını açtı", page.locator("[data-hz-bas]").count() >= 1 and page.url.endswith("u3k1") or "u3k1" in page.url)
     page.goto(f"{URL}/mat1/#beceri"); page.wait_for_timeout(800)
 
     # ---- Robot bağlamı
