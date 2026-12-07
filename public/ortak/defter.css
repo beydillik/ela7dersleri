@@ -2094,3 +2094,28 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .kp-ekran.yanlis .ks-kutu { border-color: var(--bad); }
 .kp-k.ks-gec { font-size: 15px; line-height: 1.15; padding: 0 4px; }
 @media (max-width: 420px) { .ks-kutu { min-width: 48px; height: 38px; font-size: 24px; } .ks-kutu.ks-tam { height: 50px; font-size: 28px; } }
+
+/* Beceri: Sağdaki büyüktür (u1k5 önünde) — seçmeli cevap, sırayla dokunma, sayı doğrusunda yerleştirme, dikey sayı doğrusu */
+.bc-son-opts { display: flex; flex-wrap: wrap; gap: 10px; }
+.bc-son-opts .opt { flex: 1 1 120px; display: grid; justify-items: center; gap: 2px; font-size: 1.35em; text-align: center; padding: 10px 12px; }
+.bc-son-opts .opt small { font-size: .55em; font-weight: 600; color: var(--muted); }
+.bc-son-opts.ka-sembol .opt { font-size: 2em; line-height: 1.1; flex: 0 1 120px; }
+.ka-islem { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; }
+.ka-bos { display: inline-flex; align-items: center; justify-content: center; min-width: 56px; height: 56px; border: 3px dashed var(--line); border-radius: 12px; }
+.ka-bos .bc-soru.tamam { border: 0; }
+.ka-ve { font-size: .55em; color: var(--muted); font-weight: 600; }
+.ka-sem { font-size: 1.15em; margin: 0 4px; color: var(--ink); }
+.ka-son { justify-content: center; }
+.ka-yer-soru { font-weight: 700; margin: 0; }
+.ka-yer .sd-wrap { margin: 0; }
+.ka-sira-hedef { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 6px; min-height: 58px; padding: 6px; border-radius: 12px; font-size: 1.3em; }
+.ka-sira-hedef.yanlis { background: var(--bad-soft); }
+.ka-sira-hedef.dogru, .ka-sira-hedef.goster { background: var(--ok-soft); }
+.ka-yuva { display: inline-flex; align-items: center; justify-content: center; min-width: 64px; height: 48px; padding: 0 8px; border: 2px dashed var(--line); border-radius: 10px; }
+.ka-yuva.dolu { border-style: solid; border-color: var(--accent); }
+.ka-sira-opts { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.ka-sira-opts .opt { flex: 0 1 96px; font-size: 1.4em; text-align: center; }
+.ka-sira-opts .opt:disabled { opacity: .35; }
+.ka-dikey-kutu { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.ka-dikey-kutu .bc-tani-soru { flex: 1 1 220px; }
+.ka-dikey svg { max-height: 300px; width: auto; }

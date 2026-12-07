@@ -199,3 +199,23 @@ Ela'nın baştan çalışma sırası: önce tam sayı hattı u1k1 → u1k3 → u
 - Şekil `ksSvg({n, k, m, tip})`; genişletme/sadeleştirme geri bildiriminde iki şerit (payda ≤ 24): "Parçalar küçüldü, sayısı arttı; boyalı kısım aynı." "Önce birlikte bakalım" yerine "Pisi bir daha anlatsın" (animasyon yok).
 - **Test:** `python3 araclar/beceri/test_beceri_kesir.py` (42 kontrol); `test_beceri.py` sırayla tekrar 9 parça.
 - **Bakılacak (kayıt gelince):** 1. seviyede `oku` ve `ters` oranı, 3. seviyede `topla` (ekleme alışkanlığı), 4. seviyede `yarim` (bir kez bölüp durma); 3. seviyede karışan bileşik soruları yükü artırıyorsa (uzman notu) çıkarılabilir.
+
+## u1k5 becerisi "Sağdaki büyüktür" (7 Aralık 2026)
+- **Yer:** `ders.json` → `beceriler` sonunda `{id: "karsi", once: "u1k5", botKonu: "u1k5", hazirlikKalsin: true}` (listede kesir becerisinden sonra = Ela'nın rasyonel hattı sırası). Adres `#beceri-karsi`, kayıt `ela7:mat1:beceri-karsi`.
+  `hazirlikKalsin`: u1k5'in Hazır mısın?'ı kalır (payda eşitleme ve kesirden ondalığa maddelerini beceri hazırlamıyor; o iki iş konunun ve u1k8 Payda kapısının).
+- **Kapsam (yalnız u1k5'in hazırladığı):** sayı doğrusunda yer (Bilgi Kutusu s. 50), negatif < 0 < pozitif, eksiler ters sıralanır (0'a uzak olan küçük; mor karton s. 51), <, >, = sembolleri (Uygulayalım 20: boşluğa sembol),
+  dikey sayı doğrusu (s. 54; uzman açık maddesi "dikey bağlamlarda dikey sayı doğrusu" burada karşılandı), sıralama. Pay/payda eşitleme ve kısa yollar (1'e, ½'ye yakınlık) yok.
+- **Kart** (başlık "Karşılaştırmada"; u1k5 akılda kalsın sözleri): 1) Sağdaki büyük — dikeyde yukarıdaki büyük: daha derin, daha aşağıda, daha soğuk olan küçük 2) Negatif < 0 < pozitif — işaretler farklıysa hesap yok
+  3) Eksiler ters sıralanır — iki negatiften 0'a daha uzak olan küçük: 5 < 8 ama −8 < −5 4) < küçüktür, > büyüktür, = eşittir — önce büyüğü bul; küçük sayı solda ise <, büyük sayı solda ise >.
+  İçerik kontrolü: "sembolün açık tarafı büyüğe bakar / timsah ağzı" sözü kitapta yok, kullanılmadı.
+- **Cevap tuşla değil (genel soru akışına eklendi):** `q.secim` = `[[etiket, değer, alt yazı?]]` (sembolde `<` küçüktür, `>` büyüktür, `=` eşittir; "Hangisi daha büyük/küçük?"te iki sayı + "İkisi eşit") — iki hak;
+  `q.sira = {ogeler, hedef}` — sayılara sırayla dokun, "↶ Geri al", yanlış sırada kutu kırmızı, 0,9 sn sonra boşalır. Tahmin şansı tuş takımından yüksek; bunu kademeli adımlar ve 3 şık (= de bazen doğru) dengeliyor.
+- **Yeni adım türü: sayı doğrusunda yerleştirme** (`a.nokta = {sayilar, min, max}`, motor `noktaAdim`): "Önce −2 sayısına dokun", sonra öbürü; yanlışta "Burası değil" + eksi/artı ipucu, aynı sayıda iki yanlışta yer yanıp söner (adım "gösterildi" sayılır).
+- **Seviyeler (tur 8, tek turda %75):** 1 Sağdaki büyük (iki tam sayı, adım = yerleştirme; farklı işaret ×3–4, bazen eşit −4 □ −4, 0'lı ×1, "büyük" ×1, öbür tür iki eksi ×2 — biri "küçük") ·
+  2 Eksiler ters sıralanır (adım "İşaretlere bak" → iki eksiyse "Hangisi 0'a daha uzak?"; iki eksi ×5 — biri −100 □ −99 gibi yakın büyük sayılar —, farklı işaret ×2, iki artı ×1) ·
+  3 Kesirde ve ondalıkta da (aynı adımlar; eksi aynı paydalı kesir ×4, eksi ondalık ×1, farklı işaretli kesir/ondalık/0 ×2, %60 denk eksi kesir (=)) · 4 Sırala ve dikey (4 tam sayı ×5: küçükten büyüğe ×3, büyükten küçüğe ×2 — adım "En küçük/büyük sayı hangisi?";
+  dikey ×3: deniz (balık/dalgıç yüzüyor-dalıyor, martı uçuyor), asansör ("−2. kata indi"), sabah sıcaklığı — adım "“daha soğuk” olan dikey sayı doğrusunda nerede?"). Kesirlerde tam sayıya eşit yazım (−7/7, 6/3) üretilmez.
+- **Teşhis:** `isaret` (farklı işarette ters; 0'lı çiftte "Eksi sayılar 0'ın solunda"), `eksi` (iki eksi sayıda ters), `esit` (eşit değilken = ya da eşitken < >), `sembol` (iki artıda sembol ters), `oku` (büyük/küçük sorusunda ters — mesaj tek cümle: "Küçük olan soruluyor: …"),
+  `sira`, `dikey`; adımlarda `yer`, `isaret`, `uzak`, `uc`, `yon`. "Önce birlikte bakalım" yerine "Pisi bir daha anlatsın" (animasyon yok).
+- **Test:** `python3 araclar/beceri/test_beceri_karsi.py` (39 kontrol); `test_beceri.py` sırayla tekrar 10 parça (Sağdaki büyüktür uzaklıktan sonra, toplamadan önce).
+- **Bakılacak (kayıt gelince):** 1. seviyede yerleştirme adımının kaç soruda kapandığı; 2.–3. seviyede `eksi` hatasının oranı (asıl hedef); `esit` hatası (= şıkkını rastgele seçiyor mu); sıralamada `eksi`/`isaret`; dikeyde `dikey` (soğuk = küçük eşlemesi).

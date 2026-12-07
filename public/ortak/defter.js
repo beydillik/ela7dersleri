@@ -632,6 +632,22 @@
     { n: 3, b: "Genişlet: üstü ve altı aynı sayıyla çarp.", k: "Önce paydaya bak: kaç katına çıktı? Pay da o kadar. Ekleme yok, çarpma var. Değer değişmez: denk kesir.", o: fx("[[1/2]] = [[5/10]]") },
     { n: 4, b: "Sadeleştir: üstü ve altı aynı sayıya böl.", k: "Önce 2, 3 ve 5'i dene. Artık birlikte bölünemiyorsa en sade hâl.", o: fx("[[6/9]] = [[2/3]]") }
   ];
+  // Sağdaki büyüktür (u1k5 Karşılaştırma ve Sıralama'nın önünde; 7 Aralık 2026). Yalnız u1k5'in hazırladığını içerir: sayı doğrusunda yer,
+  // negatif < 0 < pozitif, eksiler ters sıralanır (0'a uzak olan küçük), <, >, = sembolleri (kitap Uygulayalım 20), dikey sayı doğrusu (s. 54), sıralama.
+  // Payda/pay eşitleme ve kısa yollar konunun işi (u1k5 Hazır mısın? kalır: payda eşitleme, kesirden ondalığa). Kart sözleri u1k5 akılda kalsın'larıyla aynı.
+  // Cevap tuşla değil: sembol (<, >, =), sayı seçimi ya da sırayla dokunma (genel soru akışı, q.secim / q.sira).
+  const BC_SEV_KARSI = [
+    { no: 1, ad: "Sağdaki büyük", genel: "karsi", satir: [1, 4], ornek: "+1 &gt; −3 · −5 &lt; −2", aciklama: "İki sayıyı sayı doğrusunda bul: sağdaki büyük. Boşluğa &lt;, &gt; ya da = koy. Arada iki eksi sayı da gelir." },
+    { no: 2, ad: "Eksiler ters sıralanır", genel: "karsi", satir: [3, 2], ornek: "5 &lt; 8 ama −8 &lt; −5", aciklama: "İki eksi sayıdan 0'a daha uzak olan küçük. Önce işaretlere bak. Arada işaretleri farklı ya da ikisi de artı sayılar da gelir." },
+    { no: 3, ad: "Kesirde ve ondalıkta da", genel: "karsi", satir: [2, 3], ornek: fx("[[−5/7]] &lt; [[−3/7]] · [[1/100]] &gt; [[−50/3]]"), aciklama: "Kural aynı: işaretler farklıysa hesap yok, eksi olan küçük. İkisi de eksiyse 0'a uzak olan küçük. Bazen iki kesir denktir: =." },
+    { no: 4, ad: "Sırala ve dikey sayı doğrusu", genel: "karsi", satir: [1, 3], ornek: "−6 &lt; −1 &lt; 2 &lt; 5", aciklama: "Dört sayıyı sırayla dokunarak sırala. Deniz, asansör ve termometre sorularında yukarıdaki büyük, aşağıdaki küçük." }
+  ];
+  const BC_KART_KARSI = [
+    { n: 1, b: "Sağdaki büyük.", k: "Sağa gittikçe sayılar büyür, sola gittikçe küçülür. Dikey sayı doğrusunda yukarıdaki büyük: daha derin, daha aşağıda, daha soğuk olan küçük.", o: "+1 &gt; −3 · −5 &lt; −2" },
+    { n: 2, b: "Negatif &lt; 0 &lt; pozitif.", k: "Her pozitif sayı her negatif sayıdan büyüktür. İşaretler farklıysa hesap yok.", o: fx("[[1/100]] &gt; [[−50/3]]") },
+    { n: 3, b: "Eksiler ters sıralanır.", k: "İki negatif sayıdan 0'a daha uzak olan küçüktür: 5 &lt; 8 ama −8 &lt; −5.", o: "−12 &lt; −7" },
+    { n: 4, b: "&lt; küçüktür, &gt; büyüktür, = eşittir.", k: "Önce hangisi büyük, onu bul. Küçük sayı solda ise &lt;, büyük sayı solda ise &gt; gelir. İkisi aynıysa =.", o: "−5 &lt; 7 · −4 = −4" }
+  ];
   const BC_TANIM = {
     toplama: { sev: BC_SEV_TOPLAMA, kart: BC_KART_TOPLAMA, kartAlt: "Toplama ve çıkarmada", baslik: "Tam Sayılarla Toplama ve Çıkarma", anlat: () => BC_ANLAT_TOPLAMA,
       giris: "Burada her gün biraz alıştırma yapacağız. Hep aynı kartı kullanıyoruz: önce kurala bak, sonra hesapla. Cevabını tuşlarla yaz. Bir tur 8 soru.",
@@ -656,7 +672,13 @@
         kat: "kaç katına çıktığını bulmak (3. satır)", topla: "genişletmede çarpma var, ekleme yok (3. satır)", carpan: "payı da aynı sayıyla çarpmak (3. satır)", ayni: "üstü ve altı birlikte değişir (3. ve 4. satır)", genhesap: "üstü ve altı aynı sayıyla çarpmak (3. satır)",
         bolen: "ortak böleni bulmak (4. satır)", yarim: "en sade hâle kadar bölmek (4. satır)", cikar: "sadeleştirmede bölme var, çıkarma yok (4. satır)", genis: "çarp mı, böl mü (3. ve 4. satır)", bol: "üstü ve altı aynı sayıya bölmek (4. satır)" },
       giris: "Kesirlerle tanışıyoruz: önce parçaları sayacağız, sonra aynı kesri farklı yazmayı öğreneceğiz. Cevabını kutulara yaz: üstteki kutu pay, alttaki payda. Bir tur 8 soru.",
-      bitis: "Harika! Bütün seviyeleri geçtin. Pay, payda, genişletme ve sadeleştirme artık senin işin; rasyonel sayılar konusu seni bekliyor." }
+      bitis: "Harika! Bütün seviyeleri geçtin. Pay, payda, genişletme ve sadeleştirme artık senin işin; rasyonel sayılar konusu seni bekliyor." },
+    karsi: { sev: BC_SEV_KARSI, kart: BC_KART_KARSI, kartAlt: "Karşılaştırmada", baslik: "Sağdaki Büyüktür", anlat: () => BC_ANLAT_KARSI,
+      hataAd: { yer: "sayıyı sayı doğrusunda bulmak (1. satır)", isaret: "negatif &lt; 0 &lt; pozitif (2. satır)", eksi: "eksiler ters sıralanır (3. satır)", uzak: "0'a uzaklığı bulmak (3. satır)",
+        sembol: "sembolü okumak (4. satır)", esit: "eşit mi, değil mi (4. satır)", oku: "soruyu okumak: büyük mü, küçük mü (1. satır)", sira: "sayı doğrusunda sırayla ilerlemek (1. satır)",
+        uc: "en küçüğü ya da en büyüğü bulmak (1. ve 3. satır)", dikey: "dikey sayı doğrusu: yukarıdaki büyük (1. satır)", yon: "dikey sayı doğrusu: yukarıdaki büyük (1. satır)" },
+      giris: "Hangi sayı büyük? Sayı doğrusu söyler: sağdaki büyük. Boşluğa &lt;, &gt; ya da = koyacağız, sonra sıralayacağız. Kart hep yanında. Bir tur 8 soru.",
+      bitis: "Harika! Bütün seviyeleri geçtin. Sağdaki büyük, eksiler ters sıralanır; karşılaştırma ve sıralama konusu seni bekliyor." }
   };
   let BC_SEV = BC_SEV_TOPLAMA, BC_KART = BC_KART_TOPLAMA, BC_ANLAT = null;
   const bcTanim = id => BC_TANIM[id] || BC_TANIM.toplama;
@@ -1294,6 +1316,190 @@
       { s: "Toplamaysa: işaretler aynıysa <mark>topla, işareti koru</mark>; farklıysa büyükten küçüğü çıkar.", satir: 3, g: `<div class="bc-satir">${bcKap(-5)} ${bcX("+")} ${bcKap(-2)} <span class="bc-op">=</span> ${bcKap(-7, { parla: true })}</div>` },
       { s: "Aynı iki sayı, iki farklı sonuç. <mark>İşlem neyse kural o</mark>.", satir: 1, g: cpIki(-5, "*", -2, 10) + `<div class="bc-satir">${bcKap(-5)} ${bcX("+")} ${bcKap(-2)} <span class="bc-op">=</span> ${bcKap(-7, { parla: true })}</div>` }]
   };
+  // ---- Sağdaki büyüktür: sayılar, soru üreticileri, anlatım (genel soru akışı; cevap q.secim: sembol / sayı seçimi, q.sira: sırayla dokun)
+  // Sayı: {v (değer), h (html), s (ses), k (anahtar), tam}
+  const kaT = n => ({ v: n, h: bcSay(n), s: sesSay(n), k: String(n), tam: true });
+  const kaK = (p, d, eksi) => ({ v: (eksi ? -1 : 1) * p / d, h: `<span class="bc-s ${eksi ? "bc-neg" : "bc-pos"}">${fx(`[[${eksi ? "-" : ""}${p}/${d}]]`)}</span>`, s: `${eksi ? "eksi " : ""}${d}'${BULUNMA(d)} ${p}`, k: `${eksi ? "-" : ""}${p}/${d}` });
+  const kaO = x => ({ v: x, h: bcSay(x), s: (x < 0 ? "eksi " : "") + String(Math.abs(x)).replace(".", " virgül "), k: String(x) });
+  const KA_SEM = { "-1": "&lt;", "1": "&gt;", "0": "=" }, KA_SEMS = { "-1": "küçüktür", "1": "büyüktür", "0": "eşittir" };
+  const kaBas = (on, m) => on ? on + m.charAt(0).toLocaleLowerCase("tr") + m.slice(1) : m;   // "Küçük olan soruluyor: " + kural (tek cümle)
+  const kaRel = (A, B) => Math.abs(A.v - B.v) < 1e-9 ? 0 : Math.sign(A.v - B.v);
+  const kaTip = (A, B) => A.v < 0 && B.v < 0 ? "eksi" : A.v > 0 && B.v > 0 ? "arti" : "farkli";
+  const kaEs = (A, r, B) => `${A.h} <b class="ka-sem">${KA_SEM[r]}</b> ${B.h}`;
+  const kaSd = L => bcNoktaSd(L.map(x => ({ v: x.v })));
+  const kaAralik = L => { let lo = Math.min(0, ...L) - 1, hi = Math.max(0, ...L) + 1; while (hi - lo < 6) { if ((hi - lo) % 2) lo--; else hi++; } return { min: lo, max: hi }; };
+  // İki sayı: form "sembol" (A □ B → <, >, =) · "buyuk" / "kucuk" (Hangisi daha büyük/küçük? A, B, İkisi eşit). o.adim: "yer" (sayı doğrusunda dokun) | "isaret" (işaretler → 0'a uzaklık)
+  function kaSoru(A, B, form, o = {}) {
+    const r = kaRel(A, B), tip = kaTip(A, B), buyuk = form === "buyuk";
+    const q = { k: `${form}:${A.k}:${B.k}`, tur: form, adimOlabilir: !!o.adim, satirSon: r === 0 ? 4 : tip === "eksi" ? 3 : tip === "farkli" ? 2 : 1, adimlar: [] };
+    if (form === "sembol") {
+      q.html = `<div class="bc-islem ka-islem">${A.h} <span class="ka-bos"><span class="bc-soru">?</span></span> ${B.h}</div><p class="bc-tani-soru">Boşluğa hangi sembol gelir?</p>`;
+      q.ses = `${A.s} ile ${B.s} arasına hangi sembol gelir?`;
+      q.secim = [["&lt;", "-1", "küçüktür"], ["&gt;", "1", "büyüktür"], ["=", "0", "eşittir"]];
+      q.cevap = String(r); q.cevapHTML = KA_SEM[r]; q.cevapYaz = { "-1": "<", "1": ">", "0": "=" }[r];
+    } else {
+      q.html = `<div class="bc-islem ka-islem">${A.h} <span class="ka-ve">ve</span> ${B.h}</div><p class="bc-tani-soru">Hangisi daha <mark>${buyuk ? "büyük" : "küçük"}</mark>?</p>`;
+      q.ses = `${A.s} ve ${B.s}. Hangisi daha ${buyuk ? "büyük" : "küçük"}?`;
+      q.secim = [[A.h, "a"], [B.h, "b"], ["İkisi eşit", "e"]];
+      q.cevap = r === 0 ? "e" : (r > 0) === buyuk ? "a" : "b"; q.cevapHTML = q.cevap === "e" ? "İkisi eşit" : q.cevap === "a" ? A.h : B.h; q.cevapYaz = q.cevap === "e" ? "eşit" : q.cevap === "a" ? A.k : B.k;
+    }
+    const secRel = v => form === "sembol" ? +v : v === "e" ? 0 : (v === "a") === buyuk ? 1 : -1;   // seçilen cevabın A ile B arasındaki ilişkisi
+    if (o.adim === "yer") {
+      const sy = [A.v, B.v].filter((x, i, a) => a.indexOf(x) === i);
+      q.adimlar.push({ ad: "yer", nokta: { sayilar: sy, ...kaAralik(sy) }, s: `<b>1. adım:</b> Sayıları sayı doğrusunda bul ve dokun.`, satir: 1, sonra: r === 0 ? "Sayılar yerinde. İkisi aynı yerde mi?" : "Sayılar yerinde. Karta bak: sağdaki büyük." });
+    }
+    if (o.adim === "isaret") {
+      q.adimlar.push({ ad: "isaret", s: "<b>1. adım:</b> İşaretlere bak. Hangisi doğru?", satir: 2, ipucu: "Önünde − olan sayı eksidir; işaretsiz sayı artıdır; 0'ın işareti yoktur.",
+        sec: shuffle([["İkisi de eksi", tip === "eksi" ? 1 : 0], ["İşaretleri farklı (ya da biri 0)", tip === "farkli" ? 1 : 0], ["İkisi de artı", tip === "arti" ? 1 : 0]]),
+        sonra: tip === "eksi" ? (o.denk ? "İkisi de eksi. Şimdi değerlerine bak." : "İkisi de eksi: eksiler ters sıralanır.") : tip === "farkli" ? "İşaretler farklı: hesap yapmana gerek yok. Karta bak: 2. satır." : "İkisi de artı: sağdaki büyük." });
+      if (tip === "eksi" && r !== 0) q.adimlar.push({ ad: "uzak", s: "<b>2. adım:</b> Hangisi 0'a daha uzak?", satir: 3, ipucu: "İşareti sil, sayıya bak: büyük olan 0'a daha uzak.",
+        sec: shuffle([[A.h, Math.abs(A.v) > Math.abs(B.v) ? 1 : 0], [B.h, Math.abs(B.v) > Math.abs(A.v) ? 1 : 0]]), sonra: "0'a daha uzak olan eksi sayı küçüktür." });
+    }
+    q.hata = v => {
+      const c = secRel(v), oku = form === "kucuk" ? "Küçük olan soruluyor: " : buyuk ? "Büyük olan soruluyor: " : "";
+      if (r === 0) return { h: "esit", satir: 4, m: o.denk ? "İki kesir denk: aynı değeri gösteriyor. Değerler eşitse = gelir." : "İki sayı aynı: değerleri eşit." };
+      if (c === 0) return { h: "esit", satir: 1, m: "Bu sayılar eşit değil. Sayı doğrusunda hangisi daha sağda?" };
+      if (tip === "eksi") return { h: "eksi", satir: 3, m: kaBas(oku, "İki eksi sayıdan 0'a daha uzak olan küçüktür.") };
+      if (tip === "farkli") return { h: "isaret", satir: 2, m: kaBas(oku, A.v === 0 || B.v === 0 ? (A.v + B.v < 0 ? "Eksi sayılar 0'ın solunda: 0'dan küçük." : "Artı sayılar 0'ın sağında: 0'dan büyük.") : "Eksi sayı 0'dan da artı sayılardan da küçüktür.") };
+      return form === "sembol" ? { h: "sembol", satir: 4, m: "Önce hangisi büyük, onu bul: sağdaki büyük. Büyük sayı solda ise &gt;, sağda ise &lt; gelir." } : { h: "oku", satir: 1, m: kaBas(oku, "Sağdaki büyük.") };
+    };
+    q.son = () => {
+      const [bb, kk] = r > 0 ? [A, B] : [B, A];
+      const ac = r === 0 ? (o.denk ? "Denk kesirler aynı değeri gösterir: eşit." : "Aynı sayı: eşit.")
+        : tip === "eksi" ? `İkisi de eksi: ${kk.h} 0'a daha uzak, bu yüzden küçük.`
+        : tip === "farkli" ? `Negatif &lt; 0 &lt; pozitif: ${kk.h} küçük. Hesap gerekmedi.`
+        : `${bb.h} daha sağda: sağdaki büyük.`;
+      const sd = A.tam && B.tam && r !== 0 && Math.max(Math.abs(A.v), Math.abs(B.v)) <= 12 ? kaSd([A, B]) : "";
+      return { html: `<div class="bc-satir ka-son">${kaEs(A, r, B)}</div><p class="ek">${ac}${form === "sembol" ? ` Okunuşu: ${A.s} ${KA_SEMS[r]} ${B.s}.` : ""}</p>${sd}`, ses: "" };
+    };
+    return q;
+  }
+  // Sıralama: dört sayı, sırayla dokun (küçükten büyüğe ya da büyükten küçüğe)
+  function kaSira(L, buyukten) {
+    const H = [...L].sort((x, y) => buyukten ? y.v - x.v : x.v - y.v), sem = buyukten ? "&gt;" : "&lt;", yon = buyukten ? "büyükten küçüğe" : "küçükten büyüğe";
+    return { k: `sira:${L.map(x => x.k).sort().join(",")}${buyukten ? "b" : ""}`, tur: "sira", sira: { ogeler: L, hedef: H }, adimOlabilir: true, satirSon: 1,
+      html: `<p class="bc-tani-soru">Sayıları <mark>${yon}</mark> sırala: sırayla dokun.</p>`, ses: `Sayıları ${yon} sırala. Sırayla dokun.`,
+      cevap: H.map(x => x.k).join(" "), cevapYaz: H.map(x => x.k).join(buyukten ? " > " : " < "), cevapHTML: H.map(x => x.h).join(` <b class="ka-sem">${sem}</b> `),
+      dogru: v => v.join(" ") === H.map(x => x.k).join(" "),
+      adimlar: [{ ad: "uc", s: `<b>1. adım:</b> En ${buyukten ? "büyük" : "küçük"} sayı hangisi?`, sec: shuffle(L.map(x => [x.h, x === H[0] ? 1 : 0])), satir: buyukten ? 1 : 3,
+        ipucu: buyukten ? "En büyük, sayı doğrusunda en sağda." : "En küçük, sayı doğrusunda en solda: 0'a en uzak eksi sayı.", sonra: `Şimdi en ${buyukten ? "büyükten" : "küçükten"} başlayıp sırayla dokun.` }],
+      hata: v => {
+        const i = v.findIndex((x, j) => x !== H[j].k), X = L.find(x => x.k === v[i]) || H[i], Y = H[i];
+        if (X.v < 0 && Y.v < 0) return { h: "eksi", satir: 3, m: `${X.h} ile ${Y.h} sayılarına yeniden bak: iki eksi sayıdan 0'a daha uzak olan küçüktür.` };
+        if ((X.v < 0) !== (Y.v < 0)) return { h: "isaret", satir: 2, m: `${X.h} ile ${Y.h} sayılarına yeniden bak: eksi sayı 0'dan da artı sayılardan da küçüktür.` };
+        return { h: "sira", satir: 1, m: `${X.h} ile ${Y.h} sayılarına yeniden bak: sayı doğrusunda sağdaki büyük.` };
+      },
+      son: () => ({ html: `<div class="bc-satir ka-son">${H.map(x => x.h).join(` <b class="ka-sem">${sem}</b> `)}</div><p class="ek">${buyukten ? "En sağdan başlayıp sola doğru okuduk." : "Sayı doğrusunda soldan sağa okuduk."}</p>${kaSd(L)}`, ses: "" }) };
+  }
+  // Dikey sayı doğrusu (kitap s. 54): sıcaklık, deniz, asansör. Soru "daha soğuk / daha derinde / daha aşağıda" (küçük) ya da tersi (büyük).
+  function kaDikey(bag, kucukMu) {
+    const sg = () => Math.random() < .5 ? -1 : 1;
+    let v1, v2, ad, metin, ses, kel, sifir;
+    if (bag === "sicak") { do { v1 = bcRast(-9, 6); v2 = bcRast(-9, 6); } while (v1 === v2 || (v1 >= 0 && v2 >= 0)); ad = ["Pazartesi", "Salı"]; sifir = "0 °C"; kel = kucukMu ? "daha soğuk" : "daha sıcak";
+      metin = `Pazartesi sabahı hava <b>${sayiYaz(v1)} °C</b>, salı sabahı <b>${sayiYaz(v2)} °C</b> ölçüldü. Hangi sabah hava <mark>${kel}</mark>?`;
+      ses = `Pazartesi sabahı hava ${sesSay(v1)} derece, salı sabahı ${sesSay(v2)} derece ölçüldü. Hangi sabah hava ${kel}?`; }
+    else if (bag === "deniz") { v1 = -bcRast(2, 8); do v2 = Math.random() < .35 ? bcRast(2, 5) : -bcRast(1, 8); while (v2 === v1); const [a, b] = Math.random() < .5 ? ["Balık", v2 > 0 ? "Martı" : "Dalgıç"] : ["Dalgıç", v2 > 0 ? "Martı" : "Balık"];
+      ad = [a, b]; sifir = "deniz seviyesi"; kel = kucukMu ? (v2 > 0 ? "daha aşağıda" : "daha derinde") : "daha yukarıda";
+      const fiil = (ad_, v) => v > 0 ? "uçuyor" : ad_ === "Balık" ? "yüzüyor" : "dalıyor";
+      const yer = (ad_, v) => `deniz seviyesinin <b>${Math.abs(v)} metre ${v < 0 ? "altında" : "üstünde"}</b> ${fiil(ad_, v)} (${sayiYaz(v)})`;
+      metin = `${a} ${yer(a, v1)}, ${b.toLowerCase()} ${yer(b, v2)}. Hangisi <mark>${kel}</mark>?`;
+      ses = `${a} deniz seviyesinin ${Math.abs(v1)} metre altında ${fiil(a, v1)}, ${b.toLowerCase()} ${Math.abs(v2)} metre ${v2 < 0 ? "altında" : "üstünde"} ${fiil(b, v2)}. Hangisi ${kel}?`; }
+    else { do { v1 = bcRast(-4, 5); v2 = bcRast(-4, 5); } while (v1 === v2 || (v1 >= 0 && v2 >= 0) || v1 === 0 && v2 === 0); ad = ["Elif", "Mert"]; sifir = "zemin kat"; kel = kucukMu ? "daha aşağıda" : "daha yukarıda";
+      const kat = (ad, v) => v === 0 ? `${ad} <b>zemin katta</b> kaldı` : `${ad} <b>${sayiYaz(v)}. kata</b> ${v < 0 ? "indi" : "çıktı"}`, katS = (ad, v) => v === 0 ? `${ad} zemin katta kaldı` : `${ad} ${sesSay(v)}. kata ${v < 0 ? "indi" : "çıktı"}`;
+      metin = `${kat("Elif", v1)}, ${kat("Mert", v2)} (zemin kat 0). Kim <mark>${kel}</mark>?`;
+      ses = `${katS("Elif", v1)}, ${katS("Mert", v2)}. Kim ${kel}?`; }
+    const lo = Math.min(0, v1, v2) - 1, hi = Math.max(0, v1, v2) + 1, gizle = []; for (let v = lo; v <= hi; v++) if (v !== 0) gizle.push(v);
+    const renk = v => v < 0 ? "#2364c7" : v > 0 ? "#d9480f" : "#f2c14e";
+    const sd = `<div class="sd-wrap ka-dikey">${sdHTML({ min: lo, max: hi, dikey: true, birim: Math.max(16, Math.min(26, 220 / (hi - lo))), sifirEtiketi: sifir, gizle, isaretler: [{ x: v1, etiket: sayiYaz(v1), renk: renk(v1) }, { x: v2, etiket: sayiYaz(v2), renk: renk(v2) }] })}</div>`;
+    const dogruI = (kucukMu ? v1 < v2 : v1 > v2) ? 0 : 1, cevap = ["a", "b"][dogruI];
+    return { k: `dk:${bag}:${v1}:${v2}:${kucukMu ? 1 : 0}`, tur: "dikey", bag, adimOlabilir: true, satirSon: 1,
+      html: `<div class="ka-dikey-kutu">${sd}<p class="bc-tani-soru">${metin}</p></div>`, ses,
+      secim: [[ad[0], "a"], [ad[1], "b"], ["İkisi aynı", "e"]], cevap, cevapHTML: ad[dogruI], cevapYaz: ad[dogruI],
+      adimlar: [{ ad: "yon", s: `<b>1. adım:</b> “${kel}” olan, dikey sayı doğrusunda nerede?`, satir: 1, sec: shuffle([["Aşağıda: sayısı küçük", kucukMu ? 1 : 0], ["Yukarıda: sayısı büyük", kucukMu ? 0 : 1]]),
+        ipucu: kucukMu ? "Soğuk, derin, aşağı: hepsi küçük sayı." : "Sıcak, yüksek, yukarı: hepsi büyük sayı.", sonra: "Şimdi sayılara bak ve seç." }],
+      hata: v => v === "e" ? { h: "esit", satir: 1, m: "Sayılar aynı değil. Dikey sayı doğrusunda hangisi daha aşağıda?" }
+        : { h: "dikey", satir: 1, m: kucukMu ? `${kel[0].toUpperCase() + kel.slice(1)} olan, sayıca küçük olandır: dikey sayı doğrusunda aşağıdaki.` : `${kel[0].toUpperCase() + kel.slice(1)} olan, sayıca büyük olandır: dikey sayı doğrusunda yukarıdaki.` },
+      son: () => ({ html: `<p class="ek">${ad[0]} ${sayiYaz(v1)}, ${ad[1]} ${sayiYaz(v2)}: ${kaEs(kaT(v1), kaRel(kaT(v1), kaT(v2)), kaT(v2))}. ${ad[dogruI]} ${kucukMu ? "aşağıda: sayısı küçük" : "yukarıda: sayısı büyük"}.</p>`, ses: "" }) };
+  }
+  function kaTurUret(no, k) {
+    const yasak = new Set(k.son), l = [], al = new Set();
+    const ekle = q => { if (!q || yasak.has(q.k) || al.has(q.k)) return false; al.add(q.k); l.push(q); return true; };
+    const n_ = (f, m) => { let d = 0; const h = l.length + m; while (l.length < h && d++ < 200) ekle(f()); };
+    const cift = (a, b) => Math.random() < .5 ? [a, b] : [b, a];
+    const ng = (a = 1, b = 9) => -bcRast(a, b), ps = (a = 1, b = 9) => bcRast(a, b);
+    const ikiEksi = (a, b) => { let x, y; do { x = ng(a, b); y = ng(a, b); } while (x === y); return [x, y]; };
+    const S2 = (x, y, form, o) => { const [a, b] = cift(x, y); return kaSoru(a, b, form, o); };
+    const T2 = (x, y, form, o) => S2(kaT(x), kaT(y), form, o);
+    const kesP = (d, ust) => { let p; do p = bcRast(1, ust); while (p % d === 0); return p; };   // tam sayıya eşit kesir yok (−7/7, 6/3)
+    const kes = () => { const d = bcRast(3, 9); let p1, p2; do { p1 = kesP(d, d + 3); p2 = kesP(d, d + 3); } while (p1 === p2); return [p1, p2, d]; };
+    if (no === 1) {
+      const yer = { adim: "yer" };
+      n_(() => T2(ng(), ps(), "sembol", yer), Math.random() < .4 ? 3 : 4);
+      if (l.length < 4) n_(() => { const v = ng(); return kaSoru(kaT(v), kaT(v), "sembol", yer); }, 1);   // eşit: −12 □ −12 (kitap Uygulayalım 20)
+      n_(() => Math.random() < .5 ? T2(ng(), 0, "sembol", yer) : T2(0, ps(), "sembol", yer), 1);
+      n_(() => T2(ng(), ps(), "buyuk", yer), 1);
+      n_(() => { const [x, y] = ikiEksi(1, 9); return T2(x, y, "sembol", yer); }, 1);
+      n_(() => { const [x, y] = ikiEksi(1, 9); return T2(x, y, "kucuk", yer); }, 1);
+    } else if (no === 2) {
+      const is = { adim: "isaret" };
+      n_(() => { const [x, y] = ikiEksi(1, 20); return T2(x, y, "sembol", is); }, 2);
+      n_(() => { const x = ng(10, 120), y = x + (Math.random() < .5 ? 1 : -1) * bcRast(1, 3); return T2(x, y, "sembol", is); }, 1);   // −100 □ −99
+      n_(() => { const [x, y] = ikiEksi(1, 20); return T2(x, y, "buyuk", is); }, 1);
+      n_(() => { const [x, y] = ikiEksi(1, 20); return T2(x, y, "kucuk", is); }, 1);
+      n_(() => T2(ng(1, 30), ps(1, 15), "sembol", is), 1);
+      n_(() => T2(ng(1, 30), ps(1, 15), "kucuk", is), 1);
+      n_(() => { let x, y; do { x = ps(1, 20); y = ps(1, 20); } while (x === y); return T2(x, y, "sembol", is); }, 1);
+    } else if (no === 3) {
+      const is = { adim: "isaret" };
+      n_(() => { const [p1, p2, d] = kes(); return S2(kaK(p1, d, true), kaK(p2, d, true), "sembol", is); }, 2);
+      n_(() => { const [p1, p2, d] = kes(); return S2(kaK(p1, d, true), kaK(p2, d, true), "kucuk", is); }, 1);
+      n_(() => { let x, y; do { x = bcRast(1, 19); y = bcRast(1, 19); } while (x === y || x % 10 === 0 || y % 10 === 0); return S2(kaO(-x / 10), kaO(-y / 10), "sembol", is); }, 1);
+      n_(() => { const d = bcRast(2, 9), p = kesP(d, 2 * d), d2 = bcRast(2, 9); return pick([() => S2(kaK(p, d), kaK(kesP(d2, 3 * d2), d2, true), "sembol", is), () => S2(kaO(bcRast(1, 9) / 10), kaO(-bcRast(11, 39) / 10), "sembol", is), () => S2(kaK(p, d, true), kaT(0), "sembol", is)])(); }, 2);
+      n_(() => { const [p1, p2, d] = kes(); return S2(kaK(p1, d, true), kaK(p2, d, true), "buyuk", is); }, 1);
+      if (Math.random() < .6) n_(() => { const b = bcRast(2, 5), a = bcRast(1, b - 1), x = bcRast(2, 3); return ebob(a, b) > 1 ? null : S2(kaK(a, b, true), kaK(a * x, b * x, true), "sembol", { ...is, denk: true }); }, 1);
+      else n_(() => { const [p1, p2, d] = kes(); return S2(kaK(p1, d, true), kaK(p2, d, true), "buyuk", is); }, 1);
+    } else {
+      const dort = () => { const s = new Set(); while (s.size < 4) { const v = s.size < 2 ? ng(1, 12) : bcRast(-12, 12); s.add(v); } return shuffle([...s]).map(kaT); };
+      n_(() => kaSira(dort(), false), 3);
+      n_(() => kaSira(dort(), true), 2);
+      n_(() => kaDikey("sicak", Math.random() < .7), 1);
+      n_(() => kaDikey("deniz", Math.random() < .7), 1);
+      n_(() => kaDikey("kat", Math.random() < .5), 1);
+    }
+    while (l.length < BC_TUR) l.push(kaSoru(kaT(ng()), kaT(ps()), "sembol", no === 1 ? { adim: "yer" } : { adim: "isaret" }));
+    const L = shuffle(l.slice(0, BC_TUR)), asil = { 1: q => q.tur === "sembol" && kaTipQ(q) === "farkli", 2: q => q.tur === "sembol" && /^sembol:-\d+:-\d+$/.test(q.k), 3: q => q.tur === "sembol" && /\//.test(q.k) && /:-.*:-/.test(q.k), 4: q => q.tur === "sira" && !q.k.endsWith("b") }[no];
+    const i0 = L.findIndex(asil); if (i0 > 0) [L[0], L[i0]] = [L[i0], L[0]];   // ilk soru seviyenin asıl türünden
+    return L;
+  }
+  const kaTipQ = q => { const [, a, b] = q.k.split(":"); return +a < 0 && +b < 0 ? "eksi" : +a > 0 && +b > 0 ? "arti" : "farkli"; };
+  const kaDikeySd = (a, b, sifir) => `<div class="sd-wrap ka-dikey">${sdHTML({ min: Math.min(0, a, b) - 1, max: Math.max(0, a, b) + 1, dikey: true, birim: 22, sifirEtiketi: sifir, isaretler: [{ x: a, etiket: sayiYaz(a), renk: a < 0 ? "#2364c7" : "#d9480f" }, { x: b, etiket: sayiYaz(b), renk: b < 0 ? "#2364c7" : "#d9480f" }] })}</div>`;
+  const kaBY = (...p) => bcBuyukYaz(p.join(" &nbsp; "));
+  const BC_ANLAT_KARSI = {
+    1: () => [
+      { s: "Merhaba, ben Pisi! İki sayıdan hangisi büyük? Bunu <mark>sayı doğrusu</mark> söyler.", satir: 1, g: kaSd([kaT(-3), kaT(1)]) },
+      { s: "Sayı doğrusunda <mark>sağa gittikçe sayılar büyür</mark>, sola gittikçe küçülür.", satir: 1, g: `<div class="sd-wrap">${sdHTML({ min: -5, max: 5, oklar: [{ bas: -4, son: 4, etiket: "büyür", renk: "#d9480f" }] })}</div>` },
+      { s: "Artı bir, eksi üçün sağında. Öyleyse <mark>artı bir büyük</mark>. Artı bir büyüktür eksi üç.", satir: 1, g: kaSd([kaT(-3), kaT(1)]) + kaBY(kaEs(kaT(1), 1, kaT(-3))) },
+      { s: "Eksi beş, eksi ikinin solunda. <mark>Eksi beş küçük</mark>. Eksi beş küçüktür eksi iki.", satir: 1, g: kaSd([kaT(-5), kaT(-2)]) + kaBY(kaEs(kaT(-5), -1, kaT(-2))) },
+      { s: "Sembolü seçerken önce büyüğü bul. <mark>Küçük sayı soldaysa küçüktür</mark>, büyük sayı soldaysa büyüktür koyarız. Sayılar aynıysa <mark>eşittir</mark>.", satir: 4, g: kaBY(kaEs(kaT(-5), -1, kaT(7)), kaEs(kaT(-4), 0, kaT(-4))) }],
+    2: () => [
+      { s: "Beş, sekizden küçük. Peki <mark>eksi beş ile eksi sekiz</mark>?", satir: 3, g: kaBY(kaEs(kaT(5), -1, kaT(8)), `${kaT(-5).h} <b class="ka-sem">?</b> ${kaT(-8).h}`) },
+      { s: "Sayı doğrusuna bak: eksi sekiz <mark>daha solda</mark>. Yani eksi sekiz küçük.", satir: 1, g: kaSd([kaT(-8), kaT(-5)]) + kaBY(kaEs(kaT(-8), -1, kaT(-5))) },
+      { s: "Kural: iki eksi sayıdan <mark>sıfıra daha uzak olan küçüktür</mark>. Eksiler ters sıralanır.", satir: 3, g: kaBY(kaEs(kaT(5), -1, kaT(8)), kaEs(kaT(-8), -1, kaT(-5))) },
+      { s: "Borç gibi düşün: <mark>sekiz lira borcu olan</mark>, beş lira borcu olandan daha zordadır.", satir: 3, g: kaBY(kaEs(kaT(-8), -1, kaT(-5))) },
+      { s: "İşaretler farklıysa hesap yok: <mark>eksi sayı her zaman küçük</mark>. Negatif, sıfır, pozitif.", satir: 2, g: kaBY(`${kaT(-100).h} <b class="ka-sem">&lt;</b> 0 <b class="ka-sem">&lt;</b> ${kaT(3).h}`) }],
+    3: () => [
+      { s: "Kesirlerde ve ondalıkta da kural aynı. <mark>Önce işaretlere bak.</mark>", satir: 2, g: kaBY(`${kaK(7, 9).h} <b class="ka-sem">?</b> ${kaK(12, 5, true).h}`) },
+      { s: "İşaretler farklıysa hesap yapma: <mark>pozitif her zaman büyük</mark>.", satir: 2, g: kaBY(kaEs(kaK(7, 9), 1, kaK(12, 5, true))) },
+      { s: "İkisi de eksiyse: <mark>sıfıra daha uzak olan küçük</mark>. Yedide beş büyük. Ama eksi yedide beş daha küçük.", satir: 3, g: kaBY(kaEs(kaK(3, 7), -1, kaK(5, 7))) + kaBY(kaEs(kaK(5, 7, true), -1, kaK(3, 7, true))) },
+      { s: "Ondalıkta da aynı. Eksi sıfır virgül yedi, sıfıra daha uzak: <mark>daha küçük</mark>.", satir: 3, g: kaBY(kaEs(kaO(-0.7), -1, kaO(-0.3))) },
+      { s: "Bazen iki kesir <mark>denktir</mark>: eksi ikide bir ile eksi dörtte iki aynı yeri gösterir. O zaman <mark>eşittir</mark> koyarız.", satir: 4, g: kaBY(kaEs(kaK(1, 2, true), 0, kaK(2, 4, true))) }],
+    4: () => [
+      { s: "Sıralarken <mark>sayı doğrusunu düşün</mark>. Küçükten büyüğe sıralamak, soldan sağa okumak demek.", satir: 1, g: kaSd([kaT(-6), kaT(-1), kaT(2), kaT(5)]) },
+      { s: "Önce <mark>en küçüğü bul</mark>: sıfıra en uzak eksi sayı. Sonra sağa doğru ilerle.", satir: 3, g: kaBY([-6, -1, 2, 5].map(x => kaT(x).h).join(' <b class="ka-sem">&lt;</b> ')) },
+      { s: "Büyükten küçüğe sıralarken <mark>en sağdan</mark> başla.", satir: 1, g: kaBY([5, 2, -1, -6].map(x => kaT(x).h).join(' <b class="ka-sem">&gt;</b> ')) },
+      { s: "Dikey sayı doğrusunda <mark>yukarıdaki büyük</mark>. Termometre, deniz ve asansör böyledir.", satir: 1, g: kaDikeySd(-7, -3, "0 °C") },
+      { s: "<mark>Daha soğuk, daha derin, daha aşağıda</mark> olan, sayıca küçük olandır. Eksi yedi derece, eksi üç dereceden soğuk.", satir: 1, g: kaDikeySd(-7, -3, "0 °C") + kaBY(kaEs(kaT(-7), -1, kaT(-3))) }]
+  };
   function bcAnlat(root, si, sonra) {
     bcYer(si);
     const sv = BC_SEV[si], adimlar = BC_ANLAT[sv.no](); let i = 0, kosu = 0;
@@ -1392,7 +1598,7 @@
 
   function bcTur(root, si) {
     bcYer(si);
-    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = sv.tani ? bcTaniUret() : sv.kelime ? dtTaniUret() : sv.uzak ? uzTurUret(sv.no, k0) : sv.genel === "tablo" ? tbTurUret(sv.no, k0) : sv.genel === "carpma" ? cpTurUret(sv.no, k0) : sv.genel === "kesir" ? ksTurUret(sv.no, k0) : bcTurUret(sv.no, k0);
+    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = sv.tani ? bcTaniUret() : sv.kelime ? dtTaniUret() : sv.uzak ? uzTurUret(sv.no, k0) : sv.genel === "tablo" ? tbTurUret(sv.no, k0) : sv.genel === "carpma" ? cpTurUret(sv.no, k0) : sv.genel === "kesir" ? ksTurUret(sv.no, k0) : sv.genel === "karsi" ? kaTurUret(sv.no, k0) : bcTurUret(sv.no, k0);
     const st = { i: 0, sonuc: [], t0: simdi() };
     KAYIT.olay("beceri-basla", { seviye: sv.no });
     const ciz = () => {
@@ -1522,22 +1728,53 @@
       // Kesir cevabı (Kesir parçaları becerisi): q.kesir "pd" (pay, payda) ya da "tpd" (tam, pay, payda) kutuları; "↓ Paydaya geç" tuşu ya da kutuya dokunarak geçilir
       const KM = q.kesir, KS = KM === "tpd" ? ["t", "p", "d"] : ["p", "d"], KAD = { t: "tam kısım", p: "pay", d: "payda" };
       let kb = { t: "", p: "", d: "" }, akt = KS[0], sonV = null;
+      // Seçmeli cevap (Sağdaki büyüktür): q.secim [[etiket, değer, alt yazı?]] ya da q.sira {ogeler, hedef} (sırayla dokun); tuş takımı yok
+      const SEC = !!(q.secim || q.sira); let sira = [];
       root.innerHTML = `<div class="stage bc-stage"><div class="progress"><span>Soru ${st.i + 1} / ${liste.length}</span><div class="bar"><i style="width:${(st.i + 1) / liste.length * 100}%"></i></div></div>
         <div class="kicker">Beceri Atölyesi · ${sv.no}. seviye: ${esc(sv.ad)}</div>
         <div class="bc-govde"><div class="bc-sol">${q.html}
           <div class="bc-adimlar"></div>
-          <div class="bc-yaz" hidden><p class="ek bc-yaz-not">${adimVar ? "Şimdi hesapla ve cevabını yaz." : q.adimOlabilir && !ad.acik ? "Kurala bak, hesapla ve cevabını yaz." : "Cevabını tuşlarla yaz."}</p>${keypadHTML({})}</div>
+          <div class="bc-yaz" hidden>${SEC ? `<p class="ek bc-yaz-not">${q.sira ? (adimVar ? "Şimdi bütün sayılara sırayla dokun." : "Kurala bak, sayılara sırayla dokun.") : adimVar ? "Şimdi cevabını seç." : "Kurala bak ve cevabını seç."}</p>${q.sira
+            ? `<div class="ka-sira-hedef" aria-live="polite"></div><div class="opts ka-sira-opts">${q.sira.ogeler.map((x, i) => `<button class="opt ka-ogesi" type="button" data-si="${i}">${x.h}</button>`).join("")}</div><div class="row"><button class="btn ghost small" type="button" data-sgeri>↶ Geri al</button></div>`
+            : `<div class="opts bc-son-opts${q.tur === "sembol" ? " ka-sembol" : ""}">${q.secim.map(([t, v, alt]) => `<button class="opt" type="button" data-sv="${v}">${t}${alt ? `<small>${alt}</small>` : ""}</button>`).join("")}</div>`}`
+            : `<p class="ek bc-yaz-not">${adimVar ? "Şimdi hesapla ve cevabını yaz." : q.adimOlabilir && !ad.acik ? "Kurala bak, hesapla ve cevabını yaz." : "Cevabını tuşlarla yaz."}</p>${keypadHTML({})}`}</div>
           <div class="fb" hidden aria-live="polite"></div><div class="bc-alt"></div>
           <div class="row bc-ileri" hidden><button class="btn primary" data-bc-ileri>${st.i === liste.length - 1 ? "Turu bitir" : "Sonraki soru"}</button></div>
         </div>${bcKartHTML(sv, true)}</div><div class="row"><button class="btn ghost" data-bc-bitir>Seviyelere dön</button></div></div>`;
       const adimKutu = $(".bc-adimlar", root), yaz = $(".bc-yaz", root), fb = $(".fb", root), txt = $(".kp-txt", root), ekran = $(".kp-ekran", root);
       const yak = n => $$(".bc-kart li", root).forEach(li => li.classList.toggle("yanik", +li.dataset.satir === n));
-      const yazAc = () => { yaz.hidden = false; ekran.focus({ preventScroll: true }); yaz.scrollIntoView({ block: "nearest", behavior: "smooth" }); };
+      const yazAc = () => { yaz.hidden = false; if (ekran) ekran.focus({ preventScroll: true }); yaz.scrollIntoView({ block: "nearest", behavior: "smooth" }); };
       if (ayar().kartOku !== false) SES.konus(q.ses);
       let ai = 0;
+      // Sayı doğrusunda yerleştirme adımı (a.nokta = {sayilar, min, max}): Ela sayılara sırayla dokunur; bir sayıda iki yanlışta yeri yanıp söner
+      const noktaAdim = a => {
+        const N = a.nokta, yerli = []; let j = 0, yj = 0, gosterildi = false;
+        adimKutu.insertAdjacentHTML("beforeend", `<div class="bc-adim"><p>${a.s}</p><p class="ka-yer-soru"></p><div class="ka-yer"></div><p class="bc-adim-geri" hidden></p></div>`);
+        const kutu = adimKutu.lastElementChild, yer = $(".ka-yer", kutu), soru = $(".ka-yer-soru", kutu), geri = $(".bc-adim-geri", kutu);
+        const renk = v => v < 0 ? "#2364c7" : v > 0 ? "#d9480f" : "#f2c14e";
+        const ciz = (ipucu) => { yer.innerHTML = `<div class="sd-wrap">${sdHTML({ min: N.min, max: N.max, isaretler: yerli.map(v => ({ x: v, etiket: sayiYaz(v), renk: renk(v) })) }, j < N.sayilar.length)}</div>`;
+          if (ipucu != null) { const h = $(`.sd-hit[data-x="${ipucu}"]`, yer); if (h) h.classList.add("bz-ipucu"); }
+          soru.innerHTML = j < N.sayilar.length ? `${j ? "Şimdi" : "Önce"} ${bcSay(N.sayilar[j])} sayısına dokun.` : ""; };
+        ciz();
+        yer.addEventListener("click", e => {
+          const h = e.target.closest(".sd-hit"); if (!h || bitti || j >= N.sayilar.length) return;
+          const x = +h.dataset.x, hedef = N.sayilar[j];
+          if (x === hedef) { yerli.push(hedef); j++; yj = 0; geri.hidden = true; ciz();
+            if (j >= N.sayilar.length) { yak(a.satir); geri.hidden = false; geri.innerHTML = `✓ ${a.sonra}`;
+              KAYIT.olay("beceri-adim-sec", { seviye: sv.no, adim: a.ad, sonuc: gosterildi ? 0 : adimIlkY ? 1 : 2 }); if (gosterildi) hata.push(a.ad);
+              ai++; setTimeout(adimCiz, 450); }
+            return; }
+          yj++; adimIlk = false; adimIlkY = false; yak(a.satir); yer.classList.add("shake"); setTimeout(() => yer.classList.remove("shake"), 400);
+          const ip = hedef < 0 ? "Eksi sayılar 0'ın solunda: 0'dan sola doğru say." : hedef > 0 ? "Artı sayılar 0'ın sağında: 0'dan sağa doğru say." : "0 ortada: başlangıç noktası.";
+          geri.hidden = false; geri.innerHTML = `<b>${yj >= 2 ? "Yanıp sönen yere dokun." : "Burası değil."}</b> ${ip}`; SES.konus(ip);
+          if (yj >= 2) { gosterildi = true; ciz(hedef); }
+        });
+      };
+      let adimIlkY = true;
       const adimCiz = () => {
         if (ai >= adimlar.length) return yazAc();
         const a = adimlar[ai]; let deneme = 0;
+        if (a.nokta) return noktaAdim(a);
         adimKutu.insertAdjacentHTML("beforeend", `<div class="bc-adim"><p>${a.s}</p><div class="opts bc-opts">${a.sec.map(([t, d]) => `<button class="opt" type="button" data-bd="${d}">${t}</button>`).join("")}</div><p class="bc-adim-geri" hidden></p></div>`);
         const kutu = adimKutu.lastElementChild, geri = $(".bc-adim-geri", kutu);
         if (ayar().kartOku !== false && ai > 0) SES.konus(balonOku(a.s).replace(/^\d\. adım:\s*/, ""));
@@ -1566,16 +1803,23 @@
       };
       const yazCiz = () => { if (KM) return kbCiz(); txt.textContent = buf.replace(/^-/, "−"); };
       const bitir = res => {
-        bitti = true; if (KM) { akt = null; if (res === 0 || !sonV) kb = { t: String(q.cevap.t || ""), p: String(q.cevap.p), d: String(q.cevap.d) }; } else buf = String(q.cevap);
-        yazCiz(); ekran.classList.remove("yanlis"); ekran.classList.add(res === 0 ? "goster" : "dogru");
-        $$(".kp-k, .kp-ok", root).forEach(b => b.disabled = true); yak(q.satirSon);
+        bitti = true;
+        if (SEC) {
+          if (q.sira) { sira = q.sira.hedef.map(x => x.k); siraCiz(res === 0 ? "goster" : "dogru"); $$(".ka-ogesi, [data-sgeri]", root).forEach(b => b.disabled = true); }
+          else $$(".bc-son-opts .opt", root).forEach(b => { b.disabled = true; if (b.dataset.sv === String(q.cevap)) b.classList.add("right"); });
+        } else {
+          if (KM) { akt = null; if (res === 0 || !sonV) kb = { t: String(q.cevap.t || ""), p: String(q.cevap.p), d: String(q.cevap.d) }; } else buf = String(q.cevap);
+          yazCiz(); ekran.classList.remove("yanlis"); ekran.classList.add(res === 0 ? "goster" : "dogru");
+          $$(".kp-k, .kp-ok", root).forEach(b => b.disabled = true);
+        }
+        yak(q.satirSon);
         const so = $(".bc-soru", root); if (so) { so.innerHTML = q.cevapHTML || bcSay(q.cevap); so.classList.add("tamam"); }
         const sure = Math.round((simdi() - t0) / 1000), hizli = res === 1 && q.hizliSn && !adimVar && sure <= q.hizliSn;
         if (hizli) st.hizli = (st.hizli || 0) + 1;
         const ovgu = hizli ? pick(["Hızlı ve doğru! Bu çarpım artık aklında.", "Doğru, hem de hızlı!"]) : res === 1 ? pick(["Doğru! Kuralı dikkatle uyguladın.", "Doğru! Acele etmeden düşündün.", "Doğru! Kartı iyi kullandın."]) : res === 2 ? pick(["Doğru! İpucunu iyi kullandın.", "Doğru! İkinci denemede buldun, pes etmedin."]) : "Olsun, şimdi birlikte gördük.";
         const sn = q.son(res, sonV);
         fb.hidden = false; fb.className = res === 0 ? "fb show" : "fb ok";
-        fb.innerHTML = `<div><b>${ovgu}</b>${res === 0 ? ` Doğru cevap: <b class="dc">${q.cevapHTML || sayiYaz(q.cevap)}</b>` : ""}</div>`;
+        fb.innerHTML = `<div><b>${ovgu}</b>${res === 0 && !q.sira ? ` Doğru cevap: <b class="dc">${q.cevapHTML || sayiYaz(q.cevap)}</b>` : ""}</div>`;
         $(".bc-alt", root).innerHTML = sn.html || ""; bcYuruBaslat(root);
         if (res > 0) SES.konus(`${ovgu} ${sn.ses || ""}`.trim());
         st.sonuc[st.i] = { r: res, h: hata[0] || null, adim: adimVar ? (adimIlk ? 1 : 0) : null };
@@ -1590,6 +1834,20 @@
         if (st.adimKapandi && !st.adimNot) { st.adimNot = 1; ileri.insertAdjacentHTML("beforebegin", `<div class="bc-not">${robotDer("Harika! Adımları art arda doğru seçtin. Artık adımları sormuyorum, kafandan uygula. Kart hep yanında.")}</div>`); }
         if (st.adimAcildi && !st.adimNot2) { st.adimNot2 = 1; ileri.insertAdjacentHTML("beforebegin", `<div class="bc-not">${robotDer("Birkaç soruda zorlandın. Adımları yeniden birlikte yapalım, sonra yine kendin yaparsın.")}</div>`); }
         $("[data-bc-ileri]", root).focus({ preventScroll: true });
+      };
+      // Seçmeli cevap: iki hak (ilk yanlışta teşhisli ipucu, ikincide doğrusu)
+      const secYanlis = (v, el) => {
+        const h = q.hata(v); hata.push(h.h); tries++; yak(h.satir);
+        if (el) { el.classList.add("shake"); setTimeout(() => el.classList.remove("shake"), 400); }
+        if (tries >= 2) return bitir(0);
+        fb.hidden = false; fb.className = "fb hint"; fb.innerHTML = `<div><b>Henüz değil.</b> ${h.m}</div><div class="ek">Kartta yanan satıra bak, sonra yeniden dene.</div>`;
+        SES.konus(balonOku(h.m));
+      };
+      const siraCiz = durum => {
+        const hd = $(".ka-sira-hedef", root), sem = q.sira.hedef[0].v > q.sira.hedef[q.sira.hedef.length - 1].v ? "&gt;" : "&lt;";
+        hd.className = `ka-sira-hedef${durum ? " " + durum : ""}`;
+        hd.innerHTML = q.sira.ogeler.map((_, i) => { const x = q.sira.ogeler.find(o => o.k === sira[i]); return `<span class="ka-yuva${x ? " dolu" : ""}">${x ? x.h : ""}</span>`; }).join(` <b class="ka-sem">${sem}</b> `);
+        $$(".ka-ogesi", root).forEach(b => { b.disabled = bitti || sira.includes(q.sira.ogeler[+b.dataset.si].k); });
       };
       const kontrol = () => {
         if (bitti) return;
@@ -1631,16 +1889,36 @@
         ekran.classList.remove("yanlis"); yazCiz();
       };
       $$(".kp-k[data-k=',']", root).forEach(b => b.remove());
-      if (KM) {   // eksi tuşu yerine "↓ Paydaya geç"; kutuya dokununca o kutu seçilir
+      if (SEC && q.secim) $$(".bc-son-opts .opt", root).forEach(b => b.onclick = () => {
+        if (bitti || b.disabled) return;
+        if (b.dataset.sv === String(q.cevap)) { b.classList.add("right"); return bitir(tries === 0 ? 1 : 2); }
+        b.classList.add("wrong"); b.disabled = true; secYanlis(b.dataset.sv, b);
+      });
+      if (SEC && q.sira) {
+        siraCiz();
+        $$(".ka-ogesi", root).forEach(b => b.onclick = () => {
+          if (bitti || b.disabled) return;
+          sira.push(q.sira.ogeler[+b.dataset.si].k); fb.hidden = true; siraCiz();
+          if (sira.length < q.sira.ogeler.length) return;
+          if (q.dogru(sira)) return bitir(tries === 0 ? 1 : 2);
+          const v = [...sira]; $(".ka-sira-hedef", root).classList.add("yanlis");
+          secYanlis(v, $(".ka-sira-hedef", root));
+          if (!bitti) setTimeout(() => { if (!bitti) { sira = []; siraCiz(); } }, 900);
+        });
+        $("[data-sgeri]", root).onclick = () => { if (!bitti && sira.length) { sira.pop(); siraCiz(); } };
+      }
+      if (SEC) { /* tuş takımı yok */ } else if (KM) {   // eksi tuşu yerine "↓ Paydaya geç"; kutuya dokununca o kutu seçilir
         const ek = $(".kp-k[data-k='−']", root); ek.dataset.k = "sonraki"; ek.classList.remove("kp-eksi"); ek.classList.add("ks-gec");
         $(".kp-imlec", root).hidden = true; ekran.classList.add("ks-ekran");
         txt.addEventListener("click", e => { const b = e.target.closest("[data-kb]"); if (b && !bitti) bas(b.dataset.kb); });
         kbCiz();
       }
+      if (!SEC) {
       $(".kp-tus", root).addEventListener("click", e => { const b = e.target.closest("[data-k]"); if (b && !b.disabled) bas(b.dataset.k); });
       ekran.addEventListener("keydown", e => { const m = { Enter: "ok", Backspace: "sil", ...(KM ? { ArrowDown: "sonraki", ArrowRight: "sonraki", Tab: "sonraki", ArrowUp: "onceki", ArrowLeft: "onceki", "/": "sonraki" } : {}) }[e.key] || e.key;
         if (/^\d$/.test(m) || (!KM && /^[\-−]$/.test(m)) || m === "ok" || m === "sil" || m === "sonraki" || m === "onceki") { e.preventDefault(); bas(m); } });
       ekran.addEventListener("click", () => ekran.focus());
+      }
       $("[data-bc-ileri]", root).onclick = () => { SES.dur(); if (st.i < liste.length - 1) { st.i++; ciz(); root.scrollIntoView({ block: "start", behavior: "smooth" }); } else turSonu(); };
       $("[data-bc-bitir]", root).onclick = () => { SES.dur(); bcAna(root); };
       adimCiz();
