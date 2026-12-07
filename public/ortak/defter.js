@@ -616,6 +616,22 @@
     { n: 3, b: "Toplamada başka kural: işaretler aynıysa topla, işareti koru.", k: "Farklıysa işaretsiz bak, büyükten küçüğü çıkar, büyüğün işaretini koy.", o: "(−3) + (−4) = −7" },
     { n: 4, b: "Bölme ÷, : ya da kesir çizgisiyle yazılır.", k: "Hepsi aynı bölme. Bölen 0 olamaz.", o: "(−12) ÷ 3 = (−12) : 3 = −4" }
   ];
+  // Kesir parçaları ve denk kesir (u1k2 Rasyonel Sayılar'ın önünde; 7 Aralık 2026). u1k2'nin ve u1k4'ün Hazır mısın? maddelerini hazırlar: pay–payda,
+  // bileşik ↔ tam sayılı kesir, genişletme (paydayı 10 ve 100 yapmak dahil), sadeleştirme. Kart sözleri u1k2/u1k4 "akılda kalsın"larıyla aynı
+  // ("Payda: kaç parça? Pay: kaç aldık?", "Böl: bölüm tam, kalan pay", "Üstü ve altı aynı sayıyla çarp", "Üstü ve altı aynı sayıya böl").
+  // Kesir cevapları tuş takımının kutularına yazılır (pay, payda; tam sayılı kesirde tam kısım da): genel soru akışı, q.kesir.
+  const BC_SEV_KESIR = [
+    { no: 1, ad: "Parçayı kesirle yaz", genel: "kesir", satir: [1], ornek: fx("5 eş parçadan 2'si boyalı → [[2/5]]"), aciklama: "Şekle bak: payda bütünün kaç eş parça olduğu, pay boyalı parçalar. Soruyu dikkatle oku: bazen boyanmayan kısım sorulur. Cevabı kutulara yaz." },
+    { no: 2, ad: "Bütünden fazla", genel: "kesir", satir: [1, 2], ornek: fx("[[7/4]] = [[1 3/4]]"), aciklama: "Pay paydadan büyükse bileşik kesir. Tam sayılı kesre çevir ya da geri çevir. Arada parça sorusu da gelir." },
+    { no: 3, ad: "Genişlet", genel: "kesir", satir: [3], ornek: fx("[[2/3]] = [[8/12]]"), aciklama: "Paydaya bak: kaç katına çıktı? Payı da o sayıyla çarp. Paydayı 10 ya da 100 yapan sorular da var. Arada bileşik kesir de gelir." },
+    { no: 4, ad: "Sadeleştir", genel: "kesir", satir: [4, 3], ornek: fx("[[6/9]] = [[2/3]]"), aciklama: "Üstü ve altı aynı sayıya böl, en sade hâle kadar. Arada genişletme de gelir: çarp mı, böl mü?" }
+  ];
+  const BC_KART_KESIR = [
+    { n: 1, b: "Payda: bütün kaç eş parça? Pay: kaç parça aldık?", k: "Payda altta, pay üstte. Soruyu oku: boyalı mı, boyanmayan mı?", o: fx("5 eş parçadan 2'si → [[2/5]]") },
+    { n: 2, b: "Pay paydadan büyükse bütünden fazladır: bileşik kesir.", k: "Tam sayılı kesre çevir: payı paydaya böl. Bölüm tam, kalan pay, payda aynı. Geri çevirirken: tam · payda + pay.", o: fx("[[7/4]] = [[1 3/4]]") },
+    { n: 3, b: "Genişlet: üstü ve altı aynı sayıyla çarp.", k: "Önce paydaya bak: kaç katına çıktı? Pay da o kadar. Ekleme yok, çarpma var. Değer değişmez: denk kesir.", o: fx("[[1/2]] = [[5/10]]") },
+    { n: 4, b: "Sadeleştir: üstü ve altı aynı sayıya böl.", k: "Önce 2, 3 ve 5'i dene. Artık birlikte bölünemiyorsa en sade hâl.", o: fx("[[6/9]] = [[2/3]]") }
+  ];
   const BC_TANIM = {
     toplama: { sev: BC_SEV_TOPLAMA, kart: BC_KART_TOPLAMA, kartAlt: "Toplama ve çıkarmada", baslik: "Tam Sayılarla Toplama ve Çıkarma", anlat: () => BC_ANLAT_TOPLAMA,
       giris: "Burada her gün biraz alıştırma yapacağız. Hep aynı kartı kullanıyoruz: önce kurala bak, sonra hesapla. Cevabını tuşlarla yaz. Bir tur 8 soru.",
@@ -633,7 +649,14 @@
     carpma: { sev: BC_SEV_CARPMA, kart: BC_KART_CARPMA, kartAlt: "Çarpma ve bölmede işaret", baslik: "Çarpma ve Bölmede İşaret", anlat: () => BC_ANLAT_CARPMA,
       hataAd: { islem: "önce işleme bakmak: toplama mı, çarpma mı (1. satır)", isaret: "çarpma ve bölmede işaret (2. satır)", tablo: "işaretsiz çarpmak ya da bölmek (2. satır)", toplama: "toplama kuralı (3. satır)", kural: "toplama kuralı (3. satır)" },
       giris: "Toplamayı biliyorsun; şimdi çarpma ve bölme. Her soruda önce işleme bakacağız, çünkü kural işleme göre değişir. Kart hep yanında. Bir tur 8 soru.",
-      bitis: "Harika! Bütün seviyeleri geçtin. Toplama mı, çarpma mı, artık ayırt ediyorsun; konu seni bekliyor." }
+      bitis: "Harika! Bütün seviyeleri geçtin. Toplama mı, çarpma mı, artık ayırt ediyorsun; konu seni bekliyor." },
+    kesir: { sev: BC_SEV_KESIR, kart: BC_KART_KESIR, kartAlt: "Kesirlerde", baslik: "Kesir Parçaları ve Denk Kesir", anlat: () => BC_ANLAT_KESIR,
+      hataAd: { payda: "paydayı bulmak: bütün kaç eş parça (1. satır)", pay: "payı saymak (1. satır)", ters: "pay üstte, payda altta (1. satır)", oku: "soruyu okumak: boyalı mı, boyanmayan mı (1. satır)",
+        tam: "tam kısmı bulmak (2. satır)", kalan: "kalanı paya yazmak (2. satır)", yer: "bölüm tam, kalan pay (2. satır)", bolme: "payı paydaya bölmek (2. satır)", unut: "tam · payda + pay (2. satır)", carp: "tam · payda + pay (2. satır)",
+        kat: "kaç katına çıktığını bulmak (3. satır)", topla: "genişletmede çarpma var, ekleme yok (3. satır)", carpan: "payı da aynı sayıyla çarpmak (3. satır)", ayni: "üstü ve altı birlikte değişir (3. ve 4. satır)", genhesap: "üstü ve altı aynı sayıyla çarpmak (3. satır)",
+        bolen: "ortak böleni bulmak (4. satır)", yarim: "en sade hâle kadar bölmek (4. satır)", cikar: "sadeleştirmede bölme var, çıkarma yok (4. satır)", genis: "çarp mı, böl mü (3. ve 4. satır)", bol: "üstü ve altı aynı sayıya bölmek (4. satır)" },
+      giris: "Kesirlerle tanışıyoruz: önce parçaları sayacağız, sonra aynı kesri farklı yazmayı öğreneceğiz. Cevabını kutulara yaz: üstteki kutu pay, alttaki payda. Bir tur 8 soru.",
+      bitis: "Harika! Bütün seviyeleri geçtin. Pay, payda, genişletme ve sadeleştirme artık senin işin; rasyonel sayılar konusu seni bekliyor." }
   };
   let BC_SEV = BC_SEV_TOPLAMA, BC_KART = BC_KART_TOPLAMA, BC_ANLAT = null;
   const bcTanim = id => BC_TANIM[id] || BC_TANIM.toplama;
@@ -1056,6 +1079,184 @@
     for (let d = 0; d < 20 && L.some((q, i) => i && L[i - 1].tur !== q.tur && L[i - 1].k.replace(/^\D+/, "").replace(/[*+/:]/, "|") === q.k.replace(/^\D+/, "").replace(/[*+/:]/, "|")); d++) L = shuffle(L);   // çiftler art arda gelmesin
     return L;
   }
+  // ---- Kesir parçaları ve denk kesir: şekil, soru üreticileri, anlatım (genel soru akışı; q.kesir = "pd" | "tpd" → cevap kutulara)
+  const ebob = (a, b) => b ? ebob(b, a % b) : Math.abs(a);
+  const ksF = (p, d, t) => fx(`[[${t ? t + " " : ""}${p}/${d}]]`);
+  const ksSes = (p, d, t) => `${t ? t + " tam " : ""}${d}'${BULUNMA(d)} ${p}`;
+  const ksYaz = (p, d, t) => `${t ? t + " " : ""}${p}/${d}`;
+  const ksBos = (p, d) => `<span class="kesir-w"><span class="kesir"><span>${p === "?" ? '<span class="bc-soru">?</span>' : p}</span><span>${d === "?" ? '<span class="bc-soru">?</span>' : d}</span></span></span>`;
+  // Şekil: m bütün (şerit), her biri n eş parça, ilk k parça boyalı; tip "daire" tek bütün (pizza)
+  function ksSvg(o) {
+    const n = o.n, k = o.k, m = o.m || 1, et = `${m > 1 ? `${m} bütün, her biri` : "Bütün"} ${n} eş parça, ${k} parça boyalı`;
+    if (o.tip === "daire") {
+      const R = 66, c = 72; let g = "";
+      for (let i = 0; i < n; i++) { const a1 = -Math.PI / 2 + 2 * Math.PI * i / n, a2 = a1 + 2 * Math.PI / n, P = a => `${(c + R * Math.cos(a)).toFixed(1)} ${(c + R * Math.sin(a)).toFixed(1)}`;
+        g += `<path class="ks-p${i < k ? " on" : ""}" d="M${c} ${c}L${P(a1)}A${R} ${R} 0 0 1 ${P(a2)}Z"/>`; }
+      return `<svg viewBox="0 0 144 144" width="${o.w || 150}" role="img" aria-label="${et}">${g}<circle class="ks-dis" cx="${c}" cy="${c}" r="${R}"/></svg>`;
+    }
+    const W = o.w || 320, H = 42, ara = 12, pd = 4; let g = "";
+    for (let j = 0; j < m; j++) { const y = pd + j * (H + ara);
+      for (let i = 0; i < n; i++) g += `<rect class="ks-p${j * n + i < k ? " on" : ""}" x="${(pd + i * W / n).toFixed(1)}" y="${y}" width="${(W / n).toFixed(1)}" height="${H}"/>`;
+      g += `<rect class="ks-dis" x="${pd}" y="${y}" width="${W}" height="${H}" rx="5"/>`; }
+    return `<svg viewBox="0 0 ${W + 2 * pd} ${m * H + (m - 1) * ara + 2 * pd}" width="${W + 2 * pd}" role="img" aria-label="${et}">${g}</svg>`;
+  }
+  const ksSekil = o => `<div class="ks-sekil">${ksSvg(o)}</div>`;
+  // Üç şık: doğru + iki yanlış (adaylardan; olmazsa yakın sayılar)
+  const ksUc = (d, aday) => { const y = []; for (const x of [...aday, d + 1, d + 2, d - 1, d + 3]) if (x > 0 && x !== d && !y.includes(x) && y.length < 2) y.push(x); return shuffle([[String(d), 1], ...y.map(x => [String(x), 0])]); };
+  const ksTamSoru = '<span class="bc-soru">?</span>';
+  function ksParca(n, k, bos, tip) {   // 1. seviye: şekil → kesir (bos: boyanmayan kısım sorulur)
+    const p = bos ? n - k : k, sor = bos ? "boyanmayan" : "boyalı";
+    return { k: `pa${n}-${k}${bos ? "b" : ""}`, tur: "parca", bos, kesir: "pd", cevap: { p, d: n }, cevapYaz: ksYaz(p, n), cevapHTML: ksF(p, n), adimOlabilir: true, satirSon: 1,
+      html: `${ksSekil({ n, k, tip })}<p class="bc-tani-soru"><mark>${bos ? "Boyanmayan" : "Boyalı"}</mark> kısım bütünün kaçta kaçı? Kesirle yaz.</p>`,
+      ses: `${bos ? "Boyanmayan" : "Boyalı"} kısım bütünün kaçta kaçı? Kesirle yaz.`,
+      dogru: v => v.p * n === v.d * p,
+      adimlar: [{ ad: "payda", s: "<b>1. adım:</b> Bütün kaç eş parçaya bölünmüş? Bu sayı <b>payda</b>.", sec: ksUc(n, [k, n - k]), satir: 1,
+        ipucu: "Boyalı ve boyasız bütün parçaları say.", sonra: `Payda ${n}: bütün ${n} eş parça. Şimdi ${sor} parçaları say: bu sayı pay.` }],
+      hata: v => v.p === n && v.d === p ? { h: "ters", satir: 1, m: "Pay ile paydanın yeri karıştı. Payda altta: bütün kaç eş parça. Pay üstte: kaç parça." }
+        : v.p === p && (v.d === k || v.d === n - k) ? { h: "payda", satir: 1, m: "Payda bütün parçaların sayısıdır, yalnız bir rengin değil. Boyalı ve boyasız hepsini say." }
+        : v.d === n && v.p === n - p ? { h: "oku", satir: 1, m: `Soruyu yeniden oku: ${sor} kısım soruluyor. Pay, ${sor} parçaların sayısı.` }
+        : v.d !== n ? { h: "payda", satir: 1, m: "Paydayı yeniden say: bütün kaç eş parça?" }
+        : { h: "pay", satir: 1, m: `Payı yeniden say: kaç parça ${bos ? "boyanmamış" : "boyalı"}?` },
+      son: (res, v) => ({ html: `<p class="ek">Payda ${n}: bütün ${n} eş parça. Pay ${p}: ${p} parça ${bos ? "boyanmamış" : "boyalı"}. ${ksF(p, n)}${v && res > 0 && v.d !== n ? ` = ${ksF(v.p, v.d)} (denk kesir)` : ""}</p>`, ses: "" }) };
+  }
+  function ksBilSekil(n, k, m, tam) {   // 2. seviye: m şerit, k boyalı (n < k < m·n). tam: tam sayılı kesirle, değilse bileşik kesirle yaz
+    const t = Math.floor(k / n), r = k % n;
+    const o = { adimOlabilir: true, html: `${ksSekil({ n, k, m })}<p class="bc-tani-soru">Her şerit bir bütün. Boyalı kısmı <mark>${tam ? "tam sayılı kesirle" : "bileşik kesirle"}</mark> yaz.</p>`,
+      ses: `Her şerit bir bütün. Boyalı kısmı ${tam ? "tam sayılı kesirle" : "bileşik kesirle"} yaz.`,
+      son: () => ({ html: `<p class="ek">Bir bütün ${n} eş parça, ${k} parça boyalı: ${ksF(k, n)} = ${ksF(r, n, t)}. ${t} şerit tamamen dolu, son şeritte ${r} parça.</p>`, ses: "" }) };
+    if (tam) return { ...o, k: `st${n}-${k}`, tur: "sekilTam", kesir: "tpd", cevap: { t, p: r, d: n }, cevapYaz: ksYaz(r, n, t), cevapHTML: ksF(r, n, t), satirSon: 2,
+      dogru: v => v.t === t && v.p === r && v.d === n,
+      adimlar: [{ ad: "tam", s: "<b>1. adım:</b> Kaç şerit <b>tamamen</b> boyalı? Bu sayı tam kısım.", sec: ksUc(t, [t + 1, k, r]), satir: 2,
+        ipucu: "Bütün parçaları boyalı olan şeritleri say.", sonra: `${t} tam. Şimdi son şeride bak: payda bir şeridin parça sayısı, pay oradaki boyalı parçalar.` }],
+      hata: v => v.d === m * n ? { h: "payda", satir: 1, m: "Payda bir bütünün parça sayısıdır: tek şeride bak." }
+        : v.d !== n ? { h: "payda", satir: 1, m: "Paydayı yeniden say: bir şerit kaç eş parça?" }
+        : v.t !== t ? { h: "tam", satir: 2, m: "Tamamen boyalı şeritleri yeniden say: tam kısım o kadar." }
+        : v.p === k ? { h: "kalan", satir: 2, m: "Pay, son şeritteki boyalı parçalar. Dolu şeritler zaten tam kısımda." }
+        : { h: "pay", satir: 1, m: "Son şeritteki boyalı parçaları yeniden say." } };
+    return { ...o, k: `sb${n}-${k}`, tur: "sekilBil", kesir: "pd", cevap: { p: k, d: n }, cevapYaz: ksYaz(k, n), cevapHTML: ksF(k, n), satirSon: 1,
+      dogru: v => v.p * n === v.d * k && v.d === n,
+      adimlar: [{ ad: "payda", s: "<b>1. adım:</b> Bir bütün (bir şerit) kaç eş parça? Bu sayı <b>payda</b>.", sec: ksUc(n, [m * n, k]), satir: 1,
+        ipucu: "Yalnız bir şeridin parçalarını say.", sonra: `Payda ${n}. Şimdi bütün şeritlerdeki boyalı parçaları say: bu sayı pay.` }],
+      hata: v => v.d === m * n ? { h: "payda", satir: 1, m: "Payda bir bütünün parça sayısıdır, bütün şeritlerin değil: tek şeride bak." }
+        : v.d !== n ? { h: "payda", satir: 1, m: "Paydayı yeniden say: bir şerit kaç eş parça?" }
+        : v.p === r ? { h: "pay", satir: 1, m: "Pay, bütün boyalı parçalar: dolu şeritleri de say." }
+        : v.p === n && v.d === k ? { h: "ters", satir: 1, m: "Pay ile paydanın yeri karıştı. Payda altta, pay üstte." }
+        : { h: "pay", satir: 1, m: "Bütün şeritlerdeki boyalı parçaları yeniden say." } };
+  }
+  function ksTam(k, n) {   // [[k/n]] → tam sayılı kesir
+    const t = Math.floor(k / n), r = k % n, y1 = r !== t ? [`bölüm ${r}, kalan ${t}`] : [`bölüm ${t + 1}, kalan ${r}`], y2 = `bölüm ${t}, kalan ${r + 1 < n ? r + 1 : r - 1}`;
+    return { k: `ta${k}/${n}`, tur: "tam", kesir: "tpd", cevap: { t, p: r, d: n }, cevapYaz: ksYaz(r, n, t), cevapHTML: ksF(r, n, t), adimOlabilir: true, satirSon: 2,
+      html: `<div class="bc-islem">${ksF(k, n)} = ${ksTamSoru}</div><p class="bc-tani-soru">Tam sayılı kesir olarak yaz.</p>`, ses: `${ksSes(k, n)}, tam sayılı kesir olarak yaz.`,
+      dogru: v => v.t === t && v.p === r && v.d === n,
+      adimlar: [{ ad: "bolme", s: `<b>1. adım:</b> Payı paydaya böl: ${k} ÷ ${n}. Bölüm kaç, kalan kaç?`, sec: shuffle([[`bölüm ${t}, kalan ${r}`, 1], [y1[0], 0], [y2, 0]].filter((x, i, a) => a.findIndex(z => z[0] === x[0]) === i)), satir: 2,
+        ipucu: `${k} içinde kaç tane ${n} var? Artan kalandır; kalan, paydadan küçük olmalı.`, sonra: "Şimdi yerleştir: bölüm tam kısma, kalan paya. Payda aynı kalır." }],
+      hata: v => v.d !== n ? { h: "payda", satir: 2, m: `Payda aynı kalır: ${n}.` }
+        : v.t === r && v.p === t ? { h: "yer", satir: 2, m: "Bölüm tam kısma, kalan paya yazılır." }
+        : v.p >= n ? { h: "bolme", satir: 2, m: "Pay paydadan küçük olmalı. Bir kez daha böl: tam kısım büyür." }
+        : { h: "bolme", satir: 2, m: `Yeniden böl: ${k} içinde kaç tane ${n} var? Artanı paya yaz.` },
+      son: () => ({ html: `<div class="bc-satir">${k} ÷ ${n} = ${t}, kalan ${r} → ${ksF(r, n, t)}</div>`, ses: "" }) };
+  }
+  function ksBil(t, r, n) {   // [[t r/n]] → bileşik kesir
+    const P = t * n + r;
+    return { k: `bi${t}-${r}/${n}`, tur: "bil", kesir: "pd", cevap: { p: P, d: n }, cevapYaz: ksYaz(P, n), cevapHTML: ksF(P, n), adimOlabilir: true, satirSon: 2,
+      html: `<div class="bc-islem">${ksF(r, n, t)} = ${ksTamSoru}</div><p class="bc-tani-soru">Bileşik kesir olarak yaz.</p>`, ses: `${ksSes(r, n, t)}, bileşik kesir olarak yaz.`,
+      dogru: v => v.p === P && v.d === n,
+      adimlar: [{ ad: "carp", s: `<b>1. adım:</b> Önce tam ile paydayı çarp: ${t} · ${n} kaç?`, sec: ksUc(t * n, [t + n, t * n + r]), satir: 2,
+        ipucu: "Tam kısım kaç bütün? Her bütün payda kadar parça.", sonra: `${t} · ${n} = ${t * n}. Şimdi payı ekle: yeni pay. Payda aynı kalır.` }],
+      hata: v => v.d !== n ? { h: "payda", satir: 2, m: `Payda aynı kalır: ${n}.` }
+        : v.p === t * n ? { h: "unut", satir: 2, m: `Tamları çevirdin; ${r} parçayı eklemeyi unutma.` }
+        : v.p === t + n + r ? { h: "carp", satir: 2, m: "Tam ile paydayı topladın; çarpman gerek: tam · payda + pay." }
+        : { h: "carp", satir: 2, m: `Tam · payda + pay: ${t} · ${n} + ${r}. Yeniden hesapla.` },
+      son: () => ({ html: `<div class="bc-satir">${t} · ${n} + ${r} = ${P} → ${ksF(P, n)}</div>`, ses: "" }) };
+  }
+  function ksGen(a, b, x, eksik) {   // genişletme: [[a/b]] = [[a·x / b·x]]; eksik "p" (pay sorulur) ya da "d" (payda sorulur)
+    const P = a * x, D = b * x, pd = eksik !== "d", cev = pd ? P : D, bil = pd ? b : a, hedef = pd ? D : P;
+    const resim = D <= 24 ? `${ksSekil({ n: b, k: a, w: 240 })}${ksSekil({ n: D, k: P, w: 240 })}<p class="ek">Parçalar küçüldü, sayısı ${x} katına çıktı; boyalı kısım aynı.</p>` : "";
+    return { k: `ge${a}/${b}x${x}${eksik}`, tur: "gen", cevap: cev, adimOlabilir: true, satirSon: 3,
+      html: `<div class="bc-islem">${ksF(a, b)} = ${pd ? ksBos("?", D) : ksBos(P, "?")}</div>`,
+      ses: pd ? `${ksSes(a, b)} eşittir ${D}'${BULUNMA(D)} kaç?` : `${ksSes(a, b)} eşittir kaçta ${P}?`,
+      adimlar: [{ ad: "kat", s: `<b>1. adım:</b> ${pd ? "Paydaya" : "Paya"} bak: ${bil} → ${hedef}. Kaç katına çıktı?`, sec: ksUc(x, [hedef - bil, hedef]), satir: 3,
+        ipucu: `${bil} ile hangi sayıyı çarparsan ${hedef} olur?`, sonra: `${bil} · ${x} = ${hedef}. ${pd ? "Payı" : "Paydayı"} da ${x} ile çarp.` }],
+      hata: v => v === (pd ? a + (D - b) : b + (P - a)) ? { h: "topla", satir: 3, m: "Genişletmede ekleme yok, çarpma var. Kaç katına çıktığına bak." }
+        : v === x && x !== cev ? { h: "carpan", satir: 3, m: `Bu, çarptığımız sayı. ${pd ? "Payı" : "Paydayı"} da bu sayıyla çarp.` }
+        : v === (pd ? a : b) ? { h: "ayni", satir: 3, m: `${pd ? "Payda" : "Pay"} değiştiyse ${pd ? "pay" : "payda"} da değişir: ikisi de aynı sayıyla çarpılır.` }
+        : { h: "genhesap", satir: 3, m: `Önce kaç katına çıktığını bul: ${bil} · ? = ${hedef}. Sonra ${pd ? "payı" : "paydayı"} da o sayıyla çarp.` },
+      son: () => ({ html: `<div class="bc-satir">${ksF(a, b)} = ${ksF(P, D)}</div><p class="ek">Üstü ve altı ${x} ile çarptık: ${a} · ${x} = ${P}, ${b} · ${x} = ${D}.</p>${resim}`, ses: "" }) };
+  }
+  function ksSade(a, b, x, eksik) {   // sadeleştirme: [[a·x / b·x]] → [[a/b]] (a/b en sade). eksik "p": [[P/D]] = [[?/b]]; yoksa en sade hâl kutulara
+    const P = a * x, D = b * x, resim = D <= 24 ? `${ksSekil({ n: D, k: P, w: 240 })}${ksSekil({ n: b, k: a, w: 240 })}<p class="ek">İki şerit aynı kısmı gösteriyor: denk kesir.</p>` : "";
+    const son = () => ({ html: `<div class="bc-satir">${ksF(P, D)} = ${ksF(a, b)}</div><p class="ek">Üstü ve altı ${x} ile böldük: ${P} ÷ ${x} = ${a}, ${D} ÷ ${x} = ${b}. ${a === 1 ? "Pay 1 oldu:" : `${a} ve ${b} artık birlikte bölünemez:`} en sade hâl.</p>${resim}`, ses: "" });
+    if (eksik) return { k: `se${P}/${D}`, tur: "sadeEksik", cevap: a, adimOlabilir: true, satirSon: 4, son,
+      html: `<div class="bc-islem">${ksF(P, D)} = ${ksBos("?", b)}</div>`, ses: `${ksSes(P, D)} eşittir ${b}'${BULUNMA(b)} kaç?`,
+      adimlar: [{ ad: "kat", s: `<b>1. adım:</b> Paydaya bak: ${D} → ${b}. Kaça bölündü?`, sec: ksUc(x, [D - b, b]), satir: 4,
+        ipucu: `${D} sayısını hangi sayıya bölersen ${b} olur?`, sonra: `${D} ÷ ${x} = ${b}. Payı da aynı sayıya böl.` }],
+      hata: v => v === P - (D - b) ? { h: "cikar", satir: 4, m: "Sadeleştirmede çıkarma yok, bölme var. Payda kaça bölündüyse pay da o sayıya bölünür." }
+        : v === P ? { h: "ayni", satir: 4, m: "Payda küçüldüyse pay da küçülür: ikisi de aynı sayıya bölünür." }
+        : v === x && x !== a ? { h: "carpan", satir: 4, m: "Bu, böldüğümüz sayı. Payı da bu sayıya böl." }
+        : { h: "bol", satir: 4, m: `Önce paydanın kaça bölündüğünü bul: ${D} ÷ ? = ${b}. Sonra payı da o sayıya böl.` } };
+    const yan = [2, 3, 5, 7, 4, 6, 9].filter(y => y !== x && !(P % y === 0 && D % y === 0)).slice(0, 2);
+    return { k: `sa${P}/${D}`, tur: "sade", kesir: "pd", cevap: { p: a, d: b }, cevapYaz: ksYaz(a, b), cevapHTML: ksF(a, b), adimOlabilir: true, satirSon: 4, son,
+      html: `<div class="bc-islem">${ksF(P, D)} = ${ksTamSoru}</div><p class="bc-tani-soru">En sade hâlini yaz.</p>`, ses: `${ksSes(P, D)} kesrinin en sade hâlini yaz.`,
+      dogru: v => v.p === a && v.d === b,
+      adimlar: [{ ad: "bolen", s: `<b>1. adım:</b> ${P} ve ${D} birlikte hangi sayıya tam bölünür?`, sec: shuffle([[String(x), 1], ...yan.map(y => [String(y), 0])]), satir: 4,
+        ipucu: "Önce 2, 3 ve 5'i dene: ikisi de tam bölünüyor mu?", sonra: `Şimdi pay ve paydayı ${x} sayısına böl. Sonra bak: tekrar bölünür mü?` }],
+      hata: v => v.p === P && v.d === D ? { h: "bol", satir: 4, m: "Kesri aynen yazdın. Üstü ve altı aynı sayıya böl." }
+        : v.p * D === v.d * P && v.p < P && ebob(v.p, v.d) > 1 ? { h: "yarim", satir: 4, m: `Denk ama en sade değil: ${v.p} ve ${v.d} yine birlikte bölünür. Bir daha böl.` }
+        : v.p * D === v.d * P && v.p > P ? { h: "genis", satir: 4, m: "Bu genişletme oldu. Sadeleştirmede çarpmayız, böleriz." }
+        : P - v.p === D - v.d && v.p > 0 && v.p < P ? { h: "cikar", satir: 4, m: "Sadeleştirmede çıkarma yok, bölme var: üstü ve altı aynı sayıya böl." }
+        : v.p === b && v.d === a ? { h: "ters", satir: 1, m: "Pay ile paydanın yeri karıştı. Pay üstte kalır." }
+        : { h: "bol", satir: 4, m: "Pay ve paydayı aynı sayıya böl. İkisini de kontrol et: tam bölünüyor mu?" } };
+  }
+  function ksTurUret(no, k) {
+    const yasak = new Set(k.son), l = [], al = new Set();
+    const ekle = q => { if (!q || yasak.has(q.k) || al.has(q.k)) return false; al.add(q.k); l.push(q); return true; };
+    const n_ = (f, m) => { let d = 0; const h = l.length + m; while (l.length < h && d++ < 200) ekle(f()); };
+    const parca = bos => () => { const n = bcRast(2, 10), kk = bcRast(1, n - 1); return ksParca(n, kk, bos, Math.random() < .5 ? "daire" : "serit"); };
+    const sekil = tam => () => { const n = bcRast(2, 5), m = n <= 3 ? 3 : 2; let kk; do kk = bcRast(n + 1, m * n - 1); while (kk % n === 0); return ksBilSekil(n, kk, m, tam); };
+    const tamS = () => { const n = bcRast(2, 9), t = bcRast(1, 4), r = bcRast(1, n - 1); return ksTam(t * n + r, n); };
+    const bilS = () => { const n = bcRast(2, 9), t = bcRast(1, 4), r = bcRast(1, n - 1); return ksBil(t, r, n); };
+    const indir = () => { for (;;) { const b = bcRast(2, 9), a = bcRast(1, b - 1); if (ebob(a, b) === 1) return [a, b]; } };
+    const gen = () => { const [a, b] = indir(), x = bcRast(2, 6); return b * x <= 54 ? ksGen(a, b, x, a >= 2 && Math.random() < .3 ? "d" : "p") : null; };
+    // Paydayı 10 ya da 100 yap (u1k4'ün "Paydayı 10, 100, 1000 yap" kavramına hazırlık)
+    const gen10 = () => { const [a, b, D] = pick([[1, 2, 10], [1, 5, 10], [2, 5, 10], [3, 5, 10], [4, 5, 10], [1, 2, 100], [1, 4, 100], [3, 4, 100], [2, 5, 100], [1, 20, 100], [3, 20, 100], [7, 20, 100], [1, 25, 100], [2, 25, 100], [1, 50, 100], [9, 50, 100], [3, 10, 100], [7, 10, 100]]); return ksGen(a, b, D / b, "p"); };
+    const sade = e => () => { const [a, b] = indir(), x = bcRast(2, 5); return b * x <= 45 ? ksSade(a, b, x, e) : null; };
+    if (no === 1) { n_(parca(false), 6); n_(parca(true), 2); }
+    else if (no === 2) { n_(sekil(true), 2); n_(sekil(false), 1); n_(tamS, 2); n_(bilS, 2); n_(parca(false), 1); }
+    else if (no === 3) { n_(gen, 4); n_(gen10, 2); n_(() => Math.random() < .5 ? tamS() : bilS(), 2); }
+    else { n_(sade(), 4); n_(sade("p"), 2); n_(gen, 2); }
+    while (l.length < BC_TUR) l.push(parca(false)());
+    const L = shuffle(l.slice(0, BC_TUR)), asil = { 1: "parca", 2: "sekilTam", 3: "gen", 4: "sade" }[no];
+    const i0 = L.findIndex(q => q.tur === asil && !q.bos); if (i0 > 0) [L[0], L[i0]] = [L[i0], L[0]];   // ilk soru seviyenin asıl türünden
+    return L;
+  }
+  const ksEs = (...p) => `<div class="bc-satir">${p.join(' <span class="bc-op">=</span> ')}</div>`;
+  const ksPd = (p, d, vurgu) => `<span class="kesir-w"><span class="kesir"><span${vurgu === "p" ? ' class="ks-vurgu"' : ""}>${p}</span><span${vurgu === "d" ? ' class="ks-vurgu"' : ""}>${d}</span></span></span>`;
+  const BC_ANLAT_KESIR = {
+    1: () => [
+      { s: "Merhaba, ben Pisi! Bir bütünü <mark>eş parçalara</mark> bölelim. Bu şerit beş eş parça.", satir: 1, g: ksSekil({ n: 5, k: 0 }) },
+      { s: "İki parçayı boyadım. <mark>Payda</mark>, bütünün kaç eş parça olduğunu söyler: beş. Payda altta durur.", satir: 1, g: ksSekil({ n: 5, k: 2 }) + bcBuyukYaz(ksPd(2, 5, "d")) },
+      { s: "<mark>Pay</mark>, kaç parça aldığımızı söyler: iki. Pay üstte durur. Okunuşu: <mark>beşte iki</mark>.", satir: 1, g: ksSekil({ n: 5, k: 2 }) + bcBuyukYaz(ksPd(2, 5, "p")) },
+      { s: "Soruyu dikkatle oku. <mark>Boyanmayan</mark> kısım sorulursa boyasız parçaları sayarsın: beşte üç.", satir: 1, g: ksSekil({ n: 5, k: 2 }) + bcBuyukYaz(ksF(3, 5)) },
+      { s: "Pizza da olur. Altı eş dilimden biri yendi: <mark>altıda bir</mark>.", satir: 1, g: ksSekil({ n: 6, k: 1, tip: "daire" }) + bcBuyukYaz(ksF(1, 6)) }],
+    2: () => [
+      { s: "Bazen boyalı kısım <mark>bir bütünden fazla</mark>. İki şerit var, her biri dört eş parça.", satir: 2, g: ksSekil({ n: 4, k: 7, m: 2 }) },
+      { s: "Bir bütün dört parça: <mark>payda dört</mark>. Yedi parça boyalı: dörtte yedi. Pay paydadan büyük; buna <mark>bileşik kesir</mark> denir.", satir: 2, g: ksSekil({ n: 4, k: 7, m: 2 }) + bcBuyukYaz(ksF(7, 4)) },
+      { s: "Bir şerit tamamen dolu: <mark>bir tam</mark>. Öbüründe dört parçadan üçü boyalı: bir tam dörtte üç. Buna <mark>tam sayılı kesir</mark> denir.", satir: 2, g: ksSekil({ n: 4, k: 7, m: 2 }) + bcBuyukYaz(`${ksF(7, 4)} = ${ksF(3, 4, 1)}`) },
+      { s: "Hesapla da bulursun: <mark>yediyi dörde böl</mark>. Bölüm bir, kalan üç. Bölüm tam, kalan pay, payda aynı.", satir: 2, g: bcBuyukYaz(`7 ÷ 4 = 1, kalan 3`) + `<div class="bc-satir">${ksF(3, 4, 1)}</div>` },
+      { s: "Geri çevirirken: <mark>tam çarpı payda, artı pay</mark>. Bir çarpı dört, dört. Dört artı üç, yedi. Dörtte yedi.", satir: 2, g: bcBuyukYaz(`1 · 4 + 3 = 7`) + ksEs(ksF(3, 4, 1), ksF(7, 4)) }],
+    3: () => [
+      { s: "Şimdi denk kesir. Şeridin yarısı boyalı: <mark>ikide bir</mark>.", satir: 3, g: ksSekil({ n: 2, k: 1 }) + bcBuyukYaz(ksF(1, 2)) },
+      { s: "Her parçayı ikiye böldüm. Artık dört parça var, ikisi boyalı. <mark>Boyalı kısım değişmedi!</mark>", satir: 3, g: ksSekil({ n: 2, k: 1 }) + ksSekil({ n: 4, k: 2 }) },
+      { s: "Yani ikide bir, dörtte ikiye eşit. <mark>Üstü ve altı aynı sayıyla çarptık</mark>: ikiyle. Buna genişletme denir.", satir: 3, g: ksEs(ksF(1, 2), ksPd("1 · 2", "2 · 2"), ksF(2, 4)) },
+      { s: "Soru böyle gelir: ikide bir, onda kaç? Önce paydaya bak: <mark>ikiden ona, beş katı</mark>. Payı da beşle çarp: beş.", satir: 3, g: ksEs(ksF(1, 2), ksBos("?", 10)) + bcBuyukYaz("2 · 5 = 10 → 1 · 5 = 5") },
+      { s: "Dikkat: genişletmede <mark>ekleme yok, çarpma var</mark>. Paydaya sekiz eklenmedi, beşle çarpıldı.", satir: 3, g: ksEs(ksF(1, 2), ksF(5, 10)) }],
+    4: () => [
+      { s: "Sadeleştirme genişletmenin tersi: <mark>üstü ve altı aynı sayıya böl</mark>.", satir: 4, g: bcBuyukYaz(ksF(6, 9)) },
+      { s: "Altı ve dokuz birlikte hangi sayıya bölünür? <mark>Üçe</mark>. Altı bölü üç, iki. Dokuz bölü üç, üç.", satir: 4, g: ksEs(ksF(6, 9), ksPd("6 ÷ 3", "9 ÷ 3"), ksF(2, 3)) },
+      { s: "İki ve üç artık birlikte bölünemez. Kesir <mark>en sade hâlinde</mark>. Şeritte de dokuzda altı ile üçte iki <mark>aynı kısmı</mark> gösterir.", satir: 4, g: ksSekil({ n: 9, k: 6 }) + ksSekil({ n: 3, k: 2 }) },
+      { s: "Ortak böleni ararken önce <mark>iki, üç ve beşi</mark> dene. Bir kez bölmek yetmeyebilir: <mark>tekrar bak</mark>.", satir: 4, g: ksEs(ksF(12, 16), ksF(6, 8), ksF(3, 4)) },
+      { s: "Bu seviyede genişletme de gelir. Sayılar büyüyorsa <mark>çarp</mark>, küçülüyorsa <mark>böl</mark>.", satir: 3, g: ksEs(ksF(2, 3), ksBos("?", 12)) + ksEs(ksF(8, 12), ksBos("?", 3)) }]
+  };
   const bcTbYaz = (s, g) => bcBuyukYaz(s) + (g || "");
   const BC_ANLAT_TABLO = {
     1: () => [
@@ -1191,7 +1392,7 @@
 
   function bcTur(root, si) {
     bcYer(si);
-    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = sv.tani ? bcTaniUret() : sv.kelime ? dtTaniUret() : sv.uzak ? uzTurUret(sv.no, k0) : sv.genel === "tablo" ? tbTurUret(sv.no, k0) : sv.genel === "carpma" ? cpTurUret(sv.no, k0) : bcTurUret(sv.no, k0);
+    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = sv.tani ? bcTaniUret() : sv.kelime ? dtTaniUret() : sv.uzak ? uzTurUret(sv.no, k0) : sv.genel === "tablo" ? tbTurUret(sv.no, k0) : sv.genel === "carpma" ? cpTurUret(sv.no, k0) : sv.genel === "kesir" ? ksTurUret(sv.no, k0) : bcTurUret(sv.no, k0);
     const st = { i: 0, sonuc: [], t0: simdi() };
     KAYIT.olay("beceri-basla", { seviye: sv.no });
     const ciz = () => {
@@ -1318,6 +1519,9 @@
       const q = liste[st.i], ad = bcAdimDurum(bcKayit.get(), sv.no), t0 = simdi();
       const adimlar = ad.acik ? q.adimlar : [], adimVar = adimlar.length > 0;
       let tries = 0, bitti = false, adimIlk = true, hata = [], buf = "", temizle = false;
+      // Kesir cevabı (Kesir parçaları becerisi): q.kesir "pd" (pay, payda) ya da "tpd" (tam, pay, payda) kutuları; "↓ Paydaya geç" tuşu ya da kutuya dokunarak geçilir
+      const KM = q.kesir, KS = KM === "tpd" ? ["t", "p", "d"] : ["p", "d"], KAD = { t: "tam kısım", p: "pay", d: "payda" };
+      let kb = { t: "", p: "", d: "" }, akt = KS[0], sonV = null;
       root.innerHTML = `<div class="stage bc-stage"><div class="progress"><span>Soru ${st.i + 1} / ${liste.length}</span><div class="bar"><i style="width:${(st.i + 1) / liste.length * 100}%"></i></div></div>
         <div class="kicker">Beceri Atölyesi · ${sv.no}. seviye: ${esc(sv.ad)}</div>
         <div class="bc-govde"><div class="bc-sol">${q.html}
@@ -1356,21 +1560,26 @@
           SES.konus(`Kartın ${a.satir}. satırına bak. ${a.ipucu}`);
         });
       };
-      const yazCiz = () => { txt.textContent = buf.replace(/^-/, "−"); };
+      const kbCiz = () => {
+        txt.innerHTML = `<span class="ks-giris">${KM === "tpd" ? `<b class="ks-kutu ks-tam${akt === "t" ? " akt" : ""}" data-kb="t" aria-label="tam kısım">${kb.t}</b>` : ""}<span class="ks-k"><b class="ks-kutu${akt === "p" ? " akt" : ""}" data-kb="p" aria-label="pay">${kb.p}</b><i class="ks-cizgi"></i><b class="ks-kutu${akt === "d" ? " akt" : ""}" data-kb="d" aria-label="payda">${kb.d}</b></span></span>`;
+        const sk = $(".kp-k[data-k='sonraki']", root); if (sk) sk.textContent = akt === "t" ? "→ Paya geç" : akt === "p" ? "↓ Paydaya geç" : KM === "tpd" ? "↑ Tama dön" : "↑ Paya dön";
+      };
+      const yazCiz = () => { if (KM) return kbCiz(); txt.textContent = buf.replace(/^-/, "−"); };
       const bitir = res => {
-        bitti = true; buf = String(q.cevap); yazCiz(); ekran.classList.remove("yanlis"); ekran.classList.add(res === 0 ? "goster" : "dogru");
+        bitti = true; if (KM) { akt = null; if (res === 0 || !sonV) kb = { t: String(q.cevap.t || ""), p: String(q.cevap.p), d: String(q.cevap.d) }; } else buf = String(q.cevap);
+        yazCiz(); ekran.classList.remove("yanlis"); ekran.classList.add(res === 0 ? "goster" : "dogru");
         $$(".kp-k, .kp-ok", root).forEach(b => b.disabled = true); yak(q.satirSon);
-        const so = $(".bc-soru", root); if (so) { so.innerHTML = bcSay(q.cevap); so.classList.add("tamam"); }
+        const so = $(".bc-soru", root); if (so) { so.innerHTML = q.cevapHTML || bcSay(q.cevap); so.classList.add("tamam"); }
         const sure = Math.round((simdi() - t0) / 1000), hizli = res === 1 && q.hizliSn && !adimVar && sure <= q.hizliSn;
         if (hizli) st.hizli = (st.hizli || 0) + 1;
         const ovgu = hizli ? pick(["Hızlı ve doğru! Bu çarpım artık aklında.", "Doğru, hem de hızlı!"]) : res === 1 ? pick(["Doğru! Kuralı dikkatle uyguladın.", "Doğru! Acele etmeden düşündün.", "Doğru! Kartı iyi kullandın."]) : res === 2 ? pick(["Doğru! İpucunu iyi kullandın.", "Doğru! İkinci denemede buldun, pes etmedin."]) : "Olsun, şimdi birlikte gördük.";
-        const sn = q.son(res);
+        const sn = q.son(res, sonV);
         fb.hidden = false; fb.className = res === 0 ? "fb show" : "fb ok";
-        fb.innerHTML = `<div><b>${ovgu}</b>${res === 0 ? ` Doğru cevap: <b class="dc">${sayiYaz(q.cevap)}</b>` : ""}</div>`;
+        fb.innerHTML = `<div><b>${ovgu}</b>${res === 0 ? ` Doğru cevap: <b class="dc">${q.cevapHTML || sayiYaz(q.cevap)}</b>` : ""}</div>`;
         $(".bc-alt", root).innerHTML = sn.html || ""; bcYuruBaslat(root);
         if (res > 0) SES.konus(`${ovgu} ${sn.ses || ""}`.trim());
         st.sonuc[st.i] = { r: res, h: hata[0] || null, adim: adimVar ? (adimIlk ? 1 : 0) : null };
-        KAYIT.olay("beceri-soru", { seviye: sv.no, tur: q.tur, soru: q.ses.replace(/ kaç\?$/, ""), cevap: q.cevap, sonuc: res, hata: hata.length ? hata.join(",") : undefined, adimli: adimVar, sureSn: sure });
+        KAYIT.olay("beceri-soru", { seviye: sv.no, tur: q.tur, soru: q.ses.replace(/ kaç\?$/, ""), cevap: q.cevapYaz || q.cevap, sonuc: res, hata: hata.length ? hata.join(",") : undefined, adimli: adimVar, sureSn: sure });
         const kk = bcKayit.get(), a2 = bcAdimDurum(kk, sv.no);
         if (adimVar) { a2.son = [...a2.son, adimIlk && res === 1 ? 1 : 0].slice(-BC_ADIM_KAPAN); if (a2.son.length >= BC_ADIM_KAPAN && a2.son.every(x => x === 1)) { a2.acik = false; a2.nson = []; st.adimKapandi = true; KAYIT.olay("beceri-adim", { seviye: sv.no, durum: "kapandi" }); } }
         else if (!ad.acik && q.adimOlabilir) { a2.nson = [...a2.nson, res === 1 ? 1 : 0].slice(-BC_ADIM_PENCERE); if (a2.nson.filter(x => x === 0).length >= BC_ADIM_HATA) { a2.acik = true; a2.son = []; a2.nson = []; st.adimAcildi = true; KAYIT.olay("beceri-adim", { seviye: sv.no, durum: "acildi" }); } }
@@ -1384,9 +1593,18 @@
       };
       const kontrol = () => {
         if (bitti) return;
-        if (!buf || buf === "-") { fb.hidden = false; fb.className = "fb hint"; fb.innerHTML = "<div><b>Önce cevabını yaz.</b> Tuşlara dokunarak sayıyı yaz.</div>"; return; }
-        const v = parseInt(buf, 10);
-        if (v === q.cevap) return bitir(tries === 0 ? 1 : 2);
+        let v;
+        if (KM) {
+          const eks = KS.filter(x => !kb[x]);
+          if (eks.length) { akt = eks[0]; kbCiz(); fb.hidden = false; fb.className = "fb hint"; fb.innerHTML = `<div><b>Önce kutuları doldur.</b> Boş kalan: ${eks.map(x => KAD[x]).join(" ve ")}.</div>`; return; }
+          v = { t: +kb.t || 0, p: +kb.p, d: +kb.d };
+          if (v.d === 0) { akt = "d"; kbCiz(); fb.hidden = false; fb.className = "fb hint"; fb.innerHTML = "<div><b>Payda 0 olamaz!</b> Bütünü kaç eş parçaya böldüğümüzü yaz.</div>"; SES.konus("Payda sıfır olamaz!"); return; }
+          if (q.dogru(v)) { sonV = v; return bitir(tries === 0 ? 1 : 2); }
+        } else {
+          if (!buf || buf === "-") { fb.hidden = false; fb.className = "fb hint"; fb.innerHTML = "<div><b>Önce cevabını yaz.</b> Tuşlara dokunarak sayıyı yaz.</div>"; return; }
+          v = parseInt(buf, 10);
+          if (q.dogru ? q.dogru(v) : v === q.cevap) return bitir(tries === 0 ? 1 : 2);
+        }
         const h = q.hata(v); hata.push(h.h); tries++;
         ekran.classList.add("shake", "yanlis"); setTimeout(() => ekran.classList.remove("shake"), 400); yak(h.satir);
         if (tries >= 2) return bitir(0);
@@ -1396,6 +1614,16 @@
       const bas = t => {
         if (bitti) return;
         if (t === "ok") return kontrol();
+        if (KM) {
+          if (temizle) { temizle = false; kb = { t: "", p: "", d: "" }; akt = KS[0]; }
+          const i = KS.indexOf(akt);
+          if (t === "sil") { if (!kb[akt] && i > 0) akt = KS[i - 1]; else kb[akt] = kb[akt].slice(0, -1); }
+          else if (t === "sonraki") akt = KS[(i + 1) % KS.length];
+          else if (t === "onceki") akt = KS[(i - 1 + KS.length) % KS.length];
+          else if (KS.includes(t)) akt = t;
+          else if (/^\d$/.test(t) && kb[akt].length < 3) kb[akt] = (kb[akt] === "0" ? "" : kb[akt]) + t;
+          ekran.classList.remove("yanlis"); return kbCiz();
+        }
         if (temizle) { temizle = false; buf = ""; }
         if (t === "sil") buf = buf.slice(0, -1);
         else if (t === "−" || t === "-") buf = buf.startsWith("-") ? buf.slice(1) : "-" + buf;
@@ -1403,8 +1631,15 @@
         ekran.classList.remove("yanlis"); yazCiz();
       };
       $$(".kp-k[data-k=',']", root).forEach(b => b.remove());
+      if (KM) {   // eksi tuşu yerine "↓ Paydaya geç"; kutuya dokununca o kutu seçilir
+        const ek = $(".kp-k[data-k='−']", root); ek.dataset.k = "sonraki"; ek.classList.remove("kp-eksi"); ek.classList.add("ks-gec");
+        $(".kp-imlec", root).hidden = true; ekran.classList.add("ks-ekran");
+        txt.addEventListener("click", e => { const b = e.target.closest("[data-kb]"); if (b && !bitti) bas(b.dataset.kb); });
+        kbCiz();
+      }
       $(".kp-tus", root).addEventListener("click", e => { const b = e.target.closest("[data-k]"); if (b && !b.disabled) bas(b.dataset.k); });
-      ekran.addEventListener("keydown", e => { const m = { Enter: "ok", Backspace: "sil" }[e.key] || e.key; if (/^[\d\-−]$/.test(m) || m === "ok" || m === "sil") { e.preventDefault(); bas(m); } });
+      ekran.addEventListener("keydown", e => { const m = { Enter: "ok", Backspace: "sil", ...(KM ? { ArrowDown: "sonraki", ArrowRight: "sonraki", Tab: "sonraki", ArrowUp: "onceki", ArrowLeft: "onceki", "/": "sonraki" } : {}) }[e.key] || e.key;
+        if (/^\d$/.test(m) || (!KM && /^[\-−]$/.test(m)) || m === "ok" || m === "sil" || m === "sonraki" || m === "onceki") { e.preventDefault(); bas(m); } });
       ekran.addEventListener("click", () => ekran.focus());
       $("[data-bc-ileri]", root).onclick = () => { SES.dur(); if (st.i < liste.length - 1) { st.i++; ciz(); root.scrollIntoView({ block: "start", behavior: "smooth" }); } else turSonu(); };
       $("[data-bc-bitir]", root).onclick = () => { SES.dur(); bcAna(root); };

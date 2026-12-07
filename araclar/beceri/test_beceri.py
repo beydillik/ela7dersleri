@@ -324,13 +324,27 @@ with sync_playwright() as pw:
     # ---- Animasyon ve Beceri sayfası: sırayla tekrar (mat1: beceri; fen1: animasyonlar)
     ok("başlıkta 🎬 Animasyon ve Beceri", "Animasyon ve Beceri" in page.inner_text(".head-actions"))
     page.click(".head-actions a[href='#animasyon']"); page.wait_for_timeout(1500)
-    ok("sayfada beş beceri satırı (u1k1 Artı ve eksi, u1k3 Uzaklık, u1k6 toplama, u1k7 Çarpım tablosu ve Çarpma ve bölmede işaret) ve 'Sırayla tekrar et'", page.locator("[data-sbeceri]").count() == 5 and page.locator("[data-sbeceri='isaret']").count() == 1 and page.locator("[data-sbeceri='uzaklik']").count() == 1 and page.locator("[data-sira]").count() == 1)
+    ok("sayfada altı beceri satırı (u1k1 Artı ve eksi, u1k2 Kesir parçaları, u1k3 Uzaklık, u1k6 toplama, u1k7 Çarpım tablosu ve Çarpma ve bölmede işaret) ve 'Sırayla tekrar et'", page.locator("[data-sbeceri]").count() == 6 and page.locator("[data-sbeceri='kesir']").count() == 1 and page.locator("[data-sbeceri='isaret']").count() == 1 and page.locator("[data-sbeceri='uzaklik']").count() == 1 and page.locator("[data-sira]").count() == 1)
     page.click("[data-sira]"); atla(page)
     ok("sırayla tekrar önce Artı ve eksi turunu açtı (kelimeden sayıya)", page.locator(".bc-kelime").count() == 1, page.inner_text("#panel")[:120])
     for i in range(8):
         kelime_coz(page); page.click("[data-bc-ileri]"); page.wait_for_timeout(250)
     page.wait_for_timeout(400)
-    ok("tur sonunda 'Sıradaki: Beceri: Uzaklığı zıplayarak say' ve 1 / 8", page.locator(".sira-ileri").count() == 1 and "Uzaklığı" in page.inner_text(".sira-ileri") and "1 / 8" in page.inner_text(".sira-say"), page.inner_text(".sira-ileri") if page.locator(".sira-ileri").count() else page.inner_text("#panel")[:200])
+    ok("tur sonunda 'Sıradaki: Beceri: Kesir parçaları' ve 1 / 9", page.locator(".sira-ileri").count() == 1 and "Kesir parçaları" in page.inner_text(".sira-ileri") and "1 / 9" in page.inner_text(".sira-say"), page.inner_text(".sira-ileri") if page.locator(".sira-ileri").count() else page.inner_text("#panel")[:200])
+    page.click(".sira-ileri"); atla(page)
+    ok("sırayla tekrar Kesir parçaları turunu açtı (şekil + kutular)", page.locator(".bc-sol .ks-sekil").count() == 1, page.inner_text("#panel")[:120])
+    for i in range(8):   # 1. seviye: adım (payda) → kutulara pay / payda
+        page.wait_for_timeout(420)
+        b = page.locator(".bc-adim .opt[data-bd='1']:not([disabled])")
+        if b.count(): b.click(); page.wait_for_timeout(450)
+        sek = page.locator(".bc-sol .ks-sekil svg"); n, k = sek.locator(".ks-p").count(), sek.locator(".ks-p.on").count()
+        p = n - k if "Boyanmayan" in page.inner_text(".bc-sol .bc-tani-soru") else k
+        for ch in str(p): page.click(f".kp-k[data-k='{ch}']")
+        page.click(".kp-k[data-k='sonraki']")
+        for ch in str(n): page.click(f".kp-k[data-k='{ch}']")
+        page.click(".kp-ok"); page.wait_for_timeout(200); page.click("[data-bc-ileri]"); page.wait_for_timeout(250)
+    page.wait_for_timeout(400)
+    ok("Kesir turu sonunda 'Sıradaki: Beceri: Uzaklığı zıplayarak say' ve 2 / 9", page.locator(".sira-ileri").count() == 1 and "Uzaklığı" in page.inner_text(".sira-ileri") and "2 / 9" in page.inner_text(".sira-say"), page.inner_text(".sira-say") if page.locator(".sira-say").count() else page.inner_text("#panel")[:200])
     page.click(".sira-ileri"); atla(page)
     ok("sırayla tekrar Uzaklık turunu açtı (zıplama)", page.locator(".bz-soru").count() == 1, page.inner_text("#panel")[:120])
     for i in range(8):   # 1. seviye: başlangıca (0) dokun, birer birer zıpla, uzaklığı yaz (adım kapandıysa doğrudan yaz)
@@ -341,13 +355,13 @@ with sync_playwright() as pw:
         for ch in str(abs(v)): page.click(f".kp-k[data-k='{ch}']")
         page.click(".kp-ok"); page.wait_for_timeout(200); page.click("[data-bc-ileri]"); page.wait_for_timeout(250)
     page.wait_for_timeout(400)
-    ok("Uzaklık turu sonunda 'Sıradaki: Beceri: Toplama' ve 2 / 8", page.locator(".sira-ileri").count() == 1 and "Toplama" in page.inner_text(".sira-ileri") and "2 / 8" in page.inner_text(".sira-say"), page.inner_text(".sira-say") if page.locator(".sira-say").count() else page.inner_text("#panel")[:200])
+    ok("Uzaklık turu sonunda 'Sıradaki: Beceri: Toplama' ve 3 / 9", page.locator(".sira-ileri").count() == 1 and "Toplama" in page.inner_text(".sira-ileri") and "3 / 9" in page.inner_text(".sira-say"), page.inner_text(".sira-say") if page.locator(".sira-say").count() else page.inner_text("#panel")[:200])
     page.click(".sira-ileri"); atla(page)
     ok("sırayla tekrar toplama turunu açtı", page.locator(".bc-islem").count() == 1)
     for i in range(8):
         soru_coz(page); page.click("[data-bc-ileri]"); page.wait_for_timeout(250)
     page.wait_for_timeout(400)
-    ok("tur sonunda 'Sıradaki: u1k6 animasyonu' ve sayaç 3 / 8 (5 beceri, u1k6, 2 İşlem Dedektifi parçası)", page.locator(".sira-ileri").count() == 1 and "Tam Sayılarla Toplama" in page.inner_text(".sira-ileri") and "3 / 8" in page.inner_text(".sira-say"), page.inner_text(".sira-say") if page.locator(".sira-say").count() else "")
+    ok("tur sonunda 'Sıradaki: u1k6 animasyonu' ve sayaç 4 / 9 (6 beceri, u1k6, 2 İşlem Dedektifi parçası)", page.locator(".sira-ileri").count() == 1 and "Tam Sayılarla Toplama" in page.inner_text(".sira-ileri") and "4 / 9" in page.inner_text(".sira-say"), page.inner_text(".sira-say") if page.locator(".sira-say").count() else "")
     page.click(".sira-ileri"); page.wait_for_timeout(1500)
     ok("sıradaki parça u1k6 Hızlı Tekrar (5 bölüm)", "u1k6" in page.url and page.locator("[data-hz-bas]").count() == 6, page.url)
     page.goto(f"{URL}/fen1/#animasyon"); page.wait_for_timeout(2500)
@@ -369,7 +383,7 @@ with sync_playwright() as pw:
     tur = [e["olay"] for e in ev]
     ok("olaylar: beceri-ac, beceri-basla, beceri-soru, beceri-adim-sec, beceri-tur, beceri-adim", all(t in tur for t in ["beceri-ac", "beceri-basla", "beceri-soru", "beceri-adim-sec", "beceri-tur", "beceri-adim"]))
     bs = [e for e in ev if e["olay"] == "beceri-soru"]
-    ok("beceri-soru: bolum=beceri, konu=beceri, bc alanı, hata alanı", all(e["bolum"] == "beceri" and e["konu"] == "beceri" and e.get("bc") in ("toplama", "isaret", "uzaklik") for e in bs) and any(e.get("hata") == "isaret" and e.get("bc") == "toplama" for e in bs))
+    ok("beceri-soru: bolum=beceri, konu=beceri, bc alanı, hata alanı", all(e["bolum"] == "beceri" and e["konu"] == "beceri" and e.get("bc") in ("toplama", "isaret", "uzaklik", "kesir") for e in bs) and any(e.get("hata") == "isaret" and e.get("bc") == "toplama" for e in bs))
 
     # ---- Dar ekran
     page.set_viewport_size({"width": 390, "height": 800}); page.wait_for_timeout(300)
