@@ -693,6 +693,21 @@
     { n: 4, b: "Bölme: içinde kaç tane sığar? Koru, çevir, ters çevir.", k: "Birinci sayıyı koru, ÷ yerine · yaz, ikinci sayıyı ters çevir: pay ile payda yer değiştirir, işaret aynı kalır.", o: fx("[[4/9]] ÷ [[7/3]] = [[4/9]] · [[3/7]]") },
     { n: 5, b: "Çarpma ve bölmede önce işaret, sonra kesir.", k: "Aynı işaret → artı, farklı işaret → eksi. Toplamada başka kural (2. satır).", o: fx("([[-1/2]]) ÷ [[2/3]] = [[-3/4]]") }
   ];
+  // Üs = kaç kere çarpılır (u1k10 Üslü İfadeler'in önünde; 7 Aralık 2026). Ela'nın beklenen hatası: 5⁴ = 5 · 4 (üssü çarpan sanmak). Yalnız u1k10'un hazırladığı:
+  // üslü yazılış (taban, üs), değer (uzun yaz, art arda çarp), 1/0/üs 1, eksi tabanda eksileri say, parantez yoksa eksi dışarıda, kesrin kuvveti.
+  // Kart sözleri u1k10 akılda kalsın'larıyla aynı ("Kaç kere çarpıldı? Üste yaz", "Taban altta, üs üstte", "5⁴, 5 · 4 değildir!", "1 hep 1, 0 hep 0",
+  // "Çift üs artı, tek üs eksi", "Parantez yoksa eksi dışarıda", "Pay da payda da kuvvetlenir"). "Kaç kere çarpıldı" hep çarpılan sayının kaç tane olduğu (çarpı işaretleri değil).
+  const BC_SEV_US = [
+    { no: 1, ad: "Kaç kere çarpıldı?", genel: "us", satir: [1, 2], ornek: fx("5 · 5 · 5 = 5[[u:3]] = 125"), aciklama: "Üs, tabanın kaç kere çarpıldığını söyler. Uzun yaz, ikişer ikişer çarp. Arada düz çarpma da gelir: 5 · 3 ile 5[[u:3]] farklı!" },
+    { no: 2, ad: "Eksi taban: eksileri say", genel: "us", satir: [2, 3], ornek: fx("(−2)[[u:3]] = −8 &nbsp;|&nbsp; (−2)[[u:4]] = 16"), aciklama: "Taban eksiyse eksileri say: üs çiftse sonuç artı, tekse eksi. Parantez yoksa eksi dışarıda: −3[[u:2]] = −9. Sonuç eksiyse eksi tuşuna bas." },
+    { no: 3, ad: "Kesrin kuvveti", genel: "us", satir: [2, 3, 4], ornek: fx("([[2/3]])[[u:2]] = [[4/9]]"), aciklama: "Kesir parantez içinde: pay da payda da kuvvetlenir. Cevabı kutulara yaz. Eksi kesirler ve eksi tabanlı sayılar da gelir." }
+  ];
+  const BC_KART_US = [
+    { n: 1, b: "Kaç kere çarpıldı? Üste yaz.", k: "Taban altta: tekrar tekrar çarpılan sayı. Üs üstte: o sayıdan kaç tane çarpıldığı (çarpı işaretlerini değil, sayıları say).", o: fx("5 · 5 · 5 · 5 = 5[[u:4]]") },
+    { n: 2, b: fx("5[[u:4]], 5 · 4 değildir! Uzun yaz, ikişer ikişer çarp."), k: "Tabanı üs kadar yaz, aralarına çarpı koy. Üs 1 ise sayı kendisi kalır; 1 hep 1, 0 hep 0.", o: fx("5[[u:4]] = 5 · 5 · 5 · 5 = 625") },
+    { n: 3, b: "Eksi tabanda eksileri say: çift üs artı, tek üs eksi.", k: "Parantez yoksa eksi dışarıda: üs yalnız sayıya aittir.", o: fx("(−3)[[u:2]] = 9 ama −3[[u:2]] = −9") },
+    { n: 4, b: "Kesrin kuvvetinde pay da payda da kuvvetlenir.", k: "Kesir parantez içinde: payı üs kadar çarp, paydayı üs kadar çarp.", o: fx("([[2/3]])[[u:2]] = [[2/3]] · [[2/3]] = [[4/9]]") }
+  ];
   const BC_TANIM = {
     toplama: { sev: BC_SEV_TOPLAMA, kart: BC_KART_TOPLAMA, kartAlt: "Toplama ve çıkarmada", baslik: "Tam Sayılarla Toplama ve Çıkarma", anlat: () => BC_ANLAT_TOPLAMA,
       giris: "Burada her gün biraz alıştırma yapacağız. Hep aynı kartı kullanıyoruz: önce kurala bak, sonra hesapla. Cevabını tuşlarla yaz. Bir tur 8 soru.",
@@ -745,7 +760,14 @@
         payda: "toplamada paydalar hiç toplanmaz (2. satır)", kal: "toplamada payda aynı kalır (2. satır)", kapi: "payda kapısı (2. satır)", esitle: "toplamada önce paydaları eşitlemek (2. satır)",
         ortak: "ortak paydayı bulmak (2. satır)", genis: "payı da genişletmek (2. satır)", carp: "toplamada çarpma yok: payda kapısı (2. satır)" },
       giris: "Bölme çok kolay olacak, çünkü her bölmeyi çarpmaya çevireceğiz. Önce ters çevirmeyi öğreneceğiz, sonra koru, çevir, ters çevir. Arada çarpma da gelecek: önce işleme bak! Bir tur 8 soru.",
-      bitis: "Harika! Bütün seviyeleri geçtin. Toplama, çarpma, bölme: her birinin kuralını artık ayırt ediyorsun. Rasyonel sayılarla bölme konusu seni bekliyor." }
+      bitis: "Harika! Bütün seviyeleri geçtin. Toplama, çarpma, bölme: her birinin kuralını artık ayırt ediyorsun. Rasyonel sayılarla bölme konusu seni bekliyor." },
+    us: { sev: BC_SEV_US, kart: BC_KART_US, kartAlt: "Üslü ifadelerde", baslik: "Üs = Kaç Kere Çarpılır?", anlat: () => BC_ANLAT_US,
+      hataAd: { nokta: "çarpı işaretlerini değil, sayıları saymak (1. satır)", taban: "taban altta, üs üstte (1. satır)", deger: "üssü bulmak: kaç tane çarpılıyor (1. satır)", say: "aynı sayıdan kaç tane var, saymak (1. satır)",
+        ad: "taban altta, üs üstte (1. satır)", carp: "üs çarpılmaz: uzun yaz, art arda çarp (2. satır)", ters: "taban ile üssün yerini karıştırmamak (1. satır)", eksik: "tabanı üs kadar yazmak (2. satır)",
+        ozel: "1 hep 1, 0 hep 0, üs 1 ise sayı kendisi (2. satır)", duz: "üs var mı, yok mu: düz çarpmayı ayırt etmek (2. satır)", hesap: "art arda dikkatle çarpmak (2. satır)", uzun: "tabanı üs kadar yazmak (2. satır)",
+        isaret: "eksileri saymak: çift üs artı, tek üs eksi (3. satır)", parantez: "parantez yoksa eksi dışarıda (3. satır)", payda: "paydayı da kuvvetlendirmek (4. satır)", pay: "payı da kuvvetlendirmek (4. satır)" },
+      giris: "Aynı sayıyı tekrar tekrar çarpmanın kısa yazılışı: üslü ifade. Üs, sayının kaç kere çarpıldığını söyler. Uzun yazıp art arda çarpacağız. Kart hep yanında. Bir tur 8 soru.",
+      bitis: "Harika! Bütün seviyeleri geçtin. Üs kaç kere çarpıldığını söyler; eksileri sayıyorsun, pay da payda da kuvvetleniyor. Üslü ifadeler konusu seni bekliyor." }
   };
   let BC_SEV = BC_SEV_TOPLAMA, BC_KART = BC_KART_TOPLAMA, BC_ANLAT = null;
   const bcTanim = id => BC_TANIM[id] || BC_TANIM.toplama;
@@ -1919,6 +1941,178 @@
       { s: "Bölme: <mark>koru, çevir, ters çevir</mark>, sonra çarp.", satir: 4, g: pdEs(`${ksF(1, 2)} ÷ ${ksF(2, 3)}`, `${ksF(1, 2)} · ${ksF(3, 2)}`, ksF(3, 4)) },
       { s: "Eksi kesir varsa çarpma ve bölmede: <mark>aynı işaret artı, farklı işaret eksi</mark>. Eksi ikide bir bölü üçte iki, eksi dörtte üç.", satir: 5, g: pdEs(`${pdP(-1, 2, true)} ÷ ${pdK(2, 3, true)}`, `${pdP(-1, 2, true)} · ${pdK(3, 2, true)}`, pdK(-3, 4, true)) }]
   };
+  // ---- Üs = kaç kere çarpılır: soru üreticileri ve anlatım (genel soru akışı). Tam sayı cevap tuş takımıyla (değerler ≤ 999), kesir cevap kutulara (3. seviyede işaretli).
+  // Taban kapsülü: eksi taban parantezli ((−2)³); parantezsiz −3² eksi dışarıda. Metindeki üs <sup class="us">; seslide "üssü".
+  const US = n => `<sup class="us">${n}</sup>`;
+  const usB = (a, isr, par = true) => a < 0 && par ? `(${krTs(a, isr)})` : krTs(a, isr);                       // taban (tam sayı)
+  const usKB = (p, q, isr) => `(${pdK(p, q, isr)})`;                                                           // kesir taban (parantezli)
+  const usUz = (b, n) => Array(n).fill(b).join(" · ");                                                          // uzun yazılış
+  const usSesT = a => `${a < 0 ? "parantez içinde eksi " : ""}${Math.abs(a)}`;
+  const usSesK = (p, q) => `parantez içinde ${pdSes(p, q)}`;
+  const usSoruHTML = (sol, not) => `<div class="bc-islem">${sol} = ${ksTamSoru}</div><p class="bc-tani-soru">${not}</p>`;
+  // Değer sorusu (tam sayı taban; a < 0 eksi taban, par=false → parantezsiz −a^n). isr: renkli kapsül (2. ve 3. seviye)
+  function usDeger(a, n, o) {
+    const par = o.par !== false, isr = !!o.isr, ab = Math.abs(a), tb = a < 0 ? `(−${ab})` : String(ab), V = par ? a ** n : -(ab ** n), B = usB(a, isr, par);
+    const sol = par ? `${B}${US(n)}` : `<span class="bc-op">−</span>${krTs(ab, isr)}${US(n)}`, cift = n % 2 === 0;
+    const adimlar = [];
+    if (!par) {
+      adimlar.push({ ad: "parantez", s: `<b>1. adım:</b> Parantez var mı? Üs kime ait?`, satir: 3,
+        sec: shuffle([[`Parantez yok: üs yalnız ${ab} sayısına ait, eksi dışarıda`, 1], [`Üs (−${ab}) sayısına ait: ${usUz(`(−${ab})`, n)}`, 0]]),
+        ipucu: "Üs, hemen önündeki sayıya aittir. Parantez varsa parantezin içindeki her şeye aittir.",
+        sonra: `Parantez yok: önce ${usUz(ab, n)}, sonra başına eksi.` });
+    } else {
+      if (ab > 1 && n <= 6) adimlar.push({ ad: "uzun", s: `<b>1. adım:</b> Uzun yaz: ${sol} = ?`, satir: 2,
+        sec: shuffle([[usUz(B, n), 1], [`${B} · ${n}`, 0], [a < 0 ? usUz(krTs(ab, isr), n) : usUz(B, n).replace(/ · /g, " + "), 0]]),
+        ipucu: "Üs, tabanın kaç kere çarpıldığını söyler. Tabanı üs kadar yaz, aralarına çarpı koy.",
+        sonra: `Uzun yaz: ${usUz(B, n)}.${a < 0 ? "" : " Şimdi ikişer ikişer çarp."}`, ses: `Uzun yaz. ${sesUs(a, n)} neye eşit?` });
+      if (a < 0) adimlar.push({ ad: "isaret", s: `<b>${adimlar.length + 1}. adım:</b> Taban eksi, üs ${n}. Sonuç artı mı, eksi mi?`, ses: `Taban eksi, üs ${n}. Sonuç artı mı, eksi mi?`, satir: 3,
+        sec: shuffle([["Üs çift → sonuç artı", cift ? 1 : 0], ["Üs tek → sonuç eksi", cift ? 0 : 1]]), ipucu: "Üs çift mi, tek mi? Eksileri say.",
+        sonra: `${n} ${cift ? "çift: eksiler ikişer eşleşir, sonuç artı" : "tek: bir eksi tek kalır, sonuç eksi"}. Şimdi işaretsiz çarp.` });
+    }
+    return { k: `us${o.sev}:${par ? "" : "p"}${a}^${n}`, tur: par ? (a < 0 ? "eksi" : "deger") : "parantez", adimOlabilir: adimlar.length > 0, satirSon: par ? (a < 0 ? 3 : 2) : 3, adimlar: krNo(adimlar),
+      cevap: V, cevapYaz: String(V), cevapHTML: krTs(V, isr),
+      html: usSoruHTML(sol, V < 0 || a < 0 || !par ? "Sonucu tuşlarla yaz. Eksiyse eksi tuşuna da bas." : "Sonucu tuşlarla yaz."),
+      ses: par ? `${sesUs(a, n)} kaç?` : `eksi ${ab} üssü ${n} kaç? Parantez yok.`,
+      hata: v => {
+        if (v === -V && V !== 0) return par ? { h: "isaret", satir: 3, m: cift ? `Üs ${n} çift: eksiler ikişer eşleşir, sonuç artı.` : `Üs ${n} tek: bir eksi tek kalır, sonuç eksi.` }
+          : { h: "parantez", satir: 3, m: `Parantez yok: üs yalnız ${ab} sayısına ait. Önce ${usUz(ab, n)} işlemini yap, sonra başına eksiyi koy.` };
+        if (Math.abs(v) === ab * n && ab * n !== ab ** n) return { h: "carp", satir: 2, m: `Üs çarpılmaz! ${tb} sayısını ${n} kere yaz, ikişer ikişer çarp.` };
+        if (ab > 1 && n > 1 && Math.abs(v) === n ** ab && n ** ab !== ab ** n) return { h: "ters", satir: 1, m: `Taban ile üssün yerini karıştırdın. Taban altta: ${ab}. Üs üstte: ${n}.` };
+        if (ab > 1 && (Math.abs(v) === ab ** (n - 1) || Math.abs(v) === ab ** (n + 1))) return { h: "eksik", satir: 2, m: `Bir tane eksik ya da fazla çarptın. Uzun yaz: tam ${n} tane ${tb} olmalı.` };
+        return { h: "hesap", satir: 2, m: "Uzun yaz, sonra ikişer ikişer dikkatle çarp." };
+      },
+      son: () => {
+        const zin = n <= 6 && ab > 1 ? (() => { const L = []; let y = ab; for (let j = 1; j < n; j++) { L.push(`${y} · ${ab} = ${y * ab}`); y *= ab; } return L.join(" &nbsp;→&nbsp; "); })() : "";
+        const h = par ? `<div class="bc-satir">${sol} <span class="bc-op">=</span> ${ab > 1 && n <= 6 ? `${usUz(B, n)} <span class="bc-op">=</span> ` : ""}${krTs(V, isr)}</div>`
+          : `<div class="bc-satir">${sol} <span class="bc-op">=</span> <span class="bc-op">−</span>(${usUz(ab, n)}) <span class="bc-op">=</span> ${krTs(V, isr)}</div><div class="bc-satir ek">Parantezli olsaydı: (−${ab})${US(n)} = ${ab ** n}</div>`;
+        let not = par ? (a < 0 ? `${n} tane eksi var: ${cift ? "çift, sonuç artı" : "tek, sonuç eksi"}.` : ab === 1 ? "1 hep 1." : `Üs ${n}: ${ab} sayısını ${n} kere çarptık.`) : "Parantez yok: eksi dışarıda.";
+        if (zin) not += ` İkişer ikişer: ${zin}.`;
+        return { html: `${h}<p class="ek">${not}</p>`, ses: "" };
+      } };
+  }
+  const sesUs = (a, n) => `${usSesT(a)}${a < 0 ? "," : ""} üssü ${n}`;
+  // Uzun yazılıştan üs (ya da tabanı) bulma: 7 · 7 · 7 · 7 = 7^?
+  function usUs(a, n) {
+    return { k: `uu:${a}^${n}`, tur: "us", adimOlabilir: false, satirSon: 1, adimlar: [], cevap: n, cevapYaz: String(n), cevapHTML: krTs(n),
+      html: `<div class="bc-islem">${usUz(a, n)} = ${a}<sup class="us">${ksTamSoru}</sup></div><p class="bc-tani-soru">Üs kaç? Kaç tane ${a} çarpılıyor, say. Tuşlarla yaz.</p>`,
+      ses: `${Array(n).fill(a).join(" çarpı ")}. Bunu üslü yazarsak üs kaç olur?`,
+      hata: v => v === n - 1 ? { h: "nokta", satir: 1, m: `Çarpı işaretlerini saydın. Çarpı işaretini değil, ${a} sayılarını say.` }
+        : v === a ? { h: "taban", satir: 1, m: `Bu taban: altta duran ${a}. Üs üstte: kaç tane ${a} çarpılıyor?` }
+        : v === a ** n ? { h: "deger", satir: 1, m: `Bu, çarpımın değeri. Burada üssü soruyoruz: kaç tane ${a} var?` }
+        : { h: "say", satir: 1, m: `${a} sayılarını tek tek say.` },
+      son: () => ({ html: `<div class="bc-satir">${usUz(a, n)} <span class="bc-op">=</span> ${a}${US(n)}</div><p class="ek">${n} tane ${a} var: üs ${n}. Kaç kere çarpıldı? Üste yaz.</p>`, ses: "" }) };
+  }
+  // Taban mı, üs mü?: 8⁵ ifadesinde üs (taban) kaç?
+  function usAd(a, n, ne) {
+    const c = ne === "us" ? n : a;
+    return { k: `ua:${a}^${n}:${ne}`, tur: "ad", adimOlabilir: false, satirSon: 1, adimlar: [], cevap: c, cevapYaz: String(c), cevapHTML: krTs(c),
+      html: `<div class="bc-islem">${a}${US(n)}</div><p class="bc-tani-soru">Bu üslü ifadede ${ne === "us" ? "üs" : "taban"} kaç? Tuşlarla yaz.</p>`,
+      ses: `${a} üssü ${n}. Bu üslü ifadede ${ne === "us" ? "üs" : "taban"} kaç?`,
+      hata: v => v === (ne === "us" ? a : n) ? { h: "ad", satir: 1, m: "Yerlerini karıştırdın. Taban altta, üs üstte." }
+        : v === a ** n ? { h: "ad", satir: 1, m: `Bu, değeri. Burada yalnız ${ne === "us" ? "üssü" : "tabanı"} soruyoruz: ${ne === "us" ? "üstteki küçük sayı" : "alttaki büyük sayı"}.` }
+        : { h: "ad", satir: 1, m: "Taban altta: tekrar tekrar çarpılan sayı. Üs üstte: kaç kere çarpıldığı." },
+      son: () => ({ html: `<div class="bc-satir">${a}${US(n)} = ${usUz(a, Math.min(n, 6))}${n > 6 ? " · …" : ""}</div><p class="ek">Taban ${a} (altta), üs ${n} (üstte): ${n} tane ${a} çarpılıyor.</p>`, ses: "" }) };
+  }
+  // 1, 0 ve üs 1
+  function usOzel(tip) {
+    let a, n;
+    if (tip === "bir") { a = 1; n = pick([3, 4, 5, 6, 7, 9, 12, 25]); } else if (tip === "sifir") { a = 0; n = pick([2, 3, 4, 5, 7, 9]); } else { a = pick([4, 6, 7, 8, 9, 12, 15, 25]); n = 1; }
+    const V = a ** n;
+    return { k: `uo:${a}^${n}`, tur: "ozel", adimOlabilir: false, satirSon: 2, adimlar: [], cevap: V, cevapYaz: String(V), cevapHTML: krTs(V),
+      html: usSoruHTML(`${a}${US(n)}`, "Sonucu tuşlarla yaz."), ses: `${a} üssü ${n} kaç?`,
+      hata: () => ({ h: "ozel", satir: 2, m: a === 1 ? "Uzun yaz: 1 · 1 · 1 … Bu çarpım kaç eder? Kartın 2. satırına bak." : a === 0 ? "Uzun yaz: 0 · 0 · 0 … Bu çarpım kaç eder? Kartın 2. satırına bak." : `Üs 1: ${a} yalnız bir kere yazılır. Kartın 2. satırına bak.` }),
+      son: () => ({ html: `<div class="bc-satir">${a}${US(n)} <span class="bc-op">=</span> ${n > 1 ? `${usUz(a, Math.min(n, 4))}${n > 4 ? " · …" : ""} <span class="bc-op">=</span> ` : ""}${V}</div><p class="ek">${a === 1 ? "1 hep 1." : a === 0 ? "0 hep 0." : "Üs 1 ise sayı kendisi kalır."}</p>`, ses: "" }) };
+  }
+  // Düz çarpma (ayırt etme): 4 · 3 — burada üs yok
+  function usDuz(a, b) {
+    return { k: `ud:${a}*${b}`, tur: "duz", adimOlabilir: true, satirSon: 2, cevap: a * b, cevapYaz: String(a * b), cevapHTML: krTs(a * b),
+      adimlar: [{ ad: "duz", s: "<b>1. adım:</b> Burada üs var mı?", satir: 2, sec: shuffle([[`Üs yok: düz çarpma, ${a} · ${b}`, 1], [`Üs var: ${b} tane ${a} çarpılır`, 0]]),
+        ipucu: "Üs, sayının sağ üst köşesinde küçük yazılır. Burada iki sayı yan yana, arada çarpı var.", sonra: `Üs yok: düz çarpma, ${a} · ${b}.` }],
+      html: usSoruHTML(`${a} · ${b}`, "Sonucu tuşlarla yaz."), ses: `${a} çarpı ${b} kaç?`,
+      hata: v => v === a ** b ? { h: "duz", satir: 2, m: "Burada üs yok: düz çarpma. Çarpım tablosunu düşün." } : { h: "hesap", satir: 2, m: "Düz çarpma: çarpım tablosunu düşün." },
+      son: () => ({ html: `<div class="bc-satir">${a} · ${b} <span class="bc-op">=</span> ${a * b}</div><p class="ek">Düz çarpma. Üslü olsaydı başka olurdu: ${a}${US(b)} = ${usUz(a, b)} = ${a ** b}.</p>`, ses: "" }) };
+  }
+  // Kesrin kuvveti: (p/q)^n, p işaretli, q > 1, sade. İşaretli kutu.
+  function usKesir(p, q, n, sev) {
+    const ap = Math.abs(p), P = (p < 0 && n % 2 ? -1 : 1) * ap ** n, Q = q ** n, B = usKB(p, q, true), sol = `${B}${US(n)}`, cift = n % 2 === 0;
+    const kesUz = usUz(p < 0 ? pdP(p, q, true) : pdK(p, q, true), n);
+    const adimlar = [{ ad: "uzun", s: `<b>1. adım:</b> Uzun yaz: ${sol} = ?`, ses: `Uzun yaz. ${usSesK(p, q)}, üssü ${n} neye eşit?`, satir: 4,
+      sec: shuffle([[kesUz, 1], [`${pdP(p, q, true)} · ${n}`, 0], [p < 0 ? `(${ksPd(`−${usUz(ap, n)}`, q)})` : ksPd(usUz(ap, n), q), 0]]),
+      ipucu: "Kesri üs kadar yaz, aralarına çarpı koy. Pay da payda da kuvvetlenir.", sonra: `Uzun yaz: ${kesUz}. Pay paya, payda paydaya çarp.` }];
+    if (p < 0) adimlar.push({ ad: "isaret", s: `<b>2. adım:</b> Taban eksi, üs ${n}. Sonuç artı mı, eksi mi?`, ses: `Taban eksi, üs ${n}. Sonuç artı mı, eksi mi?`, satir: 3,
+      sec: shuffle([["Üs çift → sonuç artı", cift ? 1 : 0], ["Üs tek → sonuç eksi", cift ? 0 : 1]]), ipucu: "Üs çift mi, tek mi? Eksileri say.",
+      sonra: `${n} ${cift ? "çift: sonuç artı" : "tek: sonuç eksi"}. Şimdi işaretsiz: pay da payda da kuvvetlenir.` });
+    const V = v => typeof v === "number" ? { p: Math.abs(v), d: 1, s: v < 0 ? -1 : 1 } : v;
+    return { k: `uk${sev}:${p}/${q}^${n}`, tur: p < 0 ? "kesireksi" : "kesir", kesir: "pd", isaretli: true, adimOlabilir: true, satirSon: 4, adimlar: krNo(adimlar),
+      cevap: { p: Math.abs(P), d: Q, s: P < 0 ? -1 : 1 }, cevapYaz: `${P < 0 ? "-" : ""}${Math.abs(P)}/${Q}`, cevapHTML: pdK(P, Q, true),
+      html: usSoruHTML(sol, "Sonucu kesirle yaz. Eksiyse eksi tuşuna da bas."), ses: `${usSesK(p, q)}, üssü ${n} kaç? Kesirle yaz.`,
+      dogru: v => { const w = V(v); return w.d > 0 && (w.s || 1) * w.p * Q === P * w.d; },
+      hata: v0 => {
+        const w = V(v0), vp = (w.s || 1) * w.p, es = (x, y) => vp * y === x * w.d, sg = Math.sign(P);
+        if (es(-P, Q)) return { h: "isaret", satir: 3, m: cift ? `Üs ${n} çift: sonuç artı.` : `Üs ${n} tek: sonuç eksi.` };
+        const ab = Math.abs(vp);
+        if (ab * q === ap ** n * w.d) return { h: "payda", satir: 4, m: "Paydayı da kuvvetle: pay da payda da kuvvetlenir." };
+        if (ab * Q === ap * w.d && q > 1) return { h: "pay", satir: 4, m: "Payı da kuvvetle: pay da payda da kuvvetlenir." };
+        if (ab * q * n === ap * w.d && n > 1) return { h: "carp", satir: 2, m: `Üs çarpılmaz! Kesri ${n} kere yaz, pay paya, payda paydaya çarp.` };
+        if (ab * q === ap * n * w.d) return { h: "carp", satir: 2, m: `Üs çarpılmaz! Kesri ${n} kere yaz, pay paya, payda paydaya çarp.` };
+        return { h: "hesap", satir: 4, m: `Payı ${n} kere çarp, paydayı ${n} kere çarp.` };
+      },
+      son: (res, v) => {
+        const h = `<div class="bc-satir">${sol} <span class="bc-op">=</span> ${kesUz} <span class="bc-op">=</span> ${ksPd(`${p < 0 && !cift ? "−" : ""}${usUz(ap, n)}`, usUz(q, n))} <span class="bc-op">=</span> ${pdK(P, Q, true)}</div>`;
+        let n2 = "Pay da payda da kuvvetlendi.";
+        if (p < 0) n2 += cift ? " Üs çift: artı." : " Üs tek: eksi.";
+        const w = v && typeof v === "object" ? v : null;
+        if (w && res > 0 && (w.p !== Math.abs(P) || w.d !== Q)) n2 += " Senin cevabın da doğru: denk kesir.";
+        return { html: `${h}<p class="ek">${n2}</p>`, ses: "" };
+      } };
+  }
+  // Havuzlar (Ela'nın kafadan çarpabileceği değerler: ≤ 999; 6–9 tabanı yalnız kare)
+  const US_DEGER = [[3, 2], [4, 2], [5, 2], [6, 2], [7, 2], [8, 2], [9, 2], [10, 2], [2, 3], [3, 3], [4, 3], [5, 3], [2, 4], [3, 4], [5, 4], [2, 5], [2, 6]];
+  const US_EKSI = [[-2, 2], [-2, 3], [-2, 4], [-2, 5], [-2, 6], [-3, 2], [-3, 3], [-3, 4], [-4, 2], [-4, 3], [-5, 2], [-5, 3], [-6, 2], [-7, 2]];
+  const US_KESIR = [[1, 2, 2], [1, 2, 3], [1, 2, 4], [1, 3, 2], [1, 3, 3], [2, 3, 2], [2, 3, 3], [3, 4, 2], [3, 4, 3], [1, 4, 2], [1, 4, 3], [2, 5, 2], [2, 5, 3], [3, 5, 2], [4, 5, 2], [1, 5, 2], [5, 6, 2], [1, 6, 2], [3, 7, 2], [2, 7, 2]];
+  function usTurUret(no, k) {
+    const yasak = new Set(k.son), l = [], al = new Set();
+    const ekle = (q, ser) => { if (!q || al.has(q.k) || (!ser && yasak.has(q.k))) return false; al.add(q.k); l.push(q); return true; };
+    const n_ = (f, m) => { const h = l.length + m; let d = 0; while (l.length < h && d++ < 200) ekle(f(), d > 120); };   // önce son 24 soru dışından, olmazsa tekrar serbest
+    const deger = (isr) => () => { const [a, n] = pick(US_DEGER); return usDeger(a, n, { sev: no, isr }); };
+    const eksi = (tek) => () => { if (Math.random() < .18) { const n = pick(tek == null ? [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 15, 19, 20] : tek ? [3, 5, 7, 9, 11, 15, 19] : [2, 4, 6, 8, 10, 20]); return usDeger(-1, n, { sev: no, isr: true }); }
+      const c = US_EKSI.filter(([, n]) => tek == null || (n % 2 === 1) === tek), [a, n] = pick(c); return usDeger(a, n, { sev: no, isr: true }); };
+    const parantez = () => { const a = pick([2, 3, 4, 5, 6]), n = a <= 3 ? pick([2, 2, 4]) : 2; return usDeger(-a, n, { sev: no, isr: true, par: false }); };
+    const kesir = eks => () => { const kare = Math.random() < .75, c = US_KESIR.filter(([p, q, n]) => kare ? n === 2 : n > 2 && (p === 1 || q <= 4) && (!eks || n <= 3)), [p, q, n] = pick(c); return usKesir(eks ? -p : p, q, n, no); };
+    if (no === 1) {
+      n_(deger(false), 4); n_(() => { const a = bcRast(2, 9), n = bcRast(3, 6); return a === n - 1 ? null : usUs(a, n); }, 1);
+      n_(() => { const a = bcRast(2, 12), n = bcRast(2, 9); return a === n ? null : usAd(a, n, pick(["us", "taban"])); }, 1);
+      n_(() => usOzel(pick(["bir", "sifir", "bir1"])), 1); n_(() => { const a = bcRast(2, 6), b = bcRast(2, 4); return a ** b > 999 || a === b || a * b === a ** b ? null : usDuz(a, b); }, 1);
+    } else if (no === 2) {
+      n_(eksi(true), 2); n_(eksi(false), 2); n_(eksi(null), 1); n_(parantez, 2); n_(deger(true), 1);
+    } else {
+      n_(kesir(false), 5); n_(kesir(true), 2); n_(eksi(null), 1);
+    }
+    while (l.length < BC_TUR) ekle(deger(no > 1)(), true);
+    const L = shuffle(l.slice(0, BC_TUR)), asil = { 1: "deger", 2: "eksi", 3: "kesir" }[no];
+    const i0 = L.findIndex(q => q.tur === asil); if (i0 > 0) [L[0], L[i0]] = [L[i0], L[0]];   // ilk soru seviyenin asıl türünden
+    return L;
+  }
+  const BC_ANLAT_US = {
+    1: () => [
+      { s: "Merhaba, ben Pisi! Aynı sayıyı tekrar tekrar çarpınca kısa yazarız: <mark>üslü ifade</mark>.", satir: 1, g: pdEs("5 · 5 · 5 · 5", `5${US(4)}`) },
+      { s: "Tekrar eden beş <mark>taban</mark>, altta durur. Kaç kere çarpıldığı <mark>üs</mark>, üstte durur: dört tane beş var, üs dört. Çarpı işaretlerini değil, beşleri sayarız.", satir: 1, g: bcBuyukYaz(`5${US(4)} &nbsp;&nbsp; <small>taban 5 · üs 4</small>`) },
+      { s: "Dikkat: <mark>beş üssü dört, beş çarpı dört değildir!</mark> Beş çarpı dört, dört tane beşi toplar: yirmi. Beş üssü dört, dört tane beşi çarpar: çok daha büyük.", satir: 2, g: bcBuyukYaz(`5${US(4)} ≠ 5 · 4`) },
+      { s: "Uzun yaz, <mark>ikişer ikişer çarp</mark>: beş çarpı beş yirmi beş; yirmi beş çarpı beş yüz yirmi beş; yüz yirmi beş çarpı beş altı yüz yirmi beş.", satir: 2, g: pdEs(`5${US(4)}`, "5 · 5 · 5 · 5", "25 · 5 · 5", "125 · 5", "625") },
+      { s: "Üs bir ise sayı kendisi kalır. <mark>Bir hep bir, sıfır hep sıfır</mark>: bir kaç kere çarpılırsa çarpılsın bir olur.", satir: 2, g: bcBuyukYaz(`7${US(1)} = 7 &nbsp;&nbsp; 1${US(9)} = 1 &nbsp;&nbsp; 0${US(5)} = 0`) }],
+    2: () => [
+      { s: "Şimdi taban eksi. Eksi sayıyı <mark>parantez içine</mark> yazarız: eksi iki, üssü üç.", satir: 3, g: bcBuyukYaz(`${usB(-2, true)}${US(3)}`) },
+      { s: "Uzun yaz: üç tane eksi iki. Eksileri say: üç tane, <mark>üs tek, sonuç eksi</mark>. Eksi sekiz.", satir: 3, g: pdEs(`${usB(-2, true)}${US(3)}`, usUz(usB(-2, true), 3), krTs(-8, true)) },
+      { s: "Üs dört olsaydı eksiler ikişer eşleşirdi: <mark>üs çift, sonuç artı</mark>. Artı on altı.", satir: 3, g: pdEs(`${usB(-2, true)}${US(4)}`, usUz(usB(-2, true), 4), krTs(16, true)) },
+      { s: "Parantez yoksa: eksi üç üssü iki. <mark>Üs yalnız üçe ait, eksi dışarıda</mark>: önce üç çarpı üç, dokuz; sonra başına eksi: eksi dokuz.", satir: 3, g: pdEs(`<span class="bc-op">−</span>${krTs(3, true)}${US(2)}`, "−(3 · 3)", krTs(-9, true)) + pdEs(`${usB(-3, true)}${US(2)}`, krTs(9, true)) },
+      { s: "Sonuç eksiyse <mark>eksi tuşuna</mark> bas. Artıysa bir şey yapma.", satir: 3, g: bcBuyukYaz(krTs(-8, true)) }],
+    3: () => [
+      { s: "Üsse <mark>kuvvet</mark> de denir: üçte iki üssü iki, üçte ikinin ikinci kuvveti. Taban kesir olunca kesri <mark>parantez içine</mark> yazarız.", satir: 4, g: bcBuyukYaz(`${usKB(2, 3)}${US(2)}`) },
+      { s: "Uzun yaz: üçte iki çarpı üçte iki. Pay paya, payda paydaya: <mark>pay da payda da kuvvetlenir</mark>. Dokuzda dört.", satir: 4, g: pdEs(`${usKB(2, 3)}${US(2)}`, `${ksF(2, 3)} · ${ksF(2, 3)}`, ksPd("2 · 2", "3 · 3"), ksF(4, 9)) },
+      { s: "Yalnız payı kuvvetlendirme! <mark>Payda da üs kadar çarpılır</mark>. Kesri üsle de çarpmayız.", satir: 4, g: bcBuyukYaz(`${usKB(2, 3)}${US(2)} ≠ ${ksF(4, 3)} &nbsp;&nbsp; ≠ ${ksF(2, 3)} · 2`) },
+      { s: "Eksi kesirde de eksileri say: eksi ikide bir, üssü üç. Üs tek: <mark>eksi sekizde bir</mark>.", satir: 3, g: pdEs(`${usKB(-1, 2, true)}${US(3)}`, usUz(pdP(-1, 2, true), 3), pdK(-1, 8, true)) },
+      { s: "Cevabı kutulara yaz: üstte pay, altta payda. Eksiyse <mark>eksi tuşuna</mark> bas.", satir: 4, g: bcBuyukYaz(pdK(-1, 8, true)) }]
+  };
   function bcAnlat(root, si, sonra) {
     bcYer(si);
     const sv = BC_SEV[si], adimlar = BC_ANLAT[sv.no](); let i = 0, kosu = 0;
@@ -2017,7 +2211,7 @@
 
   function bcTur(root, si) {
     bcYer(si);
-    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = sv.tani ? bcTaniUret() : sv.kelime ? dtTaniUret() : sv.uzak ? uzTurUret(sv.no, k0) : sv.genel === "tablo" ? tbTurUret(sv.no, k0) : sv.genel === "carpma" ? cpTurUret(sv.no, k0) : sv.genel === "kesir" ? ksTurUret(sv.no, k0) : sv.genel === "karsi" ? kaTurUret(sv.no, k0) : sv.genel === "payda" ? pdTurUret(sv.no, k0) : sv.genel === "kural" || sv.genel === "kuralb" ? krTurUret(sv.no, k0, sv.genel) : bcTurUret(sv.no, k0);
+    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = sv.tani ? bcTaniUret() : sv.kelime ? dtTaniUret() : sv.uzak ? uzTurUret(sv.no, k0) : sv.genel === "tablo" ? tbTurUret(sv.no, k0) : sv.genel === "carpma" ? cpTurUret(sv.no, k0) : sv.genel === "kesir" ? ksTurUret(sv.no, k0) : sv.genel === "karsi" ? kaTurUret(sv.no, k0) : sv.genel === "payda" ? pdTurUret(sv.no, k0) : sv.genel === "kural" || sv.genel === "kuralb" ? krTurUret(sv.no, k0, sv.genel) : sv.genel === "us" ? usTurUret(sv.no, k0) : bcTurUret(sv.no, k0);
     const st = { i: 0, sonuc: [], t0: simdi() };
     KAYIT.olay("beceri-basla", { seviye: sv.no });
     const ciz = () => {
