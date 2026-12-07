@@ -600,7 +600,7 @@
   const BC_KART_TABLO = [
     { n: 1, b: "Çarpma tekrarlı toplamadır.", k: "4 · 3 = 3 + 3 + 3 + 3. Kaç kere? Neyi? Topla.", o: "4 · 3 = 12" },
     { n: 2, b: "Sıra fark etmez.", k: "3 · 8 = 8 · 3. Kolay olanı düşün: 10'lu, 5'li, 2'li.", o: "9 · 2 = 2 · 9 = 18" },
-    { n: 3, b: "Bilmediğini bildiğinden bul: 5'liden başla.", k: "7 · 8 = 5 · 8 + 8 + 8 = 40 + 16. 9'luda 10'ludan bir grup eksik: 9 · 6 = 60 − 6.", o: "7 · 8 = 56 · 9 · 6 = 54" },
+    { n: 3, b: "Bilmediğini bildiğinden bul: 5'liden başla.", k: "7 · 8 = 5 · 8 + 8 + 8 = 40 + 16. 9'luda 10'ludan bir grup eksik: 9 · 6 = 60 − 6.", o: "7 · 8 = 56 &nbsp;|&nbsp; 9 · 6 = 54" },
     { n: 4, b: "Bölme ters çarpmadır.", k: "56 ÷ 7 → 7 kere kaç 56 eder? 7 · 8 = 56, cevap 8.", o: "56 ÷ 7 = 8" }
   ];
   // Çarpma ve bölmede işaret (u1k7'nin önünde, Çarpım tablosundan sonra). Uzman önerisi (7 Aralık 2026): ilk adım "Bu toplama mı, çarpma mı?" —
@@ -665,6 +665,34 @@
     { n: 3, b: "Genişlet: üstü ve altı aynı sayıyla çarp.", k: "Payda kaç katına çıktıysa pay da o kadar. Sonra payları topla, payda ortak payda kalır.", o: fx("[[1/2]] + [[1/4]] = [[2/4]] + [[1/4]] = [[3/4]]") },
     { n: 4, b: "Eksi işareti paya aittir: payları tam sayı kuralıyla topla.", k: "İşaretler aynıysa topla, işareti koru. Farklıysa işaretsiz bak, büyükten küçüğü çıkar, büyüğün işaretini koy.", o: fx("([[-1/6]]) + ([[-2/6]]) = [[-3/6]]") }
   ];
+  // Hangi kural? (7 Aralık 2026). Ela rasyonel çarpma ile bölmeyi karıştırıyor, toplamada payda eşitlemeyi atlıyor (Kemal, 6 Aralık). İki parça, her biri kendi konusunun önünde:
+  // "kural" u1k9 Rasyonel Sayılarla Çarpma'nın önünde (pay paya, payda paydaya; çapraz sadeleştirme; işaret — arada toplama/çıkarma: payda kapısı),
+  // "kuralb" u1k11 Rasyonel Sayılarla Bölme'nin önünde (ters çevir, kaç tane sığar, koru-çevir-ters çevir — arada çarpma ve toplama). Her soruda 1. adım "Hangi kural?".
+  // Kart sözleri u1k8/u1k9/u1k11 akılda kalsın'larıyla aynı ("Payda sabit, paylar toplanır", "Pay paya, payda paydaya", "Önce sadeleştir, sonra çarp", "Önce işaret, sonra kesir",
+  // "Koru, çevir, ters çevir", "Pay ile payda yer değiştirir"). Satır numaraları parça parça farklı: KR_M.
+  const BC_SEV_KURAL = [
+    { no: 1, ad: "Pay paya, payda paydaya", genel: "kural", satir: [1, 2, 3], ornek: fx("[[2/3]] · [[4/5]] = [[8/15]]"), aciklama: "Önce işleme bak. Çarpmada paydaları eşitlemek yok: payları çarp, paydaları çarp. Arada toplama ve çıkarma da gelir: orada payda kapısı!" },
+    { no: 2, ad: "Önce çapraz sadeleştir", genel: "kural", satir: [1, 2, 3], ornek: fx("[[3/4]] · [[2/9]] = [[1/2]] · [[1/3]] = [[1/6]]"), aciklama: "Çarpmadan önce bir kesrin payını ve öbür kesrin paydasını aynı sayıya böl. Sayılar küçülür. Arada toplama da gelir." },
+    { no: 3, ad: "Önce işaret, sonra kesir", genel: "kural", satir: [1, 2, 3, 4], ornek: fx("([[-2/3]]) · ([[-3/4]]) = [[1/2]]"), aciklama: "Eksi kesirler ve tam sayılar. Çarpmada aynı işaret artı, farklı işaret eksi. Toplamada başka kural: eksi işareti paya aittir. Sonuç eksiyse eksi tuşuna bas." }
+  ];
+  const BC_KART_KURAL = [
+    { n: 1, b: "Önce işleme bak: toplama-çıkarma mı, çarpma mı?", k: "Kesirlerde kural işleme göre değişir.", o: fx("[[1/5]] + [[2/5]] ile [[1/5]] · [[2/5]] farklı") },
+    { n: 2, b: "Toplama ve çıkarmada payda kapısı: önce payda, sonra pay.", k: "Paydalar aynıysa payda sabit, paylar toplanır; paydalar hiç toplanmaz. Eksi işareti paya aittir: işaretler aynıysa topla, işareti koru.", o: fx("[[1/5]] + [[2/5]] = [[3/5]]") },
+    { n: 3, b: "Çarpmada pay paya, payda paydaya.", k: "Paydaları eşitlemek yok. Sadeleşen varsa önce çapraz sadeleştir. Tam sayının paydası 1'dir.", o: fx("[[1/5]] · [[2/5]] = [[2/25]]") },
+    { n: 4, b: "Çarpmada önce işaret, sonra kesir.", k: "Aynı işaret → artı, farklı işaret → eksi. Toplamada başka kural (2. satır).", o: fx("([[-1/2]]) · [[3/5]] = [[-3/10]]") }
+  ];
+  const BC_SEV_KURALB = [
+    { no: 1, ad: "Ters çevir", genel: "kuralb", satir: [4], ornek: fx("[[3/5]] → [[5/3]] &nbsp;|&nbsp; 6 ÷ [[1/2]] = 12"), aciklama: fx("Bir kesrin tersi: pay ile payda yer değiştirir, işaret aynı kalır. Tam sayıyı önce [[5/1]] gibi yaz. “İçinde kaç tane sığar?” soruları da var.") },
+    { no: 2, ad: "Koru, çevir, ters çevir", genel: "kuralb", satir: [1, 3, 4], ornek: fx("[[2/3]] ÷ [[4/5]] = [[2/3]] · [[5/4]] = [[5/6]]"), aciklama: "Bölmeyi çarpma yap: birinci sayıyı koru, ÷ yerine · yaz, ikinci sayıyı ters çevir, sonra çarp. Arada çarpma ve toplama da gelir: orada ters çevirme yok!" },
+    { no: 3, ad: "Karışık ve işaret", genel: "kuralb", satir: [1, 2, 3, 4, 5], ornek: "÷, · ve + karışık", aciklama: "Bölme, çarpma ve toplama karışık; eksi kesirler de var. Önce işleme bak, sonra işarete. Sonuç eksiyse eksi tuşuna bas." }
+  ];
+  const BC_KART_KURALB = [
+    { n: 1, b: "Önce işleme bak: toplama-çıkarma mı, çarpma mı, bölme mi?", k: "Kesirlerde kural işleme göre değişir.", o: fx("[[1/2]] · [[2/3]] ile [[1/2]] ÷ [[2/3]] farklı") },
+    { n: 2, b: "Toplama ve çıkarmada payda kapısı: önce payda, sonra pay.", k: "Paydalar aynıysa payda sabit, paylar toplanır; paydalar hiç toplanmaz. Eksi işareti paya aittir: işaretler aynıysa topla, işareti koru.", o: fx("[[1/5]] + [[2/5]] = [[3/5]]") },
+    { n: 3, b: "Çarpmada pay paya, payda paydaya.", k: "Paydaları eşitlemek yok. Sadeleşen varsa önce çapraz sadeleştir. Tam sayının paydası 1'dir.", o: fx("[[1/2]] · [[2/3]] = [[1/3]]") },
+    { n: 4, b: "Bölme: içinde kaç tane sığar? Koru, çevir, ters çevir.", k: "Birinci sayıyı koru, ÷ yerine · yaz, ikinci sayıyı ters çevir: pay ile payda yer değiştirir, işaret aynı kalır.", o: fx("[[4/9]] ÷ [[7/3]] = [[4/9]] · [[3/7]]") },
+    { n: 5, b: "Çarpma ve bölmede önce işaret, sonra kesir.", k: "Aynı işaret → artı, farklı işaret → eksi. Toplamada başka kural (2. satır).", o: fx("([[-1/2]]) ÷ [[2/3]] = [[-3/4]]") }
+  ];
   const BC_TANIM = {
     toplama: { sev: BC_SEV_TOPLAMA, kart: BC_KART_TOPLAMA, kartAlt: "Toplama ve çıkarmada", baslik: "Tam Sayılarla Toplama ve Çıkarma", anlat: () => BC_ANLAT_TOPLAMA,
       giris: "Burada her gün biraz alıştırma yapacağız. Hep aynı kartı kullanıyoruz: önce kurala bak, sonra hesapla. Cevabını tuşlarla yaz. Bir tur 8 soru.",
@@ -701,7 +729,23 @@
         ortak: "ortak paydayı bulmak (2. satır)", carp: "toplamada çarpma yok: önce paydaları eşitle (2. satır)", genis: "payı da genişletmek (3. satır)", islem: "işleme bakmak: toplama mı, çıkarma mı (1. satır)",
         isaret: "payları tam sayı kuralıyla toplamak: işaretler aynı mı, farklı mı (4. satır)", hesap: "payları dikkatle toplamak (1. ve 3. satır)" },
       giris: "Kesirleri toplamadan önce bir kapıdan geçeriz: payda kapısı. Paydalar aynıysa kapı açık; farklıysa önce paydaları eşitleriz. Cevabını kutulara yaz. Bir tur 8 soru.",
-      bitis: "Harika! Bütün seviyeleri geçtin. Payda kapısını artık hiç atlamıyorsun; rasyonel sayılarla toplama ve çıkarma konusu seni bekliyor." }
+      bitis: "Harika! Bütün seviyeleri geçtin. Payda kapısını artık hiç atlamıyorsun; rasyonel sayılarla toplama ve çıkarma konusu seni bekliyor." },
+    kural: { sev: BC_SEV_KURAL, kart: BC_KART_KURAL, kartAlt: "Kesirlerde: hangi işlem, hangi kural?", baslik: "Hangi Kural? Çarpma mı, Toplama mı?", anlat: () => BC_ANLAT_KURAL,
+      hataAd: { kural: "işleme göre kuralı seçmek (1. satır)", islem: "işleme bakmak: toplama mı, çıkarma mı, çarpma mı (1. satır)", topisaret: "toplamada işaret: eksi işareti paya aittir (2. satır)", paydacarp: "çarpmada payda paydaya (3. satır)", esitleme: "çarpmada paydaları eşitlemek yok (3. satır)",
+        bol: "çarpmada ters çevirme yok (3. satır)", capraz: "çapraz sadeleştirmek (3. satır)", hesap: "kuralı dikkatle uygulamak (3. satır)", isaret: "çarpmada işaret (4. satır)",
+        payda: "toplamada paydalar hiç toplanmaz (2. satır)", kal: "toplamada payda aynı kalır (2. satır)", kapi: "payda kapısı (2. satır)", esitle: "toplamada önce paydaları eşitlemek (2. satır)",
+        ortak: "ortak paydayı bulmak (2. satır)", genis: "payı da genişletmek (2. satır)", carp: "toplamada çarpma yok: payda kapısı (2. satır)" },
+      giris: "Kesirlerde her işlemin kendi kuralı var. Her soruda önce işleme bakacağız, sonra kuralı seçeceğiz: toplamada payda kapısı, çarpmada pay paya, payda paydaya. Cevabını kutulara yaz. Bir tur 8 soru.",
+      bitis: "Harika! Bütün seviyeleri geçtin. Çarpmada pay paya, payda paydaya; toplamada payda kapısı. Rasyonel sayılarla çarpma konusu seni bekliyor." },
+    kuralb: { sev: BC_SEV_KURALB, kart: BC_KART_KURALB, kartAlt: "Kesirlerde: hangi işlem, hangi kural?", baslik: "Hangi Kural? Çarpma mı, Bölme mi?", anlat: () => BC_ANLAT_KURALB,
+      hataAd: { kural: "işleme göre kuralı seçmek (1. satır)", islem: "işleme bakmak (1. satır)", topisaret: "toplamada işaret: eksi işareti paya aittir (2. satır)", paydacarp: "çarpmada payda paydaya (3. satır)", esitleme: "çarpmada paydaları eşitlemek yok (3. satır)",
+        bol: "çarpmada ters çevirme yok (3. satır)", hesap: "kuralı dikkatle uygulamak (3. ve 4. satır)", isaret: "çarpma ve bölmede işaret (5. satır)",
+        cevir: "ikinci kesri ters çevirmek (4. satır)", birinci: "birinci kesri korumak (4. satır)", ikisi: "yalnız ikinci kesri ters çevirmek (4. satır)", ters: "pay ile payda yer değiştirir (4. satır)",
+        tersisaret: "ters çevirince işaret aynı kalır (4. satır)", sigar: "bir bütünde kaç tane sığar (4. satır)",
+        payda: "toplamada paydalar hiç toplanmaz (2. satır)", kal: "toplamada payda aynı kalır (2. satır)", kapi: "payda kapısı (2. satır)", esitle: "toplamada önce paydaları eşitlemek (2. satır)",
+        ortak: "ortak paydayı bulmak (2. satır)", genis: "payı da genişletmek (2. satır)", carp: "toplamada çarpma yok: payda kapısı (2. satır)" },
+      giris: "Bölme çok kolay olacak, çünkü her bölmeyi çarpmaya çevireceğiz. Önce ters çevirmeyi öğreneceğiz, sonra koru, çevir, ters çevir. Arada çarpma da gelecek: önce işleme bak! Bir tur 8 soru.",
+      bitis: "Harika! Bütün seviyeleri geçtin. Toplama, çarpma, bölme: her birinin kuralını artık ayırt ediyorsun. Rasyonel sayılarla bölme konusu seni bekliyor." }
   };
   let BC_SEV = BC_SEV_TOPLAMA, BC_KART = BC_KART_TOPLAMA, BC_ANLAT = null;
   const bcTanim = id => BC_TANIM[id] || BC_TANIM.toplama;
@@ -1660,6 +1704,221 @@
       { s: "İşaretler farklıysa: eksi dörtte üç artı sekizde beş. Ortak payda sekiz: eksi sekizde altı. Paylar eksi altı ve artı beş: <mark>işaretsiz bak, altıdan beşi çıkar, büyüğün işaretini koy</mark>. Eksi sekizde bir.", satir: 4, g: pdEs(`${pdP(-3, 4, true)} + ${pdK(5, 8, true)}`, `${pdP(-6, 8, true)} + ${pdK(5, 8, true)}`, pdK(-1, 8, true)) },
       { s: "Cevap eksiyse <mark>eksi tuşuna</mark> bas: işaret kesrin önüne gelir. Artıysa bir şey yapma.", satir: 4, g: bcBuyukYaz(pdK(-3, 6, true)) }]
   };
+  // ---- Hangi kural?: soru üreticileri ve anlatım (genel soru akışı). Cevap kesir kutularına (sonuç tam sayıysa tuş takımına); 3. seviyede işaretli kutu.
+  // Kesir a/b: a işaretli pay, b > 0; b = 1 → tam sayı. KR_M: kartın satır numaraları (iki parçada farklı). Sesli metin kelimeyle (krSes / krSay).
+  const KR_M = { kural: { islem: 1, payda: 2, carp: 3, bol: 3, isaret: 4 }, kuralb: { islem: 1, payda: 2, carp: 3, bol: 4, isaret: 5 } };
+  const krSay = t => mathSay(balonOku(t));   // [[a/b]] içeren düz metni sesli okunur hâle getirir ("4'te 1")
+  const krTs = (p, isr) => `<span class="bc-s${isr ? (p < 0 ? " bc-neg" : " bc-pos") : ""}">${sayiYaz(p)}</span>`;
+  const krN = (p, q, isr) => q === 1 ? (p < 0 ? `(${krTs(p, isr)})` : krTs(p, isr)) : pdP(p, q, isr);   // işlemde: eksi parantezli
+  const krK = (p, q, isr) => q === 1 ? krTs(p, isr) : pdK(p, q, isr);                                    // sonuçta
+  const krSes = (p, q) => q === 1 ? `${p < 0 ? "eksi " : ""}${Math.abs(p)}` : pdSes(p, q);
+  const krNo = l => l.map((a, i) => ({ ...a, s: a.s.replace(/<b>\d+\. adım:<\/b>/, `<b>${i + 1}. adım:</b>`) }));
+  const krKuralAdim = (op, M, uc) => {
+    const ad = op === "*" ? "carp" : op === "/" ? "bol" : "payda";
+    const sec = [["Payda kapısı: önce paydalara bak", ad === "payda" ? 1 : 0], ["Pay paya, payda paydaya çarp", ad === "carp" ? 1 : 0]];
+    sec.push(uc ? ["Koru, çevir, ters çevir", ad === "bol" ? 1 : 0] : ["Paydaları eşitle, sonra payları çarp", 0]);   // çarpmada üçüncü şık: Ela'nın gerçek hatası
+    return { ad: "kural", s: "<b>1. adım:</b> İşleme bak. Hangi kural?", satir: M[ad], sec: shuffle(sec),
+      ipucu: "İki sayının arasındaki işlem işaretine bak, sonra kartta o işlemin satırını bul.",
+      sonra: ad === "carp" ? "Çarpma: pay paya, payda paydaya. Paydaları eşitlemek yok." : ad === "bol" ? "Bölme: koru, çevir, ters çevir; sonra çarp." : "Toplama ya da çıkarma: payda kapısı." };
+  };
+  // Çarpma ya da bölme sorusu. o: {id, isr, capraz, sev}
+  function krSoru(a, b, c, d, op, o) {
+    const M = KR_M[o.id], isr = !!o.isr, uc = o.id === "kuralb", carp = op === "*";
+    const P = carp ? a * c : a * d * Math.sign(c), Q = carp ? b * d : b * Math.abs(c);
+    const g = ebob(Math.abs(P), Q), Pr = P / g, Qr = Q / g, tam = Qr === 1;
+    const A = krN(a, b, isr), C = krN(c, d, isr), opH = carp ? "·" : "÷", ayni = (a < 0) === (c < 0);
+    const tc = Math.sign(c) * d, tcq = Math.abs(c), T = pdP(tc, tcq, isr);   // ikinci sayının tersi (tam sayı da kesir gibi: [[1/5]])
+    const adimlar = [krKuralAdim(op, M, uc)];
+    const isaretAdim = { ad: "isaret", s: `<b>2. adım:</b> İşaretler: birinci sayı ${a < 0 ? "eksi" : "artı"}, ikinci sayı ${c < 0 ? "eksi" : "artı"}. Sonuç artı mı, eksi mi?`, satir: M.isaret,
+      sec: shuffle([["Aynı işaret → sonuç artı", ayni ? 1 : 0], ["Farklı işaret → sonuç eksi", ayni ? 0 : 1]]), ipucu: "Önünde − olan sayı eksidir; işaretsiz sayı artıdır.",
+      sonra: `${ayni ? "Aynı işaret: sonuç artı" : "Farklı işaret: sonuç eksi"}. Şimdi işaretsiz ${carp ? "çarp" : "çarp (ters çevirdiğin sayıyla)"}.` };
+    if (isr && carp) adimlar.push(isaretAdim);   // "Önce işaret, sonra kesir" (u1k9); bölmede önce ters çevir, sonra işaret (u1k11)
+    let cap = null;
+    if (carp && o.capraz) {
+      const capr = [[Math.abs(a), d], [Math.abs(c), b]].filter(([x, y]) => x > 1 && y > 1 && ebob(x, y) > 1);
+      if (!capr.length) return null;
+      const [x, y] = capr[0], gg = ebob(x, y), es2 = (u, w) => capr.some(([x2, y2]) => (x2 === u && y2 === w) || (x2 === w && y2 === u));
+      const yan = [[Math.abs(a), b], [Math.abs(c), d], [Math.abs(a), Math.abs(c)], [b, d]].filter(([u, w]) => u > 1 && w > 1 && ebob(u, w) === 1 && !es2(u, w)).map(([u, w]) => `${u} ile ${w}`);
+      const yanU = [...new Set(yan)].slice(0, 2);
+      if (yanU.length < 2) return null;
+      cap = capr;
+      adimlar.push({ ad: "capraz", s: "<b>2. adım:</b> Önce çapraz sadeleştir. Hangi iki sayı birlikte sadeleşir?", satir: M.carp,
+        sec: shuffle([[`${x} ile ${y}`, 1], ...yanU.map(t => [t, 0])]), ipucu: "Çapraz: bir kesrin payı ile öbür kesrin paydası. İkisi de aynı sayıya tam bölünmeli.",
+        sonra: `${x} ve ${y} ikisi de ${gg} ile tam bölünür: ${x / gg} ve ${y / gg}. Şimdi pay paya, payda paydaya çarp.` });
+    } else if (carp && b > 1 && d > 1) {
+      adimlar.push({ ad: "paydacarp", s: "<b>2. adım:</b> Sonucun paydası kaç olur?", satir: M.carp, sec: ksUc(b * d, [b + d, Math.max(b, d)]),
+        ipucu: "Çarpmada paydalar da çarpılır: payda paydaya.", sonra: `Payda: ${b} · ${d} = ${b * d}. Şimdi payları çarp.` });
+    } else if (!carp) {
+      const ta = pdP(Math.sign(a) * b, Math.abs(a), isr), dg = `${A} · ${T}`;
+      adimlar.push({ ad: "cevir", s: "<b>2. adım:</b> Bölmeyi çarpma yap: birinciyi koru, ÷ yerine · yaz, ikinciyi ters çevir. Hangisi doğru?", satir: M.bol, sec: shuffle([[dg, 1], [`${ta} · ${T}`, 0], [`${A} · ${C}`, 0]]),
+        ipucu: "Birinci sayı aynen kalır; yalnız ikinci sayı ters çevrilir.", sonra: `Koru, çevir, ters çevir: ${dg}. Şimdi çarp.` });
+    }
+    if (isr && !carp) adimlar.push(isaretAdim);
+    const V = v => typeof v === "number" ? { p: Math.abs(v), d: 1, s: v < 0 ? -1 : 1 } : v;
+    const kesirli = tam ? {} : { kesir: "pd", isaretli: isr };
+    return { k: `kr${o.sev}:${a}/${b}${op}${c}/${d}`, tur: carp ? (cap ? "capraz" : "carp") : "bol", ...kesirli, adimOlabilir: true, satirSon: carp ? M.carp : M.bol, adimlar: krNo(adimlar),
+      cevap: tam ? Pr : { p: Math.abs(Pr), d: Qr, s: Pr < 0 ? -1 : 1 }, cevapYaz: tam ? String(Pr) : `${Pr < 0 ? "-" : ""}${Math.abs(Pr)}/${Qr}`, cevapHTML: krK(Pr, Qr, isr),
+      html: `<div class="bc-islem">${A} ${opH} ${C} = ${ksTamSoru}</div><p class="bc-tani-soru">${tam ? "Sonucu tuşlarla yaz." : isr ? "Sonucu kesirle yaz. Eksiyse eksi tuşuna da bas." : "Sonucu kesirle yaz."}</p>`,
+      ses: `${krSes(a, b)} ${carp ? "çarpı" : "bölü"} ${krSes(c, d)} kaç?`,
+      dogru: v => { const w = V(v); return w.d > 0 && (w.s || 1) * w.p * Q === P * w.d; },
+      hata: v0 => {
+        const w = V(v0), vp = (w.s || 1) * w.p, es = (x, q) => vp * q === x * w.d;
+        if (isr && es(-P, Q)) return { h: "isaret", satir: M.isaret, m: `Sayı doğru, işaret yanlış. ${ayni ? "İşaretler aynı: sonuç artı." : "İşaretler farklı: sonuç eksi."}` };
+        if (carp) {
+          const D = ekok(b, d);
+          if (b > 1 && d > 1 && w.d === b + d && Math.abs(vp) === Math.abs(a * c)) return { h: "paydacarp", satir: M.carp, m: "Paydalar toplanmaz. Çarpmada payda paydaya: paydaları da çarp." };
+          if (es(a * (D / b) + c * (D / d), D) || es(a * (D / b) - c * (D / d), D)) return { h: "islem", satir: M.islem, m: "Bu toplama oldu. İşleme bak: çarpma var. Pay paya, payda paydaya çarp." };
+          if (b > 1 && b === d && w.d === b && Math.abs(vp) === Math.abs(a * c)) return { h: "paydacarp", satir: M.carp, m: `Paydalar aynı olsa da çarpmada paydalar da çarpılır: ${b} · ${d}.` };
+          if (b > 1 && d > 1 && b !== d && w.d === D && D !== b * d) return { h: "esitleme", satir: M.carp, m: "Çarpmada paydaları eşitlemek yok: pay paya, payda paydaya." };
+          if (es(a * d * Math.sign(c), b * Math.abs(c))) return { h: "bol", satir: M.carp, m: "İkinci kesri ters çevirdin; bu bölme olur. Çarpmada ters çevirme yok: pay paya, payda paydaya." };
+          return { h: "hesap", satir: M.carp, m: cap ? "Sadeleştirdiğin sayıları kontrol et, sonra pay paya, payda paydaya çarp." : "Payları çarp, paydaları çarp; sonra yeniden hesapla." };
+        }
+        if (es(a * c, b * d)) return { h: "cevir", satir: M.bol, m: "İkinci sayıyı ters çevirmedin. Bölmede koru, çevir, ters çevir." };
+        if (vp * P === Q * w.d) return { h: "birinci", satir: M.bol, m: "Birinci sayıyı koru: yalnız ikinci sayı ters çevrilir." };
+        if (es(b * d * Math.sign(a * c), Math.abs(a * c))) return { h: "ikisi", satir: M.bol, m: "Yalnız ikinci sayıyı ters çevir; birinci aynen kalır." };
+        return { h: "hesap", satir: M.bol, m: "Önce çarpmaya çevir: koru, çevir, ters çevir. Sonra pay paya, payda paydaya çarp." };
+      },
+      son: (res, v) => {
+        let h;
+        if (carp && cap) {
+          const g1 = ebob(Math.abs(a), d), g2 = ebob(Math.abs(c), b);
+          h = `<div class="bc-satir">${A} · ${C} <span class="bc-op">=</span> ${krN(a / g1, b / g2, isr)} · ${krN(c / g2, d / g1, isr)} <span class="bc-op">=</span> ${krK(Pr, Qr, isr)}</div>`;
+        } else if (carp) h = `<div class="bc-satir">${A} · ${C} <span class="bc-op">=</span> ${b * d > 1 ? `${ksPd(`${Math.abs(a)} · ${Math.abs(c)}`, `${b} · ${d}`)} <span class="bc-op">=</span> ${krK(P, Q, isr)}` : krK(P, Q, isr)}</div>`;
+        else h = `<div class="bc-satir">${A} ÷ ${C} <span class="bc-op">=</span> ${A} · ${T} <span class="bc-op">=</span> ${krK(P, Q, isr)}</div>`;
+        let n = carp ? (cap ? "Önce çapraz sadeleştirdik, sonra pay paya, payda paydaya çarptık." : "Pay paya, payda paydaya.") : "Koru, çevir, ters çevir; sonra pay paya, payda paydaya.";
+        if (isr) n += ayni ? " İşaretler aynı: artı." : " İşaretler farklı: eksi.";
+        if (g > 1 && !(carp && cap)) n += ` En sade hâli: ${krK(Pr, Qr, isr)}.`;
+        const w = v && typeof v === "object" ? v : null;
+        if (w && res > 0 && (w.p !== Math.abs(Pr) || w.d !== Qr)) n += " Senin cevabın da doğru: denk kesir.";
+        return { html: `${h}<p class="ek">${n}</p>`, ses: "" };
+      } };
+  }
+  // Ters çevir (bölme 1. seviye): p/q'nun tersi (işaret aynı kalır); tam sayı q = 1
+  function krTers(p, q, M) {
+    const s = Math.sign(p), TP = s * q, TQ = Math.abs(p);
+    return { k: `kt:${p}/${q}`, tur: "ters", kesir: "pd", isaretli: true, adimOlabilir: false, satirSon: M.bol, adimlar: [],
+      cevap: { p: q, d: TQ, s }, cevapYaz: `${s < 0 ? "-" : ""}${q}/${TQ}`, cevapHTML: pdK(TP, TQ, true),
+      html: `<div class="bc-islem">${q === 1 ? `${krTs(p, true)} = ${pdK(p, 1, true)}` : pdK(p, q, true)} <span class="bc-op">→</span> ${ksTamSoru}</div><p class="bc-tani-soru">${q === 1 ? "Bu tam sayının" : "Bu kesrin"} çarpma işlemine göre tersi kaç? Kutulara yaz. Eksiyse eksi tuşuna da bas.</p>`,
+      ses: `${krSes(p, q)} ${q === 1 ? "sayısının" : "kesrinin"} çarpma işlemine göre tersi kaç?`,
+      dogru: v => v.d > 0 && (v.s || 1) * v.p * TQ === TP * v.d,
+      hata: v => { const vp = (v.s || 1) * v.p, es = (x, y) => vp * y === x * v.d;
+        if (es(p, q)) return { h: "ters", satir: M.bol, m: "Bu sayının kendisi. Ters çevir: pay ile payda yer değiştirir." };
+        if (es(-TP, TQ)) return { h: "tersisaret", satir: M.bol, m: "Ters çevirmek işareti değiştirmek değil: sayı eksiyse tersi de eksi, artıysa tersi de artı." };
+        return { h: "ters", satir: M.bol, m: q === 1 ? "Tam sayıyı önce kesir gibi yaz: paydası 1. Sonra pay ile payda yer değiştirir." : "Pay ile payda yer değiştirir: üstteki sayı alta, alttaki üste." }; },
+      son: () => ({ html: `<div class="bc-satir">${krK(p, q, true)} · ${pdK(TP, TQ, true)} <span class="bc-op">=</span> 1</div><p class="ek">Pay ile payda yer değiştirdi, işaret aynı kaldı. Bir sayı ile tersinin çarpımı 1'dir.</p>`, ses: "" }) };
+  }
+  // Kaç tane sığar (bölme 1. seviye; kitap s. 102 sirke modeli): n ÷ 1/k = n · k
+  function krSigar(n, k, M) {
+    const r = n * k, kS = `${k}'${BULUNMA(k)} 1`;
+    return { k: `ks:${n}:${k}`, tur: "sigar", adimOlabilir: true, satirSon: M.bol,
+      adimlar: [{ ad: "sigar", s: `<b>1. adım:</b> Bir bütünün içinde kaç tane ${ksF(1, k)} var?`, ses: `Bir bütünün içinde kaç tane ${kS} var?`, satir: M.bol, sec: ksUc(k, [1, n]),
+        ipucu: "Bir bütünü kaç eş parçaya böldük? Şekli düşün: bunlardan kaç tanesi bir bütün eder?", sonra: `Bir bütünde ${k} tane var. ${n} bütünde kaç tane olur?` }],
+      cevap: r, cevapYaz: String(r), cevapHTML: krTs(r),
+      html: `<div class="bc-islem">${n} ÷ ${ksF(1, k)} = ${ksTamSoru}</div><p class="bc-tani-soru">${n} bütünün içinde kaç tane ${ksF(1, k)} sığar? Tuşlarla yaz.</p>`,
+      ses: `${n} bölü ${kS} kaç? ${n} bütünün içinde kaç tane ${kS} sığar?`,
+      hata: v => v === n || v === k ? { h: "sigar", satir: M.bol, m: `Her bütünde ${k} tane var, ${n} bütün var. Hepsi kaç tane?` }
+        : v === n + k ? { h: "sigar", satir: M.bol, m: `Toplama değil: ${n} bütünün her birinde ${k} tane. Çarp.` }
+        : { h: "sigar", satir: M.bol, m: `Her bütünde ${k} tane: ${n} bütünde kaç tane? Yeniden say.` },
+      son: () => ({ html: `<div class="bc-satir">${n} ÷ ${ksF(1, k)} <span class="bc-op">=</span> ${n} · ${k} <span class="bc-op">=</span> ${r}</div><p class="ek">Her bütünde ${k} tane var: ${n} · ${k} = ${r}. ${ksF(1, k)} kesrinin tersi ${k}: koru, çevir, ters çevir de aynı sonucu verir.</p>`, ses: "" }) };
+  }
+  // Toplama/çıkarma sorusu (Payda kapısının sorusu; 1. adım "Hangi kural?" eklenir, satırlar bu kartın satırlarına çevrilir)
+  const krPd = (a, b, c, d, op, pdSev, id) => {
+    const M = KR_M[id], q = pdSoru(a, b, c, d, op, pdSev);   // toplamadaki işaret kuralı da 2. satırda (çarpmanın "aynı işaret → artı"sıyla karışmasın)
+    return { ...q, k: `kr${q.k}`, tur: "topla", satirSon: M.payda, adimlar: krNo([krKuralAdim(op, M, id === "kuralb"), ...q.adimlar.map(x => ({ ...x, satir: M.payda, ad: x.ad === "isaret" ? "topisaret" : x.ad }))]),
+      hata: v => { const h = q.hata(v); return h.h === "isaret" ? { ...h, h: "topisaret", satir: M.payda } : h.h === "islem" ? { ...h, satir: M.islem } : { ...h, satir: M.payda }; } };
+  };
+  function krTurUret(no, k, id) {
+    const M = KR_M[id], yasak = new Set(k.son), l = [], al = new Set();
+    const ekle = q => { if (!q || yasak.has(q.k) || al.has(q.k)) return false; al.add(q.k); l.push(q); return true; };
+    const n_ = (f, m) => { let d = 0; const h = l.length + m; while (l.length < h && d++ < 300) ekle(f()); };
+    const yal = n => { for (;;) { const x = bcRast(1, n - 1); if (ebob(x, n) === 1) return x; } };   // sade, basit kesrin payı
+    const eks = (a, c) => { const r = pick([[-1, -1], [-1, 1], [1, -1]]); return [a * r[0], c * r[1]]; };
+    const isr = no === 3, o = { id, isr, sev: no };
+    const carp = (capraz, eksi) => () => {   // düz: çapraz sadeleşme yok; capraz: tek bir çapraz çift sadeleşir (adımın tek doğrusu olsun)
+      const b = bcRast(2, capraz ? 12 : 7), d = bcRast(2, capraz ? 12 : 7); let a = yal(b), c = yal(d);
+      const c1 = ebob(a, d) > 1, c2 = ebob(c, b) > 1;
+      if (capraz ? c1 === c2 : c1 || c2) return null;
+      if (eksi) [a, c] = eks(a, c);
+      return krSoru(a, b, c, d, "*", { ...o, capraz });
+    };
+    const tamKesir = eksi => () => { const n = bcRast(2, 9), d = bcRast(3, 12), c = yal(d) * (eksi ? -1 : 1); if (d % n === 0 || n % d === 0) return null;   // u1k9: 4 · (−3/25)
+      return Math.random() < .5 ? krSoru(n, 1, c, d, "*", { ...o, capraz: ebob(n, d) > 1 }) : krSoru(c, d, n, 1, "*", { ...o, capraz: ebob(n, d) > 1 }); };
+    const bol = (tur, eksi) => () => {
+      let a, b, c, d;
+      if (tur === "kk") { b = bcRast(2, 9); d = bcRast(2, 9); a = yal(b); c = yal(d); }
+      else if (tur === "tk") { d = bcRast(2, 5); c = yal(d); a = c * bcRast(1, Math.floor(9 / c)); b = 1; if (a < 2) return null; }   // 6 ÷ 2/3 = 9: sonuç tam sayı
+      else { b = bcRast(2, 8); a = yal(b); c = bcRast(2, 5); d = 1; }   // 3/4 ÷ 3
+      if (eksi) [a, c] = eks(a, c);
+      const P = a * d * Math.sign(c), Q = b * Math.abs(c), g = ebob(Math.abs(P), Q);
+      if (Math.abs(P) === Q || (tur !== "tk" && Q / g === 1)) return null;   // ±1 ve beklenmedik tam sayı yok
+      return krSoru(a, b, c, d, "/", o);
+    };
+    const ayni = (op, sev) => () => { const b = bcRast(3, 9); let a = bcRast(1, b - 1), c = bcRast(1, b - 1);
+      if (sev === 4) { [a, c] = eks(a, c); return a + c === 0 ? null : krPd(a, b, c, b, "+", 4, id); }
+      if (op === "-") { if (a === c) return null; if (a < c) [a, c] = [c, a]; }
+      return krPd(a, b, c, b, op, 1, id); };
+    const kat = () => { const b = pick([2, 3, 4]), D = b * pick([2, 3]), a = yal(b), c = yal(D); return Math.random() < .5 ? krPd(a, b, c, D, "+", 2, id) : krPd(c, D, a, b, "+", 2, id); };
+    const ters = tur => () => {
+      if (tur === "tam") return krTers(bcRast(2, 9), 1, M);
+      if (tur === "bil") { const q = bcRast(2, 5); let p; do p = bcRast(q + 1, 3 * q); while (ebob(p, q) > 1 || p % q === 0); return krTers(p, q, M); }
+      const q = bcRast(3, 9); let p; do p = yal(q); while (p === 1 && q > 3); return p === 1 ? null : krTers(tur === "eksi" ? -p : p, q, M);
+    };
+    if (id === "kural") {
+      if (no === 1) { n_(carp(false, false), 5); n_(ayni("+", 1), 2); n_(ayni("-", 1), 1); }
+      else if (no === 2) { n_(carp(true, false), 4); n_(carp(false, false), 1); n_(ayni("+", 1), 1); n_(kat, 1); n_(ayni("-", 1), 1); }
+      else { n_(carp(false, true), 3); n_(carp(true, true), 1); n_(tamKesir(true), 1); n_(ayni("+", 4), 3); }
+    } else {
+      if (no === 1) { n_(ters("kes"), 2); n_(ters("bil"), 1); n_(ters("tam"), 1); n_(ters("eksi"), 1); n_(() => krSigar(bcRast(2, 9), bcRast(2, 5), M), 3); }
+      else if (no === 2) { n_(bol("kk", false), 3); n_(bol("tk", false), 1); n_(bol("kt", false), 1); n_(carp(false, false), 2); n_(ayni("+", 1), 1); }
+      else { n_(bol("kk", true), 2); n_(bol("kk", false), 1); n_(bol("tk", true), 1); n_(carp(false, true), 2); n_(ayni("+", 4), 2); }
+    }
+    while (l.length < BC_TUR) l.push(carp(false, isr)() || krSoru(1, 2, 1, 3, "*", { ...o, capraz: false }));
+    const L = shuffle(l.slice(0, BC_TUR)), asil = id === "kural" ? { 1: "carp", 2: "capraz", 3: "carp" }[no] : { 1: "ters", 2: "bol", 3: "bol" }[no];
+    const i0 = L.findIndex(q => q.tur === asil); if (i0 > 0) [L[0], L[i0]] = [L[i0], L[0]];   // ilk soru seviyenin asıl türünden
+    return L;
+  }
+  const BC_ANLAT_KURAL = {
+    1: () => [
+      { s: "Merhaba, ben Pisi! Kesirlerde <mark>her işlemin kendi kuralı</mark> var. Önce işleme bakarız.", satir: 1, g: bcBuyukYaz(`${ksF(1, 5)} + ${ksF(2, 5)} &nbsp;&nbsp; ${ksF(1, 5)} · ${ksF(2, 5)}`) },
+      { s: "Toplamada payda kapısı: paydalar aynı, <mark>payda sabit, paylar toplanır</mark>. Beşte bir artı beşte iki, beşte üç.", satir: 2, g: pdEs(`${ksF(1, 5)} + ${ksF(2, 5)}`, ksF(3, 5)) },
+      { s: "Çarpmada başka kural: <mark>pay paya, payda paydaya</mark>. Bir çarpı iki, iki. Beş çarpı beş, yirmi beş. Yirmi beşte iki.", satir: 3, g: pdEs(`${ksF(1, 5)} · ${ksF(2, 5)}`, ksPd("1 · 2", "5 · 5"), ksF(2, 25)) },
+      { s: "Çarpmada <mark>paydaları eşitlemek yok</mark>. Paydalar farklı olsa da doğrudan çarparız: üçte iki çarpı beşte dört, on beşte sekiz.", satir: 3, g: pdEs(`${ksF(2, 3)} · ${ksF(4, 5)}`, ksPd("2 · 4", "3 · 5"), ksF(8, 15)) },
+      { s: "Sıra hep aynı: <mark>önce işleme bak, sonra kuralı seç</mark>.", satir: 1, g: bcBuyukYaz("+ − → payda kapısı &nbsp;&nbsp; · → pay paya") }],
+    2: () => [
+      { s: "Çarparken sayılar büyüyebilir. Bunu önlemek için <mark>önce çapraz sadeleştiririz</mark>.", satir: 3, g: bcBuyukYaz(`${ksF(3, 4)} · ${ksF(2, 9)}`) },
+      { s: "Çapraz demek: <mark>bir kesrin payı ile öbür kesrin paydası</mark>. Üç ile dokuz: ikisi de üçe bölünür, bir ve üç olur.", satir: 3, g: bcBuyukYaz(`${ksPd(3, 4, "p")} · ${ksPd(2, 9, "d")}`) },
+      { s: "Öbür çapraz: iki ile dört. İkisi de ikiye bölünür, <mark>bir ve iki</mark> olur.", satir: 3, g: bcBuyukYaz(`${ksPd(3, 4, "d")} · ${ksPd(2, 9, "p")}`) },
+      { s: "Şimdi küçük sayıları çarp: ikide bir çarpı üçte bir, <mark>altıda bir</mark>. Sonuç zaten en sade.", satir: 3, g: pdEs(`${ksF(3, 4)} · ${ksF(2, 9)}`, `${ksF(1, 2)} · ${ksF(1, 3)}`, ksF(1, 6)) },
+      { s: "Dikkat: çapraz sadeleştirme <mark>yalnız çarpmada</mark>. Toplamada payda kapısı var.", satir: 2, g: bcBuyukYaz("· → çapraz sadeleştir &nbsp;&nbsp; + → payda kapısı") }],
+    3: () => [
+      { s: "Şimdi eksi kesirler. Çarpmada <mark>önce işaret, sonra kesir</mark>.", satir: 4, g: bcBuyukYaz(`${pdP(-2, 3, true)} · ${pdP(-3, 4, true)}`) },
+      { s: "İki kesir de eksi: <mark>aynı işaret, sonuç artı</mark>.", satir: 4, g: bcBuyukYaz(`${pdP(-2, 3, true)} · ${pdP(-3, 4, true)} → +`) },
+      { s: "Sonra işaretsiz çarp: üçte iki çarpı dörtte üç. Çapraz sadeleştir: sonuç <mark>ikide bir</mark>.", satir: 3, g: pdEs(`${ksF(2, 3)} · ${ksF(3, 4)}`, `${ksF(1, 1)} · ${ksF(1, 2)}`, ksF(1, 2)) },
+      { s: "İşaretler farklıysa sonuç eksi: eksi ikide bir çarpı beşte üç, <mark>eksi onda üç</mark>.", satir: 4, g: pdEs(`${pdP(-1, 2, true)} · ${pdK(3, 5, true)}`, pdK(-3, 10, true)) },
+      { s: "Tam sayıyla çarparken <mark>tam sayının paydası birdir</mark>: dört, birde dört. Dört çarpı onda üç: dört ile on, ikiye bölünür. İki çarpı beşte üç, beşte altı.", satir: 3, g: pdEs(`4 · ${ksF(3, 10)}`, `${ksF(4, 1)} · ${ksF(3, 10)}`, `${ksF(2, 1)} · ${ksF(3, 5)}`, ksF(6, 5)) },
+      { s: "Toplamada başka kural: <mark>eksi işareti paya aittir</mark>, işaretler aynıysa topla, işareti koru. Eksi beşte bir artı eksi beşte iki, eksi beşte üç.", satir: 2, g: pdEs(`${pdP(-1, 5, true)} + ${pdP(-2, 5, true)}`, pdK(-3, 5, true)) },
+      { s: "Cevap eksiyse <mark>eksi tuşuna</mark> bas: işaret kesrin önüne gelir.", satir: 4, g: bcBuyukYaz(pdK(-3, 10, true)) }]
+  };
+  const BC_ANLAT_KURALB = {
+    1: () => [
+      { s: "Merhaba, ben Pisi! Bölmeden önce bir şey öğrenelim: <mark>ters çevirmek</mark>.", satir: 4, g: bcBuyukYaz(`${ksF(3, 5)} <span class="bc-op">→</span> ${ksF(5, 3)}`) },
+      { s: "Ters çevirince <mark>pay ile payda yer değiştirir</mark>. Beşte üçün tersi, üçte beş. Bir sayı ile tersinin çarpımı birdir.", satir: 4, g: pdEs(`${ksF(3, 5)} · ${ksF(5, 3)}`, "1") },
+      { s: "Tam sayıyı önce kesir gibi yaz: <mark>beş, birde beş</mark>. Tersi beşte bir.", satir: 4, g: pdEs("5", ksF(5, 1)) + bcBuyukYaz(`${ksF(5, 1)} <span class="bc-op">→</span> ${ksF(1, 5)}`) },
+      { s: "Ters çevirince <mark>işaret aynı kalır</mark>. Çıkarmayı çevirirken işareti değiştirmiştik; ters çevirmede işaret değişmez. Eksi beşte üçün tersi, eksi üçte beş. Sıfırın tersi yoktur.", satir: 4, g: bcBuyukYaz(`${pdK(-3, 5, true)} <span class="bc-op">→</span> ${pdK(-5, 3, true)}`) },
+      { s: "Bölme, <mark>içinde kaç tane sığar</mark> sorusudur. Altı litre sirkeyi yarım litrelik şişelere doldurursak: her litrede iki şişe, altı kere iki, on iki şişe.", satir: 4, g: pdEs(`6 ÷ ${ksF(1, 2)}`, "6 · 2", "12") }],
+    2: () => [
+      { s: "Bölmeyi çarpmaya çeviririz. Üç söz: <mark>koru, çevir, ters çevir</mark>.", satir: 4, g: bcBuyukYaz(`${ksF(2, 3)} ÷ ${ksF(4, 5)}`) },
+      { s: "Birinci sayıyı <mark>koru</mark>: üçte iki aynen kalır. <mark>Çevir</mark>: bölme yerine çarpma yaz.", satir: 4, g: bcBuyukYaz(`${ksF(2, 3)} · <span class="bc-soru">?</span>`) },
+      { s: "İkinci kesri <mark>ters çevir</mark>: beşte dört, dörtte beş olur.", satir: 4, g: pdEs(`${ksF(2, 3)} ÷ ${ksF(4, 5)}`, `${ksF(2, 3)} · ${ksF(5, 4)}`) },
+      { s: "Şimdi bildiğin çarpma: önce çapraz sadeleştir, iki ile dört. Sonuç <mark>altıda beş</mark>.", satir: 3, g: pdEs(`${ksF(2, 3)} · ${ksF(5, 4)}`, `${ksF(1, 3)} · ${ksF(5, 2)}`, ksF(5, 6)) },
+      { s: "Dikkat: <mark>yalnız ikinci kesir</mark> ters çevrilir. Çarpmada hiç ters çevirme yok.", satir: 4, g: bcBuyukYaz("÷ → koru, çevir, ters çevir &nbsp;&nbsp; · → pay paya") }],
+    3: () => [
+      { s: "Bu seviyede her şey karışık. Her soruda <mark>önce işleme bak</mark>.", satir: 1, g: bcBuyukYaz("+ &nbsp; · &nbsp; ÷") },
+      { s: "Toplama ya da çıkarma: <mark>payda kapısı</mark>. Paydalar aynıysa payda sabit, paylar toplanır.", satir: 2, g: pdEs(`${ksF(1, 5)} + ${ksF(2, 5)}`, ksF(3, 5)) },
+      { s: "Çarpma: <mark>pay paya, payda paydaya</mark>.", satir: 3, g: pdEs(`${ksF(1, 2)} · ${ksF(2, 3)}`, ksF(1, 3)) },
+      { s: "Bölme: <mark>koru, çevir, ters çevir</mark>, sonra çarp.", satir: 4, g: pdEs(`${ksF(1, 2)} ÷ ${ksF(2, 3)}`, `${ksF(1, 2)} · ${ksF(3, 2)}`, ksF(3, 4)) },
+      { s: "Eksi kesir varsa çarpma ve bölmede: <mark>aynı işaret artı, farklı işaret eksi</mark>. Eksi ikide bir bölü üçte iki, eksi dörtte üç.", satir: 5, g: pdEs(`${pdP(-1, 2, true)} ÷ ${pdK(2, 3, true)}`, `${pdP(-1, 2, true)} · ${pdK(3, 2, true)}`, pdK(-3, 4, true)) }]
+  };
   function bcAnlat(root, si, sonra) {
     bcYer(si);
     const sv = BC_SEV[si], adimlar = BC_ANLAT[sv.no](); let i = 0, kosu = 0;
@@ -1758,7 +2017,7 @@
 
   function bcTur(root, si) {
     bcYer(si);
-    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = sv.tani ? bcTaniUret() : sv.kelime ? dtTaniUret() : sv.uzak ? uzTurUret(sv.no, k0) : sv.genel === "tablo" ? tbTurUret(sv.no, k0) : sv.genel === "carpma" ? cpTurUret(sv.no, k0) : sv.genel === "kesir" ? ksTurUret(sv.no, k0) : sv.genel === "karsi" ? kaTurUret(sv.no, k0) : sv.genel === "payda" ? pdTurUret(sv.no, k0) : bcTurUret(sv.no, k0);
+    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = sv.tani ? bcTaniUret() : sv.kelime ? dtTaniUret() : sv.uzak ? uzTurUret(sv.no, k0) : sv.genel === "tablo" ? tbTurUret(sv.no, k0) : sv.genel === "carpma" ? cpTurUret(sv.no, k0) : sv.genel === "kesir" ? ksTurUret(sv.no, k0) : sv.genel === "karsi" ? kaTurUret(sv.no, k0) : sv.genel === "payda" ? pdTurUret(sv.no, k0) : sv.genel === "kural" || sv.genel === "kuralb" ? krTurUret(sv.no, k0, sv.genel) : bcTurUret(sv.no, k0);
     const st = { i: 0, sonuc: [], t0: simdi() };
     KAYIT.olay("beceri-basla", { seviye: sv.no });
     const ciz = () => {
@@ -2724,6 +2983,102 @@
       { s: "Bir toplam eşit parçalara ayrılıyorsa ya da “kaç kere?” soruluyorsa: <mark>böl</mark>.", satir: 3, g: bcBuyukYaz(cbIfade(-24, "/", 8)) },
       { s: "Değişimler farklıysa çarpma yok: <mark>topla</mark>. Önce iki derece düştü, sonra beş derece yükseldi.", satir: 2, g: bcBuyukYaz(cbIfade(-2, "+", 5)) }]
   };
+  // ---------- İşlem Dedektifi: Kesirli parça (u1k11'in arkasında; 7 Aralık 2026) ----------
+  // u1k9 "Bir sayının kesrini bulma: çarp" (s. 91: harçlığın 1/5'i → 1800 · 1/5; halı, köstebek) ve u1k11 "Bölme: içinde kaç tane sığar?" (s. 102 sirke, kablo, kurdele; eşit paylaştırma).
+  // Karışık seviyede "parçalar birleşiyor / biri ayrılıyor → topla, çıkar" (Ela'nın "hangi işlem" karışıklığı). Miktarlar artı; işaret tam sayı parçalarında çalışıldı.
+  // Hesap: sonuç tam sayıysa tuş takımı, değilse kesir kutuları; yanda Pisi'nin "Hangi kural? (bölme)" kartı, teşhis o becerinin soru üreticisinden (krSoru / pdSoru).
+  const DT_SEV_KS = [
+    { no: 1, ad: "Kesri kadarı → çarp", tip: ["carp", "carp", "carp", "carp", "bol", "bol"], satir: [1, 2, 4], ornek: fx("600 TL'nin [[1/4]]'i → 600 · [[1/4]]"), aciklama: "Bir çokluğun kesri kadarı soruluyor ya da aynı miktar tekrar ediyor: çarp. Arada bölme problemi de gelir." },
+    { no: 2, ad: "Kaç tane sığar → böl", tip: ["bol", "bol", "bol", "bol", "carp", "carp"], satir: [1, 2, 4], ornek: fx("6 litre, [[1/2]] litrelik şişeler → 6 ÷ [[1/2]]"), aciklama: "“İçinde kaç tane sığar?” ya da eşit paylaştırma: böl. Arada çarpma problemi de gelir." },
+    { no: 3, ad: "Karışık", tip: ["carp", "carp", "bol", "bol", "topla", "topla"], satir: [1, 2, 3, 4], ornek: "çarp, böl, topla ve çıkar karışık", aciklama: "Dedektif önce bulur: kesri kadarı mı, kaç tane sığar mı, yoksa toplam ya da kalan mı soruluyor?" }
+  ];
+  const DT_KART_KS = [
+    { n: 1, b: "Bir çokluğun kesri kadarı soruluyorsa çarp.", k: "Sayının kesri = sayı · kesir (kesirden sonra …'i, …'si, …'ü eki). Aynı miktar tekrar ediyorsa da çarp.", o: fx("600'ün [[1/4]]'i = 600 · [[1/4]]") },
+    { n: 2, b: "“İçinde kaç tane sığar?” ya da eşit paylaştırma varsa böl.", k: "Önce toplam yazılır: toplam ÷ bir şişenin miktarı ya da toplam ÷ kaç eş paya ayrıldığı.", o: fx("6 ÷ [[1/2]] = 12 şişe") },
+    { n: 3, b: "Toplam soruluyorsa topla, kalan soruluyorsa çıkar.", k: "Miktarlar birleşiyorsa topla, bir miktar eksiliyorsa çıkar. Önce payda kapısı.", o: fx("[[1/2]] + [[1/4]] = [[3/4]]") },
+    { n: 4, b: "Hesapta Pisi'nin kuralı.", k: "Çarpmada pay paya, payda paydaya. Bölmede koru, çevir, ters çevir.", o: fx("[[2/3]] ÷ [[4/5]] = [[2/3]] · [[5/4]]") }
+  ];
+  const kdF = (p, q) => q === 1 ? String(p) : `[[${p}/${q}]]`;   // ham metin ([[ ]] fx ile çizilir, krSay ile okunur)
+  const kdIy = (a, belirtme) => (belirtme ? ["", "ini", "sini", "ünü", "ünü", "ini", "sını", "sini", "ini", "unu"] : ["", "i", "si", "ü", "ü", "i", "sı", "si", "i", "u"])[a];   // [[1/4]]'ini, [[2/3]]'sini
+  const kdYal = n => { for (;;) { const x = bcRast(1, n - 1); if (ebob(x, n) === 1) return x; } };
+  // Bağlamlar: {p: {a, b, c, d, op}, metin, soru, birim, anlam(rHam), tur?}; a/b ve c/d kesir (b ya da d = 1 → tam sayı)
+  const KD_CARP = {
+    harclik: () => { const [ad] = pick(dtAdlar), b = pick([2, 4, 5, 10]), a = kdYal(b), t = bcRast(2, 9), n = b * t * 10, yer = pick(["kitaba", "kırtasiyeye", "sinemaya"]);
+      return { p: { a: n, b: 1, c: a, d: b, op: "*" }, metin: `${ad} ${n} TL harçlığının ${dtK(`${kdF(a, b)}'${kdIy(a, true)}`)} ${yer} harcadı.`, soru: `${ad} ${yer} <mark>kaç TL</mark> harcadı?`, birim: "TL", anlam: r => `${ad} ${yer} ${r} TL harcadı` }; },
+    hali: () => { const b = bcRast(2, 6), a = kdYal(b), n = b * bcRast(2, 8);
+      return { p: { a: n, b: 1, c: a, d: b, op: "*" }, metin: `Bir halının alanı ${n} metrekare. Robot süpürge halının ${dtK(`${kdF(a, b)}'${kdIy(a, true)}`)} süpürdü.`, soru: `Robot süpürge <mark>kaç metrekare</mark> süpürdü?`, birim: "m²", anlam: r => `robot süpürge ${r} metrekare süpürdü` }; },
+    sut: () => { const [ad] = pick(dtAdlar), b = bcRast(2, 5), a = kdYal(b), d = bcRast(2, 5), c = kdYal(d);
+      return { p: { a, b, c, d, op: "*" }, metin: `Sürahide ${kdF(a, b)} litre süt var. ${ad} sütün ${dtK(`${kdF(c, d)}'${kdIy(c, true)}`)} içti.`, soru: `${ad} <mark>kaç litre</mark> süt içti?`, birim: "litre", anlam: r => `${ad} ${r} litre süt içti` }; },
+    kumas: () => { const a = bcRast(2, 6), b = 1, d = bcRast(2, 5), c = kdYal(d);
+      return { p: { a, b, c, d, op: "*" }, metin: `Bir terzinin ${kdF(a, b)} metre kumaşı var. Kumaşın ${dtK(`${kdF(c, d)}'${kdIy(c, true)}`)} kullanarak yastık dikti.`, soru: `Yastık için <mark>kaç metre</mark> kumaş kullandı?`, birim: "metre", anlam: r => `yastık için ${r} metre kumaş kullandı` }; },
+    kostebek: () => { const b = bcRast(2, 5), a = kdYal(b), n = bcRast(2, 8);
+      return { p: { a: n, b: 1, c: a, d: b, op: "*" }, metin: `Bir köstebek ${dtK("her dakika")} ${kdF(a, b)} metre kazıyor. ${n} dakika boyunca kazdı.`, soru: `Köstebek <mark>toplam kaç metre</mark> kazdı?`, birim: "metre", anlam: r => `köstebek toplam ${r} metre kazdı`, tekrar: true }; }
+  };
+  const KD_BOL = {
+    sirke: () => { const k = bcRast(2, 4), n = bcRast(2, 9);
+      return { p: { a: n, b: 1, c: 1, d: k, op: "/" }, tur: "sigar", metin: `${n} litre sirke ${dtK(`${kdF(1, k)} litrelik şişelere`)} dolduruluyor.`, soru: `<mark>Kaç şişe</mark> dolar?`, birim: "şişe", anlam: r => `${r} şişe dolar` }; },
+    kablo: () => { const q = pick([2, 4]), p = kdYal(q), r = q * pick([2, 3]);
+      return { p: { a: p, b: q, c: 1, d: r, op: "/" }, tur: "sigar", metin: `Bir elektrik ustası ${kdF(p, q)} metre kabloyu ${dtK(`${kdF(1, r)} metrelik parçalara`)} ayırıyor.`, soru: `<mark>Kaç parça</mark> elde eder?`, birim: "parça", anlam: x => `${x} parça elde eder` }; },
+    kurdele: () => { const [, adin] = pick(dtAdlar), b = bcRast(2, 4); let a; do a = bcRast(1, 2 * b - 1); while (ebob(a, b) > 1 || a === b); const n = a * bcRast(1, Math.max(1, Math.floor(9 / a)));
+      return { p: { a: n, b: 1, c: a, d: b, op: "/" }, tur: "sigar", metin: `${adin} ${n} metre kurdelesi var. Her hediye paketi için ${kdF(a, b)} metre kurdele gerekiyor.`, soru: `Kurdele <mark>kaç pakete ${dtK("yeter")}</mark>?`, birim: "paket", anlam: x => `${x} paket süsleyebilir` }; },
+    pizza: () => { const b = pick([2, 3, 4, 6, 8]), a = kdYal(b), k = bcRast(2, 4);
+      return { p: { a, b, c: k, d: 1, op: "/" }, tur: "pay", metin: `${kdF(a, b)} pizzayı ${dtK(`${k} arkadaş eşit paylaştı`)}.`, soru: `Her biri <mark>kaç pizza</mark> aldı? Kesirle yaz.`, birim: "pizza", anlam: x => `her biri ${x} pizza aldı` }; },
+    su: () => { const b = pick([2, 3, 4]), a = b === 2 ? 1 : b - 1, k = bcRast(2, 3);
+      return { p: { a, b, c: k, d: 1, op: "/" }, tur: "pay", metin: `${kdF(a, b)} litre su ${dtK(`${k} bardağa eşit olarak`)} dağıtıldı.`, soru: `Bir bardakta <mark>kaç litre</mark> su var?`, birim: "litre", anlam: x => `bir bardakta ${x} litre su var` }; }
+  };
+  const KD_TOPLA = {
+    odev: () => { const [ad] = pick(dtAdlar), [b, d] = shuffle(pick([[2, 4], [3, 6], [2, 6], [4, 8], [5, 5], [4, 4]])), a = kdYal(b), c = kdYal(d);
+      return { p: { a, b, c, d, op: "+" }, metin: `${ad} ödevine ${kdF(a, b)} saat, kitap okumaya ${kdF(c, d)} saat ayırdı.`, soru: `${dtK("Toplam")} <mark>kaç saat</mark> ayırdı?`, birim: "saat", anlam: r => `toplam ${r} saat ayırdı` }; },
+    kumas: () => { const [b, d] = shuffle(pick([[2, 4], [3, 6], [4, 8], [3, 3], [5, 10]])), a = kdYal(b), c = kdYal(d);
+      return { p: { a, b, c, d, op: "+" }, metin: `Bir terzi önce ${kdF(a, b)} metre, sonra ${kdF(c, d)} metre kumaş kullandı.`, soru: `${dtK("Toplam")} <mark>kaç metre</mark> kumaş kullandı?`, birim: "metre", anlam: r => `toplam ${r} metre kumaş kullandı` }; },
+    su: () => { const [ad] = pick(dtAdlar), b = bcRast(3, 8), a = kdYal(b), c = kdYal(b); if (c >= a) return null;
+      return { p: { a, b, c, d: b, op: "-" }, metin: `Şişede ${kdF(a, b)} litre su vardı. ${ad} ${dtK(`${kdF(c, b)} litre`)} su içti.`, soru: `Şişede <mark>kaç litre su ${dtK("kaldı")}</mark>?`, birim: "litre", anlam: r => `şişede ${r} litre su kaldı` }; }
+  };
+  const kdIfade = (p, op, ters) => { const L = kdF(ters ? p.c : p.a, ters ? p.d : p.b), R = kdF(ters ? p.a : p.c, ters ? p.b : p.d); return `${L} ${{ "*": "·", "/": "÷", "+": "+", "-": "−" }[op]} ${R}`; };
+  function kdProblem(tip, yasak) {
+    for (let dn = 0; dn < 80; dn++) {
+      const B = tip === "carp" ? KD_CARP : tip === "bol" ? KD_BOL : KD_TOPLA, baglam = pick(Object.keys(B)), x = B[baglam]();
+      if (!x) continue;
+      const p = x.p, D = ekok(p.b, p.d);
+      const P = p.op === "*" ? p.a * p.c : p.op === "/" ? p.a * p.d : p.op === "+" ? p.a * (D / p.b) + p.c * (D / p.d) : p.a * (D / p.b) - p.c * (D / p.d);
+      const Q = p.op === "*" ? p.b * p.d : p.op === "/" ? p.b * p.c : D, g = ebob(P, Q);
+      if (P <= 0 || P / g > 999 || (tip === "topla" && Q / g === 1)) continue;
+      let sec;
+      if (tip === "carp") sec = [[kdIfade(p, "*"), 1], [kdIfade(p, "/"), 0, "bol"], [kdIfade(p, "+"), 0, "topla"]];
+      else if (tip === "bol") sec = [[kdIfade(p, "/"), 1], [kdIfade(p, "*"), 0, "carp"], [kdIfade(p, "/", true), 0, "sira"]];
+      else if (p.op === "+") sec = [[kdIfade(p, "+"), 1], [kdIfade(p, "*"), 0, "carp"], [kdIfade(p, "/"), 0, "bol"]];
+      else sec = [[kdIfade(p, "-"), 1], [kdIfade(p, "*"), 0, "carp"], [kdIfade(p, "-", true), 0, "sira"]];
+      const an = `kd:${tip}:${baglam}:${p.a}/${p.b}:${p.c}/${p.d}`;
+      if (yasak.has(an)) continue;
+      return { ...x, tip, baglam, P: P / g, Q: Q / g, anahtar: an, secenek: shuffle(sec) };
+    }
+    return null;
+  }
+  function kdTurUret(sv, k) {
+    const yasak = new Set(k.son), l = [], say = {};
+    shuffle(sv.tip.slice()).forEach(t => { let o = null;
+      for (let j = 0; j < 8 && !o; j++) { const c = kdProblem(t, yasak); if (c && (say[c.baglam + t] || 0) < 1) o = c; }
+      o = o || kdProblem(t, yasak) || kdProblem(t, new Set()); yasak.add(o.anahtar); say[o.baglam + t] = 1; l.push(o); });
+    const i0 = l.findIndex(o => o.tip === sv.tip[0]); if (i0 > 0) [l[0], l[i0]] = [l[i0], l[0]];   // ilk problem seviyenin asıl türünden
+    return l;
+  }
+  const DT_ANLAT_KS = {
+    1: () => [
+      { s: "Merhaba dedektif! Bu kez problemlerde <mark>kesirler</mark> var. İlk soru yine aynı: ne oluyor?", satir: 1, g: dtProb(fx(`Yiğit 600 TL harçlığının ${dtK("[[1/4]]'ini")} kitaba harcadı.`), "Kitaba <mark>kaç TL</mark> harcadı?") },
+      { s: "Harçlığın <mark>dörtte biri</mark> kadarı soruluyor. Bir çokluğun kesri kadarı soruluyorsa <mark>çarparız</mark>.", satir: 1, g: bcBuyukYaz(`600 · ${ksF(1, 4)}`) },
+      { s: "Altı yüzün dörtte biri: altı yüz çarpı dörtte bir, <mark>yüz elli</mark> lira.", satir: 4, g: bcEsit(`600 · ${ksF(1, 4)}`, "150") },
+      { s: "Aynı miktar tekrar ediyorsa da çarparız: köstebek her dakika dörtte bir metre kazıyor; altı dakikada <mark>altı çarpı dörtte bir</mark>.", satir: 1, g: bcBuyukYaz(`6 · ${ksF(1, 4)}`) }],
+    2: () => [
+      { s: "Bu kez soru başka: <mark>içinde kaç tane sığar?</mark>", satir: 2, g: dtProb(fx(`6 litre sirke ${dtK("[[1/2]] litrelik şişelere")} dolduruluyor.`), "<mark>Kaç şişe</mark> dolar?") },
+      { s: "Altının içinde kaç tane yarım var? Bunu <mark>bölmeyle</mark> buluruz. <mark>Önce toplam yazılır</mark>: altı bölü ikide bir.", satir: 2, g: bcBuyukYaz(`6 ÷ ${ksF(1, 2)}`) },
+      { s: "Koru, çevir, ters çevir: altı çarpı iki, <mark>on iki şişe</mark>.", satir: 4, g: pdEs(`6 ÷ ${ksF(1, 2)}`, "6 · 2", "12") },
+      { s: "Eşit paylaştırma da bölmedir: dörtte üç pizzayı üç arkadaş paylaşırsa, her biri <mark>dörtte bir</mark> pizza alır.", satir: 2, g: pdEs(`${ksF(3, 4)} ÷ 3`, `${ksF(3, 4)} · ${ksF(1, 3)}`, ksF(1, 4)) }],
+    3: () => [
+      { s: "Bu seviyede problemler karışık. Dedektif önce sorar: <mark>ne oluyor?</mark>", satir: 1, g: bcBuyukYaz("🕵️ ?") },
+      { s: "Bir çokluğun kesri kadarı ya da tekrar: <mark>çarp</mark>.", satir: 1, g: bcBuyukYaz(`600 · ${ksF(1, 4)}`) },
+      { s: "Kaç tane sığar ya da eşit paylaştırma: <mark>böl</mark>.", satir: 2, g: bcBuyukYaz(`6 ÷ ${ksF(1, 2)}`) },
+      { s: "Toplam soruluyorsa <mark>topla</mark>, kalan soruluyorsa <mark>çıkar</mark>. Önce payda kapısı! İkide bir saat artı dörtte bir saat, dörtte üç saat.", satir: 3, g: pdEs(`${ksF(1, 2)} + ${ksF(1, 4)}`, `${ksF(2, 4)} + ${ksF(1, 4)}`, ksF(3, 4)) }]
+  };
   const DT_TANIM = {
     tamsayi: { sev: DT_SEV_TAM, kart: DT_KART_TAM, anlat: () => DT_ANLAT_TAM, kartAlt: "Toplama ve çıkarma problemlerinde", baslik: "Problemde Hangi İşlem?",
       giris: "Dedektif hesaba hemen atlamaz. Önce ipuçlarını toplar: <b>Ne soruluyor? Hangi işlem? Cevap nasıl olmalı?</b> En son hesaplar. Bir tur 6 problem (0. seviyede 8 kısa soru).",
@@ -2734,7 +3089,12 @@
       giris: "Dedektif yine hesaba hemen atlamaz: <b>Ne oluyor? Aynı değişim mi tekrar ediyor, yoksa bir toplam mı paylaştırılıyor?</b> Sonra işlemi seçer, sonucun işaretini tahmin eder, en son hesaplar. Bir tur 6 problem.",
       bitis: "Harika! Bütün seviyeleri geçtin. Problemde çarpma mı, bölme mi, toplama mı, artık sen buluyorsun.",
       oneri: () => { const bk = BCL().some(b => b.id === "carpma") ? bcKayit.get("carpma") : null; return !bk || (bk.sev[2] || {}).gecti ? null
-        : { m: "Burada çarpma ve bölmede işaret kuralını kullanacağız. Beceri Atölyesi'nde “Çarpma ve bölmede işaret” becerisinin ilk iki seviyesini önce denersen işin kolaylaşır.", h: bcHash("carpma") }; } }
+        : { m: "Burada çarpma ve bölmede işaret kuralını kullanacağız. Beceri Atölyesi'nde “Çarpma ve bölmede işaret” becerisinin ilk iki seviyesini önce denersen işin kolaylaşır.", h: bcHash("carpma") }; } },
+    kesir: { sev: DT_SEV_KS, kart: DT_KART_KS, anlat: () => DT_ANLAT_KS, kartAlt: "Kesirli problemlerde", baslik: "Kesirle Çarp mı, Böl mü?",
+      giris: "Dedektif kesirli problemlerde de hesaba hemen atlamaz: <b>Ne oluyor? Bir çokluğun kesri kadarı mı, içinde kaç tane sığar mı, yoksa toplam ya da kalan mı soruluyor?</b> Sonra işlemi seçer, en son Pisi'nin kuralıyla hesaplar. Bir tur 6 problem.",
+      bitis: "Harika! Bütün seviyeleri geçtin. Kesirli problemde çarpma mı, bölme mi, toplama mı, artık sen buluyorsun.",
+      oneri: () => { const bk = BCL().some(b => b.id === "kuralb") ? bcKayit.get("kuralb") : null; return !bk || (bk.sev[2] || {}).gecti ? null
+        : { m: "Hesapta koru, çevir, ters çevir kuralını kullanacağız. Beceri Atölyesi'nde “Hangi kural? (bölme)” becerisinin ilk iki seviyesini önce denersen işin kolaylaşır.", h: bcHash("kuralb") }; } }
   };
   const dtTanim = id => DT_TANIM[id] || DT_TANIM.tamsayi;
   let DT_SEV = DT_SEV_TAM, DT_KART = DT_KART_TAM, DT_ANLAT = DT_ANLAT_TAM;
@@ -2768,7 +3128,7 @@
   const DT_HATA_AD = { neden: "ne sorulduğunu bulmak", ifade: "işlemi yazmak", tahmin: "tahmin", hesap: "hesap (Pisi'nin kartı)", tani: "kelimeden işarete" };   // çarpma parçasında "neden" = ne oluyor (çarp / böl / topla)
   function dtTur(root, si) {
     dtYerSev(si);
-    const sv = DT_SEV[si], k0 = dtKayit.get(), liste = sv.tani ? dtTaniUret() : S.dt.id === "carpma" ? cbTurUret(sv, k0) : dtTurUret(sv, k0);
+    const sv = DT_SEV[si], k0 = dtKayit.get(), liste = sv.tani ? dtTaniUret() : S.dt.id === "carpma" ? cbTurUret(sv, k0) : S.dt.id === "kesir" ? kdTurUret(sv, k0) : dtTurUret(sv, k0);
     const st = { i: 0, sonuc: [], t0: simdi() };
     KAYIT.olay("dedektif-basla", { seviye: sv.no });
     const sonrakiDugme = () => { $("[data-dt-ileri]", root).onclick = () => { SES.dur(); if (st.i < liste.length - 1) { st.i++; ciz(); root.scrollIntoView({ block: "start", behavior: "smooth" }); } else turSonu(); }; };
@@ -2797,7 +3157,7 @@
       ekran.addEventListener("click", () => ekran.focus());
       return { goster: v => { buf = String(v); yazCiz(); ekran.classList.remove("yanlis"); $$(".kp-k, .kp-ok", root).forEach(b => b.disabled = true); }, ekran };
     };
-    const ciz = () => sv.tani ? taniCiz() : S.dt.id === "carpma" ? cbCiz() : probCiz();
+    const ciz = () => sv.tani ? taniCiz() : S.dt.id === "carpma" ? cbCiz() : S.dt.id === "kesir" ? kdCiz() : probCiz();
     // Çarpma ve bölme parçası: 1) Ne oluyor? (çarp / böl / topla) 2) İşlemi seç 3) Sonucun işaretini tahmin et 4) Hesapla (Pisi'nin çarpma kartı)
     const cbCiz = () => {
       const o = liste[st.i], t0 = simdi(), q = { hata: [], ifadeGoster: false, hesapYanlis: 0, bitti: false, tahmin: null };
@@ -2886,6 +3246,125 @@
         fb.hidden = false; fb.className = "fb hint"; fb.innerHTML = `<div><b>Henüz değil.</b> ${esc(ip.m)}</div><div class="ek">Pisi'nin kartında yanan satıra bak, sonra yeniden yaz.</div>`; SES.konus(ip.m);
         return false;
       }, () => q.bitti);
+      sonrakiDugme(); $("[data-dt-bitir]", root).onclick = () => { SES.dur(); dtAna(root); };
+      adimCiz();
+    };
+    // Kesir kutuları (Kesirli parçanın hesap adımı; Beceri'nin kutularıyla aynı görünüm): pay, payda; "↓ Paydaya geç" tuşu ya da kutuya dokunarak geçilir
+    const kesirBagla = (kontrol, bitmis) => {
+      const txt = $(".kp-txt", root), ekran = $(".kp-ekran", root); let kb = { p: "", d: "" }, akt = "p", temizle = false;
+      const ciz2 = () => { txt.innerHTML = `<span class="ks-giris"><span class="ks-k"><b class="ks-kutu${akt === "p" ? " akt" : ""}" data-kb="p" aria-label="pay">${kb.p}</b><i class="ks-cizgi"></i><b class="ks-kutu${akt === "d" ? " akt" : ""}" data-kb="d" aria-label="payda">${kb.d}</b></span></span>`;
+        const sk = $(".kp-k[data-k='sonraki']", root); if (sk) sk.textContent = akt === "d" ? "↑ Paya dön" : "↓ Paydaya geç"; };
+      const uyar = m => { const fb = $(".fb", root); fb.hidden = false; fb.className = "fb hint"; fb.innerHTML = `<div><b>${m}</b></div>`; };
+      const basK = t => {
+        if (bitmis()) return;
+        if (t === "ok") {
+          const eks = ["p", "d"].filter(x => !kb[x]);
+          if (eks.length) { akt = eks[0]; ciz2(); return uyar(`Önce kutuları doldur. Boş kalan: ${eks.map(x => x === "p" ? "pay" : "payda").join(" ve ")}.`); }
+          if (+kb.d === 0) { akt = "d"; ciz2(); return uyar("Payda 0 olamaz!"); }
+          if (!kontrol({ p: +kb.p, d: +kb.d, s: 1 }) && !bitmis()) { temizle = true; ekran.classList.add("shake", "yanlis"); setTimeout(() => ekran.classList.remove("shake"), 400); }
+          return;
+        }
+        if (temizle) { temizle = false; kb = { p: "", d: "" }; akt = "p"; }
+        if (t === "sil") { if (!kb[akt] && akt === "d") akt = "p"; else kb[akt] = kb[akt].slice(0, -1); }
+        else if (t === "sonraki" || t === "onceki") akt = akt === "p" ? "d" : "p";
+        else if (t === "p" || t === "d") akt = t;
+        else if (/^\d$/.test(t) && kb[akt].length < 3) kb[akt] = (kb[akt] === "0" ? "" : kb[akt]) + t;
+        ekran.classList.remove("yanlis"); ciz2();
+      };
+      $$(".kp-k[data-k=',']", root).forEach(b => b.remove());
+      const ek = $(".kp-k[data-k='−']", root); ek.dataset.k = "sonraki"; ek.classList.remove("kp-eksi"); ek.classList.add("ks-gec");
+      $(".kp-imlec", root).hidden = true; ekran.classList.add("ks-ekran");
+      txt.addEventListener("click", e => { const b = e.target.closest("[data-kb]"); if (b) basK(b.dataset.kb); });
+      $(".kp-tus", root).addEventListener("click", e => { const b = e.target.closest("[data-k]"); if (b && !b.disabled) basK(b.dataset.k); });
+      ekran.addEventListener("keydown", e => { const m = { Enter: "ok", Backspace: "sil", ArrowDown: "sonraki", ArrowRight: "sonraki", Tab: "sonraki", ArrowUp: "onceki", ArrowLeft: "onceki", "/": "sonraki" }[e.key] || e.key;
+        if (/^\d$/.test(m) || ["ok", "sil", "sonraki", "onceki"].includes(m)) { e.preventDefault(); basK(m); } });
+      ekran.addEventListener("click", () => ekran.focus());
+      ciz2();
+      return { goster: v => { kb = { p: String(v.p), d: String(v.d) }; akt = null; ciz2(); ekran.classList.remove("yanlis"); $$(".kp-k, .kp-ok", root).forEach(b => b.disabled = true); }, ekran };
+    };
+    // Kesirli parça: 1) Ne oluyor? (çarp / böl / topla-çıkar) 2) İşlemi seç 3) Hesapla (Pisi'nin "Hangi kural?" kartı; sonuç tam sayıysa tuş takımı, değilse kesir kutuları)
+    const kdCiz = () => {
+      const o = liste[st.i], t0 = simdi(), q = { hata: [], ifadeGoster: false, hesapYanlis: 0, bitti: false }, tam = o.Q === 1, p = o.p;
+      const hq = o.tip === "topla" ? pdSoru(p.a, p.b, p.c, p.d, p.op, 2) : krSoru(p.a, p.b, p.c, p.d, p.op, { id: "kuralb", isr: false, sev: 0 });
+      const okuMetin = () => krSay(`${o.metin} ${o.soru}`);
+      root.innerHTML = bas(`Kesirli problemler · ${sv.no}. seviye: ${esc(sv.ad)}`, `<div class="dt-problem"><button class="rd-ses dt-oku" type="button" aria-label="${esc(botAd())} okusun">🔊</button><p>${fx(o.metin)}</p><p class="dt-soru">${fx(o.soru)}</p></div><div class="bc-adimlar"></div>
+        <div class="dt-hesap" hidden><div class="bc-islem dt-hesap-islem"></div><div class="bc-yaz"><p class="ek bc-yaz-not">Şimdi Pisi'nin kuralıyla hesapla ve cevabını ${tam ? "tuşlarla" : "kutulara yaz (pay üstte, payda altta)"}${tam ? " yaz" : ""}.</p>${keypadHTML({ birim: o.birim })}</div></div>`);
+      const adimKutu = $(".bc-adimlar", root), fb = $(".fb", root);
+      const yak = n => $$(".bc-kart li", root).forEach(li => li.classList.toggle("yanik", +li.dataset.satir === n));
+      $(".dt-oku", root).onclick = () => SES.konus(okuMetin());
+      if (ayar().kartOku !== false) SES.konus(okuMetin());
+      const NE = [["Bir çokluğun kesri kadarı soruluyor (…'ini, …'sini) ya da aynı miktar tekrar ediyor → çarp", o.tip === "carp" ? 1 : 0, "carp"], ["“Kaç tane sığar?” ya da eşit paylaştırma → böl", o.tip === "bol" ? 1 : 0, "bol"]];
+      if (sv.tip.includes("topla")) NE.push(["Toplam soruluyor → topla · Kalan soruluyor → çıkar", o.tip === "topla" ? 1 : 0, "topla"]);
+      const neIpucu = o.tip === "carp" ? (o.tekrar ? "Her dakika aynı miktar: aynı miktar tekrar ediyor." : "Kesirden sonra gelen eke bak (…'i, …'si, …'ü): bir çokluğun kesri kadarı soruluyor.")
+        : o.tip === "topla" ? (p.op === "-" ? "Bir miktar eksildi; kalan soruluyor. Kesri kadarı sorulmuyor." : "İki miktar birleşiyor; toplam soruluyor. Kesri kadarı sorulmuyor.")
+        : o.tur === "sigar" ? "Toplam belli, birinin miktarı belli: toplamın içine kaç tane sığar?" : "Bir miktar eşit paylara ayrılıyor: bir payda ne kadar?";
+      const satirTip = o.tip === "carp" ? 1 : o.tip === "bol" ? 2 : 3, ifadeDg = o.secenek.find(x => x[1] === 1)[0];
+      const adimlar = [
+        { ad: "neden", s: "<b>1. Ne oluyor?</b> Problemi dedektif gibi oku.", satir: satirTip, sec: shuffle(NE), ipucu: neIpucu,
+          sonra: o.tip === "carp" ? (o.tekrar ? "Aynı miktar tekrar ediyor: çarpma." : "Bir çokluğun kesri kadarı soruluyor: çarpma.") : o.tip === "bol" ? (o.tur === "sigar" ? "İçinde kaç tane sığar: bölme." : "Eşit paylaştırma: bölme.") : p.op === "-" ? "Kalan soruluyor: çıkarma." : "Toplam soruluyor: toplama." },
+        { ad: "ifade", s: "<b>2. İşlemi seç.</b>", satir: satirTip, sec: o.secenek.map(([t, d, tip]) => [fx(t), d, tip]), uc: true,
+          ipucuOf: t => t === "bol" ? (o.tip === "carp" ? (o.tekrar ? "Aynı miktar tekrar ediyor: kaç kere · miktar, çarpma." : "Kesri kadarı soruluyor: bölme değil, çarpma (sayı · kesir).") : "Toplam soruluyor: bölme yok, topla.")
+            : t === "topla" ? (o.tekrar ? "Aynı miktar tekrar ediyor: kaç kere · miktar, çarpma." : "Kesri kadarı soruluyor: toplama değil, çarpma.") : t === "sira" ? (o.tip === "bol" ? "Önce toplam yazılır, sonra bölen: toplam ÷ birinin miktarı." : "Kalanı bulmak için önce elde olan yazılır, sonra eksilen çıkarılır.")
+            : t === "carp" ? (o.tip === "topla" ? (p.op === "-" ? "Kalan soruluyor: çarpma yok, elde olandan içileni çıkar." : "Toplam soruluyor: çarpma yok, topla.") : "Kaç tane sığar ya da paylaştırma var: çarpma değil, bölme.") : "Kartın satırına bak.",
+          satirOf: t => t === "sira" ? satirTip : t === "bol" ? (o.tip === "carp" ? 1 : 3) : t === "topla" ? 1 : t === "carp" ? (o.tip === "topla" ? 3 : 2) : satirTip,
+          sonra: `İşlem: ${fx(ifadeDg)}` }
+      ];
+      let ai = 0, sonV = null;
+      const hesapAc = () => {
+        const h = $(".dt-hesap", root); h.hidden = false;
+        $(".dt-hesap-islem", root).innerHTML = `${fx(ifadeDg)} = <span class="bc-soru">?</span>`;
+        $(".dt-yan", root).innerHTML = bcKartHTML(BC_SEV_KURALB[2], true, "kuralb");
+        tus.ekran.focus({ preventScroll: true }); h.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      };
+      const adimCiz = () => {
+        if (ai >= adimlar.length) return hesapAc();
+        const a = adimlar[ai]; let deneme = 0;
+        adimKutu.insertAdjacentHTML("beforeend", `<div class="bc-adim"><p>${a.s}</p><div class="opts bc-opts dt-uc">${a.sec.map(([t, d, tip], j) => `<button class="opt" type="button" data-dd="${d}" data-tip="${tip || ""}" data-j="${j}">${t}</button>`).join("")}</div><p class="bc-adim-geri" hidden></p></div>`);
+        const kutu = adimKutu.lastElementChild, geri = $(".bc-adim-geri", kutu);
+        if (ayar().kartOku !== false && ai > 0) SES.konus("İşlemi seç.");
+        const gec = (sonuc, gecikme) => { KAYIT.olay("dedektif-adim-sec", { seviye: sv.no, adim: a.ad, sonuc, tip: o.tip }); ai++; setTimeout(adimCiz, gecikme); };
+        $$(".opt", kutu).forEach(b => b.onclick = () => {
+          if (b.disabled) return;
+          if (b.dataset.dd === "1") { $$(".opt", kutu).forEach(x => x.disabled = true); b.classList.add("right"); geri.hidden = false; geri.innerHTML = `✓ ${a.sonra}`; yak(a.satir); return gec(deneme === 0 ? 1 : 2, 350); }
+          deneme++; q.hata.push(a.ad); b.classList.add("wrong"); b.disabled = true;
+          const sat = a.satirOf ? a.satirOf(b.dataset.tip) : a.satir, ip = a.ipucuOf ? a.ipucuOf(b.dataset.tip) : a.ipucu; yak(sat);
+          const kalan = $$(".opt:not(:disabled)", kutu);
+          if (deneme >= 2 || kalan.length === 1) {
+            $$(".opt", kutu).forEach(x => { x.disabled = true; if (x.dataset.dd === "1") x.classList.add("right"); });
+            if (a.ad === "ifade") q.ifadeGoster = true;
+            geri.hidden = false; geri.innerHTML = `<b>${esc(ip)}</b> ${a.sonra}`; SES.konus(ip);
+            return gec(0, 900);
+          }
+          geri.hidden = false; geri.innerHTML = `<b>Kartın ${sat}. satırına bak.</b> ${esc(ip)}`; SES.konus(`Kartın ${sat}. satırına bak. ${ip}`);
+        });
+      };
+      const rHam = kdF(o.P, o.Q);
+      const bitir = res => {
+        q.bitti = true; tus.goster(tam ? o.P : (sonV && res > 0 ? sonV : { p: o.P, d: o.Q })); tus.ekran.classList.add(res === 0 ? "goster" : "dogru");
+        $(".bc-soru", root).innerHTML = tam ? bcSay(o.P) : pdK(o.P, o.Q); $(".bc-soru", root).classList.add("tamam");
+        const ilk = res === 1 && !q.hata.length, son = res === 0 || q.ifadeGoster ? 0 : ilk ? 1 : 2;
+        const ovgu = son === 1 ? pick(["Harika dedektiflik! Önce düşündün, sonra hesapladın.", "Doğru! Her ipucunu dikkatle topladın.", "Doğru! Adım adım gittin."]) : son === 2 ? pick(["Doğru! Takıldığın yerde ipucunu iyi kullandın.", "Doğru! Pes etmedin."]) : "Olsun, şimdi birlikte gördük.";
+        fb.hidden = false; fb.className = son === 0 ? "fb show" : "fb ok";
+        fb.innerHTML = `<div><b>${ovgu}</b>${res === 0 ? ` Doğru cevap: <b class="dc">${tam ? sayiYaz(o.P) : pdK(o.P, o.Q)}</b>` : ""}</div><div class="dt-anlam">${fx(o.anlam(rHam))}.</div>`;
+        $(".bc-alt", root).innerHTML = (hq.son(res, sonV) || {}).html || ""; bcYuruBaslat(root);
+        if (son > 0) SES.konus(`${ovgu} ${krSay(o.anlam(rHam))}.`);
+        st.sonuc[st.i] = { r: son, h: q.hata.length ? q.hata[0].split(":")[0] : null };
+        const hesapH = q.hata.filter(h => h.startsWith("hesap"));
+        KAYIT.olay("dedektif-soru", { seviye: sv.no, tip: o.tip, baglam: o.baglam, soru: okuMetin(), islem: balonOku(fx(ifadeDg)), cevap: tam ? o.P : `${o.P}/${o.Q}`, sonuc: son,
+          hata: q.hata.length ? q.hata.join(",") : undefined, hesapHata: hesapH.length ? hesapH.join(",") : undefined, sureSn: Math.round((simdi() - t0) / 1000) });
+        const kk = dtKayit.get(); kk.son = [...kk.son, o.anahtar].slice(-30); dtKayit.set(kk);
+        $(".bc-ileri", root).hidden = false; $("[data-dt-ileri]", root).focus({ preventScroll: true });
+      };
+      const kontrol = v => {
+        if (hq.dogru ? hq.dogru(v) : v === hq.cevap) { sonV = typeof v === "object" ? v : null; bitir(q.hesapYanlis === 0 ? 1 : 2); return true; }
+        const h0 = typeof v === "number" && v < 0 && -v === o.P ? { h: "isaret", satir: 5, m: "Burada değişim değil, miktar soruluyor: cevap artı." } : hq.hata(v), ip = o.tip === "topla" ? { ...h0, satir: 2 } : h0;
+        q.hata.push(`hesap:${ip.h}`); q.hesapYanlis++;
+        $$(".dt-yan .bc-kart li", root).forEach(li => li.classList.toggle("yanik", +li.dataset.satir === ip.satir));
+        if (q.hesapYanlis >= 2) { bitir(0); return false; }
+        fb.hidden = false; fb.className = "fb hint"; fb.innerHTML = `<div><b>Henüz değil.</b> ${esc(ip.m)}</div><div class="ek">Pisi'nin kartında yanan satıra bak, sonra yeniden yaz.</div>`; SES.konus(ip.m);
+        return false;
+      };
+      const tus = tam ? tusBagla(kontrol, () => q.bitti) : kesirBagla(kontrol, () => q.bitti);
       sonrakiDugme(); $("[data-dt-bitir]", root).onclick = () => { SES.dur(); dtAna(root); };
       adimCiz();
     };
@@ -3018,7 +3497,7 @@
       KAYIT.olay("dedektif-tur", { seviye: sv.no, dogru: d, ilk: c(1), toplam: n, sureDk: Math.round((simdi() - st.t0) / 6000) / 10, hatalar: Object.keys(hs).length ? hs : undefined });
       const sonraki = DT_SEV[si + 1], oran = d / n, enCok = Object.entries(hs).sort((a, b) => b[1] - a[1])[0];
       const mesaj = yeniAcildi ? (sonraki ? `Harika dedektif! ${sv.ad} seviyesini geçtin, ${sonraki.no}. seviye açıldı: ${sonraki.ad}.` : dtTanim(S.dt.id).bitis)
-        : oran >= BC_ESIK ? "Çok iyi! İpuçlarını dikkatle topladın." : `İyi çalıştın. ${enCok ? `Sıradaki hedefin: ${(S.dt.id === "carpma" && enCok[0] === "neden" ? "ne olduğunu bulmak: çarp mı, böl mü" : DT_HATA_AD[enCok[0]]) || enCok[0]}. ` : ""}Bir tur daha yaparsan daha kolay gelecek.`;
+        : oran >= BC_ESIK ? "Çok iyi! İpuçlarını dikkatle topladın." : `İyi çalıştın. ${enCok ? `Sıradaki hedefin: ${((S.dt.id === "carpma" || S.dt.id === "kesir") && enCok[0] === "neden" ? "ne olduğunu bulmak: çarp mı, böl mü" : DT_HATA_AD[enCok[0]]) || enCok[0]}. ` : ""}Bir tur daha yaparsan daha kolay gelecek.`;
       root.innerHTML = `<div class="stage"><div class="kicker">İşlem Dedektifi · ${sv.no}. seviye · Tur sonucu</div><h3>${yeniAcildi ? "Yeni seviye açıldı!" : oran >= BC_ESIK ? "Dedektiflik tamam!" : "Tur bitti!"}</h3>${robotDer(mesaj)}
         <div class="done-stats"><div class="stat"><b>${c(1)}</b><span>hepsi ilk seferde</span></div><div class="stat"><b>${c(2)}</b><span>ipucuyla doğru</span></div><div class="stat"><b>${c(0)}</b><span>birlikte öğrendik</span></div></div>
         <p class="ek">Bu seviyede ${si2.tur} tur · bu turda ${yuzde(si2.oran)} doğru${s.gecti ? "" : ` · sonraki seviye için bir turda ${yuzde(BC_ESIK)}`}.</p>
@@ -7914,7 +8393,7 @@
     // İşlem Dedektifi (Matematik): her parça için seviye turları, son 30 günde ilk yanlışın adımı (olay alanı dt; yoksa tamsayi)
     const dtListe = d.dedektifler || (d.dedektif ? [{ id: "tamsayi", ...d.dedektif }] : []);
     const dtHtml = dtListe.map(x => { const t = DT_TANIM[x.id] || DT_TANIM.tamsayi, dt = VELI.oku(`ela7:${kod}:${dtHash(x.id)}`);
-      const HAD = { neden: x.id === "carpma" ? "ne oluyor (çarp / böl / topla)" : "ne soruluyor", ifade: "işlemi seçmek", tahmin: "tahmin", hesap: "hesap", tani: "kelimeden işarete" };
+      const HAD = { neden: x.id === "carpma" || x.id === "kesir" ? "ne oluyor (çarp / böl / topla)" : "ne soruluyor", ifade: "işlemi seçmek", tahmin: "tahmin", hesap: "hesap", tani: "kelimeden işarete" };
       const ev = s30.filter(o => o.olay === "dedektif-soru" && (o.dt || "tamsayi") === x.id), hs = {}; ev.forEach(o => { const h = String(o.hata || "").split(",")[0].split(":")[0]; if (h) hs[h] = (hs[h] || 0) + 1; });
       const ilk = ev.filter(o => o.sonuc === 1).length;
       const kut = t.sev.map(sv => { const s = (dt && dt.sev || {})[sv.no], tl = (s && s.turlar) || [];
