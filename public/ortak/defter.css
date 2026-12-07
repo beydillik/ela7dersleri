@@ -2121,3 +2121,9 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .ka-dikey-kutu { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
 .ka-dikey-kutu .bc-tani-soru { flex: 1 1 220px; }
 .ka-dikey svg { max-height: 300px; width: auto; }
+/* İşlem sırası becerisi (u1k12'nin önünde): adımda ifade, seçilen işlemin fosforlu sonucu, çözüm zinciri */
+.es-ifade { font-family: var(--display); font-weight: 700; font-size: 1.12em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.es-v, .bc-adim mark, .es-zincir mark { background: #ffe066; color: #3a2c00; border-radius: 4px; padding: 0 3px; }
+.bc-satir.es-zincir { padding-left: 8px; font-size: clamp(18px, 3.6vw, 28px); overflow-wrap: anywhere; line-height: 1.5; }
+.bc-islem.es-soru { overflow-wrap: anywhere; }
+.bc-islem.es-soru .kesir-w, .es-zincir .kesir-w { vertical-align: middle; }

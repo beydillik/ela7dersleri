@@ -195,7 +195,7 @@ with sync_playwright() as pw:
 
     # ---- Animasyon ve Beceri sayfası, Beceri bağlantısı
     page.goto(f"{URL}/mat1/#animasyon"); page.wait_for_timeout(1500)
-    ok("Animasyon ve Beceri sayfasında 🕵️ satırları (tam sayı parçası tamamlandı ✓, çarpma ve kesirli parçalar da listede)", page.locator("[data-sdedektif]").count() == 3 and "tamamlandı" in page.inner_text("[data-sdedektif='tamsayi']"))
+    ok("Animasyon ve Beceri sayfasında 🕵️ satırları (tam sayı parçası tamamlandı ✓, çarpma, kesirli ve karışık parçalar da listede)", page.locator("[data-sdedektif]").count() == 4 and "tamamlandı" in page.inner_text("[data-sdedektif='tamsayi']"))
     page.click("[data-sdedektif='tamsayi']"); page.wait_for_timeout(600)
     ok("satır dedektif turunu açar (karışık seviye)", page.url.endswith("#dedektif") and "3. seviye" in page.text_content(".dt-stage .kicker"))
     page.goto(f"{URL}/mat1/#beceri"); page.wait_for_timeout(800)
