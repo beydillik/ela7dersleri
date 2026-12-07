@@ -2093,6 +2093,8 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .kp-ekran.dogru .ks-kutu, .kp-ekran.goster .ks-kutu { border-style: solid; border-color: var(--ok); }
 .kp-ekran.yanlis .ks-kutu { border-color: var(--bad); }
 .kp-k.ks-gec { font-size: 15px; line-height: 1.15; padding: 0 4px; }
+.ks-isr { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 42px; font-size: 34px; font-weight: 700; color: var(--muted); opacity: .45; cursor: pointer; border-radius: 8px; }
+.ks-isr.on { color: var(--neg, #2364c7); opacity: 1; }
 @media (max-width: 420px) { .ks-kutu { min-width: 48px; height: 38px; font-size: 24px; } .ks-kutu.ks-tam { height: 50px; font-size: 28px; } }
 
 /* Beceri: Sağdaki büyüktür (u1k5 önünde) — seçmeli cevap, sırayla dokunma, sayı doğrusunda yerleştirme, dikey sayı doğrusu */

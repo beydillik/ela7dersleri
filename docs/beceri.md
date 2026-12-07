@@ -219,3 +219,32 @@ Ela'nın baştan çalışma sırası: önce tam sayı hattı u1k1 → u1k3 → u
   `sira`, `dikey`; adımlarda `yer`, `isaret`, `uzak`, `uc`, `yon`. "Önce birlikte bakalım" yerine "Pisi bir daha anlatsın" (animasyon yok).
 - **Test:** `python3 araclar/beceri/test_beceri_karsi.py` (39 kontrol); `test_beceri.py` sırayla tekrar 10 parça (Sağdaki büyüktür uzaklıktan sonra, toplamadan önce).
 - **Bakılacak (kayıt gelince):** 1. seviyede yerleştirme adımının kaç soruda kapandığı; 2.–3. seviyede `eksi` hatasının oranı (asıl hedef); `esit` hatası (= şıkkını rastgele seçiyor mu); sıralamada `eksi`/`isaret`; dikeyde `dikey` (soğuk = küçük eşlemesi).
+
+## u1k8 becerisi "Payda kapısı" (7 Aralık 2026)
+- **Yer:** `ders.json` → `beceriler` sonunda `{id: "payda", once: "u1k8", botKonu: "u1k8"}` (listede Sağdaki büyüktür'den sonra = rasyonel hat sırası). Adres `#beceri-payda`, kayıt `ela7:mat1:beceri-payda`.
+  `hazirlikKalsin` yok: u1k8'in Hazır mısın?'ı (genişletme, kesirlerde toplama, tam sayılarda toplama) kalktı; ilkini kesir becerisi, ikincisini bu beceri, üçüncüsünü toplama becerisi hazırlıyor.
+- **Kapsam (yalnız u1k8'in hazırladığı):** payda aynıysa payları topla/çıkar, farklıysa önce paydaları eşitle (genişlet), sonra payları topla; eksi işareti paya aittir (payları tam sayı kuralıyla topla).
+  Çıkarmayı toplamaya çevirme (işaretli çıkarma) ve tam sayılı kesirler konunun işi: 1.–3. seviyede çıkarma yalnız artı kesirlerle ve sonucu artı, 4. seviyede yalnız toplama.
+- **Kart** (başlık "Kesirlerde toplama ve çıkarmada"; u1k8 akılda kalsın sözleri): 1) Kapıya bak: paydalar aynı mı? Aynıysa payda sabit, paylar toplanır (paydalar hiç toplanmaz)
+  2) Paydalar farklıysa kapı kapalı: önce payda, sonra pay — ortak payda: büyük paydanın katlarını say, küçük payda da tam bölüyorsa o (u1k8 çözüm adımıyla aynı yol) 3) Genişlet: üstü ve altı aynı sayıyla çarp (kesir kartıyla aynı söz)
+  4) Eksi işareti paya aittir: payları tam sayı kuralıyla topla (toplama kartıyla aynı söz).
+- **Cevap kesir kutularına** (kesir becerisinin kutuları). **Yeni: işaretli kesir** (`q.isaretli`, 4. seviye): kutuların önünde işaret (işaretsizken soluk "+"), virgül tuşunun yerinde "−" — dokununca eksi olur, yeniden dokununca kalkar;
+  işarete dokunmak da değiştirir; klavyede "-". Cevap `{p, d, s}`, olayda "-3/6". Denk kesir kabul (en sade hâli çözüm notunda).
+- **Seviyeler (tur 8, tek turda %75):** 1 Kapı açık: payda aynı (5 toplama + 3 çıkarma; adım "Sonucun paydası kaç olur?") · 2 Kapıyı aç: büyük payda (paydası küçük olan kesir genişler ×5, paydalar ≤ 12; paydası aynı ×3) ·
+  3 İki kesri de genişlet (aralarında asal paydalar ×3, 4 ve 6 gibi ortak payda çarpımdan küçük ×1, büyük payda ×1, paydası aynı ×3) · 4 Eksi kesirler (yalnız toplama; paydası aynı ×3 — ilk soru bunlardan: önce yalnız işaret kuralı —, büyük payda ×3, iki kesri de genişlet ×2; en az bir eksi kesir, sonuç 0 değil).
+  Paydası aynı sorular her seviyede 3/8 (uzman: paydaların ~%40'ı zaten eşit; "Paydalar aynı mı?" adımı ezbere dönmesin). İlk soru seviyenin asıl türünden.
+- **Kademeli adımlar** (öbür becerilerle aynı kural): "Kapıya bak: paydalar aynı mı?" (Aynı: payları topla / Farklı: önce paydaları eşitle) → farklıysa "Ortak payda kaç? 12'nin katlarını say." (çeldiriciler: paydaların toplamı, öbür payda; çarpım şık olarak konmaz: geçerli ama EKOK değil)
+  → 2.–3. seviyede "… kesrini genişlet: 3 · 2 = 6. Pay kaç olur?" ya da "İki kesri de 6 paydalı yap. Paylar kaç olur?" (çeldiriciler: ekleyerek genişletme, genişletmeden) / paydası aynıysa "Sonucun paydası kaç olur?" →
+  4. seviyede "Genişletince paylar: (−9) ve (−11). İşaretleri aynı mı, farklı mı?" (toplama kartının iki kuralı). Adım sonrası metinler cevabı söylemez.
+- **Teşhis:** `payda` (paydaları topladı: 2/7 + 3/7 = 5/14, 1/2 + 1/3 = 2/5 — asıl hedef), `esitle` (eşitlemeden payları topladı, paydalardan birini yazdı), `genis` (ortak payda doğru, payı genişletmedi), `carp` (paylar ve paydalar çarpıldı),
+  `isaret` (4. seviye: sonuç işareti ters), `islem` (toplama ↔ çıkarma), `ortak`, `kal` (payda aynıyken başka payda), `hesap`. Adım adları `kal`, `kapi`, `ortak`, `genis`, `isaret`. Tur sonu "Sıradaki hedefin" bunlarla (`hataAd`).
+- **İçerik kontrolü (ayrı alt ajan, 7 Aralık 2026) sonrası:** 4. seviyede işaret kuralını karıştırma "İşleme bak" değil `isaret` teşhisi alıyor ve mesaj işaretlere göre ("İşaretler farklı: işaretsiz bak…" / "İşaretler aynı: topla, işareti koru"); işaretleri tamamen yok sayma da `isaret`;
+  payı genişletmeme `islem`/`carp`tan önce yakalanıyor; `carp` ve `payda` mesajları paydası aynı ve çıkarma sorularına göre; "Farklı" şıkkında "işaretsiz bak" (kartla aynı söz; u1k5'in "sağdaki büyük"üyle karışmasın);
+  "küçük kesir" yerine "paydası küçük olan kesir"; 4. seviyede kapı şıkkı "Aynı: payda kalır, paylara geç" (ardından gelen işaret adımında "çıkar" çıkabildiği için); ortak payda ipucu cevabı listenin başına koymuyor;
+  iki kesri genişletme adımında çarpanları karıştırma çeldiricisi (1/2 + 1/3 → "2 ve 3"); 4. seviye anlatımına farklı işaretli örnek ((−3/4) + 5/8, u1k8'deki örnek). Kesirli adım metni ayrı `a.ses` ile okunuyor (genel akış: `a.ses || balonOku(a.s)`), "dörtte bir kesrini genişlet".
+  4. seviyede genişletme adımı bilinçli olarak yok (işaret adımı genişletilmiş payları verir; genişletmeyi unutma son cevapta `genis` ile yakalanır).
+- Çözüm notu: genişletme satırı (1/2 = 2/4), işlem satırı, "Önce payda: ortak payda 4. Sonra pay: 2 + 1 = 3.", sadeleşiyorsa en sade hâli; artı ve paydası ≤ 12 sonuçta şerit.
+- "Önce birlikte bakalım" yerine "Pisi bir daha anlatsın". **Animasyon şimdilik yok** (u1k8 animasyon adayı; Ela becerinin kaydı gelince değerlendirilecek: hangi hata baskın, adımlar kapanıyor mu).
+  Animasyon yapılırsa `ders.json` → beceri `izle` ile seviyelerin "▶ Önce izle"si olur.
+- **Test:** `python3 araclar/beceri/test_beceri_payda.py` (36 kontrol); `test_beceri.py` sırayla tekrar 11 parça, sayfada 8 beceri satırı. Üretici `node` ile 96.000 soruda denetlendi (cevap, sıfır/eksi sonuç, adım şıkları tek doğru ve farklı, denk kabul, işaretsiz eksi cevap reddi, teşhisler).
+- **Bakılacak (kayıt gelince):** `payda` hatasının seviye seviye oranı (asıl hedef: sıfıra inmeli), 2. seviyede `genis` (küçük kesri genişletmeyi unutma), 3. seviyede `ortak`, 4. seviyede `isaret`; "Paydalar aynı mı?" adımının kaç soruda kapandığı.
