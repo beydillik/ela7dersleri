@@ -153,3 +153,35 @@ Ela'nın baştan çalışma sırası: önce tam sayı hattı u1k1 → u1k3 → u
 - "Önce birlikte bakalım" yerine "Pisi bir daha anlatsın" (animasyon yok: u1k3 aday listesinde değil). Olaylar `beceri-soru` (`tur`: sifir/sembol/iki/ref/konum, `bag`), `beceri-adim-sec` (`adim: zipla`).
 - **Test:** `python3 araclar/beceri/test_beceri_uzaklik.py` (59 kontrol).
 - **Bakılacak (kayıt gelince):** zıplama adımının kaç soruda kapandığı (çok erken kapanıyorsa eşik), `sayma` hatası (başlangıcı sayma alışkanlığı), 3. seviyede `yer`/`konum` oranı.
+
+## u1k7 bloğu: Çarpım tablosu, Çarpma ve bölmede işaret, Dedektif çarpma/bölme parçası (7 Aralık 2026)
+- **Yer:** `ders.json` → `beceriler`: `{id: "tablo", once: "u1k7"}` ve `{id: "carpma", once: "u1k7"}` (ikisi de u1k7'nin önünde, bu sırayla; `hazirlikKalsin` yok:
+  u1k7'nin Hazır mısın?'ı — çarpım tablosu, bölme çarpmanın tersi, eksi sayıları toplama — becerilerle aynı şeyi hazırlıyordu, kalktı). Adresler `#beceri-tablo`, `#beceri-carpma`.
+- **Genel soru akışı** (`genelCiz`, `sv.genel`): soru → kademeli seçmeli adımlar → tuş takımı → teşhisli ipucu. Soru nesnesi `{k, tur, html, ses, cevap, adimlar, adimOlabilir, hata(v), son(res), satirSon, zor?, hizliSn?}`.
+  Kademeli kural öbür becerilerle aynı (6 art arda → kapanır; kapalıyken adım olabilecek son 4 sorunun 2'si yanlış → açılır). "Önce birlikte bakalım" yerine "Pisi bir daha anlatsın".
+- **Çarpım tablosu** (kart: 1 tekrarlı toplama "Kaç kere? Neyi? Topla" — u1k7 1. kavramıyla aynı söz; 2 sıra fark etmez; 3 bilmediğini bildiğinden bul: 5'liden başla — 7 · 8 = 5 · 8 + 8 + 8, küçük çarpan kaç tane, büyük çarpan taban; 9'luda 10'ludan bir grup eksik; 4 bölme ters çarpmadır).
+  Seviyeler: 1 Kolay çarpımlar (1, 2, 3, 4, 5, 10'lular) · 2 Zor çarpımlar (6–9'lular; adım yalnız iki çarpan da 6+ iken: "Bildiğin çarpımdan başla: 5 · 8 kaç?" — şıklarda sorunun cevabı yok; 10'lu ve küçük çarpanı 5'ten az olanlarda adım yok; 2 kolay karışır) ·
+  3 Bölme = ters çarpma (adım "Bölmeyi çarpmaya çevir: 7 · ? = 56"; 2 çarpma karışır). Teşhis: `topla` (a + b yazdı), `grup` (bir grup eksik/fazla), `tablo`, `bolme` ("Kontrol et: 7 · 9 = 63, daha küçük dene").
+  Yanlış yapılan çarpım `ela7:mat1:beceri-tablo` → `zor` listesine girer (en çok 12), sonraki turlarda en çok 3'ü yeniden gelir, ilk denemede doğru yapılınca çıkar. Adımsız ilk denemede ≤ 6 sn (bölmede 7) doğru → "Hızlı ve doğru" övgüsü, tur sonunda sayısı.
+- **Çarpma ve bölmede işaret** (kart: 1 önce işleme bak; 2 çarpma ve bölmede aynı işaret → artı, farklı → eksi; 3 toplamada başka kural — toplama kartıyla aynı söz; 4 bölme ÷, : ya da kesir çizgisi, bölen 0 olamaz).
+  Her soruda 1. adım "Bu hangi işlem?" (Toplama / Çarpma ya da bölme; şık yeri karışık), 2. adım çarpmada "Aynı → sonuç artı / Farklı → sonuç eksi", toplamada "Aynı → topla, işareti koru / Farklı → büyükten küçüğü çıkar".
+  Seviyeler: 1 Çarpmada işaret (6 çarpma + 2 toplama) · 2 Bölmede de aynı kural (6 bölme: ÷, :, bazen kesir çizgisi + 2 çarpma) · 3 Karışık (aynı iki sayı hem toplama hem çarpma ×2 çift + 2 bölme + 1 çarpma + 1 toplama; çiftler art arda gelmez).
+  Teşhis: `islem` (çarpmada toplama yaptı ya da tersi), `isaret` (iki eksiyi çarpınca eksi yazdıysa: "Toplamada işaret korunur, çarpmada korunmaz"), `tablo`, `toplama` (Beceri'nin toplama ipucu).
+  Çok çarpanda eksileri sayma beceriye konmadı (konu öğretiyor).
+- **İşlem Dedektifi çoklu parça:** `ders.json` → `"dedektifler": [{id, sonra|once, ad, botKonu}]` (eski tek `"dedektif"` nesnesi de çalışır = id `tamsayi`). Adres: tamsayi `#dedektif`,
+  öbürleri `#dedektif-<id>`; kayıt `ela7:mat1:dedektif` / `ela7:mat1:dedektif-<id>`; tanımlar `DT_TANIM` (sev, kart, anlat, kartAlt, baslik, giris, bitis, oneri); etkin parça `S.dt`, `dtSec(id)`.
+  Olaylara `dt` alanı eklenir (alan yoksa tamsayi). Menüde her parça kendi konusunun arkasında; Animasyon ve Beceri sayfasında ve "Sırayla tekrar et"te ayrı satır; parça sayfasının altında öbür parçaya bağlantı;
+  becerinin sayfasında aynı konunun arkasındaki parçaya "Konudan sonra" bağlantısı; Veli Paneli'nde her parça ayrı bölüm. Adlar: "İşlem Dedektifi (toplama, çıkarma)", "İşlem Dedektifi (çarpma, bölme)".
+  Düzeltilen eski hata: tam sayı Dedektifinin hesap adımı `bcKartHTML(BC_SEV[4])` ile etkin becerinin kartını gösteriyordu (önce başka beceri açıldıysa yanlış kart); artık hep toplama kartı.
+- **Dedektif çarpma/bölme parçası** (u1k7'nin arkasında; kart: 1 her sayıya işaretini ver — "kaç kez" sayısı artıdır; 2 aynı değişim tekrar ediyorsa çarp, değişimler farklıysa topla; 3 eşit parçalara ayırıyorsan ya da "kaç kere?" diyorsan böl;
+  4 önce sonucun işaretini tahmin et). Seviyeler (tur 6): 1 Tekrar → çarp (4 çarp + 2 böl) · 2 Paylaştır → böl (4 böl + 2 çarp) · 3 Karışık (2 çarp + 2 böl + 2 topla). 0. seviye yok (tam sayı parçasında var).
+  Akış: 1. Ne oluyor? (çarp / böl; karışıkta toplama da) → 2. İşlemi seç (doğru; değişimin işareti ters; çarpmada toplama, bölmede çarpma, toplamada çarpma) → 3. Sonucun işareti (artı/eksi) → 4. Hesap (yanda Pisi'nin çarpma kartı; toplamada toplama kartı).
+  Bağlamlar: klima (s. 73), metro kartı (s. 74), maden asansörü (s. 76); dalgıç, sıcaklık, balon, oyun puanı. "Kaç kere?" problemlerinde iki eksi bölünür, cevap artı (kaç kez bindi). Cevap değişimdir; sayı doğrusunda konum gösterilmez
+  (çarpmada tekrarlı toplama satırı, toplamada sayı doğrusu). Tahmin tutunca "Tahminin tuttu ✓".
+- **Test:** `python3 araclar/beceri/test_beceri_carpma.py`; `test_beceri.py` ve `test_dedektif.py` sayıları güncellendi (sırayla tekrar 8 parça, iki Dedektif satırı).
+- **Bakılacak (kayıt gelince):** tablo `zor` listesinin uzunluğu ve hangi çarpımlar (6–9'lular mı), hızlı doğru oranının gidişi; işaret becerisinde `islem` hatası (1. adım ezbere döndü mü) ve iki eksi çarpımında `isaret` hatası;
+  Dedektif çarpmada `neden` hatasının "kaç kere?" (bölme) problemlerinde yoğunlaşıp yoğunlaşmadığı.
+- **İçerik kontrolü (ayrı alt ajan, 7 Aralık 2026) sonrası düzeltmeler:** adım "sonra"ları ve işaret ipuçları cevabı söylemez ("3. adımdaki tahminine bak", "İşaretler aynı mı, farklı mı? Kartın 2. satırına bak");
+  10'lu çarpımda 5'liden türetme yok; adım şıklarında sorunun cevabı yok; Dedektif'te "kaç kere" iki anlamda kullanılmaz (çarpmada "tekrar sayısı · bir seferki değişim", bölmede "soru “kaç kez?” diye soruyorsa");
+  tam sayı Dedektifinin "ne kadar değiştiği → fark hep artı" sözüyle çakışmasın diye çarpma parçasının soruları "toplam değişim kaç …? İşaretiyle yaz." biçiminde, birim "derece/metre" ve cevapta "Değişim:" etiketi;
+  "topla" sözü tekrarlı toplamada "art arda ekle", farklı değişimlerde "toplama (+)". Açık kalan (kayda göre): a = b gibi çiftlerde toplama/işaret teşhisinin ayrılmaması; 0 ve çok çarpanlı işlemler yok.

@@ -361,7 +361,7 @@
       const ts = simdi(), o = this.oturum(ts);
       const ev = { v: KAYIT_V, k: `${cihazId}-${ts}-${++OT.seq}`, ts, t: yerelZaman(ts), cihaz: cihazId, oturum: o.id,
         ders: S.ders ? S.ders.kod : "", konu: S.konu || "", konuBaslik: S.data ? S.data.baslik || "" : S.botBaslik || "",
-        bolum: S.konu && String(S.konu).startsWith("atolye") ? "atolye" : S.konu === "beceri" ? "beceri" : S.konu === "dedektif" ? "dedektif" : S.tab || "", ...(S.konu === "beceri" && S.bc ? { bc: S.bc.id } : {}), olay, ...ek };
+        bolum: S.konu && String(S.konu).startsWith("atolye") ? "atolye" : S.konu === "beceri" ? "beceri" : S.konu === "dedektif" ? "dedektif" : S.tab || "", ...(S.konu === "beceri" && S.bc ? { bc: S.bc.id } : {}), ...(S.konu === "dedektif" && S.dt ? { dt: S.dt.id } : {}), olay, ...ek };
       OT.kuyruk.push(ev); this.bosalt();
       BULUT.kirli = true; if (BULUT_TETIK.includes(olay)) BULUT.planla(1500);
       return ev;
@@ -590,6 +590,32 @@
     { n: 3, b: "Az ya da çok, uzaklık aynı.", k: "|−4| = |+4| = 4. İşareti sil, sayı kalır.", o: "197 g da 203 g da 200 grama 3 gram uzak" },
     { n: 4, b: "Mutlak değer hiç eksi olmaz.", k: "|0| = 0. İki cevap: sağda ve solda. Mutlak değeri 4 olan iki sayı var: 4 ve −4.", o: "|−7| = 7" }
   ];
+  // Çarpım tablosu (u1k7 Çarpma ve Bölme'nin önünde; 7 Aralık 2026). Ela çarpımları katları sayarak buluyor: bilmediği çarpımı bildiğinden türetmeyi öğrensin.
+  // Kart 1. satırı u1k7'nin 1. kavramıyla aynı söz ("Kaç kere? Neyi? Topla"). Yanlış yaptığı çarpımlar (k.zor) sonraki turlarda yeniden gelir.
+  const BC_SEV_TABLO = [
+    { no: 1, ad: "Kolay çarpımlar", genel: "tablo", satir: [1, 2, 3], ornek: "4 · 5 = 20", aciklama: "1, 2, 3, 4, 5 ve 10'luk çarpımlar. Sıra fark etmez: 3 · 8 = 8 · 3. Cevabı tuşlarla yaz." },
+    { no: 2, ad: "Zor çarpımlar", genel: "tablo", satir: [2, 3], ornek: "7 · 8 = 5 · 8 + 8 + 8 = 56", aciklama: "6, 7, 8 ve 9'luk çarpımlar. Bilmediğini bildiğinden bul: 5'liden başla; 9'luda 10'ludan bir grup eksik. Arada kolay çarpım da gelir." },
+    { no: 3, ad: "Bölme = ters çarpma", genel: "tablo", satir: [4, 2, 3], ornek: "56 ÷ 7 = 8, çünkü 7 · 8 = 56", aciklama: "Bölmeyi çarpmayla çöz: 56 ÷ 7 → 7 kere kaç 56 eder? Arada çarpma da gelir." }
+  ];
+  const BC_KART_TABLO = [
+    { n: 1, b: "Çarpma tekrarlı toplamadır.", k: "4 · 3 = 3 + 3 + 3 + 3. Kaç kere? Neyi? Topla.", o: "4 · 3 = 12" },
+    { n: 2, b: "Sıra fark etmez.", k: "3 · 8 = 8 · 3. Kolay olanı düşün: 10'lu, 5'li, 2'li.", o: "9 · 2 = 2 · 9 = 18" },
+    { n: 3, b: "Bilmediğini bildiğinden bul: 5'liden başla.", k: "7 · 8 = 5 · 8 + 8 + 8 = 40 + 16. 9'luda 10'ludan bir grup eksik: 9 · 6 = 60 − 6.", o: "7 · 8 = 56 · 9 · 6 = 54" },
+    { n: 4, b: "Bölme ters çarpmadır.", k: "56 ÷ 7 → 7 kere kaç 56 eder? 7 · 8 = 56, cevap 8.", o: "56 ÷ 7 = 8" }
+  ];
+  // Çarpma ve bölmede işaret (u1k7'nin önünde, Çarpım tablosundan sonra). Uzman önerisi (7 Aralık 2026): ilk adım "Bu toplama mı, çarpma mı?" —
+  // u1k6'nın "işaretler aynıysa topla" kuralı ile u1k7'nin "aynı işaret → artı" kuralı karışmasın. Kart 3. satırı toplama kartıyla aynı söz.
+  const BC_SEV_CARPMA = [
+    { no: 1, ad: "Çarpmada işaret", genel: "carpma", satir: [1, 2, 3], ornek: "(−3) · (−4) = +12", aciklama: "Önce işleme bak: çarpma mı, toplama mı? Çarpmada aynı işaret artı, farklı işaret eksi. Arada toplama da gelir: dikkat!" },
+    { no: 2, ad: "Bölmede de aynı kural", genel: "carpma", satir: [1, 2, 4], ornek: "(−24) ÷ 8 = −3", aciklama: "Bölme ÷, : ya da kesir çizgisiyle yazılır. İşaret kuralı çarpmadakiyle aynı. Arada çarpma da gelir." },
+    { no: 3, ad: "Karışık: toplama mı, çarpma mı?", genel: "carpma", satir: [1, 2, 3, 4], ornek: "(−3) + (−4) = −7 ama (−3) · (−4) = +12", aciklama: "Toplama, çarpma ve bölme karışık. Kural işleme göre değişir: önce işleme bak." }
+  ];
+  const BC_KART_CARPMA = [
+    { n: 1, b: "Önce işleme bak: toplama mı, çarpma ya da bölme mi?", k: "Kural işleme göre değişir.", o: "(−3) + (−4) ile (−3) · (−4) farklı" },
+    { n: 2, b: "Çarpma ve bölmede: işaretsiz çarp ya da böl, sonra işareti koy.", k: "Aynı işaret → artı. Farklı işaret → eksi.", o: "(−3) · (−4) = +12 ve (−6) · 3 = −18" },
+    { n: 3, b: "Toplamada başka kural: işaretler aynıysa topla, işareti koru.", k: "Farklıysa işaretsiz bak, büyükten küçüğü çıkar, büyüğün işaretini koy.", o: "(−3) + (−4) = −7" },
+    { n: 4, b: "Bölme ÷, : ya da kesir çizgisiyle yazılır.", k: "Hepsi aynı bölme. Bölen 0 olamaz.", o: "(−12) ÷ 3 = (−12) : 3 = −4" }
+  ];
   const BC_TANIM = {
     toplama: { sev: BC_SEV_TOPLAMA, kart: BC_KART_TOPLAMA, kartAlt: "Toplama ve çıkarmada", baslik: "Tam Sayılarla Toplama ve Çıkarma", anlat: () => BC_ANLAT_TOPLAMA,
       giris: "Burada her gün biraz alıştırma yapacağız. Hep aynı kartı kullanıyoruz: önce kurala bak, sonra hesapla. Cevabını tuşlarla yaz. Bir tur 8 soru.",
@@ -599,7 +625,15 @@
       bitis: "Harika! Bütün seviyeleri geçtin. Artık artıyı ve eksiyi her yerde tanıyorsun." },
     uzaklik: { sev: BC_SEV_UZAK, kart: BC_KART_UZAK, kartAlt: "Uzaklıkta ve mutlak değerde", baslik: "Uzaklığı Zıplayarak Say", anlat: () => BC_ANLAT_UZAK,
       giris: "Bir sayı başlangıçtan ne kadar uzak? Sayı doğrusunda zıplayarak sayacağız: önce başlangıca dokun, sonra birer birer zıpla. Kart hep yanında. Bir tur 8 soru.",
-      bitis: "Harika! Bütün seviyeleri geçtin. Uzaklığı zıplayarak saymayı artık biliyorsun; mutlak değer konusu seni bekliyor." }
+      bitis: "Harika! Bütün seviyeleri geçtin. Uzaklığı zıplayarak saymayı artık biliyorsun; mutlak değer konusu seni bekliyor." },
+    tablo: { sev: BC_SEV_TABLO, kart: BC_KART_TABLO, kartAlt: "Çarpım tablosunda", baslik: "Çarpım Tablosu", anlat: () => BC_ANLAT_TABLO,
+      hataAd: { topla: "çarpma tekrarlı toplamadır (1. satır)", grup: "grupları saymak (3. satır)", tablo: "bildiğinden başlamak (3. satır)", bolme: "bölmeyi çarpmayla kontrol etmek (4. satır)", turet: "bildiğin çarpımdan başlamak (3. satır)", ters: "bölmeyi çarpmaya çevirmek (4. satır)" },
+      giris: "Çarpımları tek tek saymana gerek yok. Bilmediğini bildiğinden bulacağız: 5'liden, 10'ludan başlayıp ekleyerek. Yanlış yaptığın çarpımlar sonra yine gelir. Bir tur 8 soru.",
+      bitis: "Harika! Bütün seviyeleri geçtin. Çarpım tablosu artık elinin altında; sıra işaretlerde." },
+    carpma: { sev: BC_SEV_CARPMA, kart: BC_KART_CARPMA, kartAlt: "Çarpma ve bölmede işaret", baslik: "Çarpma ve Bölmede İşaret", anlat: () => BC_ANLAT_CARPMA,
+      hataAd: { islem: "önce işleme bakmak: toplama mı, çarpma mı (1. satır)", isaret: "çarpma ve bölmede işaret (2. satır)", tablo: "işaretsiz çarpmak ya da bölmek (2. satır)", toplama: "toplama kuralı (3. satır)", kural: "toplama kuralı (3. satır)" },
+      giris: "Toplamayı biliyorsun; şimdi çarpma ve bölme. Her soruda önce işleme bakacağız, çünkü kural işleme göre değişir. Kart hep yanında. Bir tur 8 soru.",
+      bitis: "Harika! Bütün seviyeleri geçtin. Toplama mı, çarpma mı, artık ayırt ediyorsun; konu seni bekliyor." }
   };
   let BC_SEV = BC_SEV_TOPLAMA, BC_KART = BC_KART_TOPLAMA, BC_ANLAT = null;
   const bcTanim = id => BC_TANIM[id] || BC_TANIM.toplama;
@@ -610,7 +644,7 @@
   const bcKayit = {
     get(id) { id = id || (S.bc && S.bc.id) || "toplama";
       const k = store.get(key(bcKayitAd(id)), null) || {};
-      return { sev: k.sev || {}, adim: k.adim || {}, son: k.son || [], tekrar: k.tekrar || null, anlat: k.anlat || {} }; },
+      return { sev: k.sev || {}, adim: k.adim || {}, son: k.son || [], tekrar: k.tekrar || null, anlat: k.anlat || {}, zor: k.zor || [] }; },
     set(v, id) { store.set(key(bcKayitAd(id || (S.bc && S.bc.id) || "toplama")), v); }
   };
   const bcRast = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
@@ -695,10 +729,11 @@
       : { satir: 3, m: `Hesabı bir daha yap. Kurala göre büyük sayıdan (${Math.max(Math.abs(c.x), Math.abs(c.y))}) küçük sayıyı (${Math.min(Math.abs(c.x), Math.abs(c.y))}) çıkar.` };
   }
   const bcAdimDurum = (k, no) => { const a = k.adim[no] || { acik: true, son: [], nson: [] }; a.son = a.son || []; a.nson = a.nson || []; return a; };
-  function bcKartHTML(sv, yan) {
-    const kullan = new Set(sv ? [0, ...sv.satir] : BC_KART.map(s => s.n));
-    return `<div class="bc-kart${yan ? " yan" : ""}" aria-label="Pisi'nin kural kartı"><div class="bc-kart-bas">${S.ders.bot && S.ders.bot.svg ? `<span class="bc-kart-mask" aria-hidden="true">${S.ders.bot.svg}</span>` : ""}<b>Pisi'nin kural kartı</b><small class="bc-kart-alt">${bcTanim(S.bc && S.bc.id).kartAlt}</small></div>
-      <ol>${BC_KART.map(s => `<li data-satir="${s.n}" class="${kullan.has(s.n) ? "" : "soluk"}${s.n === 0 ? " bc-k0" : ""}"><span class="bc-no">${s.n === 0 ? "★" : s.n}</span><span><b>${s.b}</b> ${s.k}${yan ? "" : `<small>${s.o}</small>`}</span></li>`).join("")}</ol></div>`;
+  function bcKartHTML(sv, yan, id) {   // id: başka becerinin kartı (Dedektif'in hesap adımı)
+    const T = bcTanim(id || (S.bc && S.bc.id)), KART = id ? T.kart : BC_KART;
+    const kullan = new Set(sv ? [0, ...sv.satir] : KART.map(s => s.n));
+    return `<div class="bc-kart${yan ? " yan" : ""}" aria-label="Pisi'nin kural kartı"><div class="bc-kart-bas">${S.ders.bot && S.ders.bot.svg ? `<span class="bc-kart-mask" aria-hidden="true">${S.ders.bot.svg}</span>` : ""}<b>Pisi'nin kural kartı</b><small class="bc-kart-alt">${T.kartAlt}</small></div>
+      <ol>${KART.map(s => `<li data-satir="${s.n}" class="${kullan.has(s.n) ? "" : "soluk"}${s.n === 0 ? " bc-k0" : ""}"><span class="bc-no">${s.n === 0 ? "★" : s.n}</span><span><b>${s.b}</b> ${s.k}${yan ? "" : `<small>${s.o}</small>`}</span></li>`).join("")}</ol></div>`;
   }
   // Sayı doğrusu: başlangıç noktası + yürüyüş oku (toplamaya çevrilmiş hâliyle)
   function bcDogru(p) {
@@ -751,7 +786,7 @@
     root.innerHTML = `${zaman ? `<section>${robotDer(S.bc.id === "toplama" ? "Tekrar zamanı! Karışık seviyeden bir tur yaparsan kural aklında kalır." : "Tekrar zamanı! Son seviyeden bir tur yaparsan aklında kalır.")}</section>` : ""}<section>${robotDer(bcTanim(S.bc.id).giris, "buyuk")}</section>
       <section>${bcKartHTML(null, false)}</section>
       <div class="sev-liste">${BC_SEV.map(kart).join("")}</div>
-      ${S.ders.dedektif && S.bc.id === "toplama" ? `<section class="dt-bag"><a class="anim-satir beceri" href="#dedektif"><span class="anim-no">🕵️</span><span class="anim-ad"><b>Konudan sonra: ${esc(S.ders.dedektif.ad || "İşlem Dedektifi")}</b><small>${(() => { const kk = S.ders.dedektif.sonra && allTopics().find(x => x.id === S.ders.dedektif.sonra); return kk ? `${esc(kk.baslik)} konusunu bitirince problemlerle çalış: hangi işlem?` : "Problemde hangi işlem? Hesaptan önce düşün."; })()}</small></span><span class="anim-oyna">→</span></a></section>` : ""}
+      ${DTL().filter(d => d.sonra && d.sonra === S.bc.once).map(d => `<section class="dt-bag"><a class="anim-satir beceri" href="#${dtHash(d.id)}"><span class="anim-no">🕵️</span><span class="anim-ad"><b>Konudan sonra: ${esc(d.ad || "İşlem Dedektifi")}</b><small>${(() => { const kk = allTopics().find(x => x.id === d.sonra); return kk ? `${esc(kk.baslik)} konusunu bitirince problemlerle çalış: hangi işlem?` : "Problemde hangi işlem? Hesaptan önce düşün."; })()}</small></span><span class="anim-oyna">→</span></a></section>`).join("")}
       ${digerB.length ? `<section class="dt-bag">${digerB.map(b => { const kk = b.once && allTopics().find(x => x.id === b.once), d = bcMenuDurum(b.id);
         return `<a class="anim-satir beceri" href="#${bcHash(b.id)}"><span class="anim-no">🧮</span><span class="anim-ad"><b>Öbür beceri: ${esc(b.ad || bcTanim(b.id).baslik)}</b><small>${kk ? `${esc(kk.baslik)} konusundan önce` : ""}${d.tamam ? " · tamamlandı ✓" : d.basladi ? " · başladın" : ""}</small></span><span class="anim-oyna">→</span></a>`; }).join("")}</section>` : ""}`;
     $$("[data-bsev]", root).forEach(b => b.onclick = () => bcBasla(root, bcSi(+b.dataset.bsev)));
@@ -913,6 +948,151 @@
       { s: "203 gramlık paket de hedefe 3 zıplama uzakta. <mark>Az ya da çok, uzaklık aynı.</mark>", satir: 3, g: uzSvg({ min: 195, max: 205, ref: 200, notr: true, sifirEtiketi: "hedef", yaylar: [...uzYaylar(200, 197), ...uzYaylar(200, 203)] }) },
       { s: "Dikkat et: soru <mark>yeri</mark> mi soruyor, <mark>uzaklığı</mark> mı? Üç kat aşağıdaki otoparkın düğmesi eksi üç. Zemin kata uzaklığı ise 3 kat.", satir: 4, g: uzSvg({ min: -5, max: 2, ref: 0, sifirEtiketi: "zemin kat", yaylar: uzYaylar(0, -3), noktalar: [{ x: -3, renk: "#2364c7", etiket: "düğme −3" }] }) }]
   };
+  // ---- Çarpım tablosu ve Çarpma ve bölmede işaret: soru üreticileri (genel soru akışı: bcTur → genelCiz)
+  // Soru: {k, tur, html, ses, cevap, adimlar, adimOlabilir, hata(v) → {h, satir, m}, son(res) → {html, ses}, satirSon, zor?, hizliSn?}
+  const bcX = (op, parla) => `<span class="bc-op${parla ? " parla" : ""}">${{ "*": "·", "/": "÷", ":": ":", "+": "+", "-": "−" }[op]}</span>`;
+  const sesSay = v => v < 0 ? `eksi ${-v}` : String(v);
+  const tbAn = (a, b) => `${Math.min(a, b)}x${Math.max(a, b)}`;
+  // Bilmediğini bildiğinden bul: 9'luda 10'ludan bir eksik; ikisi de 6+ ise 5'liden başla, kalanı ekle (kart 3. satırı)
+  function tbTuret(a, b) {
+    const lo = Math.min(a, b), hi = Math.max(a, b);
+    if (hi === 10 || lo < 6) return null;   // 10'lu kolay (sonuna 0); küçük çarpan 5 ya da daha azsa sıra değiştirilir (kart 2. satırı)
+    if (hi === 9) { const n = lo; return { bas: `10 · ${n}`, basV: 10 * n, n, sec: [10 * n, 11 * n, 10 * n + 10], yol: (x, y) => `${x} · ${y} = 10 · ${n} − ${n} = ${10 * n} − ${n}`, m: `10 · ${n} = ${10 * n}. 9 · ${n} için bir grup ${n} eksik: ${10 * n} − ${n}.`, ip: "10'la çarpınca sayının sonuna 0 eklenir." }; }
+    { const f = lo, n = hi, ek = Array(f - 5).fill(n).join(" + ");
+      return { bas: `5 · ${n}`, basV: 5 * n, n, sec: [5 * n, 5 * n + 5, 5 * n - 5], yol: (x, y) => `${x} · ${y} = 5 · ${n} + ${ek} = ${5 * n} + ${ek}`, m: `5 · ${n} = ${5 * n}. ${f} tane ${n} için ${f - 5} tane ${n} daha: ${5 * n} + ${ek}.`, ip: `5 · ${n}, 10 · ${n} sayısının yarısıdır.` }; }
+  }
+  function tbIpucu(a, b) {   // hesap ipucu (cevabı söylemez)
+    const lo = Math.min(a, b), hi = Math.max(a, b), t = tbTuret(a, b);
+    if (t) return `Bildiğinden başla: ${t.bas} = ${t.basV}. ${t.basV === 10 * t.n ? `Sonra bir grup ${t.n} çıkar.` : `Sonra ${Math.min(a, b) - 5} tane ${t.n} ekle.`}`;
+    if (lo === 10 || hi === 10) return `10'la çarpınca sayının sonuna 0 eklenir.`;
+    if (lo === 5) return `5 · ${hi}, 10 · ${hi} = ${10 * hi} sayısının yarısıdır.`;
+    if (lo === 1) return `1 ile çarpınca sayı değişmez.`;
+    return `${lo} tane ${hi}: ${Array(lo).fill(hi).join(" + ")}. Art arda ekle.`;
+  }
+  function tbSoru(tur, a, b) {
+    if (tur === "bol") {   // c ÷ a = b
+      const c = a * b;
+      return { k: `b${c}/${a}`, tur, zor: tbAn(a, b), hizliSn: 7, cevap: b, adimOlabilir: true, satirSon: 4,
+        html: `<div class="bc-islem">${c} ${bcX("/")} ${a} = <span class="bc-soru">?</span></div>`, ses: `${c} bölü ${a} kaç?`,
+        adimlar: [{ ad: "ters", s: `<b>1. adım:</b> Bölmeyi çarpmaya çevir. Hangisi doğru?`, sec: shuffle([[`${a} · ? = ${c}`, 1], [`${c} · ? = ${a}`, 0]]), satir: 4,
+          ipucu: `Bölen sayı ile hangi sayıyı çarparsan ${c} olur?`, sonra: `${a} kere kaç ${c} eder? Şimdi onu bul.` }],
+        hata: v => { const x = a * v;
+          return { h: "bolme", satir: 4, m: x === c ? "" : `Kontrol et: ${a} · ${v} = ${x}. Bu, ${c} sayısından ${x > c ? "büyük; daha küçük" : "küçük; daha büyük"} bir sayı dene.` }; },
+        son: () => ({ html: `<div class="bc-satir">${a} ${bcX("*")} ${b} = ${c} <span class="bc-op">→</span> ${c} ${bcX("/")} ${a} = <b>${b}</b></div><p class="ek">Bölmeyi çarparak kontrol ettik: ${a} kere ${b}, ${c} eder.</p>`, ses: `Çünkü ${a} çarpı ${b}, ${c}.` }) };
+    }
+    const r = a * b, t = tbTuret(a, b);
+    const tekrar = Math.min(a, b) <= 4 && Math.min(a, b) >= 2 ? `${Math.min(a, b)} · ${Math.max(a, b)} = ${Array(Math.min(a, b)).fill(Math.max(a, b)).join(" + ")} = ${r}` : "";
+    return { k: `c${a}*${b}`, tur, zor: tbAn(a, b), hizliSn: 6, cevap: r, adimOlabilir: !!t, satirSon: t ? 3 : 1,
+      html: `<div class="bc-islem">${a} ${bcX("*")} ${b} = <span class="bc-soru">?</span></div>`, ses: `${a} çarpı ${b} kaç?`,
+      adimlar: t ? [{ ad: "turet", s: `<b>1. adım:</b> Bildiğin çarpımdan başla: ${t.bas} kaç?`, sec: shuffle(t.sec.map((v, j) => [String(v), j === 0 ? 1 : 0])), satir: 3, ipucu: t.ip, sonra: t.m }] : [],
+      hata: v => v === a + b ? { h: "topla", satir: 1, m: `Çarpma toplama değil: ${a} · ${b}, ${Math.min(a, b)} tane ${Math.max(a, b)} demek.` }
+        : Math.abs(v - r) === a || Math.abs(v - r) === b ? { h: "grup", satir: 3, m: `Çok yaklaştın: bir grup ${v < r ? "eksik" : "fazla"} saydın. ${tbIpucu(a, b)}` }
+        : { h: "tablo", satir: t ? 3 : 1, m: tbIpucu(a, b) },
+      son: () => ({ html: t ? `<div class="bc-satir">${t.yol(a, b)} = <b>${r}</b></div>` : tekrar ? `<div class="bc-satir">${tekrar}</div>` : "", ses: "" }) };
+  }
+  function tbTurUret(no, k) {
+    const yasak = new Set(k.son), al = new Set(), l = [];
+    const kolay = () => { const a = pick([2, 3, 4, 5, 5, 10]), b = bcRast(2, 9); return Math.random() < .5 ? [a, b] : [b, a]; };
+    const zor = () => { const a = bcRast(6, 9), b = bcRast(3, 9); return Math.random() < .5 ? [a, b] : [b, a]; };
+    const kolayMi = (a, b) => Math.min(a, b) <= 5 || a === 10 || b === 10;
+    const ekle = (tur, a, b) => { const q = tbSoru(tur, a, b); if (al.has(q.zor) || yasak.has(q.k)) return false; al.add(q.zor); l.push(q); return true; };
+    const doldur = (tur, uret, n) => { let d = 0; const hedef = l.length + n; while (l.length < hedef && d++ < 300) { const [a, b] = uret(); ekle(tur, a, b); } };
+    // önce yanlış yapılanlar (en çok 3), seviyeye uyanlar
+    const zorL = shuffle((k.zor || []).slice()).map(s => s.split("x").map(Number)).filter(([a, b]) => no === 1 ? kolayMi(a, b) && a !== 1 : true).slice(0, 3);
+    zorL.forEach(([a, b]) => { const [x, y] = Math.random() < .5 ? [a, b] : [b, a]; ekle(no === 3 ? "bol" : "carp", x, y); });
+    if (no === 1) doldur("carp", kolay, BC_TUR - l.length);
+    else if (no === 2) { doldur("carp", kolay, 2); doldur("carp", zor, BC_TUR - l.length); }
+    else { doldur("carp", zor, 2); doldur("bol", () => [bcRast(2, 9), bcRast(3, 9)], BC_TUR - l.length); }
+    while (l.length < BC_TUR) l.push(tbSoru(no === 3 ? "bol" : "carp", bcRast(2, 9), bcRast(3, 9)));
+    return shuffle(l).slice(0, BC_TUR);
+  }
+  // Çarpma ve bölmede işaret
+  function cpSoru(tur, a, b, yazim) {
+    const r = tur === "carp" ? a * b : tur === "bol" ? a / b : a + b, ayni = Math.sign(a) === Math.sign(b);
+    const op = tur === "carp" ? "*" : tur === "bol" ? (yazim === ":" ? ":" : "/") : "+";
+    const opSes = tur === "carp" ? "çarpı" : tur === "bol" ? "bölü" : "artı", opAd = tur === "carp" ? "·" : "÷";
+    const sol = tur === "bol" && yazim === "kesir" ? fx(`[[${a < 0 ? "−" : ""}${Math.abs(a)}/${b}]]`) : `${bcSay(a, { parantez: true })} ${bcX(op)} ${bcSay(b, { parantez: true })}`;
+    const sg = v => v < 0 ? "eksi" : "artı";
+    const A = [{ ad: "islem", s: `<b>1. adım:</b> Bu hangi işlem?`, sec: shuffle([["Toplama (+)", tur === "topla" ? 1 : 0], ["Çarpma ya da bölme (· ÷ : ya da kesir çizgisi)", tur === "topla" ? 0 : 1]]), satir: 1,
+      ipucu: "İki sayının arasındaki işaret işlemi söyler: + toplama, · çarpma, ÷ ve : bölme. Kesir çizgisi de bölmedir.", sonra: tur === "topla" ? "Toplama: kartın 3. satırındaki kural." : "Çarpma ya da bölme: kartın 2. satırındaki kural." }];
+    if (tur === "topla") {
+      const c = bcCoz({ a, b, op: "+" }), bu = bcBuyuk(c);
+      A.push({ ad: "kural", s: `<b>2. adım:</b> İşaretlere bak: ${bcSay(a, { isaretli: true })} ve ${bcSay(b, { isaretli: true })}. Aynı mı, farklı mı?`, sec: [["Aynı → topla, işareti koru", ayni ? 1 : 0], ["Farklı → büyükten küçüğü çıkar", ayni ? 0 : 1]], satir: 3,
+        ipucu: `Birinci sayı ${sg(a)}, ikinci sayı ${sg(b)}.`, sonra: ayni ? `Aynı işaret: ${Math.abs(a)} + ${Math.abs(b)}, işaret ${sg(a)}.` : `Farklı işaret: ${Math.max(Math.abs(a), Math.abs(b))} − ${Math.min(Math.abs(a), Math.abs(b))}, büyüğün işareti: ${sg(bu)}.` });
+    } else A.push({ ad: "isaret", s: `<b>2. adım:</b> İşaretlere bak: ${bcSay(a, { isaretli: true })} ve ${bcSay(b, { isaretli: true })}. Aynı mı, farklı mı?`, sec: [["Aynı → sonuç artı", ayni ? 1 : 0], ["Farklı → sonuç eksi", ayni ? 0 : 1]], satir: 2,
+      ipucu: `Birinci sayı ${sg(a)}, ikinci sayı ${sg(b)}.`, sonra: `${ayni ? "Aynı işaret: sonuç artı." : "Farklı işaret: sonuç eksi."} Şimdi işaretsiz ${tur === "carp" ? "çarp" : "böl"}: ${Math.abs(a)} ${opAd} ${Math.abs(b)}.` });
+    return { k: `${tur}${a}${op}${b}`, tur, cevap: r, adimlar: A, adimOlabilir: true, satirSon: tur === "topla" ? 3 : 2,
+      html: `<div class="bc-islem">${sol} = <span class="bc-soru">?</span></div><div class="bc-donusum"><div class="bc-satir">${bcPisiMini()}${bcKap(a)} ${bcX(op)} ${bcKap(b)}</div></div>`,
+      ses: `${sesSay(a)} ${opSes} ${sesSay(b)} kaç?`,
+      hata: v => {
+        if (tur !== "topla" && v === a + b && a + b !== r) return { h: "islem", satir: 1, m: `Bu bir ${tur === "carp" ? "çarpma" : "bölme"}, toplama değil. Kartın 1. satırına bak.` };
+        if (tur === "topla" && (v === a * b || v === -a * b) && v !== r) return { h: "islem", satir: 1, m: "Bu bir toplama, çarpma değil. Toplamada kural başka: kartın 3. satırı." };
+        if (tur === "topla") { const ip = bcIpucu({ a, b, op: "+" }, bcHata({ a, b, op: "+" }, v, true)); return { h: "toplama", satir: 3, m: ip.m }; }
+        if (v === -r && r !== 0) return { h: "isaret", satir: 2, m: ayni && a < 0 ? `Sayıyı doğru buldun ama işaret yanlış. Toplamada işaret korunur, ${tur === "carp" ? "çarpmada" : "bölmede"} korunmaz: iki eksi → artı.` : "Sayıyı doğru buldun ama işaret yanlış. İşaretler aynı mı, farklı mı? Kartın 2. satırına bak." };
+        return { h: "tablo", satir: 2, m: tur === "carp" ? `Önce işaretsiz çarp: ${Math.abs(a)} · ${Math.abs(b)} kaç? ${tbIpucu(Math.abs(a), Math.abs(b))}` : `Önce işaretsiz böl: ${Math.abs(a)} ÷ ${Math.abs(b)}. Kontrol: ${Math.abs(b)} kere kaç ${Math.abs(a)} eder?` };
+      },
+      son: () => {
+        if (tur === "topla") return { html: `<p class="ek">Toplamada: ${ayni ? "işaretler aynı, topla ve işareti koru" : "işaretler farklı, büyükten küçüğü çıkar, büyüğün işaretini koy"}.</p>${bcDogru({ a, b, op: "+" })}`, ses: "" };
+        const tek = tur === "carp" && a > 0 && a <= 5 && b < 0 ? `<div class="bc-satir">${a} ${bcX("*")} ${bcSay(b, { parantez: true })} = ${Array(a).fill(bcSay(b, { parantez: true })).join(" + ")} = ${bcSay(r)}</div>` : "";
+        return { html: `<div class="bc-satir">${bcKap(a)} ${bcX(op)} ${bcKap(b)} <span class="bc-op">=</span> ${bcKap(r, { acik: true, parla: true })}</div><p class="ek">${ayni ? "Aynı işaret → artı" : "Farklı işaret → eksi"}. İşaretsiz: ${Math.abs(a)} ${opAd} ${Math.abs(b)} = ${Math.abs(r)}.</p>${tek}`, ses: ayni ? "Aynı işaret, artı." : "Farklı işaret, eksi." };
+      } };
+  }
+  function cpTurUret(no, k) {
+    const yasak = new Set(k.son), l = [], al = new Set();
+    const isr = () => { const x = Math.random(); return x < .35 ? [-1, -1] : x < .6 ? [-1, 1] : x < .85 ? [1, -1] : [1, 1]; };
+    const ekle = q => { if (yasak.has(q.k) || al.has(q.k)) return false; al.add(q.k); l.push(q); return true; };
+    const carp = () => { const [s1, s2] = isr(); return cpSoru("carp", s1 * bcRast(2, 9), s2 * bcRast(2, 9)); };
+    const bol = () => { const [s1, s2] = isr(), d = bcRast(2, 9), q = bcRast(2, 9), b = s2 * d, yz = b > 0 && Math.random() < .2 ? "kesir" : Math.random() < .4 ? ":" : "÷"; return cpSoru("bol", s1 * d * q, b, yz); };
+    const topla = () => { for (;;) { const ayni = Math.random() < .5, a = -bcRast(1, 9), b = ayni ? -bcRast(1, 9) : bcRast(1, 9), [x, y] = Math.random() < .5 ? [a, b] : [b, a]; if (x + y !== 0) return cpSoru("topla", x, y); } };
+    const n = (f, m) => { let d = 0; const h = l.length + m; while (l.length < h && d++ < 200) ekle(f()); };
+    if (no === 1) { n(carp, 6); n(topla, 2); }
+    else if (no === 2) { n(bol, 6); n(carp, 2); }
+    else {   // aynı iki sayı hem toplama hem çarpma (ayırt etme): 2 çift + 2 bölme + 1 çarpma + 1 toplama
+      for (let i = 0, d = 0; i < 2 && d < 50; d++) { const [s1, s2] = isr(), a = s1 * bcRast(2, 9), b = s2 * bcRast(2, 9); if (a + b === 0) continue; const q1 = cpSoru("topla", a, b), q2 = cpSoru("carp", a, b); if (yasak.has(q1.k) || yasak.has(q2.k)) continue; ekle(q1); ekle(q2); i++; }
+      n(bol, 2); n(carp, 1); n(topla, 1);
+    }
+    while (l.length < BC_TUR) l.push(carp());
+    let L = shuffle(l.slice(0, BC_TUR));
+    for (let d = 0; d < 20 && L.some((q, i) => i && L[i - 1].tur !== q.tur && L[i - 1].k.replace(/^\D+/, "").replace(/[*+/:]/, "|") === q.k.replace(/^\D+/, "").replace(/[*+/:]/, "|")); d++) L = shuffle(L);   // çiftler art arda gelmesin
+    return L;
+  }
+  const bcTbYaz = (s, g) => bcBuyukYaz(s) + (g || "");
+  const BC_ANLAT_TABLO = {
+    1: () => [
+      { s: "Merhaba, ben Pisi! Çarpma, aynı sayıyı <mark>tekrar tekrar toplamaktır</mark>.", satir: 1, g: bcTbYaz(`4 ${bcX("*")} 3`) },
+      { s: "Dört kere üç: <mark>dört tane üçü topla</mark>. Üç, altı, dokuz, on iki.", satir: 1, g: bcTbYaz("3 + 3 + 3 + 3 = 12") },
+      { s: "<mark>Sıra fark etmez</mark>. Üç kere sekiz, sekiz kere üç ile aynıdır. Kolay olanı düşün.", satir: 2, g: bcTbYaz(`3 ${bcX("*")} 8 = 8 ${bcX("*")} 3`) },
+      { s: "On ile çarpmak kolay: <mark>sayının sonuna sıfır ekle</mark>. Beşle çarpmak, onla çarpmanın <mark>yarısıdır</mark>.", satir: 2, g: bcTbYaz(`10 ${bcX("*")} 6 = 60`, `<div class="bc-satir">5 ${bcX("*")} 6 = 30</div>`) }],
+    2: () => [
+      { s: "Altı, yedi, sekiz, dokuz çarpımları zor gelebilir. Baştan saymana gerek yok: <mark>bildiğinden başla</mark>.", satir: 3, g: bcTbYaz(`7 ${bcX("*")} 8 = ?`) },
+      { s: "Yedi tane sekiz, <mark>beş tane sekiz ile iki tane sekiz</mark> demek. Beş kere sekiz, kırk.", satir: 3, g: bcTbYaz(`7 ${bcX("*")} 8 = 5 ${bcX("*")} 8 + 8 + 8`) },
+      { s: "Kırka iki tane sekiz ekle: <mark>kırk sekiz, elli altı</mark>.", satir: 3, g: bcTbYaz("40 + 8 + 8 = 56") },
+      { s: "Dokuzlu çarpımlarda <mark>ondan bir grup eksik</mark> düşün. On kere altı, altmış. Bir tane altı eksik: elli dört.", satir: 3, g: bcTbYaz(`9 ${bcX("*")} 6 = 60 − 6 = 54`) }],
+    3: () => [
+      { s: "Bölme, çarpmanın <mark>tersidir</mark>.", satir: 4, g: bcTbYaz(`56 ${bcX("/")} 7 = ?`) },
+      { s: "Elli altı bölü yedi için kendine sor: <mark>yedi kere kaç, elli altı eder?</mark>", satir: 4, g: bcTbYaz(`7 ${bcX("*")} ? = 56`) },
+      { s: "Yedi kere sekiz, elli altı. Öyleyse cevap <mark>sekiz</mark>.", satir: 4, g: bcTbYaz(`7 ${bcX("*")} 8 = 56`, `<div class="bc-satir">56 ${bcX("/")} 7 = 8</div>`) },
+      { s: "Emin değilsen <mark>çarparak kontrol et</mark>. Çarpım tutuyorsa cevabın doğru.", satir: 4, g: bcTbYaz(`8 ${bcX("*")} 7 = 56 ✓`) }]
+  };
+  const cpIki = (a, op, b, r, parla) => `<div class="bc-satir">${bcKap(a)} ${bcX(op, parla)} ${bcKap(b)}${r === undefined ? "" : ` <span class="bc-op">=</span> ${bcKap(r, { acik: true, parla: true })}`}</div>`;
+  const BC_ANLAT_CARPMA = {
+    1: () => [
+      { s: "Merhaba, ben Pisi! Toplamayı biliyorsun. Şimdi çarpma. Ama dikkat: <mark>kural işleme göre değişir</mark>.", satir: 1, g: cpIki(-3, "+", -4) + cpIki(-3, "*", -4) },
+      { s: "Önce işleme bak. İki sayının arasında nokta varsa <mark>çarpma</mark>.", satir: 1, g: cpIki(-3, "*", -4, undefined, true) },
+      { s: "Çarpmada önce işaretsiz çarp: <mark>üç kere dört, on iki</mark>.", satir: 2, g: bcBuyukYaz(`3 ${bcX("*")} 4 = 12`) },
+      { s: "Sonra işarete bak. Eksi ve eksi, işaretler aynı. <mark>Aynı işaret, artı</mark>. Sonuç artı on iki.", satir: 2, g: cpIki(-3, "*", -4, 12) },
+      { s: "Toplamada ise <mark>işareti koruruz</mark>: eksi üç artı eksi dört, eksi yedi. İşlem değişince kural değişir.", satir: 3, g: `<div class="bc-satir">${bcKap(-3)} ${bcX("+")} ${bcKap(-4)} <span class="bc-op">=</span> ${bcKap(-7, { parla: true })}</div>` }],
+    2: () => [
+      { s: "Bölmede de işaret kuralı <mark>çarpmadakiyle aynı</mark>.", satir: 2, g: cpIki(-24, "/", 8) },
+      { s: "Önce işaretsiz böl: <mark>yirmi dört bölü sekiz, üç</mark>.", satir: 2, g: bcBuyukYaz(`24 ${bcX("/")} 8 = 3`) },
+      { s: "Eksi ve artı, işaretler farklı. <mark>Farklı işaret, eksi</mark>. Sonuç eksi üç.", satir: 2, g: `<div class="bc-satir">${bcKap(-24)} ${bcX("/")} ${bcKap(8)} <span class="bc-op">=</span> ${bcKap(-3, { parla: true })}</div>` },
+      { s: "Bölme üç türlü yazılır: bölü işareti, <mark>iki nokta</mark> ve <mark>kesir çizgisi</mark>. Hepsi aynı bölme.", satir: 4, g: bcBuyukYaz(`${bcSay(-12, { parantez: true })} ${bcX("/")} 3 = ${bcSay(-12, { parantez: true })} ${bcX(":")} 3 = ${fx("[[−12/3]]")}`) }],
+    3: () => [
+      { s: "Bu seviyede hepsi karışık. Her soruda <mark>önce işleme bak</mark>.", satir: 1, g: bcBuyukYaz(`${bcX("+")} ${bcX("*")} ${bcX("/")}`) },
+      { s: "Çarpma ya da bölmeyse: <mark>aynı işaret artı, farklı işaret eksi</mark>.", satir: 2, g: cpIki(-5, "*", -2, 10) },
+      { s: "Toplamaysa: işaretler aynıysa <mark>topla, işareti koru</mark>; farklıysa büyükten küçüğü çıkar.", satir: 3, g: `<div class="bc-satir">${bcKap(-5)} ${bcX("+")} ${bcKap(-2)} <span class="bc-op">=</span> ${bcKap(-7, { parla: true })}</div>` },
+      { s: "Aynı iki sayı, iki farklı sonuç. <mark>İşlem neyse kural o</mark>.", satir: 1, g: cpIki(-5, "*", -2, 10) + `<div class="bc-satir">${bcKap(-5)} ${bcX("+")} ${bcKap(-2)} <span class="bc-op">=</span> ${bcKap(-7, { parla: true })}</div>` }]
+  };
   function bcAnlat(root, si, sonra) {
     bcYer(si);
     const sv = BC_SEV[si], adimlar = BC_ANLAT[sv.no](); let i = 0, kosu = 0;
@@ -951,7 +1131,7 @@
   // seviyeye ilk girişte (Pisi anlatıyor yerine) ve "Önce birlikte bakalım"da (iki örneğin adım adım çözümü yerine) oynar: önce bölüm, sonra
   // bölümün sorusu (Hızlı Tekrar gibi; Öğren ilerlemesine yazmaz). neden: "once" | "ilk" | "birlikte". Kayıt beceri-izle.
   const bcIzleL = sv => { const z = S.bc && S.bc.izle, l = z && z.seviye && z.seviye[sv.no]; return l && l.length ? l : null; };
-  const bcIslem = sv => !sv.tani && !sv.kelime && !sv.uzak;   // toplama/çıkarma seviyesi ("Önce birlikte bakalım" yalnız bunlarda)
+  const bcIslem = sv => !sv.tani && !sv.kelime && !sv.uzak && !sv.genel;   // toplama/çıkarma seviyesi ("Önce birlikte bakalım" yalnız bunlarda)
   const bcYardim = (root, si) => bcIzleL(BC_SEV[si]) ? bcIzle(root, si, "birlikte", () => bcTur(root, si)) : bcIslem(BC_SEV[si]) ? bcBirlikte(root, si) : bcAnlat(root, si, () => bcTur(root, si));
   function bcIzle(root, si, neden, sonra) {
     bcYer(si);
@@ -1011,13 +1191,14 @@
 
   function bcTur(root, si) {
     bcYer(si);
-    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = sv.tani ? bcTaniUret() : sv.kelime ? dtTaniUret() : sv.uzak ? uzTurUret(sv.no, k0) : bcTurUret(sv.no, k0);
+    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = sv.tani ? bcTaniUret() : sv.kelime ? dtTaniUret() : sv.uzak ? uzTurUret(sv.no, k0) : sv.genel === "tablo" ? tbTurUret(sv.no, k0) : sv.genel === "carpma" ? cpTurUret(sv.no, k0) : bcTurUret(sv.no, k0);
     const st = { i: 0, sonuc: [], t0: simdi() };
     KAYIT.olay("beceri-basla", { seviye: sv.no });
     const ciz = () => {
       if (sv.tani) return taniCiz();
       if (sv.kelime) return kelimeCiz();
       if (sv.uzak) return uzakCiz();
+      if (sv.genel) return genelCiz();
       const p = liste[st.i], c = bcCoz(p), k = bcKayit.get(), ad = bcAdimDurum(k, sv.no);
       const q = { tries: 0, bitti: false, t: simdi(), hata: [], cevirDogru: false, temizle: false };
       root.innerHTML = `<div class="stage bc-stage"><div class="progress"><span>Soru ${st.i + 1} / ${liste.length}</span><div class="bar"><i style="width:${(st.i + 1) / liste.length * 100}%"></i></div></div>
@@ -1124,6 +1305,104 @@
         ekran.classList.remove("yanlis"); yazCiz();
       };
       $$(".kp-k[data-k=',']", root).forEach(b => b.remove());   // tam sayı: virgül tuşu yok
+      $(".kp-tus", root).addEventListener("click", e => { const b = e.target.closest("[data-k]"); if (b && !b.disabled) bas(b.dataset.k); });
+      ekran.addEventListener("keydown", e => { const m = { Enter: "ok", Backspace: "sil" }[e.key] || e.key; if (/^[\d\-−]$/.test(m) || m === "ok" || m === "sil") { e.preventDefault(); bas(m); } });
+      ekran.addEventListener("click", () => ekran.focus());
+      $("[data-bc-ileri]", root).onclick = () => { SES.dur(); if (st.i < liste.length - 1) { st.i++; ciz(); root.scrollIntoView({ block: "start", behavior: "smooth" }); } else turSonu(); };
+      $("[data-bc-bitir]", root).onclick = () => { SES.dur(); bcAna(root); };
+      adimCiz();
+    };
+    // Genel soru akışı (Çarpım tablosu, Çarpma ve bölmede işaret; 7 Aralık 2026): soru gösterimi → kademeli adımlar (seçmeli) → tuş takımı → teşhisli ipucu.
+    // Kademeli: art arda 6 soruda adımlar ve cevap ilk seferde → adımlar kapanır; kapalıyken adım olabilecek son 4 sorunun 2'si yanlışsa açılır.
+    const genelCiz = () => {
+      const q = liste[st.i], ad = bcAdimDurum(bcKayit.get(), sv.no), t0 = simdi();
+      const adimlar = ad.acik ? q.adimlar : [], adimVar = adimlar.length > 0;
+      let tries = 0, bitti = false, adimIlk = true, hata = [], buf = "", temizle = false;
+      root.innerHTML = `<div class="stage bc-stage"><div class="progress"><span>Soru ${st.i + 1} / ${liste.length}</span><div class="bar"><i style="width:${(st.i + 1) / liste.length * 100}%"></i></div></div>
+        <div class="kicker">Beceri Atölyesi · ${sv.no}. seviye: ${esc(sv.ad)}</div>
+        <div class="bc-govde"><div class="bc-sol">${q.html}
+          <div class="bc-adimlar"></div>
+          <div class="bc-yaz" hidden><p class="ek bc-yaz-not">${adimVar ? "Şimdi hesapla ve cevabını yaz." : q.adimOlabilir && !ad.acik ? "Kurala bak, hesapla ve cevabını yaz." : "Cevabını tuşlarla yaz."}</p>${keypadHTML({})}</div>
+          <div class="fb" hidden aria-live="polite"></div><div class="bc-alt"></div>
+          <div class="row bc-ileri" hidden><button class="btn primary" data-bc-ileri>${st.i === liste.length - 1 ? "Turu bitir" : "Sonraki soru"}</button></div>
+        </div>${bcKartHTML(sv, true)}</div><div class="row"><button class="btn ghost" data-bc-bitir>Seviyelere dön</button></div></div>`;
+      const adimKutu = $(".bc-adimlar", root), yaz = $(".bc-yaz", root), fb = $(".fb", root), txt = $(".kp-txt", root), ekran = $(".kp-ekran", root);
+      const yak = n => $$(".bc-kart li", root).forEach(li => li.classList.toggle("yanik", +li.dataset.satir === n));
+      const yazAc = () => { yaz.hidden = false; ekran.focus({ preventScroll: true }); yaz.scrollIntoView({ block: "nearest", behavior: "smooth" }); };
+      if (ayar().kartOku !== false) SES.konus(q.ses);
+      let ai = 0;
+      const adimCiz = () => {
+        if (ai >= adimlar.length) return yazAc();
+        const a = adimlar[ai]; let deneme = 0;
+        adimKutu.insertAdjacentHTML("beforeend", `<div class="bc-adim"><p>${a.s}</p><div class="opts bc-opts">${a.sec.map(([t, d]) => `<button class="opt" type="button" data-bd="${d}">${t}</button>`).join("")}</div><p class="bc-adim-geri" hidden></p></div>`);
+        const kutu = adimKutu.lastElementChild, geri = $(".bc-adim-geri", kutu);
+        if (ayar().kartOku !== false && ai > 0) SES.konus(balonOku(a.s).replace(/^\d\. adım:\s*/, ""));
+        $$(".opt", kutu).forEach(b => b.onclick = () => {
+          if (b.disabled) return;
+          if (b.dataset.bd === "1") {
+            $$(".opt", kutu).forEach(x => x.disabled = true); b.classList.add("right"); yak(a.satir);
+            geri.hidden = false; geri.innerHTML = `✓ ${a.sonra}`;
+            KAYIT.olay("beceri-adim-sec", { seviye: sv.no, adim: a.ad, sonuc: deneme === 0 ? 1 : 2 });
+            ai++; setTimeout(adimCiz, 350); return;
+          }
+          deneme++; adimIlk = false; b.classList.add("wrong"); b.disabled = true; yak(a.satir);
+          const kalan = $$(".opt:not(:disabled)", kutu);
+          if (kalan.length === 1) {   // tek şık kaldı: doğrusu gösterilir
+            kalan[0].classList.add("right"); kalan[0].disabled = true; geri.hidden = false; geri.innerHTML = `<b>${esc(a.ipucu)}</b> ${a.sonra}`; SES.konus(a.ipucu);
+            KAYIT.olay("beceri-adim-sec", { seviye: sv.no, adim: a.ad, sonuc: 0 }); hata.push(a.ad);
+            ai++; setTimeout(adimCiz, 900); return;
+          }
+          geri.hidden = false; geri.innerHTML = `<b>Kartın ${a.satir}. satırına bak.</b> ${esc(a.ipucu)}`;
+          SES.konus(`Kartın ${a.satir}. satırına bak. ${a.ipucu}`);
+        });
+      };
+      const yazCiz = () => { txt.textContent = buf.replace(/^-/, "−"); };
+      const bitir = res => {
+        bitti = true; buf = String(q.cevap); yazCiz(); ekran.classList.remove("yanlis"); ekran.classList.add(res === 0 ? "goster" : "dogru");
+        $$(".kp-k, .kp-ok", root).forEach(b => b.disabled = true); yak(q.satirSon);
+        const so = $(".bc-soru", root); if (so) { so.innerHTML = bcSay(q.cevap); so.classList.add("tamam"); }
+        const sure = Math.round((simdi() - t0) / 1000), hizli = res === 1 && q.hizliSn && !adimVar && sure <= q.hizliSn;
+        if (hizli) st.hizli = (st.hizli || 0) + 1;
+        const ovgu = hizli ? pick(["Hızlı ve doğru! Bu çarpım artık aklında.", "Doğru, hem de hızlı!"]) : res === 1 ? pick(["Doğru! Kuralı dikkatle uyguladın.", "Doğru! Acele etmeden düşündün.", "Doğru! Kartı iyi kullandın."]) : res === 2 ? pick(["Doğru! İpucunu iyi kullandın.", "Doğru! İkinci denemede buldun, pes etmedin."]) : "Olsun, şimdi birlikte gördük.";
+        const sn = q.son(res);
+        fb.hidden = false; fb.className = res === 0 ? "fb show" : "fb ok";
+        fb.innerHTML = `<div><b>${ovgu}</b>${res === 0 ? ` Doğru cevap: <b class="dc">${sayiYaz(q.cevap)}</b>` : ""}</div>`;
+        $(".bc-alt", root).innerHTML = sn.html || ""; bcYuruBaslat(root);
+        if (res > 0) SES.konus(`${ovgu} ${sn.ses || ""}`.trim());
+        st.sonuc[st.i] = { r: res, h: hata[0] || null, adim: adimVar ? (adimIlk ? 1 : 0) : null };
+        KAYIT.olay("beceri-soru", { seviye: sv.no, tur: q.tur, soru: q.ses.replace(/ kaç\?$/, ""), cevap: q.cevap, sonuc: res, hata: hata.length ? hata.join(",") : undefined, adimli: adimVar, sureSn: sure });
+        const kk = bcKayit.get(), a2 = bcAdimDurum(kk, sv.no);
+        if (adimVar) { a2.son = [...a2.son, adimIlk && res === 1 ? 1 : 0].slice(-BC_ADIM_KAPAN); if (a2.son.length >= BC_ADIM_KAPAN && a2.son.every(x => x === 1)) { a2.acik = false; a2.nson = []; st.adimKapandi = true; KAYIT.olay("beceri-adim", { seviye: sv.no, durum: "kapandi" }); } }
+        else if (!ad.acik && q.adimOlabilir) { a2.nson = [...a2.nson, res === 1 ? 1 : 0].slice(-BC_ADIM_PENCERE); if (a2.nson.filter(x => x === 0).length >= BC_ADIM_HATA) { a2.acik = true; a2.son = []; a2.nson = []; st.adimAcildi = true; KAYIT.olay("beceri-adim", { seviye: sv.no, durum: "acildi" }); } }
+        kk.adim[sv.no] = a2; kk.son = [...kk.son, q.k].slice(-24);
+        if (q.zor) { const z = (kk.zor || []).filter(x => x !== q.zor); kk.zor = res === 1 ? z : [...z, q.zor].slice(-12); }   // yanlış yapılan çarpım sonraki turlarda yeniden gelir
+        bcKayit.set(kk);
+        const ileri = $(".bc-ileri", root); ileri.hidden = false;
+        if (st.adimKapandi && !st.adimNot) { st.adimNot = 1; ileri.insertAdjacentHTML("beforebegin", `<div class="bc-not">${robotDer("Harika! Adımları art arda doğru seçtin. Artık adımları sormuyorum, kafandan uygula. Kart hep yanında.")}</div>`); }
+        if (st.adimAcildi && !st.adimNot2) { st.adimNot2 = 1; ileri.insertAdjacentHTML("beforebegin", `<div class="bc-not">${robotDer("Birkaç soruda zorlandın. Adımları yeniden birlikte yapalım, sonra yine kendin yaparsın.")}</div>`); }
+        $("[data-bc-ileri]", root).focus({ preventScroll: true });
+      };
+      const kontrol = () => {
+        if (bitti) return;
+        if (!buf || buf === "-") { fb.hidden = false; fb.className = "fb hint"; fb.innerHTML = "<div><b>Önce cevabını yaz.</b> Tuşlara dokunarak sayıyı yaz.</div>"; return; }
+        const v = parseInt(buf, 10);
+        if (v === q.cevap) return bitir(tries === 0 ? 1 : 2);
+        const h = q.hata(v); hata.push(h.h); tries++;
+        ekran.classList.add("shake", "yanlis"); setTimeout(() => ekran.classList.remove("shake"), 400); yak(h.satir);
+        if (tries >= 2) return bitir(0);
+        fb.hidden = false; fb.className = "fb hint"; fb.innerHTML = `<div><b>Henüz değil.</b> ${esc(h.m)}</div><div class="ek">Kartta yanan satıra bak, sonra yeniden yaz.</div>`;
+        SES.konus(h.m); temizle = true;
+      };
+      const bas = t => {
+        if (bitti) return;
+        if (t === "ok") return kontrol();
+        if (temizle) { temizle = false; buf = ""; }
+        if (t === "sil") buf = buf.slice(0, -1);
+        else if (t === "−" || t === "-") buf = buf.startsWith("-") ? buf.slice(1) : "-" + buf;
+        else if (/^\d$/.test(t) && buf.replace("-", "").length < 3) buf = (buf === "0" ? "" : buf === "-0" ? "-" : buf) + t;
+        ekran.classList.remove("yanlis"); yazCiz();
+      };
+      $$(".kp-k[data-k=',']", root).forEach(b => b.remove());
       $(".kp-tus", root).addEventListener("click", e => { const b = e.target.closest("[data-k]"); if (b && !b.disabled) bas(b.dataset.k); });
       ekran.addEventListener("keydown", e => { const m = { Enter: "ok", Backspace: "sil" }[e.key] || e.key; if (/^[\d\-−]$/.test(m) || m === "ok" || m === "sil") { e.preventDefault(); bas(m); } });
       ekran.addEventListener("click", () => ekran.focus());
@@ -1423,13 +1702,14 @@
       KAYIT.olay("beceri-tur", { seviye: sv.no, dogru: d, ilk: c(1), toplam: n, sureDk: Math.round((simdi() - st.t0) / 6000) / 10, hatalar: Object.keys(hs).length ? hs : undefined });
       const sonraki = BC_SEV[si + 1], oran = d / n;
       const HATA_AD = { tani: "sayıyı işaretiyle görmek", kelime: "kelimeden işareti bulmak (kartın 1. ve 2. satırı)", sifir: "başlangıç çizgisi: sıfır (3. satır)", sayi: "sayıyı ifadeden okumak", cevir: "çıkarmayı çevirmek (1. satır)", islem: "toplama mı çıkarma mı (2. ve 3. satır)", isaret: "sonucun işareti", hesap: "hesap", baslangic: "önce başlangıcı bulmak (kartın 1. satırı)", zipla: "birer birer zıplamak (2. satır)", sayma: "zıplamaları saymak (2. satır)", eksi: "uzaklık hiç eksi olmaz (4. satır)", konum: "hedeften saymak (1. satır)", yer: "yer mi, uzaklık mı (1. satır)", yon: "yukarısı artı (1. satır)", sayi: "sayıyı sorudan okumak", iki: "iki cevabı bulmak: sağda ve solda (4. satır)" };
+      const HA = { ...HATA_AD, ...(bcTanim(S.bc.id).hataAd || {}) };
       const enCok = Object.entries(hs).sort((a, b) => b[1] - a[1])[0];
       const mesaj = yeniAcildi ? (sonraki ? `Harika! ${sv.ad} seviyesini geçtin, ${sonraki.no}. seviye açıldı: ${sonraki.ad}.` : bcTanim(S.bc.id).bitis)
         : oran >= BC_ESIK ? (si2.tur < BC_MIN_TUR ? "Çok iyi! Bir tur daha böyle yaparsan sonraki seviye açılacak." : "Çok iyi! Kuralı dikkatle uyguladın.")
-        : `İyi çalıştın. ${enCok ? `Sıradaki hedefin: ${HATA_AD[enCok[0]]}. ` : ""}Bir tur daha yaparsan daha kolay gelecek.`;
+        : `İyi çalıştın. ${enCok ? `Sıradaki hedefin: ${HA[enCok[0]] || enCok[0]}. ` : ""}Bir tur daha yaparsan daha kolay gelecek.`;
       root.innerHTML = `<div class="stage"><div class="kicker">Beceri Atölyesi · ${sv.no}. seviye · Tur sonucu</div><h3>${yeniAcildi ? "Yeni seviye açıldı!" : oran >= BC_ESIK ? "Kuralı uyguladın!" : "Tur bitti!"}</h3>${robotDer(mesaj)}
         <div class="done-stats"><div class="stat"><b>${c(1)}</b><span>ilk denemede doğru</span></div><div class="stat"><b>${c(2)}</b><span>ipucuyla doğru</span></div><div class="stat"><b>${c(0)}</b><span>birlikte öğrendik</span></div></div>
-        <p class="ek">Bu seviyede ${si2.tur} tur · bu turda ${yuzde(si2.oran)} doğru${s.gecti ? "" : ` · sonraki seviye için bir turda ${yuzde(BC_ESIK)}`}.</p>
+        <p class="ek">Bu seviyede ${si2.tur} tur · bu turda ${yuzde(si2.oran)} doğru${s.gecti ? "" : ` · sonraki seviye için bir turda ${yuzde(BC_ESIK)}`}.${st.hizli ? ` Hızlı ve doğru: ${st.hizli} soru.` : ""}</p>
         <div class="row">${yeniAcildi && sonraki ? `<button class="btn primary" data-yeni>${sonraki.no}. seviyeyi dene</button>` : ""}<button class="btn${yeniAcildi && sonraki ? " ghost" : " primary"}" data-tekrar>Bir tur daha</button>${!s.gecti && si2.tur >= BC_TAKILDI && !sv.tani ? `<button class="btn ghost" data-birlikte>${bcIslem(sv) ? "Önce birlikte bakalım" : `${esc(botAd())} bir daha anlatsın`}</button>` : ""}<button class="btn ghost" data-ana>Seviyelere dön</button></div></div>`;
       SES.konus(mesaj);
       const bbt = $("[data-birlikte]", root); if (bbt) bbt.onclick = () => { SES.dur(); bcYardim(root, si); };
@@ -1448,21 +1728,27 @@
   // Hesap adımı Beceri Atölyesi'nin parçalarını kullanır (bcHata, bcIpucu, bcDogru, kapsül; yanda Pisi'nin kural kartı).
   // Kesir ve çarpma/bölme bağlamları sonra aynı beceriye eklenir (u1k12'den önce). Kayıt cihazda: ela7:<kod>:dedektif (buluta eşitlenir).
   const DT_TUR = 6, DT_TANI_TUR = 8;
-  const DT_SEV = [
+  const DT_SEV_TAM = [
     { no: 0, ad: "İşaretini bul", tani: true, satir: [1], ornek: "deniz seviyesinin 8 metre altı = −8", aciklama: "Kelimeden sayıya: altı, borç, düştü eksi; üstü, kazandı, yükseldi artı. Cevabı tuşlarla yaz." },
     { no: 1, ad: "Son durum", tip: ["degisim"], satir: [1, 2, 4], ornek: "3 °C idi, 5 derece düştü → (+3) + (−5)", aciklama: "Bir başlangıç var, sonra bir şey değişiyor: başlangıç + değişim." },
     { no: 2, ad: "Fark", tip: ["fark"], satir: [1, 3, 4], ornek: "10 m üstü ile 6 m altı → (+10) − (−6)", aciklama: "İki değer var, aradaki fark soruluyor: büyük sayıdan küçük sayıyı işaretleriyle çıkar." },
     { no: 3, ad: "Karışık", tip: ["degisim", "fark"], satir: [1, 2, 3, 4], ornek: "son durum ve fark karışık", aciklama: "Dedektif önce bunu bulur: son durum mu, fark mı?" }
   ];
-  const DT_KART = [
+  const DT_KART_TAM = [
     { n: 1, b: "Her sayıya işaretini ver.", k: "Üstü, yukarı, yükseldi, kazandı, yükledi, borcunu ödedi → artı. Altı, aşağı, düştü, kaybetti, harcadı, borç → eksi.", o: "deniz seviyesinin 8 m altı = −8" },
     { n: 2, b: "Son durum soruluyorsa: başlangıç + değişim.", k: "Toplama yap.", o: "3 °C idi, 5 derece düştü → (+3) + (−5)" },
     { n: 3, b: "Fark ya da ne kadar değiştiği soruluyorsa: büyük sayıdan küçük sayıyı işaretleriyle çıkar.", k: "Fark hep artıdır.", o: "10 m üstü ile 6 m altı → (+10) − (−6)" },
     { n: 4, b: "Önce tahmin et, sonra hesapla.", k: "Yukarı gidince sonuç büyür, aşağı gidince küçülür.", o: "Hesapta Pisi'nin kural kartı" }
   ];
+  // Birden çok Dedektif parçası (7 Aralık 2026): ders.json "dedektifler": [{id, sonra|once, ad, botKonu}] (eski tek "dedektif" = id "tamsayi").
+  // Adres: tamsayi → #dedektif (eski adres), öbürleri #dedektif-<id>. Kayıt: ela7:<kod>:dedektif (tamsayi), ela7:<kod>:dedektif-<id>. Etkin parça S.dt.
+  const DTL = () => S.ders.dedektifler || (S.ders.dedektif ? [{ id: "tamsayi", ...S.ders.dedektif }] : []);
+  const dtHash = id => id === "tamsayi" ? "dedektif" : `dedektif-${id}`;
+  const dtBul = id => DTL().find(d => d.id === id) || DTL()[0];
+  const dtHashId = h => h === "dedektif" ? (DTL().find(d => d.id === "tamsayi") || DTL()[0] || {}).id : /^dedektif-/.test(h) && DTL().some(d => d.id === h.slice(9)) ? h.slice(9) : null;
   const dtKayit = {
-    get() { const k = store.get(key("dedektif"), null) || {}; return { sev: k.sev || {}, son: k.son || [], tekrar: k.tekrar || null, anlat: k.anlat || {} }; },
-    set(v) { store.set(key("dedektif"), v); }
+    get(id) { const k = store.get(key(dtHash(id || (S.dt && S.dt.id) || "tamsayi")), null) || {}; return { sev: k.sev || {}, son: k.son || [], tekrar: k.tekrar || null, anlat: k.anlat || {} }; },
+    set(v, id) { store.set(key(dtHash(id || (S.dt && S.dt.id) || "tamsayi")), v); }
   };
   const NB = " ";
   const dtK = t => `<b class="dt-k">${t}</b>`;                      // işaret veren kelime
@@ -1584,22 +1870,24 @@
   }
   function dtKartHTML(sv, yan) {
     const kullan = new Set(sv ? sv.satir : [1, 2, 3, 4]);
-    return `<div class="bc-kart dt-kart${yan ? " yan" : ""}" aria-label="Dedektifin kartı"><div class="bc-kart-bas"><span class="dt-kart-mask" aria-hidden="true">🕵️</span><b>Dedektifin kartı</b><small class="bc-kart-alt">Toplama ve çıkarma problemlerinde</small></div>
+    return `<div class="bc-kart dt-kart${yan ? " yan" : ""}" aria-label="Dedektifin kartı"><div class="bc-kart-bas"><span class="dt-kart-mask" aria-hidden="true">🕵️</span><b>Dedektifin kartı</b><small class="bc-kart-alt">${dtTanim(S.dt && S.dt.id).kartAlt}</small></div>
       <ol>${DT_KART.map(s => `<li data-satir="${s.n}" class="${kullan.has(s.n) ? "" : "soluk"}"><span class="bc-no">${s.n}</span><span><b>${s.b}</b> ${s.k}${yan ? "" : `<small>${s.o}</small>`}</span></li>`).join("")}</ol></div>`;
   }
-  const dtTamam = k => !!(k.sev[DT_SEV[DT_SEV.length - 1].no] || {}).gecti;
-  const dtZaman = k => dtTamam(k) && k.tekrar && Date.now() >= k.tekrar.sonraki;
-  const dtMenuDurum = () => { const k = dtKayit.get(); return { tamam: dtTamam(k), zaman: dtZaman(k), basladi: Object.values(k.sev).some(s => (s.turlar || []).length) }; };
+  const dtTamam = (k, id) => { const SV = dtTanim(id || (S.dt && S.dt.id)).sev; return !!(k.sev[SV[SV.length - 1].no] || {}).gecti; };
+  const dtZaman = (k, id) => dtTamam(k, id) && k.tekrar && Date.now() >= k.tekrar.sonraki;
+  const dtMenuDurum = id => { id = id || (S.dt && S.dt.id); const k = dtKayit.get(id); return { tamam: dtTamam(k, id), zaman: dtZaman(k, id), basladi: Object.values(k.sev).some(s => (s.turlar || []).length) }; };
   const dtTekrarSev = () => { const k = dtKayit.get(); if (dtTamam(k)) return DT_SEV.length - 1;
     let i = 0; DT_SEV.forEach((sv, j) => { if (j === 0 || (k.sev[DT_SEV[j - 1].no] || {}).gecti) i = j; }); return i; };
 
-  function openDedektif() {
+  function openDedektif(id) {
     SES.dur(); tts.stop(); yazilidanCik();
+    dtSec(id || (S.konu === "dedektif" && S.dt && S.dt.id) || (DTL()[0] || {}).id); S.dtSev = null;
     S.konu = "dedektif"; S.data = null; S.durakAsil = null; S.botBaslik = "İşlem Dedektifi"; renderNav();
-    if (location.hash.slice(1) !== "dedektif") history.replaceState(null, "", "#dedektif");
+    const h = dtHash(S.dt.id);
+    if (location.hash.slice(1) !== h) history.replaceState(null, "", "#" + h);
     $$(".head-actions a").forEach(a => a.removeAttribute("aria-pressed"));
     $("#content").innerHTML = `<section class="konu-head bc-head"><div class="meta"><span>${esc(S.ders.ders)}</span><span class="pill">Her gün 5–8 dakika</span></div>
-      <h2>🕵️ İşlem Dedektifi: Problemde Hangi İşlem?</h2></section><div class="panel" id="panel"></div>`;
+      <h2>🕵️ İşlem Dedektifi: ${esc(dtTanim(S.dt.id).baslik)}</h2></section><div class="panel" id="panel"></div>`;
     dtAna($("#panel"));
     S.seritGuncelle && S.seritGuncelle(); S.onKonu && S.onKonu();
     KAYIT.olay("dedektif-ac");
@@ -1608,7 +1896,7 @@
     dtYerSev(null);
     const k = dtKayit.get();
     if (dtTamam(k) && !k.tekrar) { k.tekrar = { n: 0, sonraki: Date.now() + 3 * 864e5 }; dtKayit.set(k); renderNav(); }
-    const bk = BCL().some(b => b.id === "toplama") ? bcKayit.get("toplama") : null, cevirGecti = !bk || !!(bk.sev[3] || {}).gecti;
+    const T = dtTanim(S.dt.id), on = T.oneri ? T.oneri() : null;
     const kart = (sv, i) => {
       const acik = i === 0 || !!(k.sev[DT_SEV[i - 1].no] || {}).gecti || !!((k.sev[sv.no] || {}).turlar || []).length, s = k.sev[sv.no] || {}, si = sonIki(s, BC_MIN_TUR);
       const durum = s.gecti ? `<span class="sev-rozet">✓ Geçtin</span>` : !acik ? `<span class="sev-rozet kilit">Kilitli</span>` : "";
@@ -1620,18 +1908,21 @@
           <span class="sev-not">${bilgi}</span></div>
         ${acik ? `<div class="bc-sev-btn"><button class="btn${s.gecti ? " ghost" : " primary"}" data-dsev="${i}">Tur başlat</button><button class="btn ghost" data-danlat="${i}">🔊 ${esc(botAd())} anlatsın</button></div>` : ""}</div>`;
     };
+    const digerD = DTL().filter(d => d.id !== S.dt.id);
     root.innerHTML = `${dtZaman(k) ? `<section>${robotDer("Tekrar zamanı! Karışık seviyeden bir tur yaparsan dedektifliğin unutulmaz.")}</section>` : ""}
-      <section>${robotDer("Dedektif hesaba hemen atlamaz. Önce ipuçlarını toplar: <b>Ne soruluyor? Hangi işlem? Cevap nasıl olmalı?</b> En son hesaplar. Bir tur 6 problem (0. seviyede 8 kısa soru).", "buyuk")}</section>
-      ${cevirGecti ? "" : `<section class="dt-oneri">${robotDer("Fark sorularında çıkarmayı toplamaya çevirmek gerekiyor. Beceri Atölyesi'nde 3. seviyeyi (Çıkarmayı çevir) önce denersen burada işin kolaylaşır.", "kucuk")}<div class="row"><a class="btn ghost" href="#beceri">🧮 Beceri Atölyesi'ne git</a></div></section>`}
+      <section>${robotDer(T.giris, "buyuk")}</section>
+      ${on ? `<section class="dt-oneri">${robotDer(on.m, "kucuk")}<div class="row"><a class="btn ghost" href="#${on.h}">🧮 Beceri Atölyesi'ne git</a></div></section>` : ""}
       <section>${dtKartHTML(null, false)}</section>
-      <div class="sev-liste">${DT_SEV.map(kart).join("")}</div>`;
+      <div class="sev-liste">${DT_SEV.map(kart).join("")}</div>
+      ${digerD.length ? `<section class="dt-bag">${digerD.map(d => { const kk = allTopics().find(x => x.id === (d.sonra || d.once)), dd = dtMenuDurum(d.id);
+        return `<a class="anim-satir beceri" href="#${dtHash(d.id)}"><span class="anim-no">🕵️</span><span class="anim-ad"><b>Öbür parça: ${esc(d.ad || dtTanim(d.id).baslik)}</b><small>${kk ? `${esc(kk.baslik)} konusundan ${d.sonra ? "sonra" : "önce"}` : ""}${dd.tamam ? " · tamamlandı ✓" : dd.basladi ? " · başladın" : ""}</small></span><span class="anim-oyna">→</span></a>`; }).join("")}</section>` : ""}`;
     $$("[data-dsev]", root).forEach(b => b.onclick = () => dtBasla(root, +b.dataset.dsev));
     $$("[data-danlat]", root).forEach(b => b.onclick = () => dtAnlat(root, +b.dataset.danlat, () => dtTur(root, +b.dataset.danlat)));
   }
   const dtBasla = (root, si) => { const k = dtKayit.get(); if (k.anlat[DT_SEV[si].no]) return dtTur(root, si); dtAnlat(root, si, () => dtTur(root, si)); };
   // Pisi anlatıyor (her seviyeye ilk girişte; sonra "🔊 … anlatsın"): Beceri'nin anlatımıyla aynı düzen
   const dtProb = (metin, soru) => `<div class="dt-problem"><p>${metin}</p><p class="dt-soru">${soru}</p></div>`;
-  const DT_ANLAT = {
+  const DT_ANLAT_TAM = {
     0: () => [
       { s: "Merhaba dedektif! Problemlerde sayılar <mark>kelimelerle saklanır</mark>. Önce onları bulalım.", satir: 1, g: dtProb(`Dalgıç deniz seviyesinin 8 metre ${dtK("altında")}.`, "") },
       { s: "Altı, borç, düştü, kaybetti, harcadı gibi kelimeler <mark>eksi</mark> demektir. Deniz seviyesinin sekiz metre altı, eksi sekiz.", satir: 1, g: bcEsit(`<span class="dt-ifade">8 m ${dtK("altı")}</span>`, bcKap(-8, { parla: true })) },
@@ -1654,11 +1945,130 @@
       { s: "İki değer arasındaki fark ya da ne kadar değiştiği soruluyorsa: <mark>büyük sayıdan küçük sayıyı işaretleriyle çıkar</mark>.", satir: 3, g: bcBuyukYaz(dtIfade(5, "-", -3)) },
       { s: "Sonra tahmin et, en son hesapla. <mark>Sıra hep aynı.</mark>", satir: 4, g: bcBuyukYaz("1 → 2 → 3 → 4") }]
   };
+  // ---------- İşlem Dedektifi: Çarpma ve bölme parçası (u1k7'nin arkasında; 7 Aralık 2026) ----------
+  // u1k7'nin "Çarp mı, Böl mü?" kavramı (kitap s. 74–76): aynı değişim tekrar ediyorsa çarp; bir toplamı eşit parçalara ayırıyorsan ya da "kaç kere?"
+  // diye soruyorsan böl. Bağlamlar kitaptan: klima kumandası (s. 73), metro kartı (s. 74), maden asansörü (s. 76); dalgıç, sıcaklık, oyun puanı benzerleri.
+  // Karışık seviyede "farklı değişimler art arda → topla" problemi de gelir (Ela'nın "hangi işlem" karışıklığı). Cevap değişimdir; konum gibi gösterilmez.
+  const DT_SEV_CB = [
+    { no: 1, ad: "Tekrar → çarp", tip: ["carp", "carp", "carp", "carp", "bol", "bol"], satir: [1, 2, 3, 4], ornek: "her basışta 2 °C düşüyor, 4 kez bastı → 4 · (−2)", aciklama: "Aynı değişim tekrar ediyor: kaç kere · değişim. Arada bölme problemi de gelir." },
+    { no: 2, ad: "Paylaştır → böl", tip: ["bol", "bol", "bol", "bol", "carp", "carp"], satir: [1, 2, 3, 4], ornek: "8 saniyede 24 m indi → (−24) ÷ 8", aciklama: "Bir toplam eşit parçalara ayrılıyor ya da “kaç kere?” soruluyor: böl. Arada çarpma problemi de gelir." },
+    { no: 3, ad: "Karışık", tip: ["carp", "carp", "bol", "bol", "topla", "topla"], satir: [1, 2, 3, 4], ornek: "çarp, böl ve topla karışık", aciklama: "Dedektif önce bulur: tekrar mı, paylaştırma mı, yoksa farklı değişimler mi?" }
+  ];
+  const DT_KART_CB = [
+    { n: 1, b: "Her sayıya işaretini ver.", k: "Düştü, indi, harcadı, kaybetti → eksi. Yükseldi, çıktı, yükledi, kazandı → artı. Tekrar sayısı artıdır.", o: "her basışta 2 derece düşüyor → −2" },
+    { n: 2, b: "Aynı değişim tekrar ediyorsa çarp.", k: "Tekrar sayısı · bir seferki değişim. Değişimler farklıysa çarpma yok: toplama (+).", o: "6 kez −7 TL → 6 · (−7)" },
+    { n: 3, b: "Paylaştırma varsa ya da soru “kaç kez?” diye soruyorsa böl.", k: "Toplam ÷ parça sayısı ya da toplam ÷ bir seferki değişim.", o: "8 saniyede −24 m → (−24) ÷ 8" },
+    { n: 4, b: "Önce sonucun işaretini tahmin et, sonra hesapla.", k: "Çarpma ve bölmede aynı işaret → artı, farklı işaret → eksi.", o: "Hesapta Pisi'nin kartı" }
+  ];
+  // Çarpma bağlamları: n (kaç kere, artı), d (bir seferki değişim, işaretli). {metin, soru, birim, anlam(r)}
+  const DT_CARP = {
+    klima: () => { const [ad] = pick(dtAdlar), n = bcRast(2, 6), d = dtSg() * bcRast(1, 3);
+      return { n, d, metin: `Klimanın ${d < 0 ? "mavi" : "kırmızı"} tuşuna her basışta sıcaklık ${Math.abs(d)} derece ${dtK(d < 0 ? "düşüyor" : "yükseliyor")}. ${ad} tuşa ${n} kez bastı.`, soru: `Sıcaklıktaki <mark>toplam değişim</mark> kaç derece? İşaretiyle yaz.`, birim: "derece",
+        anlam: r => `sıcaklık ${Math.abs(r)} derece ${r < 0 ? "düştü" : "yükseldi"}` }; },
+    metro: () => { const [ad, adin] = pick(dtAdlar), n = bcRast(2, 9), harca = Math.random() < .75, d = harca ? -bcRast(3, 9) : pick([5, 10]);
+      return { n, d, metin: harca ? `${adin} metro kartından her binişte ${-d} TL ${dtK("düşüyor")}. ${ad} bu hafta ${n} kez metroya bindi.` : `${ad} her hafta metro kartına ${d} TL ${dtK("yükledi")}. Bunu ${n} hafta yaptı.`, soru: `Kartındaki paranın <mark>toplam değişimi</mark> kaç TL? İşaretiyle yaz.`, birim: "TL",
+        anlam: r => `kartındaki para ${Math.abs(r)} TL ${r < 0 ? "azaldı" : "arttı"}` }; },
+    dalgic: () => { const n = bcRast(2, 8), d = -bcRast(2, 5);
+      return { n, d, metin: `Bir dalgıç her dakika ${-d} metre ${dtK("aşağı iniyor")}. ${n} dakika boyunca indi.`, soru: `Dalgıcın yerindeki <mark>toplam değişim</mark> kaç metre? İşaretiyle yaz.`, birim: "metre", anlam: r => `${-r} metre aşağı indi` }; },
+    maden: () => { const n = bcRast(3, 9), d = -bcRast(2, 6);
+      return { n, d, metin: `Maden asansörü her saniye ${-d} metre ${dtK("aşağı iniyor")}. Asansör ${n} saniye indi.`, soru: `Asansörün yerindeki <mark>toplam değişim</mark> kaç metre? İşaretiyle yaz.`, birim: "metre", anlam: r => `${-r} metre aşağı indi` }; },
+    puan: () => { const [ad] = pick(dtAdlar), n = bcRast(2, 6), kayip = Math.random() < .7, d = kayip ? -bcRast(2, 5) : bcRast(2, 5);
+      return { n, d, metin: kayip ? `Bir oyunda her yanlış cevap ${-d} puan ${dtK("kaybettiriyor")}. ${ad} ${n} yanlış yaptı.` : `Bir oyunda her doğru cevap ${d} puan ${dtK("kazandırıyor")}. ${ad} ${n} doğru yaptı.`, soru: `${ad} için <mark>toplam puan değişimi</mark> kaç? İşaretiyle yaz.`, birim: "puan",
+        anlam: r => `puanı ${Math.abs(r)} ${r < 0 ? "azaldı" : "arttı"}` }; }
+  };
+  // Bölme bağlamları: T (toplam değişim, işaretli) ÷ b. "pay": parça sayısına paylaştır (b artı, cevap bir parçadaki değişim);
+  // "kac": kaç kere (b bir seferki değişim, işaretli; cevap artı). {T, b, metin, soru, birim, anlam(r)}
+  const DT_BOL = {
+    maden: () => { const b = bcRast(3, 9), q = bcRast(2, 6), T = -b * q;
+      return { T, b, tur: "pay", metin: `Maden asansörü ${b} saniyede eşit hızla toplam ${-T} metre ${dtK("aşağı indi")}.`, soru: `Asansörün <mark>her saniyedeki değişimi</mark> kaç metre? İşaretiyle yaz.`, birim: "metre", anlam: r => `her saniye ${-r} metre aşağı` }; },
+    sicaklik: () => { const b = bcRast(2, 6), q = bcRast(2, 5), dus = Math.random() < .7, T = (dus ? -1 : 1) * b * q;
+      return { T, b, tur: "pay", metin: `Hava sıcaklığı ${b} saatte eşit olarak toplam ${Math.abs(T)} derece ${dtK(dus ? "düştü" : "yükseldi")}.`, soru: `Sıcaklığın <mark>her saatteki değişimi</mark> kaç derece? İşaretiyle yaz.`, birim: "derece", anlam: r => `her saat ${Math.abs(r)} derece ${r < 0 ? "düştü" : "yükseldi"}` }; },
+    balon: () => { const b = bcRast(2, 6), q = bcRast(2, 9), T = b * q;
+      return { T, b, tur: "pay", metin: `Bir sıcak hava balonu ${b} dakikada eşit hızla toplam ${T} metre ${dtK("yükseldi")}.`, soru: `Balonun <mark>her dakikadaki değişimi</mark> kaç metre? İşaretiyle yaz.`, birim: "metre", anlam: r => `her dakika ${r} metre yukarı` }; },
+    metro: () => { const [ad, adin] = pick(dtAdlar), u = bcRast(3, 9), n = bcRast(2, 9), b = -u, T = b * n;
+      return { T, b, tur: "kac", metin: `${adin} metro kartından bu hafta toplam ${-T} TL ${dtK("düştü")}. Her binişte ${u} TL ${dtK("düşüyor")}.`, soru: `${ad} bu hafta <mark>kaç kez</mark> metroya bindi?`, birim: "", anlam: r => `${r} kez bindi` }; },
+    dalgic: () => { const u = bcRast(2, 5), n = bcRast(2, 8), b = -u, T = b * n;
+      return { T, b, tur: "kac", metin: `Bir dalgıç her dakika ${u} metre ${dtK("aşağı iniyor")}. Toplam ${-T} metre ${dtK("aşağı indi")}.`, soru: `Dalgıç <mark>kaç dakika</mark> indi?`, birim: "", anlam: r => `${r} dakika indi` }; },
+    puan: () => { const [ad] = pick(dtAdlar), u = bcRast(2, 5), n = bcRast(2, 6), b = -u, T = b * n;
+      return { T, b, tur: "kac", metin: `Bir oyunda her yanlış cevap ${u} puan ${dtK("kaybettiriyor")}. ${ad} toplam ${-T} puan ${dtK("kaybetti")}.`, soru: `${ad} <mark>kaç yanlış</mark> yaptı?`, birim: "", anlam: r => `${r} yanlış yaptı` }; }
+  };
+  // Topla (karışık seviye): iki farklı değişim art arda (ikisi eşit değil: "tekrar" sanılmasın)
+  const DT_TOPLA = {
+    klima: () => { let a = dtSg() * bcRast(1, 4), b = dtSg() * bcRast(2, 6); if (a === b) b += Math.sign(b); if (a + b === 0) b += Math.sign(b);
+      const sz = v => `${Math.abs(v)} derece ${dtK(v < 0 ? "düştü" : "yükseldi")}`;
+      return { a, b, metin: `Klimayla oda sıcaklığı önce ${sz(a)}, sonra ${sz(b)}.`, soru: `Sıcaklıktaki <mark>toplam değişim</mark> kaç derece? İşaretiyle yaz.`, birim: "derece", anlam: r => `sıcaklık toplamda ${Math.abs(r)} derece ${r < 0 ? "düştü" : "yükseldi"}` }; },
+    dalgic: () => { let a = -bcRast(2, 6), b = dtSg() * bcRast(2, 6); if (a === b) b -= 1; if (a + b === 0) b -= 1;
+      const sz = (v, ilk) => `${Math.abs(v)} metre ${dtK(v < 0 ? (ilk ? "aşağı indi" : "daha aşağı indi") : "yukarı çıktı")}`;
+      return { a, b, metin: `Bir dalgıç önce ${sz(a, true)}, sonra ${sz(b, false)}.`, soru: `Dalgıcın yerindeki <mark>toplam değişim</mark> kaç metre? İşaretiyle yaz.`, birim: "metre", anlam: r => `toplamda ${Math.abs(r)} metre ${r < 0 ? "aşağı" : "yukarı"}` }; },
+    metro: () => { const [ad] = pick(dtAdlar), a = 10 * bcRast(2, 5), b = -bcRast(3, 9);
+      return { a, b, metin: `${ad} metro kartına ${a} TL ${dtK("yükledi")}. Sonra metroya binince kartından ${-b} TL ${dtK("düştü")}.`, soru: `Kartındaki paranın <mark>toplam değişimi</mark> kaç TL? İşaretiyle yaz.`, birim: "TL", anlam: r => `kartındaki para ${Math.abs(r)} TL ${r < 0 ? "azaldı" : "arttı"}` }; }
+  };
+  // Problem: {tip: carp|bol|topla, baglam, metin, soru, birim, p: {a, b, op: "*"|"/"|"+"}, r, secenek: [[html, dogru, hata]], anlam, neden}
+  const cbIs = v => bcSay(v, { parantez: v < 0, isaretli: false });
+  const cbIfade = (a, op, b) => `${cbIs(a)} ${bcX(op)} ${cbIs(b)}`;
+  const cbIfadeDuz = (a, op, b) => `${a < 0 ? `(${sayiYaz(a)})` : a} ${{ "*": "·", "/": "÷", "+": "+" }[op]} ${b < 0 ? `(${sayiYaz(b)})` : b}`;
+  function cbProblem(tip, yasak) {
+    for (let d = 0; d < 60; d++) {
+      const B = tip === "carp" ? DT_CARP : tip === "bol" ? DT_BOL : DT_TOPLA, baglam = pick(Object.keys(B)), x = B[baglam]();
+      let o;
+      if (tip === "carp") { const p = { a: x.n, b: x.d, op: "*" };
+        o = { ...x, tip, baglam, p, r: x.n * x.d, secenek: [[cbIfade(x.n, "*", x.d), 1], [cbIfade(x.n, "*", -x.d), 0, "isaret"], [cbIfade(x.n, "+", x.d), 0, "topla"]] }; }
+      else if (tip === "bol") { const p = { a: x.T, b: x.b, op: "/" };
+        o = { ...x, tip, baglam, p, r: x.T / x.b, secenek: [[cbIfade(x.T, "/", x.b), 1], [cbIfade(x.T, "*", x.b), 0, "carp"], x.tur === "kac" ? [cbIfade(x.T, "/", -x.b), 0, "isaret"] : [cbIfade(-x.T, "/", x.b), 0, "isaret"]] }; }
+      else { const p = { a: x.a, b: x.b, op: "+" };
+        o = { ...x, tip, baglam, p, r: x.a + x.b, secenek: [[cbIfade(x.a, "+", x.b), 1], [cbIfade(x.a, "*", x.b), 0, "carp"], [cbIfade(x.a, "+", -x.b), 0, "isaret"]] }; }
+      const an = `cb:${tip}:${baglam}:${o.p.a}:${o.p.b}`;
+      if (yasak.has(an) || o.r === 0) continue;
+      o.anahtar = an; o.secenek = shuffle(o.secenek);
+      return o;
+    }
+    return null;
+  }
+  function cbTurUret(sv, k) {
+    const yasak = new Set(k.son), l = [], say = {};
+    shuffle(sv.tip.slice()).forEach(t => { let o = null;
+      for (let j = 0; j < 8 && !o; j++) { const c = cbProblem(t, yasak); if (c && (say[c.baglam + t] || 0) < 1 && (say[c.baglam] || 0) < 2) o = c; }
+      o = o || cbProblem(t, yasak) || cbProblem(t, new Set()); yasak.add(o.anahtar); say[o.baglam] = (say[o.baglam] || 0) + 1; say[o.baglam + t] = 1; l.push(o); });
+    return l;
+  }
+  const DT_ANLAT_CB = {
+    1: () => [
+      { s: "Merhaba dedektif! Bu kez problemlerde <mark>aynı şey tekrar tekrar</mark> oluyor.", satir: 2, g: dtProb(`Klimanın mavi tuşuna her basışta sıcaklık 2 derece ${dtK("düşüyor")}. Seda tuşa 4 kez bastı.`, "Sıcaklık <mark>toplam kaç derece değişti?</mark>") },
+      { s: "Bir seferki değişim: iki derece düşüyor, yani <mark>eksi iki</mark>. Kaç kez oldu? Metinde yazıyor: <mark>dört kez</mark>.", satir: 1, g: `<div class="bc-satir">${bcKap(4, { acik: true })} <span class="bc-op">kez</span> ${bcKap(-2, { parla: true })}</div>` },
+      { s: "Aynı değişim tekrar ediyorsa <mark>çarparız</mark>: dört kere eksi iki.", satir: 2, g: bcBuyukYaz(cbIfade(4, "*", -2)) },
+      { s: "Tahmin: işaretler farklı, sonuç <mark>eksi</mark> olmalı. Sıcaklık düştü, mantıklı.", satir: 4, g: bcBuyukYaz(`${bcSay(-2, { parantez: true })} + ${bcSay(-2, { parantez: true })} + ${bcSay(-2, { parantez: true })} + ${bcSay(-2, { parantez: true })}`) },
+      { s: "Hesap: dört kere iki, sekiz. Sonuç <mark>eksi sekiz</mark>: sıcaklık sekiz derece düştü.", satir: 4, g: bcEsit(cbIfade(4, "*", -2), bcKap(-8, { parla: true })) }],
+    2: () => [
+      { s: "Bu kez bir toplam var ve onu <mark>eşit parçalara</mark> ayırıyoruz.", satir: 3, g: dtProb(`Maden asansörü 8 saniyede eşit hızla toplam 24 metre ${dtK("aşağı indi")}.`, "Asansörün yüksekliği <mark>her saniye kaç metre</mark> değişti?") },
+      { s: "Toplam değişim: yirmi dört metre aşağı, yani <mark>eksi yirmi dört</mark>. Sekiz saniyeye paylaştırıyoruz.", satir: 1, g: `<div class="bc-satir">${bcKap(-24, { parla: true })} <span class="bc-op">→</span> 8 parça</div>` },
+      { s: "Paylaştırıyorsak <mark>böleriz</mark>: eksi yirmi dört bölü sekiz. Sonuç eksi üç.", satir: 3, g: bcEsit(cbIfade(-24, "/", 8), bcKap(-3, { parla: true })) },
+      { s: "Soru “kaç kez?” diye sorarsa da böleriz. Toplam eksi yirmi dört, her saniye eksi üç ise: <mark>sekiz kere</mark>. İşaretler aynı, sonuç artı.", satir: 3, g: bcEsit(cbIfade(-24, "/", -3), bcKap(8, { parla: true, acik: true })) }],
+    3: () => [
+      { s: "Bu seviyede problemler karışık. Dedektif önce sorar: <mark>ne oluyor?</mark>", satir: 1, g: bcBuyukYaz("🕵️ ?") },
+      { s: "Aynı değişim tekrar ediyorsa: <mark>çarp</mark>. Dört kez iki derece düştü.", satir: 2, g: bcBuyukYaz(cbIfade(4, "*", -2)) },
+      { s: "Bir toplam eşit parçalara ayrılıyorsa ya da “kaç kere?” soruluyorsa: <mark>böl</mark>.", satir: 3, g: bcBuyukYaz(cbIfade(-24, "/", 8)) },
+      { s: "Değişimler farklıysa çarpma yok: <mark>topla</mark>. Önce iki derece düştü, sonra beş derece yükseldi.", satir: 2, g: bcBuyukYaz(cbIfade(-2, "+", 5)) }]
+  };
+  const DT_TANIM = {
+    tamsayi: { sev: DT_SEV_TAM, kart: DT_KART_TAM, anlat: () => DT_ANLAT_TAM, kartAlt: "Toplama ve çıkarma problemlerinde", baslik: "Problemde Hangi İşlem?",
+      giris: "Dedektif hesaba hemen atlamaz. Önce ipuçlarını toplar: <b>Ne soruluyor? Hangi işlem? Cevap nasıl olmalı?</b> En son hesaplar. Bir tur 6 problem (0. seviyede 8 kısa soru).",
+      bitis: "Harika! Bütün seviyeleri geçtin. Problemde hangi işlemi yapacağını artık sen buluyorsun.",
+      oneri: () => { const bk = BCL().some(b => b.id === "toplama") ? bcKayit.get("toplama") : null; return !bk || (bk.sev[3] || {}).gecti ? null
+        : { m: "Fark sorularında çıkarmayı toplamaya çevirmek gerekiyor. Beceri Atölyesi'nde 3. seviyeyi (Çıkarmayı çevir) önce denersen burada işin kolaylaşır.", h: bcHash("toplama") }; } },
+    carpma: { sev: DT_SEV_CB, kart: DT_KART_CB, anlat: () => DT_ANLAT_CB, kartAlt: "Çarpma ve bölme problemlerinde", baslik: "Çarpma mı, Bölme mi?",
+      giris: "Dedektif yine hesaba hemen atlamaz: <b>Ne oluyor? Aynı değişim mi tekrar ediyor, yoksa bir toplam mı paylaştırılıyor?</b> Sonra işlemi seçer, sonucun işaretini tahmin eder, en son hesaplar. Bir tur 6 problem.",
+      bitis: "Harika! Bütün seviyeleri geçtin. Problemde çarpma mı, bölme mi, toplama mı, artık sen buluyorsun.",
+      oneri: () => { const bk = BCL().some(b => b.id === "carpma") ? bcKayit.get("carpma") : null; return !bk || (bk.sev[2] || {}).gecti ? null
+        : { m: "Burada çarpma ve bölmede işaret kuralını kullanacağız. Beceri Atölyesi'nde “Çarpma ve bölmede işaret” becerisinin ilk iki seviyesini önce denersen işin kolaylaşır.", h: bcHash("carpma") }; } }
+  };
+  const dtTanim = id => DT_TANIM[id] || DT_TANIM.tamsayi;
+  let DT_SEV = DT_SEV_TAM, DT_KART = DT_KART_TAM, DT_ANLAT = DT_ANLAT_TAM;
+  const dtSec = id => { S.dt = dtBul(id); const t = dtTanim(S.dt && S.dt.id); DT_SEV = t.sev; DT_KART = t.kart; DT_ANLAT = t.anlat(); };
   function dtAnlat(root, si, sonra) {
     dtYerSev(si);
     const sv = DT_SEV[si], adimlar = DT_ANLAT[sv.no](); let i = 0, kosu = 0;
     KAYIT.olay("dedektif-anlat", { seviye: sv.no });
-    root.innerHTML = `<div class="stage bc-stage bc-anlat"><div class="kicker">${esc(botAd())} anlatıyor · İşlem Dedektifi · ${sv.tani ? "0" : sv.no}. seviye: ${esc(sv.ad)}</div>
+    root.innerHTML = `<div class="stage bc-stage bc-anlat"><div class="kicker">${esc(botAd())} anlatıyor · İşlem Dedektifi${S.dt.id === "tamsayi" ? "" : `: ${esc(dtTanim(S.dt.id).baslik)}`} · ${sv.tani ? "0" : sv.no}. seviye: ${esc(sv.ad)}</div>
       <div class="bc-govde"><div class="bc-sol"><div class="bc-anlat-gorsel"></div><div class="robot-der"><div class="rd-mask" aria-hidden="true">${S.ders.bot.svg || ""}</div><div class="rd-balon"><b class="rd-ad">${esc(botAd())}</b><div class="rd-metin bc-anlat-metin" aria-live="polite"></div></div></div>
         <div class="bc-anlat-nokta">${adimlar.map((_, j) => `<span data-an="${j}"></span>`).join("")}</div>
         <div class="row"><button class="btn primary" data-an-tur hidden>Tura başla</button><button class="btn ghost" data-an-tekrar>↺ Baştan dinle</button><button class="btn ghost" data-an-atla>Atla, tura başla</button></div></div>${dtKartHTML(sv, true)}</div></div>`;
@@ -1680,10 +2090,10 @@
 
   // Tur: her problemde 1) Ne soruluyor? 2) İşlemi seç 3) Tahmin et 4) Hesapla (tuş takımı). Seviye 0: kelimeden işarete.
   // Sonuç: 1 = bütün adımlar ilk seferde; 2 = cevap bulundu (bir adımda yanılsa da); 0 = işlem ya da cevap gösterildi.
-  const DT_HATA_AD = { neden: "ne sorulduğunu bulmak", ifade: "işlemi yazmak", tahmin: "tahmin", hesap: "hesap (Pisi'nin kartı)", tani: "kelimeden işarete" };
+  const DT_HATA_AD = { neden: "ne sorulduğunu bulmak", ifade: "işlemi yazmak", tahmin: "tahmin", hesap: "hesap (Pisi'nin kartı)", tani: "kelimeden işarete" };   // çarpma parçasında "neden" = ne oluyor (çarp / böl / topla)
   function dtTur(root, si) {
     dtYerSev(si);
-    const sv = DT_SEV[si], k0 = dtKayit.get(), liste = sv.tani ? dtTaniUret() : dtTurUret(sv, k0);
+    const sv = DT_SEV[si], k0 = dtKayit.get(), liste = sv.tani ? dtTaniUret() : S.dt.id === "carpma" ? cbTurUret(sv, k0) : dtTurUret(sv, k0);
     const st = { i: 0, sonuc: [], t0: simdi() };
     KAYIT.olay("dedektif-basla", { seviye: sv.no });
     const sonrakiDugme = () => { $("[data-dt-ileri]", root).onclick = () => { SES.dur(); if (st.i < liste.length - 1) { st.i++; ciz(); root.scrollIntoView({ block: "start", behavior: "smooth" }); } else turSonu(); }; };
@@ -1712,7 +2122,98 @@
       ekran.addEventListener("click", () => ekran.focus());
       return { goster: v => { buf = String(v); yazCiz(); ekran.classList.remove("yanlis"); $$(".kp-k, .kp-ok", root).forEach(b => b.disabled = true); }, ekran };
     };
-    const ciz = () => sv.tani ? taniCiz() : probCiz();
+    const ciz = () => sv.tani ? taniCiz() : S.dt.id === "carpma" ? cbCiz() : probCiz();
+    // Çarpma ve bölme parçası: 1) Ne oluyor? (çarp / böl / topla) 2) İşlemi seç 3) Sonucun işaretini tahmin et 4) Hesapla (Pisi'nin çarpma kartı)
+    const cbCiz = () => {
+      const o = liste[st.i], t0 = simdi(), q = { hata: [], ifadeGoster: false, hesapYanlis: 0, bitti: false, tahmin: null };
+      const carpBol = o.tip !== "topla", opAd = { "*": "çarpma", "/": "bölme", "+": "toplama" }[o.p.op];
+      root.innerHTML = bas(`Çarpma ve bölme · ${sv.no}. seviye: ${esc(sv.ad)}`, `<div class="dt-problem"><button class="rd-ses dt-oku" type="button" aria-label="${esc(botAd())} okusun">🔊</button><p>${o.metin}</p><p class="dt-soru">${o.soru}</p></div><div class="bc-adimlar"></div>
+        <div class="dt-hesap" hidden><div class="bc-islem dt-hesap-islem"></div><div class="bc-yaz"><p class="ek bc-yaz-not">Şimdi Pisi'nin kartıyla hesapla ve cevabını yaz.</p>${keypadHTML({ birim: o.birim })}</div></div>`);
+      const adimKutu = $(".bc-adimlar", root), fb = $(".fb", root);
+      const yak = n => $$(".bc-kart li", root).forEach(li => li.classList.toggle("yanik", +li.dataset.satir === n));
+      const okuMetin = () => balonOku(`${o.metin} ${o.soru}`);
+      $(".dt-oku", root).onclick = () => SES.konus(okuMetin());
+      if (ayar().kartOku !== false) SES.konus(okuMetin());
+      const NE = [["Aynı değişim tekrar ediyor → çarp", o.tip === "carp" ? 1 : 0, "carp"], ["Paylaştırma var ya da soru “kaç kez / kaç dakika?” gibi soruyor → böl", o.tip === "bol" ? 1 : 0, "bol"]];
+      if (sv.tip.includes("topla")) NE.push(["Farklı değişimler art arda → toplama (+)", o.tip === "topla" ? 1 : 0, "topla"]);
+      const neIpucu = o.tip === "carp" ? "Bir seferki değişim hep aynı ve kaç kez olduğu yazıyor: aynı değişim tekrar ediyor."
+        : o.tip === "topla" ? "Önce bir değişim, sonra başka bir değişim var. İkisi farklı: tekrar yok."
+        : o.tur === "kac" ? "Soru bir sayı soruyor: toplamın içinde bir seferki değişim kaç kere var?" : "Toplam bir değişim var ve eşit parçalara ayrılıyor: bir parçada ne kadar?";
+      const sgAd = v => v < 0 ? "eksi" : "artı";
+      const adimlar = [
+        { ad: "neden", s: "<b>1. Ne oluyor?</b> Problemi dedektif gibi oku.", satir: o.tip === "bol" ? 3 : 2, sec: shuffle(NE), ipucu: neIpucu,
+          sonra: o.tip === "carp" ? "Aynı değişim tekrar ediyor: çarpma." : o.tip === "bol" ? (o.tur === "kac" ? "Soru kaç kere olduğunu soruyor: bölme." : "Paylaştırma var: bölme.") : "Değişimler farklı: toplama." },
+        { ad: "ifade", s: "<b>2. İşlemi seç.</b> Her sayıya işaretini ver.", satir: o.tip === "bol" ? 3 : 2, sec: o.secenek, uc: true,
+          ipucuOf: t => t === "isaret" ? "Değişimin işaretine bak: düşüyor, düştü, iniyor, indi, kaybettiriyor, kaybetti eksi; yükseliyor, yükseldi, yükledi, kazandırıyor artı. Tekrar sayısı artıdır."
+            : t === "topla" ? "Aynı değişim tekrar ediyor: toplama değil, çarpma (kaç kere · değişim)." : t === "sira" ? "Hangi sayı paylaştırılıyor? Önce o yazılır."
+            : t === "carp" ? (o.tip === "topla" ? "Değişimler farklı: çarpma yok, iki değişimi topla." : "Paylaştırma ya da “kaç kere?” var: çarpma değil, bölme.") : "Kartın satırına bak.",
+          satirOf: t => t === "isaret" ? 1 : t === "sira" || (t === "carp" && o.tip === "bol") ? 3 : 2,
+          sonra: `İşlem: ${cbIfade(o.p.a, o.p.op, o.p.b)}` },
+        { ad: "tahmin", s: "<b>3. Tahmin et.</b> Hesaplamadan önce: sonuç artı mı, eksi mi?", satir: 4, sec: shuffle([["Artı (+)", o.r > 0 ? 1 : 0], ["Eksi (−)", o.r < 0 ? 1 : 0]]),
+          ipucu: carpBol ? `İşaretlere bak: ${sgAd(o.p.a)} ve ${sgAd(o.p.b)}. Aynı işaret → artı, farklı işaret → eksi.` : "Hangi değişim daha büyük? Sonuç onun yönünde.",
+          sonra: carpBol ? `${Math.sign(o.p.a) === Math.sign(o.p.b) ? "Aynı işaret → artı" : "Farklı işaret → eksi"}.` : `Büyük değişim ${sgAd(Math.abs(o.p.a) >= Math.abs(o.p.b) ? o.p.a : o.p.b)}: sonuç ${sgAd(o.r)}.` }
+      ];
+      let ai = 0;
+      const hesapAc = () => {
+        const h = $(".dt-hesap", root); h.hidden = false;
+        $(".dt-hesap-islem", root).innerHTML = `${cbIfade(o.p.a, o.p.op, o.p.b)} = <span class="bc-soru">?</span>`;
+        $(".dt-yan", root).innerHTML = carpBol ? bcKartHTML(BC_SEV_CARPMA[2], true, "carpma") : bcKartHTML(BC_SEV_TOPLAMA[2], true, "toplama");
+        tus.ekran.focus({ preventScroll: true }); h.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      };
+      const adimCiz = () => {
+        if (ai >= adimlar.length) return hesapAc();
+        const a = adimlar[ai]; let deneme = 0;
+        adimKutu.insertAdjacentHTML("beforeend", `<div class="bc-adim"><p>${a.s}</p><div class="opts bc-opts${a.uc || a.sec.length > 2 ? " dt-uc" : ""}">${a.sec.map(([t, d, tip], j) => `<button class="opt" type="button" data-dd="${d}" data-tip="${tip || ""}" data-j="${j}">${t}</button>`).join("")}</div><p class="bc-adim-geri" hidden></p></div>`);
+        const kutu = adimKutu.lastElementChild, geri = $(".bc-adim-geri", kutu);
+        if (ayar().kartOku !== false && ai > 0) SES.konus(balonOku(a.s).replace(/^\d\.\s*/, ""));
+        const gec = (sonuc, gecikme) => { KAYIT.olay("dedektif-adim-sec", { seviye: sv.no, adim: a.ad, sonuc, tip: o.tip }); if (a.ad === "tahmin") q.tahmin = sonuc; ai++; setTimeout(adimCiz, gecikme); };
+        $$(".opt", kutu).forEach(b => b.onclick = () => {
+          if (b.disabled) return;
+          if (b.dataset.dd === "1") { $$(".opt", kutu).forEach(x => x.disabled = true); b.classList.add("right"); geri.hidden = false; geri.innerHTML = `✓ ${a.sonra}`; yak(a.satir); return gec(deneme === 0 ? 1 : 2, 350); }
+          deneme++; q.hata.push(a.ad); b.classList.add("wrong"); b.disabled = true;
+          const sat = a.satirOf ? a.satirOf(b.dataset.tip) : a.satir, ip = a.ipucuOf ? a.ipucuOf(b.dataset.tip) : a.ipucu; yak(sat);
+          const kalan = $$(".opt:not(:disabled)", kutu);
+          if (deneme >= 2 || kalan.length === 1) {   // iki şıkta tek yanlış yeter; üç şıkta iki yanlışta gösterilir
+            $$(".opt", kutu).forEach(x => { x.disabled = true; if (x.dataset.dd === "1") x.classList.add("right"); });
+            if (a.ad === "ifade") q.ifadeGoster = true;
+            geri.hidden = false; geri.innerHTML = `<b>${esc(ip)}</b> ${a.sonra}`; SES.konus(ip);
+            return gec(0, 900);
+          }
+          geri.hidden = false; geri.innerHTML = `<b>Kartın ${sat}. satırına bak.</b> ${esc(ip)}`; SES.konus(`Kartın ${sat}. satırına bak. ${ip}`);
+        });
+      };
+      const bitir = res => {
+        q.bitti = true; tus.goster(o.r); tus.ekran.classList.add(res === 0 ? "goster" : "dogru");
+        $(".bc-soru", root).innerHTML = bcSay(o.r); $(".bc-soru", root).classList.add("tamam");
+        const ilk = res === 1 && !q.hata.length, son = res === 0 || q.ifadeGoster ? 0 : ilk ? 1 : 2;
+        const ovgu = son === 1 ? pick(["Harika dedektiflik! Önce düşündün, sonra hesapladın.", "Doğru! Her ipucunu dikkatle topladın.", "Doğru! Adım adım gittin."]) : son === 2 ? pick(["Doğru! Takıldığın yerde ipucunu iyi kullandın.", "Doğru! Pes etmedin."]) : "Olsun, şimdi birlikte gördük.";
+        const tek = o.tip === "carp" && o.p.a <= 6 ? `<div class="bc-satir">${Array(o.p.a).fill(cbIs(o.p.b)).join(" + ")} = ${bcSay(o.r)}</div><p class="ek">Aynı değişim ${o.p.a} kez: çarpma tekrarlı toplamadır.</p>` : "";
+        fb.hidden = false; fb.className = son === 0 ? "fb show" : "fb ok";
+        fb.innerHTML = `<div><b>${ovgu}</b>${res === 0 ? ` Doğru cevap: <b class="dc">${sayiYaz(o.r)}</b>` : ""}</div><div class="dt-anlam">${o.tur === "kac" ? "" : "Değişim: "}<b>${sayiYaz(o.r)}${o.birim && o.birim !== "puan" ? NB + o.birim : ""}</b> → ${esc(o.anlam(o.r))}. <span class="ek">${q.tahmin === 1 ? "Tahminin tuttu ✓" : ""}</span></div>`;
+        $(".bc-alt", root).innerHTML = o.tip === "topla" ? bcDogru(o.p) : tek; bcYuruBaslat(root);
+        if (son > 0) SES.konus(`${ovgu} ${o.anlam(o.r)}.`);
+        st.sonuc[st.i] = { r: son, h: q.hata.length ? q.hata[0].split(":")[0] : null };
+        const hesapH = q.hata.filter(h => h.startsWith("hesap"));
+        KAYIT.olay("dedektif-soru", { seviye: sv.no, tip: o.tip, baglam: o.baglam, soru: okuMetin(), islem: cbIfadeDuz(o.p.a, o.p.op, o.p.b), cevap: o.r, sonuc: son,
+          hata: q.hata.length ? q.hata.join(",") : undefined, hesapHata: hesapH.length ? hesapH.join(",") : undefined, sureSn: Math.round((simdi() - t0) / 1000) });
+        const kk = dtKayit.get(); kk.son = [...kk.son, o.anahtar].slice(-30); dtKayit.set(kk);
+        $(".bc-ileri", root).hidden = false; $("[data-dt-ileri]", root).focus({ preventScroll: true });
+      };
+      const tus = tusBagla(v => {
+        if (v === o.r) { bitir(q.hesapYanlis === 0 ? 1 : 2); return true; }
+        let ip;
+        if (carpBol) { const h = cpSoru(o.tip === "carp" ? "carp" : "bol", o.p.a, o.p.b, "÷").hata(v);
+          ip = h.h === "isaret" ? { h: "isaret", satir: 2, m: "Sayı doğru ama işaret yanlış. 3. adımdaki tahminine bak." } : h; }
+        else { const hh = bcHata(o.p, v, false), b2 = bcIpucu(o.p, hh); ip = { h: hh, satir: b2.satir, m: b2.m }; }
+        q.hata.push(`hesap:${ip.h}`); q.hesapYanlis++;
+        $$(".dt-yan .bc-kart li", root).forEach(li => li.classList.toggle("yanik", +li.dataset.satir === ip.satir));
+        if (q.hesapYanlis >= 2) { bitir(0); return false; }
+        fb.hidden = false; fb.className = "fb hint"; fb.innerHTML = `<div><b>Henüz değil.</b> ${esc(ip.m)}</div><div class="ek">Pisi'nin kartında yanan satıra bak, sonra yeniden yaz.</div>`; SES.konus(ip.m);
+        return false;
+      }, () => q.bitti);
+      sonrakiDugme(); $("[data-dt-bitir]", root).onclick = () => { SES.dur(); dtAna(root); };
+      adimCiz();
+    };
     const taniCiz = () => {
       const q = liste[st.i], t0 = simdi(); let yanlis = 0, bitti = false;
       root.innerHTML = bas("0. seviye: İşaretini bul", `<p class="bc-tani-soru">Bu ifadeyi <b>tam sayıyla</b> yaz.</p><div class="dt-ifade-buyuk">${q.t}</div><div class="bc-yaz">${keypadHTML({})}</div>`);
@@ -1765,7 +2266,7 @@
         const h = $(".dt-hesap", root); h.hidden = false;
         $(".dt-hesap-islem", root).innerHTML = `${bcYaz(o.p)} = <span class="bc-soru">?</span>`;
         $(".bc-donusum", root).innerHTML = bcSatir1(o.p) + (o.p.op === "-" ? bcSatir2(o.p) : "");
-        $(".dt-yan", root).innerHTML = bcKartHTML(BC_SEV[4], true);   // hesapta Pisi'nin kural kartı
+        $(".dt-yan", root).innerHTML = bcKartHTML(BC_SEV_TOPLAMA[4], true, "toplama");   // hesapta Pisi'nin toplama kartı (başka beceri açılmış olsa da)
         tus.ekran.focus({ preventScroll: true }); h.scrollIntoView({ block: "nearest", behavior: "smooth" });
       };
       const adimCiz = () => {
@@ -1841,14 +2342,14 @@
       dtKayit.set(kk); renderNav();
       KAYIT.olay("dedektif-tur", { seviye: sv.no, dogru: d, ilk: c(1), toplam: n, sureDk: Math.round((simdi() - st.t0) / 6000) / 10, hatalar: Object.keys(hs).length ? hs : undefined });
       const sonraki = DT_SEV[si + 1], oran = d / n, enCok = Object.entries(hs).sort((a, b) => b[1] - a[1])[0];
-      const mesaj = yeniAcildi ? (sonraki ? `Harika dedektif! ${sv.ad} seviyesini geçtin, ${sonraki.no}. seviye açıldı: ${sonraki.ad}.` : "Harika! Bütün seviyeleri geçtin. Problemde hangi işlemi yapacağını artık sen buluyorsun.")
-        : oran >= BC_ESIK ? "Çok iyi! İpuçlarını dikkatle topladın." : `İyi çalıştın. ${enCok ? `Sıradaki hedefin: ${DT_HATA_AD[enCok[0]] || enCok[0]}. ` : ""}Bir tur daha yaparsan daha kolay gelecek.`;
+      const mesaj = yeniAcildi ? (sonraki ? `Harika dedektif! ${sv.ad} seviyesini geçtin, ${sonraki.no}. seviye açıldı: ${sonraki.ad}.` : dtTanim(S.dt.id).bitis)
+        : oran >= BC_ESIK ? "Çok iyi! İpuçlarını dikkatle topladın." : `İyi çalıştın. ${enCok ? `Sıradaki hedefin: ${(S.dt.id === "carpma" && enCok[0] === "neden" ? "ne olduğunu bulmak: çarp mı, böl mü" : DT_HATA_AD[enCok[0]]) || enCok[0]}. ` : ""}Bir tur daha yaparsan daha kolay gelecek.`;
       root.innerHTML = `<div class="stage"><div class="kicker">İşlem Dedektifi · ${sv.no}. seviye · Tur sonucu</div><h3>${yeniAcildi ? "Yeni seviye açıldı!" : oran >= BC_ESIK ? "Dedektiflik tamam!" : "Tur bitti!"}</h3>${robotDer(mesaj)}
         <div class="done-stats"><div class="stat"><b>${c(1)}</b><span>hepsi ilk seferde</span></div><div class="stat"><b>${c(2)}</b><span>ipucuyla doğru</span></div><div class="stat"><b>${c(0)}</b><span>birlikte öğrendik</span></div></div>
         <p class="ek">Bu seviyede ${si2.tur} tur · bu turda ${yuzde(si2.oran)} doğru${s.gecti ? "" : ` · sonraki seviye için bir turda ${yuzde(BC_ESIK)}`}.</p>
         <div class="row">${yeniAcildi && sonraki ? `<button class="btn primary" data-yeni>${sonraki.no}. seviyeyi dene</button>` : ""}<button class="btn${yeniAcildi && sonraki ? " ghost" : " primary"}" data-tekrar>Bir tur daha</button><button class="btn ghost" data-ana>Seviyelere dön</button></div></div>`;
       SES.konus(mesaj);
-      siraDugme($(".stage .row", root), "dedektif");
+      siraDugme($(".stage .row", root), dtHash(S.dt.id));
       $("[data-tekrar]", root).onclick = () => { SES.dur(); dtTur(root, si); };
       $("[data-ana]", root).onclick = () => { SES.dur(); dtAna(root); };
       const yb = $("[data-yeni]", root); if (yb) yb.onclick = () => { SES.dur(); dtBasla(root, si + 1); };
@@ -4147,7 +4648,7 @@
     if (i >= L.length) { KAYIT.olay("tekrar-sira-bitti", { toplam: L.length }); S.sira = null; S.siraBitti = true; return openAnimasyon(); }
     S.sira.i = i; const x = L[i];
     if (x.tur === "beceri") { openBeceri(x.bc); bcBasla($("#panel"), beceriTekrarSev(x.bc)); }
-    else if (x.tur === "dedektif") { openDedektif(); dtBasla($("#panel"), dtTekrarSev()); }
+    else if (x.tur === "dedektif") { openDedektif(x.dt); dtBasla($("#panel"), dtTekrarSev()); }
     else { S.hizliAc = true; openKonu(x.id, true); }
   }
   function siraDugme(kap, id) {
@@ -4172,27 +4673,27 @@
     const liste = [];
     konular.forEach(k => {
       BCL().filter(b => b.once === k.id).forEach(b => liste.push({ tur: "beceri", bc: b.id, id: bcHash(b.id), baslik: `Beceri: ${b.ad || "Hazırlık"}`, ui: k.ui }));
-      const dtL = { tur: "dedektif", id: "dedektif", baslik: `Beceri: ${(S.ders.dedektif || {}).ad || "İşlem Dedektifi"}`, ui: k.ui };
-      if (S.ders.dedektif && S.ders.dedektif.once === k.id) liste.push(dtL);
+      const dtL = d => ({ tur: "dedektif", dt: d.id, id: dtHash(d.id), baslik: `Beceri: ${d.ad || "İşlem Dedektifi"}`, ui: k.ui });
+      DTL().filter(d => d.once === k.id).forEach(d => liste.push(dtL(d)));
       if (S.cache[k.id] && izSayi(S.cache[k.id])) liste.push({ tur: "izle", id: k.id, baslik: k.baslik, ui: k.ui, n: izSayi(S.cache[k.id]) });
-      if (S.ders.dedektif && S.ders.dedektif.sonra === k.id) liste.push(dtL);
+      DTL().filter(d => d.sonra === k.id).forEach(d => liste.push(dtL(d)));
     });
     const p = $("#panel");
     if (!liste.length) { p.innerHTML = robotDer("Bu derste henüz animasyonlu konu yok.", "kucuk"); return; }
     const bitti = S.siraBitti; S.siraBitti = false; S.sira = null;
-    const uniteler = [...new Set(liste.map(x => x.ui))], dd = S.ders.dedektif ? dtMenuDurum() : null;
+    const uniteler = [...new Set(liste.map(x => x.ui))];
     p.innerHTML = `${robotDer(bitti ? "Tekrarı bitirdin! Hepsine sırayla baktın. Artık hazırsın." : `Ödevinden ya da testten önce hızlıca tekrar et. <b>Sırayla tekrar et</b> düğmesine dokun${BCL().length ? "; becerilerde bir tur, animasyonlarda" : ";"} izle ve soruları cevapla. Tek tek de seçebilirsin.`, "buyuk")}
       <div class="row"><button class="btn primary" data-sira>▶ Sırayla tekrar et (${liste.length} parça)</button></div>
       ${uniteler.map(ui => `<section class="anim-unite"><div class="eyebrow">${esc(S.ders.uniteler[ui].ad)}</div>
         <div class="anim-liste">${liste.filter(x => x.ui === ui).map(x => x.tur === "dedektif"
-          ? `<button type="button" class="anim-satir beceri" data-sdedektif><span class="anim-no">🕵️</span><span class="anim-ad"><b>${esc(x.baslik)}</b><small>Bir tur problem${dd.tamam ? " · tamamlandı ✓" : dd.basladi ? " · başladın" : ""}${dd.zaman ? " · tekrar zamanı" : ""}</small></span><span class="anim-oyna">▶</span></button>`
+          ? (dd => `<button type="button" class="anim-satir beceri" data-sdedektif="${esc(x.dt)}"><span class="anim-no">🕵️</span><span class="anim-ad"><b>${esc(x.baslik)}</b><small>Bir tur problem${dd.tamam ? " · tamamlandı ✓" : dd.basladi ? " · başladın" : ""}${dd.zaman ? " · tekrar zamanı" : ""}</small></span><span class="anim-oyna">▶</span></button>`)(dtMenuDurum(x.dt))
           : x.tur === "beceri"
           ? (bd => `<button type="button" class="anim-satir beceri" data-sbeceri="${esc(x.bc)}"><span class="anim-no">🧮</span><span class="anim-ad"><b>${esc(x.baslik)}</b><small>Bir tur alıştırma${bd.tamam ? " · tamamlandı ✓" : bd.basladi ? " · başladın" : ""}${bd.zaman ? " · tekrar zamanı" : ""}</small></span><span class="anim-oyna">▶</span></button>`)(bcMenuDurum(x.bc))
           : `<button type="button" class="anim-satir" data-anim="${esc(x.id)}"><span class="anim-no">${konuNoOf(x.id)}</span>
             <span class="anim-ad"><b>🎬 ${esc(x.baslik)}</b><small>${x.n} bölüm${izBitti(x.id, x.n - 1) ? " · Öğren'de izlendi ✓" : ""}</small></span><span class="anim-oyna">▶</span></button>`).join("")}</div></section>`).join("")}`;
     $$("[data-anim]", p).forEach(b => b.onclick = () => { S.hizliAc = true; openKonu(b.dataset.anim, true); });
     $$("[data-sbeceri]", p).forEach(b => b.onclick = () => { openBeceri(b.dataset.sbeceri); bcBasla($("#panel"), beceriTekrarSev(b.dataset.sbeceri)); });
-    $$("[data-sdedektif]", p).forEach(b => b.onclick = () => { openDedektif(); dtBasla($("#panel"), dtTekrarSev()); });
+    $$("[data-sdedektif]", p).forEach(b => b.onclick = () => { openDedektif(b.dataset.sdedektif); dtBasla($("#panel"), dtTekrarSev()); });
     $("[data-sira]", p).onclick = () => { S.sira = { liste, i: 0 }; KAYIT.olay("tekrar-sira", { toplam: liste.length }); siraAc(0); };
   }
 
@@ -6000,7 +6501,7 @@
       const w = add("bot wait", `${b.ad} düşünüyor…`);
       try {
         const r = await fetch("/api/sor", { method: "POST", headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ ders: S.ders.kod, konu: S.konu === "beceri" ? ((S.bc || {}).botKonu || "u1k6") : S.konu === "dedektif" ? ((S.ders.dedektif || {}).botKonu || "u1k6") : S.konu, mesajlar: h.slice(-8) }) });
+          body: JSON.stringify({ ders: S.ders.kod, konu: S.konu === "beceri" ? ((S.bc || {}).botKonu || "u1k6") : S.konu === "dedektif" ? ((S.dt || {}).botKonu || "u1k6") : S.konu, mesajlar: h.slice(-8) }) });
         const j = await r.json().catch(() => ({}));
         w.remove();
         if (!r.ok || !j.cevap) throw new Error(j.hata || "hata");
@@ -6727,7 +7228,7 @@
     // Beceri Atölyesi (Matematik): her beceri için seviye turları, kademeli adım durumu, son 30 günün hata adımları (olay alanı bc; yoksa toplama)
     const bcListe = d.beceriler || (d.beceri ? [{ id: "toplama", ...d.beceri }] : []);
     const bcHtml = bcListe.map(b => { const t = BC_TANIM[b.id] || BC_TANIM.toplama, bc = VELI.oku(`ela7:${kod}:${bcKayitAd(b.id)}`);
-      const HAD = { tani: "sayıyı işaretiyle görme", cevir: "çevirmedi (1. satır)", islem: "toplama/çıkarma karıştı", isaret: "sonucun işareti", hesap: "hesap hatası", kelime: "kelimeden işaret", sifir: "sıfır (başlangıç çizgisi)", sayi: "sayıyı okuma" };
+      const HAD = { tani: "sayıyı işaretiyle görme", cevir: "çevirmedi (1. satır)", islem: "toplama/çıkarma karıştı", isaret: "sonucun işareti", hesap: "hesap hatası", kelime: "kelimeden işaret", sifir: "sıfır (başlangıç çizgisi)", sayi: "sayıyı okuma", ...(t.hataAd || {}) };
       const ev = s30.filter(o => o.olay === "beceri-soru" && (o.bc || "toplama") === b.id), hs = {}; ev.forEach(o => String(o.hata || "").split(",").filter(Boolean).slice(0, 1).forEach(h => hs[h] = (hs[h] || 0) + 1));
       const ilk = ev.filter(o => o.sonuc === 1).length;
       const kut = t.sev.map(sv => { const s = (bc && bc.sev || {})[sv.no], a = (bc && bc.adim || {})[sv.no], tl = (s && s.turlar) || [];
@@ -6735,15 +7236,16 @@
       return `<section><div class="sec-title"><h3>🧮 Beceri Atölyesi</h3><span>${esc(t.baslik)}</span></div><div class="rp-kutular">${kut}</div>
         <p class="ek">Son 30 gün: ${ev.length} soru, ${ev.length ? Math.round(ilk / ev.length * 100) : 0}% ilk denemede doğru.${Object.keys(hs).length ? ` İlk yanlışın adımı: ${Object.entries(hs).sort((a, b) => b[1] - a[1]).map(([h, n]) => `${HAD[h] || h} ${n}`).join(", ")}.` : ""}</p></section>`; }).join("");
     // İşlem Dedektifi (Matematik Faz 2): seviye turları, son 30 günde ilk yanlışın adımı
-    const dt = d.dedektif ? VELI.oku(`ela7:${kod}:dedektif`) : null;
-    const dtHtml = (() => { if (!d.dedektif) return "";
-      const SAD = { 0: "İşaretini bul", 1: "Son durum", 2: "Fark", 3: "Karışık" }, HAD = { neden: "ne soruluyor", ifade: "işlemi seçmek", tahmin: "tahmin", hesap: "hesap", tani: "kelimeden işarete" };
-      const ev = s30.filter(o => o.olay === "dedektif-soru"), hs = {}; ev.forEach(o => { const h = String(o.hata || "").split(",")[0].split(":")[0]; if (h) hs[h] = (hs[h] || 0) + 1; });
+    // İşlem Dedektifi (Matematik): her parça için seviye turları, son 30 günde ilk yanlışın adımı (olay alanı dt; yoksa tamsayi)
+    const dtListe = d.dedektifler || (d.dedektif ? [{ id: "tamsayi", ...d.dedektif }] : []);
+    const dtHtml = dtListe.map(x => { const t = DT_TANIM[x.id] || DT_TANIM.tamsayi, dt = VELI.oku(`ela7:${kod}:${dtHash(x.id)}`);
+      const HAD = { neden: x.id === "carpma" ? "ne oluyor (çarp / böl / topla)" : "ne soruluyor", ifade: "işlemi seçmek", tahmin: "tahmin", hesap: "hesap", tani: "kelimeden işarete" };
+      const ev = s30.filter(o => o.olay === "dedektif-soru" && (o.dt || "tamsayi") === x.id), hs = {}; ev.forEach(o => { const h = String(o.hata || "").split(",")[0].split(":")[0]; if (h) hs[h] = (hs[h] || 0) + 1; });
       const ilk = ev.filter(o => o.sonuc === 1).length;
-      const kut = [0, 1, 2, 3].map(n => { const s = (dt && dt.sev || {})[n], tl = (s && s.turlar) || [];
-        return kutucuk(`${n}. ${SAD[n]}`, tl.length ? `${tl.length} tur${s.gecti ? " · geçti ✓" : ""} · son: ${tl[tl.length - 1].d}/${tl[tl.length - 1].n} (hepsi ilk seferde ${tl[tl.length - 1].i ?? "?"})` : "henüz tur yok"); }).join("");
-      return `<section><div class="sec-title"><h3>🕵️ İşlem Dedektifi</h3><span>Problemde hangi işlem (tam sayılar)</span></div><div class="rp-kutular">${kut}</div>
-        <p class="ek">Son 30 gün: ${ev.length} soru, ${ev.length ? Math.round(ilk / ev.length * 100) : 0}% bütün adımlar ilk seferde.${Object.keys(hs).length ? ` İlk yanlışın adımı: ${Object.entries(hs).sort((a, b) => b[1] - a[1]).map(([h, n]) => `${HAD[h] || h} ${n}`).join(", ")}.` : ""}</p></section>`; })();
+      const kut = t.sev.map(sv => { const s = (dt && dt.sev || {})[sv.no], tl = (s && s.turlar) || [];
+        return kutucuk(`${sv.no}. ${sv.ad}`, tl.length ? `${tl.length} tur${s.gecti ? " · geçti ✓" : ""} · son: ${tl[tl.length - 1].d}/${tl[tl.length - 1].n} (hepsi ilk seferde ${tl[tl.length - 1].i ?? "?"})` : "henüz tur yok"); }).join("");
+      return `<section><div class="sec-title"><h3>🕵️ İşlem Dedektifi</h3><span>${esc(x.ad || t.baslik)}</span></div><div class="rp-kutular">${kut}</div>
+        <p class="ek">Son 30 gün: ${ev.length} soru, ${ev.length ? Math.round(ilk / ev.length * 100) : 0}% bütün adımlar ilk seferde.${Object.keys(hs).length ? ` İlk yanlışın adımı: ${Object.entries(hs).sort((a, b) => b[1] - a[1]).map(([h, n]) => `${HAD[h] || h} ${n}`).join(", ")}.` : ""}</p></section>`; }).join("");
     p.innerHTML = `<section><div class="sec-title"><h3>${esc(dersAd(kod))} · son 7 gün</h3></div>${ozetKutular(s7)}</section>
       <section><div class="sec-title"><h3>Konular</h3><span>${tamam} / ${toplamK} konu tamamlandı (son test ilk denemede ${yuzdeEsik(esikOf(VELI.ayar()))} ve üstü)</span></div>
         <div class="rp-ilerleme" aria-hidden="true"><i style="width:${toplamK ? tamam / toplamK * 100 : 0}%;background:${dersRenk(kod)}"></i></div>
@@ -6824,12 +7326,12 @@
       const konular = !ac ? "" : `<div class="yan-konular">${u.konular.length ? u.konular.map(k => { const dk = isDurak(k); if (!dk) no++;
         const bcOnce = BCL().filter(bb => bb.once === k.id).map(bb => { const b = bcMenuDurum(bb.id), su = S.konu === "beceri" && S.bc && S.bc.id === bb.id;   // beceri konuya hazırlar: konunun önünde (Kemal'in kararı, 6 Aralık 2026)
           return `<button class="topic beceri" data-beceri="${esc(bb.id)}" aria-current="${su}"><span class="num">🧮</span><span class="t-ad">Beceri: ${esc(bb.ad || "Hazırlık")}</span>${b.zaman ? '<span class="due">tekrar zamanı</span>' : ""}${b.tamam ? '<span class="tik tik-tamam" title="Beceri tamamlandı">✓</span>' : b.basladi ? '<span class="tik tik-yarim" title="Beceriye başlandı"></span>' : ""}</button>${su ? sevAltHTML(BC_SEV, bcKayit.get(), S.bcSev, "bsevgit") : ""}`; }).join("");
-        const dtYer = S.ders.dedektif ? (S.ders.dedektif.once === k.id ? "once" : S.ders.dedektif.sonra === k.id ? "sonra" : "") : "";
-        const dtSatir = dtYer ? (() => { const b = dtMenuDurum();   // İşlem Dedektifi: konudan sonra (o konunun problemleri; Kemal, 6 Aralık 2026) ya da önce
-          return `<button class="topic beceri" data-dedektif aria-current="${S.konu === "dedektif"}"><span class="num">🕵️</span><span class="t-ad">Beceri: ${esc(S.ders.dedektif.ad || "İşlem Dedektifi")}</span>${b.zaman ? '<span class="due">tekrar zamanı</span>' : ""}${b.tamam ? '<span class="tik tik-tamam" title="Beceri tamamlandı">✓</span>' : b.basladi ? '<span class="tik tik-yarim" title="Beceriye başlandı"></span>' : ""}</button>${S.konu === "dedektif" ? sevAltHTML(DT_SEV, dtKayit.get(), S.dtSev, "dsevgit") : ""}`; })() : "";
+        const dtSatir = d => { const b = dtMenuDurum(d.id), su = S.konu === "dedektif" && S.dt && S.dt.id === d.id;   // İşlem Dedektifi: konudan sonra (o konunun problemleri; Kemal, 6 Aralık 2026) ya da önce
+          return `<button class="topic beceri" data-dedektif="${esc(d.id)}" aria-current="${su}"><span class="num">🕵️</span><span class="t-ad">Beceri: ${esc(d.ad || "İşlem Dedektifi")}</span>${b.zaman ? '<span class="due">tekrar zamanı</span>' : ""}${b.tamam ? '<span class="tik tik-tamam" title="Beceri tamamlandı">✓</span>' : b.basladi ? '<span class="tik tik-yarim" title="Beceriye başlandı"></span>' : ""}</button>${su ? sevAltHTML(DT_SEV, dtKayit.get(), S.dtSev, "dsevgit") : ""}`; };
+        const dtOnce = DTL().filter(d => d.once === k.id).map(dtSatir).join(""), dtSonra = DTL().filter(d => d.sonra === k.id).map(dtSatir).join("");
         const ek = !k.hazir ? '<span class="soon">yakında</span>' : dk && durakKayit.zaman(k.id) ? '<span class="due">tekrar zamanı</span>' : "";
-        return bcOnce + (dtYer === "once" ? dtSatir : "") + `<button class="topic${dk ? " durak" : ""}" data-id="${esc(k.id)}" ${k.hazir ? "" : "disabled"} aria-current="${S.konu === k.id}">
-          <span class="num">${dk ? ICON.durak : no}</span><span class="t-ad">${esc(k.baslik)}</span>${ek}${isaretHTML(konuIsaret(k))}</button>` + (dtYer === "sonra" ? dtSatir : ""); }).join("")
+        return bcOnce + dtOnce + `<button class="topic${dk ? " durak" : ""}" data-id="${esc(k.id)}" ${k.hazir ? "" : "disabled"} aria-current="${S.konu === k.id}">
+          <span class="num">${dk ? ICON.durak : no}</span><span class="t-ad">${esc(k.baslik)}</span>${ek}${isaretHTML(konuIsaret(k))}</button>` + dtSonra; }).join("")
         : `<div class="empty-unit">Bu ünitenin konuları sırası gelince eklenecek.</div>`}</div>`;
       return `<button class="yan-unite${i === S.unit ? " bu" : ""}" data-u="${i}" aria-expanded="${ac}"><span class="ok" aria-hidden="true"></span><span class="ad">${esc(u.ad)}</span>${say}</button>${konular}`;
     }).join("");
@@ -6878,9 +7380,10 @@
       const sg = e.target.closest("[data-bsevgit], [data-dsevgit]");
       if (sg && !sg.disabled) { document.body.classList.remove("menu-goz", "cekmece-acik"); S.donus = null;
         if (sg.dataset.bsevgit !== undefined) { if (S.konu !== "beceri") openBeceri(S.bc && S.bc.id); bcBasla($("#panel"), +sg.dataset.bsevgit); }
-        else { if (S.konu !== "dedektif") openDedektif(); dtBasla($("#panel"), +sg.dataset.dsevgit); }
+        else { if (S.konu !== "dedektif") openDedektif(S.dt && S.dt.id); dtBasla($("#panel"), +sg.dataset.dsevgit); }
         return; }
-      if (e.target.closest("[data-dedektif]")) { document.body.classList.remove("menu-goz", "cekmece-acik"); S.donus = null; if (location.hash.slice(1) === "dedektif") openDedektif(); else location.hash = "dedektif"; return; }
+      const db = e.target.closest("[data-dedektif]");
+      if (db) { document.body.classList.remove("menu-goz", "cekmece-acik"); S.donus = null; const h = dtHash(db.dataset.dedektif); if (location.hash.slice(1) === h) openDedektif(db.dataset.dedektif); else location.hash = h; return; }
       const bb = e.target.closest("[data-beceri]");
       if (bb) { document.body.classList.remove("menu-goz", "cekmece-acik"); S.donus = null; const h = bcHash(bb.dataset.beceri); if (location.hash.slice(1) === h) openBeceri(bb.dataset.beceri); else location.hash = h; return; }
       const t = e.target.closest(".topic"); if (t && !t.disabled) { document.body.classList.remove("menu-goz", "cekmece-acik"); S.donus = null; openKonu(t.dataset.id, true); return; }
@@ -7226,7 +7729,7 @@
     applyClass(store.get("ela7:sinif", false));
     sb.onclick = () => { const on = !document.body.classList.contains("sinif"); store.set("ela7:sinif", on); applyClass(on); if (S.data && $("#panel")) setTab(S.tab); };
     const hizliYol = h => { const m = /^(u\d{1,2}k\d{1,2})\/hizli$/.exec(h || ""); return m ? m[1] : null; };
-    const yol = h => hizliYol(h) ? (S.hizliAc = true, openKonu(hizliYol(h), true)) : h === "animasyon" && (S.ders.animasyon || BCL().length) ? openAnimasyon() : h === "rapor" ? openRapor() : h === "gunluk" && isEn() ? openGunluk() : h === "defter" && isEn() ? openDefter() : h === "atolye" && S.ders.atolye ? openAtolye() : bcHashId(h) ? openBeceri(bcHashId(h)) : h === "dedektif" && S.ders.dedektif ? openDedektif() : yaziliVar() && yaziliBul(h) ? openYazili(yaziliBul(h).id) : openKonu(h, true);
+    const yol = h => hizliYol(h) ? (S.hizliAc = true, openKonu(hizliYol(h), true)) : h === "animasyon" && (S.ders.animasyon || BCL().length) ? openAnimasyon() : h === "rapor" ? openRapor() : h === "gunluk" && isEn() ? openGunluk() : h === "defter" && isEn() ? openDefter() : h === "atolye" && S.ders.atolye ? openAtolye() : bcHashId(h) ? openBeceri(bcHashId(h)) : dtHashId(h) ? openDedektif(dtHashId(h)) : yaziliVar() && yaziliBul(h) ? openYazili(yaziliBul(h).id) : openKonu(h, true);
     addEventListener("hashchange", () => yol(location.hash.slice(1)));
     if (isEn()) $(".head-actions").insertAdjacentHTML("afterbegin", `<a class="head-btn" href="#gunluk">Günün Tekrarı</a><a class="head-btn" href="#defter">Kelime Defterim</a>`);
     if (S.ders.atolye) $(".head-actions").insertAdjacentHTML("afterbegin", `<a class="head-btn" href="#atolye">${ICON.okuma}Okuma Atölyesi</a>`);
