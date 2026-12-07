@@ -118,7 +118,7 @@ with sync_playwright() as pw:
     page.goto(f"{URL}/mat1/#u1k1"); page.wait_for_timeout(800)
     ok("menüde Artı ve eksi ✓", page.locator(".yan-tam .topic.beceri[data-beceri='isaret'] .tik-tamam").count() == 1)
     page.click(".head-actions a[href='#beceri']"); page.wait_for_timeout(800)
-    ok("Artı ve eksi bitince başlık düğmesi → toplama (#beceri)", page.url.endswith("#beceri") and "Toplama" in page.inner_text(".konu-head h2"), page.url)
+    ok("Artı ve eksi bitince başlık düğmesi → sıradaki beceri: Uzaklık (#beceri-uzaklik)", page.url.endswith("#beceri-uzaklik") and "Uzaklığı" in page.inner_text(".konu-head h2"), page.url)
 
     # ---- Robot bağlamı ve olaylar
     page.goto(f"{URL}/mat1/#beceri-isaret"); page.wait_for_timeout(800)

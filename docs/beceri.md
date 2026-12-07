@@ -134,3 +134,22 @@ Ela'nın baştan çalışma sırası: önce tam sayı hattı u1k1 → u1k3 → u
 - Ortak üreticide ifadeler netleşti ("X TL gider yazıldı", "X TL alacağı var", "X TL kâr etti", "0 °C (sıfır derece)"); "0 °C'un" → "0 °C'nin" (Dedektif dahil).
 - **Test:** `python3 araclar/beceri/test_beceri_isaret.py`; `test_beceri.py` 1. ve 2. seviyede ilk soru türünü tura yeniden başlayarak seçiyor (8 sorunun 2'si öbür türden olduğu için eskiden ara sıra düşüyordu).
 - **Uzman kontrolünden açık kalan:** dikey bağlamlarda (deniz, kat, termometre) dikey sayı doğrusu.
+
+## u1k3 becerisi "Uzaklığı zıplayarak say" (7 Aralık 2026)
+- **Yer:** `ders.json` → `beceriler` içinde `{id: "uzaklik", once: "u1k3", botKonu: "u1k3", hazirlikKalsin: true}`; adres `#beceri-uzaklik`, kayıt `ela7:mat1:beceri-uzaklik`.
+  `hazirlikKalsin`: u1k3'ün Hazır mısın?'ı kalır (kesir/ondalık yerleştirme maddesini beceri hazırlamıyor; Ela u1k1 → u1k3 sırasıyla çalışıyor, u1k2'yi sonra yapacak).
+- **Kapsam (yalnız u1k3'ün hazırladığı):** başlangıç (referans) noktasına uzaklık, |a| = 0'a uzaklık, mutlak değeri verilen sayı (iki cevap). İki tam sayı arasındaki
+  uzaklık (0'dan geçen) u1k3'te yok, u1k6'nın farkı; beceriye konmadı. Kitap s. 35–38 (kahve 200 g, çay 500 g, UME saati 14.00, AVM zemin katı, sondaj makinesi).
+- **Kart** (u1k3 akılda kalsın sözleriyle birebir; başlık "Uzaklıkta ve mutlak değerde"): 1) Önce başlangıcı bul 2) Başlangıçtan sayıya birer birer zıpla,
+  zıplamaları say — Uzaklık = zıplama sayısı 3) Az ya da çok, uzaklık aynı — İşareti sil, sayı kalır 4) Mutlak değer hiç eksi olmaz — iki cevap. "Büyükten küçüğü çıkar" yok (toplamadaki söz).
+- **Yeni soru türü: zıplama (Kemal'in seçimi: Ela kendisi dokunur).** `uzSvg` (yaylar, Pisi, altın başlangıç halkası, `notr` etiketler 197 g gibi, `bz-ipucu` yanıp sönen nokta).
+  Akış: 1) başlangıca dokun (yanlışta kartın 1. satırı) 2) sayıya kadar birer birer zıpla (atlama/ters yönde 2. satır; iki yanlışta doğru nokta yanıp söner) 3) uzaklığı tuşla yaz.
+  **Kademeli:** art arda 6 soruda zıplama + cevap ilk seferde → adım kapanır (sayı doğrusunda yalnız işaret, tuş takımı hemen); kapalıyken 4'te 2 yanlış → açılır.
+- **Seviyeler (tur 8):** 1 "0'a uzaklık" (ilk soru −2…−4; 5 eksi + 3 karışık) · 2 "Mutlak değer" (ilk soru |a|; |a| ×4–5, |0| bazen, "mutlak değeri m olan sayılar" ×2 — iki noktaya
+  dokun, birini bulunca "Bir tane daha var!", 1 öbür tür) · 3 "Başlangıç noktası" (kahve ile başlar; kahve/çay, saat, kat/sondaj uzaklığı ×6 + **konum** ×2: "hangi kat düğmesi",
+  "makinenin konumu" → işaretli cevap, zıplama yok; yer mi uzaklık mı ayırt etme).
+- **Hata teşhisi:** `baslangic`, `zipla` (adımda) · `eksi` (uzaklığı eksi yazdı → 4. satır) · `sayma` (bir fazla → "Başlangıç noktasını sayma", 2. satır) · `konum` (hedef 200 iken paketin
+  kütlesini yazdı → 1. satır) · `yer` (konum sorusunda uzaklığı yazdı → 3. satır) · `iki`. Tur sonu "Sıradaki hedefin" bunlarla.
+- "Önce birlikte bakalım" yerine "Pisi bir daha anlatsın" (animasyon yok: u1k3 aday listesinde değil). Olaylar `beceri-soru` (`tur`: sifir/sembol/iki/ref/konum, `bag`), `beceri-adim-sec` (`adim: zipla`).
+- **Test:** `python3 araclar/beceri/test_beceri_uzaklik.py` (59 kontrol).
+- **Bakılacak (kayıt gelince):** zıplama adımının kaç soruda kapandığı (çok erken kapanıyorsa eşik), `sayma` hatası (başlangıcı sayma alışkanlığı), 3. seviyede `yer`/`konum` oranı.

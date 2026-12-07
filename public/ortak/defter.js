@@ -576,13 +576,30 @@
     { n: 2, b: "Üstü, alacak, gelir, kâr → artı (+).", k: "Arttıysa da artı: yükseldi, kazandı, yükledi, borcunu ödedi.", o: "zemin katın 3 kat üstü = +3" },
     { n: 3, b: "Deniz seviyesi, zemin kat, 0 °C başlangıç çizgisidir: 0.", k: "Sıfırın işareti yoktur. Sayı doğrusunda eksiler (negatif) 0'ın solunda, artılar (pozitif) sağında.", o: "zemin kat = 0" }
   ];
+  // Uzaklığı zıplayarak say (u1k3 Mutlak Değer'in önünde; 7 Aralık 2026). Kitap s. 35–38: başlangıç (referans) noktası, hata miktarı, |a| = 0'a uzaklık.
+  // Ela sayı doğrusunda önce başlangıca, sonra birer birer zıplayarak sayıya dokunur (kademeli: art arda 6 doğruda kapanır), sonra uzaklığı tuşla yazar.
+  // Kart sözleri u1k3'ün "akılda kalsın"larıyla aynı: Önce başlangıcı bul · Mutlak değer = 0'a uzaklık · Az ya da çok, uzaklık aynı · İşareti sil, sayı kalır · Mutlak değer hiç eksi olmaz · İki cevap: sağda ve solda.
+  const BC_SEV_UZAK = [
+    { no: 1, ad: "0'a uzaklık", uzak: true, satir: [1, 2, 3, 4], ornek: "−4 sayısı 0'a 4 birim uzakta", aciklama: "Önce başlangıca (0) dokun, sonra sayıya kadar birer birer zıpla. Kaç zıpladıysan uzaklık o kadar." },
+    { no: 2, ad: "Mutlak değer", uzak: true, satir: [2, 3, 4], ornek: "|−5| = 5", aciklama: "Mutlak değer = 0'a uzaklık. Mutlak değeri verilen sayıyı da bulacaksın: iki cevap var, sağda ve solda." },
+    { no: 3, ad: "Başlangıç noktası", uzak: true, satir: [1, 2, 3, 4], ornek: "hedef 200 g, paket 197 g → hata miktarı 3 g", aciklama: "Başlangıç her zaman 0 değil: kahvede hedef 200 gram, saatte doğru saat. Arada yer mi, uzaklık mı soruluyor, dikkat!" }
+  ];
+  const BC_KART_UZAK = [
+    { n: 1, b: "Önce başlangıcı bul.", k: "Sayı doğrusunda başlangıç 0'dır; altı eksi, üstü artı. Kahvede hedef 200 gram ise başlangıç 200'dür.", o: "zemin kat = 0" },
+    { n: 2, b: "Başlangıçtan sayıya birer birer zıpla, zıplamaları say.", k: "Uzaklık = zıplama sayısı. Mutlak değer = 0'a uzaklık.", o: "0'dan −4'e 4 zıplama" },
+    { n: 3, b: "Az ya da çok, uzaklık aynı.", k: "|−4| = |+4| = 4. İşareti sil, sayı kalır.", o: "197 g da 203 g da 200 grama 3 gram uzak" },
+    { n: 4, b: "Mutlak değer hiç eksi olmaz.", k: "|0| = 0. İki cevap: sağda ve solda. Mutlak değeri 4 olan iki sayı var: 4 ve −4.", o: "|−7| = 7" }
+  ];
   const BC_TANIM = {
     toplama: { sev: BC_SEV_TOPLAMA, kart: BC_KART_TOPLAMA, kartAlt: "Toplama ve çıkarmada", baslik: "Tam Sayılarla Toplama ve Çıkarma", anlat: () => BC_ANLAT_TOPLAMA,
       giris: "Burada her gün biraz alıştırma yapacağız. Hep aynı kartı kullanıyoruz: önce kurala bak, sonra hesapla. Cevabını tuşlarla yaz. Bir tur 8 soru.",
       bitis: "Harika! Bütün seviyeleri geçtin. Tam sayılarla toplama ve çıkarma artık senin işin." },
     isaret: { tamamHepsi: true, sev: BC_SEV_ISARET, kart: BC_KART_ISARET, kartAlt: "Artı ve eksi sayılarda", baslik: "Artı ve Eksi Gerçek Hayatta", anlat: () => BC_ANLAT_ISARET,
       giris: "Eksi sayılar hayatın içinde: deniz, asansör, termometre, okul kartı. Kelimeden işareti bulup sayıyı yazacağız. Kart hep yanında. Bir tur 8 soru.",
-      bitis: "Harika! Bütün seviyeleri geçtin. Artık artıyı ve eksiyi her yerde tanıyorsun." }
+      bitis: "Harika! Bütün seviyeleri geçtin. Artık artıyı ve eksiyi her yerde tanıyorsun." },
+    uzaklik: { sev: BC_SEV_UZAK, kart: BC_KART_UZAK, kartAlt: "Uzaklıkta ve mutlak değerde", baslik: "Uzaklığı Zıplayarak Say", anlat: () => BC_ANLAT_UZAK,
+      giris: "Bir sayı başlangıçtan ne kadar uzak? Sayı doğrusunda zıplayarak sayacağız: önce başlangıca dokun, sonra birer birer zıpla. Kart hep yanında. Bir tur 8 soru.",
+      bitis: "Harika! Bütün seviyeleri geçtin. Uzaklığı zıplayarak saymayı artık biliyorsun; mutlak değer konusu seni bekliyor." }
   };
   let BC_SEV = BC_SEV_TOPLAMA, BC_KART = BC_KART_TOPLAMA, BC_ANLAT = null;
   const bcTanim = id => BC_TANIM[id] || BC_TANIM.toplama;
@@ -791,6 +808,111 @@
       { s: "Deniz seviyesi, zemin kat ve sıfır derece <mark>başlangıç çizgisidir</mark>. Hepsi sıfır. <mark>Sıfırın işareti yoktur.</mark>", satir: 3, g: bcEsit(`<span class="dt-ifade">${dtK("zemin kat")}</span>`, bcKap(0)) },
       { s: "Sayı doğrusunda eksiler, yani sıfırın altındakiler, <mark>solda</mark> durur. Artılar <mark>sağda</mark>.", satir: 3, g: bcNoktaSd([{ v: -8 }, { v: 3 }]) }]
   };
+  // ---- Uzaklığı zıplayarak say: sayı doğrusu (zıplama yayları, Pisi, başlangıç noktası), üretici, anlatım ----
+  // uzSvg(o): {min, max, lab(v), ref (başlangıç, altın halka), notr (etiketler renksiz: 197 g gibi), sifirEtiketi, pisi (konum), yaylar [[a, b]], yeni (son yay çizilerek gelir),
+  //   noktalar [{x, renk, etiket}], hit (her tam sayı dokunulabilir), ipucu (halkası yanıp sönen nokta)}
+  const uzPisi = (x, y, w) => { const t = (S.ders.bot && S.ders.bot.svg) || ""; if (!t) return `<circle cx="${x + w / 2}" cy="${y + w / 2}" r="${w / 2.4}" fill="#f2c14e"/>`;
+    return t.replace(/<svg\b([^>]*)>/, (m, a) => `<svg${a.replace(/\s(width|height|x|y)=(['"])[^'"]*\2/g, "")} x="${x}" y="${y}" width="${w}" height="${w}" class="bz-pisi">`); };
+  function uzSvg(o) {
+    const min = o.min, max = o.max, n = Math.max(1, max - min), lab = o.lab || (v => sayiYaz(v)), uzun = Math.max(...Array.from({ length: n + 1 }, (_, i) => lab(min + i).length));
+    const dar = window.innerWidth < 640, U0 = dar ? Math.max(27, Math.min(48, 340 / n)) : Math.max(34, Math.min(62, 640 / n)), U = Math.max(U0, uzun >= 4 ? uzun * (dar ? 9 : 11) : 0), pad = 28;
+    const Ly = 74, W = n * U + pad * 2, H = Ly + (o.sifirEtiketi ? 54 : 38), X = v => pad + (v - min) * U;
+    const cls = v => o.notr ? "bz-num" : v < 0 ? "sd-neg" : v > 0 ? "sd-pos" : "sd-0";
+    let g = `<line x1="${pad - 16}" y1="${Ly}" x2="${W - pad + 16}" y2="${Ly}" class="sd-line"/><path d="M${pad - 22} ${Ly}l9-5v10z M${W - pad + 22} ${Ly}l-9-5v10z" class="sd-uc"/>`;
+    for (let v = min; v <= max; v++) { g += `<line x1="${X(v)}" y1="${Ly - 8}" x2="${X(v)}" y2="${Ly + 8}" class="sd-tick${v === o.ref ? " sd-tick0" : ""}"/>`;
+      g += `<text x="${X(v)}" y="${Ly + 27}" text-anchor="middle" class="sd-num ${cls(v)}${uzun >= 4 ? " bz-kucuk" : ""}${v === o.ref ? " bz-refnum" : ""}">${esc(lab(v))}</text>`; }
+    if (o.sifirEtiketi && o.ref != null) g += `<text x="${X(o.ref)}" y="${Ly + 46}" text-anchor="middle" class="sd-lbl">${esc(o.sifirEtiketi)}</text>`;
+    (o.yaylar || []).forEach(([a, b], i) => { const xa = X(a), xb = X(b), m = (xa + xb) / 2, son = o.yeni && i === o.yaylar.length - 1;
+      g += `<path d="M${xa} ${Ly - 7} Q${m} ${Ly - 42} ${xb} ${Ly - 7}" class="bz-yay ${b < a ? "sol" : "sag"}${son ? " yeni" : ""}" pathLength="1"/>`; });
+    if (o.ref != null) g += `<circle cx="${X(o.ref)}" cy="${Ly}" r="9" class="bz-ref"/>`;
+    (o.noktalar || []).forEach(p => { g += `<circle cx="${X(p.x)}" cy="${Ly}" r="8" fill="${esc(p.renk || "#1f9e85")}" class="sd-pt"/>`;
+      if (p.etiket) g += `<text x="${X(p.x)}" y="${Ly - 16}" text-anchor="middle" class="sd-ptl" fill="${esc(p.renk || "#1f9e85")}">${esc(p.etiket)}</text>`; });
+    if (o.pisi != null) g += uzPisi(X(o.pisi) - 17, Ly - 46, 34);
+    if (o.hit) for (let v = min; v <= max; v++) g += `<g class="sd-hit${o.ipucu === v ? " bz-ipucu" : ""}" data-x="${v}" role="button" tabindex="0" aria-label="${esc(lab(v))}"><rect x="${X(v) - U / 2}" y="0" width="${U}" height="${H}" fill="transparent"/><circle cx="${X(v)}" cy="${Ly}" r="13" class="sd-ring"/></g>`;
+    return `<div class="sd-wrap bz-wrap"><svg class="sd bz-sd" viewBox="0 0 ${W} ${H}" style="max-width:${Math.round(W * 1.15)}px" role="img" aria-label="Sayı doğrusu">${g}</svg></div>`;
+  }
+  // Yay listesi: a'dan b'ye birer birer
+  const uzYaylar = (a, b) => { const L = [], s = b < a ? -1 : 1; for (let x = a; x !== b; x += s) L.push([x, x + s]); return L; };
+  // Aralık: başlangıç ve sayı görünsün, en az 6 birim
+  const uzAralik = (a, b, kenar = 1) => { let lo = Math.min(a, b) - kenar, hi = Math.max(a, b) + kenar; while (hi - lo < 6) { if ((hi - lo) % 2) lo--; else hi++; } return { min: lo, max: hi }; };
+  const uzSaatLab = d => { const t = 14 * 60 + d; return `${Math.floor(t / 60)}.${String(t % 60).padStart(2, "0")}`; };
+  const uzSaatSes = d => d > 0 ? `14'ü ${d} geçe` : `14'e ${-d} var`;
+  const UZ_KISI = ["Mert", "Zeynep", "Deniz", "Can"];   // kitaptaki dört arkadaşın (s. 37) kat eşleşmesi bozulmasın diye başka adlar
+  // Soru: {tip: sifir | sembol | iki | ref | konum, v, ref, d, lab, notr, sifirEtiketi, birim, metin (html), ses, refAd, son (doğru cevaptan sonra cümle), k (tekrar anahtarı)}
+  function uzSoru(tip, o = {}) {
+    const sg = () => Math.random() < .5 ? -1 : 1;
+    if (tip === "sifir" || tip === "sembol") { const v = o.v; const q = { tip, v, ref: 0, d: Math.abs(v), refAd: "0", ...uzAralik(0, v, 2), k: `${tip}${v}` };
+      q.metin = tip === "sifir" ? `${bcSay(v)} sayısı 0'a kaç birim uzakta?` : `<span class="bz-mut">|${bcSay(v)}|</span> = <span class="bc-soru">?</span>`;
+      q.ses = tip === "sifir" ? `${sayiYaz(v)} sayısı sıfıra kaç birim uzakta?` : `${sayiYaz(v)} sayısının mutlak değeri kaç?`;
+      q.son = v === 0 ? "Sıfırın mutlak değeri sıfır: |0| = 0. Uzaklık hiç eksi olmaz." : tip === "sifir" ? `${sayiYaz(v)} ile 0 arası ${q.d} zıplama: ${sayiYaz(v)} sayısı 0'a ${q.d} birim uzakta.`
+        : `|${sayiYaz(v)}| = ${q.d}: ${sayiYaz(v)} sayısının 0'a uzaklığı ${q.d}.${v < 0 ? " İşareti sil, sayı kalır." : ""}`;
+      return q; }
+    if (tip === "iki") { const m = o.m; return { tip, m, ref: 0, min: -m - 2, max: m + 2, k: `iki${m}`,
+      metin: `Mutlak değeri <b>${m}</b> olan sayılar hangileri? Sayı doğrusunda <b>ikisine de</b> dokun.`, ses: `Mutlak değeri ${m} olan sayılar hangileri? Sayı doğrusunda ikisine de dokun.`,
+      son: `0'a ${m} birim uzakta iki sayı var: sağda ${m}, solda −${m}. |${m}| = |−${m}| = ${m}.` }; }
+    const bag = o.bag;
+    if (bag === "kahve" || bag === "cay") { const ref = bag === "kahve" ? 200 : 500, d = bcRast(1, 6), v = ref + sg() * d, ad = bag === "kahve" ? "Kahve" : "Çay";
+      return { tip: "ref", bag, v, ref, d, notr: true, ...uzAralik(ref, v), birim: "gram", refAd: `hedef: ${ref} gram`, k: `${bag}${v}`, sifirEtiketi: "hedef",
+        metin: `${ad} paketleri <b>${ref} gram</b> olmalı. Bir paket <b>${v} gram</b> geldi. Hata miktarı kaç gram?`, ses: `${ad} paketleri ${ref} gram olmalı. Bir paket ${v} gram geldi. Hata miktarı kaç gram?`,
+        son: `Başlangıç ${ref}, paket ${v}: ${d} zıplama. Hata miktarı ${d} gram. ${v < ref ? "Eksik" : "Fazla"} olması fark etmez; uzaklık aynı.` }; }
+    if (bag === "saat") { const d = bcRast(1, 6), v = sg() * d, kim = ["Kol saati", "Duvar saati", "Cep telefonu saati", "İş yeri saati"][bcRast(0, 3)];
+      return { tip: "ref", bag, v, ref: 0, d, notr: true, lab: uzSaatLab, ...uzAralik(0, v), birim: "dakika", refAd: "doğru saat: 14.00", k: `saat${v}`, sifirEtiketi: "doğru saat",
+        metin: `UME'ye göre doğru saat <b>14.00</b>. ${kim}: <b>${uzSaatLab(v)}</b>. Bu saat kaç dakika hatalı?`, ses: `UME'ye göre doğru saat 14. ${kim}: ${uzSaatSes(v)}. Bu saat kaç dakika hatalı?`,
+        son: `Başlangıç 14.00, saat ${uzSaatLab(v)}: ${d} zıplama. Saat ${d} dakika ${v < 0 ? "geri" : "ileri"}; hata ${d} dakika.` }; }
+    if (bag === "kat") { const d = bcRast(1, 5), v = o.v != null ? o.v : sg() * d, n = Math.abs(v), ad = UZ_KISI[bcRast(0, 3)], yon = v < 0 ? "aşağı" : "yukarı";
+      const bas = `${ad}, AVM'nin zemin katından <b>${n} kat ${yon}</b> gitti.`, basS = `${ad}, AVM'nin zemin katından ${n} kat ${yon} gitti.`;
+      return tip === "konum" ? { tip, bag, v, ref: 0, d: n, ...uzAralik(0, v), sifirEtiketi: "zemin kat", k: `kk${v}`,
+          metin: `${bas} Asansörde <b>hangi kat düğmesine</b> basar? (Zemin kat 0)`, ses: `${basS} Asansörde hangi kat düğmesine basar?`,
+          son: `Düğme ${sayiYaz(v)}: zeminin ${n} kat ${yon}${v < 0 ? "sı, yani eksi" : "sı, yani artı"}. Zemin kata uzaklığı ise ${n} kat. Yer eksi olabilir, uzaklık hiç eksi olmaz.` }
+        : { tip: "ref", bag, v, ref: 0, d: n, ...uzAralik(0, v), sifirEtiketi: "zemin kat", refAd: "zemin kat: 0", birim: "kat", k: `ku${v}`,
+          metin: `${bas} Gittiği kat <b>zemin kata kaç kat uzakta</b>?`, ses: `${basS} Gittiği kat zemin kata kaç kat uzakta?`,
+          son: `Başlangıç zemin kat (0), gittiği kat ${sayiYaz(v)}: ${n} zıplama. Zemin kata uzaklığı ${n} kat.` }; }
+    // sondaj (kitap s. 38): yer yüzeyinin n metre altı
+    const n = bcRast(2, 6), v = -n, bas = `Bir sondaj makinesi yer yüzeyinin <b>${n} metre altında</b> suya ulaştı.`, basS = `Bir sondaj makinesi yer yüzeyinin ${n} metre altında suya ulaştı.`;
+    return tip === "konum" ? { tip, bag: "sondaj", v, ref: 0, d: n, ...uzAralik(0, v), sifirEtiketi: "yer yüzeyi", k: `sk${n}`,
+        metin: `${bas} Makinenin <b>konumunu</b> tam sayıyla yaz. (Yer yüzeyi 0)`, ses: `${basS} Makinenin konumunu tam sayıyla yaz.`,
+        son: `Konum ${sayiYaz(v)}: yer yüzeyinin altı eksidir. Yer yüzeyine uzaklığı ise ${n} metre.` }
+      : { tip: "ref", bag: "sondaj", v, ref: 0, d: n, ...uzAralik(0, v), sifirEtiketi: "yer yüzeyi", refAd: "yer yüzeyi: 0", birim: "metre", k: `su${n}`,
+        metin: `${bas} Yer yüzeyi 0. Makine <b>yer yüzeyine kaç metre uzakta</b>?`, ses: `${basS} Yer yüzeyi sıfır. Makine yer yüzeyine kaç metre uzakta?`,
+        son: `Başlangıç yer yüzeyi (0), makine ${sayiYaz(v)}: ${n} zıplama. Konumu ${sayiYaz(v)}, yüzeye uzaklığı ${n} metre.` };
+  }
+  // Tur: 1. seviye 8 × "0'a kaç birim uzakta" (çoğu eksi); 2. seviye 4–5 |a| + 2 "mutlak değeri m olan sayılar" + 1 öbür tür;
+  // 3. seviye 6 başlangıç noktalı uzaklık (kahve/çay, saat, kat, sondaj) + 2 "yer mi?" (konum; ayırt etme). Son 24 soru tekrar gelmez.
+  function uzTurUret(no, k) {
+    const yasak = new Set(k.son), l = [];
+    const al = (f, deneme = 40) => { let q; for (let i = 0; i < deneme; i++) { q = f(); if (!yasak.has(q.k)) break; } yasak.add(q.k); l.push(q); return q; };
+    const sayi = eksi => { const n = bcRast(1, 8); return eksi ? -n : n; };
+    if (no === 1) { const ilk = al(() => uzSoru("sifir", { v: -bcRast(2, 4) })); for (let i = 1; i < BC_TUR; i++) al(() => uzSoru("sifir", { v: sayi(i < 5) })); return [ilk, ...shuffle(l.slice(1))]; }   // ilk soru kolay
+    if (no === 2) {
+      const ilk = al(() => uzSoru("sembol", { v: sayi(true) }));
+      [() => uzSoru("sembol", { v: sayi(true) }), () => uzSoru("sembol", { v: sayi(false) }), () => uzSoru("sembol", { v: Math.random() < .5 ? 0 : sayi(true) }),
+        () => uzSoru("iki", { m: bcRast(1, 5) }), () => uzSoru("iki", { m: bcRast(1, 5) }), () => uzSoru("sifir", { v: sayi(Math.random() < .6) }), () => uzSoru("sembol", { v: sayi(true) })].forEach(f => al(f));
+      return [ilk, ...shuffle(l.slice(1))];
+    }
+    const kat = () => uzSoru("ref", { bag: Math.random() < .5 ? "kat" : "sondaj" });
+    const ilk = al(() => uzSoru("ref", { bag: "kahve" }));
+    [() => uzSoru("ref", { bag: "cay" }), () => uzSoru("ref", { bag: "saat" }), () => uzSoru("ref", { bag: Math.random() < .5 ? "kahve" : "saat" }), kat, kat,
+      () => uzSoru("konum", { bag: "kat", v: -bcRast(1, 5) }), () => uzSoru("konum", { bag: Math.random() < .5 ? "kat" : "sondaj", v: -bcRast(1, 5) })].forEach(f => al(f));
+    return [ilk, ...shuffle(l.slice(1))];
+  }
+  const BC_ANLAT_UZAK = {
+    1: () => [
+      { s: "Merhaba, ben Pisi! Bir sayı 0'a ne kadar uzak? Bunu <mark>zıplayarak sayacağız</mark>.", satir: 1, g: uzSvg({ min: -6, max: 2, ref: 0 }) },
+      { s: "<mark>Önce başlangıcı bul.</mark> Sayı doğrusunda başlangıç sıfırdır. Ben sıfıra oturuyorum.", satir: 1, g: uzSvg({ min: -6, max: 2, ref: 0, pisi: 0 }) },
+      { s: "Şimdi eksi dörde doğru <mark>birer birer zıplıyorum</mark>: bir, iki, üç, dört.", satir: 2, g: uzSvg({ min: -6, max: 2, ref: 0, pisi: -4, yaylar: uzYaylar(0, -4) }) },
+      { s: "Dört zıplama yaptım. <mark>Uzaklık, zıplama sayısıdır</mark>. Eksi dört, sıfıra 4 birim uzakta.", satir: 2, g: uzSvg({ min: -6, max: 2, ref: 0, pisi: -4, yaylar: uzYaylar(0, -4), noktalar: [{ x: -4, renk: "#2364c7", etiket: "4 zıplama" }] }) },
+      { s: "Artı dörde de dört zıplama var. <mark>Az ya da çok, uzaklık aynı.</mark> Mutlak değer hiç eksi olmaz.", satir: 3, g: uzSvg({ min: -5, max: 5, ref: 0, yaylar: [...uzYaylar(0, -4), ...uzYaylar(0, 4)] }) }],
+    2: () => [
+      { s: "Bir sayının sıfıra uzaklığına <mark>mutlak değer</mark> denir. Sayıyı iki dik çizginin arasına yazarız.", satir: 3, g: `<div class="bc-islem"><span class="bz-mut">|${bcSay(-5)}|</span> = ${bcSay(5)}</div>` },
+      { s: "Eksi beşin mutlak değeri, <mark>eksi beşin sıfıra uzaklığıdır</mark>. Beş zıplama: mutlak değeri 5.", satir: 2, g: uzSvg({ min: -7, max: 1, ref: 0, pisi: -5, yaylar: uzYaylar(0, -5) }) },
+      { s: "Kolay yol: <mark>İşareti sil, sayı kalır.</mark> <mark>Mutlak değer hiç eksi olmaz.</mark> Sıfırın mutlak değeri sıfırdır.", satir: 4, g: `<div class="bc-islem"><span class="bz-mut">|${bcSay(-7)}|</span> = ${bcSay(7)} &nbsp; <span class="bz-mut">|0|</span> = 0</div>` },
+      { s: "Mutlak değeri 4 olan sayıyı ararsan <mark>iki cevap</mark> var: sağda artı dört, solda eksi dört. İkisi de sıfıra 4 zıplama uzakta.", satir: 4, g: uzSvg({ min: -6, max: 6, ref: 0, noktalar: [{ x: -4, renk: "#2364c7", etiket: "−4" }, { x: 4, renk: "#d9480f", etiket: "4" }] }) }],
+    3: () => [
+      { s: "Başlangıç her zaman sıfır değil. Kahve paketi 200 gram olmalı: <mark>başlangıç 200</mark>. Başlangıç noktasına referans noktası da denir.", satir: 1, g: uzSvg({ min: 195, max: 205, ref: 200, notr: true, sifirEtiketi: "hedef", pisi: 200 }) },
+      { s: "Bir paket 197 gram geldi. 200'den 197'ye <mark>birer birer zıplıyorum</mark>: üç zıplama. Hata miktarı 3 gram.", satir: 2, g: uzSvg({ min: 195, max: 205, ref: 200, notr: true, sifirEtiketi: "hedef", pisi: 197, yaylar: uzYaylar(200, 197) }) },
+      { s: "203 gramlık paket de hedefe 3 zıplama uzakta. <mark>Az ya da çok, uzaklık aynı.</mark>", satir: 3, g: uzSvg({ min: 195, max: 205, ref: 200, notr: true, sifirEtiketi: "hedef", yaylar: [...uzYaylar(200, 197), ...uzYaylar(200, 203)] }) },
+      { s: "Dikkat et: soru <mark>yeri</mark> mi soruyor, <mark>uzaklığı</mark> mı? Üç kat aşağıdaki otoparkın düğmesi eksi üç. Zemin kata uzaklığı ise 3 kat.", satir: 4, g: uzSvg({ min: -5, max: 2, ref: 0, sifirEtiketi: "zemin kat", yaylar: uzYaylar(0, -3), noktalar: [{ x: -3, renk: "#2364c7", etiket: "düğme −3" }] }) }]
+  };
   function bcAnlat(root, si, sonra) {
     bcYer(si);
     const sv = BC_SEV[si], adimlar = BC_ANLAT[sv.no](); let i = 0, kosu = 0;
@@ -829,7 +951,7 @@
   // seviyeye ilk girişte (Pisi anlatıyor yerine) ve "Önce birlikte bakalım"da (iki örneğin adım adım çözümü yerine) oynar: önce bölüm, sonra
   // bölümün sorusu (Hızlı Tekrar gibi; Öğren ilerlemesine yazmaz). neden: "once" | "ilk" | "birlikte". Kayıt beceri-izle.
   const bcIzleL = sv => { const z = S.bc && S.bc.izle, l = z && z.seviye && z.seviye[sv.no]; return l && l.length ? l : null; };
-  const bcIslem = sv => !sv.tani && !sv.kelime;   // toplama/çıkarma seviyesi ("Önce birlikte bakalım" yalnız bunlarda)
+  const bcIslem = sv => !sv.tani && !sv.kelime && !sv.uzak;   // toplama/çıkarma seviyesi ("Önce birlikte bakalım" yalnız bunlarda)
   const bcYardim = (root, si) => bcIzleL(BC_SEV[si]) ? bcIzle(root, si, "birlikte", () => bcTur(root, si)) : bcIslem(BC_SEV[si]) ? bcBirlikte(root, si) : bcAnlat(root, si, () => bcTur(root, si));
   function bcIzle(root, si, neden, sonra) {
     bcYer(si);
@@ -889,12 +1011,13 @@
 
   function bcTur(root, si) {
     bcYer(si);
-    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = sv.tani ? bcTaniUret() : sv.kelime ? dtTaniUret() : bcTurUret(sv.no, k0);
+    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = sv.tani ? bcTaniUret() : sv.kelime ? dtTaniUret() : sv.uzak ? uzTurUret(sv.no, k0) : bcTurUret(sv.no, k0);
     const st = { i: 0, sonuc: [], t0: simdi() };
     KAYIT.olay("beceri-basla", { seviye: sv.no });
     const ciz = () => {
       if (sv.tani) return taniCiz();
       if (sv.kelime) return kelimeCiz();
+      if (sv.uzak) return uzakCiz();
       const p = liste[st.i], c = bcCoz(p), k = bcKayit.get(), ad = bcAdimDurum(k, sv.no);
       const q = { tries: 0, bitti: false, t: simdi(), hata: [], cevirDogru: false, temizle: false };
       root.innerHTML = `<div class="stage bc-stage"><div class="progress"><span>Soru ${st.i + 1} / ${liste.length}</span><div class="bar"><i style="width:${(st.i + 1) / liste.length * 100}%"></i></div></div>
@@ -1007,6 +1130,147 @@
       $("[data-bc-ileri]", root).onclick = () => { SES.dur(); if (st.i < liste.length - 1) { st.i++; ciz(); root.scrollIntoView({ block: "start", behavior: "smooth" }); } else turSonu(); };
       $("[data-bc-bitir]", root).onclick = () => { SES.dur(); bcAna(root); };
       adimCiz();
+    };
+    // Uzaklığı zıplayarak say (u1k3'ün önünde, 7 Aralık 2026). Zıplama adımı (kademeli): önce başlangıca dokun (kart 1. satır), sonra sayıya kadar birer birer
+    // zıpla (2. satır; her dokunuş komşu nokta ve sayıya doğru olmalı), sonra uzaklığı tuşla yaz. "iki" sorusunda mutlak değeri m olan iki noktaya dokunulur.
+    // Yanlışın adımı: baslangic / zipla (zıplama adımında) · eksi (uzaklığı eksi yazdı) · konum (hedeften değil, sayının kendisini yazdı) · sayma · yer (konum sorusunda uzaklığı yazdı) · iki.
+    const uzakCiz = () => {
+      const q = liste[st.i], ad = bcAdimDurum(bcKayit.get(), sv.no), t0 = simdi();
+      const zipVar = ad.acik && (q.tip === "sifir" || q.tip === "sembol" || q.tip === "ref"), beklenen = q.tip === "konum" ? q.v : q.d;
+      const lab = q.lab || (v => sayiYaz(v)), cizO = { min: q.min, max: q.max, lab: q.lab, notr: q.notr, sifirEtiketi: q.sifirEtiketi };
+      let tries = 0, bitti = false, adimIlk = true, hata = [], buf = "", temizle = false;
+      root.innerHTML = `<div class="stage bc-stage bz-stage"><div class="progress"><span>Soru ${st.i + 1} / ${liste.length}</span><div class="bar"><i style="width:${(st.i + 1) / liste.length * 100}%"></i></div></div>
+        <div class="kicker">Beceri Atölyesi · ${sv.no}. seviye: ${esc(sv.ad)}</div>
+        <div class="bc-govde"><div class="bc-sol"><div class="bz-soru${q.tip === "sembol" ? " bc-islem" : " bc-tani-soru"}">${q.metin}</div>
+          <p class="bz-yon ek" aria-live="polite"></p><div class="bz-dogru"></div>
+          <div class="bc-yaz" hidden><p class="ek bc-yaz-not">${q.tip === "konum" ? "Yeri işaretiyle yaz: aşağısı eksi, yukarısı artı." : zipVar ? "Kaç zıpladın? Uzaklığı yaz." : "Başlangıçtan say ve uzaklığı yaz."}</p>${keypadHTML({})}</div>
+          <div class="fb" hidden aria-live="polite"></div><div class="bc-alt"></div>
+          <div class="row bc-ileri" hidden><button class="btn primary" data-bc-ileri>${st.i === liste.length - 1 ? "Turu bitir" : "Sonraki soru"}</button></div>
+        </div>${bcKartHTML(sv, true)}</div><div class="row"><button class="btn ghost" data-bc-bitir>Seviyelere dön</button></div></div>`;
+      const yon = $(".bz-yon", root), kutu = $(".bz-dogru", root), yaz = $(".bc-yaz", root), fb = $(".fb", root), txt = $(".kp-txt", root), ekran = $(".kp-ekran", root);
+      const yak = n => $$(".bc-kart li", root).forEach(li => li.classList.toggle("yanik", +li.dataset.satir === n));
+      const yazAc = () => { yaz.hidden = false; ekran.focus({ preventScroll: true }); yaz.scrollIntoView({ block: "nearest", behavior: "smooth" }); };
+      if (ayar().kartOku !== false) SES.konus(q.ses);
+      const ileriHazir = () => { const ileri = $(".bc-ileri", root); ileri.hidden = false;
+        if (st.adimKapandi && !st.adimNot) { st.adimNot = 1; ileri.insertAdjacentHTML("beforebegin", `<div class="bc-not">${robotDer("Harika! Art arda doğru zıpladın. Artık zıplamadan, kafandan say: başlangıçtan sayıya. Kart hep yanında.")}</div>`); }
+        if (st.adimAcildi && !st.adimNot2) { st.adimNot2 = 1; ileri.insertAdjacentHTML("beforebegin", `<div class="bc-not">${robotDer("Birkaç soruda zorlandın. Yeniden birlikte zıplayalım, sonra yine kafandan sayarsın.")}</div>`); }
+        $("[data-bc-ileri]", root).focus({ preventScroll: true }); };
+      // Sonuç kaydı ve kademeli sayaç (zıplama adımı)
+      const kaydet = (res, cevap) => {
+        st.sonuc[st.i] = { r: res, h: hata[0] || null, adim: zipVar ? (adimIlk ? 1 : 0) : null };
+        KAYIT.olay("beceri-soru", { seviye: sv.no, tur: q.tip, bag: q.bag, soru: q.ses, cevap, sonuc: res, hata: hata.length ? hata.join(",") : undefined, adimli: zipVar, sureSn: Math.round((simdi() - t0) / 1000) });
+        const kk = bcKayit.get(), a2 = bcAdimDurum(kk, sv.no), sayan = q.tip !== "iki" && q.tip !== "konum";
+        if (zipVar) { a2.son = [...a2.son, adimIlk && res === 1 ? 1 : 0].slice(-BC_ADIM_KAPAN); if (a2.son.length >= BC_ADIM_KAPAN && a2.son.every(x => x === 1)) { a2.acik = false; a2.nson = []; st.adimKapandi = true; KAYIT.olay("beceri-adim", { seviye: sv.no, durum: "kapandi" }); } }
+        else if (!ad.acik && sayan) { a2.nson = [...a2.nson, res === 1 ? 1 : 0].slice(-BC_ADIM_PENCERE); if (a2.nson.filter(x => x === 0).length >= BC_ADIM_HATA) { a2.acik = true; a2.son = []; a2.nson = []; st.adimAcildi = true; KAYIT.olay("beceri-adim", { seviye: sv.no, durum: "acildi" }); } }
+        kk.adim[sv.no] = a2; kk.son = [...kk.son, q.k].slice(-24); bcKayit.set(kk);
+      };
+      const ovguSec = res => res === 1 ? pick(q.tip === "iki" ? ["Doğru! İki tarafa da baktın.", "Doğru! Kartı iyi kullandın."] : ["Doğru! Başlangıçtan dikkatle saydın.", "Doğru! Acele etmeden saydın.", "Doğru! Kartı iyi kullandın."]) : res === 2 ? pick(["Doğru! İpucunu iyi kullandın.", "Doğru! İkinci denemede buldun, pes etmedin."]) : "Olsun, şimdi birlikte gördük.";
+      // ---- "Mutlak değeri m olan sayılar": iki noktaya dokun
+      if (q.tip === "iki") {
+        const bulunan = new Set(); let yanlis = 0, ipucu = null;
+        const ciz = () => { kutu.innerHTML = uzSvg({ ...cizO, ref: 0, hit: !bitti, ipucu, noktalar: [...bulunan].map(x => ({ x, renk: x < 0 ? "#2364c7" : "#d9480f", etiket: sayiYaz(x) })) });
+          $$(".sd-hit", kutu).forEach(h => { if (bulunan.has(+h.dataset.x)) h.classList.add("on"); h.onclick = () => dokun(+h.dataset.x, h); h.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); dokun(+h.dataset.x, h); } }; }); };
+        const son = res => {
+          bitti = true; [q.m, -q.m].forEach(x => bulunan.add(x)); ipucu = null; ciz(); yak(4);
+          const ovgu = ovguSec(res); fb.hidden = false; fb.className = res === 0 ? "fb show" : "fb ok";
+          fb.innerHTML = `<div><b>${ovgu}</b>${res === 0 ? ` Doğru cevap: <b class="dc">${q.m} ve −${q.m}</b>` : ""}</div>`;
+          $(".bc-alt", root).innerHTML = `<p class="ek">${esc(q.son)}</p>${uzSvg({ ...cizO, ref: 0, yaylar: [...uzYaylar(0, -q.m), ...uzYaylar(0, q.m)] })}`;
+          if (res > 0) SES.konus(`${ovgu} ${q.son}`);
+          kaydet(res, `${q.m},-${q.m}`); ileriHazir();
+        };
+        function dokun(x, h) {
+          if (bitti || bulunan.has(x)) return;
+          if (Math.abs(x) === q.m) { bulunan.add(x); ipucu = null; ciz();
+            if (bulunan.size === 2) return son(yanlis === 0 ? 1 : 2);
+            yon.innerHTML = "<b>Bir tane daha var!</b> 0'ın öbür yanına bak."; SES.konus("Bir tane daha var! Sıfırın öbür yanına bak."); return; }
+          yanlis++; hata.push("iki"); h.classList.add("bad"); setTimeout(() => h.classList.remove("bad"), 500); yak(4);
+          const m = x === 0 ? `0 başlangıç noktası. 0'dan ${q.m} zıplama uzaktaki sayıları bul.` : `${sayiYaz(x)} sayısı 0'a ${Math.abs(x)} birim uzakta. ${q.m} birim uzaktakileri bul: biri sağda, biri solda.`;
+          if (yanlis >= 2) return son(0);
+          fb.hidden = false; fb.className = "fb hint"; fb.innerHTML = `<div><b>Henüz değil.</b> ${esc(m)}</div>`; SES.konus(m);
+        }
+        yon.innerHTML = "Sayı doğrusunda iki sayıya dokun."; ciz();
+      } else {
+        // ---- Zıplama adımı
+        const z = { faz: zipVar ? "bas" : "yok", pos: null, yaylar: [], ust: 0, ipucu: null };
+        const refYazi = q.tip === "ref" ? q.refAd : "0";
+        const ciz = () => {
+          kutu.innerHTML = uzSvg({ ...cizO, ref: z.faz === "bas" ? null : q.ref, pisi: z.pos, yaylar: z.yaylar, yeni: true, hit: z.faz === "bas" || z.faz === "zipla", ipucu: z.ipucu,
+            noktalar: z.faz === "yok" && q.tip !== "konum" && q.v !== q.ref ? [{ x: q.v, renk: q.notr ? "#1f9e85" : q.v < 0 ? "#2364c7" : "#d9480f" }] : [] });
+          $$(".sd-hit", kutu).forEach(h => { h.onclick = () => zDokun(+h.dataset.x, h); h.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); zDokun(+h.dataset.x, h); } }; });
+        };
+        const zYanlis = (h, adim, n, m) => { adimIlk = false; z.ust++; if (!hata.includes(adim)) hata.push(adim); h.classList.add("bad"); setTimeout(() => h.classList.remove("bad"), 500); yak(n);
+          if (z.ust >= 2) z.ipucu = adim === "baslangic" ? q.ref : z.pos + Math.sign(q.v - z.pos);
+          yon.innerHTML = `<b>Kartın ${n}. satırına bak.</b> ${esc(m)}`; SES.konus(`Kartın ${n}. satırına bak. ${m}`);
+          if (z.ust >= 2) { const hh = h; setTimeout(() => { if (hh.isConnected) ciz(); }, 520); } };
+        const zipBitti = () => { z.faz = "bitti"; z.ipucu = null; ciz();
+          KAYIT.olay("beceri-adim-sec", { seviye: sv.no, adim: "zipla", sonuc: adimIlk ? 1 : 2 });
+          yon.innerHTML = q.d === 0 ? "<b>Zaten sayıdasın:</b> hiç zıplamadın. Uzaklığı yaz." : "<b>Geldin!</b> Şimdi zıplamaları say ve uzaklığı yaz.";
+          SES.konus(q.d === 0 ? "Zaten sayıdasın, hiç zıplamadın. Uzaklığı yaz." : "Geldin! Şimdi zıplamaları say ve uzaklığı yaz."); yak(2); yazAc(); };
+        function zDokun(x, h) {
+          if (bitti) return;
+          if (z.faz === "bas") {
+            if (x !== q.ref) return zYanlis(h, "baslangic", 1, q.tip === "ref" ? `Başlangıç noktası ${refYazi}. Ona dokun.` : "Sayı doğrusunda başlangıç 0'dır. Sıfıra dokun.");
+            z.faz = "zipla"; z.pos = q.ref; z.ust = 0; z.ipucu = null; yak(1);
+            if (q.v === q.ref) return zipBitti();
+            ciz(); yon.innerHTML = `<b>2.</b> Şimdi <b>${esc(lab(q.v))}</b> noktasına kadar birer birer zıpla.`; SES.konus("Şimdi oraya kadar birer birer zıpla."); return;
+          }
+          if (z.faz !== "zipla") return;
+          const yonDogru = Math.sign(x - z.pos) === Math.sign(q.v - z.pos);
+          if (Math.abs(x - z.pos) !== 1 || !yonDogru) return zYanlis(h, "zipla", 2, x === z.pos ? "Pisi zaten orada. Bir sonraki noktaya dokun." : !yonDogru ? `${lab(q.v)} öbür tarafta. Ona doğru zıpla.` : "Birer birer zıpla: her zıplama 1 birim. Hemen yanındaki noktaya dokun.");
+          z.yaylar.push([z.pos, x]); z.pos = x; z.ust = 0; z.ipucu = null; yak(2);
+          if (x === q.v) return zipBitti();
+          ciz();
+        }
+        if (z.faz === "bas") { yon.innerHTML = "<b>1.</b> Önce başlangıcı bul ve ona dokun."; ciz(); }
+        else { ciz(); yon.innerHTML = q.tip === "konum" ? "" : q.tip === "ref" ? `Başlangıç: ${esc(refYazi)}.` : ""; yazAc(); }
+        // ---- Cevap (tuş takımı)
+        const yazCiz = () => { txt.textContent = buf.replace(/^-/, "−"); };
+        const bitir = res => {
+          bitti = true; buf = String(beklenen); yazCiz(); ekran.classList.remove("yanlis"); ekran.classList.add(res === 0 ? "goster" : "dogru");
+          $$(".kp-k, .kp-ok", root).forEach(b => b.disabled = true); yak(q.tip === "konum" ? 1 : 2);
+          const sq = $(".bz-soru .bc-soru", root); if (sq) { sq.innerHTML = String(q.d); sq.classList.add("tamam"); }
+          const ovgu = ovguSec(res); fb.hidden = false; fb.className = res === 0 ? "fb show" : "fb ok";
+          fb.innerHTML = `<div><b>${ovgu}</b>${res === 0 ? ` Doğru cevap: <b class="dc">${sayiYaz(beklenen)}${q.birim && q.tip !== "konum" ? " " + q.birim : ""}</b>` : ""}</div>`;
+          if (z.faz !== "bitti") { z.faz = "bitti"; z.pos = null; }
+          kutu.innerHTML = "";
+          $(".bc-alt", root).innerHTML = `<p class="ek">${esc(q.son)}</p>${uzSvg({ ...cizO, ref: q.ref, yaylar: uzYaylar(q.ref, q.v), noktalar: q.v !== q.ref ? [{ x: q.v, renk: q.notr ? "#1f9e85" : q.v < 0 ? "#2364c7" : "#d9480f", etiket: q.tip === "konum" ? sayiYaz(q.v) : `${q.d} zıplama` }] : [] })}`;
+          if (res > 0) SES.konus(`${ovgu} ${balonOku(q.son)}`);
+          kaydet(res, beklenen); ileriHazir();
+        };
+        const kontrol = () => {
+          if (bitti) return;
+          if (!buf || buf === "-") { fb.hidden = false; fb.className = "fb hint"; fb.innerHTML = "<div><b>Önce cevabını yaz.</b> Tuşlara dokunarak sayıyı yaz.</div>"; return; }
+          const v = parseInt(buf, 10);
+          if (v === beklenen) return bitir(tries === 0 ? 1 : 2);
+          let h, n, m;
+          if (q.tip === "konum") { n = 1;
+            if (v === -q.v && q.v < 0) { h = "yer"; m = `Bu soru uzaklığı değil, yeri soruyor. ${q.bag === "kat" ? "Zeminin aşağısı eksidir." : "Yer yüzeyinin altı eksidir."}`; }
+            else if (v === -q.v) { h = "yon"; m = "Yukarı gittiyse artı. Zeminin yukarısı artıdır."; }
+            else { h = "sayi"; m = `Başlangıç 0. ${q.bag === "kat" ? "Kaç kat gittiğine" : "Kaç metre altında olduğuna"} bir daha bak.`; } }
+          else if (v === -q.d && q.d > 0) { h = "eksi"; n = 4; m = "Uzaklık hiç eksi olmaz. Zıplama sayısını eksisiz yaz."; }
+          else if (q.tip === "ref" && q.ref !== 0 && v === q.v) { h = "konum"; n = 1; m = `${q.v} gram paketin kendi kütlesi. Soru hata miktarını soruyor: ${q.ref}'den say.`; }
+          else { h = "sayma"; n = 2; m = v === q.d + 1 ? "Başlangıç noktasını sayma; yalnız zıplamaları say." : `Başlangıçtan (${refYazi}) sayıya kadar zıplamaları bir daha say.`; }
+          hata.push(h); tries++; ekran.classList.add("shake", "yanlis"); setTimeout(() => ekran.classList.remove("shake"), 400); yak(n);
+          if (tries >= 2) return bitir(0);
+          fb.hidden = false; fb.className = "fb hint"; fb.innerHTML = `<div><b>Henüz değil.</b> ${esc(m)}</div><div class="ek">Kartta yanan satıra bak, sonra yeniden yaz.</div>`;
+          SES.konus(m); temizle = true;
+        };
+        const bas = t => {
+          if (bitti) return;
+          if (t === "ok") return kontrol();
+          if (temizle) { temizle = false; buf = ""; }
+          if (t === "sil") buf = buf.slice(0, -1);
+          else if (t === "−" || t === "-") buf = buf.startsWith("-") ? buf.slice(1) : "-" + buf;
+          else if (/^\d$/.test(t) && buf.replace("-", "").length < 3) buf = (buf === "0" ? "" : buf === "-0" ? "-" : buf) + t;
+          ekran.classList.remove("yanlis"); yazCiz();
+        };
+        $$(".kp-k[data-k=',']", root).forEach(b => b.remove());
+        $(".kp-tus", root).addEventListener("click", e => { const b = e.target.closest("[data-k]"); if (b && !b.disabled) bas(b.dataset.k); });
+        ekran.addEventListener("keydown", e => { const m = { Enter: "ok", Backspace: "sil" }[e.key] || e.key; if (/^[\d\-−]$/.test(m) || m === "ok" || m === "sil") { e.preventDefault(); bas(m); } });
+        ekran.addEventListener("click", () => ekran.focus());
+      }
+      $("[data-bc-ileri]", root).onclick = () => { SES.dur(); if (st.i < liste.length - 1) { st.i++; ciz(); root.scrollIntoView({ block: "start", behavior: "smooth" }); } else turSonu(); };
+      $("[data-bc-bitir]", root).onclick = () => { SES.dur(); bcAna(root); };
     };
     // Kelimeden sayıya (Artı ve eksi gerçek hayatta, 7 Aralık 2026): kademeli adım "… kelimesi hangi işareti verir?" (sıfırda yok), sonra tuşla tam sayı.
     // Yanlışın adımı: kelime (işaret ters ya da işaretsiz yazdı), sifir (başlangıç çizgisi 0), sayi (sayı yanlış). Doğruda sayı doğrusunda yeri.
@@ -1158,7 +1422,7 @@
       bcKayit.set(kk); renderNav();
       KAYIT.olay("beceri-tur", { seviye: sv.no, dogru: d, ilk: c(1), toplam: n, sureDk: Math.round((simdi() - st.t0) / 6000) / 10, hatalar: Object.keys(hs).length ? hs : undefined });
       const sonraki = BC_SEV[si + 1], oran = d / n;
-      const HATA_AD = { tani: "sayıyı işaretiyle görmek", kelime: "kelimeden işareti bulmak (kartın 1. ve 2. satırı)", sifir: "başlangıç çizgisi: sıfır (3. satır)", sayi: "sayıyı ifadeden okumak", cevir: "çıkarmayı çevirmek (1. satır)", islem: "toplama mı çıkarma mı (2. ve 3. satır)", isaret: "sonucun işareti", hesap: "hesap" };
+      const HATA_AD = { tani: "sayıyı işaretiyle görmek", kelime: "kelimeden işareti bulmak (kartın 1. ve 2. satırı)", sifir: "başlangıç çizgisi: sıfır (3. satır)", sayi: "sayıyı ifadeden okumak", cevir: "çıkarmayı çevirmek (1. satır)", islem: "toplama mı çıkarma mı (2. ve 3. satır)", isaret: "sonucun işareti", hesap: "hesap", baslangic: "önce başlangıcı bulmak (kartın 1. satırı)", zipla: "birer birer zıplamak (2. satır)", sayma: "zıplamaları saymak (2. satır)", eksi: "uzaklık hiç eksi olmaz (4. satır)", konum: "hedeften saymak (1. satır)", yer: "yer mi, uzaklık mı (1. satır)", yon: "yukarısı artı (1. satır)", sayi: "sayıyı sorudan okumak", iki: "iki cevabı bulmak: sağda ve solda (4. satır)" };
       const enCok = Object.entries(hs).sort((a, b) => b[1] - a[1])[0];
       const mesaj = yeniAcildi ? (sonraki ? `Harika! ${sv.ad} seviyesini geçtin, ${sonraki.no}. seviye açıldı: ${sonraki.ad}.` : bcTanim(S.bc.id).bitis)
         : oran >= BC_ESIK ? (si2.tur < BC_MIN_TUR ? "Çok iyi! Bir tur daha böyle yaparsan sonraki seviye açılacak." : "Çok iyi! Kuralı dikkatle uyguladın.")

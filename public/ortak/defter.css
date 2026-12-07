@@ -2057,3 +2057,20 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .topic.alt[disabled] { opacity: .55; }
 .bc-kart-alt { display: block; color: var(--muted); font-size: .82em; font-weight: 600; }
 .bc-kart-bas b + .bc-kart-alt { margin-left: auto; }
+
+/* Uzaklığı zıplayarak say (Beceri Atölyesi, u1k3'ün önünde; 7 Aralık 2026) */
+.bz-yay { fill: none; stroke-width: 3; stroke-linecap: round; }
+.bz-yay.sol { stroke: var(--neg); }
+.bz-yay.sag { stroke: var(--pos); }
+.bz-yay.yeni { stroke-dasharray: 1; stroke-dashoffset: 1; animation: bc-yuru .45s ease-out forwards; }
+.bz-ref { fill: none; stroke: #f2c14e; stroke-width: 4; }
+.sd-num.bz-num { fill: var(--ink); }
+.sd-num.bz-kucuk { font-size: 14px; }
+.sd-num.bz-refnum { font-weight: 800; text-decoration: underline; text-decoration-color: #f2c14e; }
+.bz-mut { font-weight: 800; letter-spacing: .04em; }
+.bz-yon { min-height: 1.4em; margin: .4rem 0 0; }
+.bz-yon:empty { display: none; }
+.bz-ipucu .sd-ring { fill: #f2c14e; animation: bz-nabiz 1s ease-in-out infinite; }
+@keyframes bz-nabiz { 0%, 100% { opacity: .25; } 50% { opacity: .8; } }
+.bz-sd .bz-pisi { pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { .bz-yay.yeni { animation: none; stroke-dashoffset: 0; } .bz-ipucu .sd-ring { animation: none; opacity: .6; } }
