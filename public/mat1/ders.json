@@ -4,7 +4,7 @@
  "sinif": "7. Sınıf",
  "donem": "1. Dönem",
  "animasyon": true,
- "beceriler": [{"id": "isaret", "botKonu": "u1k1", "once": "u1k1", "ad": "Artı ve eksi gerçek hayatta", "hazirlikKalsin": true, "izle": {"konu": "u1k6", "seviye": {"2": [0, 1]}}}, {"id": "toplama", "botKonu": "u1k6", "once": "u1k6", "ad": "Toplama ve Çıkarma", "izle": {"konu": "u1k6", "seviye": {"1": [2], "2": [3], "3": [4], "4": [3, 4]}}}],
+ "beceriler": [{"id": "isaret", "botKonu": "u1k1", "once": "u1k1", "ad": "Artı ve eksi gerçek hayatta", "hazirlikKalsin": true}, {"id": "toplama", "botKonu": "u1k6", "once": "u1k6", "ad": "Toplama ve Çıkarma", "izle": {"konu": "u1k6", "seviye": {"0": [0, 1], "1": [2], "2": [3], "3": [4], "4": [3, 4]}}}],
   "dedektif": {"sonra": "u1k6", "ad": "İşlem Dedektifi", "botKonu": "u1k6"},
   "tekrarYok": true,
  "ogrenSade": true,

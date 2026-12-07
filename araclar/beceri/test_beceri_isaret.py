@@ -1,10 +1,10 @@
 """Matematik Beceri Atölyesi — u1k1 becerisi "Artı ve eksi gerçek hayatta" testi (Playwright; 7 Aralık 2026).
 Önce: cd public && python3 -m http.server 8765 &
 Kullanım: python3 araclar/beceri/test_beceri_isaret.py
-Denetler: #beceri-isaret açılır; kart (eksi/artı kelimeleri, başlangıç çizgisi, ★); 2 seviye (1 Kelimeden sayıya, 2 Sayıyı tanı); menüde satır
+Denetler: #beceri-isaret açılır; kart (eksi/artı kelimeleri, başlangıç çizgisi); 1 seviye (Kelimeden sayıya; Sayıyı tanı toplamanın 0. seviyesi); menüde satır
 u1k1'in önünde; ilk girişte Pisi anlatıyor; kademeli adım ("… hangi işareti verir?"), yanlışta kartın satırı; tuşla cevap, hata teşhisi
-(kelime / sifir / sayi); sayı doğrusunda yer; tur sonu ve seviye açılması; 2. seviyede u1k6 animasyonu ve Sayıyı tanı turu; eski toplama kaydının
-0. seviyesi taşınır; olaylarda bc=isaret; robot u1k1 bağlamıyla; başlık düğmesi sıradaki beceriye; Veli Paneli; konsol hatası yok."""
+(kelime / sifir / sayi); sayı doğrusunda yer; tur sonu, beceri tamam ve tekrar zamanı; kaydının
+olaylarda bc=isaret; robot u1k1 bağlamıyla; başlık düğmesi sıradaki beceriye; Veli Paneli; konsol hatası yok."""
 import json, re, sys
 from playwright.sync_api import sync_playwright
 
@@ -71,9 +71,9 @@ with sync_playwright() as pw:
     ok("başlık düğmesi → #beceri-isaret", page.url.endswith("#beceri-isaret"), page.url)
     ok("başlık: Artı ve Eksi Gerçek Hayatta", "Artı ve Eksi" in page.inner_text(".konu-head h2"))
     kt = page.inner_text(".panel .bc-kart")
-    ok("kart: eksi kelimeleri, artı kelimeleri, başlangıç çizgisi, ★ satırı (4 satır)", page.locator(".panel .bc-kart li").count() == 4 and "borç" in kt and "borcunu ödedi" in kt and "başlangıç çizgisi" in kt and "İşaret sayının parçasıdır" in kt, kt[:200])
+    ok("kart: eksi kelimeleri, artı kelimeleri, başlangıç çizgisi (3 satır, ★ yok)", page.locator(".panel .bc-kart li").count() == 3 and "borç" in kt and "borcunu ödedi" in kt and "başlangıç çizgisi" in kt and "İşaret sayının parçasıdır" not in kt, kt[:200])
     ok("kart alt başlığı 'Artı ve eksi sayılarda'", "Artı ve eksi sayılarda" in kt)
-    ok("2 seviye, yalnız 1. açık", page.locator(".sev-kart").count() == 2 and page.locator("[data-bsev]").count() == 1 and page.locator("[data-bsev='1']").count() == 1)
+    ok("1 seviye, açık", page.locator(".sev-kart").count() == 1 and page.locator("[data-bsev]").count() == 1 and page.locator("[data-bsev='1']").count() == 1)
     ok("altta öbür beceriye bağlantı (Toplama), Dedektif bağlantısı yok", page.locator(".dt-bag a[href='#beceri']").count() == 1 and page.locator(".dt-bag a[href='#dedektif']").count() == 0)
 
     # ---- 1. seviye: ilk girişte Pisi anlatıyor
@@ -112,23 +112,8 @@ with sync_playwright() as pw:
     ok("küçük sayılarda sayı doğrusu çizildi", sayi_dogrusu_goruldu)
     page.wait_for_timeout(300)
     k = kayit(page)
-    ok("tur sonu: 1. seviye geçti, 2. seviye açıldı", k["sev"]["1"]["gecti"] and page.locator("[data-yeni]").count() == 1, str(k.get("sev")))
+    ok("tur sonu: seviye geçti, beceri tamam → tekrar zamanı kuruldu", k["sev"]["1"]["gecti"] and k.get("tekrar"), str(k))
     ok("hata adımı kayıtta (kelime ya da sifir)", any(h in (k["sev"]["1"]["turlar"][0].get("h") or {}) for h in ("kelime", "sifir")), str(k["sev"]["1"]["turlar"][0]))
-
-    # ---- 2. seviye: Sayıyı tanı (ilk girişte u1k6 animasyonu)
-    page.click("[data-yeni]"); page.wait_for_timeout(800)
-    ok("Sayıyı tanı: ilk girişte u1k6 animasyonu (1 / 2)", page.locator(".bc-izle #bcIz .iz-sahne").count() == 1 and "1 / 2" in page.inner_text(".bc-izle .kicker"), page.inner_text("#panel")[:120])
-    iz_soru(page, "q-isr"); page.click("[data-bi-ileri]"); iz_soru(page, "q-3")
-    page.click("[data-bi-ileri]"); page.wait_for_timeout(400)
-    ok("2. seviye kicker ve kart ★ satırı", "2. SEV" in page.inner_text(".bc-stage .kicker").upper() and page.locator(".bc-kart li[data-satir='0']").count() == 1)
-    for i in range(8):
-        if page.locator(".bc-toklar.dokun").count():
-            for j in page.evaluate("[...document.querySelectorAll('.bc-tok:not(.bc-tok-op)')].map(b => b.dataset.tok)"):
-                page.click(f".bc-tok[data-tok='{j}']"); page.wait_for_timeout(100)
-        else: page.locator(".bc-opts .opt[data-td='1']").click()
-        page.wait_for_timeout(200); page.click("[data-bc-ileri]"); page.wait_for_timeout(250)
-    k = kayit(page)
-    ok("Sayıyı tanı turu: 8/8, seviye geçti, beceri tamam → tekrar zamanı kuruldu", k["sev"]["2"]["turlar"][0]["d"] == 8 and k["sev"]["2"]["gecti"] and k.get("tekrar"), str(k.get("tekrar")))
     ok("tur sonu mesajı: 'artıyı ve eksiyi her yerde'", "her yerde" in page.inner_text("#panel"))
     page.goto(f"{URL}/mat1/#u1k1"); page.wait_for_timeout(800)
     ok("menüde Artı ve eksi ✓", page.locator(".yan-tam .topic.beceri[data-beceri='isaret'] .tik-tamam").count() == 1)
@@ -146,12 +131,6 @@ with sync_playwright() as pw:
     ev = olaylar(page); bs = [e for e in ev if e["olay"] == "beceri-soru"]
     ok("beceri-soru olaylarında bc=isaret, kelime sorusunda tur/kelime alanı", bs and all(e.get("bc") == "isaret" for e in bs) and any(e.get("tur") == "kelime" and e.get("kelime") for e in bs))
     ok("beceri-adim-sec adim=kelime", any(e["olay"] == "beceri-adim-sec" and e.get("adim") == "kelime" for e in ev))
-
-    # ---- Eski toplama kaydındaki 0. seviye taşınır
-    page.evaluate("""() => { localStorage.removeItem('ela7:mat1:beceri-isaret'); localStorage.setItem('ela7:mat1:beceri', JSON.stringify({sev: {0: {turlar: [{t:1,d:8,n:8,i:8}], gecti: true}}, anlat: {0: true}})); }""")
-    page.goto(f"{URL}/mat1/#u1k1"); page.wait_for_timeout(500); page.goto(f"{URL}/mat1/#beceri-isaret"); page.wait_for_timeout(800)
-    k = kayit(page)
-    ok("eski 'Sayıyı tanı' kaydı 2. seviyeye taşındı; 1. seviye açık, beceri tamam değil", k["sev"].get("2", {}).get("gecti") and page.locator("[data-bsev='1']").count() == 1 and page.locator(".yan-tam .topic.beceri[data-beceri='isaret'] .tik-tamam").count() == 0, str(k))
 
     # ---- Dar ekran
     page.set_viewport_size({"width": 390, "height": 800}); page.click("[data-bsev='1']"); page.wait_for_timeout(500)

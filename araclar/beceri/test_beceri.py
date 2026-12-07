@@ -111,9 +111,46 @@ with sync_playwright() as pw:
     ok("başlık düğmesi sıradaki beceriyi açar (kayıt yok → Artı ve eksi, #beceri-isaret), düğme seçili", page.url.endswith("#beceri-isaret") and page.get_attribute(".head-actions a[href='#beceri']", "aria-pressed") == "true", page.url)
     page.goto(f"{URL}/mat1/#u1k6"); page.wait_for_timeout(500); page.goto(f"{URL}/mat1/#beceri"); page.wait_for_timeout(800)
     ok("#beceri: Toplama ve çıkarma; kural kartı 4 satır (★ + 3 adım)", "Toplama" in page.inner_text(".konu-head h2") and page.locator(".panel .bc-kart li").count() == 4)
-    ok("4 seviye (Sayıyı tanı u1k1 becerisine taşındı), yalnız 1. açık", page.locator(".sev-kart").count() == 4 and page.locator("[data-bsev]").count() == 1 and page.locator("[data-bsev='1']").count() == 1)
+    ok("5 seviye (0 Sayıyı tanı dahil), yalnız 0. açık", page.locator(".sev-kart").count() == 5 and page.locator("[data-bsev]").count() == 1 and page.locator("[data-bsev='0']").count() == 1)
     ok("kartta ★ satırı: işaret sayının parçası", "İşaret sayının parçasıdır" in page.inner_text(".panel .bc-kart"))
     ok("altta öbür beceriye bağlantı (Artı ve eksi)", page.locator(".dt-bag a[href='#beceri-isaret']").count() == 1)
+    # ---- Seviye 0: Sayıyı tanı (tek tur, hepsi doğru; ilk soruda bir yanlış)
+    ok("animasyonlu seviyede '▶ Önce izle' düğmesi", page.locator("[data-bizle='0']").count() == 1)
+    page.click("[data-bsev='0']"); page.wait_for_timeout(800)
+    ok("ilk girişte Pisi anlatıyor yerine seviyenin animasyonu (u1k6 1. bölüm) kendiliğinden başlar", page.locator(".bc-izle #bcIz .iz-sahne svg[data-robot='ic']").count() == 1 and page.locator(".bc-izle [data-iz=baslat]").count() == 0 and "1 / 2" in page.inner_text(".bc-izle .kicker"), page.inner_text("#panel")[:160])
+    ok("sahnede Pisi oynarken köşedeki robot gizli", page.evaluate("getComputedStyle(document.querySelector('#bcIz .iz-robot')).display") == "none")
+    iz_soru(page, "q-isr")
+    ok("1. bölüm sorusu doğru → 'Sonraki bölüm'", "doğru" in page.inner_text("#bcIz .iz-geri").lower() and page.locator("[data-bi-ileri]:visible").inner_text() == "Sonraki bölüm")
+    page.click("[data-bi-ileri]"); iz_soru(page, "q-3")
+    ok("2. bölümden sonra 'Tura başla', kayıt: anlatıldı", page.locator("[data-bi-ileri]:visible").inner_text() == "Tura başla" and kayit(page).get("anlat", {}).get("0") is True)
+    ok("olay beceri-izle (seviye 0, neden ilk, iki bölüm)", [ (e.get("izBolum"), e.get("neden")) for e in olaylar(page) if e["olay"] == "beceri-izle"] == [(1, "ilk"), (2, "ilk")], str([e for e in olaylar(page) if e["olay"] == "beceri-izle"]))
+    page.click("[data-bi-ana]"); page.wait_for_timeout(400)
+    page.click("[data-banlat='0']"); page.wait_for_timeout(400)
+    ok("'Pisi anlatsın' ekranı (fosforlu söz, kartın ★ satırı yanar)", page.locator(".bc-anlat").count() == 1 and page.locator(".bc-anlat-metin mark").count() >= 0 and page.get_attribute(".bc-kart li.yanik", "data-satir") == "0")
+    page.wait_for_timeout(5000)
+    ok("anlatım cümle cümle ilerler ve sonda 'Tura başla' çıkar", page.locator("[data-an-tur]:visible").count() == 1 and page.locator(".bc-anlat-nokta span.gecti").count() == 5 and page.evaluate("window.__soz.length") >= 5, str(page.evaluate("window.__soz.slice(0,6)")))
+    page.click("[data-an-tur]"); page.wait_for_timeout(400)
+    ilk_yanlis_yapildi = False
+    for i in range(8):
+        if page.locator(".bc-toklar.dokun").count():
+            if not ilk_yanlis_yapildi:
+                page.locator(".bc-tok-op").first.click(); page.wait_for_timeout(200)
+                ok("Sayıyı tanı: işlem işaretine dokununca uyarı", "işlem işareti" in page.inner_text(".fb")); ilk_yanlis_yapildi = True
+            for j in page.evaluate("[...document.querySelectorAll('.bc-tok:not(.bc-tok-op)')].map(b => b.dataset.tok)"):
+                page.click(f".bc-tok[data-tok='{j}']"); page.wait_for_timeout(120)
+            if i == 0: ok("dokunulan sayı kapsüle döner (işaretsiz artıda soluk +)", page.locator(".bc-tok .bc-kap").count() == 2)
+        else:
+            page.locator(".bc-opts .opt[data-td='1']").click()
+        page.wait_for_timeout(200)
+        ok_ = page.locator(".bc-donusum .bc-kap").count() == 2
+        if i == 0: ok("cevaptan sonra kapsül satırı ve Pisi", ok_ and page.locator(".bc-donusum .bc-pisi").count() == 1)
+        page.click("[data-bc-ileri]"); page.wait_for_timeout(250)
+    k0 = kayit(page)["sev"]["0"]["turlar"][0]
+    ok("Sayıyı tanı turu kaydedildi", k0["n"] == 8 and k0["d"] >= 7, str(k0))
+    page.click("[data-ana]"); page.wait_for_timeout(300)
+    page.evaluate("""() => { const k = JSON.parse(localStorage.getItem('ela7:mat1:beceri')); k.sev['0'].gecti = true; localStorage.setItem('ela7:mat1:beceri', JSON.stringify(k)); }""")
+    page.goto(f"{URL}/mat1/#u1k1"); page.wait_for_timeout(500); page.goto(f"{URL}/mat1/#beceri"); page.wait_for_timeout(800)
+    ok("0. seviye geçilince 1. seviye açık", page.locator("[data-bsev='1']").count() == 1)
 
     # ---- Tur 1, seviye 1
     for _ in range(8):   # 8 sorunun 2'si farklı işaretli (7 Aralık): ilk soru aynı işaretli gelene kadar turu yeniden başlat

@@ -200,7 +200,7 @@ with sync_playwright() as pw:
     ok("satır dedektif turunu açar (karışık seviye)", page.url.endswith("#dedektif") and "3. seviye" in page.text_content(".dt-stage .kicker"))
     page.goto(f"{URL}/mat1/#beceri"); page.wait_for_timeout(800)
     ok("Beceri sayfasında 'Konudan sonra: İşlem Dedektifi' bağlantısı", page.locator(".dt-bag a[href='#dedektif']").count() == 1 and "Konudan sonra" in page.inner_text(".dt-bag"))
-    ok("Beceri açıkken menüde 4 seviye satırı (Sayıyı tanı u1k1 becerisinde)", page.locator(".yan-alt [data-bsevgit]").count() == 4)
+    ok("Beceri açıkken menüde 5 seviye satırı", page.locator(".yan-alt [data-bsevgit]").count() == 5)
 
     # ---- Dar ekran
     page.goto(f"{URL}/mat1/#dedektif"); page.wait_for_timeout(700)

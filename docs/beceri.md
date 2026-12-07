@@ -126,12 +126,11 @@ Ela'nın baştan çalışma sırası: önce tam sayı hattı u1k1 → u1k3 → u
   - **1. seviye Kelimeden sayıya:** 8 ifade (4 eksi, 3 artı, 1 sıfır; üretici İşlem Dedektifi'nin 0. seviyesiyle ortak `dtTaniUret`). Kademeli adım "‹kelime› hangi işareti verir?"
     (sıfırda yok; 6 art arda → kapanır, kapalıyken 4'te 2 yanlış → açılır), sonra tuşla tam sayı. Hata: `kelime` (işaret ters), `sifir`, `sayi`. Doğruda kapsül;
     konum ifadesinde sayı doğrusunda nokta (|sayı| ≤ 12), değişim ifadesinde (`degisim: true`: düştü, kazandı…) nokta yok, "Bu bir değişim" notu (uzman kontrolü: değişimi konum gibi göstermesin).
-  - **2. seviye Sayıyı tanı:** toplama becerisinin eski 0. seviyesi buraya taşındı (ilk girişte u1k6 animasyonunun 1–2. bölümü). Eski kayıttaki 0. seviye bir kez 2. seviyeye taşınır.
-    Toplama becerisi artık 1. seviyeden başlar (1. seviye kendiliğinden açık).
-  - Beceri tamam = iki seviye de geçildi (toplamada son seviye). Tekrar zamanı 3 → 10 → 30 gün. "Önce birlikte bakalım" yerine "Pisi bir daha anlatsın".
+  - **Sayıyı tanı burada değil** (7 Aralık sabah, Kemal uzman önerisini onayladı): işlem görülmeden çift eksi yük bindiriyordu; toplama becerisinin 0. seviyesi olarak kaldı.
+    Orada ilk iki soru kolay (3 + (−5)); sarı çerçeve sorusunda ikinci artı sayı parantezli ((+3)), "5 − 3"teki iki doğru cevap olmasın. Kartta ★ satırı yok.
+  - Tek seviye; beceri tamam = 1. seviye geçildi. Tekrar zamanı 3 → 10 → 30 gün. "Önce birlikte bakalım" yerine "Pisi bir daha anlatsın".
   - `hazirlikKalsin: true`: u1k1'in Hazır mısın?'ı (sayı doğrusu, karşılaştırma, fark) kalır; beceri başka şeyi hazırlıyor.
 - **Düzeltilen eski hata:** `bcKayit.get()` `anlat` alanını döndürmüyordu; "Pisi anlatıyor" her girişte yeniden açılıyor ve tur sonunda kayıt siliniyordu. Artık yalnız ilk girişte.
 - Ortak üreticide ifadeler netleşti ("X TL gider yazıldı", "X TL alacağı var", "X TL kâr etti", "0 °C (sıfır derece)"); "0 °C'un" → "0 °C'nin" (Dedektif dahil).
 - **Test:** `python3 araclar/beceri/test_beceri_isaret.py`; `test_beceri.py` 1. ve 2. seviyede ilk soru türünü tura yeniden başlayarak seçiyor (8 sorunun 2'si öbür türden olduğu için eskiden ara sıra düşüyordu).
-- **Uzman kontrolünde açık kalanlar (Kemal'e soruldu):** Sayıyı tanı'nın u1k1 öncesinde değil toplama becerisinin başında olması önerildi (işlem görülmeden çift eksi yükü);
-  parantezsiz "5 − 3"te sarı çerçeve sorusu; dikey bağlamlarda dikey sayı doğrusu.
+- **Uzman kontrolünden açık kalan:** dikey bağlamlarda (deniz, kat, termometre) dikey sayı doğrusu.

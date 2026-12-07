@@ -549,13 +549,13 @@
   const BC_TUR = 8, BC_ESIK = 0.75, BC_TAKILDI = 2, BC_MIN_TUR = 1, BC_ADIM_KAPAN = 6, BC_ADIM_PENCERE = 4, BC_ADIM_HATA = 2;
   // Birden çok beceri (7 Aralık 2026): ders.json "beceriler": [{id, once, ad, botKonu, izle?}] (eski tek "beceri" = id "toplama").
   // Adres: toplama → #beceri (eski adres), öbürleri → #beceri-<id>. Kayıt: ela7:<kod>:beceri (toplama), ela7:<kod>:beceri-<id>.
-  // Etkin beceri S.bc; BC_SEV / BC_KART / BC_ANLAT onun tanımına bağlanır (bcSec). "Sayıyı tanı" 7 Aralık'ta toplamadan u1k1 becerisine taşındı.
+  // Etkin beceri S.bc; BC_SEV / BC_KART / BC_ANLAT onun tanımına bağlanır (bcSec). "Sayıyı tanı" toplamanın 0. seviyesi (7 Aralık uzman önerisi: işlemle birlikte).
   const BCL = () => S.ders.beceriler || (S.ders.beceri ? [{ id: "toplama", ...S.ders.beceri }] : []);
   const bcHash = id => id === "toplama" ? "beceri" : `beceri-${id}`;
   const bcBul = id => BCL().find(b => b.id === id) || BCL()[0];
   const bcHashId = h => h === "beceri" ? (BCL().find(b => b.id === "toplama") || BCL()[0] || {}).id : /^beceri-/.test(h) && BCL().some(b => b.id === h.slice(7)) ? h.slice(7) : null;
   const BC_TANI = { no: 0, ad: "Sayıyı tanı", ornek: "−8 − (−6) işleminde sayılar −8 ve −6", aciklama: "Hesap yok. İşaret sayının parçasıdır; işaretsiz sayı artıdır.", satir: [0], tani: true };
-  const BC_SEV_TOPLAMA = [
+  const BC_SEV_TOPLAMA = [BC_TANI,
     { no: 1, ad: "Aynı işaret", ornek: "(−3) + (−4)", aciklama: "İki sayının işareti aynı. Topla, işareti koru. Arada farklı işaretli soru da gelir: dikkatle bak!", satir: [2, 3] },
     { no: 2, ad: "Farklı işaret", ornek: "(−7) + 3", aciklama: "İşaretler farklı. İşaretsiz bak: büyükten küçüğü çıkar, büyüğün işaretini koy. Arada aynı işaretli soru da gelir.", satir: [2, 3] },
     { no: 3, ad: "Çıkarmayı çevir", ornek: "5 − (−2)", aciklama: "Önce çıkarmayı toplamaya çevir, sonra kurala bak.", satir: [1, 2, 3] },
@@ -567,23 +567,21 @@
     { n: 2, b: "İşaretler aynıysa topla.", k: "İşareti koru.", o: "(−3) + (−4) = −7" },
     { n: 3, b: "İşaretler farklıysa işaretsiz bak, büyükten küçüğü çıkar.", k: "Büyüğün işaretini koy.", o: "(−7) + 3 = −4" }
   ];
-  // Artı ve eksi gerçek hayatta (u1k1'in önünde): kelimeden sayıya + sayıyı tanı. Kelimeler u1k1 kartıyla (kitap s. 20) ve Dedektifin kartıyla aynı.
+  // Artı ve eksi gerçek hayatta (u1k1'in önünde): kelimeden sayıya. Kelimeler u1k1 kartıyla (kitap s. 20) ve Dedektifin kartıyla aynı.
   const BC_SEV_ISARET = [
-    { no: 1, ad: "Kelimeden sayıya", kelime: true, satir: [1, 2, 3], ornek: "deniz seviyesinin 8 metre altı = −8", aciklama: "Problemlerde “eksi” kelimesi pek yazmaz; işareti kelimeden bulursun. Önce işareti seç, sonra sayıyı tuşlarla yaz." },
-    { ...BC_TANI, no: 2 }
+    { no: 1, ad: "Kelimeden sayıya", kelime: true, satir: [1, 2, 3], ornek: "deniz seviyesinin 8 metre altı = −8", aciklama: "Problemlerde “eksi” kelimesi pek yazmaz; işareti kelimeden bulursun. Önce işareti seç, sonra sayıyı tuşlarla yaz." }
   ];
   const BC_KART_ISARET = [
     { n: 1, b: "Altı, borç, gider, zarar → eksi (−).", k: "Azaldıysa da eksi: düştü, kaybetti, harcadı, aşağı indi.", o: "deniz seviyesinin 8 m altı = −8" },
     { n: 2, b: "Üstü, alacak, gelir, kâr → artı (+).", k: "Arttıysa da artı: yükseldi, kazandı, yükledi, borcunu ödedi.", o: "zemin katın 3 kat üstü = +3" },
-    { n: 3, b: "Deniz seviyesi, zemin kat, 0 °C başlangıç çizgisidir: 0.", k: "Sıfırın işareti yoktur. Sayı doğrusunda eksiler (negatif) 0'ın solunda, artılar (pozitif) sağında.", o: "zemin kat = 0" },
-    BC_K0
+    { n: 3, b: "Deniz seviyesi, zemin kat, 0 °C başlangıç çizgisidir: 0.", k: "Sıfırın işareti yoktur. Sayı doğrusunda eksiler (negatif) 0'ın solunda, artılar (pozitif) sağında.", o: "zemin kat = 0" }
   ];
   const BC_TANIM = {
     toplama: { sev: BC_SEV_TOPLAMA, kart: BC_KART_TOPLAMA, kartAlt: "Toplama ve çıkarmada", baslik: "Tam Sayılarla Toplama ve Çıkarma", anlat: () => BC_ANLAT_TOPLAMA,
       giris: "Burada her gün biraz alıştırma yapacağız. Hep aynı kartı kullanıyoruz: önce kurala bak, sonra hesapla. Cevabını tuşlarla yaz. Bir tur 8 soru.",
       bitis: "Harika! Bütün seviyeleri geçtin. Tam sayılarla toplama ve çıkarma artık senin işin." },
     isaret: { tamamHepsi: true, sev: BC_SEV_ISARET, kart: BC_KART_ISARET, kartAlt: "Artı ve eksi sayılarda", baslik: "Artı ve Eksi Gerçek Hayatta", anlat: () => BC_ANLAT_ISARET,
-      giris: "Eksi sayılar hayatın içinde: deniz, asansör, termometre, okul kartı. Önce kelimeden işareti bulacağız, sonra işlemdeki sayıyı tanıyacağız. Kart hep yanında. Bir tur 8 soru.",
+      giris: "Eksi sayılar hayatın içinde: deniz, asansör, termometre, okul kartı. Kelimeden işareti bulup sayıyı yazacağız. Kart hep yanında. Bir tur 8 soru.",
       bitis: "Harika! Bütün seviyeleri geçtin. Artık artıyı ve eksiyi her yerde tanıyorsun." }
   };
   let BC_SEV = BC_SEV_TOPLAMA, BC_KART = BC_KART_TOPLAMA, BC_ANLAT = null;
@@ -594,12 +592,7 @@
   const bcKayitAd = id => id === "toplama" ? "beceri" : `beceri-${id}`;
   const bcKayit = {
     get(id) { id = id || (S.bc && S.bc.id) || "toplama";
-      let k = store.get(key(bcKayitAd(id)), null);
-      if (!k && id === "isaret") {   // "Sayıyı tanı" toplamadan taşındı: eski 0. seviye kaydı u1k1 becerisinin 2. seviyesine (bir kez)
-        const t = store.get(key("beceri"), null), s0 = t && t.sev && t.sev[0];
-        if (s0) { k = { sev: { 2: s0 }, anlat: t.anlat && t.anlat[0] ? { 2: true } : {} }; store.set(key(bcKayitAd(id)), k); }
-      }
-      k = k || {};
+      const k = store.get(key(bcKayitAd(id)), null) || {};
       return { sev: k.sev || {}, adim: k.adim || {}, son: k.son || [], tekrar: k.tekrar || null, anlat: k.anlat || {} }; },
     set(v, id) { store.set(key(bcKayitAd(id || (S.bc && S.bc.id) || "toplama")), v); }
   };
@@ -642,11 +635,13 @@
   }
   function bcTaniUret() {
     const tip = shuffle(["dokun", "dokun", "dokun", "isaret", "isaret", "isaret", "hangi", "hangi"]);
-    return tip.map(tur => {
+    return tip.map((tur, qi) => {
       const sg = () => Math.random() < .5 ? -1 : 1, s = () => bcRast(1, 9);
       let p = { a: sg() * s(), b: sg() * s(), op: Math.random() < .55 ? "-" : "+", arti: Math.random() < .25 };
+      if (qi < 2) p = { a: s(), b: -s(), op: "+", arti: false };   // ilk iki soru kolay: 3 + (−5) (7 Aralık uzman önerisi)
       if (tur === "isaret" && Math.random() < .6) p.b = s();   // işaretsiz artı en çok karışan
       if (tur === "hangi" && p.a > 0 && p.b > 0 && p.op === "+" && !p.arti) p.op = "-";
+      if (tur === "hangi" && p.b > 0) p.arti = true;   // sarı çerçevede "5 − 3" yok: ikinci artı sayı (+3) diye parantezli (iki doğru cevap olmasın)
       const q = { tur, p, P: bcParca(p) };
       if (tur === "isaret") q.hangi = Math.random() < .3 ? 0 : 2;
       if (tur === "hangi") { const adaylar = q.P.map((x, i) => x.isr ? i : -1).filter(i => i >= 0); /* görünen her işaret: −, +, (+5) */ q.isrYer = adaylar.length ? adaylar[bcRast(0, adaylar.length - 1)] : 1; }
@@ -756,12 +751,13 @@
   const bcSd = (x, y) => `<div class="sd-wrap bc-yuru">${sdHTML({ min: Math.min(-3, x - 1, x + y - 1), max: Math.max(3, x + 1, x + y + 1), isaretler: [{ x, etiket: "Başla", renk: "#8a94a6" }, { x: x + y, renk: "#1f9e85" }], oklar: [{ bas: x, son: x + y, etiket: `${sayiYaz(y, true)} → ${y < 0 ? "sola" : "sağa"}`, renk: y < 0 ? "#2364c7" : "#d9480f" }] })}</div>`;
   const bcBuyukYaz = s => `<div class="bc-islem">${s}</div>`, bcEsit = (sol, r) => `<div class="bc-satir">${sol} <span class="bc-op">=</span> ${r}</div>`;
   const BC_ANLAT_TANI = () => [
-      { s: "Şimdi bir işleme bakalım. İçinde iki sayı ve bir işlem işareti var.", satir: 0, g: bcBuyukYaz(`${bcSay(-8)} − ${bcSay(-6, { parantez: true })}`) },
+      { s: "Merhaba, ben Pisi! Bu işleme birlikte bakalım.", satir: 0, g: bcBuyukYaz(`${bcSay(-8)} − ${bcSay(-6, { parantez: true })}`) },
       { s: "Bir sayının önündeki işaret <mark>o sayının parçasıdır</mark>. Eksi sekiz tek bir sayıdır. Eksi altı da öyle.", satir: 0, g: `<div class="bc-satir">${bcKap(-8, { parla: true })} ${bcOp("-")} ${bcKap(-6, { parla: true })}</div>` },
       { s: "İki sayının <mark>arasındaki</mark> işaret ise <mark>işlem işaretidir</mark>. Burada çıkarma yapılıyor.", satir: 0, g: `<div class="bc-satir">${bcKap(-8)} ${bcOp("-", true)} ${bcKap(-6)}</div>` },
       { s: "Önünde işaret olmayan sayı <mark>artıdır</mark>. Beş demek, artı beş demektir.", satir: 0, g: `<div class="bc-satir"><span class="bc-s">5</span> <span class="bc-op">=</span> ${bcKap(5, { parla: true })}</div>` },
       { s: "Parantez, sayıyı <mark>işaretiyle birlikte korur</mark>. Parantezin içinde tek bir sayı var: eksi altı.", satir: 0, g: `<div class="bc-satir"><span class="bc-s bc-neg">(−6)</span> <span class="bc-op">→</span> ${bcKap(-6, { parla: true })}</div>` }];
   const BC_ANLAT_TOPLAMA = {
+    0: BC_ANLAT_TANI,
     1: () => [
       { s: "İşaretler <mark>aynıysa topla</mark>, işareti koru.", satir: 2, g: bcBuyukYaz(`${bcSay(-3, { parantez: true })} + ${bcSay(-4, { parantez: true })}`) },
       { s: "Eksi üç ve eksi dört. İkisinin de işareti <mark>eksi</mark>: aynı!", satir: 2, g: `<div class="bc-satir">${bcKap(-3, { parla: true })} ${bcOp("+")} ${bcKap(-4, { parla: true })}</div>` },
@@ -793,8 +789,7 @@
       { s: "Altı, borç, gider, zarar gibi kelimeler <mark>eksi</mark> demektir. Düştü, harcadı gibi azalma sözleri de eksidir. Deniz seviyesinin 8 metre altı, <mark>eksi sekiz</mark>.", satir: 1, g: bcEsit(`<span class="dt-ifade">8 metre ${dtK("altı")}</span>`, bcKap(-8, { parla: true })) },
       { s: "Üstü, alacak, kâr gibi kelimeler <mark>artı</mark> demektir; yükseldi, kazandı gibi artma sözleri de. Zemin katın üç kat üstü, <mark>artı üç</mark>.", satir: 2, g: bcEsit(`<span class="dt-ifade">3 kat ${dtK("üstü")}</span>`, bcKap(3, { acik: true, parla: true })) },
       { s: "Deniz seviyesi, zemin kat ve sıfır derece <mark>başlangıç çizgisidir</mark>. Hepsi sıfır. <mark>Sıfırın işareti yoktur.</mark>", satir: 3, g: bcEsit(`<span class="dt-ifade">${dtK("zemin kat")}</span>`, bcKap(0)) },
-      { s: "Sayı doğrusunda eksiler, yani sıfırın altındakiler, <mark>solda</mark> durur. Artılar <mark>sağda</mark>.", satir: 3, g: bcNoktaSd([{ v: -8 }, { v: 3 }]) }],
-    2: BC_ANLAT_TANI
+      { s: "Sayı doğrusunda eksiler, yani sıfırın altındakiler, <mark>solda</mark> durur. Artılar <mark>sağda</mark>.", satir: 3, g: bcNoktaSd([{ v: -8 }, { v: 3 }]) }]
   };
   function bcAnlat(root, si, sonra) {
     bcYer(si);
