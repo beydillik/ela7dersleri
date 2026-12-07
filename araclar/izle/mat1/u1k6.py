@@ -265,14 +265,14 @@ BOLUM5 = {
     "adimlar": [
         ad("Şu işleme bakalım: eksi dört eksi beş. Beşin gizli artısını da yazdık. Burada çıkarma var.", vurgu=["op1"]),
         ad("Çıkarma varsa toplamaya çevir. Pisi okla aşağı iniyor.", ac=["okA"], yol=["y-p1"], vurgu=["okA"]),
-        ad("Çıkarma toplama olur. Eksiden sonraki sayının işareti değişir: artı beş, eksi beş olur.", ac=["r2"], vurgu=["r2-op", "b2-i"]),
+        ad("Çıkarma toplama olur. Çıkarmadan sonraki sayının işareti değişir: artı beş, eksi beş olur.", ac=["r2"], vurgu=["r2-op", "b2-i"]),
         ad("Şimdi işaretler aynı: topla, işareti koru. Dört artı beş, dokuz. Sonuç eksi dokuz.", ac=["r3"], vurgu=["kR"]),
         ad("Sayı doğrusunda: eksi dörtten başla, beş adım sola zıpla. Eksi dokuz!", yol=["y-p2", "y-p3"], ac=["d-m4", "d-m9"], vurgu=["d-m9"]),
         ad("Akılda kalsın: Önce çıkarmayı çevir, sonra işaretlere bak.", vurgu=["okA"]),
     ],
     "ozet": [1, 2, 5],
     "sor": {"soru": f"6 {M} ({M}2) toplamaya çevrilince hangisi olur?", "secenekler": [f"6 + ({M}2)", "6 + (+2)"], "dogru": 1,
-            "ipucu": "Çevirince eksiden sonraki sayıya ne olduğunu söyleyen cümleyi hatırla."},
+            "ipucu": "Çevirince çıkarmadan sonraki sayıya ne olduğunu söyleyen cümleyi hatırla."},
 }
 
 IZLE = {

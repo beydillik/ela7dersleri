@@ -238,15 +238,15 @@ with sync_playwright() as pw:
     page.fill("#botForm input, #botForm textarea", "Hangisi önce yapılır?"); page.locator("#botForm button[type=submit], #botForm button").last.click(); page.wait_for_timeout(600)
     ok("robot: İşlem sırası becerisinde u1k12 bağlamıyla sorar", bool(sor_govde) and sor_govde[-1].get("konu") == "u1k12", str(sor_govde[-1:]))
 
-    # ---- "Eksiden sonraki sayı" sözü (toplama kartı)
+    # ---- "Çıkarmadan sonraki sayı" sözü (toplama kartı)
     page.goto(f"{URL}/mat1/#beceri"); page.wait_for_timeout(900)
-    ok("toplama kartı: 'Eksiden sonraki sayının işaretini değiştir'", "Eksiden sonraki sayının işaretini değiştir" in page.inner_text(".panel .bc-kart") and "kinci sayının" not in page.inner_text(".panel .bc-kart"))
+    ok("toplama kartı: 'Çıkarmadan sonraki sayının işaretini değiştir'", "Çıkarmadan sonraki sayının işaretini değiştir" in page.inner_text(".panel .bc-kart") and "kinci sayının" not in page.inner_text(".panel .bc-kart"))
 
     # ---- İşlem Dedektifi: karışık
     page.goto(f"{URL}/mat1/#dedektif-karisik"); page.wait_for_timeout(900)
     ok("#dedektif-karisik: başlık", "Başlangıç mı, Son Durum mu, Adım Adım mı?" in page.inner_text(".konu-head h2"), page.inner_text(".konu-head")[:100])
     dk = page.inner_text(".panel .dt-kart")
-    ok("Dedektifin kartı 5 satır ('geriye git', 'eksiden sonraki sayının', 'önce gereken bilgiyi bul')", page.locator(".panel .dt-kart li").count() == 5 and "geriye git" in dk and "eksiden sonraki sayının" in dk and "önce gereken bilgiyi bul" in dk, dk[:300])
+    ok("Dedektifin kartı 5 satır ('geriye git', 'çıkarmadan sonraki sayının', 'önce gereken bilgiyi bul')", page.locator(".panel .dt-kart li").count() == 5 and "geriye git" in dk and "çıkarmadan sonraki sayının" in dk and "önce gereken bilgiyi bul" in dk, dk[:300])
     ok("3 seviye; İşlem sırası geçildiği için öneri yok", page.locator(".sev-kart").count() == 3 and page.locator(".dt-oneri").count() == 0)
     dtt = {}
     for sev in (1, 2, 3):
@@ -279,8 +279,8 @@ with sync_playwright() as pw:
         page.click("[data-ana]"); page.wait_for_timeout(500)
     ok("1. seviye ilk problem 'başlangıç': 1. adım 'Ne soruluyor?' (2 şık)", "Ne soruluyor" in dtt.get("ne", "") and dtt.get("iki"), dtt.get("ne", "")[:150])
     ok("değişimi geri almadan toplama seçince ipucu ('değişimi geri al')", "değişimi geri al" in dtt.get("geri", ""), dtt.get("geri", ""))
-    ok("hesapta yanda toplama kartı ('Eksiden sonraki sayının işaretini değiştir')", "Eksiden sonraki sayının işaretini değiştir" in dtt.get("yan", ""), dtt.get("yan", "")[:200])
-    ok("hesapta son durum + değişim yazınca: 'Eksiden sonraki sayının işaretini değiştir' ipucu", "Eksiden sonraki sayının" in dtt.get("cevir", "Eksiden sonraki sayının"), dtt.get("cevir", "")[:160])
+    ok("hesapta yanda toplama kartı ('Çıkarmadan sonraki sayının işaretini değiştir')", "Çıkarmadan sonraki sayının işaretini değiştir" in dtt.get("yan", ""), dtt.get("yan", "")[:200])
+    ok("hesapta son durum + değişim yazınca: 'Çıkarmadan sonraki sayının işaretini değiştir' ipucu", "Çıkarmadan sonraki sayının" in dtt.get("cevir", "Çıkarmadan sonraki sayının"), dtt.get("cevir", "")[:160])
     ok("başlangıç probleminde sayı doğrusu ve anlam satırı", dtt.get("alt_sd") and len(dtt.get("anlam", "")) > 5, dtt.get("anlam", ""))
     ok("adım adım: 1. adım 'Önce ne bulunur?' (3 şık); hesapta yanda İşlem sırası kartı; zincir", "Önce ne bulunur" in dtt.get("once", "") and dtt.get("uc") and "Merdiveni yukarıdan in" in dtt.get("yan2", "") and dtt.get("zincir"), str({k: dtt.get(k) for k in ("once", "uc", "zincir")})[:200])
     ok("adım adım hesapta soldan sağa yazınca 'Merdiveni atladın'", "Merdiveni atladın" in dtt.get("sira", "") or dtt.get("sira") == "atlandı", dtt.get("sira", "")[:150])

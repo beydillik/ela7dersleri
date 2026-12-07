@@ -563,7 +563,7 @@
   ];
   const BC_K0 = { n: 0, b: "İşaret sayının parçasıdır.", k: "İşaretsiz sayı artıdır: 5 = +5. Parantez sayıyı korur: (−6).", o: "−8 − (−6) → sayılar −8 ve −6" };
   const BC_KART_TOPLAMA = [BC_K0,
-    { n: 1, b: "Çıkarma varsa toplamaya çevir.", k: "Eksiden sonraki sayının işaretini değiştir.", o: "5 − (−3) = 5 + (+3)" },
+    { n: 1, b: "Çıkarma varsa toplamaya çevir.", k: "Çıkarmadan sonraki sayının işaretini değiştir.", o: "5 − (−3) = 5 + (+3)" },
     { n: 2, b: "İşaretler aynıysa topla.", k: "İşareti koru.", o: "(−3) + (−4) = −7" },
     { n: 3, b: "İşaretler farklıysa işaretsiz bak, büyükten küçüğü çıkar.", k: "Büyüğün işaretini koy.", o: "(−7) + 3 = −4" }
   ];
@@ -874,7 +874,7 @@
   const bcBuyuk = c => Math.abs(c.x) >= Math.abs(c.y) ? c.x : c.y;
   function bcIpucu(p, h) {
     const c = bcCoz(p), b = bcBuyuk(c);
-    if (h === "cevir") return { satir: 1, m: `Çıkarmayı toplamaya çevirmeyi unuttun. Eksiden sonraki sayının işaretini değiştir: ${bcYaz(p, false)} = ${bcCevYaz(p, false)}.` };
+    if (h === "cevir") return { satir: 1, m: `Çıkarmayı toplamaya çevirmeyi unuttun. Çıkarmadan sonraki sayının işaretini değiştir: ${bcYaz(p, false)} = ${bcCevYaz(p, false)}.` };
     if (h === "islem") return c.ayni ? { satir: 2, m: "İşaretler aynı. Burada çıkarma değil, toplama yapılır." }
       : { satir: 3, m: "İşaretler farklı. Burada toplama değil, büyükten küçüğü çıkarma yapılır." };
     if (h === "isaret") return c.ayni ? { satir: 2, m: `Sayıyı doğru buldun ama işareti yanlış. İşaretler aynıysa ortak işaret korunur: ${c.x < 0 ? "eksi" : "artı"}.` }
@@ -980,7 +980,7 @@
     3: () => { const p = { a: 5, b: -2, op: "-" }; return [
       { s: "Çıkarma görürsen önce <mark>toplamaya çevir</mark>.", satir: 1, g: bcBuyukYaz(bcYaz(p)) },
       { s: "Önce sayıları kapsüle koyalım: artı beş ve eksi iki.", satir: 0, g: `<div class="bc-donusum">${bcSatir1(p)}</div>` },
-      { s: "Çıkarmayı toplama yap, <mark>eksiden sonraki sayının işaretini değiştir</mark>. Eksi iki, artı iki olur.", satir: 1, g: `<div class="bc-donusum">${bcSatir1(p).replace("bc-satir", "bc-satir eski")}${bcSatir2(p)}</div>` },
+      { s: "Çıkarmayı toplama yap, <mark>çıkarmadan sonraki sayının işaretini değiştir</mark>. Eksi iki, artı iki olur.", satir: 1, g: `<div class="bc-donusum">${bcSatir1(p).replace("bc-satir", "bc-satir eski")}${bcSatir2(p)}</div>` },
       { s: "Artık işaretler aynı: <mark>beş artı iki, yedi</mark>.", satir: 2, g: bcEsit(`${bcKap(5)} ${bcOp("+")} ${bcKap(2, { acik: true })}`, bcKap(7, { parla: true })) }]; },
     4: () => { const p = { a: -6, b: 4, op: "-" }; return [
       { s: "Bu seviyede hepsi karışık. Ama <mark>sıra hep aynı</mark>.", satir: 0, g: bcBuyukYaz(bcYaz(p)) },
@@ -2445,7 +2445,7 @@
     const sv = BC_SEV[si], ornekler = bcTurUret(sv.no, { son: [] }).slice(0, 2);
     KAYIT.olay("beceri-birlikte", { seviye: sv.no });
     const coz = p => { const c = bcCoz(p), b = bcBuyuk(c), A = [];
-      if (p.op === "-") A.push({ metin: "Çıkarmayı toplamaya çevir: eksiden sonraki sayının işaretini değiştir.", islem: `${bcYaz(p, false)} = ${bcCevYaz(p, false)}` });
+      if (p.op === "-") A.push({ metin: "Çıkarmayı toplamaya çevir: çıkarmadan sonraki sayının işaretini değiştir.", islem: `${bcYaz(p, false)} = ${bcCevYaz(p, false)}` });
       A.push({ metin: `İşaretlere bak: ${bcDuz(c.x, { isaretli: true })} ve ${bcDuz(c.y, { isaretli: true })}. ${c.ayni ? "Aynı: topla." : "Farklı: işaretsiz bak, büyükten küçüğü çıkar."}`,
         islem: c.ayni ? `${Math.abs(c.x)} + ${Math.abs(c.y)} = ${Math.abs(c.r)}` : `${Math.max(Math.abs(c.x), Math.abs(c.y))} − ${Math.min(Math.abs(c.x), Math.abs(c.y))} = ${Math.abs(c.r)}` });
       A.push({ metin: c.r === 0 ? "Sonuç 0; sıfırın işareti yok." : c.ayni ? `İşareti koru: ${c.x < 0 ? "eksi" : "artı"}.` : `Büyük olan ${bcDuz(b)}; onun işaretini koy.`, islem: `${bcYaz(p, false)} = ${sayiYaz(c.r)}`,
@@ -2495,7 +2495,7 @@
         if (p.op === "-") {
           // yanlış seçenek = tipik hata: ikinci sayının işaretini çevirmeden toplamak (7 − (−2) → 7 + (−2))
           adimlar.push({ s: `<b>1. adım:</b> Çıkarmayı toplamaya çevir. Hangisi doğru?`, sec: shuffle([[`${bcKap(c.x)} ${bcOp("+")} ${bcKap(c.y, { acik: true })}`, 1], [`${bcKap(p.a)} ${bcOp("+")} ${bcKap(p.b, { acik: true })}`, 0]]), satir: 1,
-            ipucu: "Eksiden sonraki sayının işaretini değiştir: eksi ise artı, artı ise eksi olur.", sonra: `Doğru: ${bcCevYaz(p)}` });
+            ipucu: "Çıkarmadan sonraki sayının işaretini değiştir: eksi ise artı, artı ise eksi olur.", sonra: `Doğru: ${bcCevYaz(p)}` });
         }
         adimlar.push({ s: `<b>${p.op === "-" ? "2" : "1"}. adım:</b> İşaretlere bak: ${bcSay(c.x, { isaretli: true })} ve ${bcSay(c.y, { isaretli: true })}. Aynı mı, farklı mı?`,
           sec: [["Aynı → topla", c.ayni ? 1 : 0], ["Farklı → çıkar", c.ayni ? 0 : 1]], satir: c.ayni ? 2 : 3,
@@ -3528,7 +3528,7 @@
   };
   // ---------- İşlem Dedektifi: Karışık parça (u1k12'nin arkasında; 7 Aralık 2026) ----------
   // Uzman önerisi (7 Aralık): "başlangıç neydi?" problem tipi (son durum = başlangıç + değişim → başlangıç = son durum − değişim; hesapta çıkarmayı çevir:
-  // "eksiden sonraki sayının işaretini değiştir") ve u1k12'nin çok adımlı problemleri (kitap s. 108–109: valiz, Tuğba'nın alışverişi, su deposu; asansör, sıcaklık, okul kartı benzerleri).
+  // "çıkarmadan sonraki sayının işaretini değiştir") ve u1k12'nin çok adımlı problemleri (kitap s. 108–109: valiz, Tuğba'nın alışverişi, su deposu; asansör, sıcaklık, okul kartı benzerleri).
   const DT_SEV_KR = [
     { no: 1, ad: "Başlangıç neydi?", tip: ["bas", "bas", "bas", "bas", "son", "son"], satir: [1, 2, 3, 5], ornek: "5 derece yükseldi, öğlen 3 °C oldu → 3 − (+5)", aciklama: "Son durum ve değişim verilmiş, başlangıç soruluyor: geriye git, son durum − değişim. Arada son durum problemi de gelir." },
     { no: 2, ad: "Adım adım", tip: ["adim", "adim", "adim", "adim", "bas", "bas"], satir: [1, 3, 4], ornek: "valiz 5 kg, 2 kg'lık 4 eşya → 5 + 4 · 2", aciklama: "Birden çok adım var: önce gereken bilgiyi bul, tek işlemde yaz, işlem sırasıyla hesapla. Arada başlangıç problemi de gelir." },
@@ -3536,7 +3536,7 @@
   ];
   const DT_KART_KR = [
     DT_KART_TAM[0], DT_KART_TAM[1],
-    { n: 3, b: "Başlangıç soruluyorsa geriye git: son durum − değişim.", k: "Değişimi geri al. Hesapta çıkarmayı toplamaya çevir: eksiden sonraki sayının işaretini değiştir.", o: "5 derece yükseldi, 3 °C oldu → 3 − (+5) = −2" },
+    { n: 3, b: "Başlangıç soruluyorsa geriye git: son durum − değişim.", k: "Değişimi geri al. Hesapta çıkarmayı toplamaya çevir: çıkarmadan sonraki sayının işaretini değiştir.", o: "5 derece yükseldi, 3 °C oldu → 3 − (+5) = −2" },
     { n: 4, b: "Birden çok adım varsa: önce gereken bilgiyi bul, sonra işlem sırasıyla hesapla.", k: "Tek işlemde yazarken sırayı parantezle göster.", o: "valiz 5 kg, 2 kg'lık 4 eşya → 5 + 4 · 2" },
     { n: 5, b: "Önce tahmin et, sonra hesapla.", k: "Geriye giderken değişimin ters yönüne gidersin: yükseldiyse başlangıç daha aşağıdaydı.", o: "Hesapta Pisi'nin kural kartı" }
   ];
@@ -3615,7 +3615,7 @@
       { s: "Merhaba dedektif! Bu kez soru başka: <mark>başlangıç neydi?</mark>", satir: 3, g: dtProb(`Öğlene kadar sıcaklık 5 derece ${dtK("yükseldi")}. Öğlen 3${NB}°C oldu.`, "<mark>Sabah</mark> kaç derece idi?") },
       { s: "Son durum belli: artı üç. Değişim belli: artı beş. Bilinmeyen <mark>başlangıç</mark>.", satir: 1, g: `<div class="bc-satir"><span class="bc-soru">?</span> ${bcOp("+")} ${bcKap(5, { acik: true })} <span class="bc-op">=</span> ${bcKap(3, { acik: true })}</div>` },
       { s: "Geriye gideriz: <mark>son durum eksi değişim</mark>. Üç eksi, artı beş.", satir: 3, g: bcBuyukYaz(dtIfade(3, "-", 5)) },
-      { s: "Çıkarmayı toplamaya çevir: <mark>eksiden sonraki sayının işaretini değiştir</mark>. Üç artı, eksi beş: eksi iki.", satir: 3, g: `<div class="bc-donusum">${bcSatir1({ a: 3, b: 5, op: "-" }).replace("bc-satir", "bc-satir eski")}${bcSatir2({ a: 3, b: 5, op: "-" })}</div>` },
+      { s: "Çıkarmayı toplamaya çevir: <mark>çıkarmadan sonraki sayının işaretini değiştir</mark>. Üç artı, eksi beş: eksi iki.", satir: 3, g: `<div class="bc-donusum">${bcSatir1({ a: 3, b: 5, op: "-" }).replace("bc-satir", "bc-satir eski")}${bcSatir2({ a: 3, b: 5, op: "-" })}</div>` },
       { s: "Tahmin de tutuyor: sıcaklık yükseldiyse <mark>sabah daha soğuktu</mark>.", satir: 5, g: bcEsit(dtIfade(3, "-", 5), bcKap(-2, { parla: true })) }],
     2: () => [
       { s: "Bazı problemler <mark>tek adımda</mark> çözülmez.", satir: 4, g: dtProb(`Boş bir valiz 5 kg. İçine ${dtK("her biri 2 kg")} olan 4 eşya konuyor.`, "Valizin <mark>toplam kütlesi</mark> kaç kg olur?") },
