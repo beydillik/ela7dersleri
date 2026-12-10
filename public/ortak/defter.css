@@ -2127,3 +2127,14 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .bc-satir.es-zincir { padding-left: 8px; font-size: clamp(18px, 3.6vw, 28px); overflow-wrap: anywhere; line-height: 1.5; }
 .bc-islem.es-soru { overflow-wrap: anywhere; }
 .bc-islem.es-soru .kesir-w, .es-zincir .kesir-w { vertical-align: middle; }
+/* 2. tema becerileri (Görünümler, Yüzey alanı; 10 Aralık 2026): küp yapısı, görünüm ve kutu çizimleri */
+.kp-gorsel svg { max-width: 300px; max-height: 230px; }
+.bc-son-opts .opt svg.gr-svg { display: block; width: 100%; max-width: 120px; height: auto; max-height: 110px; margin: 0 auto; background: #1b2340; border-radius: 10px; padding: 4px; }
+.gr-son { display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; }
+.gr-son svg.gr-svg { width: auto; max-width: 160px; max-height: 130px; height: auto; background: #1b2340; border-radius: 12px; padding: 4px; }
+.bc-anlat-gorsel .gr-son svg.gr-svg { max-width: 200px; max-height: 160px; }
+/* İzle: afin geçiş (10 Aralık 2026, Matematik 2. tema): öge --a dönüşümünden --b'ye kayar (küp yüzü → görünüm karesi, kutu yüzü → açınım).
+   Öge ya da ebeveyni "b" sınıfını alınca (sinif {id: "+b"}) 1,6 sn'de geçer; reduced-motion'da anında. */
+.iz-sahne .iz-afin { transform: var(--a); transform-origin: 0 0; transform-box: view-box; }
+.iz-sahne .iz-afin.b, .iz-sahne .b > .iz-afin { transform: var(--b); }
+@media (prefers-reduced-motion: no-preference) { .iz-sahne .iz-afin { transition: transform 1.6s cubic-bezier(.45,0,.25,1), opacity .5s ease; } }
