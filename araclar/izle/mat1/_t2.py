@@ -55,11 +55,11 @@ def mat(a, b, c, d, e, f):
     return f"matrix({a:.2f},{b:.2f},{c:.2f},{d:.2f},{e:.1f},{f:.1f})"
 
 
-def afin(id_, A, B, fill, cls="", sw=1.6):
+def afin(id_, A, B, fill, cls="", sw=1.6, ek=""):
     """Birim kare: A (başlangıç) → B (sonuç) matrisleri. cls: iz-gizli vb."""
     i = f" id='{id_}'" if id_ else ""
     return (f"<rect{i} class='iz-afin{' ' + cls if cls else ''}' style='--a:{A};--b:{B}' width='1' height='1' fill='{fill}' stroke='#1b2340' "
-            f"stroke-width='{sw}' vector-effect='non-scaling-stroke'/>")
+            f"stroke-width='{sw}' vector-effect='non-scaling-stroke'{ek}/>")
 
 
 # ---------- Eş küp yapıları: h[j][i] (j = 0 en önde), kuleler yerden ----------

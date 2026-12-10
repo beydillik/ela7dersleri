@@ -2138,3 +2138,4 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .iz-sahne .iz-afin { transform: var(--a); transform-origin: 0 0; transform-box: view-box; }
 .iz-sahne .iz-afin.b, .iz-sahne .b > .iz-afin { transform: var(--b); }
 @media (prefers-reduced-motion: no-preference) { .iz-sahne .iz-afin { transition: transform 1.6s cubic-bezier(.45,0,.25,1), opacity .5s ease; } }
+.kp-gorsel svg.gr-svg { max-height: 150px; max-width: 220px; }
