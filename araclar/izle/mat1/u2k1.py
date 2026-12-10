@@ -97,7 +97,7 @@ BOLUM2 = {
     "baslik": "Önden görünüm",
     "sahne": B2,
     "adimlar": [
-        ad("Bu yapıya önden bakalım. Önden bakınca her küpün yalnız bir yüzünü görürüz: ön yüzünü.", ac=["onKop"], vurgu=["onKop"], yol=["y-p1"]),
+        ad("Bu yapıya önden bakalım. Gördüğümüz her küpün yalnız ön yüzünü görürüz.", ac=["onKop"], vurgu=["onKop"], yol=["y-p1"]),
         ad("Bu yüzler kare görünür. Kareleri bir duvara taşıyalım.", ac=["duvar"], sinif={"onKop": "+b"}),
         ad("Soldaki sütunda bir kare, ortada iki kare, sağda üç kare var.", ac=["l-s1", "l-s2", "l-s3"], vurgu=["l-s1", "l-s2", "l-s3"]),
         ad("Sağdaki uzun kule arkada duruyor, ama önden yine görünür. Her sütunda en yüksek kuleyi sayarız.", vurgu=["c211", "c212"]),
@@ -138,7 +138,7 @@ BOLUM3 = {
         ad("Şimdi sıra sende. Yeni yapıya dikkatle bak, kule kule say.", kapa=["yapi", "gGrid", "e-grid", "y-alt", "y-say", "y-fark"], ac=["soruOrn"], yol=["y-p2"]),
     ],
     "ozet": [1, 2, 5],
-    "sor": {"soru": "Yeni yapıya önden bakınca kaç küp görünmez?", "secenekler": ["1", "2"], "dogru": 1,
+    "sor": {"soru": "Yeni yapıya önden bakınca kaç küp görünmez?", "secenekler": ["2", "1"], "dogru": 0,
             "ipucu": "Bütün küpleri ve önden görünen kareleri saymaktan söz eden cümleyi hatırla."},
 }
 
@@ -164,9 +164,9 @@ BOLUM4 = {
         ad("Şimdi yapıya üstten bakalım. Üstten her kulenin yalnız en üstteki küpünü görürüz.", ac=["ustKop"], vurgu=["ustKop"], yol=["y-p1"]),
         ad("Üst yüzleri bir kâğıda yatıralım. Üst üste duran küpler tek kare görünür.", sinif={"ustKop": "+b"}, ac=["y-ust"]),
         ad("Dikkat: üstten görünümde yapının ön tarafı aşağıda kalır.", ac=["l-onu"], vurgu=["l-onu"]),
-        ad("Şimdi sağdan bakalım. Pisi yapının sağına geçiyor.", ac=["yanKop"], vurgu=["yanKop"], yol=["y-p2"]),
-        ad("Sağdan bakınca yapının ön tarafı solunda kalır. Her sütunda en yüksek kuleyi sayarız.", sinif={"yanKop": "+b"}, ac=["y-sag", "l-ons"], vurgu=["l-ons"]),
-        ad("Akılda kalsın: Üstten bakınca ön taraf aşağıda, sağdan bakınca ön taraf solda.", vurgu=["ustKop", "yanKop"]),
+        ad("Şimdi sağdan bakalım. Ben de yapının sağına geçiyorum.", ac=["yanKop"], vurgu=["yanKop"], yol=["y-p2"]),
+        ad("Sağdan görünümde ön taraf çizimin solunda kalır. Her sırada en yüksek kuleyi sayarız.", sinif={"yanKop": "+b"}, ac=["y-sag", "l-ons"], vurgu=["l-ons"]),
+        ad("Akılda kalsın: Üstten görünümde ön taraf aşağıda, sağdan görünümde ön taraf solda.", vurgu=["ustKop", "yanKop"]),
         ad("Şimdi sıra sende. Yeni yapıya ve üç çizime dikkatle bak.", kapa=["yapi", "ustKop", "yanKop", "y-ust", "y-sag", "l-onu", "l-ons"], ac=["soruOrn"], yol=["y-p3"]),
     ],
     "ozet": [1, 2, 4],

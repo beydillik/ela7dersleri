@@ -727,28 +727,28 @@
   // (s. 119–122): her sütunda kareleri say, öndeki küp arkasındakini saklar, üstten görünümde ön taraf aşağıda, sağdan bakınca ön taraf solda,
   // arka = önün aynası. Yapılar kodla üretilir (eğik izdüşüm, t2_cizim.py ile aynı görsel dil); cevaplar küp koordinatlarından hesaplanır.
   const BC_SEV_GORUNUM = [
-    { no: 1, ad: "Önden bak", genel: "gorunum", satir: [1, 2], ornek: "her sütunda en yüksek kule: 2 + 1 + 3 = 6 kare", aciklama: "Yapıya önden bak: her sütunda en yüksek kuleyi say. Öndeki küp arkasındakini saklar. Kareleri sayarak ya da çizimi seçerek cevapla." },
+    { no: 1, ad: "Önden bak", genel: "gorunum", satir: [1, 2], ornek: "her sütunda en yüksek kule: 1 + 2 + 3 = 6 kare", aciklama: "Yapıya önden bak: her sütunda en yüksek kuleyi say. Öndeki küp arkasındakini saklar. Kareleri sayarak ya da çizimi seçerek cevapla." },
     { no: 2, ad: "Üstten ve sağdan bak", genel: "gorunum", satir: [3, 4], ornek: "üstten: her kule tek kare, ön taraf aşağıda", aciklama: "Üstten bakınca her kule tek kare görünür, yapının ön tarafı aşağıda kalır. Sağdan bakınca ön taraf solda kalır. Arada önden sorular da gelir." },
     { no: 3, ad: "Saklanan küpler", genel: "gorunum", satir: [1, 2], ornek: "7 küp var, önden 5 kare görünür: 2 küp saklı", aciklama: "Tek yönden bakmak yanıltabilir. Kule kule say: üstteki küp havada duramaz, altında onu taşıyan küp var." },
-    { no: 4, ad: "Ayna: arka, sol, alt", genel: "gorunum", satir: [5], ornek: "arkadan görünüm = önden görünümün aynası", aciklama: "Karşılıklı görünümler simetriktir: arka önün, sol sağın aynası (sağ ile sol yer değiştirir). Alt, üstün yatay aynası. Arada önden ve üstten sorular da gelir." }
+    { no: 4, ad: "Ayna: arka, sol, alt", genel: "gorunum", satir: [5], ornek: "arkadan görünüm = önden görünümün aynası", aciklama: "Karşılıklı görünümler simetriktir: arka önün, sol sağın aynası (çizimde sağdaki kareler sola geçer). Alt, üstün yatay aynası. Arada önden ve üstten sorular da gelir." }
   ];
   const BC_KART_GORUNUM = [
-    { n: 1, b: "Önden bak: her sütunda en yüksek kuleyi say.", k: "Görünüm, o yönden gördüğün karelerin çizimidir. Bir sütunda kaç küp olursa olsun, en yüksek kule kadar kare görünür.", o: "2 + 1 + 3 = 6 kare" },
+    { n: 1, b: "Önden bak: her sütunda en yüksek kuleyi say.", k: "Görünüm, o yönden gördüğün karelerin çizimidir. Bir sütunda kaç küp olursa olsun, en yüksek kule kadar kare görünür.", o: "1 + 2 + 3 = 6 kare" },
     { n: 2, b: "Öndeki küp arkasındakini saklar.", k: "Tek yönden bakmak yanıltabilir. Üstteki küp havada duramaz: altında onu taşıyan küp vardır. Kule kule say.", o: "arkada ve altta küp olabilir" },
     { n: 3, b: "Üstten bak: her kule tek kare, ön taraf aşağıda.", k: "Üst üste duran küpler üstten tek kare görünür. Üstten görünüm küplerin yere nasıl dizildiğini söyler.", o: "kule sayısı = kare sayısı" },
-    { n: 4, b: "Sağdan bak: yapının ön tarafı solunda kalır.", k: "Sağdan da her sütunda en yüksek kuleyi sayarsın; sütunlar önden arkaya doğru sıralanır.", o: "ön → arka: soldan sağa" },
+    { n: 4, b: "Sağdan bak: ön taraf çizimin solunda kalır.", k: "Sağdan bakınca her sırada en yüksek kuleyi say. Ön sıra çizimin solunda, arka sıra sağında.", o: "ön sıra solda" },
     { n: 5, b: "Arka = önün aynası. Sol = sağın aynası.", k: "Dikey bir aynada çevir: sağdaki kareler sola geçer. Alt ise üstün yatay aynası: ön ile arka yer değiştirir.", o: "ön ↔ arka, sağ ↔ sol, üst ↕ alt" }
   ];
   // ---- 2. tema: Yüzey alanı (u2k3'ün önünde; 10 Aralık 2026). Sözler u2k3 kavram kartlarıyla birebir (s. 129–133): 3 farklı yüz ikişer tane,
   // üçünü topla 2 ile çarp, kare prizma 2 kare + 4 eş dikdörtgen, küp 6 · a², kaplamak = yüzey alanı, yüzleri say.
   const BC_SEV_YUZEY = [
-    { no: 1, ad: "Üç farklı yüz", genel: "yuzey", satir: [1], ornek: "ön yüz 6 · 4 = 24 cm², arka yüz de 24 cm²", aciklama: "Kutunun karşılıklı yüzleri eş: 3 farklı yüz var, her birinden iki tane. Sarı yüzün kenarlarını bul, çarp. Cevabı tuşlarla yaz." },
+    { no: 1, ad: "Üç farklı yüz", genel: "yuzey", satir: [1], ornek: "ön yüz 6 · 3 = 18 cm², arka yüz de 18 cm²", aciklama: "Kutunun karşılıklı yüzleri eş: 3 farklı yüz var, her birinden iki tane. Sarı yüzün kenarlarını bul, çarp. Cevabı tuşlarla yaz." },
     { no: 2, ad: "Üçünü topla, 2 ile çarp", genel: "yuzey", satir: [1, 2], ornek: "2 · (24 + 18 + 12) = 2 · 54 = 108 cm²", aciklama: "Üç farklı yüzün alanını bul, topla, sonucu 2 ile çarp: her yüzden iki tane var. Arada tek yüz soruları da gelir." },
     { no: 3, ad: "Küp ve kare prizma", genel: "yuzey", satir: [3], ornek: fx("küp: 6 · 5[[u:2]] = 6 · 25 = 150 cm²"), aciklama: fx("Küpün 6 yüzü eş kare: 6 · a[[u:2]]. Kare prizmada 2 kare + 4 eş dikdörtgen. Arada dikdörtgenler prizması da gelir.") },
     { no: 4, ad: "Kaç yüz kaplanacak?", genel: "yuzey", satir: [4], ornek: "kapaksız kutu: 5 yüz", aciklama: "Problemde önce yüzleri say: kapaksız kutuda üst yüz yok, bazen yalnız yan yüzler kaplanır. Kaplanacak yüzlerin alanlarını topla." }
   ];
   const BC_KART_YUZEY = [
-    { n: 1, b: "Karşılıklı yüzler eş: 3 farklı yüz, ikişer tane.", k: "Ön ile arka, üst ile alt, sağ ile sol eştir. Bir yüzün alanı: iki kenarını çarp.", o: "ön · üst · yan" },
+    { n: 1, b: "Karşılıklı yüzler eş: 3 farklı yüz, ikişer tane.", k: "Ön ile arka, üst ile alt, sağ ile sol eştir. Bir yüzün alanı: iki kenarını çarp.", o: "ön · üst · sağ" },
     { n: 2, b: "Üçünü topla, 2 ile çarp.", k: "Yüzey alanı bütün yüzlerin alanlarının toplamıdır. Her yüzden iki tane olduğu için toplamı 2 ile çarparız. Birimi kare: cm².", o: "2 · (a · b + a · c + b · c)" },
     { n: 3, b: fx("Küp: 6 · a[[u:2]]. Kare prizma: 2 kare + 4 eş dikdörtgen."), k: "Küpün 6 yüzü aynı kare. Kare prizmada iki karşılıklı yüz kare, kalan dört yüz eş dikdörtgen.", o: fx("2 · a[[u:2]] + 4 · a · b") },
     { n: 4, b: "Önce sor: kaç yüz kaplanacak?", k: "Kaplamak = yüzey alanı. Kapaksız kutuda üst yüz yoktur: 5 yüz kaplanır. Yalnız yan yüzler istenirse 4 yüz.", o: "kapaksız kutu: 5 yüz" }
@@ -816,14 +816,14 @@
     gorunum: { sev: BC_SEV_GORUNUM, kart: BC_KART_GORUNUM, kartAlt: "Yapının görünümlerinde", baslik: "Önden Bak, Kareleri Say", anlat: () => BC_ANLAT_GORUNUM,
       hataAd: { sakli: "öndeki küp arkasındakini saklar (1. ve 2. satır)", sutun: "sütunları değil kareleri saymak (1. satır)", arka: "arkadaki uzun kuleler de görünür (1. satır)", say: "her sütunda en yüksek kuleyi saymak (1. satır)",
         kule: "kule kule saymak (2. satır)", ters: "bütün küpler eksi görünen kareler (2. satır)", ayna: "karşı görünüm aynadır (5. satır)", yon: "hangi yönden bakıyorum, ön taraf nerede (3.–5. satır)", baska: "sorulan yönden bakmak (1., 3. ve 4. satır)",
-        usttek: "üstten her kule tek kare (3. satır)", ustyon: "üstten görünümde ön taraf aşağıda (3. satır)", sagyon: "sağdan bakınca ön taraf solda (4. satır)", simetri: "dikey mi, yatay mı ayna (5. satır)", toplam: "bütün küpleri saymak (2. satır)", gorunen: "önden görünen kareler (1. satır)" },
+        usttek: "üstten her kule tek kare (3. satır)", kuleboy: "her sütunda en yüksek kule (1. satır)", sagkule: "sağdan da her sırada en yüksek kule (4. satır)", ustyon: "üstten görünümde ön taraf aşağıda (3. satır)", sagyon: "sağdan bakınca ön taraf solda (4. satır)", simetri: "dikey mi, yatay mı ayna (5. satır)", toplam: "bütün küpleri saymak (2. satır)", gorunen: "önden görünen kareler (1. satır)" },
       giris: "Eş küplerden yapılmış bir yapıya farklı yönlerden bakacağız. Gördüğümüz kareleri sayacağız, doğru çizimi seçeceğiz. Kart hep yanında. Bir tur 8 soru.",
       bitis: "Harika! Bütün seviyeleri geçtin. Önden, üstten, sağdan bakmayı ve saklanan küpleri artık biliyorsun; görünümler konusu seni bekliyor." },
     yuzey: { sev: BC_SEV_YUZEY, kart: BC_KART_YUZEY, kartAlt: "Yüzey alanında", baslik: "Üç Çift Yüz", anlat: () => BC_ANLAT_YUZEY,
       hataAd: { topla: "alan için kenarları çarpmak (1. satır)", kenar: "doğru yüzün kenarlarını bulmak (1. satır)", hacim: "yüzey alanı yüzlerin toplamıdır (2. satır)", iki: "her yüzden iki tane: 2 ile çarpmak (2. satır)",
         farkli: "üç farklı yüzü bulmak (1. satır)", es: "karşılıklı yüzler eş (1. satır)", bir: "bütün yüzleri saymak (3. ve 4. satır)", alti: "küpün 6 yüzü (3. satır)", kare: "karenin alanı: kenar çarpı kenar (3. satır)",
         dort: "kare prizmada 4 dikdörtgen (3. satır)", ters: "2 kare + 4 dikdörtgen (3. satır)", kupmu: "küp mü, kare prizma mı (3. satır)", hepsi: "kaç yüz kaplanacak (4. satır)", eksik: "bütün yüzler mi (4. satır)", hesap: "yüzlerin alanlarını dikkatle hesaplamak (1. ve 2. satır)",
-        yuzler: "üç farklı yüzün alanı (1. satır)", kupyuz: "küpün yüzleri (3. satır)", alanlar: "kare ve dikdörtgenin alanı (3. satır)", say: "kaç yüz kaplanacak (4. satır)" },
+        yuzler: "üç farklı yüzün alanı (1. satır)", topla3: "üç yüzü toplamak (2. satır)", kupbir: "karenin alanı (3. satır)", bireksik: "kaplanmayan tek yüzü çıkarmak (4. satır)", yuzsay: "kaç yüz kaplanacak (4. satır)", kupyuz: "küpün yüzleri (3. satır)", alanlar: "kare ve dikdörtgenin alanı (3. satır)", say: "kaç yüz kaplanacak (4. satır)" },
       giris: "Bir kutuyu kâğıtla kaplamak için ne kadar kâğıt gerekir? Kutunun üç farklı yüzünü bulacağız: her birinden iki tane var. Cevabını tuşlarla yaz. Bir tur 8 soru.",
       bitis: "Harika! Bütün seviyeleri geçtin. Üç farklı yüz, üçünü topla, 2 ile çarp; küp ve kare prizmanın kısa yolu. Yüzey alanı konusu seni bekliyor." },
     sira: { sev: BC_SEV_SIRA, kart: BC_KART_SIRA, kartAlt: "Çok adımlı işlemlerde", baslik: "İşlem Sırası", anlat: () => BC_ANLAT_SIRA,
@@ -2502,20 +2502,20 @@
       ust: [[kpGor(Y, "alt"), "alt"], [kpGor(Y, "on"), "on"], [kpGor(Y, "sag"), "sag"]],
       sag: [[kpGor(Y, "sol"), "sol"], [kpGor(Y, "on"), "on"], [kpGor(Y, "ust"), "ust"]] }[yon];
     const S = grSecenek(D, aday); if (!S) return null;
-    const adim = yon === "on" ? { ad: "sutun", s: "<b>1. adım:</b> Önden bakınca her sütunda kaç kare görünür?", satir: 1, ses: "Önden bakınca her sütunda kaç kare görünür?",
+    const adim = yon === "on" ? { ad: "kuleboy", s: "<b>1. adım:</b> Önden bakınca her sütunda kaç kare görünür?", satir: 1, ses: "Önden bakınca her sütunda kaç kare görünür?",
         sec: shuffle([["En yüksek kule kadar", 1], ["Sütundaki bütün küpler kadar", 0]]), ipucu: "Öndeki küp arkasındakini saklar.", sonra: `Her sütunda en yüksek kule: ${kpSutun(Y).join(", ")}.` }
       : yon === "ust" ? (grKey(kpGor(Y, "alt")) !== grKey(D)
-        ? { ad: "ustyon", s: "<b>1. adım:</b> Üstten bakınca yapının ön tarafı nerede kalır?", satir: 3, sec: shuffle([["Aşağıda", 1], ["Yukarıda", 0]]), ipucu: "Ön tarafa bakan sen, yapının önünde duruyorsun.", sonra: "Ön taraf aşağıda. Her kule tek kare." }
+        ? { ad: "ustyon", s: "<b>1. adım:</b> Üstten bakınca yapının ön tarafı nerede kalır?", satir: 3, sec: shuffle([["Aşağıda", 1], ["Yukarıda", 0]]), ipucu: "Yapının önünde durup yukarıdan baktığını düşün: ön taraf sana yakın mı, uzak mı?", sonra: "Ön taraf aşağıda. Her kule tek kare." }
         : { ad: "usttek", s: "<b>1. adım:</b> Üstten bakınca üst üste duran küpler kaç kare görünür?", satir: 3, sec: shuffle([["Tek kare", 1], ["Kaç küpse o kadar kare", 0]]), ipucu: "Üstten yalnız en üstteki küpün yüzü görünür.", sonra: "Her kule tek kare." })
-      : { ad: "sagyon", s: "<b>1. adım:</b> Sağdan bakınca yapının ön tarafı nerede kalır?", satir: 4, sec: shuffle([["Solunda", 1], ["Sağında", 0]]), ipucu: "Yapının sağına geçip yüzünü yapıya dön: ön taraf hangi elinin tarafında?", sonra: "Ön taraf solda. Her sütunda en yüksek kuleyi say." };
+      : { ad: "sagyon", s: "<b>1. adım:</b> Sağdan görünümde yapının ön tarafı çizimin neresinde kalır?", satir: 4, sec: shuffle([["Çizimin solunda", 1], ["Çizimin sağında", 0]]), ipucu: "Yapının sağına geçip yüzünü yapıya dön: ön taraf hangi elinin tarafında?", sonra: "Ön taraf solda. Her sırada en yüksek kuleyi say." };
     const m = { ust: "Bu üstten görünüm. Üstten bakınca her kule tek kare görünür.", sag: "Bu sağdan görünüm. Önden bakınca sütunlar soldan sağa sıralanır.", arka: "Bu arkadan görünüm: önün aynası. Önden bakınca sağdaki kareler sağda kalır.",
-      alt: "Ön taraf yukarıda kalmış. Üstten bakınca yapının ön tarafı aşağıda kalır.", on: "Bu önden görünüm. Yapıya sorulan yönden bak.", sol: "Ön taraf sağda kalmış. Sağdan bakınca yapının ön tarafı solunda kalır." };
+      alt: "Ön taraf yukarıda kalmış. Üstten bakınca yapının ön tarafı aşağıda kalır.", on: "Bu önden görünüm. Yapıya sorulan yönden bak.", sol: "Ön taraf sağda kalmış. Sağdan görünümde ön taraf çizimin solunda kalır." };
     const sat = { ust: 3, sag: 4, arka: 5, alt: 3, on: 1, sol: 4 };
     return { k: `g${sev}:${yon}s:${kpAnahtar(Y)}`, tur: yon + "sec", adimOlabilir: true, satirSon: { on: 1, ust: 3, sag: 4 }[yon], adimlar: [adim], ...S,
       html: kpSor(Y, `Bu yapının <mark>${ad} görünümü</mark> hangisi?`), ses: `Bu yapının ${ad} görünümü hangisi?`,
       cevapHTML: "yeşil çerçeveli çizim", cevapYaz: yon + " görünümü",
       hata: v => { const ne = S.hangi[v]; return { h: ne === "arka" ? "ayna" : ne === "alt" || ne === "sol" ? "yon" : "baska", satir: sat[ne] || 1, m: m[ne] || "Sorulan yönden bak." }; },
-      son: () => ({ html: `<div class="gr-son">${grSVG(D, { etiket: ad.replace(/^./, c => c.toUpperCase()) + " görünüm" })}</div><p class="ek">${yon === "on" ? `Her sütunda en yüksek kule: ${kpSutun(Y).join(" + ")}.` : yon === "ust" ? "Her kule tek kare; ön taraf aşağıda." : "Her sütunda en yüksek kule; ön taraf solda."}</p>`, ses: "" }) };
+      son: () => ({ html: `<div class="gr-son">${grSVG(D, { etiket: ad.replace(/^./, c => c.toUpperCase()) + " görünüm" })}</div><p class="ek">${yon === "on" ? `Her sütunda en yüksek kule: ${kpSutun(Y).join(" + ")}.` : yon === "ust" ? "Her kule tek kare; ön taraf aşağıda." : "Her sırada en yüksek kule; ön taraf solda."}</p>`, ses: "" }) };
   }
   // Sayı sorusu: önden / üstten / sağdan kaç kare
   function grSaySoru(Y, yon, sev) {
@@ -2524,16 +2524,16 @@
     if (yon === "on") {
       const sum = [...Array(Y.I).keys()].map(i => Y.h.reduce((a, s) => a + s[i], 0)), on0 = Y.h[0].slice(), tx = a => a.join(", ");
       const sec = [[tx(sut), 1]], seen = new Set([tx(sut)]);
-      for (const c of [sum, on0, sut.map((x, i) => i === 0 ? x + 1 : x), sut.map((x, i) => i === sut.length - 1 ? Math.max(1, x - 1) : x)]) if (!seen.has(tx(c)) && sec.length < 3) { seen.add(tx(c)); sec.push([tx(c), 0]); }
-      adimlar.push({ ad: "sutun", s: "<b>1. adım:</b> Soldan sağa, her sütunda kaç kare görünür?", ses: "Soldan sağa, her sütunda kaç kare görünür?", satir: 1, sec: shuffle(sec),
+      for (const c of [sum, on0.includes(0) ? sum : on0, sut.map((x, i) => i === 0 ? x + 1 : x), sut.map((x, i) => i === sut.length - 1 ? Math.max(1, x - 1) : x)]) if (!seen.has(tx(c)) && sec.length < 3) { seen.add(tx(c)); sec.push([tx(c), 0]); }
+      adimlar.push({ ad: "kuleboy", s: "<b>1. adım:</b> Soldan sağa, her sütunda kaç kare görünür?", ses: "Soldan sağa, her sütunda kaç kare görünür?", satir: 1, sec: shuffle(sec),
         ipucu: "Her sütunda en yüksek kuleye bak. Öndeki küp arkasındakini saklar.", sonra: `Doğru: ${sut.join(" + ")}. Şimdi topla.` });
     } else if (yon === "ust") adimlar.push({ ad: "usttek", s: "<b>1. adım:</b> Üstten bakınca üst üste duran küpler kaç kare görünür?", satir: 3, sec: shuffle([["Tek kare", 1], ["Kaç küpse o kadar kare", 0]]),
       ipucu: "Üstten yalnız en üstteki küpün yüzü görünür.", sonra: "Her kule tek kare: kuleleri say." });
-    else adimlar.push({ ad: "sagyon", s: "<b>1. adım:</b> Sağdan bakınca her sütunda kaç kare görünür?", satir: 4, sec: shuffle([["En yüksek kule kadar", 1], ["Sıradaki bütün küpler kadar", 0]]),
-      ipucu: "Sağdan da öndeki küp arkasındakini saklar.", sonra: `Önden arkaya sütunlar: ${sut.join(" + ")}.` });
+    else adimlar.push({ ad: "sagkule", s: "<b>1. adım:</b> Sağdan bakınca her sırada kaç kare görünür?", satir: 4, sec: shuffle([["En yüksek kule kadar", 1], ["Sıradaki bütün küpler kadar", 0]]),
+      ipucu: "Sağdan bakınca sağdaki küp, solundaki küpü saklar.", sonra: `Ön sıradan arka sıraya: ${sut.join(" + ")}.` });
     return { k: `g${sev}:${yon}n:${kpAnahtar(Y)}`, tur: yon + "say", adimOlabilir: true, satirSon: { on: 1, ust: 3, sag: 4 }[yon], adimlar, cevap: V,
       html: kpSor(Y, `Bu yapıya <mark>${ad}</mark> bakınca kaç kare görürsün?`, "<p class='ek'>Cevabını tuşlarla yaz.</p>"), ses: `Bu yapıya ${ad} bakınca kaç kare görürsün?`,
-      hata: v => v === top && top !== V ? { h: "sakli", satir: yon === "ust" ? 3 : 2, m: yon === "ust" ? "Üst üste duran küpler üstten tek kare görünür. Kuleleri say." : "Öndeki küp arkasındakini saklar. Her sütunda yalnız en yüksek kuleyi say." }
+      hata: v => v === top && top !== V ? (yon === "ust" ? { h: "usttek", satir: 3, m: "Üst üste duran küpler üstten tek kare görünür. Kuleleri say." } : yon === "sag" ? { h: "sakli", satir: 4, m: "Sağdan bakınca sağdaki küp solundakini saklar. Her sırada yalnız en yüksek kuleyi say." } : { h: "sakli", satir: 2, m: "Öndeki küp arkasındakini saklar. Her sütunda yalnız en yüksek kuleyi say." })
         : yon !== "ust" && v === sut.length ? { h: "sutun", satir: 1, m: "Sütunları değil kareleri say: her sütunda üst üste kaç kare var?" }
         : yon === "on" && v === kpTop({ ...Y, h: [Y.h[0]] }) && v !== V ? { h: "arka", satir: 1, m: "Arkadaki uzun kuleler önden de görünür. Her sütunda en yüksek kuleyi say." }
         : { h: "say", satir: { on: 1, ust: 3, sag: 4 }[yon], m: yon === "ust" ? "Kuleleri tek tek say: her kule tek kare." : "Her sütunda en yüksek kuleyi say ve topla." },
@@ -2546,9 +2546,9 @@
     return { k: `g${sev}:kup:${kpAnahtar(Y)}`, tur: "kupsay", adimOlabilir: true, satirSon: 2, cevap: top,
       adimlar: [{ ad: "kule", s: "<b>1. adım:</b> Yapıda kaç kule var? (Üstten bakınca kaç kare?)", ses: "Yapıda kaç kule var? Üstten bakınca kaç kare?", satir: 3, sec: shuffle(sec),
         ipucu: "Arkadaki kuleleri de say. Her kulenin üstü görünüyor.", sonra: `${kule} kule. Şimdi her kulenin katını say, topla.` }],
-      html: kpSor(Y, "Bu yapı <mark>kaç küpten</mark> oluşur?", "<p class='ek'>Cevabını tuşlarla yaz.</p>"), ses: "Bu yapı kaç küpten oluşur?",
-      hata: v => v === on && on !== top ? { h: "sakli", satir: 2, m: "Bazı küpler arkada saklı. Kule kule say: arkadaki kuleleri de kat." }
-        : v === kule ? { h: "kule", satir: 2, m: "Üstteki küp havada duramaz: altında onu taşıyan küp var. Her kulenin katını say." }
+      html: kpSor(Y, "Bu yapı <mark>en az kaç küpten</mark> oluşur?", "<p class='ek'>Cevabını tuşlarla yaz.</p>"), ses: "Bu yapı en az kaç küpten oluşur?",
+      hata: v => v === kule ? { h: "kule", satir: 2, m: "Üstteki küp havada duramaz: altında onu taşıyan küp var. Her kulenin katını say." }
+        : v === on && on !== top ? { h: "sakli", satir: 2, m: "Bazı küpler arkada saklı. Kule kule say: arkadaki kuleleri de kat." }
         : { h: "say", satir: 2, m: "Kule kule say: her kule kaç kat? Hepsini topla." },
       son: () => ({ html: `<p class="ek">Kuleler: ${Y.h.flat().filter(Boolean).join(" + ")} = ${top} küp.${on !== top ? ` Önden yalnız ${on} kare görünür.` : ""}</p>`, ses: "" }) };
   }
@@ -2582,15 +2582,16 @@
   }
   function grAynaSoru(tur, sev) {
     const yatay = tur === "alt", C = grAynaUret(yatay), D = yatay ? grTers(C) : grAyna(C), ad = { arka: ["Önden", "arkadan"], sol: ["Sağdan", "soldan"], alt: ["Üstten", "alttan"] }[tur];
-    const S = grSecenek(D, [[C, "ayni"], [yatay ? grAyna(C) : grTers(C), "yanlisyon"]]);
+    const oyna = C => { const m = Math.max(...C.map(c => c[0])), boy = c0 => C.filter(c => c[0] === c0).length, c0 = [...Array(m + 1).keys()].find(c => boy(c) > 1) ?? 0; return grNorm(C.filter(c => !(c[0] === c0 && c[1] === boy(c0) - 1))); };
+    const S = grSecenek(D, [[C, "ayni"], [yatay ? grAyna(C) : oyna(D), "yanlisyon"]]) || grSecenek(D, [[C, "ayni"], [yatay ? grAyna(C) : grTers(C), "yanlisyon"]]);
     return { k: `g${sev}:${tur}:${grKey(C)}`, tur: tur + "ayna", adimOlabilir: true, satirSon: 5, ...S,
       adimlar: [{ ad: "simetri", s: `<b>1. adım:</b> ${ad[0]} ve ${ad[1]} görünümler hangi doğruya göre simetrik?`, satir: 5,
-        sec: shuffle([["Dikey doğruya göre: sağ ile sol yer değiştirir", yatay ? 0 : 1], ["Yatay doğruya göre: ön ile arka yer değiştirir", yatay ? 1 : 0]]),
-        ipucu: yatay ? "Alttan bakınca yapının ön tarafı bu kez yukarıda kalır." : "Arkaya geçince sağın sola geçer.", sonra: yatay ? "Yatay doğruya göre: üstten görünümü yatay bir aynada çevir." : "Dikey doğruya göre: görünümü dikey bir aynada çevir." }],
+        sec: shuffle([["Dikey doğruya göre: çizimin sağı ile solu yer değiştirir", yatay ? 0 : 1], ["Yatay doğruya göre: çizimin altı ile üstü yer değiştirir", yatay ? 1 : 0]]),
+        ipucu: yatay ? "Kural kartının 5. satırı: ön-arka ve sağ-sol dikey doğruya göre simetrik. Üst-alt hangisine göre?" : tur === "sol" ? "Sağdan sola geçince yapının ön tarafı çizimin bir ucundan öbür ucuna geçer." : "Arkaya geçince senin sağın, önden baktığındaki solun olur.", sonra: yatay ? "Yatay doğruya göre: üstten görünümü yatay bir aynada çevir." : "Dikey doğruya göre: görünümü dikey bir aynada çevir." }],
       html: `<div class="q-gorsel kp-gorsel">${grSVG(C, { s: 26, etiket: ad[0] + " görünüm" })}</div><p class="bc-tani-soru">${ad[0]} görünümü bu olan yapının <mark>${ad[1]} görünümü</mark> hangisi?</p>`,
       ses: `${ad[0]} görünümü bu olan yapının ${ad[1]} görünümü hangisi?`, cevapHTML: "yeşil çerçeveli çizim", cevapYaz: ad[1] + " görünümü",
-      hata: v => S.hangi[v] === "ayni" ? { h: "ayna", satir: 5, m: yatay ? "Alttan bakınca ön ile arka yer değiştirir: üstten görünümü yatay bir aynada çevir." : "Karşıdan bakınca sağ ile sol yer değiştirir: görünümü dikey bir aynada çevir." }
-        : { h: "yon", satir: 5, m: yatay ? "Üst ile alt yatay bir doğruya göre simetrik: sağ ile sol aynı kalır." : "Bu görünümler dikey bir doğruya göre simetrik: kareler aşağı yukarı yer değiştirmez." },
+      hata: v => S.hangi[v] === "ayni" ? { h: "ayna", satir: 5, m: yatay ? "Alttan bakınca ön ile arka yer değiştirir: üstten görünümü yatay bir aynada çevir." : "Karşıdan bakınca çizimin sağı ile solu yer değiştirir: görünümü dikey bir aynada çevir." }
+        : { h: "yon", satir: 5, m: yatay ? "Üst ile alt yatay bir doğruya göre simetrik: sağ ile sol aynı kalır." : "Bu görünümler dikey bir doğruya göre simetrik: kareler sağa sola geçer, aşağı yukarı yer değiştirmez." },
       son: () => ({ html: `<div class="gr-son">${grSVG(C, { s: 20, etiket: ad[0] })} <span class="bc-op">→</span> ${grSVG(D, { s: 20, etiket: ad[1].replace(/^./, c => c.toUpperCase()) })}</div><p class="ek">${yatay ? "Yatay aynada çevirdik: ön ile arka yer değiştirdi." : "Dikey aynada çevirdik: sağdaki kareler sola geçti."}</p>`, ses: "" }) };
   }
   // Yapı aileleri: 1. ve 2. seviyede 2–3 sütun × 1–2 sıra; 3. seviyede en az bir küp saklı
@@ -2615,14 +2616,14 @@
     1: () => { const Y = { I: 3, J: 2, h: [[1, 2, 1], [2, 1, 3]] };
       return [
         { s: "Merhaba, ben Pisi! Eş küplerden bir yapı yaptık. Ona <mark>önden</mark> bakacağız.", satir: 1, g: `<div class="q-gorsel kp-gorsel">${kpSVG(Y)}</div>` },
-        { s: "Önden bakınca her küpün yalnız bir yüzünü görürüz: <mark>kare</mark>. Bu karelerin çizimine görünüm denir.", satir: 1, g: `<div class="q-gorsel kp-gorsel">${kpSVG(Y)}</div>` },
+        { s: "Önden bakınca gördüğümüz her küpün yalnız <mark>ön yüzünü</mark> görürüz: bir kare. Bu karelerin çizimine görünüm denir.", satir: 1, g: `<div class="q-gorsel kp-gorsel">${kpSVG(Y)}</div>` },
         { s: "<mark>Öndeki küp arkasındakini saklar.</mark> Arkada daha uzun kule varsa o önden de görünür.", satir: 2, g: `<div class="q-gorsel kp-gorsel">${kpSVG(Y)}</div>` },
         { s: "Bu yüzden her sütunda <mark>en yüksek kuleyi</mark> sayarız: iki, iki, üç. Toplam yedi kare.", satir: 1, g: `<div class="gr-son">${grSVG(kpGor(Y, "on"), { etiket: "Önden görünüm" })}</div>` }]; },
     2: () => { const Y = { I: 3, J: 2, h: [[2, 0, 1], [1, 1, 1]] };
       return [
         { s: "Şimdi yapıya <mark>üstten</mark> bakalım. Üst üste duran küplerin yalnız en üsttekini görürüz: her kule <mark>tek kare</mark>.", satir: 3, g: `<div class="q-gorsel kp-gorsel">${kpSVG(Y)}</div>` },
         { s: "Üstten görünümde yapının <mark>ön tarafı aşağıda</mark> kalır. Öndeki kuleler çizimin altında.", satir: 3, g: `<div class="gr-son">${grSVG(kpGor(Y, "ust"), { etiket: "Üstten görünüm" })}</div>` },
-        { s: "<mark>Sağdan</mark> bakınca yapının ön tarafı solunda kalır. Yine her sütunda en yüksek kuleyi sayarız.", satir: 4, g: `<div class="gr-son">${grSVG(kpGor(Y, "sag"), { etiket: "Sağdan görünüm" })}</div>` },
+        { s: "<mark>Sağdan</mark> bakınca ön taraf çizimin solunda kalır. Yine her sırada en yüksek kuleyi sayarız.", satir: 4, g: `<div class="gr-son">${grSVG(kpGor(Y, "sag"), { etiket: "Sağdan görünüm" })}</div>` },
         { s: "Çizimi seçerken önce sor: <mark>hangi yönden</mark> bakıyorum, ön taraf nerede kalıyor?", satir: 3, g: `<div class="q-gorsel kp-gorsel">${kpSVG(Y)}</div>` }]; },
     3: () => { const Y = { I: 3, J: 2, h: [[2, 1, 0], [2, 2, 1]] };
       return [
@@ -2655,7 +2656,7 @@
     return t2Svg(W, H, g, "pz-svg");
   }
   const pzSor = (svg, metin, alt) => `<div class="q-gorsel kp-gorsel">${svg}</div><p class="bc-tani-soru">${metin}</p>${alt || "<p class='ek'>Cevabını tuşlarla yaz.</p>"}`;
-  const YZ_YUZ = { on: ["ön yüz", "arka yüz"], ust: ["üst yüz", "alt yüz"], yan: ["yan yüz", "öbür yan yüz"] };
+  const YZ_YUZ = { on: ["ön yüz", "arka yüz"], ust: ["üst yüz", "alt yüz"], yan: ["sağ yüz", "sol yüz"] };
   const yzKenar = (a, b, c, f) => f === "on" ? [a, c] : f === "ust" ? [a, b] : [b, c];
   const yzUc = () => { let a, b, c; do { a = bcRast(3, 9); b = bcRast(2, 8); c = bcRast(2, 8); } while (a === b || b === c || a === c); return [a, b, c]; };
   const yzSecS = (dogru, adaylar) => { const l = [[String(dogru), 1]]; for (const x of adaylar) if (x > 0 && l.length < 3 && !l.some(s => s[0] === String(x))) l.push([String(x), 0]); return shuffle(l); };
@@ -2673,7 +2674,7 @@
       son: () => ({ html: `<p class="ek">${YZ_YUZ[f][0][0].toUpperCase() + YZ_YUZ[f][0].slice(1)}: ${p} · ${q} = ${V} cm². Karşısındaki ${YZ_YUZ[f][1]} de ${V} cm².</p>`, ses: "" }) };
   }
   function yzEsSoru(sev) {
-    const f = pick(["on", "ust", "yan"]), [a, b, c] = yzUc(), ADL = { on: "Arka yüz", ust: "Alt yüz", yan: "Öbür yan yüz" }, sh = shuffle(["on", "ust", "yan"]);
+    const f = pick(["on", "ust", "yan"]), [a, b, c] = yzUc(), ADL = { on: "Arka yüz", ust: "Alt yüz", yan: "Sol yüz" }, sh = shuffle(["on", "ust", "yan"]);
     const S = sh.map((x, i) => [ADL[x], "abc"[i]]), cevap = "abc"[sh.indexOf(f)];
     return { k: `y${sev}:es:${f}:${a},${b},${c}`, tur: "es", adimOlabilir: false, satirSon: 1, adimlar: [], secim: S, cevap, cevapHTML: ADL[f], cevapYaz: ADL[f],
       html: pzSor(pzSVG(a, b, c, { vurgu: [f] }), `Sarı boyalı yüze (<b>${YZ_YUZ[f][0]}</b>) <mark>eş olan</mark> yüz hangisi?`, ""), ses: "Sarı boyalı yüze eş olan yüz hangisi?",
@@ -2685,8 +2686,8 @@
     return { k: `y${sev}:tam:${a},${b},${c}`, tur: "tam", adimOlabilir: true, satirSon: 2, cevap: V,
       adimlar: krNo([
         { ad: "yuzler", s: "<b>1. adım:</b> Üç farklı yüzün alanları hangileri?", satir: 1, sec: shuffle([[`${X}, ${Yv}, ${Z}`, 1], [`${a + c}, ${a + b}, ${b + c}`, 0], [`${X}, ${X}, ${X}`, 0]]),
-          ipucu: "Ön, üst ve yan yüz: her birinin iki kenarını çarp.", sonra: `Ön ${a} · ${c} = ${X}, üst ${a} · ${b} = ${Yv}, yan ${b} · ${c} = ${Z}.` },
-        { ad: "topla", s: `<b>2. adım:</b> Üçünü topla: ${X} + ${Yv} + ${Z} = ?`, satir: 2, sec: yzSecS(S, [S + 10, S - 10, S + 1]), ipucu: "Önce ikisini topla, sonra üçüncüyü ekle.", sonra: `Toplam ${S}.` },
+          ipucu: "Ön, üst ve sağ yüz: her birinin iki kenarını çarp.", sonra: `Ön ${a} · ${c} = ${X}, üst ${a} · ${b} = ${Yv}, sağ ${b} · ${c} = ${Z}.` },
+        { ad: "topla3", s: `<b>2. adım:</b> Üçünü topla: ${X} + ${Yv} + ${Z} = ?`, satir: 2, sec: yzSecS(S, [S + 10, S - 10, S + 1]), ipucu: "Önce ikisini topla, sonra üçüncüyü ekle.", sonra: `Toplam ${S}.` },
         { ad: "iki", s: "<b>3. adım:</b> Sonra ne yaparız?", satir: 2, sec: shuffle([["2 ile çarp: her yüzden iki tane var", 1], ["Bitti: toplam yüzey alanı", 0], ["3 ile çarp", 0]]),
           ipucu: "Karşılıklı yüzler eş: her yüzden kaç tane var?", sonra: `2 · ${S}.` }]),
       html: pzSor(pzSVG(a, b, c), "Bu kutunun <mark>yüzey alanı</mark> kaç cm²?"), ses: "Bu kutunun yüzey alanı kaç santimetrekare?",
@@ -2702,7 +2703,7 @@
     return { k: `y${sev}:kup:${a}`, tur: "kup", adimOlabilir: true, satirSon: 3, cevap: V,
       adimlar: krNo([
         { ad: "kupyuz", s: "<b>1. adım:</b> Küpün yüzleri nasıl?", satir: 3, sec: shuffle([["6 eş kare", 1], ["3 çift farklı dikdörtgen", 0]]), ipucu: "Küpün üç ayrıtı da eşit.", sonra: "6 eş kare: 6 · a · a." },
-        { ad: "bir", s: `<b>2. adım:</b> Bir yüzün alanı kaç cm²?`, satir: 3, sec: s2, ipucu: "Karenin alanı: kenar çarpı kenar.", sonra: `${a} · ${a} = ${a * a}. Şimdi 6 ile çarp.` }]),
+        { ad: "kupbir", s: `<b>2. adım:</b> Bir yüzün alanı kaç cm²?`, satir: 3, sec: s2, ipucu: "Karenin alanı: kenar çarpı kenar.", sonra: `${a} · ${a} = ${a * a}. Şimdi 6 ile çarp.` }]),
       html: pzSor(pzSVG(a, a, a, { et: [`${a} cm`, "", ""] }), "Bu <mark>küpün</mark> yüzey alanı kaç cm²?"), ses: "Bu küpün yüzey alanı kaç santimetrekare?",
       hata: v => v === a * a ? { h: "bir", satir: 3, m: "Bu bir yüzün alanı. Küpün 6 eş yüzü var: 6 ile çarp." }
         : v === a * a * a ? { h: "hacim", satir: 3, m: "Yüzey alanı yüzlerin toplamı: bir yüzün alanını 6 ile çarp." }
@@ -2732,18 +2733,18 @@
   // Kaç yüz kaplanacak? (kapaksız kutu, tabanı hariç blok, yalnız yan yüzler, bütün yüzler)
   function yzKaplaSoru(sev, tip) {
     const [a, b, c] = yzUc(), X = a * c, Yv = a * b, Z = b * c, T = 2 * (X + Yv + Z);
-    const P = { kapaksiz: { n: 5, V: T - Yv, metin: "Kapaksız bir kutunun dışı kâğıtla kaplanacak.", eksik: "Üst yüz", yuz: "5 yüz: üst yüz yok" },
-      blok: { n: 5, V: T - Yv, metin: "Yerde duran bir tahta blok, yere değen alt yüzü hariç boyanacak.", eksik: "Alt yüz", yuz: "5 yüz: alt yüz yok" },
-      yan: { n: 4, V: 2 * (X + Z), metin: "Bir kutunun yalnız yan yüzleri süslenecek; üstü ve altı süslenmeyecek.", eksik: "Üst ve alt yüz", yuz: "4 yüz: ön, arka ve iki yan" },
-      tam: { n: 6, V: T, metin: "Bir hediye kutusunun bütün yüzleri paket kâğıdıyla kaplanacak.", eksik: "Hiçbiri", yuz: "6 yüz: hepsi" } }[tip];
+    const P = { kapaksiz: { n: 5, V: T - Yv, metin: "Kapaksız bir kutunun dışı kâğıtla kaplanacak.", eksik: "Üst yüz", yuz: "5 yüz: üst yüz yok", fiil: "kaplanır" },
+      blok: { n: 5, V: T - Yv, metin: "Yerde duran bir tahta blok, yere değen alt yüzü hariç boyanacak.", eksik: "Alt yüz", yuz: "5 yüz: alt yüz yok", fiil: "boyanır" },
+      yan: { n: 4, V: 2 * (X + Z), metin: "Bir kutunun yalnız yan yüzleri süslenecek; üstü ve altı süslenmeyecek.", eksik: "Üst ve alt yüz", yuz: "4 yüz: ön, arka, sağ ve sol", fiil: "süslenir" },
+      tam: { n: 6, V: T, metin: "Bir hediye kutusunun bütün yüzleri paket kâğıdıyla kaplanacak.", eksik: "Hiçbiri", yuz: "6 yüz: hepsi", fiil: "kaplanır" } }[tip];
     const s2 = shuffle([[P.eksik, 1], ...shuffle(["Üst yüz", "Alt yüz", "Üst ve alt yüz", "Hiçbiri"].filter(x => x !== P.eksik)).slice(0, 2).map(x => [x, 0])]);
     return { k: `y${sev}:kap:${tip}:${a},${b},${c}`, tur: tip, adimOlabilir: true, satirSon: 4, cevap: P.V,
       adimlar: krNo([
-        { ad: "say", s: "<b>1. adım:</b> Kaç yüz kaplanacak?", satir: 4, sec: shuffle([["6", P.n === 6 ? 1 : 0], ["5", P.n === 5 ? 1 : 0], ["4", P.n === 4 ? 1 : 0]]), ipucu: "Problemi yeniden oku: hangi yüzler kaplanmıyor?", sonra: P.yuz + "." },
-        { ad: "eksik", s: "<b>2. adım:</b> Hangi yüz kaplanmayacak?", satir: 4, sec: s2, ipucu: "Kapak, alt yüz ya da üst ve alt: problemde ne yazıyor?", sonra: P.n === 6 ? "Bütün yüzler kaplanacak: üçünü topla, 2 ile çarp." : `Kaplanacak yüzlerin alanlarını topla.` }]),
-      html: pzSor(pzSVG(a, b, c, { kapaksiz: tip === "kapaksiz", vurgu: tip === "yan" ? ["on", "yan"] : [] }), `${P.metin} <mark>Kaç cm²</mark> kaplanır?`), ses: `${P.metin} Kaç santimetrekare kaplanır?`,
+        { ad: "yuzsay", s: "<b>1. adım:</b> Kaç yüz kaplanacak?", satir: 4, sec: shuffle([["6", P.n === 6 ? 1 : 0], ["5", P.n === 5 ? 1 : 0], ["4", P.n === 4 ? 1 : 0]]), ipucu: "Problemi yeniden oku: hangi yüzler kaplanmıyor?", sonra: P.yuz + "." },
+        { ad: "eksik", s: "<b>2. adım:</b> Hangi yüzler kaplanmayacak?", satir: 4, sec: s2, ipucu: "Kapak, alt yüz ya da üst ve alt: problemde ne yazıyor?", sonra: P.n === 6 ? "Bütün yüzler kaplanacak: üçünü topla, 2 ile çarp." : `Kaplanacak yüzlerin alanlarını topla.` }]),
+      html: pzSor(pzSVG(a, b, c, { kapaksiz: tip === "kapaksiz", vurgu: tip === "yan" ? ["on", "yan"] : [] }), `${P.metin} <mark>Kaç cm²</mark> ${P.fiil}?`), ses: `${P.metin} Kaç santimetrekare ${P.fiil}?`,
       hata: v => v === T && P.n !== 6 ? { h: "hepsi", satir: 4, m: "Bütün yüzler kaplanmıyor: önce kaç yüz kaplanacağını say." }
-        : P.n === 5 && v === T - 2 * Yv ? { h: "iki", satir: 4, m: "Yalnız bir yüz eksik: üst ile alttan yalnız biri kaplanmıyor." }
+        : P.n === 5 && v === T - 2 * Yv ? { h: "bireksik", satir: 4, m: "Yalnız bir yüz eksik: üst ile alttan yalnız biri kaplanmıyor." }
         : P.n === 4 && v === T - Yv ? { h: "bir", satir: 4, m: "Üst de alt da kaplanmayacak: ikisini de çıkar." }
         : P.n === 6 && v === T - Yv ? { h: "eksik", satir: 4, m: "Burada bütün yüzler kaplanacak." }
         : v === X + Yv + Z ? { h: "iki", satir: 2, m: "Her yüzden iki tane var: yüzleri tek tek say." }
@@ -2765,13 +2766,13 @@
   }
   const BC_ANLAT_YUZEY = {
     1: () => [
-      { s: "Merhaba, ben Pisi! Bir kutunun <mark>altı yüzü</mark> var: ön, arka, üst, alt ve iki yan.", satir: 1, g: `<div class="q-gorsel kp-gorsel">${pzSVG(6, 4, 3)}</div>` },
+      { s: "Merhaba, ben Pisi! Bir kutunun <mark>altı yüzü</mark> var: ön, arka, üst, alt, sağ ve sol.", satir: 1, g: `<div class="q-gorsel kp-gorsel">${pzSVG(6, 4, 3)}</div>` },
       { s: "<mark>Karşılıklı yüzler eştir.</mark> Ön ile arka, üst ile alt, sağ ile sol. Yani üç farklı yüz var, her birinden iki tane.", satir: 1, g: `<div class="q-gorsel kp-gorsel">${pzSVG(6, 4, 3, { vurgu: ["on"] })}</div>` },
       { s: "Sarı ön yüzün kenarları altı ve üç santimetre. Alanı: <mark>altı çarpı üç, on sekiz</mark> santimetrekare.", satir: 1, g: pdEs("6 · 3", "18 cm²") },
       { s: "Alan için kenarları <mark>çarparız</mark>, toplamayız. Cevabın birimi kare: santimetrekare.", satir: 1, g: bcBuyukYaz("6 · 3 = 18 cm²") }],
     2: () => [
       { s: "Kutunun bütün yüzlerinin alanlarının toplamına <mark>yüzey alanı</mark> denir. Kutuyu kâğıtla kaplamak için bu kadar kâğıt gerekir.", satir: 2, g: `<div class="q-gorsel kp-gorsel">${pzSVG(6, 4, 3)}</div>` },
-      { s: "Üç farklı yüzü bul: ön <mark>on sekiz</mark>, üst <mark>yirmi dört</mark>, yan <mark>on iki</mark>.", satir: 1, g: bcBuyukYaz("18 · 24 · 12") },
+      { s: "Üç farklı yüzü bul: ön <mark>on sekiz</mark>, üst <mark>yirmi dört</mark>, sağ <mark>on iki</mark>.", satir: 1, g: bcBuyukYaz("18 · 24 · 12") },
       { s: "<mark>Üçünü topla</mark>: on sekiz artı yirmi dört artı on iki, elli dört.", satir: 2, g: pdEs("18 + 24 + 12", "54") },
       { s: "Her yüzden iki tane var: <mark>2 ile çarp</mark>. İki çarpı elli dört, yüz sekiz santimetrekare.", satir: 2, g: pdEs("2 · 54", "108 cm²") }],
     3: () => [
@@ -2782,7 +2783,7 @@
     4: () => [
       { s: "Problemde önce sor: <mark>kaç yüz kaplanacak?</mark>", satir: 4, g: `<div class="q-gorsel kp-gorsel">${pzSVG(6, 4, 3, { kapaksiz: true })}</div>` },
       { s: "<mark>Kapaksız</mark> kutuda üst yüz yok: beş yüz kaplanır. Bütün yüzlerden üst yüzü çıkar.", satir: 4, g: pdEs("108 − 24", "84 cm²") },
-      { s: "Bazen yalnız <mark>yan yüzler</mark> kaplanır: ön, arka ve iki yan. Üst ve alt yoktur, dört yüz.", satir: 4, g: `<div class="q-gorsel kp-gorsel">${pzSVG(6, 4, 3, { vurgu: ["on", "yan"] })}</div>` },
+      { s: "Bazen yalnız <mark>yan yüzler</mark> kaplanır: ön, arka, sağ ve sol. Üst ve alt yoktur, dört yüz.", satir: 4, g: `<div class="q-gorsel kp-gorsel">${pzSVG(6, 4, 3, { vurgu: ["on", "yan"] })}</div>` },
       { s: "Yüzleri saydıktan sonra <mark>kaplanacak yüzlerin alanlarını</mark> topla.", satir: 4, g: pdEs("2 · 18 + 2 · 12", "60 cm²") }]
   };
   function bcAnlat(root, si, sonra) {

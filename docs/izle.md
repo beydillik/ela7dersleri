@@ -162,3 +162,8 @@ Amaç: Ela ödevden önce yalnız ödevin konusunu hızlıca tekrar etsin (büt�
 
 ## Matematik ses kararı (6 Aralık 2026, akşam)
 - Kemal: Pisi'nin Gemini sesi (Flash Lite, Leda) yabancı aksanlı; Edge Ahmet/Emel çok daha iyi. **mat1'de ücretli ses yok**: `bot.ses` kaldırıldı, `public/mat1/ses/` silindi, u1k6 `sesHazir` geri alındı. Varsayılan tarayıcı sesi Ahmet (hız 1,1); Veli Paneli → Robot sesleri'nden Emel seçilebilir. Ücretli ses artık yalnız Fen'de.
+
+## Matematik 2. tema İzle: u2k1 ve u2k2 "Pisi gösteriyor" (10 Aralık 2026)
+- **u2k1** (5 bölüm ≈ 3,3 dk): altı yön (yön kâğıdı) · önden görünüm · saklanan küpler (öndeki sıra öne çekilir) · üstten ve sağdan · ayna (arka, sol, alt). **u2k2** (5 bölüm ≈ 2,8 dk): yüz-ayrıt-köşe · karşılıklı yüzler eş (yüz karşısına kayar) · kes, düz aç (haç açınım) · başka açınım (1-4-1) · açınım kapanır mı (6 yüz, eşler karşılıklı, binme yok). Tarayıcı sesi (Ahmet).
+- **Afin geçiş (yeni, motor CSS):** `.iz-afin` öge `--a` dönüşümünden `--b`'ye 1,6 sn'de kayar (öge ya da ebeveyni `b` sınıfını alınca: `sinif {id: "+b"}`; `-b` geri). Birim kare `<rect width=1 height=1>` + `matrix(...)`: küp yüzü → görünüm karesi, kutu yüzü → açınım. Yardımcılar `araclar/izle/mat1/_t2.py` (`afin`, `m_on/m_ust/m_yan/m_hucre`, `yapi`, `gor`, `izgara`, `ok`). **Vurgu (`iz-vurgu`) tek bir afin rect'e verilmez** (süzgeç ölçeklenip sahneyi kaplar); grubuna ya da ayrı bir çerçeveye verilir.
+- Seçmeli bölüm sorularında doğru şık konumu dağıtıldı (motor karıştırmaz). `test_izle.py` artık önünde beceri olmayan konuda (Hazır mısın? ile başlayan Öğren, ör. u2k2) hazırlıksız konu dosyasıyla sınar.

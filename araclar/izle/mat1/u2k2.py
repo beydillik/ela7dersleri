@@ -90,7 +90,7 @@ BOLUM1 = {
     "baslik": "Yüz, ayrıt, köşe",
     "sahne": B1,
     "adimlar": [
-        ad("Merhaba, ben Pisi! Ayakkabı kutusu gibi altı yüzünün hepsi dikdörtgen olan cisme dikdörtgenler prizması denir.", vurgu=["kutu"]),
+        ad("Merhaba, ben Pisi! Ayakkabı kutusunu düşün. Altı yüzünün hepsi dikdörtgen. Böyle cisme dikdörtgenler prizması denir.", vurgu=["kutu"]),
         ad("Prizmanın düz yüzeylerine yüz denir. İşte ön yüzü.", vurgu=["f-on"], ac=["f-on", "e-yuz"]),
         ad("İki yüzün birleştiği çizgiye ayrıt denir.", kapa=["f-on"], ac=["y-ayrit", "e-ayrit"], vurgu=["y-ayrit"], yol=["y-p1"]),
         ad("Ayrıtların buluştuğu noktaya köşe denir.", ac=["y-kose", "e-kose"], vurgu=["y-kose"]),
@@ -99,7 +99,7 @@ BOLUM1 = {
         ad("Şimdi sıra sende. Kutunun üstündeki üç sarı noktaya dikkatle bak.", kapa=["y-ayrit", "y-kose", "y-say"], ac=["soruOrn"], yol=["y-p2"]),
     ],
     "ozet": [1, 2, 3],
-    "sor": {"soru": "Bir ayrıtın üstünde duran sarı noktaya dokun.", "hedef": "q-ayrit", "ad": "ön yüzün üst kenarındaki nokta",
+    "sor": {"soru": "Bir ayrıtın ortasında duran sarı noktaya dokun.", "hedef": "q-ayrit", "ad": "ön yüzün üst ayrıtındaki nokta",
             "ipucu": "Ayrıtın ne olduğunu söyleyen cümleyi hatırla."},
 }
 
@@ -126,7 +126,7 @@ BOLUM2 = {
         ad("Şimdi sıra sende. Sağ yüzün üstüne alanını yazdık.", kapa=["kOn", "kUst", "kSag", "y-cift"], ac=["soruOrn"], yol=["y-p1"]),
     ],
     "ozet": [1, 3, 4],
-    "sor": {"soru": "Sağ yüzünün alanı 12 cm² olan kutunun sol yüzünün alanı kaç cm²?", "secenekler": ["24 cm²", "12 cm²"], "dogru": 1,
+    "sor": {"soru": "Sağ yüzünün alanı 12 cm² olan kutunun sol yüzünün alanı kaç cm²?", "secenekler": ["12 cm²", "24 cm²"], "dogru": 0,
             "ipucu": "Karşılıklı yüzlerden söz eden cümleyi hatırla."},
 }
 
@@ -147,7 +147,7 @@ BOLUM3 = {
     "baslik": "Kes, düz aç",
     "sahne": B3,
     "adimlar": [
-        ad("Kutuyu bazı ayrıtlarından keselim. Sarı çizgiler kesilecek ayrıtları gösteriyor.", ac=["y-kes"], vurgu=["y-kes"]),
+        ad("Kutuyu bazı ayrıtlarından keselim. Sarı çizgiler kesilecek ayrıtlardan bazılarını gösteriyor.", ac=["y-kes"], vurgu=["y-kes"]),
         ad("Şimdi kutuyu düz açalım.", kapa=["y-kes", "cizgi"], sinif={"kutu": "+b"}, yol=["y-p1"]),
         ad("Düz açınca altı dikdörtgen çıktı. Buna yüzey açınımı denir.", ac=["e-acinim", "y-alti"], vurgu=["kutu"]),
         ad("Eş yüzler aynı renkte: ön ile arka, üst ile alt, sağ ile sol.", ac=["y-esler"], vurgu=["y-esler"]),
@@ -157,7 +157,7 @@ BOLUM3 = {
     ],
     "ozet": [1, 2, 5],
     "sor": {"soru": "Açınımı elde etmek için kutuyu nereden keseriz?", "secenekler": ["Yüzlerinin ortasından", "Bazı ayrıtlarından"], "dogru": 1,
-            "ipucu": "Kutuyu keserken sarı çizgilerin nerede olduğunu söyleyen cümleyi hatırla."},
+            "ipucu": "Kesilecek yerleri gösteren sarı çizgilerden söz eden cümleyi hatırla."},
 }
 
 # ---------- 4. bölüm: Kapat ve başka açınım ----------
@@ -182,7 +182,7 @@ BOLUM4 = {
         ad("Şimdi sıra sende.", yol=["y-p2"]),
     ],
     "ozet": [2, 3, 5],
-    "sor": {"soru": "Ali kutuyu bir açınımla, Elif başka bir açınımla açtı. Elif'in açınımında sarı boyalı kaç yüz var?", "secenekler": ["4", "2"], "dogru": 1,
+    "sor": {"soru": "Can'ın açınımında 2 sarı yüz var. Deniz aynı kutuyu başka ayrıtlarından kesip açtı. Deniz'in açınımında kaç sarı yüz olur?", "secenekler": ["2", "4"], "dogru": 0,
             "ipucu": "Açınımın biçimi değişince neyin aynı kaldığını söyleyen cümleyi hatırla."},
 }
 
@@ -205,13 +205,13 @@ net2 = "<g id='net2' class='iz-gizli'>" + "".join(kare(f"m{i}", 228 + i * s, 210
 binme = (f"<g id='y-bin' class='iz-gizli'><rect x='226' y='208' width='{s + 4}' height='{s + 4}' fill='none' stroke='#ff6b6b' stroke-width='4'/>"
          f"<rect x='{226 + 4 * s}' y='208' width='{s + 4}' height='{s + 4}' fill='none' stroke='#ff6b6b' stroke-width='4'/>"
          + yazi(None, 228 + 2.5 * s, 266, "1 ile 5 üst üste biner", "#ff8f8f", 13) + "</g>")
-# soru: 1-4-1 açınım (gerçek ölçülerle, geçerli)
+# soru: geçerli açınım, gösterilenden farklı yerleşim (üst kapak 2. yüzde, alt kapak 4. yüzde)
 q = 0.45
 qa, qb, qc = A * q, B * q, C * q
 QX, QY = 120, 120
 qnet = ("<g id='soruOrn' class='iz-gizli'>" + yazi(None, 200, 50, "Yeni açınım", "#c9d3f2", 13)
         + kare("o1", QX, QY, qb, qc, SP, "") + kare("o2", QX + qb, QY, qa, qc, SM, "") + kare("o3", QX + qb + qa, QY, qb, qc, SP, "")
-        + kare("o4", QX + 2 * qb + qa, QY, qa, qc, SM, "") + kare("o5", QX + qb, QY - qb, qa, qb, SR, "") + kare("o6", QX + qb, QY + qc, qa, qb, SR, "") + "</g>")
+        + kare("o4", QX + 2 * qb + qa, QY, qa, qc, SM, "") + kare("o5", QX + qb, QY - qb, qa, qb, SR, "") + kare("o6", QX + 2 * qb + qa, QY + qc, qa, qb, SR, "") + "</g>")
 B5 = svg("Açınım kapanır mı? 6 yüz, eşler karşılıklı, binme yok",
          f"<g id='net1'>{net1}</g>" + kars + net2 + binme
          + yazi("y-sart", 200, 291, "6 yüz · eşler karşılıklı · binme yok", SARI, 13, "iz-gizli")
@@ -223,7 +223,7 @@ BOLUM5 = {
     "adimlar": [
         ad("Her açınım kapanıp kutu olur mu? Üç şarta bakarız.", vurgu=["net1"]),
         ad("Birinci şart: altı yüz olmalı. Bu açınımda altı yüz var.", vurgu=["net1"]),
-        ad("Bir sırada aralarında tek yüz olan iki yüz, kapanınca karşılıklı gelir: bir ile üç, iki ile dört.", ac=["y-kars"], vurgu=["n1", "n3"]),
+        ad("Bir sırada aralarında tek yüz varsa, kapanınca karşılıklı gelirler: bir ile üç, iki ile dört.", ac=["y-kars"], vurgu=["n1", "n3"]),
         ad("İkinci şart: eş yüzler karşılıklı gelmeli. Bir ile üç aynı büyüklükte, iki ile dört de.", vurgu=["n2", "n4"]),
         ad("Üçüncü şart: hiçbir yüz başka bir yüzün üstüne binmemeli. Bu açınımda beş yüz yan yana.", ac=["net2"], vurgu=["net2"], yol=["y-p1"]),
         ad("Katlayınca bir ile beş üst üste biner. Bu açınım kapanmaz.", ac=["y-bin"], vurgu=["y-bin"]),
