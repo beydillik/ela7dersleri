@@ -11,6 +11,7 @@ _ROMA = {"I": "Birinci", "II": "İkinci", "III": "Üçüncü", "IV": "Dördünc�
          "IX": "Dokuzuncu", "X": "Onuncu", "XI": "On birinci", "XII": "On ikinci"}
 def sesad(s):   # defter.js mathSay ile aynı: "II. Mehmed" sesli okumada "İkinci Mehmed"
     s = _re.sub(r"(^|[\s(\"“])(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.(?=\s+[A-ZÇĞİÖŞÜ])", lambda m: m.group(1) + _ROMA[m.group(2)], s)
+    s = _re.sub(r"(?<![A-Za-z])mL(?![A-Za-z])", "mililitre", s)   # birimler (17 Aralık 2026)
     # işaretli sayılar (Matematik İzle sorularında): mathSay'in işaret kuralları
     s = _re.sub(r"(^|[\s(=:,;])[-−](\d)", r"\1eksi \2", s); s = _re.sub(r"(^|[\s(=:,;])\+(\d)", r"\1artı \2", s)
     s = _re.sub(r"\s=\s", " eşittir ", s); s = _re.sub(r"(\d)\s[-−]\s", r"\1 eksi ", s); return _re.sub(r"(\d|\))\s\+\s", r"\1 artı ", s)
@@ -42,7 +43,6 @@ def cevapla(page, b, dogru=True):
         page.click(f"[data-izs='{i}']")
 
 def kayitlar(page):
-    s = _re.sub(r"(?<![A-Za-z])mL(?![A-Za-z])", "mililitre", s)   # birimler (17 Aralık 2026)
     return page.evaluate("""() => new Promise(r => { const q = indexedDB.open('ela7kayit'); q.onsuccess = () => { const t = q.result.transaction('olaylar').objectStore('olaylar').getAll();
       t.onsuccess = () => r(t.result); }; q.onerror = () => r([]); })""")
 
