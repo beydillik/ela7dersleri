@@ -341,3 +341,13 @@ Ela'nın baştan çalışma sırası: önce tam sayı hattı u1k1 → u1k3 → u
 - **Önce izle:** 1 → u2k6 bölüm 1–2, 2 → u2k6 bölüm 3, 3 → u2k7 bölüm 2, 4 → u2k7 bölüm 1.
 - **Test:** `test_beceri_t2.py` (4 beceri; birim cevapları bağımsız tablodan). Animasyon ve Beceri sayfası 28 parça (16 beceri, 7 animasyon, 5 Dedektif).
 - **Bakılacak (kayıt gelince):** 3. seviyede `binle` mi `eksikbas` mı baskın; 2. seviyede 1'den küçük sayılar (0,4 · 500 → 0,5) yoruyorsa ayrılabilir; 4. seviye dört tür taşıyor.
+
+## 2. tema Blok D (17 Aralık 2026): Dedektif "Kutu, kumaş, akvaryum" (u2k8)
+- **`problem`** (`#dedektif-problem`, u2k8 arkasında; kart 5 satır, u2k8 kavram kartlarının sözü): 1 Kaç kutu, kaç TL? (3 kutu + 3 kaplama, hepsi dm) · 2 Akvaryum (3 suyun yüksekliği, 2 eklenen cisim, 1 su kaç litre; akvaryumun yüksekliği fazladan bilgi) · 3 Karışık: birimler aynı mı? (1 kutu, 2 kaplama — biri cm —, 1 yükseklik, 1 eklenen cisim, 1 L → m³; 6 sorunun 2–4'ünde birim farklı).
+- **Akış (`prCiz`):** 1.–2. seviye Ne isteniyor? → Planını seç (sözle: "Suyun hacmi ÷ taban alanı") → iki hesap; 3. seviye Planını seç → Birimler aynı mı? → iki hesap. 1. hesap hep ara bilgi (büyük hacim, yüzey alanı, taban alanı, toplam litre), yazılı kalır; iki yanlışta gösterilir ve 2. hesaba geçilir. Plan ya da bir hesap gösterildiyse sonuç 0.
+  Yan kart: hacim hesabında Katman katman, yüzey alanında Üç çift yüz kartı; öbürlerinde Dedektifin kartı. Çevirme hesabı yapılmaz, notla verilir (konusu u2k6–u2k7); yalnız L → m³ hesaplanır.
+- **Teşhis:** adım `neden`, `ifade` (= plan), `birim`; hesap `yarim` (ara bilgide kaldı), `akv` (akvaryumun yüksekliğini kullandı), `cikar`, `topla`, `hacim`, `biryuz`, `sifir`, `birim`, `hesap`. Parçaya özel hata adları `DT_TANIM.problem.hataAd`.
+- **Motor:** `tusBagla(kontrol, bitmis, hane = 3)`; `akSVG` (üstü açık kutu + su); `pzSVG` uzun etikette ("35 cm") kenar payı açar; dm², cm² sesli okuma; beceri/Dedektif açılınca menüde kendi teması genişler (2. tema parçaları 1. temayı açıyordu).
+- **İçerik kontrolü (ayrı alt ajan) sonrası:** birim ipucu "dm, dm² ve dm³ birbirine uyar"; m³ ipuçları cevabı söylemez; "akvaryum ağzına kadar dolu değil"; "konan taşlar tamamen suya batınca".
+- **Test:** `test_dedektif_problem.py` (19–20; cevaplar problemin metninden yeniden hesaplanır). Animasyon ve Beceri sayfası 29 parça (16 beceri, 7 animasyon, 6 Dedektif).
+- **Bakılacak (kayıt gelince):** 3. seviye beş tür taşıyor, yorarsa bölünebilir; `akv` hatası 2. seviyede sürüyor mu; 1. hesapta mı 2. hesapta mı takılıyor.
