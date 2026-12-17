@@ -50,6 +50,7 @@
     return ({ 0: "da", 1: "de", 2: "de", 3: "te", 4: "te", 5: "te", 6: "da", 7: "de", 8: "de", 9: "da" })[d]; };
   // Roma rakamlı hükümdar adları: "I. Murad" → "Birinci Murad" (Edge/Piper sesleri yanlış okuyordu; Kemal, 5 Aralık 2026)
   const ROMA_SIRA = { I: "Birinci", II: "İkinci", III: "Üçüncü", IV: "Dördüncü", V: "Beşinci", VI: "Altıncı", VII: "Yedinci", VIII: "Sekizinci", IX: "Dokuzuncu", X: "Onuncu", XI: "On birinci", XII: "On ikinci" };
+  const BIRIM_SOZ = { m: "metre", dm: "desimetre", cm: "santimetre", mm: "milimetre", dL: "desilitre", cL: "santilitre", mL: "mililitre" };
   const mathSay = s => String(s)
     .replace(/\s*\((?:SB |WB )?s\.\s?\d[^)]*\)/g, "")   // sayfa notu sesli okunmaz (5 Aralık 2026)
     .replace(/(^|[\s("“])(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.(?=\s+[A-ZÇĞİÖŞÜ])/g, (m, o, r) => o + ROMA_SIRA[r])
@@ -58,8 +59,10 @@
     .replace(/\[\[(-?)(?:(\d+) )?([-−]?\d+)\/(-?\d+)\]\]/g, (m, sg, w, a, b) => `${sg ? "eksi " : ""}${w ? w + " tam " : ""}${b.replace("-", "eksi ")}'${BULUNMA(b.replace("-", ""))} ${a.replace(/[-−]/, "eksi ")}`)
     .replace(/\|([^|]{1,12})\|/g, "mutlak değer $1")
     .replace(/(^|[\s(=:,;])[-−](\d)/g, "$1eksi $2").replace(/(^|[\s(=:,;])\+(\d)/g, "$1artı $2")
-    .replace(/(\d)[\s\u00a0]?°C['’]un\b/g, "$1 derecenin").replace(/(\d)[\s\u00a0]?°C/g, "$1 derece").replace(/(\d)[\s\u00a0]m\b/g, "$1 metre").replace(/\s*→\s*/g, ", ")
+    .replace(/(\d)[\s\u00a0]?°C['’]un\b/g, "$1 derecenin").replace(/(\d)[\s\u00a0]?°C/g, "$1 derece").replace(/(\d)[\s\u00a0]m\b(?![²³])/g, "$1 metre").replace(/\s*→\s*/g, ", ")
     .replace(/(^|[^a-zçğıöşü])br³/gi, "$1birimküp").replace(/(^|[^a-zçğıöşü])br²/gi, "$1birimkare").replace(/(\d[\s\u00a0]|kaç |· )br(?![a-zçğıöşü])/gi, "$1birim")   // 2. tema (17 Aralık 2026)
+    .replace(/(^|[^a-zçğıöşü])(dm|cm|mm|m)³/gi, (m, o, b) => o + BIRIM_SOZ[b.toLowerCase()] + "küp").replace(/(^|[^A-Za-zÇĞİÖŞÜçğıöşü])([dcm])L(?![A-Za-zÇĞİÖŞÜçğıöşü])/g, (m, o, b) => o + BIRIM_SOZ[b + "L"])
+    .replace(/(\d[\s\u00a0]|kaç )L(?![A-Za-zÇĞİÖŞÜçğıöşü])/g, "$1litre").replace(/(^|[\s(])L(?=['’](?:den|ye|nin|yi)\b)/g, "$1litre").replace(/(\d[\s\u00a0]|kaç )dm(?![a-zçğıöşü²³])/g, "$1desimetre").replace(/(^|[\s(])dm(?=['’])/g, "$1desimetre")
     .replace(/\s<\s/g, " küçüktür ").replace(/\s>\s/g, " büyüktür ").replace(/\s=\s/g, " eşittir ")
     .replace(/(\d)\s[-−]\s/g, "$1 eksi ").replace(/(\d|\))\s\+\s/g, "$1 artı ").replace(/\s[×·]\s/g, " çarpı ").replace(/\s÷\s/g, " bölü ");
   // Tarayıcı sesi: cancel() ile hemen ardından speak() bazı tarayıcılarda (Edge doğal sesler, Chrome) yeni cümlenin ilk hecesini yutuyor
@@ -767,6 +770,20 @@
     { n: 3, b: "Ayrıtlar yazıyorsa: taban alanı · yükseklik.", k: "En · boy bir katmandaki küp sayısını, yükseklik katman sayısını verir. Küpte üç ayrıt eşit: a · a · a.", o: "6 · 4 · 5 = 120 br³" },
     { n: 4, b: "Yükseklik eksikse: hacim ÷ taban alanı.", k: "Toplamın içinde kaç katman var? Bir katmanı ekleye ekleye say.", o: "12, 24 → 24 ÷ 12 = 2 br" }
   ];
+  // ---- 2. tema: Birim basamakları (u2k6'nın önünde, u2k6–u2k7'yi hazırlar; 17 Aralık 2026). "Merdiven" işlem sırasının sözü: burada hep "basamak".
+  // "Basamak" yalnız birim basamağı; virgül için "3 kez kaydır" denir (sayının basamağıyla karışmasın).
+  const BC_SEV_BASAMAK = [
+    { no: 1, ad: "Aşağı mı, yukarı mı?", genel: "basamak", satir: [1, 2], ornek: "7 m³ → aşağı, 7 · 1000 = 7000 dm³", aciklama: "Hacim birimlerinde bir basamak: küçük birime inince 1000 ile çarp, büyük birime çıkınca 1000'e böl." },
+    { no: 2, ad: "Virgüllü sayılar", genel: "basamak", satir: [1, 2], ornek: "2,5 m³ = 2500 dm³", aciklama: "Yine hacimde bir basamak, bu kez virgül de var. 1000'de üç sıfır var: virgülü 3 kez kaydır." },
+    { no: 3, ad: "Sıvı basamakları", genel: "basamak", satir: [1, 3], ornek: "2 L = 20 dL = 200 cL", aciklama: "Sıvıda her basamak 10. Kaç basamak indiğini ya da çıktığını say. Arada hacim soruları da gelir." },
+    { no: 4, ad: "Hacim mi, sıvı mı?", genel: "basamak", satir: [1, 2, 3, 4], ornek: "8 dm³ = 8 L, 6 m³ = 6000 L", aciklama: "Önce birime bak: hacim mi, sıvı mı? Hacimden sıvıya köprüden geçeriz: 1 dm³ = 1 L." }
+  ];
+  const BC_KART_BASAMAK = [
+    { n: 1, b: "Aşağı inince çarp, yukarı çıkınca böl.", k: "Küçük birime ineriz, büyük birime çıkarız. Birim küçülürse sayı büyür; birim büyürse sayı küçülür.", o: "m³ → dm³: aşağı" },
+    { n: 2, b: "Hacimde her basamak 1000.", k: "m³, dm³, cm³, mm³. Küpün üç ayrıtı var: 10 · 10 · 10. Virgülü 3 kez kaydır: çarparken sağa, bölerken sola.", o: "7 m³ = 7000 dm³" },
+    { n: 3, b: "Sıvıda her basamak 10.", k: "L, dL, cL, mL. Basamakları say: iki basamak 10 · 10 = 100, üç basamak 1000.", o: "2 L = 20 dL = 200 cL" },
+    { n: 4, b: "Köprü: 1 dm³ = 1 L, 1 cm³ = 1 mL.", k: "Köprüden geçerken sayı değişmez. Başka bir hacim birimi verilmişse önce köprünün başına git.", o: "6 m³ = 6000 dm³ = 6000 L" }
+  ];
   const BC_TANIM = {
     toplama: { sev: BC_SEV_TOPLAMA, kart: BC_KART_TOPLAMA, kartAlt: "Toplama ve çıkarmada", baslik: "Tam Sayılarla Toplama ve Çıkarma", anlat: () => BC_ANLAT_TOPLAMA,
       giris: "Burada her gün biraz alıştırma yapacağız. Hep aynı kartı kullanıyoruz: önce kurala bak, sonra hesapla. Cevabını tuşlarla yaz. Bir tur 8 soru.",
@@ -846,6 +863,12 @@
         sirasay: "bir sıradaki küp ve sıra sayısı (1. satır)", tabkat: "tabandaki katman (1. satır)", kackatman: "katmanları saymak (2. satır)", taban: "taban alanı (3. satır)", yukseklik: "yükseklikle çarpmak (3. satır)", nasil: "hacmi taban alanına bölmek (4. satır)" },
       giris: "Bir kutuya kaç küp sığar? Tek tek saymak uzun sürer, saklı küpleri de unuturuz. Katman katman sayacağız: önce bir katman, sonra kaç katman. Kart hep yanında. Bir tur 8 soru.",
       bitis: "Harika! Bütün seviyeleri geçtin. Bir katman, kaç katman, taban alanı çarpı yükseklik. Hacim konuları seni bekliyor." },
+    basamak: { sev: BC_SEV_BASAMAK, kart: BC_KART_BASAMAK, kartAlt: "Birim çevirirken", baslik: "Birim Basamakları", anlat: () => BC_ANLAT_BASAMAK,
+      hataAd: { ters: "aşağı inince çarp, yukarı çıkınca böl (1. satır)", ayni: "birim değişince sayı da değişir (1. satır)", onla: "hacimde her basamak 1000 (2. satır)", binle: "sıvıda her basamak 10 (3. satır)", eksikbas: "bütün basamakları saymak (2. ve 3. satır)",
+        kopru: "köprüde sayı değişmez (4. satır)", koprubasi: "önce köprünün başına gitmek (4. satır)", sifir: "sıfırları ve virgülü dikkatle saymak", hesap: "çarpmayı ve bölmeyi dikkatle yapmak",
+        yon: "aşağı mı, yukarı mı (1. satır)", islem: "hacimde 1000 (2. satır)", virgul: "virgülü doğru yöne 3 kez kaydırmak (2. satır)", kac: "sıvıda basamakları saymak (3. satır)", ikibas: "hacimde basamakları saymak (2. satır)", cins: "hacim mi, sıvı mı (2. ve 3. satır)", hangisi: "köprünün eşleri (4. satır)" },
+      giris: "Bir kamyon kum da küp şeker de hacimle ölçülür, ama birimleri farklı. Birimler basamak basamak dizilir: aşağı inince çarparız, yukarı çıkınca böleriz. Kart hep yanında. Bir tur 8 soru.",
+      bitis: "Harika! Bütün seviyeleri geçtin. Aşağı çarp, yukarı böl; hacimde 1000, sıvıda 10; 1 dm³ = 1 L. Birim konuları seni bekliyor." },
     sira: { sev: BC_SEV_SIRA, kart: BC_KART_SIRA, kartAlt: "Çok adımlı işlemlerde", baslik: "İşlem Sırası", anlat: () => BC_ANLAT_SIRA,
       hataAd: { secim: "sıradaki işlemi seçmek: merdivene bak (1.–3. satır)", sira: "merdiven: önce üs, sonra çarp-böl, en son topla-çıkar (1. satır)", kardes: "kardeşlerde soldan sağa (3. satır)",
         parantez: "önce parantezin içi (2. satır)", us: "üs çarpılmaz: taban üs kadar çarpılır (1. satır)", cizgi: "kesir çizgisi: önce üst, sonra alt, en son böl (4. satır)",
@@ -2930,6 +2953,99 @@
       { s: "Yirmi dördün içinde kaç katman var? <mark>Böl</mark>: yirmi dört bölü on iki, iki.", satir: 4, g: pdEs("24 ÷ 12", "2 katman") },
       { s: "Bölmek zor gelirse katmanı <mark>ekleye ekleye</mark> say: on iki, yirmi dört. İkincide geldik: yükseklik iki birim.", satir: 4, g: bcBuyukYaz("12, 24 → 2 br") }]
   };
+  // ================= "Birim basamakları" (u2k6'nın önünde, u2k6–u2k7'yi hazırlar; 17 Aralık 2026) =================
+  // Sözler u2k6–u2k7 kavram kartlarıyla (s. 144–148): aşağı × 1000, yukarı ÷ 1000; sıvıda 10; 1 dm³ = 1 L; 1 mL = 1 cm³. Sayılar kitap dışı.
+  const BR_B = { h: ["m³", "dm³", "cm³", "mm³"], s: ["L", "dL", "cL", "mL"] }, BR_T = { h: 1000, s: 10 };
+  const brYuv = x => +Number(x).toPrecision(10), brDen = b => b + (b.endsWith("³") ? "'ten" : "'den"), brYe = b => b + (b.endsWith("³") ? "'e" : "'ye");
+  const brYaz = n => { const [a, b] = String(brYuv(n)).split("."), t = a.length > 4 ? a.replace(/\B(?=(\d{3})+$)/g, NB) : a; return b ? `${t},${b}` : t; };
+  const brM = (n, b) => `${brYaz(n)}${NB}${b}`;
+  // Basamak çizimi: i verilen, j istenen basamak; o.v / o.c üstteki sayılar (c yoksa "?")
+  function brSVG(t, i, j, o = {}) {
+    const w = 72, x0 = 8, y0 = 40, h = 28, alt = 160; let g = "";
+    BR_B[t].forEach((b, n) => { const x = x0 + n * w, y = y0 + n * h, su = n === i, he = n === j;
+      g += `<rect x="${x}" y="${y}" width="${w}" height="${alt - y}" fill="${su ? "#f2c14e" : he ? "#4fc3a1" : "#33406e"}" stroke="#1b2340" stroke-width="2"/>` + t2T(x + w / 2, y + 24, b, su || he ? "#1b2340" : "#f5f6fa", 17);
+      if (su && o.v != null) g += t2T(x + w / 2, y - 9, brYaz(o.v), "#f2c14e", 15);
+      if (he) g += t2T(x + w / 2, y - 9, o.c != null ? brYaz(o.c) : "?", "#9fe6cf", o.c != null ? 15 : 20); });
+    return t2Svg(304, 168, g, "br-svg");
+  }
+  const brSor = (svg, metin) => `${svg ? `<div class="q-gorsel kp-gorsel">${svg}</div>` : ""}<p class="bc-tani-soru">${metin}</p>`;
+  const brYonAdim = (t, i, j) => { const A = BR_B[t][i], B = BR_B[t][j], as = j > i;
+    return { ad: "yon", s: `<b>1. adım:</b> ${brDen(A)} ${brYe(B)}: aşağı mı iniyoruz, yukarı mı çıkıyoruz?`, satir: 1, sec: [["Aşağı → çarp", as ? 1 : 0], ["Yukarı → böl", as ? 0 : 1]],
+      ipucu: `Hangisi daha büyük birim: ${A} mı, ${B} mı? Büyük birimler yukarıda.`.replace(/L m[ıi]/g, "L mi").replace(/³ mı/g, "³ mü"), sonra: as ? `${B} daha küçük birim: aşağı iniyoruz, çarpacağız. Sayı büyüyecek.` : `${B} daha büyük birim: yukarı çıkıyoruz, böleceğiz. Sayı küçülecek.` }; };
+  // t: "h" hacim / "s" sıvı; i → j basamak; v verilen sayı
+  function brSoru(sev, t, i, j, v, o = {}) {
+    const A = BR_B[t][i], B = BR_B[t][j], n = Math.abs(j - i), as = j > i, T = BR_T[t], K = T ** n, c = brYuv(as ? v * K : v / K), st = t === "h" ? 2 : 3, ond = !Number.isInteger(v) || !Number.isInteger(c);
+    const cev = k => brYuv(as ? v * k : v / k), es = (x, y) => Math.abs(x - y) < 1e-9 * Math.max(1, Math.abs(y)), is = as ? "·" : "÷", ek = as ? "ile çarp" : "böl";
+    const adimlar = [brYonAdim(t, i, j)];
+    if (o.cins) adimlar.unshift({ ad: "cins", s: `<b>1. adım:</b> ${A} ve ${B} hangi birimler?`, satir: st, sec: shuffle([["Hacim → her basamak 1000", t === "h" ? 1 : 0], ["Sıvı → her basamak 10", t === "h" ? 0 : 1]]),
+      ipucu: "Küçük 3 varsa küp birimdir: hacim. L harfi varsa litre ailesindendir: sıvı.", sonra: t === "h" ? "Küp birimler: hacim. Her basamak 1000." : "Litre ailesi: sıvı. Her basamak 10." });
+    if (t === "h" && n === 2) adimlar.push({ ad: "ikibas", s: "<b>2. adım:</b> Kaç basamak, toplam ne yaparız?", satir: 2, sec: shuffle([["2 basamak: 1000, sonra yine 1000", 1], ["2 basamak: 10, sonra yine 10", 0], ["1 basamak: yalnız 1000", 0]]), ipucu: `${A} ile ${B} arasındaki basamakları say. Hacimde her basamak 1000.`, sonra: `İki basamak: iki kez 1000 ${as ? "ile çarp" : "sayısına böl"}.` });
+    else if (t === "h" && !o.cins) adimlar.push(ond
+      ? { ad: "virgul", s: "<b>2. adım:</b> Virgül hangi yöne, kaç kez kayar?", satir: 2, sec: shuffle([[`${as ? "Sağa" : "Sola"} 3 kez`, 1], [`${as ? "Sola" : "Sağa"} 3 kez`, 0], [`${as ? "Sağa" : "Sola"} 1 kez`, 0]]), ipucu: "1000'de kaç sıfır var? Sayı büyüyecek mi, küçülecek mi?", sonra: as ? `Sağa 3 kez. Boş kalan yere 0 yaz${v < 1 ? ", en baştaki 0'ı sil" : ""}.` : c < 1 ? "Virgül en sonda duruyor: sola 3 kez. Önüne 0 yaz, sondaki sıfırları sil." : "Virgül en sonda duruyor: sola 3 kez. Sondaki sıfırları sil." }
+      : { ad: "islem", s: "<b>2. adım:</b> Hangi işlem?", satir: 2, sec: shuffle([1000, 10, 100].map(k => [`${brYaz(v)} ${is} ${k}`, k === 1000 ? 1 : 0])), ipucu: "Hacimde bir basamak kaç? Üç ayrıtı düşün: 10 · 10 · 10.", sonra: `Bir basamak 1000: ${brYaz(v)} ${is} 1000.` });
+    else if (t === "s" && (!o.cins || n > 1)) adimlar.push({ ad: "kac", s: `<b>2. adım:</b> Basamakları say. Toplam ${as ? "kaç ile çarparız" : "kaça böleriz"}?`, satir: 3, sec: shuffle([10, 100, 1000].map(k => [String(k), k === K ? 1 : 0])), ipucu: `${A} ile ${B} arasındaki basamakları say. Sıvıda her basamak 10.`, sonra: `${n} basamak${n > 1 ? `: ${Array(n).fill(10).join(" · ")} = ${K}` : ": 10"}. ${as ? "Çarp" : "Böl"}: ${brYaz(v)} ${is} ${K}.` });
+    const secim = t === "h" && n === 2, bas10 = x => { const l = Math.log10(Math.abs(x / c)); return Math.abs(l - Math.round(l)) < 1e-6; };
+    return { k: `b${sev}:${t}${i}${j}:${v}`, tur: secim ? "iki" : `${t === "h" ? "h" : "s"}${ond ? "ond" : ""}${as ? "asagi" : "yukari"}`, adimOlabilir: true, satirSon: st, cevap: c, cevapHTML: brM(c, B), birim: B, hane: 6, virgul: sev > 1, adimlar: krNo(adimlar),
+      secim: secim ? shuffle([[brM(c, B), c], [brM(cev(1000), B), cev(1000)], [brM(cev(100), B), cev(100)]]) : undefined,
+      html: brSor(o.cins ? "" : brSVG(t, i, j, { v }), `<b>${brM(v, A)}</b> <mark>kaç ${B}</mark>?`), ses: `${brYaz(v).replace(/\u00a0/g, "")} ${A} kaç ${B}?`,
+      hata: x => { x = Number(x);
+        return (as ? x < v : x > v) && !es(x, v) ? { h: "ters", satir: 1, m: as ? "Ters yöne gittin. Küçük birime iniyoruz: sayı büyümeli, çarp." : "Ters yöne gittin. Büyük birime çıkıyoruz: sayı küçülmeli, böl." }
+          : es(x, v) ? { h: "ayni", satir: 1, m: "Sayı aynı kalmaz: birim değişti. Aşağı mı iniyoruz, yukarı mı çıkıyoruz?" }
+          : n > 1 && es(x, cev(T)) ? { h: "eksikbas", satir: st, m: `Yalnız bir basamak gittin. ${A} ile ${B} arasında kaç basamak var, say.` }
+          : t === "h" && (es(x, cev(10 ** n)) || (secim && es(x, cev(100)))) ? { h: "onla", satir: 2, m: "Hacimde her basamak 10 değil, 1000." }
+          : t === "s" && K !== 1000 && es(x, cev(1000)) ? { h: "binle", satir: 3, m: "1000 hacim basamağı içindi. Sıvıda her basamak 10." }
+          : bas10(x) ? { h: "sifir", satir: st, m: `Rakamlar doğru, sıfır ya da virgül kaydı. ${K} sayısında ${String(K).length - 1} sıfır var: virgülü ${String(K).length - 1} kez kaydır.` }
+          : { h: "hesap", satir: st, m: `${brYaz(v)} ${as ? "çarpı" : "bölü"} ${K} yap.` }; },
+      son: () => ({ html: `<div class="q-gorsel kp-gorsel">${brSVG(t, i, j, { v, c })}</div>` + (secim ? pdEs(brM(v, A), brM(cev(1000), BR_B.h[i + (as ? 1 : -1)]), brM(c, B)) : pdEs(`${brYaz(v)} ${is} ${brYaz(K)}`, brYaz(c)) + pdEs(brM(v, A), brM(c, B))) + `<p class="ek">${as ? "Birim küçüldü, sayı büyüdü." : "Birim büyüdü, sayı küçüldü."}</p>`, ses: "" }) };
+  }
+  // Köprü: dm³ ↔ L, cm³ ↔ mL (sayı aynı); uzak: m³ → L, dm³ → mL (önce bir basamak in, sonra köprü)
+  function brKopruSoru(sev, uzak) {
+    const buyuk = Math.random() < .5, H = buyuk ? "dm³" : "cm³", S2 = buyuk ? "L" : "mL", ust = buyuk ? "m³" : "dm³", v = uzak ? bcRast(2, 9) : buyuk ? bcRast(2, 60) : bcRast(3, 19) * 50, ter = !uzak && Math.random() < .4;
+    const A = uzak ? ust : ter ? S2 : H, B = ter ? H : S2, c = uzak ? v * 1000 : v;
+    const adimlar = uzak ? [{ ad: "koprubasi", s: `<b>1. adım:</b> ${B} ile eşit olan hacim birimi hangisi? Önce ona çevireceğiz.`, satir: 4, sec: shuffle([[H, 1], [buyuk ? "cm³" : "mm³", 0], ...(buyuk ? [["mm³", 0]] : [["m³", 0]])]), ipucu: `Köprüye bak: 1 ${B} hangisine eşit?`, sonra: `1 ${H} = 1 ${B}. ${brDen(A)} ${brYe(H)} bir basamak aşağı: ${v} · 1000.` }]
+      : [{ ad: "hangisi", s: `<b>1. adım:</b> 1 ${A} hangisine eşit?`, satir: 4, sec: shuffle(ter ? [[`1 ${B}`, 1], [`1 ${buyuk ? "cm³" : "dm³"}`, 0], ["1 m³", 0]] : [[`1 ${B}`, 1], [`1 ${buyuk ? "mL" : "L"}`, 0], [`1 ${buyuk ? "cL" : "dL"}`, 0]]), ipucu: "Kartın köprü satırında iki eşlik var. Birimini bul.", sonra: `1 ${A} = 1 ${B}. Köprüden geçerken sayı değişmez.` }];
+    return { k: `b${sev}:${uzak ? "uz" : "kp"}:${A}:${v}`, tur: uzak ? "kopru2" : "kopru", adimOlabilir: true, satirSon: 4, cevap: c, cevapHTML: brM(c, B), birim: B, hane: 6, virgul: true, adimlar,
+      html: brSor("", `<b>${brM(v, A)}</b> <mark>kaç ${B}</mark>?`), ses: `${v} ${A} kaç ${B}?`,
+      hata: x => uzak ? (x === v ? { h: "koprubasi", satir: 4, m: `Köprünün başında değiliz: 1 ${A}, 1 ${B} değil. Önce ${brYe(H)} çevir.` } : x === v * 10 || x === v * 100 ? { h: "onla", satir: 2, m: "Hacimde her basamak 10 değil, 1000." } : x === v / 1000 ? { h: "ters", satir: 1, m: "Ters yöne gittin. Küçük birime iniyoruz: sayı büyümeli, çarp." } : { h: "hesap", satir: 4, m: `Önce ${v} çarpı 1000. Sonra köprüden geç, sayı değişmez.` })
+        : [10, 100, 1000].some(k => x === v * k || Math.abs(x * k - v) < 1e-9) ? { h: "kopru", satir: 4, m: `Çarpma, bölme yok: 1 ${A} ile 1 ${B} aynı hacim. Sayı değişmez.` } : { h: "hesap", satir: 4, m: `1 ${A}, 1 ${B} eder. ${v} tane olunca kaç eder?` },
+      son: () => ({ html: uzak ? pdEs(brM(v, A), brM(c, H), brM(c, B)) + `<p class="ek">Önce bir basamak aşağı, sonra köprü: 1 ${H} = 1 ${B}.</p>` : pdEs(brM(v, A), brM(c, B)) + `<p class="ek">1 ${A} = 1 ${B}: sayı aynı kaldı.</p>`, ses: "" }) };
+  }
+  function brTurUret(no, k) {
+    const son = new Set(k.son), l = [], al = new Set();
+    const n_ = (f, m) => { const h = l.length + m; let d = 0; while (l.length < h && d++ < 400) { const q = f(); if (al.has(q.k) || (d < 200 && son.has(q.k))) continue; al.add(q.k); l.push(q); } };
+    const tam = () => Math.random() < .65 ? bcRast(2, 9) : pick([11, 12, 14, 15, 16, 18, 21, 24, 25]), ondA = () => Math.random() < .35 ? bcRast(2, 9) / 10 : bcRast(1, 8) + bcRast(1, 9) / 10;
+    const as = (t, f, n = 1, o) => () => { const i = bcRast(0, 3 - n); return brSoru(no, t, i, i + n, f(), o); };
+    const yu = (t, f, n = 1, o) => () => { const i = bcRast(n, 3); return brSoru(no, t, i, i - n, brYuv(f() * BR_T[t] ** n), o); };
+    if (no === 1) { n_(as("h", tam), 4); n_(yu("h", tam), 4); }
+    else if (no === 2) { n_(as("h", ondA), 3); n_(yu("h", ondA), 3); n_(as("h", tam), 1); n_(yu("h", tam), 1); }
+    else if (no === 3) { n_(as("s", tam), 1); n_(as("s", tam, 2), 2); n_(() => brSoru(no, "s", 0, 3, bcRast(2, 9)), 1); n_(yu("s", tam, Math.random() < .5 ? 1 : 2), 1); n_(yu("s", ondA), 1); n_(as("h", tam), 1); n_(yu("h", tam), 1); }
+    else { const C = { cins: true }; n_(as("s", tam, 2, C), 1); n_(yu("s", ondA, 1, C), 1); n_(as("h", ondA, 1, C), 1); n_(yu("h", tam, 1, C), 1); n_(() => brKopruSoru(no, false), 2); n_(() => brKopruSoru(no, true), 1); n_(() => { const i = bcRast(0, 1); return brSoru(no, "h", i, i + 2, bcRast(2, 9)); }, 1); }
+    const L = shuffle(l), asil = { 1: "hasagi", 2: "hondasagi", 3: "sasagi", 4: "kopru" }[no];
+    const i0 = L.findIndex(q => q.tur === asil); if (i0 > 0) [L[0], L[i0]] = [L[i0], L[0]];
+    return L;
+  }
+  const BC_ANLAT_BASAMAK = {
+    1: () => [
+      { s: "Merhaba, ben Pisi! Hacim birimleri basamak basamak dizilir. En büyüğü en <mark>yukarıda</mark>, en küçüğü en <mark>aşağıda</mark>.", satir: 1, g: hcG(brSVG("h", -1, -1)) },
+      { s: "Yedi metreküp kaç desimetreküp? Küçük birime iniyoruz: <mark>aşağı</mark>. Daha çok küp gerekir, sayı büyür: çarparız.", satir: 1, g: hcG(brSVG("h", 0, 1, { v: 7 })) },
+      { s: "Hacimde her basamak <mark>bin</mark>: yedi çarpı bin, yedi bin desimetreküp.", satir: 2, g: hcG(brSVG("h", 0, 1, { v: 7, c: 7000 })) },
+      { s: "Geri dönersek <mark>yukarı</mark> çıkarız. Sayı küçülür: yedi bin bölü bin, yedi metreküp.", satir: 1, g: hcG(brSVG("h", 1, 0, { v: 7000, c: 7 })) }],
+    2: () => [
+      { s: "Şimdi sayıda virgül var: iki virgül beş metreküp. Yol aynı: <mark>aşağı iniyoruz, bin ile çarp</mark>.", satir: 1, g: hcG(brSVG("h", 0, 1, { v: 2.5 })) },
+      { s: "Binde üç sıfır var: virgülü <mark>sağa üç kez</mark> kaydır. Boş kalan yere sıfır yaz: iki bin beş yüz.", satir: 2, g: pdEs("2,5 · 1000", "2500") },
+      { s: "Yukarı çıkarken bine böleriz: virgül <mark>sola üç kez</mark> kayar. Üç bin beş yüz, üç virgül beş olur.", satir: 2, g: pdEs("3500 ÷ 1000", "3,5") },
+      { s: "Sonunda kontrol et: birim küçüldüyse sayı <mark>büyümeli</mark>, birim büyüdüyse sayı <mark>küçülmeli</mark>.", satir: 1, g: hcG(brSVG("h", 1, 0, { v: 3500, c: 3.5 })) }],
+    3: () => [
+      { s: "Sıvı birimleri de basamak basamak: litre, desilitre, santilitre, mililitre. Burada her basamak yalnız <mark>on</mark>.", satir: 3, g: hcG(brSVG("s", -1, -1)) },
+      { s: "İki litre kaç santilitre? <mark>Basamakları say</mark>: iki basamak aşağı.", satir: 3, g: hcG(brSVG("s", 0, 2, { v: 2 })) },
+      { s: "On çarpı on, <mark>yüz</mark>. İki çarpı yüz, iki yüz santilitre.", satir: 3, g: hcG(brSVG("s", 0, 2, { v: 2, c: 200 })) },
+      { s: "Dikkat: <mark>hacimde bin, sıvıda on</mark>. Önce birimine bak.", satir: 2, g: bcBuyukYaz("hacim: 1000 &nbsp; sıvı: 10") }],
+    4: () => [
+      { s: "Bu kez sorular karışık. Önce birime bak. <mark>Küçük üç</mark> varsa hacim, <mark>L harfi</mark> varsa sıvı.", satir: 2, g: bcBuyukYaz("dm³ → hacim &nbsp; dL → sıvı") },
+      { s: "Hacimden sıvıya bir <mark>köprü</mark> var: bir desimetreküp, bir litre eder. Sayı değişmez.", satir: 4, g: pdEs("8 dm³", "8 L") },
+      { s: "Küçük köprü de şu: bir santimetreküp, bir <mark>mililitre</mark> eder.", satir: 4, g: pdEs("300 cm³", "300 mL") },
+      { s: "Metreküp köprünün başında değil. Önce <mark>desimetreküpe</mark> in, sonra köprüden geç.", satir: 4, g: pdEs("6 m³", "6000 dm³", "6000 L") }]
+  };
   function bcAnlat(root, si, sonra) {
     bcYer(si);
     const sv = BC_SEV[si], adimlar = BC_ANLAT[sv.no](); let i = 0, kosu = 0;
@@ -3028,7 +3144,7 @@
 
   function bcTur(root, si) {
     bcYer(si);
-    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = sv.tani ? bcTaniUret() : sv.kelime ? dtTaniUret() : sv.uzak ? uzTurUret(sv.no, k0) : sv.genel === "tablo" ? tbTurUret(sv.no, k0) : sv.genel === "carpma" ? cpTurUret(sv.no, k0) : sv.genel === "kesir" ? ksTurUret(sv.no, k0) : sv.genel === "karsi" ? kaTurUret(sv.no, k0) : sv.genel === "payda" ? pdTurUret(sv.no, k0) : sv.genel === "kural" || sv.genel === "kuralb" ? krTurUret(sv.no, k0, sv.genel) : sv.genel === "us" ? usTurUret(sv.no, k0) : sv.genel === "sira" ? srTurUret(sv.no, k0) : sv.genel === "gorunum" ? grTurUret(sv.no, k0) : sv.genel === "yuzey" ? yzTurUret(sv.no, k0) : sv.genel === "hacim" ? hcTurUret(sv.no, k0) : bcTurUret(sv.no, k0);
+    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = sv.tani ? bcTaniUret() : sv.kelime ? dtTaniUret() : sv.uzak ? uzTurUret(sv.no, k0) : sv.genel === "tablo" ? tbTurUret(sv.no, k0) : sv.genel === "carpma" ? cpTurUret(sv.no, k0) : sv.genel === "kesir" ? ksTurUret(sv.no, k0) : sv.genel === "karsi" ? kaTurUret(sv.no, k0) : sv.genel === "payda" ? pdTurUret(sv.no, k0) : sv.genel === "kural" || sv.genel === "kuralb" ? krTurUret(sv.no, k0, sv.genel) : sv.genel === "us" ? usTurUret(sv.no, k0) : sv.genel === "sira" ? srTurUret(sv.no, k0) : sv.genel === "gorunum" ? grTurUret(sv.no, k0) : sv.genel === "yuzey" ? yzTurUret(sv.no, k0) : sv.genel === "hacim" ? hcTurUret(sv.no, k0) : sv.genel === "basamak" ? brTurUret(sv.no, k0) : bcTurUret(sv.no, k0);
     const st = { i: 0, sonuc: [], t0: simdi() };
     KAYIT.olay("beceri-basla", { seviye: sv.no });
     const ciz = () => {
@@ -3168,7 +3284,7 @@
           <div class="bc-yaz" hidden>${SEC ? `<p class="ek bc-yaz-not">${q.sira ? (adimVar ? "Şimdi bütün sayılara sırayla dokun." : "Kurala bak, sayılara sırayla dokun.") : adimVar ? "Şimdi cevabını seç." : "Kurala bak ve cevabını seç."}</p>${q.sira
             ? `<div class="ka-sira-hedef" aria-live="polite"></div><div class="opts ka-sira-opts">${q.sira.ogeler.map((x, i) => `<button class="opt ka-ogesi" type="button" data-si="${i}">${x.h}</button>`).join("")}</div><div class="row"><button class="btn ghost small" type="button" data-sgeri>↶ Geri al</button></div>`
             : `<div class="opts bc-son-opts${q.tur === "sembol" ? " ka-sembol" : ""}">${q.secim.map(([t, v, alt]) => `<button class="opt" type="button" data-sv="${v}">${t}${alt ? `<small>${alt}</small>` : ""}</button>`).join("")}</div>`}`
-            : `<p class="ek bc-yaz-not">${adimVar ? "Şimdi hesapla ve cevabını yaz." : q.adimOlabilir && !ad.acik ? "Kurala bak, hesapla ve cevabını yaz." : "Cevabını tuşlarla yaz."}</p>${keypadHTML({})}`}</div>
+            : `<p class="ek bc-yaz-not">${adimVar ? "Şimdi hesapla ve cevabını yaz." : q.adimOlabilir && !ad.acik ? "Kurala bak, hesapla ve cevabını yaz." : "Cevabını tuşlarla yaz."}</p>${keypadHTML({ birim: q.birim })}`}</div>
           <div class="fb" hidden aria-live="polite"></div><div class="bc-alt"></div>
           <div class="row bc-ileri" hidden><button class="btn primary" data-bc-ileri>${st.i === liste.length - 1 ? "Turu bitir" : "Sonraki soru"}</button></div>
         </div>${bcKartHTML(sv, true)}</div><div class="row"><button class="btn ghost" data-bc-bitir>Seviyelere dön</button></div></div>`;
@@ -3239,7 +3355,7 @@
           if (q.sira) { sira = q.sira.hedef.map(x => x.k); siraCiz(res === 0 ? "goster" : "dogru"); $$(".ka-ogesi, [data-sgeri]", root).forEach(b => b.disabled = true); }
           else $$(".bc-son-opts .opt", root).forEach(b => { b.disabled = true; if (b.dataset.sv === String(q.cevap)) b.classList.add("right"); });
         } else {
-          if (KM) { akt = null; if (res === 0 || !sonV) kb = { t: String(q.cevap.t || ""), p: String(q.cevap.p), d: String(q.cevap.d), s: q.cevap.s < 0 ? "-" : "" }; } else buf = String(q.cevap);
+          if (KM) { akt = null; if (res === 0 || !sonV) kb = { t: String(q.cevap.t || ""), p: String(q.cevap.p), d: String(q.cevap.d), s: q.cevap.s < 0 ? "-" : "" }; } else buf = String(q.cevap).replace(".", ",");
           yazCiz(); ekran.classList.remove("yanlis"); ekran.classList.add(res === 0 ? "goster" : "dogru");
           $$(".kp-k, .kp-ok", root).forEach(b => b.disabled = true);
         }
@@ -3291,7 +3407,7 @@
           if (q.dogru(v)) { sonV = v; return bitir(tries === 0 ? 1 : 2); }
         } else {
           if (!buf || buf === "-") { fb.hidden = false; fb.className = "fb hint"; fb.innerHTML = "<div><b>Önce cevabını yaz.</b> Tuşlara dokunarak sayıyı yaz.</div>"; return; }
-          v = parseInt(buf, 10);
+          v = q.virgul ? parseFloat(buf.replace(",", ".")) : parseInt(buf, 10);
           if (q.dogru ? q.dogru(v) : v === q.cevap) return bitir(tries === 0 ? 1 : 2);
         }
         const h = q.hata(v); hata.push(h.h); tries++;
@@ -3317,10 +3433,12 @@
         if (temizle) { temizle = false; buf = ""; }
         if (t === "sil") buf = buf.slice(0, -1);
         else if (t === "−" || t === "-") buf = buf.startsWith("-") ? buf.slice(1) : "-" + buf;
-        else if (/^\d$/.test(t) && buf.replace("-", "").length < 3) buf = (buf === "0" ? "" : buf === "-0" ? "-" : buf) + t;
+        else if (t === "," && q.virgul) { if (!buf.includes(",")) buf = (/\d/.test(buf) ? buf : buf + "0") + ","; }
+        else if (/^\d$/.test(t) && buf.replace(/[-,]/g, "").length < (q.hane || 3)) buf = (buf === "0" ? "" : buf === "-0" ? "-" : buf) + t;
         ekran.classList.remove("yanlis"); yazCiz();
       };
-      $$(".kp-k[data-k=',']", root).forEach(b => { if (KM && q.isaretli) { b.dataset.k = "isaret"; b.textContent = "−"; b.classList.add("kp-eksi"); b.setAttribute("aria-label", "Eksi işareti"); } else b.remove(); });
+      $$(".kp-k[data-k=',']", root).forEach(b => { if (KM && q.isaretli) { b.dataset.k = "isaret"; b.textContent = "−"; b.classList.add("kp-eksi"); b.setAttribute("aria-label", "Eksi işareti"); } else if (!q.virgul) b.remove(); });
+      if (q.birim) { const b = $(".kp-k[data-k='−']", root); if (b) b.style.visibility = "hidden"; }   // Birim basamakları: eksi cevap yok
       if (SEC && q.secim) $$(".bc-son-opts .opt", root).forEach(b => b.onclick = () => {
         if (bitti || b.disabled) return;
         if (b.dataset.sv === String(q.cevap)) { b.classList.add("right"); return bitir(tries === 0 ? 1 : 2); }
@@ -3347,8 +3465,8 @@
       }
       if (!SEC) {
       $(".kp-tus", root).addEventListener("click", e => { const b = e.target.closest("[data-k]"); if (b && !b.disabled) bas(b.dataset.k); });
-      ekran.addEventListener("keydown", e => { const m = { Enter: "ok", Backspace: "sil", ...(KM ? { ArrowDown: "sonraki", ArrowRight: "sonraki", Tab: "sonraki", ArrowUp: "onceki", ArrowLeft: "onceki", "/": "sonraki", ...(q.isaretli ? { "-": "isaret", "−": "isaret" } : {}) } : {}) }[e.key] || e.key;
-        if (/^\d$/.test(m) || (!KM && /^[\-−]$/.test(m)) || m === "ok" || m === "sil" || m === "sonraki" || m === "onceki" || m === "isaret") { e.preventDefault(); bas(m); } });
+      ekran.addEventListener("keydown", e => { const m = { Enter: "ok", Backspace: "sil", ...(KM ? { ArrowDown: "sonraki", ArrowRight: "sonraki", Tab: "sonraki", ArrowUp: "onceki", ArrowLeft: "onceki", "/": "sonraki", ...(q.isaretli ? { "-": "isaret", "−": "isaret" } : {}) } : q.virgul ? { ".": "," } : {}) }[e.key] || e.key;
+        if (/^\d$/.test(m) || (!KM && /^[\-−]$/.test(m)) || (q.virgul && m === ",") || m === "ok" || m === "sil" || m === "sonraki" || m === "onceki" || m === "isaret") { e.preventDefault(); bas(m); } });
       ekran.addEventListener("click", () => ekran.focus());
       }
       $("[data-bc-ileri]", root).onclick = () => { SES.dur(); if (st.i < liste.length - 1) { st.i++; ciz(); root.scrollIntoView({ block: "start", behavior: "smooth" }); } else turSonu(); };

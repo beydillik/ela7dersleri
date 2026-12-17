@@ -332,3 +332,12 @@ Ela'nın baştan çalışma sırası: önce tam sayı hattı u1k1 → u1k3 → u
 - Motor: `#dedektif-…` adresi yenilenince/doğrudan açılınca artık çalışıyor (eski hata, bütün parçalar); yan kural kartı sol menünün `.yan` yüksekliğini almıyor; br, br², br³ sesli "birim, birimkare, birimküp".
 - **Test:** `test_beceri_t2.py` (37), `test_dedektif_kapla.py` (14). Animasyon ve Beceri sayfası 25 parça.
 - **Bakılacak (kayıt gelince):** 1. seviyede tuzak söz (`tip: yer`) doğruluğu; 3. seviyede ikinci soruda birincinin işlemini tekrarlıyor mu; hacim 4. seviyede bölme yorarsa yalnız "ekleye ekleye say".
+
+## 2. tema Blok C (17 Aralık 2026): "Birim basamakları" (u2k6)
+- **`basamak`** (`#beceri-basamak`, u2k6 önünde, u2k6–u2k7'yi hazırlar; kart 4 satır; u2k6'nın Hazır mısın?'ı kalktı, u2k7'ninki duruyor): 1 Aşağı mı, yukarı mı? (hacim, bir basamak, tam sayı; 4 aşağı + 4 yukarı) · 2 Virgüllü sayılar (3 + 3, 2 tam) · 3 Sıvı basamakları (6 sıvı, 1–3 basamak; 2 hacim) · 4 Hacim mi, sıvı mı? (2 sıvı, 2 hacim, 2 köprü, 1 uzak köprü m³ → L / dm³ → mL, 1 iki basamaklı hacim şıklı).
+  **Söz:** "merdiven" yalnız işlem sırasında (u1k12); birimde "basamak". "Basamak" yalnız birim basamağı: virgül "3 kez kayar". "Köprü": 1 dm³ = 1 L, 1 cm³ = 1 mL, sayı değişmez.
+- **Teşhis:** `ters`, `ayni`, `onla` (hacimde 10), `binle` (sıvıda 1000), `eksikbas`, `kopru`, `koprubasi`, `sifir`, `hesap`. Adımlar: `yon`, `islem`, `virgul`, `kac`, `ikibas`, `cins`, `hangisi`, `koprubasi`.
+- **Motor (genelCiz tuş takımı):** `q.hane` (en çok hane, varsayılan 3), `q.virgul` (virgül tuşu ve ondalık cevap), `q.birim` (ekranda birim; eksi tuşu gizli). Sesli okuma: m³/dm³/cm³/mm³, dL/cL/mL, sayıdan sonra L ve dm.
+- **Önce izle:** 1 → u2k6 bölüm 1–2, 2 → u2k6 bölüm 3, 3 → u2k7 bölüm 2, 4 → u2k7 bölüm 1.
+- **Test:** `test_beceri_t2.py` (4 beceri; birim cevapları bağımsız tablodan). Animasyon ve Beceri sayfası 28 parça (16 beceri, 7 animasyon, 5 Dedektif).
+- **Bakılacak (kayıt gelince):** 3. seviyede `binle` mi `eksikbas` mı baskın; 2. seviyede 1'den küçük sayılar (0,4 · 500 → 0,5) yoruyorsa ayrılabilir; 4. seviye dört tür taşıyor.

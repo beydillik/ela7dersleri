@@ -171,3 +171,7 @@ Amaç: Ela ödevden önce yalnız ödevin konusunu hızlıca tekrar etsin (büt�
 ## Matematik 2. tema İzle: u2k4 ve u2k5 (17 Aralık 2026)
 - **u2k4 "Pisi dolduruyor"** (5 bölüm ≈ 2,9 dk): hacim kapladığı yer · kapla mı, doldur mu · aynı nesneyle ölç (12 bilye / 8 blok → 12 / 16 küp) · birim küp · katman katman say. **u2k5 "Pisi sayıyor"** (5 bölüm ≈ 3,1 dk): katman (Ahmet, 10 · 3 = 30, s. 139) · ayrıtları çarp · küp ve birimküp · aynı hacim, farklı prizma (12 küp) · ayrıt iki katına çıkınca (2 → 4 → 8 → 16). Tarayıcı sesi (Ahmet).
 - Yardımcılar `araclar/izle/mat1/_hacim.py`: `kupler`, `grup`, `dusen` (yukarıdan inen katman), `tel`, `olcu`. Kayan grup: `.iz-afin` + `matrix(1,0,0,1,dx,dy)`.
+
+## Matematik 2. tema İzle: u2k6 ve u2k7 (17 Aralık 2026)
+- Kısa. **u2k6 "Pisi basamaklarda"** (4 bölüm ≈ 2,5 dk): koliye kaç kutu sığar (s. 145) · birim basamakları · virgül üç kez kayar · önce aynı birim. **u2k7 "Pisi su dolduruyor"** (3 bölüm ≈ 1,7 dk): bir küp, bir litre · sıvı basamakları · su neden yükseldi. Tarayıcı sesi (Ahmet).
+- Yardımcılar `araclar/izle/mat1/_birim.py`: `basamaklar`, `gecis`, `hop` (Pisi basamaktan basamağa sıçrar), `blok` (ızgara çizgili; 1000 küpü tek tek çizmez). Su seviyesi: `.iz-afin` + `matrix(1,0,0,oran,x,taban)`.

@@ -42,6 +42,7 @@ def cevapla(page, b, dogru=True):
         page.click(f"[data-izs='{i}']")
 
 def kayitlar(page):
+    s = _re.sub(r"(?<![A-Za-z])mL(?![A-Za-z])", "mililitre", s)   # birimler (17 Aralık 2026)
     return page.evaluate("""() => new Promise(r => { const q = indexedDB.open('ela7kayit'); q.onsuccess = () => { const t = q.result.transaction('olaylar').objectStore('olaylar').getAll();
       t.onsuccess = () => r(t.result); }; q.onerror = () => r([]); })""")
 

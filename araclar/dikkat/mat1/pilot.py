@@ -178,7 +178,7 @@ EKSORU = {
   Y(A6b, ["m³", "cm³", "dm³"], 1, "Silgi küçük mü, büyük mü? Küçük cisme küçük birim.",
     "Silgi küçük bir cisimdir; küçük birim cm³ uygundur (s. 144).", "Hangi Birim Uygun?"),
   Y(A6d, ["Her basamakta 1000 ile çarparız.", "Her basamakta 1000'e böleriz.", "Her basamakta 10'a böleriz."], 0,
-    "m³ büyük, cm³ küçük birim. Merdivende aşağı mı iniyoruz, yukarı mı çıkıyoruz?",
+    "m³ büyük, cm³ küçük birim. Basamaklarda aşağı mı iniyoruz, yukarı mı çıkıyoruz?",
     "Aşağı iniyoruz: her basamakta 1000 ile çarparız (s. 146).", "Hacim Basamakları"),
   _eski("u2k6", "Her ayrıtı 1 m olan küpün", {"3 m": "1 dm³"}),
   Y(A6f, ["1 dm³", "1 m³", "1 dm²"], 0, "Ayrıtın birimine bak. Hacim küp birimle yazılır.",
