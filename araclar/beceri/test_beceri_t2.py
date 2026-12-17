@@ -1,6 +1,7 @@
-"""Matematik — 2. tema becerileri testi: "Önden bak, kareleri say" (u2k1'in önünde, #beceri-gorunum) ve "Üç çift yüz" (u2k3'ün önünde, #beceri-yuzey).
+"""Matematik — 2. tema becerileri testi: "Önden bak, kareleri say" (u2k1'in önünde, #beceri-gorunum) ve "Üç çift yüz" (u2k3'ün önünde, #beceri-yuzey),
+"Katman katman" (u2k4'ün önünde, #beceri-hacim; 17 Aralık 2026).
 Playwright; 10 Aralık 2026. Önce: cd public && python3 -m http.server 8765 &   Kullanım: python3 araclar/beceri/test_beceri_t2.py [--resim /tmp/t2]
-Üretici denetimi: iki beceri × 4 seviye × 300 tur (8 soru, tekrarsız; cevap küp koordinatlarından / kenarlardan yeniden hesaplanır; görünüm seçeneklerinde
+Üretici denetimi: üç beceri × 4 seviye × 300 tur (8 soru, tekrarsız; cevap küp koordinatlarından / kenarlardan yeniden hesaplanır; görünüm seçeneklerinde
 tek doğru ve üç farklı çizim; adım şıkları tek doğru; teşhisler: saklı küpü saydı → sakli, toplamı 2 ile çarpmadı → iki, hacim → hacim, kenar topladı → topla).
 Arayüz: menüde konunun hemen önünde, kart, seviyeye ilk girişte animasyon (izle), tur (adımlar + cevap), seçenekli görünüm sorusu, tur sonu, ekran görüntüsü."""
 import json, sys
@@ -20,13 +21,13 @@ SES = """(() => { const v = [{name: 'Microsoft Ahmet Online (Natural)', lang: 't
 SRC = open("public/ortak/defter.js", encoding="utf-8").read()
 SRC = SRC.replace("const st = { i: 0, sonuc: [], t0: simdi() };", "const st = { i: 0, sonuc: [], t0: simdi() }; window.__liste = liste; window.__st = st;")
 SRC = SRC.replace('  if (document.body.dataset.sayfa === "veli") bootVeli(); else boot();\n})();',
-  '  window.__I = { grTurUret, yzTurUret, kpGor, kpTop, kpKupler };\n  if (document.body.dataset.sayfa === "veli") bootVeli(); else boot();\n})();')
+  '  window.__I = { grTurUret, yzTurUret, hcTurUret, kpGor, kpTop, kpKupler };\n  if (document.body.dataset.sayfa === "veli") bootVeli(); else boot();\n})();')
 
 DENETIM = r"""() => {
   const I = window.__I, H = [], tur = {}, tes = {};
   const T = (k, h) => { tes[k] = tes[k] || {}; tes[k][h] = (tes[k][h] || 0) + 1; };
   const yap = k => { const m = k.match(/:([\d/]+)$/); return m ? m[1].split("/").map(r => r.split("").map(Number)) : null; };
-  for (const [ad, f] of [["g", I.grTurUret], ["y", I.yzTurUret]]) for (const no of [1, 2, 3, 4]) for (let t = 0; t < 300; t++) {
+  for (const [ad, f] of [["g", I.grTurUret], ["y", I.yzTurUret], ["h", I.hcTurUret]]) for (const no of [1, 2, 3, 4]) for (let t = 0; t < 300; t++) {
     const L = f(no, { son: [] }); const key = ad + no;
     if (L.length !== 8 || new Set(L.map(q => q.k)).size !== 8) H.push(key + " soru sayısı/tekrar");
     tur[key] = tur[key] || {}; L.forEach(q => tur[key][q.tur] = (tur[key][q.tur] || 0) + 1);
@@ -51,6 +52,14 @@ DENETIM = r"""() => {
         if (q.tur === "sakli" && q.cevap < 1) H.push("saklı yok " + q.k);
         if (top !== q.cevap && (q.tur === "onsay" || q.tur === "kupsay" || q.tur === "sakli")) T(q.tur + " toplamı yazdı", q.hata(top).h);
       }
+      if (ad === "h") { const n = q.k.split(":")[2].split(",").map(Number), [a, b, c] = n, hacim = a * b * c;
+        const V = q.tur === "kat" || q.tur === "kenar" ? a * b : q.tur === "eksik" || q.tur === "katsay" ? c : hacim;
+        if (V !== q.cevap) H.push("hacim cevabı " + q.k);
+        if (q.cevap < 2) H.push("küçük cevap " + q.k);
+        if (["priz", "kutu", "hacim"].includes(q.tur)) T("bir katmanı yazdı", q.hata(a * b).h);
+        if (q.tur === "hacim") { T("ayrıtları topladı", q.hata(a + b + c).h); if (2 * (a * b + a * c + b * c) !== hacim) T("yüzey alanını yazdı", q.hata(2 * (a * b + a * c + b * c)).h); }
+        if (q.tur === "kenar" && a + b - 1 !== V) T("dizili küpleri saydı", q.hata(a + b - 1).h);
+        if (q.tur === "eksik" && hacim - a * b !== c && c > 2) T("çıkardı", q.hata(hacim - a * b).h); }
       if (ad === "y") { const m = q.k.match(/:(\d+),(\d+),(\d+)$/), mk = q.k.match(/:kup:(\d+)$/), mp = q.k.match(/:kp:(\d+),(\d+)$/);
         if (m) { const [a, b, c] = m.slice(1).map(Number), S = a * b + a * c + b * c;
           const V = q.tur === "tam" ? 2 * S : q.tur === "kapaksiz" || q.tur === "blok" ? 2 * S - a * b : q.tur === "yan" ? 2 * (a * c + b * c) : q.tur === "yuz" ? { on: a * c, ust: a * b, yan: b * c }[q.k.split(":")[2]] : null;
@@ -114,20 +123,24 @@ with sync_playwright() as pw:
 
     page.goto(f"{URL}/mat1/#u2k1"); page.wait_for_timeout(1000)
     d = page.evaluate(DENETIM)
-    ok("üretici: 2 beceri × 4 seviye × 300 tur hatasız", not d["H"], "; ".join(d["H"]))
+    ok("üretici: 3 beceri × 4 seviye × 300 tur hatasız", not d["H"], "; ".join(d["H"]))
     print("  tür dağılımı:", json.dumps({k: {t: round(n / 300, 2) for t, n in v.items()} for k, v in d["tur"].items()}, ensure_ascii=False))
     te = d["tes"]; baskin = lambda k, h: te.get(k) and te[k].get(h, 0) >= 0.9 * sum(te[k].values())
     ok("teşhis: saklıyı saydı → sakli; 2 ile çarpmadı → iki; hacim → hacim; kenarları topladı → topla; küpte bir yüz → bir",
        baskin("onsay toplamı yazdı", "sakli") and baskin("sakli toplamı yazdı", "ters") and baskin("toplam (2 ile çarpmadı)", "iki") and baskin("hacim", "hacim") and baskin("kenarları topladı", "topla") and baskin("küp bir yüz", "bir"),
        json.dumps(te, ensure_ascii=False))
 
+    ok("hacim teşhisi: bir katman → katman; topladı → topla; yüzey alanı → yuzey; yalnız dizili küpler → bosyer; çıkardı → cikar",
+       baskin("bir katmanı yazdı", "katman") and baskin("ayrıtları topladı", "topla") and baskin("yüzey alanını yazdı", "yuzey") and baskin("dizili küpleri saydı", "bosyer") and baskin("çıkardı", "cikar"), json.dumps(te, ensure_ascii=False))
+
     sira = page.evaluate("[...document.querySelectorAll('.yan-tam .topic')].map(b => b.dataset.id || (b.dataset.beceri ? 'BC-' + b.dataset.beceri : b.dataset.dedektif ? 'DT-' + b.dataset.dedektif : ''))")
     i1, i3 = (sira.index("u2k1") if "u2k1" in sira else -1), (sira.index("u2k3") if "u2k3" in sira else -1)
     ok("menü: Önden bak u2k1'in, Üç çift yüz u2k3'ün hemen önünde", i1 > 0 and sira[i1 - 1] == "BC-gorunum" and i3 > 0 and sira[i3 - 1] == "BC-yuzey", str(sira[max(0, i1 - 2):i3 + 1]))
+    ok("menü: Katman katman u2k4'ün önünde, 'Kapla mı, doldur mu?' u2k5'in arkasında", sira[sira.index("u2k4") - 1] == "BC-hacim" and sira[sira.index("u2k5") + 1] == "DT-kapla", str(sira[-12:]))
     page.click("[data-tab=ogren]"); page.wait_for_timeout(600)
     ok("u2k1 Öğren'de Hazır mısın? yok (beceri hazırlıyor)", "Hazır mısın" not in page.inner_text("#panel"), page.inner_text("#panel")[:100])
 
-    for ad, baslik, satir in [("gorunum", "Önden Bak, Kareleri Say", 5), ("yuzey", "Üç Çift Yüz", 4)]:
+    for ad, baslik, satir in [("gorunum", "Önden Bak, Kareleri Say", 5), ("yuzey", "Üç Çift Yüz", 4), ("hacim", "Katman Katman", 4)]:
         page.goto(f"{URL}/mat1/#beceri-{ad}"); page.wait_for_timeout(900)
         ok(f"#beceri-{ad}: başlık", baslik in page.inner_text(".konu-head h2"), page.inner_text(".konu-head")[:80])
         ok(f"{ad}: kart {satir} satır, 4 seviye, ▶ Önce izle", page.locator(".panel .bc-kart li").count() == satir and page.locator(".sev-kart").count() == 4 and page.locator("[data-bizle]").count() >= 1)

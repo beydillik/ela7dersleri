@@ -59,6 +59,7 @@
     .replace(/\|([^|]{1,12})\|/g, "mutlak değer $1")
     .replace(/(^|[\s(=:,;])[-−](\d)/g, "$1eksi $2").replace(/(^|[\s(=:,;])\+(\d)/g, "$1artı $2")
     .replace(/(\d)[\s\u00a0]?°C['’]un\b/g, "$1 derecenin").replace(/(\d)[\s\u00a0]?°C/g, "$1 derece").replace(/(\d)[\s\u00a0]m\b/g, "$1 metre").replace(/\s*→\s*/g, ", ")
+    .replace(/(^|[^a-zçğıöşü])br³/gi, "$1birimküp").replace(/(^|[^a-zçğıöşü])br²/gi, "$1birimkare").replace(/(\d[\s\u00a0]|kaç |· )br(?![a-zçğıöşü])/gi, "$1birim")   // 2. tema (17 Aralık 2026)
     .replace(/\s<\s/g, " küçüktür ").replace(/\s>\s/g, " büyüktür ").replace(/\s=\s/g, " eşittir ")
     .replace(/(\d)\s[-−]\s/g, "$1 eksi ").replace(/(\d|\))\s\+\s/g, "$1 artı ").replace(/\s[×·]\s/g, " çarpı ").replace(/\s÷\s/g, " bölü ");
   // Tarayıcı sesi: cancel() ile hemen ardından speak() bazı tarayıcılarda (Edge doğal sesler, Chrome) yeni cümlenin ilk hecesini yutuyor
@@ -295,7 +296,7 @@
       "test-basla": "Test ya da Ara Durak taraması başladı", "test-bitti": "Test ya da tarama bitti (ilk1/ilk2/ilk0 ilk deneme sonuçları)",
       "oyun-ac": "Tekrar oyunu açıldı", oyun: "Oyun turu bitti (yanlis = yanlış dokunuş sayısı)", "oyun-rastgele": "Oyunda 1,5 sn'den kısa arayla art arda yanlış dokunuş",
       robot: "Robot (Hece, Kuark…) bir uyarı ya da yönlendirme gösterdi", "robot-cevap": "Ela robot mesajındaki bir düğmeye dokundu",
-      "bak-slayt": "Konuya Bak'ta slayt değişti (adim / toplam)", "beceri-anlat": "Beceri Atölyesi: Pisi seviyeyi anlattı (ilk girişte ya da 'anlatsın' düğmesiyle)", "tekrar-sira": "Animasyon ve Beceri sayfasında 'Sırayla tekrar et' başladı (toplam parça)", "tekrar-sira-bitti": "Sırayla tekrar bitti", "beceri-birlikte": "Beceri Atölyesi: Pisi iki örneği adım adım çözdü (animasyonu olmayan seviyede 'Önce birlikte bakalım'; animasyonlu seviyede İzle'den sonra 'Bir örneği adım adım çöz')", "beceri-izle": "Beceri Atölyesi: seviyenin animasyon bölümü izlendi ve sorusu cevaplandı (seviye, neden: once 'Önce izle' / ilk seviyeye ilk giriş / birlikte 4 turda geçilemeyince; kaynakKonu, izBolum, sonuc 1 ilk seferde, 2 ipucuyla, 0 gösterildi; sureSn)", "beceri-ac": "Matematik Beceri Atölyesi açıldı", "beceri-basla": "Beceri Atölyesi turu başladı (bc toplama: seviye 1 aynı işaret, 2 farklı işaret, 3 çıkarmayı çevirme, 4 karışık; bc isaret: 1 kelimeden sayıya, 2 sayıyı tanı)", "beceri-soru": "Beceri Atölyesi sorusu (soru, cevap, sonuc 1/2/0; sayıyı tanıda tur: dokun / isaret / hangi ve hata: tani; kelimeden sayıda tur: kelime, kelime (işaret veren söz), hata: kelime işaret ters / sifir başlangıç çizgisi / sayi; hata: yanlış cevapların adımı — cevir: çıkarmayı toplamaya çevirmedi, islem: aynı işarette çıkardı ya da farklı işarette topladı, isaret: sayı doğru işaret yanlış, hesap: kural doğru hesap yanlış; adimli: kademeli adımlar soruldu mu, sureSn)", "beceri-adim-sec": "Beceri Atölyesi kademeli adım cevabı (adim: cevir / isaret / kelime (bu söz hangi işareti verir), sonuc 1 ilk seferde, 2 ikinci)", "beceri-adim": "Beceri Atölyesi kademeli adımlar o seviyede kapandı (6 soru art arda doğru) ya da geri açıldı (son 4 sorunun 2'si ilk denemede yanlış)", "beceri-tur": "Beceri Atölyesi turu bitti (dogru, ilk, toplam, sureDk, hatalar)", "dedektif-ac": "İşlem Dedektifi açıldı", "dedektif-anlat": "İşlem Dedektifi: Pisi seviyeyi anlattı (seviye)", "dedektif-basla": "İşlem Dedektifi turu başladı (seviye)", "dedektif-adim-sec": "İşlem Dedektifi adımı (adim: neden = ne soruluyor, ifade = işlemi seç, tahmin; sonuc 1 ilk seçimde, 2 ikincide, 0 gösterildi; tip: degisim / fark)", "dedektif-soru": "İşlem Dedektifi problemi (seviye, tip: degisim = son durum / fark, baglam, soru, islem, cevap, sonuc 1 hepsi ilk seferde / 2 cevap bulundu / 0 gösterildi; hata: yanlış adımlar sırayla — neden, ifade, tahmin, hesap:<cevir|islem|isaret|hesap>, seviye 0'da tani; sureSn)", "dedektif-tur": "İşlem Dedektifi turu bitti (dogru, ilk, toplam, sureDk, hatalar: ilk yanlış adımlar)", "robot-soru": "Ela robota (yapay zekâ) bir soru yazdı", "kart-ses": "Kavram kartında robot sesi açıldı ya da kapatıldı (durum: acik / kapali; cihazda hatırlanır)", "izle-tekrar": "Ara Durak Hatırla ve İzle'de bir animasyon bölümü (kaynakKonu, izBolum/toplam; 4 Aralık 2026'dan beri önce kısa özet izlenir, sonra soru: sonuc 1 ilk seferde, 2 ipucuyla, 0 gösterildi; 1 değilse bölüm baştan izlendi (tam: true) ve soru yeniden soruldu, sonra: o ikinci sonuç; 3–4 Aralık 2026 kayıtlarında soru özetten önce, animasyonsuz sorulmuştu; sureSn; hizli: true → konudaki Hızlı Tekrar: önce bölüm 1,25 kat hızla izlendi, sonra soru; sonra/tam yok)", hatirla: "Ara Durak Hatırla'da kartı açıp kendi değerlendirdi (sonuc 1 hatırladım, 0 hatırlamadım; kaynakKonu kavramın konusu)", "atolye-tur": "Okuma Atölyesi turu bitti", "rapor-ac": "Veli raporu açıldı", "sinav-basla": "Sınav Provası başladı", "sinav-bitti": "Sınav Provası bitti (dogru/toplam/bos, sureDk)",
+      "bak-slayt": "Konuya Bak'ta slayt değişti (adim / toplam)", "beceri-anlat": "Beceri Atölyesi: Pisi seviyeyi anlattı (ilk girişte ya da 'anlatsın' düğmesiyle)", "tekrar-sira": "Animasyon ve Beceri sayfasında 'Sırayla tekrar et' başladı (toplam parça)", "tekrar-sira-bitti": "Sırayla tekrar bitti", "beceri-birlikte": "Beceri Atölyesi: Pisi iki örneği adım adım çözdü (animasyonu olmayan seviyede 'Önce birlikte bakalım'; animasyonlu seviyede İzle'den sonra 'Bir örneği adım adım çöz')", "beceri-izle": "Beceri Atölyesi: seviyenin animasyon bölümü izlendi ve sorusu cevaplandı (seviye, neden: once 'Önce izle' / ilk seviyeye ilk giriş / birlikte 4 turda geçilemeyince; kaynakKonu, izBolum, sonuc 1 ilk seferde, 2 ipucuyla, 0 gösterildi; sureSn)", "beceri-ac": "Matematik Beceri Atölyesi açıldı", "beceri-basla": "Beceri Atölyesi turu başladı (bc toplama: seviye 1 aynı işaret, 2 farklı işaret, 3 çıkarmayı çevirme, 4 karışık; bc isaret: 1 kelimeden sayıya, 2 sayıyı tanı)", "beceri-soru": "Beceri Atölyesi sorusu (soru, cevap, sonuc 1/2/0; sayıyı tanıda tur: dokun / isaret / hangi ve hata: tani; kelimeden sayıda tur: kelime, kelime (işaret veren söz), hata: kelime işaret ters / sifir başlangıç çizgisi / sayi; hata: yanlış cevapların adımı — cevir: çıkarmayı toplamaya çevirmedi, islem: aynı işarette çıkardı ya da farklı işarette topladı, isaret: sayı doğru işaret yanlış, hesap: kural doğru hesap yanlış; adimli: kademeli adımlar soruldu mu, sureSn)", "beceri-adim-sec": "Beceri Atölyesi kademeli adım cevabı (adim: cevir / isaret / kelime (bu söz hangi işareti verir), sonuc 1 ilk seferde, 2 ikinci)", "beceri-adim": "Beceri Atölyesi kademeli adımlar o seviyede kapandı (6 soru art arda doğru) ya da geri açıldı (son 4 sorunun 2'si ilk denemede yanlış)", "beceri-tur": "Beceri Atölyesi turu bitti (dogru, ilk, toplam, sureDk, hatalar)", "dedektif-ac": "İşlem Dedektifi açıldı", "dedektif-anlat": "İşlem Dedektifi: Pisi seviyeyi anlattı (seviye)", "dedektif-basla": "İşlem Dedektifi turu başladı (seviye)", "dedektif-adim-sec": "İşlem Dedektifi adımı (adim: neden = ne soruluyor, ifade = işlemi seç, tahmin; sonuc 1 ilk seçimde, 2 ikincide, 0 gösterildi; tip: degisim / fark; dt kapla: neden = yüzleri mi içi mi, birim = br / br² / br³, tip kapla / kapaksiz / doldur / yer (uzayda kapladığı yer))", "dedektif-soru": "İşlem Dedektifi problemi (seviye, tip: degisim = son durum / fark, baglam, soru, islem, cevap, sonuc 1 hepsi ilk seferde / 2 cevap bulundu / 0 gösterildi; hata: yanlış adımlar sırayla — neden, ifade, tahmin, hesap:<cevir|islem|isaret|hesap>, seviye 0'da tani; sureSn)", "dedektif-tur": "İşlem Dedektifi turu bitti (dogru, ilk, toplam, sureDk, hatalar: ilk yanlış adımlar)", "robot-soru": "Ela robota (yapay zekâ) bir soru yazdı", "kart-ses": "Kavram kartında robot sesi açıldı ya da kapatıldı (durum: acik / kapali; cihazda hatırlanır)", "izle-tekrar": "Ara Durak Hatırla ve İzle'de bir animasyon bölümü (kaynakKonu, izBolum/toplam; 4 Aralık 2026'dan beri önce kısa özet izlenir, sonra soru: sonuc 1 ilk seferde, 2 ipucuyla, 0 gösterildi; 1 değilse bölüm baştan izlendi (tam: true) ve soru yeniden soruldu, sonra: o ikinci sonuç; 3–4 Aralık 2026 kayıtlarında soru özetten önce, animasyonsuz sorulmuştu; sureSn; hizli: true → konudaki Hızlı Tekrar: önce bölüm 1,25 kat hızla izlendi, sonra soru; sonra/tam yok)", hatirla: "Ara Durak Hatırla'da kartı açıp kendi değerlendirdi (sonuc 1 hatırladım, 0 hatırlamadım; kaynakKonu kavramın konusu)", "atolye-tur": "Okuma Atölyesi turu bitti", "rapor-ac": "Veli raporu açıldı", "sinav-basla": "Sınav Provası başladı", "sinav-bitti": "Sınav Provası bitti (dogru/toplam/bos, sureDk)",
       "hata-neden": "Cevabı gösterilen yanlıştan sonra Ela 'Neden yanlış yaptın?' sorusuna cevap verdi (sureSn: yanlıştan seçime kadar geçen süre)",
       "hata-acele": "Yanlıştan sonra açıklamayı okumadan ileri düğmesine dokundu (robot uyardı)",
       "sinav-inceleme": "Sınav Provası'ndan sonra yanlışlarını tek tek incelemeyi bitirdi", "sinav-yeniden": "Sınav Provası'nın yanlışlarını yeniden çözdü (dogru/toplam)",
@@ -749,9 +750,22 @@
   ];
   const BC_KART_YUZEY = [
     { n: 1, b: "Karşılıklı yüzler eş: 3 farklı yüz, ikişer tane.", k: "Ön ile arka, üst ile alt, sağ ile sol eştir. Bir yüzün alanı: iki kenarını çarp.", o: "ön · üst · sağ" },
-    { n: 2, b: "Üçünü topla, 2 ile çarp.", k: "Yüzey alanı bütün yüzlerin alanlarının toplamıdır. Her yüzden iki tane olduğu için toplamı 2 ile çarparız. Birimi kare: cm².", o: "2 · (a · b + a · c + b · c)" },
+    { n: 2, b: "Üçünü topla, 2 ile çarp.", k: "Yüzey alanı bütün yüzlerin alanlarının toplamıdır. Her yüzden iki tane olduğu için toplamı 2 ile çarparız. Birimi kare: cm², br².", o: "2 · (a · b + a · c + b · c)" },
     { n: 3, b: fx("Küp: 6 · a[[u:2]]. Kare prizma: 2 kare + 4 eş dikdörtgen."), k: "Küpün 6 yüzü aynı kare. Kare prizmada iki karşılıklı yüz kare, kalan dört yüz eş dikdörtgen.", o: fx("2 · a[[u:2]] + 4 · a · b") },
     { n: 4, b: "Önce sor: kaç yüz kaplanacak?", k: "Kaplamak = yüzey alanı. Kapaksız kutuda üst yüz yoktur: 5 yüz kaplanır. Yalnız yan yüzler istenirse 4 yüz.", o: "kapaksız kutu: 5 yüz" }
+  ];
+  // ---- 2. tema: Hacim (u2k4'ün önünde, u2k4–u2k5'i hazırlar; 17 Aralık 2026). "Kat" yerine hep "katman" ("2 katına çıkar" ile karışmasın).
+  const BC_SEV_HACIM = [
+    { no: 1, ad: "Bir katman", genel: "hacim", satir: [1], ornek: "bir sırada 4 küp, 3 sıra: 4 · 3 = 12 küp", aciklama: "Tabana dizilen küpler bir katmandır. Tek tek sayma: bir sıradaki küpü sıra sayısıyla çarp. Arada dolu bir prizma da gelir." },
+    { no: 2, ad: "Katman katman", genel: "hacim", satir: [1, 2], ornek: "12 küplük 3 katman: 12 · 3 = 36 küp", aciklama: "Önce bir katmanı bul, sonra katman sayısıyla çarp. Arkada ve içeride saklı küpler de sayılır." },
+    { no: 3, ad: "Ayrıtlardan hacim", genel: "hacim", satir: [3], ornek: "6 · 4 = 24, 24 · 5 = 120 br³", aciklama: "Küpler çizilmemiş, ayrıtlar yazıyor: taban alanı çarpı yükseklik. Küpte üç ayrıt da eşit." },
+    { no: 4, ad: "Eksik yükseklik", genel: "hacim", satir: [3, 4], ornek: "hacim 24, taban 12 → 24 ÷ 12 = 2 br", aciklama: "Hacim belli, yükseklik ya da katman sayısı soruluyor: hacmi taban alanına böl. Arada hacim soruları da gelir." }
+  ];
+  const BC_KART_HACIM = [
+    { n: 1, b: "Önce bir katman: bir sıradaki küp · sıra sayısı.", k: "Katman, tabana dizilen küplerdir. Tek tek sayma, çarp.", o: "4 · 3 = 12 küp" },
+    { n: 2, b: "Sonra katman sayısıyla çarp.", k: "Katmanların hepsi eş. Arkada ve içeride saklı küpler de sayılmış olur.", o: "12 · 3 = 36 birim küp = 36 br³" },
+    { n: 3, b: "Ayrıtlar yazıyorsa: taban alanı · yükseklik.", k: "En · boy bir katmandaki küp sayısını, yükseklik katman sayısını verir. Küpte üç ayrıt eşit: a · a · a.", o: "6 · 4 · 5 = 120 br³" },
+    { n: 4, b: "Yükseklik eksikse: hacim ÷ taban alanı.", k: "Toplamın içinde kaç katman var? Bir katmanı ekleye ekleye say.", o: "12, 24 → 24 ÷ 12 = 2 br" }
   ];
   const BC_TANIM = {
     toplama: { sev: BC_SEV_TOPLAMA, kart: BC_KART_TOPLAMA, kartAlt: "Toplama ve çıkarmada", baslik: "Tam Sayılarla Toplama ve Çıkarma", anlat: () => BC_ANLAT_TOPLAMA,
@@ -826,6 +840,12 @@
         yuzler: "üç farklı yüzün alanı (1. satır)", topla3: "üç yüzü toplamak (2. satır)", kupbir: "karenin alanı (3. satır)", bireksik: "kaplanmayan tek yüzü çıkarmak (4. satır)", yuzsay: "kaç yüz kaplanacak (4. satır)", kupyuz: "küpün yüzleri (3. satır)", alanlar: "kare ve dikdörtgenin alanı (3. satır)", say: "kaç yüz kaplanacak (4. satır)" },
       giris: "Bir kutuyu kâğıtla kaplamak için ne kadar kâğıt gerekir? Kutunun üç farklı yüzünü bulacağız: her birinden iki tane var. Cevabını tuşlarla yaz. Bir tur 8 soru.",
       bitis: "Harika! Bütün seviyeleri geçtin. Üç farklı yüz, üçünü topla, 2 ile çarp; küp ve kare prizmanın kısa yolu. Yüzey alanı konusu seni bekliyor." },
+    hacim: { sev: BC_SEV_HACIM, kart: BC_KART_HACIM, kartAlt: "Hacim bulurken", baslik: "Katman Katman", anlat: () => BC_ANLAT_HACIM,
+      hataAd: { bosyer: "boş yerleri de saymak (1. satır)", birsira: "bütün sıraları saymak (1. satır)", topla: "toplamak değil çarpmak (1.–3. satır)", katman: "bir katmanı katman sayısıyla çarpmak (2. ve 3. satır)", sakli: "saklı küpleri de saymak (2. satır)",
+        kare: "kareleri değil küpleri saymak (2. satır)", yuzey: "doldurmak = hacim, kaplamak = yüzey alanı (3. satır)", ekle: "yükseklikle çarpmak (3. satır)", tabani: "kaç katman olduğunu bulmak (4. satır)", cikar: "çıkarmak değil bölmek (4. satır)", birayrit: "önce taban alanını bulmak (4. satır)", hesap: "çarpmayı ve bölmeyi dikkatle yapmak",
+        sirasay: "bir sıradaki küp ve sıra sayısı (1. satır)", tabkat: "tabandaki katman (1. satır)", kackatman: "katmanları saymak (2. satır)", taban: "taban alanı (3. satır)", yukseklik: "yükseklikle çarpmak (3. satır)", nasil: "hacmi taban alanına bölmek (4. satır)" },
+      giris: "Bir kutuya kaç küp sığar? Tek tek saymak uzun sürer, saklı küpleri de unuturuz. Katman katman sayacağız: önce bir katman, sonra kaç katman. Kart hep yanında. Bir tur 8 soru.",
+      bitis: "Harika! Bütün seviyeleri geçtin. Bir katman, kaç katman, taban alanı çarpı yükseklik. Hacim konuları seni bekliyor." },
     sira: { sev: BC_SEV_SIRA, kart: BC_KART_SIRA, kartAlt: "Çok adımlı işlemlerde", baslik: "İşlem Sırası", anlat: () => BC_ANLAT_SIRA,
       hataAd: { secim: "sıradaki işlemi seçmek: merdivene bak (1.–3. satır)", sira: "merdiven: önce üs, sonra çarp-böl, en son topla-çıkar (1. satır)", kardes: "kardeşlerde soldan sağa (3. satır)",
         parantez: "önce parantezin içi (2. satır)", us: "üs çarpılmaz: taban üs kadar çarpılır (1. satır)", cizgi: "kesir çizgisi: önce üst, sonra alt, en son böl (4. satır)",
@@ -2786,6 +2806,130 @@
       { s: "Bazen yalnız <mark>yan yüzler</mark> kaplanır: ön, arka, sağ ve sol. Üst ve alt yoktur, dört yüz.", satir: 4, g: `<div class="q-gorsel kp-gorsel">${pzSVG(6, 4, 3, { vurgu: ["on", "yan"] })}</div>` },
       { s: "Yüzleri saydıktan sonra <mark>kaplanacak yüzlerin alanlarını</mark> topla.", satir: 4, g: pdEs("2 · 18 + 2 · 12", "60 cm²") }]
   };
+  // ================= "Katman katman" (u2k4'ün önünde, u2k4–u2k5'i hazırlar; 17 Aralık 2026) =================
+  // Sözler u2k4–u2k5 kavram kartlarıyla (s. 136–142): katman, bir katmandaki küp · katman sayısı, taban alanı · yükseklik, küp a · a · a, br³.
+  // "Kat" sözü yok: konuda "2 katına çıkar" ile karışmasın; hep "katman". Yapıda "sıra" (önden arkaya), Blok A ile aynı.
+  // Çizim: I (bir sıradaki küp) × J (sıra) × K (katman); dolu: dizili katman sayısı (kalanı kutu çizgisi); kenar: yalnız ön sıra ve sol kenar dizili.
+  const HC_ALT = ["#ffe8a3", "#f2c14e", "#b8902a"];   // tabandaki katman sarı (u2k5 çizimleriyle aynı)
+  function hcSVG(I, J, K, o = {}) {
+    const dolu = o.dolu ?? K, s = Math.min(32, 170 / (I + J / 2), 130 / (K + J / 2)), d = s / 2, pad = 16, W = I * s + J * d + 2 * pad, H = K * s + J * d + 2 * pad, x0 = pad, y0 = H - pad;
+    const A = I * s, C = K * s, D = J * d, P = (x, y) => `${x.toFixed(1)} ${y.toFixed(1)}`, kutu = dolu < K || o.kenar; let g = "";
+    if (kutu) {
+      if (o.kenar) for (let j = J - 1; j >= 0; j--) for (let i = 0; i < I; i++) g += t2P([[x0 + i * s + j * d, y0 - j * d], [x0 + (i + 1) * s + j * d, y0 - j * d], [x0 + (i + 1) * s + (j + 1) * d, y0 - (j + 1) * d], [x0 + i * s + (j + 1) * d, y0 - (j + 1) * d]], "none", T2_SOLUK, 1.3, ' stroke-dasharray="4 3"');
+      else g += `<path d="M${P(x0 + D, y0 - D)} H${(x0 + A + D).toFixed(1)} M${P(x0 + D, y0 - D)} V${(y0 - C - D).toFixed(1)} M${P(x0 + D, y0 - D)} L${P(x0, y0)}" stroke="${T2_SOLUK}" stroke-width="1.5" stroke-dasharray="4 3" fill="none"/>`;
+    }
+    const l = []; for (let k = 0; k < dolu; k++) for (let j = J - 1; j >= 0; j--) for (let i = 0; i < I; i++) if (!o.kenar || j === 0 || i === 0) l.push([i, j, k]);
+    for (const [i, j, k] of kpSira(l)) { const f = kpYuz(i, j, k, x0, y0, s), R = k === 0 ? HC_ALT : T2K; g += t2P(f.on, R[1]) + t2P(f.ust, R[0]) + t2P(f.yan, R[2]); }
+    if (dolu < K && !o.kenar) {
+      g += `<path d="M${P(x0, y0)} V${(y0 - C).toFixed(1)} H${(x0 + A).toFixed(1)} V${y0.toFixed(1)} M${P(x0, y0 - C)} L${P(x0 + D, y0 - C - D)} H${(x0 + A + D).toFixed(1)} L${P(x0 + A, y0 - C)} M${P(x0 + A + D, y0 - C - D)} V${(y0 - D).toFixed(1)}" stroke="#f5f6fa" stroke-width="2" fill="none" stroke-linejoin="round"/>`;
+      for (let k = 1; k < K; k++) g += `<line x1="${x0.toFixed(1)}" y1="${(y0 - k * s).toFixed(1)}" x2="${(x0 + A).toFixed(1)}" y2="${(y0 - k * s).toFixed(1)}" stroke="${T2_YUK}" stroke-width="1.6" stroke-dasharray="3 4"/>`;
+    }
+    return t2Svg(W, H, g, "kp-svg");
+  }
+  const hcBr = (a, b, c, o = {}) => pzSVG(a, b, c, { et: [`${a} br`, `${b} br`, `${c} br`], ...o });
+  const hcSor = (svg, metin) => `<div class="q-gorsel kp-gorsel">${svg}</div><p class="bc-tani-soru">${metin}</p><p class="ek">Cevabını tuşlarla yaz.</p>`;
+  const hcGizli = (I, J, K) => (I - 1) * (J - 1) * (K - 1);   // önden, üstten ve sağdan hiç görünmeyen küpler
+  // 1. seviye: bir katman (kenar: yalnız ön sıra ve sol kenar dizili; katman dolunca kaç küp?)
+  function hcKatSoru(sev, kenar) {
+    const I = bcRast(3, 7), J = bcRast(2, 5), V = I * J, cizili = I + J - 1;
+    return { k: `h${sev}:${kenar ? "kenar" : "kat"}:${I},${J}`, tur: kenar ? "kenar" : "kat", adimOlabilir: true, satirSon: 1, cevap: V,
+      adimlar: [{ ad: "sirasay", s: "<b>1. adım:</b> Bir sırada kaç küp var, önden arkaya kaç sıra var?", satir: 1, sec: shuffle([[`Bir sırada ${I} küp, ${J} sıra`, 1], [`Bir sırada ${I} küp, ${J + 1} sıra`, 0], [`Bir sırada ${I - 1} küp, ${J} sıra`, 0]]),
+        ipucu: "Önce en öndeki sıranın küplerini say. Sonra önden arkaya kaç sıra olduğuna bak.", sonra: `Bir sırada ${I} küp, ${J} sıra. Şimdi çarp: ${I} · ${J}.` }],
+      html: hcSor(hcSVG(I, J, 1, { kenar }), kenar ? "Küpleri dizmeye başladık. Kesik çizgili yerler de dolunca bu katmanda <mark>kaç küp</mark> olur?" : "Kutunun tabanına bir katman küp dizdik. Bu katmanda <mark>kaç küp</mark> var?"),
+      ses: kenar ? "Küpleri dizmeye başladık. Kesik çizgili yerler de dolunca bu katmanda kaç küp olur?" : "Kutunun tabanına bir katman küp dizdik. Bu katmanda kaç küp var?",
+      hata: v => kenar && v === cizili ? { h: "bosyer", satir: 1, m: "Yalnız dizili küpleri saydın. Kesik çizgili yerler de dolacak: bir sıradaki küp çarpı sıra sayısı." }
+        : v === I + J ? { h: "topla", satir: 1, m: "Toplama değil: her sırada aynı sayıda küp var. Bir sıradaki küp çarpı sıra sayısı." }
+        : v === I ? { h: "birsira", satir: 1, m: "Bu yalnız bir sıra. Önden arkaya kaç sıra var? Onunla çarp." }
+        : { h: "hesap", satir: 1, m: `${J} tane ${I} topla ya da ${I} çarpı ${J} yap.` },
+      son: () => ({ html: pdEs(`${I} · ${J}`, `${V} küp`) + `<p class="ek">Bir sırada ${I} küp, ${J} sıra: bir katmanda ${V} küp.</p>`, ses: "" }) };
+  }
+  // 2. seviye: dolu prizma ya da tabanına bir katman dizili kutu: bir katman · katman sayısı
+  function hcPrizSoru(sev, kutu) {
+    let I, J, K; do { I = bcRast(2, 5); J = bcRast(2, 4); K = bcRast(2, 5); } while (I * J * K > 80 || I + J + K === I * J);
+    const N = I * J, V = N * K, gor = V - hcGizli(I, J, K), kare = I * J + I * K + J * K;
+    return { k: `h${sev}:${kutu ? "kutu" : "priz"}:${I},${J},${K}`, tur: kutu ? "kutu" : "priz", adimOlabilir: true, satirSon: 2, cevap: V,
+      adimlar: krNo([
+        { ad: "tabkat", s: "<b>1. adım:</b> Tabandaki sarı katmanda kaç küp var?", satir: 1, sec: yzSecS(N, [I + J, N + I, N - 1]), ipucu: "Sarı katman: bir sıradaki küp çarpı önden arkaya sıra sayısı.", sonra: `${I} · ${J} = ${N} küp.` },
+        { ad: "kackatman", s: kutu ? "<b>2. adım:</b> Kutu kaç katmanla dolar? Pembe çizgiler katmanları ayırıyor." : "<b>2. adım:</b> Alttan üste kaç katman var?", satir: 2, sec: yzSecS(K, [K - 1, K + 1]), ipucu: kutu ? "Sarı katman da bir katman. Ondan yukarı doğru say." : "Öndeki bir kuleyi alttan üste say.", sonra: `${K} katman. Şimdi çarp: ${N} · ${K}.` }]),
+      html: hcSor(hcSVG(I, J, K, kutu ? { dolu: 1 } : {}), kutu ? "Kutunun tabanına bir katman birim küp dizdik. Kutu tamamen dolunca içinde <mark>kaç küp</mark> olur?" : "Bu prizma birim küplerle dolu. Prizmada <mark>kaç küp</mark> var?"),
+      ses: kutu ? "Kutunun tabanına bir katman birim küp dizdik. Kutu tamamen dolunca içinde kaç küp olur?" : "Bu prizma birim küplerle dolu. Prizmada kaç küp var?",
+      hata: v => v === N ? { h: "katman", satir: 2, m: "Bu yalnız bir katman. Kaç katman varsa onunla çarp." }
+        : v === N + K || v === I + J + K ? { h: "topla", satir: 2, m: "Toplama değil: katmanların hepsi eş. Bir katman çarpı katman sayısı." }
+        : !kutu && v === kare ? { h: "kare", satir: 2, m: "Gördüğün kareleri saydın. Kareleri değil küpleri say: bir katman çarpı katman sayısı." }
+        : !kutu && v === gor ? { h: "sakli", satir: 2, m: "Yalnız görünen küpleri saydın. Arkada ve içeride saklı küpler de var: bir katman çarpı katman sayısı." }
+        : { h: "hesap", satir: 2, m: `Bir katmanda ${N} küp var, ${K} katman: ${N} çarpı ${K}.` },
+      son: () => ({ html: pdEs(`${N} · ${K}`, `${V} küp`) + `<p class="ek">Hacmi ${V} br³.${!kutu && hcGizli(I, J, K) ? ` Arkada ve içeride görünmeyen ${hcGizli(I, J, K)} küp de sayıldı.` : ""}</p>`, ses: "" }) };
+  }
+  // 3. seviye: ayrıtlardan hacim (dikdörtgenler prizması, küp). Teşhis Dedektif'in "doldur" hesabında da kullanılır
+  const hcHata = (a, b, c) => v => { const T = a * b, S = a * b + a * c + b * c, kup = a === b && b === c;
+    return v === T ? { h: "katman", satir: 3, m: "Bu yalnız taban alanı, yani bir katman. Yükseklikle de çarp." }
+      : v === a + b + c ? { h: "topla", satir: 3, m: kup ? "Üç ayrıtı topladın. Hacim için üç ayrıtı çarp: a çarpı a çarpı a." : "Üç ayrıtı topladın. Hacim için çarp: taban alanı çarpı yükseklik." }
+      : v === 2 * S || v === S ? { h: "yuzey", satir: 3, m: "Yüzlerin alanlarını topladın: o yüzey alanı. Hacim için taban alanı çarpı yükseklik." }
+      : v === T + c ? { h: "ekle", satir: 3, m: "Yüksekliği eklemedik, çarptık: her birim yükseklik bir katman demek." }
+      : { h: "hesap", satir: 3, m: `Önce taban alanı: ${a} çarpı ${b}. Sonucu ${c} ile çarp.` }; };
+  function hcHacimSoru(sev, kup) {
+    let a, b, c; if (kup) a = b = c = bcRast(2, 5);   // ayrıt 6: hacim = yüzey alanı = 216, ayırt edilemez
+    else do { a = bcRast(3, 10); b = bcRast(2, 6); c = bcRast(2, 6); } while (a === b || b === c || a === c || a * b > 40 || a * b * c > 200 || a + b + c === a * b || [1, 2].some(n => n * (a * b + a * c + b * c) === a * b * c));
+    const T = a * b, V = T * c;
+    return { k: `h${sev}:${kup ? "kup" : "hacim"}:${a},${b},${c}`, tur: kup ? "kup" : "hacim", adimOlabilir: true, satirSon: 3, cevap: V,
+      adimlar: krNo([
+        { ad: "taban", s: "<b>1. adım:</b> Taban alanı kaç br²?", satir: 3, sec: yzSecS(T, [a + b, 2 * (a + b), T + a]), ipucu: kup ? "Taban bir kare: kenar çarpı kenar." : "Tabanın iki ayrıtını çarp: yeşil ile mor.", sonra: `${a} · ${b} = ${T}. Bir katmanda ${T} birim küp var.` },
+        { ad: "yukseklik", s: "<b>2. adım:</b> Sonra ne yaparız?", satir: 3, sec: shuffle([[`Yükseklikle çarp: ${T} · ${c}`, 1], [`Yüksekliği ekle: ${T} + ${c}`, 0], ...(c === 2 ? [] : [[`2 ile çarp: 2 · ${T}`, 0]])]), ipucu: "Yükseklik, kaç katman olduğunu söyler.", sonra: `${c} katman var: ${T} · ${c}.` }]),
+      html: hcSor(hcBr(a, b, c, kup ? { et: [`${a} br`, "", ""] } : {}), `Bu <mark>${kup ? "küpün" : "prizmanın"} hacmi</mark> kaç br³?`), ses: `Bu ${kup ? "küpün" : "prizmanın"} hacmi kaç birimküp?`,
+      hata: hcHata(a, b, c),
+      son: () => ({ html: pdEs(`${a} · ${b} · ${c}`, `${T} · ${c}`, `${V} br³`) + `<p class="ek">${c} katman, her katmanda ${T} birim küp.${kup ? ` Üsle: ${fx(`${a}[[u:3]]`)} = ${V}.` : ""}</p>`, ses: "" }) };
+  }
+  // 4. seviye: hacim ve taban belli, yükseklik (katman sayısı) kaç?
+  function hcEksikSoru(sev, kupler) {
+    let a, b, c; do { a = bcRast(2, kupler ? 5 : 10); b = bcRast(2, kupler ? 4 : 5); c = bcRast(2, 6); } while (a === b || a * b > 20 || a * b * c > 100 || a * b === c);
+    const T = a * b, V = T * c, say = Array.from({ length: c }, (_, i) => T * (i + 1)).join(", ");
+    return { k: `h${sev}:${kupler ? "katsay" : "eksik"}:${a},${b},${c}`, tur: kupler ? "katsay" : "eksik", adimOlabilir: true, satirSon: 4, cevap: c,
+      adimlar: krNo([
+        { ad: "taban", s: kupler ? "<b>1. adım:</b> Tabandaki katmanda kaç küp var?" : "<b>1. adım:</b> Taban alanı kaç br²?", satir: kupler ? 1 : 3, sec: yzSecS(T, [a + b, T + a, 2 * (a + b)]), ipucu: kupler ? "Bir sıradaki küp çarpı sıra sayısı." : "Tabanın iki ayrıtını çarp: yeşil ile mor.", sonra: `${a} · ${b} = ${T}.` },
+        { ad: "nasil", s: `<b>2. adım:</b> ${kupler ? "Katman sayısını" : "Yüksekliği"} nasıl buluruz?`, satir: 4, sec: shuffle([[`Böl: ${V} ÷ ${T}`, 1], [`Çıkar: ${V} − ${T}`, 0], [`Topla: ${V} + ${T}`, 0]]), ipucu: `Toplam ${V}, bir katman ${T}. İçinde kaç katman var?`, sonra: `${V} ÷ ${T}: bir katmanı ekleye ekleye ${V} sayısına git.` }]),
+      html: hcSor(kupler ? hcSVG(a, b, 1) : hcBr(a, b, c, { et: [`${a} br`, `${b} br`, "?"] }), kupler ? `Kutunun tabanındaki katman böyle. Kutu toplam <b>${V} küple</b> doldu. Kutuda <mark>kaç katman</mark> var?` : `Bu prizmanın hacmi <b>${V} br³</b>. <mark>Yüksekliği</mark> kaç br?`),
+      ses: kupler ? `Kutunun tabanındaki katman böyle. Kutu toplam ${V} küple doldu. Kutuda kaç katman var?` : `Bu prizmanın hacmi ${V} birimküp. Yüksekliği kaç birim?`,
+      hata: v => v === T ? { h: "tabani", satir: 4, m: "Bu bir katman. Soru kaç katman olduğunu soruyor." }
+        : v === V - T ? { h: "cikar", satir: 4, m: "Çıkarma değil: toplamın içinde kaç katman olduğunu arıyoruz. Böl." }
+        : v === V / a || v === V / b ? { h: "birayrit", satir: 4, m: "Yalnız bir ayrıta böldün. Önce tabanın iki ayrıtını çarp, sonra hacmi ona böl." }
+        : { h: "hesap", satir: 4, m: `Bir katmanı ekleye ekleye say: ${T}, ${2 * T}${c > 2 ? " ve devamı" : ""}. ${V} sayısına kaçıncıda geldin?` },
+      son: () => ({ html: pdEs(`${V} ÷ ${T}`, kupler ? `${c} katman` : `${c} br`) + `<p class="ek">Sayarak: ${say} → ${c} katman.</p>`, ses: "" }) };
+  }
+  function hcTurUret(no, k) {
+    const son = new Set(k.son), l = [], al = new Set();
+    // Son sorulanlar tekrar gelmez; seviyenin sayıları tükenirse (1. seviyede az) yalnız tur içi tekrar engellenir.
+    const n_ = (f, m) => { const h = l.length + m; let d = 0; while (l.length < h && d++ < 400) { const q = f(); if (al.has(q.k) || (d < 200 && son.has(q.k))) continue; al.add(q.k); l.push(q); } };
+    if (no === 1) { n_(() => hcKatSoru(no, false), 5); n_(() => hcKatSoru(no, true), 2); n_(() => hcPrizSoru(no, false), 1); }
+    else if (no === 2) { n_(() => hcPrizSoru(no, false), 4); n_(() => hcPrizSoru(no, true), 3); n_(() => hcKatSoru(no, false), 1); }
+    else if (no === 3) { n_(() => hcHacimSoru(no, false), 5); n_(() => hcHacimSoru(no, true), 2); n_(() => hcPrizSoru(no, false), 1); }
+    else { n_(() => hcEksikSoru(no, false), 3); n_(() => hcEksikSoru(no, true), 2); n_(() => hcHacimSoru(no, false), 2); n_(() => hcHacimSoru(no, true), 1); }
+    const L = shuffle(l), asil = { 1: "kat", 2: "priz", 3: "hacim", 4: "katsay" }[no];
+    const i0 = L.findIndex(q => q.tur === asil); if (i0 > 0) [L[0], L[i0]] = [L[i0], L[0]];
+    return L;
+  }
+  const hcG = svg => `<div class="q-gorsel kp-gorsel">${svg}</div>`;
+  const BC_ANLAT_HACIM = {
+    1: () => [
+      { s: "Merhaba, ben Pisi! Kutunun tabanına eş küpler dizdik. Tabana dizilen bu küplere bir <mark>katman</mark> denir.", satir: 1, g: hcG(hcSVG(4, 3, 1)) },
+      { s: "Tek tek sayma! En öndeki <mark>sırada</mark> dört küp var. Önden arkaya üç sıra var.", satir: 1, g: hcG(hcSVG(4, 3, 1)) },
+      { s: "Her sırada aynı sayıda küp var, o yüzden <mark>çarparız</mark>: dört çarpı üç, on iki küp.", satir: 1, g: pdEs("4 · 3", "12 küp") },
+      { s: "Bazen yalnız kenarlar dizilidir. Boş yerler de dolunca katman <mark>yine</mark> dört çarpı üç olur.", satir: 1, g: hcG(hcSVG(4, 3, 1, { kenar: true })) }],
+    2: () => [
+      { s: "Bu prizma birim küplerle dolu. Bazı küpler <mark>arkada ve içeride saklı</mark>. Tek tek sayarsak onları unuturuz.", satir: 2, g: hcG(hcSVG(4, 3, 3)) },
+      { s: "Önce <mark>tabandaki sarı katman</mark>: dört çarpı üç, on iki küp.", satir: 1, g: hcG(hcSVG(4, 3, 3, { dolu: 1 })) },
+      { s: "Üstündeki katmanlar da aynı. Alttan üste <mark>üç katman</mark> var.", satir: 2, g: hcG(hcSVG(4, 3, 3)) },
+      { s: "Bir katman çarpı katman sayısı: <mark>on iki çarpı üç, otuz altı</mark> küp. Hacmi otuz altı birimküp.", satir: 2, g: pdEs("12 · 3", "36 küp", "36 br³") }],
+    3: () => [
+      { s: "Bu kez küpler çizilmedi, <mark>ayrıtlar</mark> yazıyor. Yine katman katman düşünürüz.", satir: 3, g: hcG(hcBr(6, 4, 5)) },
+      { s: "Tabanın iki ayrıtını çarp: altı çarpı dört, yirmi dört. Bu <mark>taban alanı</mark>. Bir katmana yirmi dört birim küp sığar.", satir: 3, g: pdEs("6 · 4", "24 br²") },
+      { s: "<mark>Yükseklik</mark> beş birim: beş katman sığar. Yirmi dört çarpı beş, yüz yirmi birimküp.", satir: 3, g: pdEs("24 · 5", "120 br³") },
+      { s: "<mark>Küpte</mark> üç ayrıt da eşit. Ayrıtı üçse: üç çarpı üç çarpı üç, yirmi yedi birimküp.", satir: 3, g: hcG(hcBr(3, 3, 3, { et: ["3 br", "", ""] })) }],
+    4: () => [
+      { s: "Bu kez hacim belli, <mark>yükseklik eksik</mark>. Hacim yirmi dört birimküp.", satir: 4, g: hcG(hcBr(4, 3, 2, { et: ["4 br", "3 br", "?"] })) },
+      { s: "Önce bir katman: dört çarpı üç, <mark>on iki</mark>.", satir: 1, g: pdEs("4 · 3", "12") },
+      { s: "Yirmi dördün içinde kaç katman var? <mark>Böl</mark>: yirmi dört bölü on iki, iki.", satir: 4, g: pdEs("24 ÷ 12", "2 katman") },
+      { s: "Bölmek zor gelirse katmanı <mark>ekleye ekleye</mark> say: on iki, yirmi dört. İkincide geldik: yükseklik iki birim.", satir: 4, g: bcBuyukYaz("12, 24 → 2 br") }]
+  };
   function bcAnlat(root, si, sonra) {
     bcYer(si);
     const sv = BC_SEV[si], adimlar = BC_ANLAT[sv.no](); let i = 0, kosu = 0;
@@ -2820,7 +2964,7 @@
   const bcTamam = (k, id) => { const t = bcTanim(id || (S.bc && S.bc.id)); return t.tamamHepsi ? t.sev.every(sv => !!(k.sev[sv.no] || {}).gecti) : !!(k.sev[t.sev[t.sev.length - 1].no] || {}).gecti; };
   const bcZaman = (k, id) => bcTamam(k, id) && k.tekrar && Date.now() >= k.tekrar.sonraki;
   const bcMenuDurum = id => { id = id || (S.bc && S.bc.id); const k = bcKayit.get(id); return { tamam: bcTamam(k, id), zaman: bcZaman(k, id), basladi: Object.values(k.sev).some(s => (s.turlar || []).length) }; };
-  // Beceri ↔ İzle (6 Aralık 2026): ders.json beceri.izle = {konu, seviye: {no: [bölüm sıraları]}}. Seviyenin bölümleri "▶ Önce izle"de,
+  // Beceri ↔ İzle (6 Aralık 2026): ders.json beceri.izle = {konu, seviye: {no: [bölüm sıraları]}} (başka konunun bölümü: "u2k5:0"). Seviyenin bölümleri "▶ Önce izle"de,
   // seviyeye ilk girişte (Pisi anlatıyor yerine) ve "Önce birlikte bakalım"da (iki örneğin adım adım çözümü yerine) oynar: önce bölüm, sonra
   // bölümün sorusu (Hızlı Tekrar gibi; Öğren ilerlemesine yazmaz). neden: "once" | "ilk" | "birlikte". Kayıt beceri-izle.
   const bcIzleL = sv => { const z = S.bc && S.bc.izle, l = z && z.seviye && z.seviye[sv.no]; return l && l.length ? l : null; };
@@ -2828,7 +2972,7 @@
   const bcYardim = (root, si) => bcIzleL(BC_SEV[si]) ? bcIzle(root, si, "birlikte", () => bcTur(root, si)) : bcIslem(BC_SEV[si]) ? bcBirlikte(root, si) : bcAnlat(root, si, () => bcTur(root, si));
   function bcIzle(root, si, neden, sonra) {
     bcYer(si);
-    const sv = BC_SEV[si], L = bcIzleL(sv), konu = S.bc.izle.konu, d = (S.cache && S.cache[konu]) || { giris: "" };
+    const sv = BC_SEV[si], L = bcIzleL(sv).map(x => { const [k, b] = typeof x === "string" ? x.split(":") : [S.bc.izle.konu, x]; return { konu: k, b: +b, d: (S.cache && S.cache[k]) || { giris: "" } }; });
     const giris = neden === "birlikte" ? "Bu seviye biraz zorladı, sorun değil. Kısa animasyonu birlikte izleyelim; sonra yeniden deneriz."
       : neden === "ilk" ? "Yeni seviye! Önce kısa animasyonu izle, sonunda bir soru var. Sonra tura başlarız." : "Kısa animasyonu izle, sonunda bir soru var. Sonra tura başlarız.";
     root.innerHTML = `<div class="stage bc-stage bc-izle"><div class="kicker">${esc(botAd())} gösteriyor · ${sv.no}. seviye: ${esc(sv.ad)}<span class="bc-iz-say"></span><span class="bc-iz-bas"></span></div>
@@ -2849,10 +2993,10 @@
     function bolum(j) {
       if (j >= L.length) return bitis();
       const t0 = simdi(); ileri.hidden = true; $(".bc-iz-say", root).textContent = L.length > 1 ? ` · Bölüm ${j + 1} / ${L.length}` : "";
-      izleOynat(box, konu, d, L[j], { oto: true, tekrar: true, basYer: basY,
+      izleOynat(box, L[j].konu, L[j].d, L[j].b, { oto: true, tekrar: true, basYer: basY,
         onDone: bitis,   // animasyon verisi gelmezse
         onCevap: r => {
-          KAYIT.olay("beceri-izle", { seviye: sv.no, neden, kaynakKonu: konu, izBolum: L[j] + 1, sonuc: r, sureSn: Math.round((simdi() - t0) / 1000) });
+          KAYIT.olay("beceri-izle", { seviye: sv.no, neden, kaynakKonu: L[j].konu, izBolum: L[j].b + 1, sonuc: r, sureSn: Math.round((simdi() - t0) / 1000) });
           if (j + 1 >= L.length) return bitis();
           ileri.textContent = "Sonraki bölüm"; ileri.hidden = false; ileri.onclick = () => { ileri.hidden = true; bolum(j + 1); };
         } });
@@ -2884,7 +3028,7 @@
 
   function bcTur(root, si) {
     bcYer(si);
-    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = sv.tani ? bcTaniUret() : sv.kelime ? dtTaniUret() : sv.uzak ? uzTurUret(sv.no, k0) : sv.genel === "tablo" ? tbTurUret(sv.no, k0) : sv.genel === "carpma" ? cpTurUret(sv.no, k0) : sv.genel === "kesir" ? ksTurUret(sv.no, k0) : sv.genel === "karsi" ? kaTurUret(sv.no, k0) : sv.genel === "payda" ? pdTurUret(sv.no, k0) : sv.genel === "kural" || sv.genel === "kuralb" ? krTurUret(sv.no, k0, sv.genel) : sv.genel === "us" ? usTurUret(sv.no, k0) : sv.genel === "sira" ? srTurUret(sv.no, k0) : sv.genel === "gorunum" ? grTurUret(sv.no, k0) : sv.genel === "yuzey" ? yzTurUret(sv.no, k0) : bcTurUret(sv.no, k0);
+    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = sv.tani ? bcTaniUret() : sv.kelime ? dtTaniUret() : sv.uzak ? uzTurUret(sv.no, k0) : sv.genel === "tablo" ? tbTurUret(sv.no, k0) : sv.genel === "carpma" ? cpTurUret(sv.no, k0) : sv.genel === "kesir" ? ksTurUret(sv.no, k0) : sv.genel === "karsi" ? kaTurUret(sv.no, k0) : sv.genel === "payda" ? pdTurUret(sv.no, k0) : sv.genel === "kural" || sv.genel === "kuralb" ? krTurUret(sv.no, k0, sv.genel) : sv.genel === "us" ? usTurUret(sv.no, k0) : sv.genel === "sira" ? srTurUret(sv.no, k0) : sv.genel === "gorunum" ? grTurUret(sv.no, k0) : sv.genel === "yuzey" ? yzTurUret(sv.no, k0) : sv.genel === "hacim" ? hcTurUret(sv.no, k0) : bcTurUret(sv.no, k0);
     const st = { i: 0, sonuc: [], t0: simdi() };
     KAYIT.olay("beceri-basla", { seviye: sv.no });
     const ciz = () => {
@@ -4048,6 +4192,91 @@
       { s: "Son durum verilmiş, önceki durum soruluyorsa: <mark>geriye git</mark>, son durum eksi değişim.", satir: 3, g: bcBuyukYaz(dtIfade(3, "-", 5)) },
       { s: "Birden çok adım varsa: <mark>önce gereken bilgiyi bul</mark>, sonra işlem sırasıyla hesapla.", satir: 4, g: bcBuyukYaz("5 + 4 · 2") }]
   };
+  // ---------- "Kapla mı, doldur mu?" (u2k5'in arkasında, Dedektif 2. tema 1. parça; 17 Aralık 2026) ----------
+  // u2k4 "Kaplamak mı, Doldurmak mı?" kartının problemleri: yüzler kaplanıyorsa yüzey alanı (br²; s. 129–133), içi doluyorsa hacim (br³; s. 134–142).
+  // Tuzak söz: "uzayda kapladığı yer" hacimdir (s. 136), kaplama kâğıdı değil. Birim br: cm³ u2k6'da öğretiliyor. Bağlamlar kitap dışı, gündelik.
+  // Seviye 1 hesapsız (kisa: ne oluyor + hangi birim); 2 işlem + hesap; 3 aynı kutuya art arda iki soru (biri kapla, biri doldur; bir kutu kapaksız).
+  const DT_SEV_KP = [
+    { no: 1, ad: "Yüzleri mi, içi mi?", kisa: true, satir: [1, 2, 3, 4], ornek: "valizi doldurmak → hacim, br³", aciklama: "Hesap yok: önce yüzleri mi kaplanıyor, içi mi doluyor, onu bul. Sonra birimini seç." },
+    { no: 2, ad: "İşlemi seç, hesapla", satir: [1, 2, 3, 4], ornek: "içi doluyor: 5 · 4 · 3 = 60 br³", aciklama: "Bir kutu, bir soru: kapla mı, doldur mu? Doğru işlemi seç, sonra Pisi'nin kartıyla hesapla." },
+    { no: 3, ad: "Aynı kutu, iki soru", satir: [1, 2, 3, 4], ornek: "aynı kutu: kâğıt br², küp br³", aciklama: "Aynı kutuya iki soru gelir: birinde yüzler kaplanır, birinde içi dolar. Kutu kapaksız da olabilir." }
+  ];
+  const DT_KART_KP = [
+    { n: 1, b: "Önce sor: yüzleri mi kaplanıyor, içi mi doluyor?", k: "Kâğıt, boya, kumaş yüzleri kaplar; cam ve karton yüzleri oluşturur. Su, kum, küp içini doldurur.", o: "Aynı kutuda iki soru da sorulabilir" },
+    { n: 2, b: "Kapla → yüzey alanı, br².", k: "Yüzlerin alanlarını topla: üç farklı yüz, ikişer tane. Kapaksız kutuda üst yüz yok.", o: "2 · (a · b + a · c + b · c)" },
+    { n: 3, b: "Doldur → hacim, br³.", k: "Taban alanı · yükseklik.", o: "a · b · c" },
+    { n: 4, b: "Tuzak söz: “uzayda kapladığı yer” hacimdir.", k: "Bir cismin ne kadar yer tuttuğu soruluyor. Yüzleri örten bir şey yoksa kaplama değil.", o: "“uzayda kapladığı yer” → hacim, br³" }
+  ];
+  // 1. seviye sözleri: [metin, anahtar söz]
+  const KL_SOZ = {
+    kapla: [["Bir hediye kutusunu paket kâğıdıyla kaplayacağız. Ne kadar kâğıt gerekir?", "paket kâğıdıyla kaplayacağız"], ["Tahta bir bloğun bütün yüzlerini boyayacağız. Boyanacak yer ne kadar?", "yüzlerini boyayacağız"],
+      ["Kutu biçimindeki bir mindere kumaş kılıf dikeceğiz. Ne kadar kumaş gerekir?", "kumaş kılıf dikeceğiz"], ["Bir kolinin dışını koruyucu folyoyla saracağız. Ne kadar folyo gerekir?", "dışını folyoyla saracağız"],
+      ["Kartondan kapalı bir kutu yapacağız. Ne kadar karton gerekir?", "kartondan kutu yapacağız"], ["Bir sandığın bütün yüzlerine çıkartma yapıştıracağız. Ne kadar çıkartma gerekir?", "yüzlerine yapıştıracağız"],
+      ["Camdan kapalı bir küp lamba yapacağız. Ne kadar cam gerekir?", "camdan lamba yapacağız"]],
+    doldur: [["Bir kutuyu birim küplerle dolduracağız. Kaç birim küp sığar?", "küplerle dolduracağız"], ["Boş bir akvaryuma su koyacağız. Tamamen dolması için ne kadar su gerekir?", "tamamen dolması için"],
+      ["Bir kum havuzuna ağzına kadar kum dökeceğiz. Ne kadar kum gerekir?", "ağzına kadar kum"], ["Bir kolinin içini köpükle tamamen dolduracağız. Ne kadar köpük gerekir?", "içini köpükle dolduracağız"],
+      ["Kutu biçimindeki bir saksıyı toprakla dolduracağız. Ne kadar toprak gerekir?", "toprakla dolduracağız"]],
+    yer: [["Bir taş bloğun uzayda kapladığı yer ne kadardır?", "uzayda kapladığı yer"], ["Bir koli kamyonun içinde duruyor. Kolinin uzayda kapladığı yer ne kadardır?", "uzayda kapladığı yer"], ["Kutu biçimindeki bir buz parçasının uzayda kapladığı yer ne kadardır?", "uzayda kapladığı yer"]]
+  };
+  // 2. ve 3. seviye kutuları: {ad, kapla: [metin, soru, anlam], doldur: […], yer?: hacim “kapladığı yer” sözüyle soruluyor}
+  const KL_KUTU = [
+    { id: "hediye", ad: "Bir hediye kutusunun", kapla: ["Kutunun bütün yüzleri paket kâğıdıyla kaplanacak.", "<mark>Ne kadar kâğıt</mark> gerekir?", "bu kadar kâğıt gerekir"], doldur: ["Kutu, boşluk kalmadan birim küplerle doldurulacak.", "Kutuya <mark>kaç birim küp sığar?</mark>", "bu kadar birim küp sığar"] },
+    { id: "sandik", ad: "Kapalı bir sandığın", kapla: ["Sandığın bütün yüzleri boyanacak.", "<mark>Boyanacak yer</mark> ne kadar?", "bu kadar yer boyanır"], doldur: ["Sandık, ağzına kadar kumla doldurulacak.", "<mark>Ne kadar kum</mark> gerekir?", "bu kadar kum gerekir"] },
+    { id: "tas", ad: "Bir taş bloğun", kapla: ["Bloğun bütün yüzleri koruyucu boyayla boyanacak.", "<mark>Boyanacak yer</mark> ne kadar?", "bu kadar yer boyanır"], doldur: ["Blok bahçede duruyor.", "Bloğun <mark>uzayda kapladığı yer</mark> ne kadardır?", "taş bloğun hacmi"], yer: true },
+    { id: "puf", ad: "Kutu biçimindeki bir pufun", kapla: ["Pufa her yüzünü örten bir kılıf dikilecek.", "<mark>Ne kadar kumaş</mark> gerekir?", "bu kadar kumaş gerekir"], doldur: ["Pufun içi süngerle doldurulacak.", "<mark>Ne kadar sünger</mark> gerekir?", "bu kadar sünger gerekir"] }
+  ];
+  const KL_KAPAKSIZ = [
+    { id: "akvaryum", ad: "Üstü açık bir akvaryumun", kapla: ["Akvaryumun tabanı ve dört yan yüzü camdan yapılacak, üstü açık kalacak.", "<mark>Ne kadar cam</mark> gerekir?", "bu kadar cam gerekir"], doldur: ["Akvaryum ağzına kadar suyla doldurulacak.", "<mark>Ne kadar su</mark> gerekir?", "bu kadar su gerekir"] },
+    { id: "oyuncak", ad: "Kapaksız bir oyuncak kutusunun", kapla: ["Kutunun dışı, tabanı da dahil, kumaşla kaplanacak. Kapağı yok.", "<mark>Ne kadar kumaş</mark> gerekir?", "bu kadar kumaş gerekir"], doldur: ["Kutu, boşluk kalmadan birim küplerle doldurulacak.", "Kutuya <mark>kaç birim küp sığar?</mark>", "bu kadar birim küp sığar"] }
+  ];
+  const klOlcu = () => { for (;;) { const a = bcRast(3, 6), b = bcRast(2, 5), c = bcRast(2, 5); if (a === b || b === c || a === c) continue;
+    const V = a * b * c, H = a * b + a * c + b * c, S = 2 * H, K = S - a * b; if (new Set([V, H, S, K, a + b + c, a * b]).size === 6) return [a, b, c]; } };
+  function klProblem(B, tip, [a, b, c], ikinci) {
+    const X = B[tip === "doldur" ? "doldur" : "kapla"], X1 = a * c, X2 = a * b, X3 = b * c, V = a * b * c, H = X1 + X2 + X3, S = 2 * H, K = S - X2, kapaksiz = KL_KAPAKSIZ.includes(B);
+    const cr = (...x) => x.join(`${NB}·${NB}`), iV = cr(a, b, c), iS = `2${NB}·${NB}(${cr(a, b)} + ${cr(a, c)} + ${cr(b, c)})`, iH = `${cr(a, b)} + ${cr(a, c)} + ${cr(b, c)}`, iK = `${cr(a, b)} + 2${NB}·${NB}(${cr(a, c)} + ${cr(b, c)})`, iT = `${a} + ${b} + ${c}`;
+    const t = tip === "doldur" ? "doldur" : kapaksiz ? "kapaksiz" : "kapla", r = { doldur: V, kapla: S, kapaksiz: K }[t];
+    const secenek = { doldur: [[iV, 1], [iS, 0, "yuzey"], [iT, 0, "topla"]], kapla: [[iS, 1], [iV, 0, "hacim"], [iH, 0, "iki"]], kapaksiz: [[iK, 1], [iS, 0, "hepsi"], [iV, 0, "hacim"]] }[t];
+    return { tip: t, baglam: B.id, yer: !!B.yer && t === "doldur", ikinci, a, b, c, r, V, H, S, K, X1, X2, X3, birim: t === "doldur" ? "br³" : "br²", metin: `${B.ad} eni ${a} br, boyu ${b} br, yüksekliği ${c} br. ${X[0]}`, soru: X[1], sonSoz: X[2],
+      svg: pzSVG(a, b, c, { et: [`${a} br`, `${b} br`, `${c} br`], kapaksiz }), secenek: shuffle(secenek), islem: { doldur: iV, kapla: `2 · (${X2} + ${X1} + ${X3})`, kapaksiz: `${X2} + 2 · (${X1} + ${X3})` }[t], anahtar: `kl:${t}:${B.id}:${a},${b},${c}` };
+  }
+  function klTurUret(sv, k) {
+    const son = new Set(k.son);
+    if (sv.kisa) {
+      const al = (t, n) => { const h = shuffle(KL_SOZ[t].map((x, i) => ({ tip: t, metin: x[0], soz: x[1], baglam: t + i, anahtar: `kl1:${t}${i}` }))); return [...h.filter(x => !son.has(x.anahtar)), ...h.filter(x => son.has(x.anahtar))].slice(0, n); };
+      const l = shuffle([...al("kapla", 4), ...al("doldur", 2), ...al("yer", 2)]), i0 = l.findIndex(x => x.tip !== "yer");   // ilk soru tuzak olmasın
+      [l[0], l[i0]] = [l[i0], l[0]]; return l;
+    }
+    const yeni = f => { let p; for (let i = 0; i < 40; i++) { p = f(); if (!son.has(p.anahtar || p[0].anahtar)) break; } return p; };
+    if (sv.no === 2) { const K = shuffle(KL_KUTU.slice()), T = shuffle(["kapla", "kapla", "kapla", "doldur", "doldur", "doldur"]), n = { kapla: 0, doldur: 0 };
+      return T.map(t => { const B = t === "kapla" ? K[n.kapla++] : K[3 - n.doldur++]; return yeni(() => klProblem(B, t, klOlcu())); }); }
+    const ciftler = [...shuffle(KL_KUTU.slice()).slice(0, 2), pick(KL_KAPAKSIZ)];
+    return ciftler.flatMap(B => yeni(() => { const o = klOlcu(), s = shuffle(["kapla", "doldur"]); return s.map((t, i) => klProblem(B, t, o, i === 1)); }));
+  }
+  const klHata = o => v => {
+    if (o.tip === "doldur") { const h = hcHata(o.a, o.b, o.c)(v); return h; }
+    const y = o.tip === "kapaksiz";
+    return v === o.V ? { h: "hacim", satir: 2, m: "Bu hacim, yani içi. Soru yüzleri soruyor: yüzlerin alanlarını topla." }
+      : y && v === o.S ? { h: "hepsi", satir: 4, m: "Üst yüz yok: onu sayma. Geriye beş yüz kalır." }
+      : v === o.H ? { h: "iki", satir: 2, m: y ? "Yan yüzlerden ikişer tane var: onları 2 ile çarp, sonra tabanı ekle." : "Her yüzden iki tane var: toplamı 2 ile çarp." }
+      : { h: "hesap", satir: y ? 4 : 2, m: "Önce parantezin içini topla, sonra 2 ile çarp." + (y ? " En son tabanı ekle." : "") };
+  };
+  const DT_ANLAT_KP = {
+    1: () => [
+      { s: "Merhaba dedektif! Bir kutuyla iki farklı iş yapılır. Dedektif önce sorar: <mark>yüzleri mi kaplanıyor, içi mi doluyor?</mark>", satir: 1, g: hcG(hcBr(5, 3, 4)) },
+      { s: "Kâğıt, boya, kumaş <mark>yüzleri kaplar</mark>; cam ve karton yüzleri oluşturur. O zaman yüzey alanını buluruz. Birimi birimkare.", satir: 2, g: hcG(hcBr(5, 3, 4, { vurgu: ["on", "ust", "yan"] })) },
+      { s: "Su, kum, küp <mark>içini doldurur</mark>. O zaman hacmini buluruz. Birimi birimküp.", satir: 3, g: hcG(hcSVG(5, 3, 4)) },
+      { s: "Dikkat, tuzak söz! Bir cismin uzayda <mark>kapladığı yer</mark>, hacmi demektir. Yüzleri örten bir şey yok: kaplama değil.", satir: 4, g: bcBuyukYaz("uzayda kapladığı yer → hacim") }],
+    2: () => [
+      { s: "Şimdi işlemi de seçeceğiz. Kutunun eni beş, boyu üç, yüksekliği dört birim.", satir: 1, g: hcG(hcBr(5, 3, 4)) },
+      { s: "İçi doluyorsa <mark>üç ayrıtı çarp</mark>: beş çarpı üç, on beş. On beş çarpı dört, altmış birimküp.", satir: 3, g: pdEs("5 · 3 · 4", "15 · 4", "60 br³") },
+      { s: "Yüzleri kaplanıyorsa üç farklı yüzü bul, topla, <mark>iki ile çarp</mark>: on beş, yirmi, on iki. Toplam kırk yedi, iki katı doksan dört birimkare.", satir: 2, g: pdEs("2 · (15 + 20 + 12)", "2 · 47", "94 br²") },
+      { s: "Aynı kutu, iki farklı cevap. Bu yüzden önce <mark>kapla mı, doldur mu</mark> diye sor.", satir: 1, g: bcBuyukYaz("60 br³ &nbsp;|&nbsp; 94 br²") }],
+    3: () => [
+      { s: "Bu seviyede <mark>aynı kutuya iki soru</mark> gelir. Ölçüler aynı, sorular farklı. Soruyu her seferinde yeniden oku.", satir: 1, g: hcG(hcBr(5, 3, 4)) },
+      { s: "Kutu <mark>kapaksızsa</mark> üst yüz kaplanmaz: taban bir tane, yan yüzler ikişer tane.", satir: 2, g: hcG(hcBr(5, 3, 4, { kapaksiz: true })) },
+      { s: "Yirmi artı on iki, otuz iki. İki katı altmış dört. On beş daha: <mark>yetmiş dokuz birimkare</mark>.", satir: 2, g: pdEs("15 + 2 · (20 + 12)", "79 br²") },
+      { s: "Ama içini doldurmak kapakla değişmez: yine <mark>üç ayrıtı çarp</mark>, altmış birimküp.", satir: 3, g: pdEs("5 · 3 · 4", "60 br³") }]
+  };
   const DT_TANIM = {
     tamsayi: { sev: DT_SEV_TAM, kart: DT_KART_TAM, anlat: () => DT_ANLAT_TAM, kartAlt: "Toplama ve çıkarma problemlerinde", baslik: "Problemde Hangi İşlem?",
       giris: "Dedektif hesaba hemen atlamaz. Önce ipuçlarını toplar: <b>Ne soruluyor? Hangi işlem? Cevap nasıl olmalı?</b> En son hesaplar. Bir tur 6 problem (0. seviyede 8 kısa soru).",
@@ -4068,7 +4297,12 @@
       giris: "Son parça! Dedektif bu kez iki yeni ipucu arıyor: <b>Başlangıç mı soruluyor?</b> O zaman geriye gider. <b>Birden çok adım mı var?</b> O zaman önce gereken bilgiyi bulur, sonra işlem sırasıyla hesaplar. Bir tur 6 problem.",
       bitis: "Harika! Bütün seviyeleri geçtin. İleri de geri de gidiyor, adım adım çözüyorsun. Artık gerçek bir işlem dedektifisin!",
       oneri: () => { const bk = BCL().some(b => b.id === "sira") ? bcKayit.get("sira") : null; return !bk || (bk.sev[2] || {}).gecti ? null
-        : { m: "Adım adım problemlerde işlem sırasını kullanacağız. Beceri Atölyesi'nde “İşlem sırası” becerisinin ilk iki seviyesini önce denersen işin kolaylaşır.", h: bcHash("sira") }; } }
+        : { m: "Adım adım problemlerde işlem sırasını kullanacağız. Beceri Atölyesi'nde “İşlem sırası” becerisinin ilk iki seviyesini önce denersen işin kolaylaşır.", h: bcHash("sira") }; } },
+    kapla: { sev: DT_SEV_KP, kart: DT_KART_KP, anlat: () => DT_ANLAT_KP, kartAlt: "Kutu problemlerinde", baslik: "Kapla mı, Doldur mu?", hedefNeden: "yüzleri mi kaplanıyor, içi mi doluyor, onu bulmak",
+      giris: "Dedektif kutu problemlerinde de hesaba hemen atlamaz: <b>Yüzleri mi kaplanıyor, içi mi doluyor?</b> Sonra işlemi seçer, en son Pisi'nin kartıyla hesaplar. Bir tur 6 problem (1. seviyede 8 kısa soru).",
+      bitis: "Harika! Bütün seviyeleri geçtin. Kapla mı, doldur mu, artık hemen görüyorsun.",
+      oneri: () => { const bk = BCL().some(b => b.id === "hacim") ? bcKayit.get("hacim") : null; return !bk || (bk.sev[3] || {}).gecti ? null
+        : { m: "Hesapta hacmi ayrıtlardan bulacağız. Beceri Atölyesi'nde “Katman katman” becerisinin ilk üç seviyesini önce denersen işin kolaylaşır.", h: bcHash("hacim") }; } }
   };
   const dtTanim = id => DT_TANIM[id] || DT_TANIM.tamsayi;
   let DT_SEV = DT_SEV_TAM, DT_KART = DT_KART_TAM, DT_ANLAT = DT_ANLAT_TAM;
@@ -4099,17 +4333,17 @@
 
   // Tur: her problemde 1) Ne soruluyor? 2) İşlemi seç 3) Tahmin et 4) Hesapla (tuş takımı). Seviye 0: kelimeden işarete.
   // Sonuç: 1 = bütün adımlar ilk seferde; 2 = cevap bulundu (bir adımda yanılsa da); 0 = işlem ya da cevap gösterildi.
-  const DT_HATA_AD = { neden: "ne sorulduğunu bulmak", ifade: "işlemi yazmak", tahmin: "tahmin", hesap: "hesap (Pisi'nin kartı)", tani: "kelimeden işarete" };   // çarpma parçasında "neden" = ne oluyor (çarp / böl / topla)
+  const DT_HATA_AD = { neden: "ne sorulduğunu bulmak", ifade: "işlemi yazmak", tahmin: "tahmin", hesap: "hesap (Pisi'nin kartı)", tani: "kelimeden işarete", birim: "birimi seçmek: yüzler br², içi br³" };   // çarpma parçasında "neden" = ne oluyor (çarp / böl / topla)
   function dtTur(root, si) {
     dtYerSev(si);
-    const sv = DT_SEV[si], k0 = dtKayit.get(), liste = sv.tani ? dtTaniUret() : S.dt.id === "carpma" ? cbTurUret(sv, k0) : S.dt.id === "kesir" ? kdTurUret(sv, k0) : S.dt.id === "karisik" ? kkTurUret(sv, k0) : dtTurUret(sv, k0);
+    const sv = DT_SEV[si], k0 = dtKayit.get(), liste = sv.tani ? dtTaniUret() : S.dt.id === "carpma" ? cbTurUret(sv, k0) : S.dt.id === "kesir" ? kdTurUret(sv, k0) : S.dt.id === "karisik" ? kkTurUret(sv, k0) : S.dt.id === "kapla" ? klTurUret(sv, k0) : dtTurUret(sv, k0);
     const st = { i: 0, sonuc: [], t0: simdi() };
     KAYIT.olay("dedektif-basla", { seviye: sv.no });
     const sonrakiDugme = () => { $("[data-dt-ileri]", root).onclick = () => { SES.dur(); if (st.i < liste.length - 1) { st.i++; ciz(); root.scrollIntoView({ block: "start", behavior: "smooth" }); } else turSonu(); }; };
-    const bas = (kicker, govde) => `<div class="stage bc-stage dt-stage"><div class="progress"><span>${sv.tani ? "Soru" : "Problem"} ${st.i + 1} / ${liste.length}</span><div class="bar"><i style="width:${(st.i + 1) / liste.length * 100}%"></i></div></div>
+    const bas = (kicker, govde) => `<div class="stage bc-stage dt-stage"><div class="progress"><span>${sv.tani || sv.kisa ? "Soru" : "Problem"} ${st.i + 1} / ${liste.length}</span><div class="bar"><i style="width:${(st.i + 1) / liste.length * 100}%"></i></div></div>
       <div class="kicker">İşlem Dedektifi · ${kicker}</div><div class="bc-govde"><div class="bc-sol">${govde}
         <div class="fb" hidden aria-live="polite"></div><div class="bc-alt"></div>
-        <div class="row bc-ileri" hidden><button class="btn primary" data-dt-ileri>${st.i === liste.length - 1 ? "Turu bitir" : sv.tani ? "Sonraki soru" : "Sonraki problem"}</button></div>
+        <div class="row bc-ileri" hidden><button class="btn primary" data-dt-ileri>${st.i === liste.length - 1 ? "Turu bitir" : sv.tani || sv.kisa ? "Sonraki soru" : "Sonraki problem"}</button></div>
       </div><div class="dt-yan">${dtKartHTML(sv, true)}</div></div><div class="row"><button class="btn ghost" data-dt-bitir>Seviyelere dön</button></div></div>`;
     // Tuş takımı (Beceri'deki gibi tek tam sayı); kontrol(v) → true: doğru
     const tusBagla = (kontrol, bitmis) => {
@@ -4131,7 +4365,7 @@
       ekran.addEventListener("click", () => ekran.focus());
       return { goster: v => { buf = String(v); yazCiz(); ekran.classList.remove("yanlis"); $$(".kp-k, .kp-ok", root).forEach(b => b.disabled = true); }, ekran };
     };
-    const ciz = () => sv.tani ? taniCiz() : S.dt.id === "carpma" ? cbCiz() : S.dt.id === "kesir" ? kdCiz() : S.dt.id === "karisik" ? kkCiz() : probCiz();
+    const ciz = () => sv.tani ? taniCiz() : S.dt.id === "carpma" ? cbCiz() : S.dt.id === "kesir" ? kdCiz() : S.dt.id === "karisik" ? kkCiz() : S.dt.id === "kapla" ? klCiz() : probCiz();
     // Çarpma ve bölme parçası: 1) Ne oluyor? (çarp / böl / topla) 2) İşlemi seç 3) Sonucun işaretini tahmin et 4) Hesapla (Pisi'nin çarpma kartı)
     const cbCiz = () => {
       const o = liste[st.i], t0 = simdi(), q = { hata: [], ifadeGoster: false, hesapYanlis: 0, bitti: false, tahmin: null };
@@ -4434,6 +4668,93 @@
       sonrakiDugme(); $("[data-dt-bitir]", root).onclick = () => { SES.dur(); dtAna(root); };
       adimCiz();
     };
+    // "Kapla mı, doldur mu?": kısa seviye (hesapsız) 1) Yüzleri mi, içi mi? 2) Birim. Öbür seviyeler 1) Yüzleri mi, içi mi? 2) İşlemi seç 3) Hesap (Pisi'nin yüzey alanı ya da hacim kartı)
+    const klCiz = () => {
+      const o = liste[st.i], t0 = simdi(), kisa = !!sv.kisa, dol = o.tip === "doldur" || o.tip === "yer", yer = o.tip === "yer" || o.yer, q = { hata: [], goster: false, hesapYanlis: 0, bitti: false };
+      root.innerHTML = bas(`Kapla mı, doldur mu? · ${sv.no}. seviye: ${esc(sv.ad)}${o.ikinci ? " · Aynı kutu, 2. soru" : ""}`, `<div class="dt-problem"><button class="rd-ses dt-oku" type="button" aria-label="${esc(botAd())} okusun">🔊</button><p${kisa ? ` class="dt-soru"` : ""}>${o.metin}</p>${kisa ? "" : `<p class="dt-soru">${o.soru}</p>`}</div>${kisa ? "" : hcG(o.svg)}<div class="bc-adimlar"></div>
+        ${kisa ? "" : `<div class="dt-hesap" hidden><div class="bc-islem dt-hesap-islem"></div><div class="bc-yaz"><p class="ek bc-yaz-not">Şimdi Pisi'nin kartıyla hesapla ve cevabını yaz.</p>${keypadHTML({ birim: o.birim })}</div></div>`}`);
+      const adimKutu = $(".bc-adimlar", root), fb = $(".fb", root);
+      const yak = n => $$(".bc-kart li", root).forEach(li => li.classList.toggle("yanik", +li.dataset.satir === n));
+      const okuMetin = () => balonOku(kisa ? o.metin : `${o.metin} ${o.soru}`);
+      $(".dt-oku", root).onclick = () => SES.konus(okuMetin());
+      if (ayar().kartOku !== false) SES.konus(okuMetin());
+      const satirT = yer ? 4 : dol ? 3 : 2;
+      const adimlar = [{ ad: "neden", s: "<b>1. Yüzleri mi, içi mi?</b> Problemi dedektif gibi oku.", satir: satirT, uc: true,
+        sec: shuffle([["Yalnız yüzleri soruluyor → yüzey alanı", dol ? 0 : 1], ["İçi, yani tamamı soruluyor → hacim", dol ? 1 : 0]]),
+        ipucu: yer ? "Cismin yüzleri mi örtülüyor, yoksa ne kadar yer tuttuğu mu soruluyor?" : "Yüzleri örten ya da oluşturan bir şey mi var, yoksa içine bir şey mi konuyor?",
+        sonra: yer ? "Uzayda kapladığı yer: hacim." : dol ? "İçi doluyor: hacim." : o.tip === "kapaksiz" ? "Yüzleri kaplanıyor: yüzey alanı. Üst yüz yok!" : "Yüzleri kaplanıyor: yüzey alanı." }];
+      if (kisa) adimlar.push({ ad: "birim", s: "<b>2. Cevap hangi birimle yazılır?</b>", satir: dol ? 3 : 2, uc: true, sec: [["br", 0, "uzunluk"], ["br²", dol ? 0 : 1, "kare"], ["br³", dol ? 1 : 0, "kup"]],
+        ipucuOf: t => t === "uzunluk" ? "Bu uzunluk birimi: yalnız bir ayrıtı ölçer." : "Yüzleri kareyle, içi küple ölçeriz. Birinci adımda ne bulmuştun?", sonra: dol ? "Hacim küp birimle yazılır: br³." : "Yüzey alanı kare birimle yazılır: br²." });
+      else adimlar.push({ ad: "ifade", s: "<b>2. İşlemi seç.</b>", satir: dol ? 3 : 2, uc: true, sec: o.secenek,
+        ipucuOf: t => t === "yuzey" ? "Bu işlem yüzleri topluyor. Burada içi soruluyor: üç ayrıtı çarp." : t === "topla" ? "Ayrıtları toplamak hacmi vermez: katman katman düşün, çarp." : t === "hacim" ? "Bu işlem içini buluyor. Burada yüzler soruluyor: yüzlerin alanlarını topla."
+          : t === "iki" ? "Her yüzden iki tane var. Bu işlemde yalnız birer tane sayılmış." : "Üst yüz yok! Bu işlem altı yüzü de sayıyor.",
+        satirOf: t => dol ? 3 : 2, sonra: `İşlem: ${o.secenek.find(x => x[1] === 1)[0]}` });
+      let ai = 0;
+      const kaydet = (son, ek) => {
+        st.sonuc[st.i] = { r: son, h: q.hata.length ? q.hata[0].split(":")[0] : null };
+        const hesapH = q.hata.filter(h => h.startsWith("hesap"));
+        KAYIT.olay("dedektif-soru", { seviye: sv.no, tip: o.tip, baglam: o.baglam, soru: okuMetin(), islem: kisa ? undefined : balonOku(o.secenek.find(x => x[1] === 1)[0]), cevap: kisa ? (dol ? "hacim" : "yüzey alanı") : o.r, sonuc: son,
+          hata: q.hata.length ? q.hata.join(",") : undefined, hesapHata: hesapH.length ? hesapH.join(",") : undefined, sureSn: Math.round((simdi() - t0) / 1000) });
+        const kk = dtKayit.get(); kk.son = [...kk.son, o.anahtar].slice(-30); dtKayit.set(kk);
+        $(".bc-ileri", root).hidden = false; $("[data-dt-ileri]", root).focus({ preventScroll: true });
+      };
+      const ovguOf = son => son === 1 ? pick(["Harika dedektiflik! Önce düşündün, sonra seçtin.", "Doğru! Her ipucunu dikkatle topladın.", "Doğru! Adım adım gittin."]) : son === 2 ? pick(["Doğru! Takıldığın yerde ipucunu iyi kullandın.", "Doğru! Pes etmedin."]) : "Olsun, şimdi birlikte gördük.";
+      const kisaBitir = () => {
+        q.bitti = true; const son = q.goster ? 0 : q.hata.length ? 2 : 1, ovgu = ovguOf(son);
+        fb.hidden = false; fb.className = son === 0 ? "fb show" : "fb ok";
+        fb.innerHTML = `<div><b>${ovgu}</b></div><div class="dt-anlam">${dtK(`“${esc(o.soz)}”`)} → ${dol ? "hacim, br³" : "yüzey alanı, br²"}.</div>`;
+        SES.konus(`${son > 0 ? ovgu : ""} ${o.soz}: ${dol ? "hacim" : "yüzey alanı"}.`.trim()); kaydet(son);
+      };
+      const hesapAc = () => {
+        if (kisa) return kisaBitir();
+        const h = $(".dt-hesap", root); h.hidden = false;
+        $(".dt-hesap-islem", root).innerHTML = `${o.islem} = <span class="bc-soru">?</span>`;
+        $(".dt-yan", root).innerHTML = dol ? bcKartHTML(BC_SEV_HACIM[2], true, "hacim") : bcKartHTML(BC_SEV_YUZEY[o.tip === "kapaksiz" ? 3 : 1], true, "yuzey");
+        tus.ekran.focus({ preventScroll: true }); h.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      };
+      const adimCiz = () => {
+        if (ai >= adimlar.length) return hesapAc();
+        const a = adimlar[ai]; let deneme = 0;
+        adimKutu.insertAdjacentHTML("beforeend", `<div class="bc-adim"><p>${a.s}</p><div class="opts bc-opts dt-uc">${a.sec.map(([t, d, tip], j) => `<button class="opt" type="button" data-dd="${d}" data-tip="${tip || ""}" data-j="${j}">${t}</button>`).join("")}</div><p class="bc-adim-geri" hidden></p></div>`);
+        const kutu = adimKutu.lastElementChild, geri = $(".bc-adim-geri", kutu);
+        if (ayar().kartOku !== false && ai > 0) SES.konus(balonOku(a.s).replace(/^\d\.\s*/, ""));
+        const gec = (sonuc, gecikme) => { KAYIT.olay("dedektif-adim-sec", { seviye: sv.no, adim: a.ad, sonuc, tip: o.tip }); ai++; setTimeout(adimCiz, gecikme); };
+        $$(".opt", kutu).forEach(b => b.onclick = () => {
+          if (b.disabled) return;
+          if (b.dataset.dd === "1") { $$(".opt", kutu).forEach(x => x.disabled = true); b.classList.add("right"); geri.hidden = false; geri.innerHTML = `✓ ${a.sonra}`; yak(a.satir); return gec(deneme === 0 ? 1 : 2, 350); }
+          deneme++; q.hata.push(a.ad); b.classList.add("wrong"); b.disabled = true;
+          const sat = a.satirOf ? a.satirOf(b.dataset.tip) : a.satir, ip = a.ipucuOf ? a.ipucuOf(b.dataset.tip) : a.ipucu; yak(sat);
+          const kalan = $$(".opt:not(:disabled)", kutu);
+          if (deneme >= 2 || kalan.length === 1) {
+            $$(".opt", kutu).forEach(x => { x.disabled = true; if (x.dataset.dd === "1") x.classList.add("right"); });
+            if (a.ad === "ifade" || kisa) q.goster = true;   // kısa seviyede ilk adım asıl sorudur: gösterildiyse "birlikte öğrendik"
+            geri.hidden = false; geri.innerHTML = `<b>${esc(ip)}</b> ${a.sonra}`; SES.konus(ip);
+            return gec(0, 900);
+          }
+          geri.hidden = false; geri.innerHTML = `<b>Kartın ${sat}. satırına bak.</b> ${esc(ip)}`; SES.konus(`Kartın ${sat}. satırına bak. ${ip}`);
+        });
+      };
+      const bitir = res => {
+        q.bitti = true; tus.goster(o.r); tus.ekran.classList.add(res === 0 ? "goster" : "dogru");
+        $(".bc-soru", root).innerHTML = bcSay(o.r); $(".bc-soru", root).classList.add("tamam");
+        const son = res === 0 || q.goster ? 0 : res === 1 && !q.hata.length ? 1 : 2, ovgu = ovguOf(son);
+        fb.hidden = false; fb.className = son === 0 ? "fb show" : "fb ok";
+        fb.innerHTML = `<div><b>${ovgu}</b>${res === 0 ? ` Doğru cevap: <b class="dc">${o.r}</b>` : ""}</div><div class="dt-anlam"><b>${o.r}${NB}${o.birim}</b> → ${esc(o.sonSoz)}. <span class="ek">${dol ? "İçi: hacim." : o.tip === "kapaksiz" ? "Beş yüz: yüzey alanı, üst yüz yok." : "Yüzleri: yüzey alanı."}</span></div>`;
+        $(".bc-alt", root).innerHTML = dol ? pdEs(o.islem, `${o.a * o.b} · ${o.c}`, `${o.r} br³`) : o.tip === "kapaksiz" ? pdEs(o.islem, `${o.X2} + ${2 * (o.X1 + o.X3)}`, `${o.r} br²`) : pdEs(o.islem, `2 · ${o.H}`, `${o.r} br²`);
+        if (son > 0) SES.konus(`${ovgu} ${o.r} ${o.birim} ${o.sonSoz}.`);
+        kaydet(son);
+      };
+      const tus = kisa ? null : tusBagla(v => {
+        if (v === o.r) { bitir(q.hesapYanlis === 0 ? 1 : 2); return true; }
+        const ip = klHata(o)(v); q.hata.push(`hesap:${ip.h}`); q.hesapYanlis++;
+        $$(".dt-yan .bc-kart li", root).forEach(li => li.classList.toggle("yanik", +li.dataset.satir === ip.satir));
+        if (q.hesapYanlis >= 2) { bitir(0); return false; }
+        fb.hidden = false; fb.className = "fb hint"; fb.innerHTML = `<div><b>Henüz değil.</b> ${esc(ip.m)}</div><div class="ek">Pisi'nin kartında yanan satıra bak, sonra yeniden yaz.</div>`; SES.konus(ip.m);
+        return false;
+      }, () => q.bitti);
+      sonrakiDugme(); $("[data-dt-bitir]", root).onclick = () => { SES.dur(); dtAna(root); };
+      adimCiz();
+    };
     const taniCiz = () => {
       const q = liste[st.i], t0 = simdi(); let yanlis = 0, bitti = false;
       root.innerHTML = bas("0. seviye: İşaretini bul", `<p class="bc-tani-soru">Bu ifadeyi <b>tam sayıyla</b> yaz.</p><div class="dt-ifade-buyuk">${q.t}</div><div class="bc-yaz">${keypadHTML({})}</div>`);
@@ -4563,7 +4884,7 @@
       KAYIT.olay("dedektif-tur", { seviye: sv.no, dogru: d, ilk: c(1), toplam: n, sureDk: Math.round((simdi() - st.t0) / 6000) / 10, hatalar: Object.keys(hs).length ? hs : undefined });
       const sonraki = DT_SEV[si + 1], oran = d / n, enCok = Object.entries(hs).sort((a, b) => b[1] - a[1])[0];
       const mesaj = yeniAcildi ? (sonraki ? `Harika dedektif! ${sv.ad} seviyesini geçtin, ${sonraki.no}. seviye açıldı: ${sonraki.ad}.` : dtTanim(S.dt.id).bitis)
-        : oran >= BC_ESIK ? "Çok iyi! İpuçlarını dikkatle topladın." : `İyi çalıştın. ${enCok ? `Sıradaki hedefin: ${((S.dt.id === "carpma" || S.dt.id === "kesir") && enCok[0] === "neden" ? "ne olduğunu bulmak: çarp mı, böl mü" : DT_HATA_AD[enCok[0]]) || enCok[0]}. ` : ""}Bir tur daha yaparsan daha kolay gelecek.`;
+        : oran >= BC_ESIK ? "Çok iyi! İpuçlarını dikkatle topladın." : `İyi çalıştın. ${enCok ? `Sıradaki hedefin: ${((S.dt.id === "carpma" || S.dt.id === "kesir") && enCok[0] === "neden" ? "ne olduğunu bulmak: çarp mı, böl mü" : enCok[0] === "neden" && dtTanim(S.dt.id).hedefNeden || DT_HATA_AD[enCok[0]]) || enCok[0]}. ` : ""}Bir tur daha yaparsan daha kolay gelecek.`;
       root.innerHTML = `<div class="stage"><div class="kicker">İşlem Dedektifi · ${sv.no}. seviye · Tur sonucu</div><h3>${yeniAcildi ? "Yeni seviye açıldı!" : oran >= BC_ESIK ? "Dedektiflik tamam!" : "Tur bitti!"}</h3>${robotDer(mesaj)}
         <div class="done-stats"><div class="stat"><b>${c(1)}</b><span>hepsi ilk seferde</span></div><div class="stat"><b>${c(2)}</b><span>ipucuyla doğru</span></div><div class="stat"><b>${c(0)}</b><span>birlikte öğrendik</span></div></div>
         <p class="ek">Bu seviyede ${si2.tur} tur · bu turda ${yuzde(si2.oran)} doğru${s.gecti ? "" : ` · sonraki seviye için bir turda ${yuzde(BC_ESIK)}`}.</p>
@@ -9459,7 +9780,7 @@
     // İşlem Dedektifi (Matematik): her parça için seviye turları, son 30 günde ilk yanlışın adımı (olay alanı dt; yoksa tamsayi)
     const dtListe = d.dedektifler || (d.dedektif ? [{ id: "tamsayi", ...d.dedektif }] : []);
     const dtHtml = dtListe.map(x => { const t = DT_TANIM[x.id] || DT_TANIM.tamsayi, dt = VELI.oku(`ela7:${kod}:${dtHash(x.id)}`);
-      const HAD = { neden: x.id === "carpma" || x.id === "kesir" ? "ne oluyor (çarp / böl / topla)" : "ne soruluyor", ifade: "işlemi seçmek", tahmin: "tahmin", hesap: "hesap", tani: "kelimeden işarete" };
+      const HAD = { neden: x.id === "carpma" || x.id === "kesir" ? "ne oluyor (çarp / böl / topla)" : x.id === "kapla" ? "yüzleri mi, içi mi (kapla / doldur)" : "ne soruluyor", birim: "birim (br² / br³)", ifade: "işlemi seçmek", tahmin: "tahmin", hesap: "hesap", tani: "kelimeden işarete" };
       const ev = s30.filter(o => o.olay === "dedektif-soru" && (o.dt || "tamsayi") === x.id), hs = {}; ev.forEach(o => { const h = String(o.hata || "").split(",")[0].split(":")[0]; if (h) hs[h] = (hs[h] || 0) + 1; });
       const ilk = ev.filter(o => o.sonuc === 1).length;
       const kut = t.sev.map(sv => { const s = (dt && dt.sev || {})[sv.no], tl = (s && s.turlar) || [];
@@ -9970,7 +10291,7 @@
     setupYan(); renderNav(); setupBot(); setupSerit();
     const ozel = location.hash.slice(1);
     KDB.temizle();
-    if (ozel === "rapor" || ((S.ders.animasyon || BCL().length) && ozel === "animasyon") || (isEn() && (ozel === "gunluk" || ozel === "defter")) || (S.ders.atolye && ozel === "atolye") || (BCL().length && bcHashId(ozel)) || (yaziliVar() && yaziliBul(ozel))) yol(ozel);
+    if (ozel === "rapor" || ((S.ders.animasyon || BCL().length) && ozel === "animasyon") || (isEn() && (ozel === "gunluk" || ozel === "defter")) || (S.ders.atolye && ozel === "atolye") || (BCL().length && bcHashId(ozel)) || dtHashId(ozel) || (yaziliVar() && yaziliBul(ozel))) yol(ozel);
     else { document.documentElement.classList.remove("yz-yukle"); if (first) openKonu(first, false).then(() => kal && kalYerNot(kal)); else $("#content").innerHTML = `<div class="notice">Henüz eklenmiş konu yok.</div>`; }
     // KOC.plan (oturum başı "önce şuna bakalım mı?" önerisi) kaldırıldı: tek öneri "kaldığın yer" notudur; tekrar zamanı gelen Ara Durak başlıktaki şeritte ve menü rozetinde görünür.
     if (BULUT.bilgi()) {

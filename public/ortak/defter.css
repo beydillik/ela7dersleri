@@ -1953,7 +1953,7 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .bc-kart li.yanik { background: var(--gold-soft); box-shadow: inset 0 0 0 2px var(--hint); opacity: 1; }
 .bc-no { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 800; }
 .bc-govde { display: grid; gap: 16px; }
-@media (min-width: 900px) { .bc-govde { grid-template-columns: minmax(0, 1fr) 280px; align-items: start; } .bc-kart.yan { position: sticky; top: 72px; } }
+@media (min-width: 900px) { .bc-govde { grid-template-columns: minmax(0, 1fr) 280px; align-items: start; } .bc-kart.yan { position: sticky; top: 72px; height: auto; max-height: none; } }   /* sol menünün .yan yüksekliği karta geçmesin (17 Aralık 2026) */
 .bc-sol { display: grid; gap: 12px; min-width: 0; }
 .bc-islem { font-family: var(--display); font-size: clamp(30px, 6vw, 44px); font-weight: 800; text-align: center; padding: 10px 0; font-variant-numeric: tabular-nums; }
 .bc-soru { display: inline-block; min-width: 1.4em; border-bottom: 4px dashed var(--line); color: var(--muted); }
