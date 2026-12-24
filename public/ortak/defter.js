@@ -270,7 +270,7 @@
       cihaz: "Cihaz kimliği (tarayıcıya özgü rastgele)", oturum: "Oturum kimliği (30 dk ara → yeni oturum)",
       ders: "Ders kodu (tr1 Türkçe, mat1 Matematik, fen1 Fen, ing1 İngilizce MEB, own1 İngilizce Own It, sos1 Sosyal, din1 Din Kültürü, bil1 Teknoloji ve Tasarım)",
       konu: "Konu kimliği (u1k2 = 1. ünite 2. konu; u1t1 = 1. ünite Ara Durak 1; atolye:<metin> = Okuma Atölyesi; beceri = Matematik Beceri Atölyesi; dedektif = Matematik İşlem Dedektifi)", bc: "Beceri Atölyesi'nde hangi beceri (7 Aralık 2026'dan beri; isaret = Artı ve eksi gerçek hayatta, u1k1'in önünde: 1 kelimeden sayıya, 2 sayıyı tanı; toplama = Toplama ve çıkarma, u1k6'nın önünde: 1–4; alan yoksa toplama — eski kayıtlarda seviye 0 sayıyı tanıydı)", konuBaslik: "Konunun adı",
-      bolum: "Ekran: ogren (Öğren), bak (Konuya Bak), tekrar (Tekrar oyunları), test (Test), okuma (Oku ve Dinle), izle / hatirla / tarama / oyunlar (Ara Durak; izle = Hatırla ve İzle), hizli (konudaki Hızlı Tekrar), animasyon (Animasyonlar listesi), atolye, beceri, dedektif (İşlem Dedektifi), rapor",
+      bolum: "Ekran: ogren (Öğren), bak (Konuya Bak), tekrar (Tekrar oyunları), test (Test), okuma (Oku ve Dinle), izle / hatirla / tarama / oyunlar (Ara Durak; izle = Hatırla ve İzle), hizli (konudaki Hızlı Tekrar), hizli-konu (⚡ Hızlı görünüm: animasyon ya da kart → hap bilgi → kısa oyun), animasyon (Animasyonlar listesi), atolye, beceri, dedektif (İşlem Dedektifi), rapor",
       olay: "Olay türü (aşağıdaki 'olaylar' listesi)",
       soru: "Soru metninin başı (en çok 60 harf)", tur: "Soru türü: secim (şıklı), nokta (sayı doğrusunda seçme), girdi (sayı yazma); test olaylarında test / tarama",
       sonuc: "1 = ilk denemede doğru, 2 = ipucuyla ya da ikinci denemede doğru, 0 = iki yanlıştan sonra cevap gösterildi",
@@ -306,6 +306,7 @@
       mod: "Bu cihazda kullanım modu değişti (Veli Paneli'nden; kullanimModu, once)",
       izle: "Öğren'in İzle (animasyon) adımında bir bölüm ve sonundaki soru bitti (izBolum, toplam, sonuc 1 ilk denemede / 2 ikinci / 0 gösterildi, sureSn bölümde geçen süre, sesli: en az bir cümle sesli okundu mu, altyazi: alt yazı açık mıydı, tekrar: bölüm daha önce bitmişti). 3 Aralık 2026 2. turdan beri her bölüm ayrı Öğren adımı",
       "izle-bitti": "İzle adımındaki bütün bölümler ilk kez bitti",
+      "gorunum": "Hızlı / Detaylı düğmesine dokunuldu (secim: hizli / detayli)", "hizli-konu-basla": "⚡ Hızlı görünümde konuya başlandı (tur: izle = animasyonlu, kart = sesli kavram kartları; adim: başladığı adım, toplam)", "hizli-konu-bitti": "⚡ Hızlı görünümde bütün adımlar bitti (toplam: cevaplanan bölüm / kart sorusu, ilk: ilk seferde doğru, sureSn: bu açılışta geçen süre)", "hap": "⚡ Hızlı: hap bilgiler (dinlendi: true sonuna kadar okundu; sureSn)",
       "hizli-basla": "Konudaki 🎬 Hızlı Tekrar başladı (izBolum: başladığı bölüm, toplam)", "hizli-bitti": "Hızlı Tekrar bitti (toplam: cevaplanan bölüm sorusu, ilk: ilk seferde doğru, sureSn)",
       "izle-klip": "İzle'li konunun kavram kartında \"Animasyonda izle\" ile o kavramın animasyon parçasını izledi (kavram, izBolum)",
       menu: "Ela konu menüsünü daralttı ya da açık bıraktı (secim: dar / acik; bu cihazda saklanır)",
@@ -385,8 +386,8 @@
   // İlerleme birleştirme: son eşitlemeden beri bu cihazda değişen anahtar buluta yazılır; değişmeyen anahtar buluttakiyle güncellenir.
   // =================================================================
   const MOTOR_URL = (document.currentScript && document.currentScript.src) || location.href;
-  const BULUT_HARIC = /^ela7:(cihaz|oturum|pin|bulut|bulut-anlik|bulut-say|temizlik|sinif|ayar|veli-sekme|bot-onay|menu-el)$|:sekme:|:oyun$/;
-  const BULUT_TETIK = ["test-bitti", "sinav-bitti", "ogren-bitti", "atolye-tur", "beceri-tur"];
+  const BULUT_HARIC = /^ela7:(cihaz|oturum|pin|bulut|bulut-anlik|bulut-say|temizlik|sinif|ayar|veli-sekme|bot-onay|menu-el|gorunum-el)$|:sekme:|:oyun$/;
+  const BULUT_TETIK = ["hizli-konu-bitti", "test-bitti", "sinav-bitti", "ogren-bitti", "atolye-tur", "beceri-tur"];
   const BULUT_PARCA = 800;   // oturum belgesi başına en çok olay
   const BULUT = {
     m: null, zam: null, is: null, kirli: false,
@@ -461,11 +462,13 @@
   // Veli ayarları (Veli Paneli'nden değiştirilir; bağlı cihazda buluttan gelir). Varsayılan = Normal mod.
   // Ayarı hiç yapılmamış ve bağlı olmayan cihaz (öğretmen, arkadaş) her zaman Normal moddadır.
   const AYAR_VARSAYILAN = { mod: "normal", robotUyari: true, sikBekle: false, oyunKilit: false, ogrenKilit: false, hataDur: true, sinavAnlik: true,
-    kartBekle: false, hedefliTekrar: false, tamamEsik: 80, menu: "acik", onAdim: {}, isaretler: [], kuarkIsaret: true, kartOku: true, sesHiz: 0 };
+    kartBekle: false, hedefliTekrar: false, tamamEsik: 80, menu: "acik", onAdim: {}, isaretler: [], kuarkIsaret: true, kartOku: true, sesHiz: 0, gorunum: "" };
   // Bağlı (Ela'nın) cihazında, veli henüz mod seçmemişse (ayarda "mod" alanı yoksa) varsayılan Destekli'dir (Kemal'in kararı, 25 Ekim 2026).
   // Bağlı olmayan cihaz (öğretmen, arkadaş) ayarı yoksa Normal'dir.
   const ayarCoz = (a, bagli) => { a = a || {}; const eski = bagli && !a.mod;
-    return { ...AYAR_VARSAYILAN, ...a, ...(eski ? { ...MODLAR.destekli.ayar, mod: "destekli" } : {}) }; };
+    // Derslerin açılış görünümü (24 Aralık 2026): veli seçmediyse Ela'nın bağlı cihazında Hızlı, diğer cihazlarda Detaylı.
+    const gorunum = ["hizli", "detayli"].includes(a.gorunum) ? a.gorunum : bagli ? "hizli" : "detayli";
+    return { ...AYAR_VARSAYILAN, ...a, ...(eski ? { ...MODLAR.destekli.ayar, mod: "destekli" } : {}), gorunum }; };
   const ayar = () => ayarCoz(store.get("ela7:ayar", {}), !!BULUT.bilgi());
   const ESIKLER = [70, 75, 80, 85, 90];
   const esikOf = a => (ESIKLER.includes(+a.tamamEsik) ? +a.tamamEsik : 80) / 100;
@@ -989,6 +992,7 @@
   // Beceri / Dedektif açılınca menüde bağlı olduğu konunun ünitesi genişler (2. tema parçaları 1. temayı açıyordu; 17 Aralık 2026)
   const parcaUnite = konuId => { const i = S.ders.uniteler.findIndex(u => u.konular.some(k => k.id === konuId)); if (i >= 0 && i !== S.unit) { S.unit = i; S.agacUnit = null; } };
   function openBeceri(id) {
+    S.gorMenu = "detayli"; S.hk = null;
     SES.dur(); tts.stop(); yazilidanCik();
     if (S.konu === "beceri" && S.bc && (!id || id === S.bc.id)) id = S.bc.id;
     bcSec(id || bcSiradaki()); S.bcSev = null; parcaUnite(S.bc.once);
@@ -3946,6 +3950,7 @@
     let i = 0; DT_SEV.forEach((sv, j) => { if (j === 0 || (k.sev[DT_SEV[j - 1].no] || {}).gecti) i = j; }); return i; };
 
   function openDedektif(id) {
+    S.gorMenu = "detayli"; S.hk = null;
     SES.dur(); tts.stop(); yazilidanCik();
     dtSec(id || (S.konu === "dedektif" && S.dt && S.dt.id) || (DTL()[0] || {}).id); S.dtSev = null; parcaUnite(S.dt.sonra || S.dt.once);
     S.konu = "dedektif"; S.data = null; S.durakAsil = null; S.botBaslik = "İşlem Dedektifi"; renderNav();
@@ -5751,6 +5756,19 @@
     store.set(pk, j); store.set(vk, 2); return j;
   }
 
+  // Kavram kartı (İzle'siz konu): Öğren ve ⚡ Hızlı görünüm aynı kartı kullanır. navHTML: alttaki düğmeler.
+  function bilgiKartHTML(d, ki, navHTML) {
+    const k = d.kavramlar[ki], oku = kartOkuVar(d);   // sesli kart (5 Aralık 2026): robot kartı okur, okunan cümle sarı
+    let i = 0; const cs = s => oku ? sesCumleler(s).map(c => `<span data-okc="${++i}">${rx(c)}</span>`).join(" ") : rx(s);
+    const ac = cs(k.aciklama), ek = k.ek ? cs(k.ek) : "";
+    return `<div class="stage${oku ? " iz-kart" : ""}"><div class="info-grid">${k.svg}<div class="stage-body">
+      <div class="kicker">Kavram ${ki + 1} / ${d.kavramlar.length}</div>
+      <h3 style="color:${esc(k.renk || "inherit")}"${isEn() ? ' lang="en"' : ""}>${oku ? `<span data-okc="0">${esc(k.ad)}</span>${isEn() ? enBtns(k.ad, true) + recBtn(k.ad) : ""}` : adHTML(k, true)}</h3>
+      <p class="big">${ac}</p>${formulHTML(k.formul)}${ek ? `<p class="ek">${ek}</p>` : ""}${ornekHTML(k)}
+      <div class="row"><span class="key"><b>Akılda kalsın</b>${oku ? `<span data-okc="${i + 1}">${rx(k.akilda)}</span>` : rx(k.akilda)}</span>${oku ? `<button type="button" class="listen iz-oku" data-kart-oku aria-pressed="true">${ICON.ses}Ses açık</button>` : listenBtn(kSay(k))}</div>
+      </div></div>${k.sayiDogrusu ? `<div class="sd-wrap">${sdHTML(k.sayiDogrusu)}</div>` : ""}${navHTML}</div>`;
+  }
+
   function renderOgren(root) {
     const d = S.data, posKey = key("adim:" + S.konu), isKey = key("isinma-adim:" + S.konu);
     // Isınma: konuya ilk başlarken (ya da önceki seferde Isınma ile başlandıysa adımlar kaymasın diye) önceki konulardan 2–3 soru
@@ -5822,15 +5840,8 @@
           <button type="button" class="listen iz-oku" data-kart-oku aria-pressed="true">${ICON.ses}Ses açık</button></div>
           </div></div>${nav(k.soru ? "Anladım, soru gelsin" : "Devam")}</div>`;
       } else if (st.t === "bilgi") {
-        const k = d.kavramlar[st.k], oku = kartOkuVar(d);   // sesli kart (5 Aralık 2026): robot kartı okur, okunan cümle sarı
-        let i = 0; const cs = s => oku ? sesCumleler(s).map(c => `<span data-okc="${++i}">${rx(c)}</span>`).join(" ") : rx(s);
-        const ac = cs(k.aciklama), ek = k.ek ? cs(k.ek) : "";
-        html = `<div class="stage${oku ? " iz-kart" : ""}"><div class="info-grid">${k.svg}<div class="stage-body">
-          <div class="kicker">Kavram ${st.k + 1} / ${d.kavramlar.length}</div>
-          <h3 style="color:${esc(k.renk || "inherit")}"${isEn() ? ' lang="en"' : ""}>${oku ? `<span data-okc="0">${esc(k.ad)}</span>${isEn() ? enBtns(k.ad, true) + recBtn(k.ad) : ""}` : adHTML(k, true)}</h3>
-          <p class="big">${ac}</p>${formulHTML(k.formul)}${ek ? `<p class="ek">${ek}</p>` : ""}${ornekHTML(k)}
-          <div class="row"><span class="key"><b>Akılda kalsın</b>${oku ? `<span data-okc="${i + 1}">${rx(k.akilda)}</span>` : rx(k.akilda)}</span>${oku ? `<button type="button" class="listen iz-oku" data-kart-oku aria-pressed="true">${ICON.ses}Ses açık</button>` : listenBtn(kSay(k))}</div>
-          </div></div>${k.sayiDogrusu ? `<div class="sd-wrap">${sdHTML(k.sayiDogrusu)}</div>` : ""}${nav(k.cozum ? "Bir örnekle bakalım" : k.soru ? "Anladım, soru gelsin" : "Devam")}</div>`;
+        const k = d.kavramlar[st.k];
+        html = bilgiKartHTML(d, st.k, nav(k.cozum ? "Bir örnekle bakalım" : k.soru ? "Anladım, soru gelsin" : "Devam"));
       } else if (st.t === "soru") {
         const k = d.kavramlar[st.k];
         html = `<div class="stage"><div class="kicker">Soru · ${esc(k.ad)}</div><div id="qbox">${questionHTML(k.soru)}</div>${nav("Devam", !!(qstate[pos] && qstate[pos].result !== undefined))}</div>`;
@@ -6540,8 +6551,8 @@
     show();
   }
 
-  function gameMatch(box) {
-    const d = S.data, ks = d.kavramlar;
+  function gameMatch(box, o = {}) {   // o.ks: yalnız bu kavramlar (⚡ Hızlı), o.onDone: tur bitti
+    const d = S.data, ks = o.ks || d.kavramlar;
     const left = shuffle(ks.map((k, i) => i)), right = shuffle(ks.map((k, i) => i));
     let sel = null, done = 0, yanlis = 0; const t0 = simdi();
     box.innerHTML = `${robotDer(`Soldan bir kavram seç, sonra sağdan ona uyan "akılda kalsın" ifadesine dokun.`, "kucuk")}
@@ -6556,19 +6567,19 @@
         if (+r.dataset.r === sel) {
           r.classList.add("done"); const lb = $(`[data-l="${sel}"]`, box); lb.classList.remove("sel"); lb.classList.add("done"); sel = null; done++;
           $("#mmsg", box).textContent = done === ks.length ? "Hepsini eşleştirdin! Harika dikkat." : "Doğru eşleşme!";
-          if (done === ks.length) { KAYIT.olay("oyun", { oyun: "eslestir", oge: ks.length, yanlis, sureSn: Math.round((simdi() - t0) / 1000) }); const b = document.createElement("button"); b.className = "btn"; b.textContent = "Yeniden oyna"; b.onclick = () => gameMatch(box); box.appendChild(b); }
+          if (done === ks.length) { KAYIT.olay("oyun", { oyun: "eslestir", oge: ks.length, yanlis, sureSn: Math.round((simdi() - t0) / 1000) }); const b = document.createElement("button"); b.className = "btn"; b.textContent = "Yeniden oyna"; b.onclick = () => gameMatch(box, o); box.appendChild(b); if (o.onDone) o.onDone(yanlis); }
         } else { yanlis++; oyunHata(box, "eslestir"); r.classList.add("shake"); setTimeout(() => r.classList.remove("shake"), 400); $("#mmsg", box).textContent = "Bu ikisi eşleşmiyor. Bilgiyi hatırla ve tekrar dene."; }
       }
     };
   }
 
-  function gameGroup(box) {
-    const d = S.data, icon = {}; d.kavramlar.forEach(k => icon[k.ad] = k.svg);
+  function gameGroup(box, o = {}) {   // o.gruplar: yalnız bu gruplamalar (⚡ Hızlı), o.onDone: hepsi bitti
+    const d = S.data, G = o.gruplar || d.gruplar, icon = {}; d.kavramlar.forEach(k => icon[k.ad] = k.svg);
     let gi = 0;
     const play = () => {
-      const g = d.gruplar[gi], items = shuffle(g.kutular.flatMap((b, bi) => b.uyeler.map(m => ({ m, bi }))));
+      const g = G[gi], items = shuffle(g.kutular.flatMap((b, bi) => b.uyeler.map(m => ({ m, bi }))));
       let sel = null, placed = 0, yanlis = 0; const t0 = simdi();
-      box.innerHTML = `${robotDer(`Soru ${gi + 1} / ${d.gruplar.length}. Bir karta dokun, sonra doğru kutuya dokun.`, "kucuk")}
+      box.innerHTML = `${robotDer(`${G.length > 1 ? `Soru ${gi + 1} / ${G.length}. ` : ""}Bir karta dokun, sonra doğru kutuya dokun.`, "kucuk")}
         <div class="group"><h4>${esc(g.soru)}</h4><div class="pool chips" id="pool">${items.map((it, i) => `<span class="chip pick" role="button" tabindex="0" data-i="${i}">${icon[it.m] || ""}${esc(it.m)}</span>`).join("")}</div>
         <div class="boxes" style="margin-top:12px">${g.kutular.map((b, bi) => `<div class="box" data-b="${bi}" role="button" tabindex="0"><div class="lbl">${esc(b.etiket)}</div><div class="chips"></div></div>`).join("")}</div></div>
         <p class="game-msg" id="gmsg"></p><div class="row" id="gnext"></div>`;
@@ -6583,8 +6594,9 @@
             $("#gmsg", box).textContent = placed === items.length ? "Hepsi doğru kutuda!" : "Doğru!";
             if (placed === items.length) {
               KAYIT.olay("oyun", { oyun: "grupla", oge: items.length, yanlis, sureSn: Math.round((simdi() - t0) / 1000) });
-              $("#gnext", box).innerHTML = gi < d.gruplar.length - 1 ? `<button class="btn primary">Sonraki gruplama</button>` : `<button class="btn">Baştan oyna</button>`;
-              $("#gnext button", box).onclick = () => { gi = gi < d.gruplar.length - 1 ? gi + 1 : 0; play(); };
+              $("#gnext", box).innerHTML = gi < G.length - 1 ? `<button class="btn primary">Sonraki gruplama</button>` : `<button class="btn">Baştan oyna</button>`;
+              if (o.onDone && gi === G.length - 1) o.onDone(yanlis);
+              $("#gnext button", box).onclick = () => { gi = gi < G.length - 1 ? gi + 1 : 0; play(); };
             }
           } else { yanlis++; oyunHata(box, "grupla"); chip.classList.add("shake"); setTimeout(() => chip.classList.remove("shake"), 400); $("#gmsg", box).textContent = "Bu kutu değil. Kavramın özelliğini hatırla."; }
           sel = null; selChip(null); $$(".box", box).forEach(x => x.classList.remove("target"));
@@ -6596,7 +6608,7 @@
 
   // ---------- İngilizce oyunları ----------
   // Dinle ve Bul: kelime okunur, 3 karttan doğrusu seçilir. Kısa tur: 6 kelime.
-  function gameListen(box) {
+  function gameListen(box, o = {}) {   // o.onDone: tur bitti (⚡ Hızlı)
     const d = S.data, ks = d.kavramlar, tur = shuffle(ks).slice(0, Math.min(6, ks.length));
     let i = 0, ilk = 0, tries = 0;
     if (!tts.en) { box.innerHTML = `<p class="game-msg">Bu cihazda İngilizce ses bulunamadı. Oyunu oynamak için siteyi Chrome ya da Edge ile aç.</p>`; return; }
@@ -6605,7 +6617,7 @@
         box.innerHTML = `<div class="game-end"><div class="stars">${"★".repeat(ilk)}${"☆".repeat(tur.length - ilk)}</div>
           <p class="game-msg">${KAYIT.olay("oyun", { oyun: "dinle", oge: tur.length, dogru: ilk }) && ""}${tur.length} kelimenin ${ilk} tanesini ilk dinleyişte buldun. Kulağın alışıyor!</p>
           <button class="btn primary" id="lagain">Yeni tur</button></div>`;
-        $("#lagain", box).onclick = () => gameListen(box); return;
+        $("#lagain", box).onclick = () => gameListen(box, o); if (o.onDone) o.onDone(tur.length - ilk); return;
       }
       const k = tur[i], opts = shuffle([k, ...shuffle(ks.filter(x => x !== k)).slice(0, 2)]); tries = 0;
       box.innerHTML = `${robotDer(`Kelime ${i + 1} / ${tur.length}. Dinle, sonra duyduğun kelimeye dokun.`, "kucuk")}
@@ -7386,7 +7398,7 @@
   const durakDurum = r => `<div class="dk-durum"><b>Son tarama:</b> ${tarihYaz(r.t)} · ${r.dogru} / ${r.toplam} ilk denemede doğru<br><b>Sonraki tekrar:</b> ${r.n <= gun() ? "<span class=\"dk-simdi\">şimdi</span>" : tarihYaz(r.n)}</div>`;
 
   // Ara Durak'tan bir konuya (ve kavramına) git; konuda "Ara Durak'a dön" düğmesi görünür.
-  function gitKonu(id, kavram) { store.set(key("sekme:" + id), "bak"); S.hedef = kavram || null; S.donus = S.konu; openKonu(id, true); }
+  function gitKonu(id, kavram) { store.set(key("sekme:" + id), "bak"); S.hedef = kavram || null; S.donus = S.konu; S.detayAc = true; openKonu(id, true); }
 
   async function yukleKonular(ids) {
     await Promise.all(ids.map(async id => {
@@ -7534,6 +7546,159 @@
     });
   }
 
+  // ---------- ⚡ Hızlı / 📖 Detaylı görünüm (24 Aralık 2026, Kemal'in kararı) ----------
+  // Detaylı = konunun sekmeli hâli (Öğren, Konuya Bak, Tekrar, Test…). Hızlı = ödevden önce tek akış, sekme yok:
+  //   animasyon bölümleri (her birinin sorusuyla; animasyonu olmayan konuda sesli kavram kartı + sorusu) → hap bilgi → bir kısa oyun → "Ödeve hazırsın".
+  // Üstteki şeritten her bölüme, başlığın iki yanından önceki / sonraki konuya tek dokunuşla geçilir. Yeni içerik gerekmez (izle, kavramlar, akildaKalsin, gruplar).
+  // Seçim cihazda (GOR_YEREL; veli ayarı `gorunum` değişince sıfırlanır). Kayıt: hk:<konu> {n, p, b, s} yarım kalan yer, hizli-bitti:<konu> {t, kez, ilk, toplam}.
+  const GOR_YEREL = "ela7:gorunum-el";
+  const GORUNUM_SECENEK = [["hizli", "⚡ Hızlı", "Konular kısa akışla açılır: animasyon ya da sesli kartlar, hap bilgi, kısa oyun, sonra ödev."],
+    ["detayli", "📖 Detaylı", "Konular sekmeli hâliyle açılır: Öğren, Konuya Bak, Tekrar, Test."]];
+  const gorunum = () => { const v = ayar().gorunum, y = store.get(GOR_YEREL, null); return y && y.imza === v && ["hizli", "detayli"].includes(y.v) ? y.v : v; };
+  const gorunumHTML = v => `<div class="gor-sec" role="group" aria-label="Görünüm">${GORUNUM_SECENEK.map(([k, a, t]) => `<button type="button" data-gor="${k}" aria-pressed="${k === v}" title="${esc(t)}">${a}</button>`).join("")}</div>`;
+  // Sol menü hangi görünümü gösteriyor (24 Aralık 2026, Kemal: Hızlı seçiliyken menüde yalnız Hızlı'nın başlıkları dursun). Düğme menünün üstünde;
+  // menü kapalıyken (dar ekran, dar şerit) konu başlığında da görünür. Ara Durak ve beceriler Detaylı menüdedir.
+  const menuGor = () => document.body.classList.contains("sinif") ? "detayli" : S.gorMenu || gorunum();
+  function gorunumSec(v) {
+    if (menuGor() === v) return;
+    SES.dur(); store.set(GOR_YEREL, { v, imza: ayar().gorunum }); KAYIT.olay("gorunum", { secim: v }); S.gorMenu = v;
+    S.hizliAc = null; S.detayAc = null;
+    if (S.data && !isDurak(S.data) && S.data.id === S.konu) renderKonu(konuNoOf(S.konu));
+    renderNav();
+  }
+  const gorunumBagla = () => $$("#content [data-gor]").forEach(b => b.onclick = () => gorunumSec(b.dataset.gor));
+
+  // Kısa oyun: İngilizce'de Dinle ve Bul; diğerlerinde tek gruplama ya da 5'lik eşleştirme (cevabı adında geçen çiftler alınmaz);
+  // Matematik'te (tekrarYok) oyun yerine 3 kavram sorusu — kartlı konuda sorular zaten kartlarla geldiği için adım yok.
+  function hkOyun(d, izli) {
+    if (!tekrarVar()) { const L = d.kavramlar.filter(k => k.soru); return izli && L.length ? { tur: "soru", ad: "3 soru", ikon: "🎯", ks: results.weakFirst(shuffle(L)).slice(0, 3) } : null; }
+    if (isEn() && tts.en && d.kelimeOyunlari !== false) return { tur: "dinle", ad: "Dinle ve Bul", ikon: "🎧" };
+    const kok = s => ogNorm(s).split(" ").filter(w => w.length > 3).map(w => w.slice(0, 5));
+    const temiz = d.kavramlar.filter(k => { const a = ogNorm(k.akilda); return !kok(k.ad).some(w => a.includes(w)); });
+    const G = (d.gruplar || []).filter(g => g.kutular.length > 1 && g.kutular.reduce((n, b) => n + b.uyeler.length, 0) >= 4);
+    const secenek = [...(G.length ? ["grupla"] : []), ...(temiz.length >= 4 ? ["eslestir"] : [])];
+    if (!secenek.length) return { tur: "eslestir", ad: "Eşleştir", ikon: "🧩", ks: shuffle(d.kavramlar).slice(0, 5) };
+    return shuffle(secenek)[0] === "grupla" ? { tur: "grupla", ad: "Gruplama", ikon: "🧩", gruplar: [shuffle(G)[0]] } : { tur: "eslestir", ad: "Eşleştir", ikon: "🧩", ks: shuffle(temiz).slice(0, 5) };
+  }
+
+  // nasil: "oyna" (listeden / komşu konudan dokunuşla gelindi: animasyon hemen başlar), "sira" (Sırayla tekrar et), true (adresten), yoksa menüden
+  async function renderHizliKonu(no, nasil) {
+    const id = S.konu, d = S.data, K = allTopics().filter(k => k.hazir && !isDurak(k)), yer = K.findIndex(k => k.id === id), snr = K[yer + 1];
+    const c = $("#content"), sira = nasil === "sira", ilkTab = S.tab;
+    S.tab = "hizli-konu"; if (ilkTab !== "hizli-konu" || !S.sekmeKayit) KAYIT.olay("sekme"); S.sekmeKayit = true;
+    S.gorMenu = "hizli"; S.hk = null;
+    c.innerHTML = `<section class="konu-head hk-head"><div class="hk-bas"><h2>${esc(d.baslik)}</h2><span class="hk-yer" id="hkYer"></span>${gorunumHTML("hizli")}</div>
+      <nav class="hk-serit" id="hkSerit" aria-label="Bölümler"></nav></section><div class="hk-kutu" id="hkBox"><p class="ek">Yükleniyor…</p></div>`;
+    gorunumBagla();
+    S.seritGuncelle && S.seritGuncelle(); S.onKonu && S.onKonu();
+    const V = izSayi(d) ? await izVeri(id) : null, box = $("#hkBox", c);
+    if (S.konu !== id || !box || !box.isConnected) return;
+    const nIz = V ? V.bolumler.length : 0, oyun = hkOyun(d, !!V);
+    const A = [...(V ? V.bolumler.map((b, i) => ({ t: "izle", b: i, ad: b.baslik, ikon: i + 1 })) : d.kavramlar.map((k, i) => ({ t: "kart", k: i, ad: k.ad, ikon: i + 1 }))),
+      ...(sira ? [] : [{ t: "hap", ad: "Hap bilgi", ikon: "💊" }, ...(oyun ? [{ t: "oyun", ad: oyun.ad, ikon: oyun.ikon }] : []), { t: "son", ad: "Ödev", ikon: "✏️" }])];
+    const kk = key("hk:" + id), kayitli = sira ? null : store.get(kk, null);
+    const st = kayitli && kayitli.n === A.length && kayitli.p < A.length - 1 ? kayitli : { n: A.length, p: 0, b: [], s: {} };
+    const yaz = () => { if (!sira) store.set(kk, st); };
+    const qd = {};   // kart ve soru durumları (bu açılışta)
+    let t0 = 0, dinle = 0;   // dinle: hap okuması sırasında bölüm değişirse eski okuma dursun
+    const basladi = () => { if (t0) return; t0 = simdi(); KAYIT.olay("hizli-konu-basla", { tur: V ? "izle" : "kart", adim: st.p + 1, toplam: A.length }); };
+    box.addEventListener("click", basladi, true);
+    const serit = () => { const s = $("#hkSerit", c);
+      s.innerHTML = A.map((a, i) => `<button type="button" class="hk-ad${st.b.includes(i) ? " bitti" : ""}${["izle", "kart"].includes(a.t) ? "" : " kucuk"}" data-hk="${i}" aria-current="${i === st.p}" title="${esc(a.ad)}">${["izle", "kart"].includes(a.t) ? "<span>" : ""}<i aria-hidden="true">${st.b.includes(i) ? "✓" : a.ikon}</i> <span${isEn() && a.t === "kart" ? ' lang="en"' : ""}>${esc(a.ad)}</span>${["izle", "kart"].includes(a.t) ? "</span>" : ""}</button>`).join("");
+      $$("[data-hk]", s).forEach(b => b.onclick = () => git(+b.dataset.hk));
+      $("#hkYer", c).textContent = `${st.p + 1} / ${A.length}`;
+      S.hk = { id, A, st, git }; renderNav();   // sol menüde açık konunun altında bölümler
+      const cur = $("[aria-current=true]", s); if (cur && s.scrollWidth > s.clientWidth) s.scrollLeft = cur.offsetLeft - s.clientWidth / 2 + cur.clientWidth / 2; };
+    const bitir = p => { if (!st.b.includes(p)) st.b.push(p); yaz(); serit(); };
+    const git = p => { basladi(); st.p = Math.max(0, Math.min(A.length - 1, p)); yaz(); ciz(true); if (c.getBoundingClientRect().top < 0) c.scrollIntoView({ block: "start", behavior: "smooth" }); };
+    const ileriAd = () => { const n = A[st.p + 1]; return !n ? "" : n.t === "izle" ? "Sonraki bölüm ▶" : n.t === "kart" ? "Sıradaki kart ▶" : n.t === "son" ? "Bitir ▶" : `${n.ad} ▶`; };
+    const nav = (ad, ek = "") => `<div class="stage-nav"><button class="btn ghost" data-hk-geri ${st.p ? "" : "disabled"}>Geri</button><button class="btn primary${ek}" data-hk-ileri>${esc(ad)}</button></div>`;
+    const navBagla = fn => { const g = $("[data-hk-geri]", box), i = $("[data-hk-ileri]", box); if (g) g.onclick = () => git(st.p - 1); if (i) i.onclick = fn; };
+    function ciz(oto) {
+      SES.dur(); dinle++; serit();
+      ({ izle: izleAdim, kart: kartAdim, hap: hapAdim, oyun: oyunAdim, son: sonAdim })[A[st.p].t](st.p, oto);
+    }
+    function izleAdim(p, oto) {
+      const b = A[p].b, b0 = simdi();
+      izleOynat(box, id, d, b, { oto, tekrar: true, hizKat: sira || izBitti(id, b) ? IZT_HIZ : 1, onCevap: r => {
+        if (!(p in st.s)) { st.s[p] = r; KAYIT.olay("izle-tekrar", { kaynakKonu: id, izBolum: b + 1, toplam: nIz, sonuc: r, hizli: true, sureSn: Math.round((simdi() - b0) / 1000) }); }
+        const iz = store.get(key("izle:" + id), 0);   // Hızlı'da izlenen bölüm Detaylı'daki Öğren'de yeniden zorunlu olmasın
+        if (iz === b) store.set(key("izle:" + id), b === nIz - 1 ? -1 : b + 1);
+        bitir(p);
+        const son = $(".iz-son", box); if (!son) return;
+        if (sira && b === nIz - 1) { KAYIT.olay("hizli-bitti", { toplam: Object.keys(st.s).length, ilk: Object.values(st.s).filter(x => x === 1).length, sureSn: Math.round((simdi() - t0) / 1000) }); son.innerHTML = `<div class="row izt-alt"></div>`; siraDugme(son.firstChild, id); return; }
+        son.innerHTML = `<div class="row izt-alt"><button class="btn primary" data-hk-ileri>${esc(ileriAd())}</button></div>`;
+        navBagla(() => git(p + 1)); $("[data-hk-ileri]", box).scrollIntoView({ block: "nearest", behavior: "smooth" });
+      } });
+    }
+    function kartAdim(p, oto) {
+      const i = A[p].k, k = d.kavramlar[i], q = qd[p] = qd[p] || { wrong: [], result: undefined };
+      box.innerHTML = bilgiKartHTML(d, i, nav(k.soru ? "Anladım, soru gelsin" : ileriAd()));
+      const sonra = () => k.soru ? soru() : (bitir(p), git(p + 1));
+      navBagla(sonra);
+      if (kartOkuVar(d)) kartOkuKur(box, d, k, $("[data-hk-ileri]", box), sonra, oto);
+      function soru() {
+        SES.dur(); box.innerHTML = `<div class="stage"><div class="kicker">Soru · ${esc(k.ad)}</div><div class="hk-soru">${questionHTML(k.soru)}</div>${nav(ileriAd())}</div>`;
+        navBagla(() => git(p + 1)); $("[data-hk-geri]", box).disabled = false; $("[data-hk-geri]", box).onclick = () => kartAdim(p, true);
+        const ile = $("[data-hk-ileri]", box); ile.disabled = q.result === undefined;
+        wireQuestion($(".hk-soru .q", box), k.soru, { state: q, kavram: k, ogren: true, backToInfo: () => kartAdim(p, true),
+          onDone: r => { results.set(k.ad, r); if (!(p in st.s)) st.s[p] = r; bitir(p); ile.disabled = false; } });
+      }
+    }
+    function hapAdim(p, oto) {
+      const L = d.akildaKalsin, h0 = simdi(), sesli = () => ayar().kartOku !== false && store.get("ela7:kartSes", true) !== false;
+      box.innerHTML = `<div class="stage hk-hap"><div class="kicker">💊 Hap bilgi</div><h3>Aklında bunlar kalsın</h3>
+        <ol class="hap-liste">${L.map((a, i) => `<li><button type="button" data-hap="${i}"><i aria-hidden="true">${i + 1}</i><span>${rx(a)}</span></button></li>`).join("")}</ol>
+        <div class="row"><button type="button" class="btn ghost" data-hap-oku>${ICON.ses}${esc(botAd())} okusun</button></div>${nav(ileriAd())}</div>`;
+      const isle = i => $$("[data-hap]", box).forEach((e, j) => { e.classList.toggle("okunuyor", j === i); e.classList.toggle("bekliyor", i >= 0 && j > i); });
+      let bitti = false; const kaydet = dn => { if (bitti) return; bitti = true; KAYIT.olay("hap", { dinlendi: dn, sureSn: Math.round((simdi() - h0) / 1000) }); };
+      const oku = (i, tek) => { const n = ++dinle; const adim = () => {
+        if (n !== dinle || !box.isConnected) return;
+        if (i >= L.length || (tek && i !== tek.i)) { isle(-1); if (!tek) { kaydet(true); bitir(p); } return; }
+        isle(i); if (tek) $$(".bekliyor", box).forEach(e => e.classList.remove("bekliyor")); SES.konus(L[i], { bitti: () => { i++; adim(); } }); }; adim(); };
+      $$("[data-hap]", box).forEach(b => b.onclick = e => { if (e.target.closest("[data-say-en]")) return; const i = +b.dataset.hap; oku(i, { i }); });
+      $("[data-hap-oku]", box).onclick = () => oku(0);
+      navBagla(() => { kaydet(false); bitir(p); git(p + 1); });
+      if (oto && sesli()) oku(0);
+    }
+    function oyunAdim(p) {
+      const tamam = () => { bitir(p); const i = $("[data-hk-ileri]", box); if (i) { i.textContent = ileriAd(); i.classList.add("primary"); i.classList.remove("ghost"); } };
+      const yap = st.b.includes(p);
+      box.innerHTML = `<div class="stage hk-oyun"><div class="kicker">${oyun.ikon} ${esc(oyun.ad)}</div><div id="hkOyun"></div>${nav(yap ? ileriAd() : "Bunu geç")}</div>`;
+      if (!yap) { const i = $("[data-hk-ileri]", box); i.classList.remove("primary"); i.classList.add("ghost"); }
+      navBagla(() => git(p + 1));
+      const kutu = $("#hkOyun", box);
+      if (oyun.tur !== "soru") { KAYIT.olay("oyun-ac", { oyun: oyun.tur }); ({ grupla: gameGroup, eslestir: gameMatch, dinle: gameListen })[oyun.tur](kutu, { ks: oyun.ks, gruplar: oyun.gruplar, onDone: tamam }); return; }
+      kutu.innerHTML = oyun.ks.map((k, i) => `<div class="hk-soru" data-hs="${i}" ${i ? "hidden" : ""}><div class="ek">Soru ${i + 1} / ${oyun.ks.length} · ${esc(k.ad)}</div>${questionHTML(k.soru)}<div class="row izt-alt hk-s-ileri" hidden><button type="button" class="btn">Sıradaki soru</button></div></div>`).join("");
+      const D = qd[p] = qd[p] || oyun.ks.map(() => ({ wrong: [], result: undefined }));
+      oyun.ks.forEach((k, i) => { const e = $(`[data-hs="${i}"]`, kutu), ie = $(".hk-s-ileri", e);
+        ie.firstChild.onclick = () => { e.hidden = true; $(`[data-hs="${i + 1}"]`, kutu).hidden = false; };
+        wireQuestion($(".q", e), k.soru, { state: D[i], kavram: k, ogren: true, onDone: r => { results.set(k.ad, r); if (i < oyun.ks.length - 1) ie.hidden = false; else tamam(); } }); });
+    }
+    function sonAdim(p) {
+      const v = Object.values(st.s), ilk = v.filter(r => r === 1).length, bc = BCL().find(b => b.once === id), eksik = A.findIndex((a, i) => ["izle", "kart"].includes(a.t) && !st.b.includes(i));
+      if (eksik < 0 && !st.b.includes(p)) {   // bütün bölümler görüldüyse bitti sayılır (oyun atlanabilir)
+        const o = store.get(key("hizli-bitti:" + id), null);
+        store.set(key("hizli-bitti:" + id), { t: gun(), kez: ((o && o.kez) || 0) + 1, ilk, toplam: v.length });
+        KAYIT.olay("hizli-konu-bitti", { toplam: v.length, ilk, sureSn: Math.round((simdi() - (t0 || simdi())) / 1000) }); bitir(p);
+      }
+      const mesaj = eksik >= 0 ? `<b>${esc(A[eksik].ad)}</b> bölümüne henüz bakmadın. Ona da bakalım mı?`
+        : `${v.length ? `${v.length} sorunun <b>${ilk}</b> tanesini ilk seferde bildin. ${ilk === v.length ? "Çok dikkatli izledin!" : "İpuçlarını da iyi kullandın."} ` : ""}Şimdi <b>ödevine başla</b>. Takıldığın yerde yukarıdan o bölüme dokun, yeniden bakalım.`;
+      box.innerHTML = `<div class="stage hk-son"><div class="kicker">${eksik >= 0 ? "Az kaldı" : "Bitti"}</div><h3>${eksik >= 0 ? "Bakmadığın bölüm var" : "Ödeve hazırsın!"}</h3>${robotDer(mesaj, "buyuk")}
+        <div class="row">${eksik >= 0 ? `<button class="btn primary" data-hk-git="${eksik}">Bölüme git ▶</button>` : ""}${bc ? `<button class="btn" data-hk-bc>🧮 Beceri: ${esc(bc.ad || "Hazırlık")} (bir tur)</button>` : ""}
+        <button class="btn" data-hk-test>${ICON.test}Testi çöz</button>${snr ? `<button class="btn" data-hk-snr>Sonraki konu ▶</button>` : ""}<button class="btn ghost" data-hk-bastan>Baştan izle</button></div></div>`;
+      const bag = (s, fn) => { const e = $(s, box); if (e) e.onclick = fn; };
+      bag("[data-hk-git]", () => git(eksik));
+      bag("[data-hk-bc]", () => { openBeceri(bc.id); bcBasla($("#panel"), beceriTekrarSev(bc.id)); });
+      bag("[data-hk-test]", () => { setTab("test"); konuyaKaydir(); });
+      bag("[data-hk-snr]", () => { S.donus = null; S.hizliAc = "oyna"; openKonu(snr.id, true); });
+      bag("[data-hk-bastan]", () => { st.b = []; st.s = {}; Object.keys(qd).forEach(k => delete qd[k]); git(0); });
+      if (eksik < 0 && ayar().kartOku !== false && t0) SES.konus("Ödeve hazırsın! Şimdi ödevine başla.");
+    }
+    const oto = nasil === "oyna" || sira; if (oto) basladi();
+    ciz(oto);
+  }
+
   // Animasyon ve Beceri sayfası: ders sırasıyla beceriler (konunun önünde) ve animasyonlu konular; "Sırayla tekrar et" hepsini arka arkaya açar,
   // her parçanın sonunda "Sıradaki" düğmesi (Kemal, 6 Aralık 2026: testten önce tek sayfadan sırayla tekrar). Sıra S.sira = {liste, i}.
   const beceriTekrarSev = id => { const k = bcKayit.get(id), SV = bcTanim(id).sev; if (bcTamam(k, id)) return SV.length - 1;
@@ -7544,7 +7709,7 @@
     S.sira.i = i; const x = L[i];
     if (x.tur === "beceri") { openBeceri(x.bc); bcBasla($("#panel"), beceriTekrarSev(x.bc)); }
     else if (x.tur === "dedektif") { openDedektif(x.dt); dtBasla($("#panel"), dtTekrarSev()); }
-    else { S.hizliAc = true; openKonu(x.id, true); }
+    else { S.hizliAc = "sira"; openKonu(x.id, true); }
   }
   function siraDugme(kap, id) {
     const L = S.sira && S.sira.liste; if (!kap || !L || !L[S.sira.i] || L[S.sira.i].id !== id) return;
@@ -7585,8 +7750,8 @@
           : x.tur === "beceri"
           ? (bd => `<button type="button" class="anim-satir beceri" data-sbeceri="${esc(x.bc)}"><span class="anim-no">🧮</span><span class="anim-ad"><b>${esc(x.baslik)}</b><small>Bir tur alıştırma${bd.tamam ? " · tamamlandı ✓" : bd.basladi ? " · başladın" : ""}${bd.zaman ? " · tekrar zamanı" : ""}</small></span><span class="anim-oyna">▶</span></button>`)(bcMenuDurum(x.bc))
           : `<button type="button" class="anim-satir" data-anim="${esc(x.id)}"><span class="anim-no">${konuNoOf(x.id)}</span>
-            <span class="anim-ad"><b>🎬 ${esc(x.baslik)}</b><small>${x.n} bölüm${izBitti(x.id, x.n - 1) ? " · Öğren'de izlendi ✓" : ""}</small></span><span class="anim-oyna">▶</span></button>`).join("")}</div></section>`).join("")}`;
-    $$("[data-anim]", p).forEach(b => b.onclick = () => { S.hizliAc = true; openKonu(b.dataset.anim, true); });
+            <span class="anim-ad"><b>🎬 ${esc(x.baslik)}</b><small>${x.n} bölüm${izBitti(x.id, x.n - 1) ? " · izlendi ✓" : ""}</small></span><span class="anim-oyna">▶</span></button>`).join("")}</div></section>`).join("")}`;
+    $$("[data-anim]", p).forEach(b => b.onclick = () => { S.hizliAc = "oyna"; openKonu(b.dataset.anim, true); });
     $$("[data-sbeceri]", p).forEach(b => b.onclick = () => { openBeceri(b.dataset.sbeceri); bcBasla($("#panel"), beceriTekrarSev(b.dataset.sbeceri)); });
     $$("[data-sdedektif]", p).forEach(b => b.onclick = () => { openDedektif(b.dataset.sdedektif); dtBasla($("#panel"), dtTekrarSev()); });
     $("[data-sira]", p).onclick = () => { S.sira = { liste, i: 0 }; KAYIT.olay("tekrar-sira", { toplam: liste.length }); siraAc(0); };
@@ -8160,12 +8325,13 @@
   // ---------- Test ----------
   // Öğrenci modu: sorular tek tek (soruAkisi). Sınıf modu: bütün sorular tek sayfada, "Cevabı göster" ile (öğretmen tahtada kullanır).
   const ogrenBitti = id => { if (store.get(key("ogren-bitti:" + id), false)) return true; const d = S.cache[id]; return !!d && ogrenPos(d, id) >= buildSteps(d).length - 1; };
+  const testAcik = id => ogrenBitti(id) || !!store.get(key("hizli-bitti:" + id), null);   // ⚡ Hızlı bitince de Test açılır (24 Aralık 2026)
   function renderTest(root) {
     const d = S.data;
     if (document.body.classList.contains("sinif")) return renderTestListe(root);
     if (!d.sorular || !d.sorular.length) { root.innerHTML = `<div class="notice">Bu konunun testi yok.</div>`; return; }
-    if (ayar().ogrenKilit && !ogrenBitti(S.konu)) {
-      root.innerHTML = `<div class="stage"><div class="kicker">Test</div><h3>Önce Öğren'i bitirelim</h3>${robotDer(`Test, Öğren bölümünü bitirince açılır. Kaldığın adımdan devam edebilirsin.`)}<div class="row"><button class="btn primary" data-goto="ogren">Öğren'e git</button></div></div>`;
+    if (ayar().ogrenKilit && !testAcik(S.konu)) {
+      root.innerHTML = `<div class="stage"><div class="kicker">Test</div><h3>Önce Öğren'i bitirelim</h3>${robotDer(`Test, Öğren bölümünü (ya da ⚡ Hızlı görünümü) bitirince açılır. Kaldığın adımdan devam edebilirsin.`)}<div class="row"><button class="btn primary" data-goto="ogren">Öğren'e git</button></div></div>`;
       $("[data-goto]", root).onclick = () => setTab("ogren"); return;
     }
     soruAkisi(root, {
@@ -9520,6 +9686,7 @@
         const zorEv = olaylar.filter(o => o.ders === kod && o.konu === k.id && o.olay === "soru" && o.sonuc === 0 && o.kavram).map(o => o.kavram);
         satir.push({ unite: u.ad, id: k.id, baslik: k.baslik, tur: "konu", durum: konuIsaretHesap(g, k, esik) || "baslanmadi",
           ogren: g("ogren-bitti:" + k.id) ? "bitti" : g("adim:" + k.id) !== null ? `${g("adim:" + k.id) + 1}. adımda` : "başlamadı",
+          hizli: g("hizli-bitti:" + k.id) || null,   // ⚡ Hızlı görünüm: {t, kez, ilk, toplam}
           testIlk: tl[0] ? { tarih: tl[0].t, ilk1: tl[0].ilk1, toplam: tl[0].toplam } : null,
           testSon: tl.length > 1 ? { tarih: tl[tl.length - 1].t, ilk1: tl[tl.length - 1].ilk1, toplam: tl[tl.length - 1].toplam, kez: tl.length } : null,
           testYarim: !!g("akis:test:" + k.id),
@@ -9869,6 +10036,8 @@
         <select id="esikSec" ${kilit ? "disabled" : ""}>${ESIKLER.map(e => `<option value="${e}" ${Math.round(esikOf(ay) * 100) === e ? "selected" : ""}>%${e}</option>`).join("")}</select></div>
       <div class="esik-sec"><label for="menuSec"><b>Konu menüsü</b> <small>${esc((MENU_SECENEK.find(x => x[0] === (ay.menu || "acik")) || MENU_SECENEK[0])[2])} Ela menüdeki “« Daralt” düğmesiyle kendi cihazında değiştirebilir; bu ayar değişince onun seçimi sıfırlanır.</small></label>
         <select id="menuSec" ${kilit ? "disabled" : ""}>${MENU_SECENEK.map(([v, a]) => `<option value="${v}" ${(ay.menu || "acik") === v ? "selected" : ""}>${a}</option>`).join("")}</select></div>
+      <div class="esik-sec"><label for="gorunumSec"><b>Derslerin açılış görünümü</b> <small>${esc(GORUNUM_SECENEK.find(x => x[0] === ay.gorunum)[2])} Ela konudaki “⚡ Hızlı / 📖 Detaylı” düğmesiyle kendi cihazında değiştirebilir; bu ayar değişince onun seçimi sıfırlanır.</small></label>
+        <select id="gorunumSec" ${kilit ? "disabled" : ""}>${GORUNUM_SECENEK.map(([v, a]) => `<option value="${v}" ${ay.gorunum === v ? "selected" : ""}>${a}</option>`).join("")}</select></div>
       ${onAdimHTML(ay, kilit)}
       ${VELI.bulut && !(VELI.bulut.ogr.ayar || {}).mod ? `<p class="ek">Henüz mod seçilmediği için Ela'nın bağlı cihazlarında <b>Destekli</b> mod varsayılan olarak açık.</p>` : ""}
       ${m === "ozel" ? `<p class="ek">Şu an <b>Özel</b> ayarlar kullanılıyor (aşağıdaki Ayarlar bölümünde tek tek değiştirildi). Bir moda dokununca o modun ayarları uygulanır.</p>` : ""}
@@ -9905,6 +10074,9 @@
     const ms = $("#menuSec", p); if (ms) ms.onchange = () => { const a = { ...VELI.ayar() }, once = a.menu || "acik", yeni = ms.value; if (once === yeni) return;
       const ad = v => (MENU_SECENEK.find(x => x[0] === v) || [, v])[1];
       a.menu = yeni; a.mod = modBul(a); a.isaretler = [...(a.isaretler || []), { g: gun(), ts: simdi(), not: `Konu menüsü: ${ad(once)} → ${ad(yeni)}`, tur: "menu" }]; yaz(a); };
+    const gs = $("#gorunumSec", p); if (gs) gs.onchange = () => { const a = { ...VELI.ayar() }, once = a.gorunum, yeni = gs.value; if (once === yeni) return;
+      const ad = v => (GORUNUM_SECENEK.find(x => x[0] === v) || [, v])[1];
+      a.gorunum = yeni; a.mod = modBul(a); a.isaretler = [...(a.isaretler || []), { g: gun(), ts: simdi(), not: `Ders görünümü: ${ad(once)} → ${ad(yeni)}`, tur: "gorunum" }]; yaz(a); };
     $$("[data-onadim]", p).forEach(sel => sel.onchange = () => { const kod = sel.dataset.onadim, a = { ...VELI.ayar() }, once = onAdimSecim(kod, a), yeni = sel.value; if (once === yeni) return;
       const ad = v => (ON_ADIM_SECENEK.find(x => x[0] === v) || [, v])[1].replace(" (varsayılan)", "");
       a.onAdim = { ...(a.onAdim || {}), [kod]: yeni }; a.mod = modBul(a);
@@ -10116,7 +10288,7 @@
     const satir = x => x.tur === "durak"
       ? `<tr class="rp-durak"><td>🚩 ${esc(x.baslik)} ${isaretHTML(x.durum, esikOf(VELI.ayar()))}</td><td colspan="2">${x.tarama ? `Son tarama ${tarihK(x.tarama.tarih)}: <b>${x.tarama.dogru}/${x.tarama.toplam}</b> ilk denemede${x.tarama.kez > 1 ? ` · ${x.tarama.kez}. kez` : ""}` : x.yarim ? "Yarım kaldı" : "Henüz yapılmadı"}</td>
         <td>${x.tarama ? `Sonraki tekrar: ${x.tarama.sonraki <= gun() ? `<b class="rp-k">şimdi</b>` : tarihK(x.tarama.sonraki)}` : ""}${x.sinav ? `<br>Sınav provası: <b>${x.sinav.dogru}/${x.sinav.toplam}</b>${x.sinav.yeniden ? ` → yanlışlarını yeniden çözünce <b>${x.sinav.yeniden.dogru}/${x.sinav.yeniden.toplam}</b>` : ""} <small>${tarihK(x.sinav.tarih)}${x.sinav.kez > 1 ? ` · ${x.sinav.kez}. prova (ilk: ${x.sinav.ilk.dogru}/${x.sinav.ilk.toplam})` : ""}</small>` : ""}</td><td>${x.sonIs ? gunAdi(x.sonIs) : "—"}</td></tr>`
-      : `<tr><td>${esc(x.baslik)} ${isaretHTML(x.durum, esikOf(VELI.ayar()))}</td><td>${x.ogren === "bitti" ? `<span class="rp-ok">✓ bitti</span>` : esc(x.ogren)}</td>
+      : `<tr><td>${esc(x.baslik)} ${isaretHTML(x.durum, esikOf(VELI.ayar()))}</td><td>${x.ogren === "bitti" ? `<span class="rp-ok">✓ bitti</span>` : esc(x.ogren)}${x.hizli ? `<br><small>⚡ Hızlı bitti${x.hizli.kez > 1 ? ` (${x.hizli.kez} kez)` : ""}${x.hizli.toplam ? `: ${x.hizli.ilk}/${x.hizli.toplam} ilk seferde` : ""} · ${tarihK(x.hizli.t)}</small>` : ""}</td>
         <td>${x.testIlk ? `<b>${x.testIlk.ilk1}/${x.testIlk.toplam}</b> <small>${tarihK(x.testIlk.tarih)}</small>${x.testSon ? ` → <b>${x.testSon.ilk1}/${x.testSon.toplam}</b> <small>${x.testSon.kez}. kez</small>` : ""}` : x.testYarim ? "yarım" : "—"}</td>
         <td>${x.zorlandigi.length ? x.zorlandigi.map(z => `<span class="rp-etiket">${esc(z)}</span>`).join(" ") : "—"}</td><td>${x.sonIs ? gunAdi(x.sonIs) : "—"}</td></tr>`;
     const at = kod === "tr1" || d.atolye ? VELI.oku(`ela7:${kod}:atolye`) : null;
@@ -10190,6 +10362,9 @@
   const isaretHTML = (s, e = tamamEsik()) => ISARET_AD[s] ? `<span class="tik tik-${s}" title="${esc(ISARET_AD[s](e))}" aria-label="${esc(ISARET_AD[s](e))}">${s === "yarim" ? "" : "✓"}</span>` : "";
   const konuIsaret = k => k.hazir ? konuIsaretHesap(s => store.get(key(s), null), k) : "";
 
+  // ⚡ Hızlı görünüm bitti (yeşil tik yine yalnız Test'ten gelir; yeşil tik varsa ⚡ gösterilmez)
+  const hizliTik = k => k.hazir && store.get(key("hizli-bitti:" + k.id), null) && konuIsaret(k) !== "tamam" ? `<span class="tik tik-hizli" title="Hızlı bitti; yeşil tik Test'ten gelir" aria-label="Hızlı bitti">⚡</span>` : "";
+
   // ---------- Konu menüsü (30 Ekim 2026): solda dikey ağaç menü ----------
   // Geniş ekranda (≥ 900 px) solda yapışkan ağaç: ünite başlıkları, yalnız açık ünite genişler. Dar ekranda aynı menü ☰ ile açılan çekmece.
   // Dar şerit ("menu-dar"): yalnız ünite numaraları + açık konunun numarası; ☰ ile menü üstte açılır (göz atma).
@@ -10210,11 +10385,24 @@
   }
   const menuSec = v => { store.set(MENU_YEREL, { v, imza: menuImza(ayar()) }); KAYIT.olay("menu", { secim: v }); };
   const uniteNo = (u, i) => u.no > 0 ? String(u.no) : u.no === 0 ? u.ad.trim()[0] : String(i + 1);
+  // ⚡ Hızlı menüsü: yalnız konular; açık konunun altında bölümleri (animasyonlar / kartlar, hap bilgi, oyun, ödev). Ara Durak ve beceri satırı yok.
+  function hizliAgac(u, i, acik) {
+    const hz = u.konular.filter(k => k.hazir && !isDurak(k)), bit = k => !!store.get(key("hizli-bitti:" + k.id), null), n = hz.filter(bit).length, ac = i === acik;
+    if (!hz.length) return "";
+    const say = `<span class="u-say${n === hz.length ? " hepsi" : ""}" title="${n} / ${hz.length} konu Hızlı'da bitti">${n}/${hz.length}</span>`;
+    const alt = k => { const h = S.hk; if (!h || h.id !== k.id || S.konu !== k.id) return "";
+      return `<div class="yan-alt hk-alt" role="group" aria-label="Bölümler">${h.A.map((a, j) => { const b = h.st.b.includes(j);
+        return `<button class="topic alt${b ? " bitti" : ""}" data-hkgit="${j}" aria-current="${j === h.st.p}"><span class="num">${b ? "✓" : a.ikon}</span><span class="t-ad"${isEn() && a.t === "kart" ? ' lang="en"' : ""}>${esc(a.ad)}</span></button>`; }).join("")}</div>`; };
+    return `<button class="yan-unite${i === S.unit ? " bu" : ""}" data-u="${i}" aria-expanded="${ac}"><span class="ok" aria-hidden="true"></span><span class="ad">${esc(u.ad)}</span>${say}</button>${!ac ? "" : `<div class="yan-konular">${hz.map((k, no) =>
+      `<button class="topic" data-id="${esc(k.id)}" aria-current="${S.konu === k.id}"><span class="num">${no + 1}</span><span class="t-ad">${esc(k.baslik)}</span>${bit(k) ? `<span class="tik tik-hizli" title="Hızlı bitti" aria-label="Hızlı bitti">⚡</span>` : ""}</button>${alt(k)}`).join("")}</div>`}`;
+  }
   function agacHTML(acik) {
     const goz = document.body.classList.contains("menu-goz"), cek = !genisEkran();
     const bas = cek || goz ? `<button class="yan-kucuk" data-kapat aria-label="Menüyü kapat">✕ Kapat</button>${goz ? `<button class="yan-kucuk" data-sabit title="Menü açık kalsın">Açık kalsın »</button>` : ""}`
       : `<button class="yan-kucuk" data-dar title="Menüyü daralt">« Daralt</button>`;
-    return `<div class="yan-bas"><span>Konular</span><span class="yan-bas-d">${bas}</span></div>` + S.ders.uniteler.map((u, i) => {
+    const hizli = menuGor() === "hizli";
+    return `<div class="yan-bas"><span>Konular</span><span class="yan-bas-d">${bas}</span></div>${document.body.classList.contains("sinif") ? "" : gorunumHTML(menuGor())}` + S.ders.uniteler.map((u, i) => {
+      if (hizli) return hizliAgac(u, i, acik);
       const hz = u.konular.filter(k => k.hazir && !isDurak(k)), tm = hz.filter(k => konuIsaret(k) === "tamam").length, ac = i === acik;
       const say = hz.length ? `<span class="u-say${tm === hz.length ? " hepsi" : ""}" title="${tm} / ${hz.length} konu tamamlandı">${tm}/${hz.length}</span>` : "";
       let no = 0;
@@ -10226,7 +10414,7 @@
         const dtOnce = DTL().filter(d => d.once === k.id).map(dtSatir).join(""), dtSonra = DTL().filter(d => d.sonra === k.id).map(dtSatir).join("");
         const ek = !k.hazir ? '<span class="soon">yakında</span>' : dk && durakKayit.zaman(k.id) ? '<span class="due">tekrar zamanı</span>' : "";
         return bcOnce + dtOnce + `<button class="topic${dk ? " durak" : ""}" data-id="${esc(k.id)}" ${k.hazir ? "" : "disabled"} aria-current="${S.konu === k.id}">
-          <span class="num">${dk ? ICON.durak : no}</span><span class="t-ad">${esc(k.baslik)}</span>${ek}${isaretHTML(konuIsaret(k))}</button>` + dtSonra; }).join("")
+          <span class="num">${dk ? ICON.durak : no}</span><span class="t-ad">${esc(k.baslik)}</span>${ek}${dk ? "" : hizliTik(k)}${isaretHTML(konuIsaret(k))}</button>` + dtSonra; }).join("")
         : `<div class="empty-unit">Bu ünitenin konuları sırası gelince eklenecek.</div>`}</div>`;
       return `<button class="yan-unite${i === S.unit ? " bu" : ""}" data-u="${i}" aria-expanded="${ac}"><span class="ok" aria-hidden="true"></span><span class="ad">${esc(u.ad)}</span>${say}</button>${konular}`;
     }).join("");
@@ -10254,10 +10442,12 @@
     $(".yan-ray", yan).innerHTML = rayHTML();
     // Açık konu görünmüyorsa kaydır: mümkünse ünite başlığı da görünsün (Ela hangi ünitede olduğunu görsün)
     const cur = $(".topic[aria-current='true']", tam), gor = tam.clientHeight - 80;   // alttaki ~60 px bant yüzünden ilk ekranda görünmez
-    if (cur && (cur.offsetTop < tam.scrollTop + 40 || cur.offsetTop + cur.offsetHeight > tam.scrollTop + gor)) {
-      const ub = $(".yan-unite[aria-expanded='true']", tam), hedef = ub ? ub.offsetTop - 44 : cur.offsetTop - 120;
+    if (cur && (cur.offsetTop < tam.scrollTop + 96 || cur.offsetTop + cur.offsetHeight > tam.scrollTop + gor)) {
+      const ub = $(".yan-unite[aria-expanded='true']", tam), hedef = ub ? ub.offsetTop - 92 : cur.offsetTop - 120;
       tam.scrollTop = Math.max(0, cur.offsetTop + cur.offsetHeight - hedef > gor ? cur.offsetTop - 120 : hedef);
     }
+    const alt = $(".hk-alt [aria-current='true']", tam);   // ⚡ Hızlı: açık bölüm menüde görünsün
+    if (alt && (alt.offsetTop < tam.scrollTop + 130 || alt.offsetTop + alt.offsetHeight > tam.scrollTop + gor)) tam.scrollTop = Math.max(0, alt.offsetTop - gor * .55);
   }
   const menuKapat = () => { document.body.classList.remove("menu-goz", "cekmece-acik"); renderNav(); };
   // Konu listesini aç: dar ekranda çekmece, dar şeritte göz atma; geniş ve açık menüde yalnız açık konuya kaydırır
@@ -10271,6 +10461,8 @@
   function setupYan() {
     const yan = $("#yan"); S.navKonu = S.konu;
     yan.onclick = e => {
+      const gr = e.target.closest("[data-gor]"); if (gr) { gorunumSec(gr.dataset.gor); return; }
+      const hg = e.target.closest("[data-hkgit]"); if (hg) { document.body.classList.remove("menu-goz", "cekmece-acik"); if (S.hk) S.hk.git(+hg.dataset.hkgit); return; }
       const u = e.target.closest(".yan-unite"); if (u) { const i = +u.dataset.u; S.agacUnit = (S.agacUnit ?? S.unit) === i ? -1 : i; renderNav(); return; }
       const sg = e.target.closest("[data-bsevgit], [data-dsevgit]");
       if (sg && !sg.disabled) { document.body.classList.remove("menu-goz", "cekmece-acik"); S.donus = null;
@@ -10281,7 +10473,9 @@
       if (db) { document.body.classList.remove("menu-goz", "cekmece-acik"); S.donus = null; const h = dtHash(db.dataset.dedektif); if (location.hash.slice(1) === h) openDedektif(db.dataset.dedektif); else location.hash = h; return; }
       const bb = e.target.closest("[data-beceri]");
       if (bb) { document.body.classList.remove("menu-goz", "cekmece-acik"); S.donus = null; const h = bcHash(bb.dataset.beceri); if (location.hash.slice(1) === h) openBeceri(bb.dataset.beceri); else location.hash = h; return; }
-      const t = e.target.closest(".topic"); if (t && !t.disabled) { document.body.classList.remove("menu-goz", "cekmece-acik"); S.donus = null; openKonu(t.dataset.id, true); return; }
+      const t = e.target.closest(".topic"); if (t && !t.disabled) { document.body.classList.remove("menu-goz", "cekmece-acik"); S.donus = null;
+        if (!document.body.classList.contains("sinif")) { if (menuGor() === "hizli") S.hizliAc = "oyna"; else S.detayAc = true; }   // menü hangi görünümdeyse konu onunla açılır
+        openKonu(t.dataset.id, true); return; }
       if (e.target.closest("[data-dar]")) { menuSec("dar"); renderNav(); return; }
       if (e.target.closest("[data-sabit]")) { menuSec("acik"); document.body.classList.remove("menu-goz"); renderNav(); return; }
       if (e.target.closest("[data-kapat]")) { menuKapat(); return; }
@@ -10319,11 +10513,13 @@
   }
 
   function setTab(t) {
+    if (S.tab === "hizli-konu" && $("#hkBox")) {   // Hızlı görünümdeyken bir sekme istendi (robot, koç): konunun Detaylı görünümü o sekmeyle açılır
+      store.set(key("sekme:" + S.konu), t); S.detayAc = true; return renderKonu(konuNoOf(S.konu)); }
     const once = S.tab;
     SES.dur(); S.tab = t; if (t !== "hizli") store.set(key("sekme:" + S.konu), t); // sekme her konu için ayrı hatırlanır (Hızlı Tekrar hariç)
     if (once !== t || !S.sekmeKayit) KAYIT.olay("sekme"); S.sekmeKayit = true;
     // Öğren bitmeden Test'e geçildiyse robot kibarca yönlendirir (veli ayarı "ogrenKilit" açıksa Test zaten kilitli)
-    if (t === "test" && S.data && !isDurak(S.data) && !ogrenBitti(S.konu) && !document.body.classList.contains("sinif")) {
+    if (t === "test" && S.data && !isDurak(S.data) && !testAcik(S.konu) && !document.body.classList.contains("sinif")) {
       KAYIT.olay("atlama");
       if (!ayar().ogrenKilit) KOC.goster("atlama", "Öğren bölümünde henüz görmediğin kartlar var. Önce onlara bakalım mı? Kartları gördükten sonra test çok daha kolay gelir.",
         [{ etiket: "Öğren'e dön", birincil: true, fn: () => setTab("ogren") }, { etiket: "Teste devam" }]);
@@ -10347,11 +10543,14 @@
   }
   function renderKonu(no) {
     const d = S.data; S.durakAsil = null;
+    const detayAc = S.detayAc, hizliAc = S.hizliAc; S.detayAc = null;
+    if (!detayAc && !document.body.classList.contains("sinif") && (hizliAc || gorunum() === "hizli")) { S.hizliAc = null; return renderHizliKonu(no, hizliAc); }
+    const hkIdi = S.hk || S.gorMenu !== "detayli"; S.gorMenu = "detayli"; S.hk = null; if (hkIdi) renderNav();   // menü de Detaylı'ya döner
     const donus = S.donus && allTopics().find(k => k.id === S.donus && isDurak(k));
     const vade = !donus && allTopics().find(k => isDurak(k) && k.hazir && durakKayit.zaman(k.id));
     $("#content").innerHTML = `<section class="konu-head"><div class="meta"><span>${esc(d.unite)}</span><span class="pill">Konu ${no}</span><span class="pill">${esc(d.sayfalar)}</span>${yaziliRozet(S.konu)}${donus ? `<button class="btn ghost dk-don" data-donus>← Ara Durak'a dön</button>` : ""}</div>
       ${vade ? `<div class="dk-vade">${ICON.tekrar}<span><b>${esc(vade.baslik)}</b> için tekrar zamanı geldi.</span><button class="btn" data-vade="${esc(vade.id)}">Aç</button></div>` : ""}
-      <h2>${esc(d.baslik)}</h2>
+      <div class="kh-sat"><h2>${esc(d.baslik)}</h2>${document.body.classList.contains("sinif") ? "" : gorunumHTML("detayli")}</div>
       <div class="tabs" role="tablist">
         <button class="tab" role="tab" data-tab="ogren">${ICON.ogren}Öğren</button>
         <button class="tab" role="tab" data-tab="bak">${ICON.bak}Konuya Bak</button>
@@ -10359,6 +10558,7 @@
         <button class="tab" role="tab" data-tab="test">${ICON.test}Test</button>${d.okuma ? `<button class="tab" role="tab" data-tab="okuma">${ICON.okuma}Oku ve Dinle</button>` : ""}${izSayi(d) ? `<button class="tab" role="tab" data-tab="hizli">🎬 Hızlı Tekrar</button>` : ""}</div></section>
       <div class="panel" id="panel"></div>`;
     $$(".tab").forEach(b => b.onclick = () => setTab(b.dataset.tab));
+    gorunumBagla();
     const db = $("[data-donus]"); if (db) db.onclick = () => { const id = S.donus; S.donus = null; openKonu(id, true); };
     const vb = $("[data-vade]"); if (vb) vb.onclick = () => openKonu(vb.dataset.vade, true);
     let sk = store.get(key("sekme:" + S.konu), "ogren"); if (sk === "okuma" && !d.okuma || sk === "tekrar" && !tekrarVar()) sk = "ogren";
@@ -10370,6 +10570,13 @@
   // Ders adresinde konu yokken açılacak yer. tur: "devam" (son konuda kalınan yer), "siradaki" (son konu tamam → sıradaki), "ilk" (hiç başlanmamış), "bitti" (hepsi tamam).
   function kaldiginYer(ready) {
     const g = s => store.get(key(s), null), son = g("son");
+    if (gorunum() === "hizli" && !document.body.classList.contains("sinif")) {   // ⚡ Hızlı: son konu; o bittiyse sıradaki (Ara Duraklar menüden)
+      const L = ready.filter(k => !isDurak(k)), bit = k => !!g("hizli-bitti:" + k.id) || konuIsaret(k) === "tamam";
+      let i = L.findIndex(k => k.id === son), tur = "devam", once = null;
+      if (i < 0) { const sd = ready.find(k => k.id === son); if (sd) return { k: sd, tur, once, sekme: null, durum: "", adim: null }; i = L.findIndex(k => !bit(k)); tur = i < 0 ? "bitti" : L.some(bit) ? "siradaki" : "ilk"; if (i < 0) i = L.length - 1; }
+      else if (bit(L[i])) { const j = L.findIndex((k, n) => n > i && !bit(k)); if (j >= 0) { once = L[i]; i = j; tur = "siradaki"; } else tur = "bitti"; }
+      if (L[i]) return { k: L[i], tur, once, sekme: null, durum: "hizli", adim: (g("hk:" + L[i].id) || {}).p || 0 };
+    }
     let i = ready.findIndex(k => k.id === son), tur = "devam", once = null;
     if (i < 0) { tur = ready.some(k => konuIsaret(k)) ? "siradaki" : "ilk"; i = ready.findIndex(k => konuIsaret(k) !== "tamam"); if (i < 0) { i = ready.length - 1; tur = "bitti"; } }
     else if (konuIsaret(ready[i]) === "tamam") {
@@ -10385,7 +10592,7 @@
     return { k, tur, once, sekme, durum, adim: g("adim:" + k.id) };
   }
   function kalYerNot(kal) {
-    const h = $("#content .konu-head"); if (!h || S.konu !== kal.k.id) return;
+    const h = $("#content .konu-head"); if (!h || S.konu !== kal.k.id || S.tab === "hizli-konu" && !isDurak(kal.k)) return;   // Hızlı'da üstte yer kaplamasın: kaldığı bölüm menüde işaretli
     const b = (S.ders && S.ders.bot) || {};
     const yer = { "test-yarim": "Testin yarım kalmıştı. <b>Kaldığın sorudan</b> devam ediyoruz.", "ogren-yarim": `Kaldığımız yer: <b>Öğren, ${(kal.adim || 0) + 1}. adım</b>. Buradan devam ediyoruz.`,
       "ogren-bas": "Bu konuya <b>Öğren</b> ile başlıyoruz.", "test-sira": "Öğren'i bitirmiştin. Sıra <b>Test</b>'te." }[kal.durum] || "";
@@ -10400,6 +10607,7 @@
   async function openKonu(id, scroll) {
     const t = allTopics().find(k => k.id === id && k.hazir); if (!t) return;
     yazilidanCik(); SES.dur();
+    S.hk = null; S.gorMenu = isDurak(t) || (S.detayAc ? true : !S.hizliAc && gorunum() !== "hizli") ? "detayli" : "hizli";
     S.konu = id; S.unit = t.ui; S.botBaslik = null; renderNav(); store.set(key("son"), id);
     $$(".head-actions a[href='#atolye'], .head-actions a[href='#animasyon'], .head-actions a[href='#beceri']").forEach(a => a.removeAttribute("aria-pressed"));
     if (location.hash.slice(1) !== id) history.replaceState(null, "", "#" + id);
@@ -10622,7 +10830,7 @@
     const sb = $("#sinifBtn");
     const applyClass = on => { document.body.classList.toggle("sinif", on); sb.setAttribute("aria-pressed", on); };
     applyClass(store.get("ela7:sinif", false));
-    sb.onclick = () => { const on = !document.body.classList.contains("sinif"); store.set("ela7:sinif", on); applyClass(on); if (S.data && $("#panel")) setTab(S.tab); };
+    sb.onclick = () => { const on = !document.body.classList.contains("sinif"); store.set("ela7:sinif", on); applyClass(on); if (!S.data) return; if (!isDurak(S.data) && gorunum() === "hizli") { SES.dur(); renderKonu(konuNoOf(S.konu)); } else if ($("#panel")) setTab(S.tab); };
     const hizliYol = h => { const m = /^(u\d{1,2}k\d{1,2})\/hizli$/.exec(h || ""); return m ? m[1] : null; };
     const yol = h => hizliYol(h) ? (S.hizliAc = true, openKonu(hizliYol(h), true)) : h === "animasyon" && (S.ders.animasyon || BCL().length) ? openAnimasyon() : h === "rapor" ? openRapor() : h === "gunluk" && isEn() ? openGunluk() : h === "defter" && isEn() ? openDefter() : h === "atolye" && S.ders.atolye ? openAtolye() : bcHashId(h) ? openBeceri(bcHashId(h)) : dtHashId(h) ? openDedektif(dtHashId(h)) : yaziliVar() && yaziliBul(h) ? openYazili(yaziliBul(h).id) : openKonu(h, true);
     addEventListener("hashchange", () => yol(location.hash.slice(1)));

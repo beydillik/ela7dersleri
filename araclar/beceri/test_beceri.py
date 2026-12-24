@@ -379,7 +379,7 @@ with sync_playwright() as pw:
     page.wait_for_timeout(400)
     ok("tur sonunda 'Sıradaki: u1k6 animasyonu' ve sayaç 5 / 29 (16 beceri, 7 animasyon, 6 İşlem Dedektifi parçası)", page.locator(".sira-ileri").count() == 1 and "Tam Sayılarla Toplama" in page.inner_text(".sira-ileri") and "5 / 29" in page.inner_text(".sira-say"), page.inner_text(".sira-say") if page.locator(".sira-say").count() else "")
     page.click(".sira-ileri"); page.wait_for_timeout(1500)
-    ok("sıradaki parça u1k6 Hızlı Tekrar (5 bölüm)", "u1k6" in page.url and page.locator("[data-hz-bas]").count() == 6, page.url)
+    ok("sıradaki parça u1k6 ⚡ Hızlı görünümde (yalnız 5 animasyon bölümü)", "u1k6" in page.url and page.locator("[data-hkgit]").count() == 5, page.url)
     page.goto(f"{URL}/fen1/#animasyon"); page.wait_for_timeout(2500)
     ok("Fen'de başlık 'Animasyonlar', sırayla tekrar 10 parça", "Animasyonlar" in page.inner_text(".head-actions") and "(10 parça)" in page.inner_text("[data-sira]"), page.inner_text("#panel")[:100])
     page.click("[data-sira]"); page.wait_for_timeout(1200)

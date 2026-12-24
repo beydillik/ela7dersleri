@@ -60,8 +60,10 @@ with sync_playwright() as pw:
     page.click(".head-actions a[href='#animasyon']"); page.wait_for_selector(".anim-satir")
     satir = page.eval_on_selector_all(".anim-satir", "e => e.map(x => x.dataset.anim)")
     ok(f"Animasyonlar listesi ({len(satir)} konu) {KONU}'yu içeriyor", KONU in satir)
-    page.click(f".anim-satir[data-anim='{KONU}']"); page.wait_for_selector(".hzt-sec")
-    ok("Listeden konu → Hızlı Tekrar sekmesi seçili", page.get_attribute("[data-tab=hizli]", "aria-selected") == "true")
+    page.click(f".anim-satir[data-anim='{KONU}']"); page.wait_for_selector("[data-hkgit]")
+    ok("Listeden konu → ⚡ Hızlı görünüm (24 Aralık 2026)", page.is_visible("#hkBox .iz-sahne") and page.locator(".tab").count() == 0)
+    page.goto("about:blank"); page.goto(f"http://localhost:8765/{KOD}/#{KONU}"); page.wait_for_selector("[data-tab=hizli]")
+    page.evaluate("window.__soz = []; window.__hiz = []"); page.click("[data-tab=hizli]"); page.wait_for_selector(".hzt-sec")
     page.wait_for_timeout(400)
     ok("Başlamadan oynamıyor (adım cümlesi yok)", not any(sesad(a["s"]) in page.evaluate("window.__soz") for a in BL[0]["adimlar"]))
     ok(f"Bölüm seçimi: {N} bölüm düğmesi + Hepsini izle", page.locator("[data-hz-bas]").count() == N + 1)
@@ -104,8 +106,8 @@ with sync_playwright() as pw:
     page.goto(f"http://localhost:8765/{KOD}/#u0k0"); page.goto(f"http://localhost:8765/{KOD}/#{KONU}"); page.wait_for_selector("[data-tab=hizli]")
     page.wait_for_timeout(300)
     ok("Konu yeniden açılınca Hızlı Tekrar'da açılmıyor", page.get_attribute("[data-tab=hizli]", "aria-selected") != "true")
-    page.goto("about:blank"); page.goto(f"http://localhost:8765/{KOD}/#{KONU}/hizli"); page.wait_for_selector(".hzt-sec")   # aynı belgede hash değişimi + reload yarışırdı
-    ok("#konu/hizli bağlantısı Hızlı Tekrar'ı açıyor", page.get_attribute("[data-tab=hizli]", "aria-selected") == "true")
+    page.goto("about:blank"); page.goto(f"http://localhost:8765/{KOD}/#{KONU}/hizli"); page.wait_for_selector("[data-hkgit]")   # aynı belgede hash değişimi + reload yarışırdı
+    ok("#konu/hizli bağlantısı ⚡ Hızlı görünümü açıyor", page.get_attribute("#yan [data-gor=hizli]", "aria-pressed") == "true")
     page.click("#botFab") if page.is_visible("#botFab") else None
     if IZSIZ:
         page.goto(f"http://localhost:8765/{KOD}/#{IZSIZ}"); page.reload(); page.wait_for_selector("[data-tab=ogren]")
