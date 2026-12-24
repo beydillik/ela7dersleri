@@ -3,6 +3,7 @@ Kullanım: python3 araclar/film/test_film.py <kod> <konu> [--resim /tmp/fl] — 
 Denetler: veri (cümle ≤ 32 kelime, soru şeması, sahnesi olmayan adım), Hızlı şeridinde film, oynatma, duraklat/devam, alt yazı, yanlış → ipucu → doğru,
 dokunmalı soru, bitiş kaydı, sonraki adım, bölüm değişince filmin durması, konsol hatası."""
 import json, os, re, sys, time
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "ses")); import uret as U   # ücretli ses dosyası adları (filmSes)
 from playwright.sync_api import sync_playwright
 KOD, KONU = sys.argv[1], sys.argv[2]; RES = sys.argv[sys.argv.index("--resim") + 1] if "--resim" in sys.argv else None
 KOK = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "public", KOD))
@@ -22,6 +23,7 @@ SES = """(() => { const v = [{name: 'Microsoft Ahmet Online (Natural)', lang: 't
 with sync_playwright() as pw:
     b = pw.chromium.launch(); p = b.new_context(viewport={"width": 1366, "height": 768}).new_page(); hata = []
     p.on("pageerror", lambda e: hata.append(str(e))); p.on("console", lambda m: hata.append(m.text) if m.type == "error" and "ERR_" not in m.text else None)
+    mp3 = set(); p.on("response", lambda y: mp3.add(y.url.split("/")[-1][:-4]) if y.url.endswith(".mp3") and y.ok else None)
     p.route("**/fonts.g*/**", lambda r: r.abort()); p.add_init_script(SES)
     resim = lambda ad: p.screenshot(path=f"{RES}-{ad}.png") if RES else None
     p.goto(f"http://localhost:8765/{KOD}/#{KONU}/hizli"); p.wait_for_selector("[data-hkgit]")
@@ -41,7 +43,11 @@ with sync_playwright() as pw:
         p.click(".film-ileri")
     p.wait_for_selector(".hk-film ~ .iz-son [data-hk-ileri]", timeout=60000); print(f"   film süresi (sorular hızlı geçilerek): {time.time() - t0:.0f} sn"); resim("6-bitti")
     ok("film bitti, bölüm işaretlendi", p.get_attribute(f"[data-hkgit='{fi}']", "class").find("bitti") >= 0)
-    soz = p.evaluate("window.__soz"); ok("bütün cümleler okundu", all(a["s"] in soz for a in L if a.get("s")), str([a["id"] for a in L if a.get("s") and a["s"] not in soz]))
+    soz = p.evaluate("window.__soz")
+    if D.get("filmSes"):   # onaylı film: her cümle hazır dosyadan çalmalı, tarayıcı sesine düşmemeli
+        anah = U.anahtar(json.load(open(f"{KOK}/ders.json", encoding="utf-8"))["bot"]["ses"]); yok = [a["id"] for a in L if a.get("s") and U.h_of(anah, U.ses_metin(a["s"])) not in mp3]
+        ok("bütün cümleler robotun hazır sesiyle çaldı", not yok and not soz, f"dosyası çalmayan {yok}, tarayıcı sesi {soz[:3]}")
+    else: ok("bütün cümleler okundu", all(a["s"] in soz for a in L if a.get("s")), str([a["id"] for a in L if a.get("s") and a["s"] not in soz]))
     p.click(".hk-film ~ .iz-son [data-hk-ileri]"); p.wait_for_selector(".hap-liste"); ok("filmden sonra Hap bilgi", True)
     p.click(f"[data-hkgit='{fi}']"); p.wait_for_timeout(1200); p.click("[data-hkgit='0']"); p.wait_for_timeout(500); s1 = p.evaluate("window.__soz.length"); ok("başka bölüme geçince film duruyor", p.locator(".film").count() == 0)
     ol = p.evaluate("""() => new Promise(r => { const q = indexedDB.open('ela7kayit'); q.onsuccess = () => { const t = q.result.transaction('olaylar').objectStore('olaylar').getAll(); t.onsuccess = () => r(t.result); }; })""")
