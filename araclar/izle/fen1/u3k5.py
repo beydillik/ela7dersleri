@@ -281,6 +281,9 @@ S5 = (
 
 IZLE = {
     "baslik": "Kan ve organ bağışı",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 1, "c": "18–65 yaş arası, {50|30} kg üstü, sağlıklı kişiler kan verebilir."},
+            {"i": 2, "c": "Kan bağışı 4 adımdır: kayıt, {muayene|ameliyat}, kan alma, ikram ve dinlenme."}],
     "bolumler": [
         {
             "baslik": "Kan bağışı nedir?",
@@ -299,6 +302,7 @@ IZLE = {
                 {"s": "Akılda kalsın: Kan bağışını gönüllü ve sağlıklı kişiler yapar.", "ac": ["t-bagis"], "vurgu": ["t-bagis", "bagisci"], "isaret": "t-bagis"},
             ],
             "ozet": [1, 2, 4, 5],
+            "ara": {"sonra": 3, "soru": "Kanı bağışlayan kişi hangisiydi? Dokun.", "hedef": "bagisci", "dokun": ["duru", "bagisci", "hasta"]},
             "sor": {"soru": "Birçok insan neden kana ihtiyaç duyabilir?",
                     "secenekler": ["Ameliyat ve hastalıklar nedeniyle", "Spor yaptıkları için"], "dogru": 0,
                     "ipucu": "Animasyonda yatakta yatan kişiyi hatırla. Ona neden kan gerekiyordu?"},
@@ -319,6 +323,7 @@ IZLE = {
                  "kapa": ["aylar", "tk-k", "tk-e"], "vurgu": ["kart-yas", "kart-kilo", "kart-sag"], "isaret": "kart-kilo"},
             ],
             "ozet": [4, 5, 6],
+            "ara": {"sonra": 3, "soru": "48 kilogram olan biri hangi şarta uymaz? Dokun.", "hedef": "kart-kilo", "dokun": ["kart-yas", "kart-kilo", "kart-sag"]},
             "sor": {"soru": "Ayşe Hanım ocak ayında kan verdi. Şubat ayında yeniden kan verebilir mi?",
                     "secenekler": ["Hayır, kadınlar dört ayda bir verebilir", "Evet, bir ay beklemek yeterli"], "dogru": 0,
                     "ipucu": "Kan veren biri bir süre beklemeliydi. Kadınlar için bu süre ne kadardı?"},
@@ -341,6 +346,7 @@ IZLE = {
                  "vurgu": ["l-1", "l-2", "l-3", "l-4"], "isaret": "l-1"},
             ],
             "ozet": [2, 5, 6],
+            "ara": {"sonra": 3, "soru": "Bağışçı formu hangi adımda doldurmuştu? Dokun.", "hedef": "ist1", "dokun": ["ist1", "ist2", "ist3", "ist4"]},
             "sor": {"soru": "Kayıttan sonra, kan alınmadan önce yapılan adıma dokun.", "hedef": "ist2", "ad": "Doktor muayenesi",
                     "ipucu": "Kan alınmadan önce bağışçının kan verip veremeyeceğine bakılır."},
         },
@@ -365,6 +371,7 @@ IZLE = {
                 {"s": "Akılda kalsın: Kan bağışı, yardımlaşmanın ve dayanışmanın güzel bir örneğidir.", "vurgu": ["dayan"], "isaret": "dayan"},
             ],
             "ozet": [1, 2, 3, 6],
+            "ara": {"sonra": 3, "soru": "Kan, testlerden sonra nerede saklanıyordu? Dokun.", "hedef": "depo", "dokun": ["bagis", "lab", "depo", "hastane"]},
             "sor": {"soru": "Bağışlanan kanın testlerden geçirildiği yere dokun.", "hedef": "lab", "ad": "Laboratuvar",
                     "ipucu": "Testleri uzman kişiler yapar. Anlatımın ikinci adımını hatırla."},
         },
@@ -390,6 +397,7 @@ IZLE = {
                  "kapa": ["e-kendi", "e-aile"], "ac": ["dyn"], "vurgu": ["izin", "dyn"], "isaret": "dyn"},
             ],
             "ozet": [1, 2, 4, 6],
+            "ara": {"sonra": 4, "soru": "Organ nakli kime yapıldı? Dokun.", "hedef": "hst", "dokun": ["obag", "aile", "hst"], "es": {"yeni": "hst"}, "gizle": ["t-organ", "t-nakil"]},
             "sor": {"soru": "Organ bağışı için izni kim verebilir?",
                     "secenekler": ["Kişinin kendisi ya da ailesi", "Yalnızca hastanın doktoru"], "dogru": 0,
                     "ipucu": "Organ bağışı gönüllülüğe dayanır. Bu kararı kim verebilir, düşün."},

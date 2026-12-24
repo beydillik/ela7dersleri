@@ -65,6 +65,9 @@ def ad(s, hal=None, ac=(), kapa=(), vurgu=(), sinif=None):
 
 IZLE = {
     "baslik": "Sindirim sistemimizi koruyalım",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 3, "c": "Yeterli su ve {düzenli|düzensiz}, dengeli öğünler sindirim organlarının sağlıklı çalışmasına yardım eder."},
+            {"i": 5, "c": "Uzun süre ekran başında hareketsiz kalmak sindirimi {yavaşlatır|hızlandırır}."}],
     "bolumler": [
         {
             "baslik": "Ne yediğin önemli",
@@ -111,6 +114,7 @@ IZLE = {
                 ad("Akılda kalsın: Hareket et, bağırsak çalışsın.", sinif={"bagirsak": "+iz-kipir"}, vurgu=["bagirsak"]),
             ],
             "ozet": [0, 2, 4],   # Ara Durak "Hatırla ve İzle": doğru cevaptan sonra oynanan adımlar
+            "ara": {"sonra": 2, "soru": "Sindirim organlarını olumsuz etkileyen hangisi? Dokun.", "hedef": "i-stres", "dokun": ["i-kos", "i-stres"]},
             "sor": {"soru": "Düzenli egzersiz bağırsak hareketlerini nasıl etkiler?",
                     "secenekler": ["Artırır", "Yavaşlatır"], "dogru": 0,
                     "ipucu": "Koşan çocuk gelince bağırsak nasıl kıpırdadı?"},

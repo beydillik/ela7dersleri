@@ -331,6 +331,9 @@ GOGUS = svg("Göğüs kafesi, akciğerler ve diyafram", (
 
 IZLE = {
     "baslik": "Bir nefesin yolculuğu",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 1, "c": "Havanın yolu: burun → yutak → {gırtlak|yemek borusu} → soluk borusu → bronş → bronşçuk → alveol."},
+            {"i": 5, "c": "Heyecan, korku ve sporda oksijen ihtiyacı {artar|azalır}; solunum hızlanır."}],
     "bolumler": [
         {
             "baslik": "Solunum sistemi nedir?",
@@ -358,6 +361,7 @@ IZLE = {
                  "kapa": ["t-atik", "t-o2", "t-co2"], "vurgu": ["oklar"], "isaret": "oklar"},
             ],
             "ozet": [3, 4, 6, 8],
+            "ara": {"sonra": 4, "soru": "Oksijeni kana geçiren organ hangisiydi? Dokun.", "hedef": "akc-sag", "dokun": ["burun", "akc-sag", "hucre"], "es": {"akc-sol": "akc-sag"}, "gizle": ["oklar", "t-o2", "t-co2", "go2", "gco2", "t-atik"]},
             "sor": {"soru": "Hücreler enerji üretirken atık madde olarak hangi gaz oluşur?",
                     "secenekler": ["Karbon dioksit", "Oksijen"], "dogru": 0,
                     "ipucu": "Enerji üretilirken oluşan maddeyi vücudun dışarı atması gerekiyordu. Hangi gaz dışarı çıkıyordu?"},
@@ -388,6 +392,7 @@ IZLE = {
                  "vurgu": ["burun"], "isaret": "t-kil"},
             ],
             "ozet": [3, 5, 6, 8],
+            "ara": {"sonra": 3, "soru": "Burunda havayı ısıtan hangisiydi? Dokun.", "hedef": "kilcal", "dokun": ["mukus", "kilcal", "kil"], "gizle": ["t-mukus", "t-kilcal", "t-kil", "toz", "hava-i"]},
             "sor": {"soru": "Yutak ile soluk borusu arasında bulunan, esnek ve kıkırdak yapıya dokun.", "hedef": "girtlak", "ad": "Gırtlak",
                     "ipucu": "Bu yapı esnek ve kıkırdaktı, içinde sesi oluşturan teller vardı. Adını hatırla, sonra resimde bul."},
         },
@@ -412,6 +417,7 @@ IZLE = {
                  "kapa": ["t-govde", "t-dal", "t-yaprak"], "vurgu": ["soluk", "bronscuk"], "isaret": "e-bronscuk"},
             ],
             "ozet": [0, 2, 3, 4],
+            "ara": {"sonra": 4, "soru": "Hava keseleri, yani alveoller hangileri? Dokun.", "hedef": "alveol", "dokun": ["soluk", "brons", "bronscuk", "alveol"]},
             "sor": {"soru": "Soluk borusunun akciğere doğru ayrıldığı iki kola dokun.", "hedef": "brons", "ad": "Bronş",
                     "ipucu": "Ağaç benzetmesini hatırla: bu yapı ağacın hangi kısmına benzetilmişti? Sonra akciğerde bul."},
         },
@@ -443,6 +449,7 @@ IZLE = {
             ],
             "tekrarSahne": 2,   # kendi başlangıç sahnesi vücut (alveoller görünmez): Ara Durak sorusu ağaç sahnesinde
             "ozet": [1, 4, 6, 7],
+            "ara": {"sonra": 2, "soru": "Bu kişinin sağ akciğeri hangisi? Dokun.", "hedef": "akc-sag", "dokun": ["akc-sag", "akc-sol"], "gizle": ["t-yon", "t-buyuk"], "yanlis": "Karşındakinin sağı, resimde solda kalır."},
             "sor": {"soru": "Kandaki karbon dioksidin havaya geçtiği yapıya dokun.", "hedef": "alveol", "ad": "Alveol",
                     "ipucu": "Kan ile hava arasındaki gaz alışverişi, bronşçukların en ucundaki küçük yapılarda oluyordu. Hangileriydi?"},
         },
@@ -469,6 +476,7 @@ IZLE = {
                  "sinif": {"gogus": "-iz-nefes"}, "vurgu": ["diyafram"], "isaret": "diyafram"},
             ],
             "ozet": [0, 2, 4, 8],
+            "ara": {"sonra": 4, "soru": "Diyafram hangisiydi? Dokun.", "hedef": "diyafram", "dokun": ["diyafram", "akc", "kaburga"]},
             "sor": {"soru": "Diyafram gevşeyip kubbeleşince ne olur?",
                     "secenekler": ["Akciğerlerdeki hava dışarı atılır", "Akciğerler hava ile dolar"], "dogru": 0,
                     "ipucu": "Diyafram gevşeyince göğüs boşluğu genişliyor muydu, daralıyor muydu? Hatırla."},

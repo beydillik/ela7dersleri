@@ -207,7 +207,7 @@ EKRAN = svg("Teknoloji bağımlılığı, kişisel hijyen ve çevreyi uyarmak",
     + g("kardes", oturan(108, 216, govde="#ff9ff3", sac="#5a3a22", s=1.15, sandalye=False, kol="one"), gizli=False)
     + g("tablet", _tablet(134, 168, .9), gizli=False)
     + yazi("l-hareketsiz", 196, 156, ["hareketsiz"], boy=12, renk="#ff9aa5", kalin=True)
-    + tup("e-akis", 14, 118, 262, sinif="")
+    + tup("kakis", 14, 118, 262, sinif="")
     + bob("ebob", 140, 262, 1.15)
     + yazi("l-yavas", 66, 292, ["Kan akışı yavaşlar"], boy=11, renk="#ff9aa5", kalin=True)
     + g("f-row", _bos_bardak(214, 44) + _bulut(266, 40, .8) + _ay(312, 42) + _bagirsak(362, 42)
@@ -224,6 +224,9 @@ EKRAN = svg("Teknoloji bağımlılığı, kişisel hijyen ve çevreyi uyarmak",
 
 IZLE = {
     "baslik": "Boşaltım sistemini koru",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 1, "c": "Tuz ve protein ağırlıklı beslenme böbrekleri daha {çok|az} çalıştırır."},
+            {"i": 2, "c": "Düzenli spor kan dolaşımını {hızlandırır|yavaşlatır}, böbrekler daha sağlıklı çalışır."}],
     "bolumler": [
         {
             "baslik": "Böbrekler her gün çalışır",
@@ -245,6 +248,7 @@ IZLE = {
                  "sinif": {"a-ekran": "-iz-kotu"}, "vurgu": ["a-su", "a-tabak", "a-spor", "a-sosyal", "a-hijyen"], "isaret": "a-su"},
             ],
             "ozet": [0, 2, 6],
+            "ara": {"sonra": 3, "soru": "Dengeli beslenmeyi gösteren hangisi? Dokun.", "hedef": "a-tabak", "dokun": ["a-su", "a-tabak", "a-spor", "a-sosyal"]},
             "sor": {"soru": "Kanı süzen ve idrarı oluşturan organa dokun.", "hedef": "bobrek", "ad": "Böbrekler",
                     "ipucu": "Önceki konuda öğrendiğin dört organı düşün. İdrar hangisinde oluşuyordu?"},
         },
@@ -266,6 +270,7 @@ IZLE = {
                  "kapa": ["r1", "r2", "r3", "r4", "r5", "l-odem", "suakis"], "ac": ["t-akil"], "vurgu": ["bardak"], "isaret": "bardak"},
             ],
             "ozet": [2, 3, 5],
+            "ara": {"sonra": 3, "soru": "Hangi satır vücutta fazla su birikmediğini söylüyor? Dokun.", "hedef": "r4", "dokun": ["r1", "r2", "r3", "r4"]},
             "sor": {"soru": "Yeterli su, bazı zararlı maddelerin vücuttan hangi yolla atılmasını kolaylaştırır?",
                     "secenekler": ["Dışkı yoluyla", "Soluk verme yoluyla"], "dogru": 0,
                     "ipucu": "Su bağırsaklara yardım ediyordu. Bağırsaklar hangi atığı dışarı atar? Düşün."},
@@ -288,6 +293,7 @@ IZLE = {
                  "kapa": ["x-ilac", "l-ilac", "l-olcu"], "sinif": {"bobrek": "-iz-iyi"}, "vurgu": ["tp", "sular"], "isaret": "tp"},
             ],
             "ozet": [1, 2, 4],
+            "ara": {"sonra": 2, "soru": "Fazla içilince böbreği çok çalıştıran hangisi? Dokun.", "hedef": "sular", "dokun": ["elma", "tp", "sular"], "es": {"havuc": "elma"}},
             "sor": {"soru": "Böbreklerini korumak için gereksiz yere kullanmaman gereken şeye dokun.", "hedef": "ilac", "ad": "Gereksiz ilaç",
                     "ipucu": "Elma ve havuç böbreklere iyi gelir. Kuark böbrekler için neyi gereksiz yere kullanmamamızı söylemişti? Hatırla."},
         },
@@ -313,6 +319,7 @@ IZLE = {
                  "vurgu": ["kosan", "arkadas"], "isaret": "kosan"},
             ],
             "ozet": [1, 2, 5],
+            "ara": {"sonra": 4, "soru": "Vücudu olumsuz etkileyen hangisi? Dokun.", "hedef": "stres", "dokun": ["kosan", "arkadas", "stres"]},
             "sor": {"soru": "Egzersiz yaparken kalp atışına ne olur?",
                     "secenekler": ["Hızlanır", "Yavaşlar"], "dogru": 0,
                     "ipucu": "Koşarken elini göğsüne koysan kalbini nasıl hissederdin? Düşün."},
@@ -324,7 +331,7 @@ IZLE = {
                 {"s": "Teknoloji bağımlılığı, boşaltım sistemi üzerinde olumsuz etkilere yol açabilir.",
                  "ac": ["saat", "l-uzun"], "vurgu": ["tablet"], "isaret": "tablet"},
                 {"s": "Teknoloji bağımlısı kişiler ekran başında uzun süre hareketsiz kalabilir. Hareketsizlik kan akış hızını yavaşlatabilir.",
-                 "ac": ["l-hareketsiz", "l-yavas"], "sinif": {"e-akis": "+iz-agir"}, "vurgu": ["kardes"], "isaret": "e-akis"},
+                 "ac": ["l-hareketsiz", "l-yavas"], "sinif": {"kakis": "+iz-agir"}, "vurgu": ["kardes"], "isaret": "kakis"},
                 {"s": "Az su içmek, stres, uyku bozuklukları ve bağırsak sorunları da böbreklerin verimli çalışmasını engelleyebilir.",
                  "ac": ["f-row"], "sinif": {"ebob": "+iz-kotu"}, "vurgu": ["f-row"], "isaret": "f-row"},
                 {"s": "Bu nedenle teknoloji kullanımını kontrol altında tutmak, boşaltım sisteminin sağlığını korumak için önemlidir.",
@@ -338,6 +345,7 @@ IZLE = {
                  "kapa": ["balon", "sen"], "vurgu": ["tablet", "sabun"], "isaret": "sabun"},
             ],
             "ozet": [1, 4, 5],
+            "ara": {"sonra": 2, "soru": "Az su içmek hangi organı zorlar? Dokun.", "hedef": "ebob", "dokun": ["ebob", "tablet", "saat"], "gizle": ["f-row"]},
             "sor": {"soru": "Kardeşin saatlerdir tablet oynuyor ve hiç su içmedi. Onun boşaltım sisteminin sağlığı için ne yapabilirsin?",
                     "secenekler": ["Oyunu bitene kadar beklerim, bir şey demem", "Onu uyarıp ara vermesini ve su içmesini söylerim"], "dogru": 1,
                     "ipucu": "Kuark çevremizdekiler için ne yapmamızı söylemişti? Hatırla."},

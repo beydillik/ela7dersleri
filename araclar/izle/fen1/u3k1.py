@@ -174,6 +174,9 @@ YARDIMCI = ["e-karaciger", "e-safra", "e-pankreas"]
 
 IZLE = {
     "baslik": "Bir elmanın vücuttaki yolculuğu",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 1, "c": "Fiziksel sindirim besini küçük parçalara böler; kimyasal sindirim {enzimler|dişler} ve su ile yapı taşlarına ayırır."},
+            {"i": 3, "c": "Sindirim ağızda başlar, {ince bağırsakta|kalın bağırsakta} tamamlanır; yutak ve yemek borusunda sindirim olmaz."}],
     "bolumler": [
         {
             "baslik": "Sindirim nedir?",
@@ -190,6 +193,7 @@ IZLE = {
                 {"s": "Akılda kalsın: Fiziksel sindirim böler, kimyasal sindirim ayrıştırır.", "vurgu": ["t-fiz", "t-kim"]},
             ],
             "ozet": [5, 6],   # Ara Durak "Hatırla ve İzle": doğru cevaptan sonra oynanan adımlar
+            "ara": {"sonra": 3, "soru": "Enzimlerle oluşan yapı taşları hangileri? Dokun.", "hedef": "nokta", "dokun": ["elma", "parca", "nokta"], "gizle": ["t-fiz", "t-kim"]},
             "sor": {"soru": "Besinleri enzimler ve su yardımıyla yapı taşlarına ayıran sindirim hangisidir?",
                     "secenekler": ["Fiziksel sindirim", "Kimyasal sindirim"], "dogru": 1,
                     "ipucu": "Enzimler ve su hangi sindirimde görev yapıyordu? Anlatımı hatırla."},
@@ -207,6 +211,7 @@ IZLE = {
                 {"s": "Dikkat! Yutakta ve yemek borusunda sindirim olmaz. Bu ikisi sadece taşır.", "vurgu": ["yutak", "boru"]},
             ],
             "ozet": [3, 6],   # Ara Durak "Hatırla ve İzle": doğru cevaptan sonra oynanan adımlar
+            "ara": {"sonra": 4, "soru": "Lokmayı yemek borusuna ileten hangisiydi? Dokun.", "hedef": "yutak", "dokun": ["agiz", "yutak", "boru", "mide"], "gizle": ["lokma"]},
             "sor": {"soru": "Sindirimin başladığı organa dokun.", "hedef": "agiz", "ad": "Ağız",
                     "ipucu": "Yolculuğun ilk durağını düşün."},
         },
@@ -237,6 +242,7 @@ IZLE = {
             ],
             "tekrarSahne": 1,   # mide sahnesinde mide ayrıntılı çizili: Ara Durak sorusu düz vücut sahnesinde
             "ozet": [2, 5, 7],   # Ara Durak "Hatırla ve İzle": doğru cevaptan sonra oynanan adımlar
+            "ara": {"sonra": 3, "soru": "Enzimlerin bulunduğu sıvı hangisi? Dokun.", "hedef": "ozsu", "dokun": ["ozsu", "mparca", "dboru"], "es": {"mide": "ozsu"}},
             "sor": {"soru": "Proteinlerin kimyasal sindirimi hangi organda başlar? Dokun.", "hedef": "mide", "ad": "Mide",
                     "ipucu": "Ağızda karbohidratların sindirimi başlıyordu. Proteinler için anlatımda yakından baktığımız organı düşün."},
         },
@@ -257,6 +263,7 @@ IZLE = {
                 {"s": "Akılda kalsın: Sindirim ağızda başlar, ince bağırsakta tamamlanır.", "ac": ["e-agiz"], "vurgu": ["agiz", "ince"]},
             ],
             "ozet": [0, 4, 6],   # Ara Durak "Hatırla ve İzle": doğru cevaptan sonra oynanan adımlar
+            "ara": {"sonra": 3, "soru": "Pankreas hangisiydi? Dokun.", "hedef": "pankreas", "dokun": ["karaciger", "safra", "pankreas", "mide"], "gizle": ["damla2"]},
             "sor": {"soru": "Sindirimin tamamlandığı organa dokun.", "hedef": "ince", "ad": "İnce bağırsak",
                     "ipucu": "Soru başladığı yeri değil, bittiği yeri soruyor."},
         },

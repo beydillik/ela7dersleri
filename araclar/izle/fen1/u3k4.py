@@ -170,6 +170,9 @@ HUCRE = (
 
 IZLE = {
     "baslik": "Kanın içine yolculuk",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 1, "c": "Kan; besin, oksijen ve hormon taşır, {atıkları|hücreleri} uzaklaştırır."},
+            {"i": 5, "c": "Alyuvar en çok, {akyuvar|kan pulcuğu} en az bulunan hücredir."}],
     "bolumler": [
         {
             "baslik": "Kan ve görevleri",
@@ -187,6 +190,7 @@ IZLE = {
                  "kapa": GY, "vurgu": ["g-tasi", "g-atik", "g-pihti", "g-koru", "g-isi"], "isaret": "t-kan"},
             ],
             "ozet": [1, 2, 4, 6],
+            "ara": {"sonra": 4, "soru": "Kan kaybını önleyen görev hangisi? Dokun.", "hedef": "g-pihti", "dokun": ["g-tasi", "g-atik", "g-pihti"], "gizle": ["gy-tasi", "gy-atik", "gy-pihti"]},
             "sor": {"soru": "Kan hücrelere hangi maddeleri taşır?",
                     "secenekler": ["Oksijen ve besin", "Safra ve tükürük"], "dogru": 0,
                     "ipucu": "Hücrelerin yaşamak için neye ihtiyaç duyduğunu düşün."},
@@ -210,6 +214,7 @@ IZLE = {
             ],
             "tekrarSahne": 2,   # kendi başlangıç sahnesi vücut: Ara Durak sorusu damar içi sahnesinde
             "ozet": [1, 2, 3, 5],
+            "ara": {"sonra": 2, "soru": "Kan hücreleri hangileri? Birine dokun.", "hedef": "alyuvar", "dokun": ["plazma", "alyuvar"], "es": {"akyuvar": "alyuvar", "pulcuk": "alyuvar"}},
             "sor": {"soru": "Atık maddelerin ve enzimlerin bulunduğu kısma dokun.", "hedef": "plazma", "ad": "Plazma",
                     "ipucu": "Kan iki bölümden oluşuyordu. Kan hücrelerinin dışında kalan bölümü düşün."},
         },
@@ -230,6 +235,7 @@ IZLE = {
                  "kapa": ["mikrop", "ak1"], "ac": ["l-aly", "l-cok", "l-az"], "vurgu": ["l-aly", "l-aky"], "isaret": "l-aky"},
             ],
             "ozet": [0, 3, 4, 5],
+            "ara": {"sonra": 2, "soru": "Alyuvar hangisiydi? Dokun.", "hedef": "alyuvar", "dokun": ["alyuvar", "akyuvar", "pulcuk"], "es": {"a1": "alyuvar"}},
             "sor": {"soru": "Vücudun mikroplara karşı savunmasında görevli hücreye dokun.", "hedef": "akyuvar", "ad": "Akyuvar",
                     "ipucu": "Animasyonda mikroba doğru giden hücreyi hatırla."},
         },
@@ -250,6 +256,7 @@ IZLE = {
                 {"s": "Akılda kalsın: Kan pulcukları pıhtılaşarak kan kaybını önler.", "vurgu": ["pihti", "l-pul"], "isaret": "pihti"},
             ],
             "ozet": [1, 2, 3, 5],
+            "ara": {"sonra": 2, "soru": "Zedelenen yerde hangileri toplandı? Dokun.", "hedef": "pultop", "dokun": ["pultop", "alyuvar", "akyuvar"], "es": {"pulcuk": "pultop"}},
             "sor": {"soru": "Pıhtı, zedelenen yerde ne yapar?",
                     "secenekler": ["Zedelenen kısmı tıkar", "Oksijen taşır"], "dogru": 0,
                     "ipucu": "Pıhtı oluşunca yaradan dışarı akan kana ne oldu? Hatırla."},

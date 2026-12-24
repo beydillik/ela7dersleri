@@ -298,6 +298,9 @@ YESIL = svg("Yeşilay: Hilâl-i Ahdar, Yeşilay Haftası, danışmanlık; ALO 17
 
 IZLE = {
     "baslik": "Nefesini koru",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 1, "c": "Dengeli beslenmek {diyaframın|gırtlağın} hareketini kolaylaştırır."},
+            {"i": 5, "c": "Yeşilay ve ALO {171|112} bağımlılıkla mücadelede yardım eder."}],
     "bolumler": [
         {
             "baslik": "Hava kirliliği",
@@ -315,6 +318,7 @@ IZLE = {
                  "kapa": ["l-sorun", "oksur"], "sinif": {"akc1": "-iz-kotu"}, "vurgu": ["arac", "fabrika"], "isaret": "fabrika"},
             ],
             "ozet": [1, 3, 4],
+            "ara": {"sonra": 2, "soru": "Kirli hava nefesle nereye kadar gidiyordu? Dokun.", "hedef": "akc1", "dokun": ["akc1", "arac", "fabrika"], "gizle": ["parca"]},
             "sor": {"soru": "Hava kirliliği hangi sistemimizin sağlığını olumsuz etkiler?",
                     "secenekler": ["Solunum sistemi", "Sindirim sistemi"], "dogru": 0,
                     "ipucu": "Kirli havanın vücudumuzda gittiği yolu hatırla."},
@@ -337,6 +341,7 @@ IZLE = {
                  "kapa": ["l-guc", "l-temiz"], "sinif": {"gs": "-iz-nefes-h +iz-nefes"}, "vurgu": ["tabak", "kosan"], "isaret": "kosan"},
             ],
             "ozet": [0, 2, 4],
+            "ara": {"sonra": 2, "soru": "Dengeli beslenince hareketi kolaylaşan kas hangisi? Dokun.", "hedef": "dyf2", "dokun": ["dyf2", "tabak", "su"]},
             "sor": {"soru": "Spor yaparken vücudun nefes alıp verme ihtiyacı ne olur?",
                     "secenekler": ["Artar", "Azalır"], "dogru": 0,
                     "ipucu": "Spor yapan çocuğun akciğerleri nasıl çalışıyordu? Hatırla."},
@@ -359,6 +364,7 @@ IZLE = {
                  "kapa": ["maskeli", "l-maske"], "vurgu": ["pen-acik", "k-burun"], "isaret": "pen-acik"},
             ],
             "ozet": [0, 2, 3],
+            "ara": {"sonra": 2, "soru": "Odaya temiz hava nereden giriyor? Dokun.", "hedef": "pen-acik", "dokun": ["pen-acik", "toz", "cocuk"], "gizle": ["taze"]},
             "sor": {"soru": "Tozlu ortamdaki çocuğun akciğerlerini koruması için takması gereken eşyaya dokun.", "hedef": "maske", "ad": "Maske",
                     "ipucu": "Kuark tozlu ortamı anlatırken çocuğun yüzüne ne gelmişti? Hatırla."},
         },
@@ -381,6 +387,7 @@ IZLE = {
                  "vurgu": ["l-birakamaz"], "isaret": "l-birakamaz"},
             ],
             "ozet": [1, 3, 4],
+            "ara": {"sonra": 2, "soru": "Bağımlılık yapan madde hangisi? Dokun.", "hedef": "madde", "dokun": ["madde", "davranis"]},
             "sor": {"soru": "Bağımlılık neleri olumsuz etkiler?",
                     "secenekler": ["Yalnız vücudumuzu", "Vücudumuzu ve ilişkilerimizi"], "dogru": 1,
                     "ipucu": "Sağdaki insanlar arasındaki çizgilere ne olmuştu? Hatırla."},
@@ -407,6 +414,7 @@ IZLE = {
                  "kapa": ["l-anlam", "l-alo2", "l-dedektor2", "merkez"], "vurgu": ["vakif", "telefon"], "isaret": "vakif"},
             ],
             "ozet": [2, 3, 5],
+            "ara": {"sonra": 4, "soru": "Bağımlılıktan kurtulmak isteyen nereye başvurur? Dokun.", "hedef": "merkez", "dokun": ["tarih", "takvim", "merkez"], "es": {"yesilay": "merkez", "vakif": "merkez"}},
             "sor": {"soru": "Yeşilay Haftası her yıl neye dikkat çekmek için kutlanır?",
                     "secenekler": ["Kan bağışına", "Bağımlılıkla mücadeleye"], "dogru": 1,
                     "ipucu": "Yeşilay hangi konuda çalışan bir kuruluştu? Hatırla."},

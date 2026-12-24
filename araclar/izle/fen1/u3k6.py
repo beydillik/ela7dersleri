@@ -279,6 +279,9 @@ EKRAN = svg("Uzun ekran süresi ve kısa yürüyüşler",
 
 IZLE = {
     "baslik": "Kalbini ve damarlarını koru",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 1, "c": "Çocuklar günde {8–10|4–5} saat uyumalıdır."},
+            {"i": 3, "c": "Spor, kanın {hızlı|yavaş} dolaşmasını sağlar ve stresi azaltır."}],
     "bolumler": [
         {
             "baslik": "Mehmet'in hikâyesi",
@@ -300,6 +303,7 @@ IZLE = {
                  "kapa": ["l-koltuk", "l-paket", "l-su", "l-sebze", "l-spor"], "vurgu": ["bkalp"], "isaret": "bkalp"},
             ],
             "ozet": [2, 4, 5],
+            "ara": {"sonra": 3, "soru": "Mehmet'in hareketsizliğini gösteren hangisi? Dokun.", "hedef": "i-koltuk", "dokun": ["i-koltuk", "i-paket", "tabak"]},
             "sor": {"soru": "Doktor, testlerden sonra Mehmet'e nasıl bir rahatsızlığı olduğunu söyledi?",
                     "secenekler": ["Damar rahatsızlığı", "Mide rahatsızlığı"], "dogru": 0,
                     "ipucu": "Mehmet'in rahatsızlığı hangi sistemle ilgiliydi? Hatırla."},
@@ -320,6 +324,7 @@ IZLE = {
                  "kapa": ["l-cocuk", "l-yetiskin", "l-gun"], "vurgu": ["s-cocuk"], "isaret": "s-cocuk"},
             ],
             "ozet": [1, 2, 4],
+            "ara": {"sonra": 2, "soru": "Günde daha uzun uyuması gereken kim? Dokun.", "hedef": "s-cocuk", "dokun": ["s-cocuk", "s-yetiskin"]},
             "sor": {"soru": "Zeynep 7. sınıfa gidiyor ve bu gece 7 saat uyudu. Bir çocuk için bu uyku süresi yeterli mi?",
                     "secenekler": ["Evet, yeterli", "Hayır, az"], "dogru": 1,
                     "ipucu": "Çocukların günde kaç saat uyuması gerekiyordu? 7 bu aralıkta mı?"},
@@ -342,6 +347,7 @@ IZLE = {
                  "kapa": ["l-yag", "l-yag2"], "vurgu": ["su", "taze", "hazir"], "isaret": "taze"},
             ],
             "ozet": [2, 4, 5],
+            "ara": {"sonra": 3, "soru": "Protein ağırlıklı besinler hangileriydi? Dokun.", "hedef": "protein", "dokun": ["taze", "tahil", "protein"]},
             "sor": {"soru": "Kalbine ve damarlarına iyi gelen sağlıklı yağlara dokun.", "hedef": "yaglar", "ad": "Sağlıklı yağlar",
                     "ipucu": "Kuark sağlıklı yağları sayarken hangi besinler parlamıştı? Hatırla."},
         },
@@ -363,6 +369,7 @@ IZLE = {
                  "kapa": ["o2", "l-o2", "l-hizli", "l-sos", "skalp"], "sinif": {"d-sag": "-iz-hizli +iz-agir"}, "vurgu": ["kosan"], "isaret": "kosan"},
             ],
             "ozet": [1, 2, 5],
+            "ara": {"sonra": 2, "soru": "Hangi damarda kan daha yavaş akıyor? Dokun.", "hedef": "d-sol", "dokun": ["d-sol", "d-sag"], "es": {"oturan": "d-sol", "kosan": "d-sag"}},
             "sor": {"soru": "Organlarına daha fazla oksijen ve besin iletilen çocuğa dokun.", "hedef": "kosan", "ad": "Koşan çocuk",
                     "ipucu": "Kanın hızlı dolaşmasını hangi davranış sağlıyordu? Hatırla."},
         },
@@ -385,6 +392,7 @@ IZLE = {
                  "kapa": ["balon", "l-yuru", "l-kisalt"], "vurgu": ["can-yuru"], "isaret": "can-yuru"},
             ],
             "ozet": [0, 3, 4],
+            "ara": {"sonra": 2, "soru": "Can'ı hareketsiz bırakan neydi? Dokun.", "hedef": "bilg", "dokun": ["bilg", "saat", "ekalp"]},
             "sor": {"soru": "Can'ın babası saatlerdir televizyon izliyor. Can, babasının dolaşım sistemi sağlığı için ne yapabilir?",
                     "secenekler": ["Ona yanına atıştırmalık getirebilir", "Onu uyarıp kısa bir yürüyüşe davet edebilir"], "dogru": 1,
                     "ipucu": "Uzun süre ekran karşısında kalan biri için iki şey önerilmişti. Hangisi hareket ettirir?"},

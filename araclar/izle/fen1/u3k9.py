@@ -229,6 +229,9 @@ YARDIM = svg("Boşaltıma yardımcı organlar", (
 
 IZLE = {
     "baslik": "Atıklar vücuttan nasıl atılır?",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 2, "c": "İdrarın yolu: böbrek → üreter → {mesane|mide} → üretra → dışarı."},
+            {"i": 3, "c": "Böbrekler yararlı maddeleri {kana|mesaneye} geri verir, atıklardan idrar oluşur."}],
     "bolumler": [
         {
             "baslik": "Boşaltım sistemi nedir?",
@@ -250,6 +253,7 @@ IZLE = {
                  "kapa": ["t-tanim", "t-uyum"], "vurgu": ["e-bobrek", "e-ureter", "e-mesane", "e-uretra"], "isaret": "e-ureter"},
             ],
             "ozet": [1, 2, 8],
+            "ara": {"sonra": 5, "soru": "İdrar borusu hangisiydi? Dokun.", "hedef": "ureter", "dokun": ["bobrek", "ureter", "mesane", "uretra"]},
             "sor": {"soru": "Boşaltım sistemi atıkları ve fazla suyu neyi süzerek ayırır?",
                     "secenekler": ["Kanı", "Havayı"], "dogru": 0,
                     "ipucu": "Boşaltım sisteminin tanımını hatırla. Bölümün başında damarlarda ne akıyordu?"},
@@ -276,6 +280,7 @@ IZLE = {
                  "ac": ["e-bobrek"], "vurgu": ["bobrek"], "isaret": "bobrek", "sure": 4200},
             ],
             "ozet": [3, 4, 5],
+            "ara": {"sonra": 3, "soru": "Kan böbreğe hangi damardan geliyordu? Dokun.", "hedef": "d-gelen", "dokun": ["d-gelen", "d-donen", "ureter-d"], "gizle": ["yararli"]},
             "sor": {"soru": "Böbrekler kanı süzerken kandaki yararlı maddelere ne olur?",
                     "secenekler": ["Tekrar kana geçer", "İdrarla dışarı atılır"], "dogru": 0,
                     "ipucu": "Böbrekte süzülen kandan iki yol ayrılıyordu: biri kana, biri idrara. Yararlı maddeler hangi yola gidiyordu?"},
@@ -304,6 +309,7 @@ IZLE = {
                  "kapa": ["t-yol"], "vurgu": ["bobrek", "mesane"], "isaret": "mesane"},
             ],
             "ozet": [1, 2, 5],
+            "ara": {"sonra": 4, "soru": "Dolunca tuvaletimizi getiren organ hangisi? Dokun.", "hedef": "mesane", "dokun": ["bobrek", "ureter", "mesane", "uretra"], "gizle": ["t-ihtiyac"]},
             "sor": {"soru": "Böbreklerden mesaneye idrar taşıyan borulara dokun.", "hedef": "ureter", "ad": "Üreter (idrar borusu)",
                     "ipucu": "İdrar damlasının yolculuğunu baştan düşün. Damla, birikeceği yere varana kadar hangi yapının içinden kaydı?"},
         },
@@ -333,6 +339,7 @@ IZLE = {
                  "kapa": ["zarar", "t-kar", "t-gaz", "t-bag"], "vurgu": ["e-deri", "e-akc", "e-bag", "e-karac"], "isaret": "e-karac"},
             ],
             "ozet": [1, 3, 6, 8],
+            "ara": {"sonra": 4, "soru": "Terlemeyi sağlayan organ hangisiydi? Dokun.", "hedef": "deri", "dokun": ["deri", "akc", "bagirsak", "karac"]},
             "sor": {"soru": "Hem solunum sisteminde görevli olan hem de boşaltıma yardım eden organa dokun.", "hedef": "akc", "ad": "Akciğerler",
                     "ipucu": "Bölümde dört organın her birinin ne attığını gördük. Hangisinin attığı madde solunum sonucunda oluşuyordu?"},
         },
@@ -358,6 +365,7 @@ IZLE = {
                  "kapa": ["t-cok", "t-az"], "vurgu": ["t-sira"], "isaret": "t-sira"},
             ],
             "ozet": [2, 4, 6],
+            "ara": {"sonra": 3, "soru": "Fazla suyu kandan uzaklaştıran hangisi? Dokun.", "hedef": "bobrek", "dokun": ["bobrek", "ureter", "mesane"], "gizle": ["dml", "dml2"]},
             "sor": {"soru": "Gün içinde çok sıvı tüketen birinin mesanesi, az sıvı tüketen birine göre nasıl dolar?",
                     "secenekler": ["Daha çabuk dolar", "Daha geç dolar"], "dogru": 0,
                     "ipucu": "Su içince böbreklerde ne oluyordu? Oradan başla ve idrarın mesaneye kadar yolunu düşün."},
