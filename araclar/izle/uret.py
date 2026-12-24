@@ -67,11 +67,26 @@ def denetle(kod, konu, V):
             if not q.get("ad"): h.append(f"{yer}: hedefin adı (ad) yok")
             if len(tik) < 3: h.append(f"{yer}: dokunulabilir öge 3'ten az")
         elif len(q.get("secenekler", [])) != 2 or q.get("dogru") not in (0, 1): h.append(f"{yer}: 2 seçenek ve dogru 0/1 olmalı")
+        ar = b.get("ara")   # ⚡ Hızlı'da bölüm ortasında "dur, göster": {sonra: adım sırası (0'dan), soru, hedef, dokun: [ögeler]}
+        if ar is not None:
+            if not {"sonra", "soru", "hedef", "dokun"} <= set(ar) <= {"sonra", "soru", "hedef", "dokun", "es", "gizle", "yanlis"}: h.append(f"{yer} ara: alanlar sonra, soru, hedef, dokun (isteğe bağlı es, gizle, yanlis) olmalı")
+            else:
+                if not 1 <= ar["sonra"] <= len(ads) - 3: h.append(f"{yer} ara: sonra 1–{len(ads) - 3} olmalı (bölüm sorusuna en az 2 adım kalsın)")
+                if not 2 <= len(ar["dokun"]) <= 4 or ar["hedef"] not in ar["dokun"]: h.append(f"{yer} ara: dokun 2–4 öge, hedef içinde olmalı")
+                for x in ar["dokun"] + ar.get("gizle", []) + list(ar.get("es", {})): var(x, "ara ögesi")
+                if not set(ar.get("es", {}).values()) <= set(ar["dokun"]): h.append(f"{yer} ara: es değeri dokun listesinde olmalı")
+                if kelime(ar["soru"]) > 9: h.append(f"{yer} ara: soru en çok 9 kelime")
+                if ar["soru"] == q.get("soru"): h.append(f"{yer} ara: bölüm sorusuyla aynı")
+                b["_ara"] = [round(sum(max(1.8, kelime(x["s"]) * .43 + .3) + .45 for x in ads[k:m])) for k, m in ((0, ar["sonra"] + 1), (ar["sonra"] + 1, len(ads)))]
         b["_sn"] = round(sn)
     # kavram kartı kareleri: her kavramın karesi olmalı (kavram adı birebir), adım ve ögeler var olmalı
     kd = json.load(open(os.path.join(KOK, "public", kod, "konular", konu + ".json"), encoding="utf-8"))
     adlar = [k["ad"] for k in kd["kavramlar"]]
     kk = V.get("kartlar") or {}
+    for x in V.get("hap") or []:   # boşluklu hap bilgi: {doğru|çeldirici…}; doğru kelimeyle akildaKalsin[i]'nin aynısı olmalı
+        m = re.fullmatch(r"(.*)\{([^{}]+)\}(.*)", x.get("c", ""))
+        if not m or not 2 <= len(m[2].split("|")) <= 3: h.append(f"hap {x.get('i')}: tek boşluk, 2–3 seçenek olmalı"); continue
+        if not 0 <= x["i"] < len(kd["akildaKalsin"]) or m[1] + m[2].split("|")[0] + m[3] != kd["akildaKalsin"][x["i"]]: h.append(f"hap {x['i']}: akildaKalsin ile aynı değil")
     for ad_ in adlar:
         if ad_ not in kk: h.append(f"kart karesi yok: {ad_}")
     for ad_, k in kk.items():
@@ -98,7 +113,8 @@ def main():
         h = denetle(kod, konu, V)
         hata += [f"{konu}: {x}" for x in h]
         print(f"{konu}: {len(V['bolumler'])} bölüm | adım {[len(b['adimlar']) for b in V['bolumler']]} | tahmini sn {[b['_sn'] for b in V['bolumler']]} (toplam ≈{sum(b['_sn'] for b in V['bolumler'])}) | soru türü {['dokun' if 'hedef' in b['sor'] else 'seçmeli' for b in V['bolumler']]}")
-        for b in V["bolumler"]: b.pop("_sn", None)
+        if any("ara" in b for b in V["bolumler"]): print(f"   ara soru: {[b.get('_ara') for b in V['bolumler']]} (tahmini sn: ara sorudan önce, sonra) | boşluklu hap {len(V.get('hap') or [])}")
+        for b in V["bolumler"]: b.pop("_sn", None); b.pop("_ara", None)
         kd = os.path.join(KOK, "public", kod, "konular", konu + ".json")
         d = json.load(open(kd, encoding="utf-8")); d["izle"] = len(V["bolumler"])
         if V.pop("sesHazir", False): d["sesHazir"] = True   # veri dosyasında onay (üretilen konularda, ör. gen_mat1.py, konu JSON'u yeniden yazılınca kaybolmasın)

@@ -55,6 +55,11 @@ def izle_geri(q):
             f"Hayır, bu değil. {q.get('ipucu') or 'Anlatımı hatırla.'}", f"Hayır. Doğrusu: {cevap}."]
 
 
+def ara_geri(q):
+    """Bölüm ortasındaki "dur, göster"in sesli metinleri (defter.js araGeri + araCagri ile birebir; 25 Aralık 2026)."""
+    return ["Evet, burası! Dikkatle izliyorsun.", f"Burası değil. {q.get('yanlis') or 'Bak, doğrusu burası.'}", f"Seni bekliyorum. {q['soru']}"]
+
+
 def h_of(anah, metin):
     return hashlib.sha1((anah + "\n" + metin).encode("utf-8")).hexdigest()[:16]
 
@@ -81,6 +86,7 @@ def gerekli(kod, kartlar=False):
         V = json.load(open(iz, encoding="utf-8"))
         if kartlar: metinler = [c for k in d["kavramlar"] for c in kart_cumleler(k)]
         else: metinler = [a["s"] for b in V["bolumler"] for a in b["adimlar"]] + [t for b in V["bolumler"] for t in [b["sor"]["soru"]] + izle_geri(b["sor"])]
+        if not kartlar and d.get("araSes"): metinler += [t for b in V["bolumler"] if b.get("ara") for t in [b["ara"]["soru"]] + ara_geri(b["ara"])]   # Kemal ara soruları onaylayınca: konu dosyasında "araSes": true
         for t in metinler:
             t = ses_metin(t)
             if "[[" in t: print(f"uyarı: {kod} {d['id']}: [[ ]] içeren metin ses üreticide düz okunur: {t[:50]}")

@@ -25,6 +25,8 @@ def resim(p, ad):
 def izsoru(p, b):
     q = b["sor"]
     p.locator(f".iz-sahne svg #{q['hedef']}").dispatch_event("click") if q.get("hedef") else p.click(f"[data-izs='{q['dogru']}']")
+def araGec(p, b):   # bölüm ortasındaki "dur, göster" (ayrıntılı test: test_ara.py)
+    if b and b.get("ara"): p.wait_for_selector("svg.iz-ara-dokun", timeout=60000); p.locator(f".iz-sahne svg #{b['ara']['hedef']}").dispatch_event("click")
 def soru(p, kap, q):   # kavram sorusu: yalnız seçmeli; yazma / nokta testte atlanır
     if "secenekler" in q:
         i = q["dogru"]; b = p.locator(f"{kap} .opt").nth(i); b.wait_for()
@@ -60,7 +62,7 @@ with sync_playwright() as pw:
     for i in range(N):
         if i == FILM: filmGec(p); continue
         if V:
-            p.wait_for_selector(".iz-soru:not([hidden])", timeout=90000)
+            araGec(p, V["bolumler"][i]); p.wait_for_selector(".iz-soru:not([hidden])", timeout=90000)
             if i == 1: resim(p, "2-soru"); g = p.evaluate("(() => { const s = document.querySelector('.iz-sahne').getBoundingClientRect(), q = document.querySelector('.iz-soru').getBoundingClientRect(); return [s.top, s.bottom, q.top, q.bottom, s.right <= q.left + 1]; })()"); ok("Soru animasyonun yanında (kaydırma gerekmez)", g[4] and g[3] < 768, str(g))
             izsoru(p, V["bolumler"][i])
         else:
@@ -78,7 +80,8 @@ with sync_playwright() as pw:
             p.click(".iz-baslat") if V else p.click("[data-kart-oku]")   # yenilenince ses için bir dokunuş gerekir (Öğren ile aynı)
             continue
         p.click("#hkBox [data-hk-ileri]")
-    p.wait_for_selector(".hap-liste"); ok(f"Hap bilgi: {len(D['akildaKalsin'])} madde", p.locator("[data-hap]").count() == len(D["akildaKalsin"]))
+    p.wait_for_selector(".hap-liste"); ok(f"Hap bilgi: {len(D['akildaKalsin'])} madde", p.locator(".hap-liste > li").count() == len(D["akildaKalsin"]))
+    for h in (V or {}).get("hap", []): p.click(f".hap-bos.okunuyor[data-hap-bos='{h['i']}'] [data-hs='{h['c'].split('{')[1].split('|')[0]}']", timeout=30000)
     p.wait_for_function("document.querySelectorAll('.hap-liste .bekliyor').length === 0 && !document.querySelector('.hap-liste .okunuyor')", timeout=30000); resim(p, "4-hap")
     p.click("#hkBox [data-hk-ileri]")
     if OYUN: p.wait_for_selector(".hk-oyun"); p.wait_for_timeout(200); resim(p, "5-oyun"); ok("Kısa oyun açıldı", len(p.inner_text("#hkOyun")) > 20); p.click(".hk-oyun > .stage-nav [data-hk-ileri]")

@@ -63,7 +63,7 @@ KALP = (
     "<g id='kalp'>"
     f"<path d='{_KD}' fill='url(#kgd)' stroke='#6a1520' stroke-width='.9'/>"
     + "".join(f"<path d='{p}' fill='none' stroke='#ffc0b4' stroke-width='.45' stroke-dasharray='2 1.4' opacity='.6'/>" for p in _LIF)
-    + "".join(f"<path d='{p}' fill='#4a1626' stroke='#2e0b15' stroke-width='.35'/>" for p in (_SAG_UST, _SAG_ALT, _SOL_UST, _SOL_ALT))
+    + "".join(f"<g id='{g}'>" + "".join(f"<path d='{p}' fill='#4a1626' stroke='#2e0b15' stroke-width='.35'/>" for p in ps) + "</g>" for g, ps in (("oda-sag", (_SAG_UST, _SAG_ALT)), ("oda-sol", (_SOL_UST, _SOL_ALT))))
     + "<g id='kan-sag' class='iz-gizli'>" + "".join(f"<path d='{p}' fill='url(#kmv)'/>" for p in (_SAG_UST, _SAG_ALT))
     + "<circle cx='195' cy='108' r='1.1' fill='#c8d6ff'/><circle cx='196' cy='122' r='1.2' fill='#c8d6ff'/><circle cx='199' cy='130' r='1' fill='#c8d6ff'/></g>"
     + "<g id='kan-sol' class='iz-gizli'>" + "".join(f"<path d='{p}' fill='url(#kkr)'/>" for p in (_SOL_UST, _SOL_ALT))
@@ -267,6 +267,9 @@ DOLASIM = (
 
 IZLE = {
     "baslik": "Kalbin ve kanın vücuttaki yolculuğu",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 2, "c": "Atardamar kanı kalpten götürür, {toplardamar|kılcal damar} kalbe getirir."},
+            {"i": 5, "c": "Büyük dolaşım: kalp → {vücut|akciğer} → kalp."}],
     "bolumler": [
         {
             "baslik": "Dolaşım sistemi nedir?",
@@ -284,6 +287,7 @@ IZLE = {
                 {"s": "Akılda kalsın: Dolaşım sistemi kan, kalp ve damarlardan oluşur.", "vurgu": ["e-kalp", "e-damar", "e-kan"], "isaret": "kalp"},
             ],
             "ozet": [2, 6],
+            "ara": {"sonra": 4, "soru": "Vücudu bir ağ gibi saran hangisiydi? Dokun.", "hedef": "damarlar", "dokun": ["kalp", "damarlar"], "es": {"kdamar": "damarlar"}},
             "sor": {"soru": "Oksijeni ve besinleri hücrelere taşıyan sistem hangisidir?",
                     "secenekler": ["Solunum sistemi", "Dolaşım sistemi"], "dogru": 1,
                     "ipucu": "Anlatımda taşıma görevi yapan sistemi hatırla."},
@@ -313,6 +317,8 @@ IZLE = {
                  "vurgu": ["kalp"], "isaret": "kalp"},
             ],
             "ozet": [2, 6, 7, 8],
+            "ara": {"sonra": 5, "soru": "Bu kalbin sağ tarafı hangisi? Dokun.", "hedef": "oda-sag", "dokun": ["oda-sag", "oda-sol"],
+                    "yanlis": "Karşındakinin sağı, resimde solda kalır."},
             "sor": {"soru": "Oksijeni az kan kalbin hangi tarafına gelir?",
                     "secenekler": ["Sağ tarafına", "Sol tarafına"], "dogru": 0,
                     "ipucu": "Mavi gösterdiğimiz kan resimde hangi yanı dolduruyordu? Unutma: resimdeki yön, karşımızdakinin tersidir."},
@@ -340,6 +346,7 @@ IZLE = {
                  "kapa": ["dkan"], "vurgu": ["e-atar", "e-toplar"], "isaret": "dkalp"},
             ],
             "ozet": [1, 3, 5, 8],
+            "ara": {"sonra": 4, "soru": "En ince damarlar hangileriydi? Dokun.", "hedef": "kilcal", "dokun": ["atar", "kilcal", "toplar"], "gizle": ["dkan"]},
             "sor": {"soru": "Nabız hangi damarda hissedilir? Dokun.", "hedef": "atar", "ad": "Atardamar",
                     "ipucu": "Nabzı bileğinde hissediyorsun. Bu damar kanı kalpten mi götürür, kalbe mi getirir? Ona göre seç."},
         },
