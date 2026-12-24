@@ -811,5 +811,6 @@
  "testSoru": 9,
  "izle": 5,
  "film": {"yerine": [3, 4]},
- "sesHazir": true
+ "sesHazir": true,
+ "filmSes": true
 }
