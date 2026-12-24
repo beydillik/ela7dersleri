@@ -6015,9 +6015,9 @@
     const bol = V.bolumler[b], bot = (S.ders && S.ders.bot) || {}, iKey = key("izle:" + konu), klip = o.klip;
     const ilk = klip ? klip[0] : 0, sonA = klip ? klip[1] : bol.adimlar.length, hk = o.hizKat || 1, sira = o.sira || null;
     if (o.basYer) o.basYer.textContent = " · " + bol.baslik;
-    let alt = store.get(IZ_ALT, false), a = ilk, durum = "bekle", calisan = 0, t0 = 0, rafId = 0, zaman = [], sesli = false, araOldu = false;
+    let alt = store.get(IZ_ALT, false), a = ilk, durum = "bekle", calisan = 0, t0 = 0, rafId = 0, zaman = [], sesli = false, araOldu = false, kok = box;   // kok: bu bölümün kendi kutusu; yerine başka bölüm açılınca eski zamanlayıcılar susar (25 Aralık 2026)
     const temizle = () => { calisan++; zaman.forEach(clearTimeout); zaman = []; cancelAnimationFrame(rafId); SES.dur(); };
-    const sonra = (fn, ms) => { const c = calisan; zaman.push(setTimeout(() => { if (c === calisan && box.isConnected) fn(); }, ms)); };
+    const sonra = (fn, ms) => { const c = calisan; zaman.push(setTimeout(() => { if (c === calisan && kok.isConnected) fn(); }, ms)); };
     const bitti = () => izBitti(konu, b);
     box.innerHTML = `<div class="iz${klip ? " iz-klip" : ""}">
       <div class="iz-sahne">${bol.sahne}<div class="iz-robot" aria-hidden="true">${bot.svg || ""}</div>
@@ -6027,6 +6027,7 @@
         <button type="button" class="btn ghost" data-iz="bastan" disabled>↺ ${klip ? "Tekrar izle" : "Bölümü baştan"}</button>
         <button type="button" class="btn ghost iz-alt-b" data-iz="alt" aria-pressed="${alt}">💬 Alt yazı: ${alt ? "açık" : "kapalı"}</button></div>
       ${klip ? "" : `<div class="iz-soru" hidden></div>`}</div>`;
+    kok = box.firstElementChild;
     const sahne = $(".iz-sahne", box), altK = $(".iz-altyazi", box), robot = $(".iz-robot", sahne);
     const sv = () => $(".iz-sahne svg", box);
     const el = id => sv().querySelector("#" + CSS.escape(id));
@@ -6048,7 +6049,7 @@
       const nk = (s, f) => { const p = el(s.p); return p.getPointAtLength(p.getTotalLength() * (s.a + (s.b - s.a) * f)); };
       const t1 = performance.now(), c = calisan;
       const adim = now => {
-        if (c !== calisan || !box.isConnected) return;
+        if (c !== calisan || !kok.isConnected) return;
         let f = Math.min(1, (now - t1) / sure), m = f * top, i = 0;
         while (i < uz.length - 1 && m > uz[i]) { m -= uz[i]; i++; }
         const pt = nk(ss[i], uz[i] ? Math.min(1, m / uz[i]) : 1);
