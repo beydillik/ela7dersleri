@@ -69,6 +69,11 @@ def gerekli(kod, kartlar=False):
     anah = anahtar(cfg); m = {}
     for kd in sorted(glob.glob(os.path.join(KOK, "public", kod, "konular", "*.json"))):
         d = json.load(open(kd, encoding="utf-8"))
+        fl = os.path.join(KOK, "public", kod, "film", d["id"] + ".json")   # sitede çizilen film (docs/film.md): Kemal onaylayınca konu dosyasında "filmSes": true
+        if not kartlar and d.get("film") and d.get("filmSes") and os.path.exists(fl):
+            for a in json.load(open(fl, encoding="utf-8"))["adimlar"]:
+                for t in ([a["s"]] if a.get("s") else [a["sor"]["soru"]] + izle_geri(a["sor"])):
+                    t = ses_metin(t); m[h_of(anah, t)] = t
         if not d.get("izle"): continue
         if not d.get("sesHazir"): continue   # ses yalnız Kemal animasyonu onaylayınca: konu dosyasında "sesHazir": true (taslak metne para ödenmesin)
         iz = os.path.join(KOK, "public", kod, "izle", d["id"] + ".json")

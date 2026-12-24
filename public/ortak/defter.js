@@ -199,7 +199,7 @@
         setTimeout(() => { if (!basladi && !bitti1 && c === SES.calisan) { speechSynthesis.cancel(); sessiz(); } }, 2650);
         setTimeout(() => bit(true), sure * 2.5 + 4000);
       };
-      SES.dosya(m).then(url => {
+      (o.tarayici ? Promise.resolve(null) : SES.dosya(m)).then(url => {   // o.tarayici: hazır dosya aranmaz (ücretli sesi onaylanmamış film)
         if (c !== SES.calisan) return;
         if (!url) return tarayici();
         const au = SES.au || (SES.au = new Audio());
@@ -306,7 +306,7 @@
       mod: "Bu cihazda kullanım modu değişti (Veli Paneli'nden; kullanimModu, once)",
       izle: "Öğren'in İzle (animasyon) adımında bir bölüm ve sonundaki soru bitti (izBolum, toplam, sonuc 1 ilk denemede / 2 ikinci / 0 gösterildi, sureSn bölümde geçen süre, sesli: en az bir cümle sesli okundu mu, altyazi: alt yazı açık mıydı, tekrar: bölüm daha önce bitmişti). 3 Aralık 2026 2. turdan beri her bölüm ayrı Öğren adımı",
       "izle-bitti": "İzle adımındaki bütün bölümler ilk kez bitti",
-      "gorunum": "Hızlı / Detaylı düğmesine dokunuldu (secim: hizli / detayli)", "hizli-konu-basla": "⚡ Hızlı görünümde konuya başlandı (tur: izle = animasyonlu, kart = sesli kavram kartları; adim: başladığı adım, toplam)", "hizli-konu-bitti": "⚡ Hızlı görünümde bütün adımlar bitti (toplam: cevaplanan bölüm / kart sorusu, ilk: ilk seferde doğru, sureSn: bu açılışta geçen süre)", "hap": "⚡ Hızlı: hap bilgiler (dinlendi: true sonuna kadar okundu; sureSn)",
+      "gorunum": "Hızlı / Detaylı düğmesine dokunuldu (secim: hizli / detayli)", "hizli-konu-basla": "⚡ Hızlı görünümde konuya başlandı (tur: izle = animasyonlu, kart = sesli kavram kartları; adim: başladığı adım, toplam)", "hizli-konu-bitti": "⚡ Hızlı görünümde bütün adımlar bitti (toplam: cevaplanan bölüm / kart sorusu, ilk: ilk seferde doğru, sureSn: bu açılışta geçen süre)", "film-soru": "⚡ Hızlı: filmdeki durakta soru (soruNo, sonuc: 1 ilk seferde, 2 ipucuyla, 0 gösterildi)", "film-bitti": "⚡ Hızlı: film sonuna kadar izlendi (sureSn)", "hap": "⚡ Hızlı: hap bilgiler (dinlendi: true sonuna kadar okundu; sureSn)",
       "hizli-basla": "Konudaki 🎬 Hızlı Tekrar başladı (izBolum: başladığı bölüm, toplam)", "hizli-bitti": "Hızlı Tekrar bitti (toplam: cevaplanan bölüm sorusu, ilk: ilk seferde doğru, sureSn)",
       "izle-klip": "İzle'li konunun kavram kartında \"Animasyonda izle\" ile o kavramın animasyon parçasını izledi (kavram, izBolum)",
       menu: "Ela konu menüsünü daralttı ya da açık bıraktı (secim: dar / acik; bu cihazda saklanır)",
@@ -7581,6 +7581,18 @@
     return shuffle(secenek)[0] === "grupla" ? { tur: "grupla", ad: "Gruplama", ikon: "🧩", gruplar: [shuffle(G)[0]] } : { tur: "eslestir", ad: "Eşleştir", ikon: "🧩", ks: shuffle(temiz).slice(0, 5) };
   }
 
+  // Sitede çizilen film (25 Aralık 2026; docs/film.md): konu dosyasında `film: {yerine: [bölüm sıraları]}` varsa Hızlı'da o animasyon bölümlerinin yerine oynar.
+  async function filmVeri(id) {
+    const ad = `${S.ders.kod}/${id}`, betik = src => new Promise((r, x) => { const e = document.createElement("script"); e.src = src; e.onload = r; e.onerror = x; document.head.appendChild(e); });
+    try {
+      if (!window.ELA_FILM) await betik("../ortak/film.js");
+      if (!ELA_FILM.var(ad)) await betik(`film/${id}.js`);
+      S.filmVeri = S.filmVeri || {};
+      if (!S.filmVeri[id]) { const r = await fetch(`film/${id}.json`, { cache: "no-cache" }); if (!r.ok) return null; S.filmVeri[id] = await r.json(); }
+      return ELA_FILM.var(ad) ? S.filmVeri[id] : null;
+    } catch (e) { return null; }   // film gelmezse animasyon bölümleri olduğu gibi oynar
+  }
+
   // nasil: "oyna" (listeden / komşu konudan dokunuşla gelindi: animasyon hemen başlar), "sira" (Sırayla tekrar et), true (adresten), yoksa menüden
   async function renderHizliKonu(no, nasil) {
     const id = S.konu, d = S.data, K = allTopics().filter(k => k.hazir && !isDurak(k)), yer = K.findIndex(k => k.id === id), snr = K[yer + 1];
@@ -7591,10 +7603,10 @@
       <nav class="hk-serit" id="hkSerit" aria-label="Bölümler"></nav></section><div class="hk-kutu" id="hkBox"><p class="ek">Yükleniyor…</p></div>`;
     gorunumBagla();
     S.seritGuncelle && S.seritGuncelle(); S.onKonu && S.onKonu();
-    const V = izSayi(d) ? await izVeri(id) : null, box = $("#hkBox", c);
+    const V = izSayi(d) ? await izVeri(id) : null, F = V && d.film ? await filmVeri(id) : null, box = $("#hkBox", c);
     if (S.konu !== id || !box || !box.isConnected) return;
     const nIz = V ? V.bolumler.length : 0, oyun = hkOyun(d, !!V);
-    const A = [...(V ? V.bolumler.map((b, i) => ({ t: "izle", b: i, ad: b.baslik, ikon: i + 1 })) : d.kavramlar.map((k, i) => ({ t: "kart", k: i, ad: k.ad, ikon: i + 1 }))),
+    const A = [...(V ? V.bolumler.flatMap((b, i) => !F || !d.film.yerine.includes(i) ? [{ t: "izle", b: i, ad: b.baslik, ikon: i + 1 }] : i === d.film.yerine[0] ? [{ t: "film", ad: "Film: " + F.baslik, ikon: "🎥" }] : []) : d.kavramlar.map((k, i) => ({ t: "kart", k: i, ad: k.ad, ikon: i + 1 }))),
       ...(sira ? [] : [{ t: "hap", ad: "Hap bilgi", ikon: "💊" }, ...(oyun ? [{ t: "oyun", ad: oyun.ad, ikon: oyun.ikon }] : []), { t: "son", ad: "Ödev", ikon: "✏️" }])];
     const kk = key("hk:" + id), kayitli = sira ? null : store.get(kk, null);
     const st = kayitli && kayitli.n === A.length && kayitli.p < A.length - 1 ? kayitli : { n: A.length, p: 0, b: [], s: {} };
@@ -7604,19 +7616,19 @@
     const basladi = () => { if (t0) return; t0 = simdi(); KAYIT.olay("hizli-konu-basla", { tur: V ? "izle" : "kart", adim: st.p + 1, toplam: A.length }); };
     box.addEventListener("click", basladi, true);
     const serit = () => { const s = $("#hkSerit", c);
-      s.innerHTML = A.map((a, i) => `<button type="button" class="hk-ad${st.b.includes(i) ? " bitti" : ""}${["izle", "kart"].includes(a.t) ? "" : " kucuk"}" data-hk="${i}" aria-current="${i === st.p}" title="${esc(a.ad)}">${["izle", "kart"].includes(a.t) ? "<span>" : ""}<i aria-hidden="true">${st.b.includes(i) ? "✓" : a.ikon}</i> <span${isEn() && a.t === "kart" ? ' lang="en"' : ""}>${esc(a.ad)}</span>${["izle", "kart"].includes(a.t) ? "</span>" : ""}</button>`).join("");
+      s.innerHTML = A.map((a, i) => `<button type="button" class="hk-ad${st.b.includes(i) ? " bitti" : ""}${["izle", "kart", "film"].includes(a.t) ? "" : " kucuk"}" data-hk="${i}" aria-current="${i === st.p}" title="${esc(a.ad)}">${["izle", "kart", "film"].includes(a.t) ? "<span>" : ""}<i aria-hidden="true">${st.b.includes(i) ? "✓" : a.ikon}</i> <span${isEn() && a.t === "kart" ? ' lang="en"' : ""}>${esc(a.ad)}</span>${["izle", "kart", "film"].includes(a.t) ? "</span>" : ""}</button>`).join("");
       $$("[data-hk]", s).forEach(b => b.onclick = () => git(+b.dataset.hk));
       $("#hkYer", c).textContent = `${st.p + 1} / ${A.length}`;
       S.hk = { id, A, st, git }; renderNav();   // sol menüde açık konunun altında bölümler
       const cur = $("[aria-current=true]", s); if (cur && s.scrollWidth > s.clientWidth) s.scrollLeft = cur.offsetLeft - s.clientWidth / 2 + cur.clientWidth / 2; };
     const bitir = p => { if (!st.b.includes(p)) st.b.push(p); yaz(); serit(); };
     const git = p => { basladi(); st.p = Math.max(0, Math.min(A.length - 1, p)); yaz(); ciz(true); if (c.getBoundingClientRect().top < 0) c.scrollIntoView({ block: "start", behavior: "smooth" }); };
-    const ileriAd = () => { const n = A[st.p + 1]; return !n ? "" : n.t === "izle" ? "Sonraki bölüm ▶" : n.t === "kart" ? "Sıradaki kart ▶" : n.t === "son" ? "Bitir ▶" : `${n.ad} ▶`; };
+    const ileriAd = () => { const n = A[st.p + 1]; return !n ? "" : n.t === "izle" ? "Sonraki bölüm ▶" : n.t === "film" ? "🎥 Filme geç ▶" : n.t === "kart" ? "Sıradaki kart ▶" : n.t === "son" ? "Bitir ▶" : `${n.ad} ▶`; };
     const nav = (ad, ek = "") => `<div class="stage-nav"><button class="btn ghost" data-hk-geri ${st.p ? "" : "disabled"}>Geri</button><button class="btn primary${ek}" data-hk-ileri>${esc(ad)}</button></div>`;
     const navBagla = fn => { const g = $("[data-hk-geri]", box), i = $("[data-hk-ileri]", box); if (g) g.onclick = () => git(st.p - 1); if (i) i.onclick = fn; };
     function ciz(oto) {
       SES.dur(); dinle++; serit();
-      ({ izle: izleAdim, kart: kartAdim, hap: hapAdim, oyun: oyunAdim, son: sonAdim })[A[st.p].t](st.p, oto);
+      ({ izle: izleAdim, film: filmAdim, kart: kartAdim, hap: hapAdim, oyun: oyunAdim, son: sonAdim })[A[st.p].t](st.p, oto);
     }
     function izleAdim(p, oto) {
       const b = A[p].b, b0 = simdi();
@@ -7625,11 +7637,22 @@
         const iz = store.get(key("izle:" + id), 0);   // Hızlı'da izlenen bölüm Detaylı'daki Öğren'de yeniden zorunlu olmasın
         if (iz === b) store.set(key("izle:" + id), b === nIz - 1 ? -1 : b + 1);
         bitir(p);
-        const son = $(".iz-son", box); if (!son) return;
-        if (sira && b === nIz - 1) { KAYIT.olay("hizli-bitti", { toplam: Object.keys(st.s).length, ilk: Object.values(st.s).filter(x => x === 1).length, sureSn: Math.round((simdi() - t0) / 1000) }); son.innerHTML = `<div class="row izt-alt"></div>`; siraDugme(son.firstChild, id); return; }
-        son.innerHTML = `<div class="row izt-alt"><button class="btn primary" data-hk-ileri>${esc(ileriAd())}</button></div>`;
-        navBagla(() => git(p + 1)); $("[data-hk-ileri]", box).scrollIntoView({ block: "nearest", behavior: "smooth" });
+        sonDugme(p, $(".iz-son", box));
       } });
+    }
+    function sonDugme(p, son) {   // animasyon ya da film bitince: Devam (ya da "Sırayla tekrar et"te sıradaki parça)
+      if (!son) return;
+      if (sira && p === A.length - 1) { KAYIT.olay("hizli-bitti", { toplam: Object.keys(st.s).length, ilk: Object.values(st.s).filter(x => x === 1).length, sureSn: Math.round((simdi() - t0) / 1000) }); son.innerHTML = `<div class="row izt-alt"></div>`; siraDugme(son.firstChild, id); return; }
+      son.innerHTML = `<div class="row izt-alt"><button class="btn primary" data-hk-ileri>${esc(ileriAd())}</button></div>`;
+      navBagla(() => git(p + 1)); $("[data-hk-ileri]", box).scrollIntoView({ block: "nearest", behavior: "smooth" });
+    }
+    function filmAdim(p, oto) {
+      box.innerHTML = `<div class="hk-film"></div><div class="iz-son"></div>`;
+      ELA_FILM.oynat($(".hk-film", box), { veri: F, ad: `${S.ders.kod}/${id}`, oto, geri: izGeri,
+        ses: { konus: (m, o) => SES.konus(m, { ...o, tarayici: !d.filmSes }), dur: () => SES.dur(), au: () => d.filmSes ? SES.au : null },
+        alt: { oku: () => store.get(IZ_ALT, false), yaz: v => store.set(IZ_ALT, v) },
+        onSoru: (n, r) => { const k = `${p}.${n}`; if (k in st.s) return; st.s[k] = r; yaz(); KAYIT.olay("film-soru", { soruNo: n, sonuc: r }); },
+        onBitti: x => { KAYIT.olay("film-bitti", { sureSn: x.sure }); bitir(p); sonDugme(p, $(".iz-son", box)); } });
     }
     function kartAdim(p, oto) {
       const i = A[p].k, k = d.kavramlar[i], q = qd[p] = qd[p] || { wrong: [], result: undefined };
@@ -7676,7 +7699,7 @@
         wireQuestion($(".q", e), k.soru, { state: D[i], kavram: k, ogren: true, onDone: r => { results.set(k.ad, r); if (i < oyun.ks.length - 1) ie.hidden = false; else tamam(); } }); });
     }
     function sonAdim(p) {
-      const v = Object.values(st.s), ilk = v.filter(r => r === 1).length, bc = BCL().find(b => b.once === id), eksik = A.findIndex((a, i) => ["izle", "kart"].includes(a.t) && !st.b.includes(i));
+      const v = Object.values(st.s), ilk = v.filter(r => r === 1).length, bc = BCL().find(b => b.once === id), eksik = A.findIndex((a, i) => ["izle", "kart", "film"].includes(a.t) && !st.b.includes(i));
       if (eksik < 0 && !st.b.includes(p)) {   // bütün bölümler görüldüyse bitti sayılır (oyun atlanabilir)
         const o = store.get(key("hizli-bitti:" + id), null);
         store.set(key("hizli-bitti:" + id), { t: gun(), kez: ((o && o.kez) || 0) + 1, ilk, toplam: v.length });

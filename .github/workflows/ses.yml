@@ -8,6 +8,7 @@ on:
     branches: [taslak]
     paths:
       - "public/*/izle/**"
+      - "public/*/film/**"
       - "public/*/konular/**"
       - "public/*/ders.json"
       - "araclar/ses/**"

@@ -1,0 +1,33 @@
+{
+  "baslik": "Kuark'ın Kan Yolculuğu",
+  "sure": "≈ 2,5 dk",
+  "kaynak": "s. 104–105, 107–108",
+  "adimlar": [
+    {"id": "giris", "en": 7, "s": "Merhaba, ben Kuark! Elini göğsüne koy. Kalbin şu anda kan pompalıyor. Peki bu kan nereye gidiyor?"},
+    {"id": "dalis", "en": 6, "s": "Bunu öğrenmek için küçülüyorum ve kalbin içine dalıyorum. Sen de benimle gel!"},
+    {"id": "sag", "en": 9, "s": "Kalbin sağ tarafındayız. Bir kan hücresine, yani alyuvara bindim. Kan aslında hep kırmızıdır. Oksijeni az olan kanı mavi gösteriyoruz."},
+    {"id": "firla", "en": 5, "s": "Kalp kasılıyor. Hop! Atardamara fırladık, akciğerlere gidiyoruz."},
+    {"id": "atark", "en": 7, "s": "Atardamar, kanı kalpten götüren damardır. Kalp her kasıldığında kan ileriye itiliyor."},
+    {"id": "akcgir", "en": 5, "s": "Akciğerlere geldik. Burada çok ince damarlar var. Bunlara kılcal damar denir."},
+    {"id": "akcgaz", "en": 8, "s": "Karbon dioksidi bırakıyoruz, oksijeni alıyoruz. Bak, alyuvarımı artık kırmızı gösteriyoruz!"},
+    {"id": "dur1", "sor": {"soru": "Alyuvarı artık neden kırmızı gösteriyoruz?", "secenekler": ["Karbon dioksidi arttığı için", "Oksijeni arttığı için"], "dogru": 1,
+      "ipucu": "Alyuvar akciğerlerde ne aldı, ne bıraktı? Onu düşün."}},
+    {"id": "topk", "en": 7, "s": "Şimdi toplardamardayız. Toplardamar kanı kalbe getirir. Kalbin sol tarafına gidiyoruz."},
+    {"id": "kucuk", "en": 8, "s": "Kalpten akciğerlere, oradan tekrar kalbe. İşte bu yola küçük kan dolaşımı denir."},
+    {"id": "sol", "en": 6, "s": "Kalbin sol tarafındayız. Kanımız artık oksijence zengin. Kalp yine kasılmak üzere!"},
+    {"id": "dur2", "sor": {"soru": "Oksijeni aldık, kalbe döndük. Sence kalp bu kanı şimdi nereye gönderecek?", "secenekler": ["Tüm vücuda", "Yeniden akciğerlere"], "dogru": 0,
+      "ipucu": "Oksijeni zaten aldık. Şimdi bu oksijene nerede ihtiyaç var?"}},
+    {"id": "atarb", "en": 6, "s": "Hop! Bu kez tüm vücuda giden atardamardayız. Oksijeni hücrelere götürüyoruz."},
+    {"id": "vucgir", "en": 6, "s": "Yine bir kılcal damara girdik. Burası çok dar, sıkışarak geçiyoruz. Çevremizde vücudumuzun hücreleri var."},
+    {"id": "vucgaz", "en": 9, "s": "Kan, hücrelere oksijen ve besin bırakıyor. Hücrelerde oluşan karbon dioksidi ve öteki atıkları alıyor."},
+    {"id": "yaolmasa", "en": 8.5, "s": "Ya akciğerlere hiç uğramasaydık? Hücrelere yetecek kadar oksijen götüremezdik. Neyse ki uğradık!"},
+    {"id": "topb", "en": 8, "s": "Oksijenimiz azaldı, bu yüzden bizi yine mavi gösteriyoruz. Toplardamarlarla kalbin sağ tarafına dönüyoruz."},
+    {"id": "buyuk", "en": 8, "s": "Kalpten vücuda, oradan tekrar kalbe. Bu yola da büyük kan dolaşımı denir."},
+    {"id": "ikisi", "en": 10, "s": "Yolculuk burada bitmiyor. Kan akciğerlere gidip kalbe dönüyor. Sonra vücuda gidip yine kalbe dönüyor. Bu iki dolaşım birlikte çalışır."},
+    {"id": "dur3", "sor": {"soru": "Küçük kan dolaşımının yolu hangisi? Resimde göster.", "dokun": [
+        {"ad": "Üstteki yol", "x": 32.4, "y": 2.7, "w": 35.2, "h": 35.5}, {"ad": "Alttaki yol", "x": 31.6, "y": 65.1, "w": 36.8, "h": 33.3}],
+      "secenekler": ["Üstteki yol", "Alttaki yol"], "dogru": 0,
+      "ipucu": "İlk yolculuğumuzda kalpten çıkıp nereye uğramıştık? Onu hatırla."}},
+    {"id": "son", "en": 10, "s": "Akılda kalsın. Küçük kan dolaşımı: kalpten akciğerlere, oradan kalbe. Büyük kan dolaşımı: kalpten vücuda, oradan kalbe. Benimle geldiğin için teşekkürler!"}
+  ]
+}

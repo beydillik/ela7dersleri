@@ -185,3 +185,4 @@ Gerekçe: Ela animasyonları ilgiyle izliyor ama bütün konu uzayınca sıkıl�
 - **Bitti sayılması:** bütün bölümler görülünce `hizli-bitti:<konu>` {t, kez, ilk, toplam}; menüde ⚡, Test kilidi açılır (`testAcik`). Yeşil tik yalnız Test'ten. Hızlı'da izlenen bölüm Öğren'in İzle'sinde de izlenmiş sayılır; `ogren-bitti` yazılmaz. Yarım kalan yer `hk:<konu>`.
 - **Kayıt:** `gorunum`, `hizli-konu-basla`, `hizli-konu-bitti`, `hap`, `izle-tekrar` (hizli: true); `bolum: "hizli-konu"`. Bakılacak: yalnız Hızlı yapılan konularda Test'in ilk deneme doğruluğu ile Öğren'i de bitirilen konular (2. dönem kararı buna göre; kontrol grubu yok, eğilim).
 - Test: `python3 araclar/izle/test_hizli_konu.py <kod> <konu> [--resim /tmp/hk]`.
+- **Film:** konuda `film: {yerine: [...]}` varsa o İzle bölümlerinin yerine sitede çizilen film gelir (ilk örnek fen1 u3k3); ayrıntı `docs/film.md`.

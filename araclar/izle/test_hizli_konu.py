@@ -12,6 +12,9 @@ D = json.load(open(f"{KOK}/konular/{KONU}.json", encoding="utf-8")); DERS = json
 izp = f"{KOK}/izle/{KONU}.json"; V = json.load(open(izp, encoding="utf-8")) if D.get("izle") and os.path.exists(izp) else None
 KS = [k["id"] for u in DERS["uniteler"] for k in u["konular"] if k.get("hazir") and k.get("tur") != "tarama"]
 YER = KS.index(KONU); N = len(V["bolumler"]) if V else len(D["kavramlar"]); OYUN = 0 if DERS.get("tekrarYok") and not V else 1
+FILM = min(D["film"]["yerine"]) if D.get("film") and V else -1   # film, bu bölümlerin yerinde (ayrıntılı test: araclar/film/test_film.py)
+if FILM >= 0: V["bolumler"] = [b for i, b in enumerate(V["bolumler"]) if i not in D["film"]["yerine"]]; V["bolumler"].insert(FILM, None); N = len(V["bolumler"])
+SORU = N if FILM < 0 else N - 1 + sum(1 for a in json.load(open(f"{KOK}/film/{KONU}.json", encoding="utf-8"))["adimlar"] if a.get("sor"))
 SONUC = []
 def ok(ad, k, ek=""): SONUC.append(bool(k)); print(("✓ " if k else "✗ ") + ad + (f"  [{ek}]" if ek and not k else ""))
 SES = """(() => { const v = [{name: 'Microsoft Ahmet Online (Natural)', lang: 'tr-TR'}, {name: 'Microsoft Jenny Online (Natural)', lang: 'en-US'}]; window.__soz = [];
@@ -28,6 +31,11 @@ def soru(p, kap, q):   # kavram sorusu: yalnız seçmeli; yazma / nokta testte a
         p.wait_for_function("e => !e.disabled", arg=b.element_handle(), timeout=8000); b.dispatch_event("click")
         return True
     return False
+def filmGec(p):   # çizgiden her soruya atlayıp cevaplar, sonra son sahneyi oynatır
+    A = json.load(open(f"{KOK}/film/{KONU}.json", encoding="utf-8"))["adimlar"]; p.wait_for_selector(".film canvas")
+    for k, a in enumerate(A):
+        if a.get("sor"): p.click(f"[data-fk='{k}']"); p.click(f".film-soru [data-fs='{a['sor']['dogru']}']"); p.wait_for_selector(".film-ileri")
+    p.click(f"[data-fk='{len(A) - 1}']"); p.wait_for_selector(".hk-film ~ .iz-son [data-hk-ileri]", timeout=40000); p.click(".hk-film ~ .iz-son [data-hk-ileri]")
 def ls(p, k): return p.evaluate("k => JSON.parse(localStorage.getItem(k))", f"ela7:{KOD}:{k}")
 def ac(p, h): p.goto("about:blank"); p.goto(f"http://localhost:8765/{KOD}/#{h}")
 with sync_playwright() as pw:
@@ -50,6 +58,7 @@ with sync_playwright() as pw:
     p.locator("[data-hkgit]").last.click(); ok("Bölümler görülmeden 'bitti' sayılmaz", "Bakmadığın bölüm" in p.inner_text("#hkBox") and ls(p, f"hizli-bitti:{KONU}") is None)
     p.click("[data-hk-git]"); atlanan = 0
     for i in range(N):
+        if i == FILM: filmGec(p); continue
         if V:
             p.wait_for_selector(".iz-soru:not([hidden])", timeout=90000)
             if i == 1: resim(p, "2-soru"); g = p.evaluate("(() => { const s = document.querySelector('.iz-sahne').getBoundingClientRect(), q = document.querySelector('.iz-soru').getBoundingClientRect(); return [s.top, s.bottom, q.top, q.bottom, s.right <= q.left + 1]; })()"); ok("Soru animasyonun yanında (kaydırma gerekmez)", g[4] and g[3] < 768, str(g))
@@ -76,10 +85,10 @@ with sync_playwright() as pw:
     p.wait_for_selector(".hk-son")
     if atlanan: print(f"   (bilgi) {atlanan} yazma/nokta sorusu testte atlandı"); p.evaluate(f"localStorage.setItem('ela7:{KOD}:hizli-bitti:{KONU}', JSON.stringify({{t:'2026-12-24',kez:1,ilk:1,toplam:1}}))"); 
     else:
-        h = ls(p, f"hizli-bitti:{KONU}"); ok("Bitti: 'Ödeve hazırsın', kayıt ve ⚡ işareti", "Ödeve hazırsın" in p.inner_text(".hk-son") and h and h["toplam"] == N, str(h))
+        h = ls(p, f"hizli-bitti:{KONU}"); ok("Bitti: 'Ödeve hazırsın', kayıt ve ⚡ işareti", "Ödeve hazırsın" in p.inner_text(".hk-son") and h and h["toplam"] == SORU, str(h))
         p.wait_for_timeout(100); ok("Menüde ⚡", p.locator(f"#yan .topic[data-id={KONU}] .tik-hizli").count() == 1)
     resim(p, "6-son")
-    if V: ok("İzle ilerlemesi yazıldı (Öğren'de yeniden zorunlu değil)", ls(p, f"izle:{KONU}") == -1)
+    if V: ok("İzle ilerlemesi yazıldı (Öğren'de yeniden zorunlu değil)", ls(p, f"izle:{KONU}") == (-1 if FILM < 0 else FILM))
     ok("Öğren bitti yazılmadı", ls(p, f"ogren-bitti:{KONU}") is None)
     p.click("[data-hk-test]"); p.wait_for_selector("[data-tab=test][aria-selected=true]"); ok("'Testi çöz' → Detaylı'da Test açık (kilit kalktı)", "Önce Öğren" not in p.inner_text("#panel"))
     ol = p.evaluate("""() => new Promise(r => { const q = indexedDB.open('ela7kayit'); q.onsuccess = () => { const t = q.result.transaction('olaylar').objectStore('olaylar').getAll(); t.onsuccess = () => r(t.result); }; })""")
