@@ -1,6 +1,6 @@
 # Fen u7k1 — Besin Zinciri ve Besin Ağı · İzle verisi (2. kitap s. 132–137)
 # Kaynak: Kerem'in günlüğü (yaprak, tırtıl, serçe) s. 132; besin zinciri, üretici, tüketici, ayrıştırıcı s. 133; ok yönü, ot–çekirge–kuş–tilki, öğle yemeği, otçul/etçil/hepçil s. 134; besin ağı s. 137.
-# Besin ağındaki canlılar Görsel 7.1.3'ten seçildi (kuş, yılan, tilki, şahin, çekirge, fare, tavşan, ot); hangi okların çizildiği metinde yok, beslenme ilişkileri genel bilgiyle ve sadeleştirilerek çizildi.
+# Besin ağındaki canlılar Görsel 7.1.3'ten seçildi (kuş, yılan, tilki, şahin, çekirge, fare, tavşan, ot); oklar görseldeki gibi (25 Aralık 2026'da PDF'le karşılaştırıldı). Sadelik için baykuş, kurbağa ve tavşan → şahin oku çizilmedi.
 import os, runpy
 Y = runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "_canli.py")); globals().update({k: v for k, v in Y.items() if not k.startswith("__")})
 
@@ -39,7 +39,7 @@ S3 = svg("Öğle yemeğindeki besin zincirleri",
 
 # ---------- 4. bölüm: besin ağı ----------
 AG = {"ot": (OT, 200, 252, "ot"), "cekirge": (CEKIRGE, 66, 186, "çekirge"), "fare": (FARE, 200, 176, "fare"), "tavsan": (TAVSAN, 334, 186, "tavşan"),
-      "kus": (KUS, 66, 104, "kuş"), "yilan": (YILAN, 200, 96, "yılan"), "tilki": (TILKI, 334, 104, "tilki"), "sahin": (SAHIN, 133, 34, "şahin")}
+      "kus": (KUS, 66, 108, "kuş"), "yilan": (YILAN, 118, 38, "yılan"), "tilki": (TILKI, 334, 104, "tilki"), "sahin": (SAHIN, 232, 38, "şahin")}
 R = 25
 
 
@@ -50,11 +50,11 @@ def bag(a, b, renk=SARI):
 
 def dugum(k):
     ic, x, y, ad = AG[k]; sag = x >= 200 or k == "sahin"
-    return g(k, daire(ic, x, y, R, .7) + T(x + (R + 5 if sag and x < 300 else (-(R + 5) if x > 300 else R + 5)), y + 5, ad, 13.5, "#fff", "end" if x > 300 else "start"), True, True)
+    return g(k, daire(ic, x, y, R, .7) + T(x + (R + 5 if sag and x < 300 else (-(R + 5) if x > 300 else R + 5)), y + 5, ad, 13.5, "#fff", "end" if x > 300 else "start") if k not in ("kus", "yilan") else daire(ic, x, y, R, .7) + T(x - R - 5, y + 5, ad, 13.5, "#fff", "end"), True, True)
 
 
 S4 = svg("Çayırdaki besin ağı",
-    g("z1", bag("ot", "cekirge") + bag("cekirge", "kus") + bag("kus", "sahin")) + g("z2", bag("ot", "fare", YES) + bag("fare", "yilan", YES) + bag("yilan", "sahin", YES))
+    g("z1", bag("ot", "cekirge") + bag("cekirge", "kus") + bag("kus", "yilan") + bag("yilan", "sahin")) + g("z2", bag("ot", "fare", YES) + bag("fare", "sahin", YES))
     + g("z3", bag("ot", "tavsan", MAVI) + bag("tavsan", "tilki", MAVI)) + g("z4", bag("fare", "tilki", KIR))
     + "".join(dugum(k) for k in AG))
 
@@ -99,15 +99,15 @@ IZLE = {
          "sor": {"soru": "İnek ot yedi, sen de ineğin sütünü içtin. Sen kaçıncı tüketicisin?", "secenekler": ["Birincil", "İkincil"], "dogru": 1, "ipucu": "Kuzunun zincirini anlatan cümleyi hatırla."}},
         {"baslik": "Zincirler birleşince", "sahne": S4,
          "adimlar": [
-             {"s": "Bir çayırdayız. Otu çekirge, çekirgeyi kuş, kuşu da şahin yer. Bu, bir zincir.", "ac": ["ot", "cekirge", "kus", "sahin", "z1"], "vurgu": ["z1"], "isaret": "cekirge"},
-             {"s": "Otu fare de yer. Fareyi yılan, yılanı şahin yer. İşte ikinci zincir.", "ac": ["fare", "yilan", "z2"], "vurgu": ["z2"], "isaret": "yilan"},
+             {"s": "Bir çayırdayız. Otu çekirge, çekirgeyi kuş, kuşu yılan, yılanı da şahin yer. Bu, bir zincir.", "ac": ["ot", "cekirge", "kus", "yilan", "sahin", "z1"], "vurgu": ["z1"], "isaret": "cekirge"},
+             {"s": "Otu fare de yer. Fareyi de şahin yer. İşte ikinci zincir.", "ac": ["fare", "z2"], "vurgu": ["z2"], "isaret": "fare"},
              {"s": "Tavşan da ot yer, tilki de tavşanı. Üstelik tilki fareyi de yer!", "ac": ["tavsan", "tilki", "z3", "z4"], "vurgu": ["z3", "z4"], "isaret": "tilki"},
              {"s": "Demek ki bir canlı, birden çok canlıya besin olabilir.", "vurgu": ["ot"], "isaret": "ot"},
              {"s": "Birden çok besin zincirinden oluşan bu yapıya besin ağı denir.", "vurgu": ["z1", "z2", "z3", "z4"], "isaret": None},
              {"s": "Akılda kalsın: Canlılar tek bir zincirde beslenmez.", "vurgu": ["z1", "z2"], "isaret": None}],
          "ozet": [1, 2, 4],
-         "ara": {"sonra": 2, "soru": "Hem yılanın hem tilkinin besini hangisi? Dokun.", "hedef": "fare", "dokun": ["cekirge", "fare", "tavsan"], "yanlis": "Oklar bu canlıdan hem yılana hem tilkiye gidiyor."},
-         "sor": {"soru": "Kuşla da yılanla da beslenen canlı hangisi? Dokun.", "hedef": "sahin", "ad": "Şahin", "ipucu": "Kuştan ve yılandan çıkan okları izle."}},
+         "ara": {"sonra": 2, "soru": "Hem farenin hem tavşanın besini hangisi? Dokun.", "hedef": "ot", "dokun": ["ot", "cekirge", "kus"], "yanlis": "Oklar bu canlıdan hem fareye hem tavşana gidiyor."},
+         "sor": {"soru": "Fareyle de yılanla da beslenen canlı hangisi? Dokun.", "hedef": "sahin", "ad": "Şahin", "ipucu": "Fareden ve yılandan çıkan okları izle."}},
     ],
     "kartlar": {
         "Besin Zinciri": {"bolum": 0, "kadar": 5, "vurgu": ["ok1", "ok2"], "klip": [3, 6]},
