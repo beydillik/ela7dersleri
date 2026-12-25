@@ -108,3 +108,4 @@ IZLE = {
         "Görünen Yer": {"bolum": 3, "kadar": 3, "vurgu": ["hayalet-d"], "klip": [1, 3]},
     },
 }
+IZLE["sesHazir"] = True   # Kemal animasyonu onayladı (25 Aralık 2026)

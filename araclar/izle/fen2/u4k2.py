@@ -111,3 +111,4 @@ IZLE = {
         "Prizma": {"bolum": 3, "kadar": 4, "vurgu": ["prizma"], "klip": [0, 4]},
     },
 }
+IZLE["sesHazir"] = True   # Kemal animasyonu onayladı (25 Aralık 2026)
