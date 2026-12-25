@@ -39,7 +39,7 @@ for k in sec:
             for alan in ("aciklama", "ek", "ornekTr"):
                 e = kart.get(x["ad"], {}).get(alan, x.get(alan) or ""); t = re.sub(r"\s*\((?:SB |WB )?s\.\s?\d[^()]*\)", "", e)
                 if t != e: kart.setdefault(x["ad"], {})[alan] = t
-                if re.search(r"\bKitap(ta|taki|ı|ın)?\b|\(s\.", t): h(f"{x['ad']}: {alan} içinde kaynak notu kaldı: {t}")
+                if re.search(r"\bKitap(ta|taki|ı)?\b|\bKitabın\b|\bWorkbook|\((?:SB |WB )?s\.", t): h(f"{x['ad']}: {alan} içinde kaynak notu kaldı: {t}")
     for ad, a in v["ara"].items():
         if ad not in KV: h(f"kavram yok: {ad}"); continue
         yer, soru, cum = a[:3]; P = re.findall(r"\{(\+?)([^}]+)\}", cum)

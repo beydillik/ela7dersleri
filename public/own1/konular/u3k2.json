@@ -801,5 +801,56 @@
    "kavram": "whisper"
   }
  ],
- "testSoru": 9
+ "testSoru": 9,
+ "hizli": {
+  "kart": {
+   "describe": {
+    "aciklama": "Biri ya da bir şey nasıldır, onu sözle anlatmak: tarif etmek, betimlemek. Tanımı: {{say what someone or something is like}}.",
+    "ornekTr": "Luis'ten yaşadığı yeri tarif etmesini istedim.",
+    "ara": {
+     "yer": "a",
+     "soru": "Kediyi tarif eden cümle hangisi? Dokun.",
+     "cumle": "{We lost our cat last night.} {+It's small and grey, with a white nose.} {Please call us.}"
+    }
+   },
+   "interpret": {
+    "aciklama": "Konuşulanı o anda başka bir dile çevirmek: sözlü çeviri yapmak. Tanımı: {{say what someone's saying in another language}}.",
+    "ornekTr": "Bir kadın başkanın konuşmasını sözlü olarak çeviriyordu."
+   },
+   "post": {
+    "aciklama": "Bir bloga ya da internet sitesine bir şey koymak: paylaşmak, göndermek. Tanımı: {{put something on a blog or website}}.",
+    "ornekTr": "Ablam sosyal medyada çok mesaj paylaşır.",
+    "ara": {
+     "yer": "a",
+     "soru": "İnternette paylaştığı şey hangisi? Dokun.",
+     "cumle": "Selin wrote {a poem}, made {a cake} and posted {+a short video}."
+    }
+   },
+   "translate": {
+    "ek": "{{translate into}}: ...diline çevirmek. Makineler 1950'lerde yazıyı çevirebiliyordu ({{translate}}) ama konuşmayı çeviremiyordu ({{interpret}}).",
+    "ornekTr": "Bu talimatlar Fransızca. Onları bana çevirecek birine ihtiyacım var.",
+    "ara": {
+     "yer": "a",
+     "soru": "Yazıyı çeviren kim? Dokun.",
+     "cumle": "{+Ali} translated the letter, {Selin} interpreted the speech, and {Mert} posted a photo."
+    }
+   },
+   "shout": {
+    "ornekTr": "Sadece çok kızgın olduğumda bağırırım."
+   },
+   "whisper": {
+    "ornekTr": "Adamın Helen'in kulağına bir şey fısıldadığını gördüm."
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "{{translate}} {yazıyı|konuşmayı} çevirmek · {{interpret}} konuşmayı çevirmek."
+   },
+   {
+    "i": 2,
+    "c": "{{describe}} {tarif etmek|çevirmek} · {{post}} internette paylaşmak."
+   }
+  ]
+ }
 }

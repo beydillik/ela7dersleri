@@ -51,7 +51,8 @@
   // Roma rakamlı hükümdar adları: "I. Murad" → "Birinci Murad" (Edge/Piper sesleri yanlış okuyordu; Kemal, 5 Aralık 2026)
   const ROMA_SIRA = { I: "Birinci", II: "İkinci", III: "Üçüncü", IV: "Dördüncü", V: "Beşinci", VI: "Altıncı", VII: "Yedinci", VIII: "Sekizinci", IX: "Dokuzuncu", X: "Onuncu", XI: "On birinci", XII: "On ikinci" };
   const BIRIM_SOZ = { m: "metre", dm: "desimetre", cm: "santimetre", mm: "milimetre", dL: "desilitre", cL: "santilitre", mL: "mililitre" };
-  const mathSay = s => String(s)
+  const noktaSay = s => S.ders && !/^mat/.test(S.ders.kod) ? s.replace(/\s·(?=\s|$)/g, ",") : s;   // "·" yalnız Matematik'te "çarpı"; öteki derslerde ayraçtır (25 Aralık 2026)
+  const mathSay = s => noktaSay(String(s))
     .replace(/\s*\((?:SB |WB )?s\.\s?\d[^)]*\)/g, "")   // sayfa notu sesli okunmaz (5 Aralık 2026)
     .replace(/(^|[\s("“])(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.(?=\s+[A-ZÇĞİÖŞÜ])/g, (m, o, r) => o + ROMA_SIRA[r])
     .replace(/(\d*),(\d*)\[\[d:(\d+)\]\]/g, (m, a, b, c) => `${a || "0"} virgül ${b ? b + " " : ""}devreden ${c}`).replace(/\[\[d:(\d+)\]\]/g, " devreden $1")

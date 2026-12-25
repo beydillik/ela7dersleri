@@ -760,5 +760,60 @@
    "kavram": "work out"
   }
  ],
- "testSoru": 9
+ "testSoru": 9,
+ "hizli": {
+  "kart": {
+   "go jogging": {
+    "ek": "Geçmiş hâli {{went jogging}}. Soru: {{Do you ever go jogging?}}",
+    "ornekTr": "Bazı astronotlar koşuya çıkıyor!"
+   },
+   "warm up": {
+    "aciklama": "Isınmak. Tanımı: {{to exercise gently before doing sport}}: spordan önce hafifçe egzersiz yapmak.",
+    "ek": "Koşmadan önce, özellikle soğuk havada ısın.",
+    "ornekTr": "Koşuya çıkmadan önce mutlaka ısın.",
+    "ara": {
+     "yer": "a",
+     "soru": "Hangi iş spordan önce yapılmış? Dokun.",
+     "cumle": "First we {+warmed up}, then we {played basketball}, and finally we {had a shower}."
+    }
+   },
+   "sweat": {
+    "ek": "Spor yapınca terleriz.",
+    "ornekTr": "Egzersiz yaparken çok terler.",
+    "ara": {
+     "yer": "a",
+     "soru": "Hangisini yapınca çok terleriz? Dokun.",
+     "cumle": "{We watch a film.} {+We run up a hill in the sun.} {We drink cold water.}"
+    }
+   },
+   "get enough sleep": {
+    "ek": "{{enough}} = yeterli. Herkesin yeterince uyuması gerekir. {{enough}}'u Konu 3'te ayrıca öğreneceğiz.",
+    "ornekTr": "Hepimizin yeterince uyuması gerekir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Yeterince uyumuş olan kim? Dokun.",
+     "cumle": "{Ali} slept for three hours, {+Selin} slept for nine hours, and {Mert} slept for four hours."
+    }
+   },
+   "train": {
+    "ornekTr": "Astronotlar Dünya'da çok antrenman yapar."
+   },
+   "work out": {
+    "ornekTr": "Uzay istasyonunda 188 gün yaşadı ve her gün en az iki saat egzersiz yaptı."
+   },
+   "relax": {
+    "ornekTr": "Stres olunca uzaydan güzel gezegenimizin muhteşem manzarasının tadını çıkararak rahatlıyorlar."
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Spordan {önce|sonra} {{warm up}}: ısın."
+   },
+   {
+    "i": 3,
+    "c": "{{relax}} {rahatla|terle} · {{get enough sleep}} yeterince uyu."
+   }
+  ]
+ }
 }

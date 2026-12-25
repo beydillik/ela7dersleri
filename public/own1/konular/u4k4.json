@@ -899,5 +899,69 @@
    "kavram": "protein"
   }
  ],
- "testSoru": 10
+ "testSoru": 10,
+ "hizli": {
+  "kart": {
+   "carbohydrates": {
+    "ek": "Tanımı: {{We get most of our energy from these. You find them in bread and pasta.}}",
+    "ornekTr": "Karbonhidratlar bize hareket etmek için gereken enerjiyi verir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Karbonhidratı bol olan yiyecek hangisi? Dokun.",
+     "cumle": "For lunch, we had {+pasta}, {a tomato} and {some cheese}."
+    }
+   },
+   "fat": {
+    "ek": "Dengeli bir beslenmede biraz yağ da olmalı: {{A balanced diet ought to include some fat.}}",
+    "ornekTr": "Hamburger, dondurma ve çikolatada çok yağ vardır."
+   },
+   "fibre": {
+    "ek": "Örnek: {{Lots of fibre is good for the stomach and travels through the body quickly.}}",
+    "ornekTr": "Bol protein ve lif içeren dengeli bir beslenmeye çalışırım."
+   },
+   "vitamins": {
+    "ek": "Örnek: {{Fruit and vegetables contain a lot of vitamins A and C.}} {{Bananas have got a lot of vitamins.}}",
+    "ornekTr": "Ben sık sık hasta oluyor gibi. Bence daha çok vitamine ihtiyacı var."
+   },
+   "dairy products": {
+    "ek": "Tanımı: {{These foods usually come from milk.}}",
+    "ornekTr": "Doktoru ona süt ya da peynir gibi süt ürünleri yememesini söyledi.",
+    "ara": {
+     "yer": "a",
+     "soru": "Sütten yapılan yiyecek hangisi? Dokun.",
+     "cumle": "There are {two oranges}, {+some yoghurt} and {a loaf of bread} in the kitchen."
+    }
+   },
+   "calories": {
+    "ek": "Tanımı: {{We count these to find out how much energy there is in our food.}} Çok antrenman yapan daha çok kaloriye ihtiyaç duyar.",
+    "ornekTr": "Çok antrenman yapıyorsan daha çok kalori yemen gerekir."
+   },
+   "nutrition": {
+    "ek": "Tanımı: {{Nutrition is the food we eat and how our body uses it.}}",
+    "ornekTr": "Bir maratona hazırlanıyorsan iyi beslenme önemlidir."
+   },
+   "a balanced diet": {
+    "ek": "Tanımı: {{A balanced diet is eating a good variety of healthy food.}} Karttaki tabak gibi: her gruptan biraz.",
+    "ornekTr": "Bol protein ve lif içeren dengeli bir beslenmeye çalışırım.",
+    "ara": {
+     "yer": "a",
+     "soru": "Dengeli beslenen kim? Dokun.",
+     "cumle": "{Ali} only eats chips and {Mert} only eats sweets, but {+Ece} eats fish, vegetables, fruit and bread."
+    }
+   },
+   "protein": {
+    "ornekTr": "Protein vücudumuzun büyümesine, sağlıklı ve güçlü olmasına yardım eder."
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "{{carbohydrates}} {enerji|sindirim} · {{protein}} büyüme ve güç."
+   },
+   {
+    "i": 2,
+    "c": "{{vitamins}} meyve ve sebzede · {{dairy products}} {sütten|etten} yapılanlar."
+   }
+  ]
+ }
 }

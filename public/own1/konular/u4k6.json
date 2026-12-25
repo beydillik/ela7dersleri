@@ -1072,5 +1072,58 @@
    "kavram": "Have you tried + -ing?"
   }
  ],
- "testSoru": 10
+ "testSoru": 10,
+ "hizli": {
+  "kart": {
+   "How about + -ing?": {
+    "ek": "{{How about go}} denmez; {{How about going}}.",
+    "ornekTr": "Koşuya çıkmaya ne dersin?",
+    "ara": {
+     "yer": "a",
+     "soru": "Öneri yapan cümle hangisi? Dokun.",
+     "cumle": "{I'm bored at home.} {+How about playing chess?} {Is it raining outside?}"
+    }
+   },
+   "You could always/just …": {
+    "ek": "Örnek: {{You could just go for a walk.}} {{You could always ask your mum or dad.}} {{would}} değil, {{could}}!",
+    "ornekTr": "Her zaman annenden ya da babandan yardım isteyebilirsin."
+   },
+   "Have you tried + -ing?": {
+    "ek": "Örnek: {{Have you ever tried sitting with a cat or walking a dog when you're stressed?}}",
+    "ornekTr": "Evde sağlıklı atıştırmalıklar yapmayı denedin mi?"
+   },
+   "Why don't you …?": {
+    "ek": "{{Why not you}} denmez; {{Why don't you}}. Örnek: {{Why don't you look online for a therapy pet centre near you?}}",
+    "ornekTr": "Neden internette fikir aramıyorsun?",
+    "ara": {
+     "yer": "a",
+     "soru": "Önerilen iş hangisi? Dokun.",
+     "cumle": "You {can't sleep} and you {feel tired}. Why don't you {+turn off your phone}?"
+    }
+   },
+   "Make sure you …": {
+    "ek": "{{do sure}} değil, {{make sure}}!",
+    "ornekTr": "Ama mutlaka sakin bir şey dinle.",
+    "ara": {
+     "yer": "a",
+     "soru": "Mutlaka yapılması gereken iş hangisi? Dokun.",
+     "cumle": "You can {take photos} or {buy a snack}, but make sure you {+bring your ticket}."
+    }
+   },
+   "I recommend + -ing": {
+    "ek": "Örnek: {{I can recommend trying a therapy dog.}} ({{to try}} değil, {{trying}}.)",
+    "ornekTr": "Ayrıca evde her zaman yeterince meyve bulundurmanı tavsiye ederim."
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "{{-ing}} alanlar: {{{How about|Why don't you} going ...?}} · {{Have you tried making ...?}} · {{I recommend having ...}}"
+   },
+   {
+    "i": 1,
+    "c": "Yalın fiil alanlar: {{Why don't you look ...?}} · {{You could always ask ...}} · {{{Make sure you|I recommend} listen ...}}"
+   }
+  ]
+ }
 }

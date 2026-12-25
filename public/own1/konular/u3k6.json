@@ -1188,5 +1188,63 @@
    "kavram": "past simple"
   }
  ],
- "testSoru": 12
+ "testSoru": 12,
+ "hizli": {
+  "kart": {
+   "past simple": {
+    "ek": "Örnek: {{I went to Liverpool in June.}} (şimdi temmuz; iş bitti). {{They began the exam two minutes ago.}}",
+    "ornekTr": "Biri Elfçe bir şaka yaptı!",
+    "ara": {
+     "yer": "a",
+     "soru": "Bitmiş, zamanı belli iş hangi cümlede? Dokun.",
+     "cumle": "{I've had this bag for years.} {+I lost my keys yesterday.} {I'm learning to cook.}"
+    }
+   },
+   "present perfect": {
+    "ek": "Örnek: {{I've been to Liverpool.}} (ne zaman olduğu söylenmiyor). {{She's wanted to ask you a question for a few days.}} (hâlâ istiyor).",
+    "ornekTr": "Onu yaklaşık beş yıldır çalışıyorum.",
+    "ara": {
+     "yer": "a",
+     "soru": "Hâlâ süren durum hangi cümlede? Dokun.",
+     "cumle": "{+Ece has had a cat since 2019.} {Mert had a cat in 2010.} {Ali lost his cat last week.}"
+    }
+   },
+   "all my life": {
+    "ek": "Anlamı: {{since I was born}}. {{all his life}}: bütün hayatı boyunca.",
+    "ornekTr": "Bütün hayatım boyunca hiç çok kendinden emin ya da sosyal biri olmadım."
+   },
+   "over the last few years": {
+    "aciklama": "Son birkaç yılda, son zamanlarda. Anlamı: {{recently}}. Genelde present perfect ile kullanılır.",
+    "ek": "",
+    "ornekTr": "Son birkaç yılda birkaç şey öğrendim; şimdi eskisinden çok daha iyi iletişim kurabiliyorum."
+   },
+   "before / later on": {
+    "ek": "Anlamları: {{before}} = {{earlier}}; {{later on}} = {{after some time has passed}}. Örnek: {{Before, I didn't use to think about intonation.}}",
+    "ornekTr": "Tabii ki söylemek istediğini söyle ama sonra karşındakinin ne düşündüğünü öğrenmek için soru sor.",
+    "ara": {
+     "yer": "a",
+     "soru": "En son yapılan iş hangisi? Dokun.",
+     "cumle": "We {cooked some pasta} and {ate it}. Later on, we {+went for a walk}."
+    }
+   },
+   "these days / soon": {
+    "ek": "Anlamları: {{these days}} = {{at the moment}}; {{soon}} = {{in the very near future}}. Örnek: {{you'll soon be able to see the difference}}.",
+    "ornekTr": "Bu, dünyanın bu kadar ciddi bir yer olabildiği bugünlerde özellikle önemli."
+   },
+   "Have you ever …? / Did you …?": {
+    "ek": "{{Have you ever told a lie?}} – {{Yes, I have.}} – {{Who did you tell the lie to?}} {{Why did you tell it?}}",
+    "ornekTr": "Hiç yalan söyledin mi?"
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Bitti, zamanı {belli|belli değil} → {{past simple}}: {{I went to Liverpool in June.}}"
+   },
+   {
+    "i": 3,
+    "c": "Önce {{Have you ever ...?}}, sonra ayrıntı {{When {did|have} you ...?}}"
+   }
+  ]
+ }
 }

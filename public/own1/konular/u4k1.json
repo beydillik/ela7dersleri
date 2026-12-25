@@ -734,5 +734,56 @@
    "kavram": "have a fever"
   }
  ],
- "testSoru": 8
+ "testSoru": 8,
+ "hizli": {
+  "kart": {
+   "get ill": {
+    "aciklama": "Hasta olmak. Tanımı: {{to become sick}}.",
+    "ornekTr": "En son ne zaman hasta oldun?"
+   },
+   "have a fever": {
+    "ek": "Geçmiş hâli {{had a fever}}. Hasta böyle der: {{I'm really hot and I feel terrible.}}",
+    "ornekTr": "Çok sıcak. Eminim ateşi var.",
+    "ara": {
+     "yer": "a",
+     "soru": "Ateşi olan kim? Dokun.",
+     "cumle": "{Ece} has a headache, {+Ali} has a fever, and {Mert} has a broken arm."
+    }
+   },
+   "sneeze": {
+    "ek": "Geçmiş hâli {{sneezed}}. Örnek: {{Imagine sneezing in space!}} (Uzayda hapşırmayı düşün!)",
+    "ornekTr": "Gözlerin açıkken hapşıramayacağın doğru mu?"
+   },
+   "get better": {
+    "aciklama": "İyileşmek. Tanımı: {{to stop feeling ill}}.",
+    "ornekTr": "Hasta olduğuna üzüldüm. Umarım yakında iyileşirsin.",
+    "ara": {
+     "yer": "a",
+     "soru": "Artık hasta olmadığını hangi cümle anlatıyor? Dokun.",
+     "cumle": "{I got ill on Sunday.} {I stayed in bed for two days.} {+I got better on Wednesday.}"
+    }
+   },
+   "cough": {
+    "ornekTr": "Göğsün ağrıyor mu? Çok öksürüyorsun."
+   },
+   "get stressed": {
+    "ornekTr": "Sınavların için stres yapma, rahatla, iyi olacaksın!",
+    "ara": {
+     "yer": "a",
+     "soru": "Hangi durum bizi strese sokar? Dokun.",
+     "cumle": "{+You can't find your passport at the airport.} {You're lying on the beach.} {You're eating ice cream.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "{{get stressed}} stres olmak; zıddı {{{relax|get ill}}}."
+   },
+   {
+    "i": 3,
+    "c": "Geçmiş: {{got ill}}, {{{had|has} a fever}}, {{got better}}."
+   }
+  ]
+ }
 }

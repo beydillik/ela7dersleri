@@ -1153,5 +1153,62 @@
    "kavram": "too + adjective"
   }
  ],
- "testSoru": 11
+ "testSoru": 11,
+ "hizli": {
+  "kart": {
+   "too + adjective": {
+    "ek": "Örnek: {{The list is too long.}} Soru listesi o kadar uzun ki hepsi cevaplanamıyor. Dikkat: {{too}} ile {{very}} aynı değil! {{very}} sadece güçlendirir: {{I'm very happy.}} ({{I'm too happy}} değil.)",
+    "ornekTr": "Liste hepsini cevaplamak için fazla uzun.",
+    "ara": {
+     "yer": "a",
+     "soru": "Çorbanın içilemediğini hangi cümle anlatıyor? Dokun.",
+     "cumle": "{This soup is very hot, and I love it.} {+This soup is too hot to eat.} {This soup isn't hot.}",
+     "yanlis": "{{too}} varsa bir şey olmuyor."
+    }
+   },
+   "too many": {
+    "ek": "Sayılabilen isimler: {{changes, exams, games, options}}. Örnek: {{Too many changes from day to night make it difficult to know when to sleep.}}",
+    "ornekTr": "Çok fazla seçenek vardı. Ne seçeceğimi bilemedim!"
+   },
+   "too much": {
+    "ek": "Sayılamayan isimler: {{work, time, noise, chocolate}}. Örnek: {{Too much work isn't good for anyone.}}",
+    "ornekTr": "Çok fazla gürültü vardı ve uyuyamadım.",
+    "ara": {
+     "yer": "a",
+     "soru": "Hangisinin önüne {{too much}} gelir? Dokun.",
+     "cumle": "{cars} · {+sugar} · {questions}",
+     "yanlis": "Sayılamayan isim arıyoruz."
+    }
+   },
+   "a few": {
+    "ek": "Örnek: {{This can happen in just a few weeks!}} {{weeks}} sayılabilir.",
+    "ornekTr": "Cevaplamam gereken birkaç mesajım var."
+   },
+   "a little": {
+    "ek": "Örnek: {{We all need a little fun!}} {{fun}} sayılamaz.",
+    "ornekTr": "Televizyon izlemek için biraz vaktim var ama çok değil.",
+    "ara": {
+     "yer": "a",
+     "soru": "Az miktarda olan yiyecek hangisi? Dokun.",
+     "cumle": "There's {lots of bread} and {too much rice}, but only {+a little cheese}."
+    }
+   },
+   "adjective + enough": {
+    "ornekTr": "Astronot olacak kadar büyük müsün?"
+   },
+   "enough + noun": {
+    "ornekTr": "İki takım kuracak kadar oyuncumuz var."
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Sayılamayan: {{a little}} · {{too {much|many}}} · {{enough}}."
+   },
+   {
+    "i": 2,
+    "c": "{{too}} + sıfat: {{too long}} · sıfat + {{enough}}: {{{old enough|enough old}}}."
+   }
+  ]
+ }
 }

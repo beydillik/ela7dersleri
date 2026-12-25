@@ -1057,5 +1057,54 @@
    "kavram": "since"
   }
  ],
- "testSoru": 10
+ "testSoru": 10,
+ "hizli": {
+  "kart": {
+   "for": {
+    "ek": "{{for hours}}, {{for ten years}}, {{for a long time}}, {{for ages}}. Kural: {{We use for with periods of time.}}",
+    "ornekTr": "Yaklaşık altı aydır burada yaşıyorum.",
+    "ara": {
+     "yer": "a",
+     "soru": "Ne kadar sürdüğünü hangi parça söylüyor? Dokun.",
+     "cumle": "{My aunt} has worked {in Ankara} {+for three years}."
+    }
+   },
+   "since": {
+    "ek": "{{since 1 pm}}, {{since 2015}}, {{since June}}, {{since this morning}}. {{since}} belirli bir zamandan söz ederken kullanılır.",
+    "ornekTr": "2009'dan beri en iyi arkadaşız.",
+    "ara": {
+     "yer": "a",
+     "soru": "Başlangıç zamanını hangi parça söylüyor? Dokun.",
+     "cumle": "{My parents} have had {this car} {+since May}."
+    }
+   },
+   "since + cümle": {
+    "ek": "{{since}}'ten sonraki cümle geçmiş zamandadır: {{since I was seven}}, {{since we started school}}, {{since he woke up}}.",
+    "ornekTr": "Küçüklüğümden beri dilleri seviyorum."
+   },
+   "How long have you …?": {
+    "ek": "Cevapta {{for}} ya da {{since}} kullanılır: {{How long have you known Greg?}} – {{I've known him since 2012.}}",
+    "ornekTr": "Ne kadar zamandır Elfçe çalışıyorsun?"
+   },
+   "haven't / hasn't … for / since": {
+    "ek": "Kural aynı: süre {{for}}, başlangıç {{since}}. {{I haven't eaten anything since this morning.}}",
+    "ornekTr": "Üç yıldır Manchester'da yaşamıyor.",
+    "ara": {
+     "yer": "a",
+     "soru": "Uzun süredir yapılmayan iş hangi cümlede? Dokun.",
+     "cumle": "{I visit my grandma every Sunday.} {+I haven't visited my aunt since last summer.} {I'm going to the park now.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Süre → {{for}}: {{for hours}}, {{for {ten years|Monday}}}, {{for ages}}."
+   },
+   {
+    "i": 1,
+    "c": "Başlangıç → {{since}}: {{since 1 pm}}, {{since 2015}}, {{since {this morning|two hours}}}."
+   }
+  ]
+ }
 }

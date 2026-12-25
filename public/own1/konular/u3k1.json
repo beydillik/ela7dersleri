@@ -716,5 +716,50 @@
    "kavram": "wave"
   }
  ],
- "testSoru": 8
+ "testSoru": 8,
+ "hizli": {
+  "kart": {
+   "smile": {
+    "ek": "{{smile at someone}}: birine gülümsemek. Herkes gülümsemeyi anlar.",
+    "ornekTr": "Birine gülümsediğinde herkes anlar."
+   },
+   "greet": {
+    "ornekTr": "O geldiğinde onu havalimanında karşıladım.",
+    "ara": {
+     "yer": "a",
+     "soru": "Yeni komşuları karşılayan kim? Dokun.",
+     "cumle": "{+Grandpa} greeted the new neighbours, {my sister} was sleeping, and {Dad} was cooking."
+    }
+   },
+   "gesture": {
+    "ornekTr": "Başparmak yukarı işareti 'güzel' anlamına gelen bir jesttir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Jest olan hareket hangi cümlede? Dokun.",
+     "cumle": "{She ate a sandwich.} {+She put a finger on her lips.} {She slept for an hour.}"
+    }
+   },
+   "shake hands": {
+    "ornekTr": "Onlarla el sıkışmak istedim."
+   },
+   "wave": {
+    "ornekTr": "Misafirleri gidince, el sallayıp vedalaşmak için dışarı çıktılar.",
+    "ara": {
+     "yer": "a",
+     "soru": "Hangi durumda el sallarız? Dokun.",
+     "cumle": "{We're doing an exam.} {We're cooking dinner.} {+Our friends are leaving on a bus.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "{{greet}} {selamlamak|bağırmak} · {{smile}} gülümsemek."
+   },
+   {
+    "i": 3,
+    "c": "Geçmiş: {{greeted}}, {{smiled}}, {{waved}}, {{{shook|shaked} hands}}."
+   }
+  ]
+ }
 }

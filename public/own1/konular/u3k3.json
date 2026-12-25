@@ -1125,5 +1125,58 @@
    "kavram": "can"
   }
  ],
- "testSoru": 11
+ "testSoru": 11,
+ "hizli": {
+  "kart": {
+   "can": {
+    "aciklama": "Şimdiki yeteneği anlatır: -ebilmek. {{can}} bugün bir şeyi yapabildiğimizi söyler.",
+    "ek": "Bütün öznelerle aynı kalır, fiil yalın gelir: {{She can speak}} (NOT {{she cans}}). Olumsuzu {{can't}}: {{Machines can't always understand people when they whisper.}}",
+    "ornekTr": "O İngilizce ve Lehçe konuşabiliyor."
+   },
+   "couldn't": {
+    "ek": "Uzun hâli {{could not}}. Makineler yazıyı çevirebiliyordu ama konuşmayı çeviremiyordu: {{they could not interpret spoken language}}.",
+    "ornekTr": "Üç yaşına kadar konuşamıyordum."
+   },
+   "could": {
+    "ek": "Zaman ifadeleri: {{when I was young}}, {{in the past}}, {{in the 1950s}}. Örnek: {{Many Ancient Romans could speak both Latin and Greek.}}",
+    "ornekTr": "Ta 1950'lerde makineler yazılı metinleri çevirebiliyordu.",
+    "ara": {
+     "yer": "a",
+     "soru": "Geçmişteki yeteneği hangi cümle anlatıyor? Dokun.",
+     "cumle": "{My sister can draw well.} {+My grandpa could draw well.} {I'm drawing a tree now.}"
+    }
+   },
+   "will be able to": {
+    "ek": "Kısa hâli {{'ll be able to}}: {{you'll be able to}}. {{will can}} diye bir şey yoktur.",
+    "ornekTr": "Gelecekte çok daha fazla dilin konuşanlarıyla sohbet edebileceksin.",
+    "ara": {
+     "yer": "a",
+     "soru": "Bugün yapamadığı, ileride yapabileceği iş hangisi? Dokun.",
+     "cumle": "Selin can {ride a bike} and {swim}. In ten years, she'll be able to {+drive a car}."
+    }
+   },
+   "won't be able to": {
+    "ek": "{{won't}} = {{will not}}. Örnek: {{Don't speak too quietly during the presentation tomorrow. People won't be able to hear you.}}",
+    "ornekTr": "Bazı bilim insanları makine çevirisinin insan çevirisinin yerini tamamen alamayacağını söylüyor.",
+    "ara": {
+     "yer": "a",
+     "soru": "Maça gelemeyecek olan kim? Dokun.",
+     "cumle": "{Ali} can come to the match, {+Mert} won't be able to come, and {Ece} will be able to come later."
+    }
+   },
+   "Will … be able to …?": {
+    "ornekTr": "Turistler sözlük ya da rehber olmadan seyahat edebilecek mi?"
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Hepsinden sonra fiil {yalın|-ing ile} gelir: {{can speak}}, {{could read}}, {{will be able to chat}}."
+   },
+   {
+    "i": 3,
+    "c": "Gelecek sorusu: {{{Will|Can} you be able to help me?}}"
+   }
+  ]
+ }
 }

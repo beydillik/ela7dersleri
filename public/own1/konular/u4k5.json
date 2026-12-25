@@ -1031,5 +1031,52 @@
    "kavram": "should"
   }
  ],
- "testSoru": 11
+ "testSoru": 11,
+ "hizli": {
+  "kart": {
+   "shouldn't": {
+    "ek": "{{shouldn't}} = {{should not}}. Örnek: {{Laura shouldn't use her phone before bed.}}",
+    "ornekTr": "Çok fazla kötü karbonhidrat yememeliyiz.",
+    "ara": {
+     "yer": "a",
+     "soru": "Kötü bir fikir olan hangisi? Dokun.",
+     "cumle": "You should {wear a helmet} and {check your bike}, but you shouldn't {+ride at night without lights}."
+    }
+   },
+   "Should I …?": {
+    "ek": "Kısa cevap: {{Yes, you should.}} / {{No, you shouldn't.}} Örnek: {{Should Paula stay at home if she's feeling ill?}}",
+    "ornekTr": "Paula hasta hissediyorsa evde kalmalı mı?"
+   },
+   "What should …?": {
+    "ek": "Örnek ve cevabı: {{What should I do to improve my English?}} — {{You should watch films in English.}}",
+    "ornekTr": "İngilizcemi geliştirmek için ne yapmalıyım?",
+    "ara": {
+     "yer": "a",
+     "soru": "Tavsiye isteyen cümle hangisi? Dokun.",
+     "cumle": "{+Where should I put all these books?} {My room is very small.} {Do you like reading?}"
+    }
+   },
+   "should": {
+    "ornekTr": "Ateşin varsa yatakta kalmalısın.",
+    "ara": {
+     "yer": "a",
+     "soru": "Tavsiye veren cümle hangisi? Dokun.",
+     "cumle": "{You look tired.} {+You should drink some water.} {You were at the gym.}"
+    }
+   },
+   "ought to": {
+    "ornekTr": "Her gün bol meyve ve sebze yemeliyiz."
+   }
+  },
+  "hap": [
+   {
+    "i": 3,
+    "c": "Soru: {{{Should I|I should} ...?}} · {{What should I do?}}"
+   },
+   {
+    "i": 4,
+    "c": "Kısa cevap: {{Yes, you {should|do}.}} / {{No, you shouldn't.}}"
+   }
+  ]
+ }
 }

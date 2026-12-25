@@ -38,7 +38,7 @@ with sync_playwright() as pw:
         if EN and "·" not in a["cumle"]: ok("  Cümle İngilizce sesle okundu", re.sub(r"\{\+?|\}", "", a["cumle"]) in p.evaluate("window.__en"), str(soz[:3]))
         p.click("[data-hk-ileri]"); ok("  Sonra kavram sorusu geldi", p.locator(".hk-soru .q").count() == 1); p.click("[data-hk-geri]"); p.wait_for_timeout(1500); ok("  Geri dönünce cümle yeniden sorulmadı", p.locator(".kart-ara").count() == 0)
     KIS = [i for i, k in enumerate(KV) if set(HZ["kart"].get(k["ad"], {})) - {"ara"}]
-    for i in KIS if EN else KIS[:2]: git(p, i); t = p.inner_text("#hkBox"); ok(f"Kart {i + 1}: kaynak notu Hızlı'da yok", "kitap dışı" not in t and not re.search(r"Kitap .* (sorar|yazdırır|buldurur)" + (r"|\bKitap(ta|taki)?\b|\(s\." if EN else ""), t), t[:200])
+    for i in KIS if EN else KIS[:2]: git(p, i); t = p.inner_text("#hkBox"); ok(f"Kart {i + 1}: kaynak notu Hızlı'da yok", "kitap dışı" not in t and not re.search(r"Kitap .* (sorar|yazdırır|buldurur)" + (r"|\bKitap(ta|taki)?\b|\bKitabın\b|\bWorkbook|\((SB |WB )?s\." if EN else ""), t), t[:200])
     st = json.loads(p.evaluate(f"localStorage.getItem('ela7:{KOD}:hk:{KONU}')")); ok("Puana yazılmadı", not st["s"], str(st))
     git(p, SIRA[2] if len(SIRA) > 2 else SIRA[0])
     q = sayfa(b, {"gorunum": "hizli"}); ac(q); git(q, SIRA[0]); q.wait_for_selector(".kart-ara"); q.evaluate("window.__soz = []"); q.wait_for_timeout(22500); c = [x for x in q.evaluate("window.__soz") if x.startswith("Seni bekliyorum")]; ok("10 sn dokunmayınca bir kez seslendi", len(c) == 1, str(c))
@@ -50,7 +50,7 @@ with sync_playwright() as pw:
         d = re.search(r"\{([^{}|]+)\|", h["c"])[1]; p.wait_for_selector(f".hap-bos.okunuyor[data-hap-bos='{h['i']}']", timeout=20000); p.wait_for_timeout(200)
         if RES and h is HZ["hap"][0]: p.screenshot(path=f"{RES}-hap.png")
         p.locator(f"[data-hap-bos='{h['i']}'] [data-hs]").filter(has_text=re.compile("^" + re.escape(d) + "$")).click(); ok(f"Hap {h['i'] + 1}: boşluk tamamlandı", duz(p.locator(".hap-liste > li").nth(h["i"]).inner_text()) == duz(f"{h['i'] + 1}" + D["akildaKalsin"][h["i"]]), p.locator(".hap-liste > li").nth(h["i"]).inner_text())
-    p.wait_for_function("!document.querySelector('.hap-liste .bekliyor, .hap-liste .okunuyor')", timeout=30000); ok("Hap sonuna kadar okundu", True)
+    p.wait_for_function("!document.querySelector('.hap-liste .bekliyor, .hap-liste .okunuyor')", timeout=30000); ok("Hap sonuna kadar okundu", True); ok("“·” işareti çarpı diye okunmadı", KOD.startswith("mat") or not any("çarpı" in x for x in p.evaluate("window.__soz")))
     e = [x for x in p.evaluate(OLAY) if x["olay"] == "ara-soru"]; ok("Kayıt: kavram, cevap, sonuç", len(e) == len(SIRA) and all(x["kart"] and x["kavram"] and x["cevap"] for x in e) and [x["sonuc"] for x in e][1] == 0, str(e)[:300]); ok("Konsol hatası yok", not p.hata and not q.hata, str((p.hata + q.hata)[:3]))
     # ses kapalı: kart okunduktan sonra Devam'da sorulur
     s = sayfa(b, {"gorunum": "hizli"}, ek=f"localStorage.setItem('ela7:kartSes', 'false'); localStorage.setItem('ela7:{KOD}:ogren-bitti:{KONU}', 'true');"); ac(s); git(s, SIRA[0]); s.wait_for_timeout(300); ok("Ses kapalı: kart açılınca soru yok", s.locator(".kart-ara").count() == 0)

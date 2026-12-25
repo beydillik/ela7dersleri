@@ -915,5 +915,57 @@
    "kavram": "tell a joke"
   }
  ],
- "testSoru": 9
+ "testSoru": 9,
+ "hizli": {
+  "kart": {
+   "say yes/no": {
+    "ek": "İstemediğin bir şeye her zaman {{no}} diyebilirsin.",
+    "ornekTr": "Bir şeyi yapmak istemediğinde her zaman hayır diyebilirsin."
+   },
+   "say hello": {
+    "ornekTr": "En son bu sabah sınıfa girerken merhaba dedim."
+   },
+   "say sorry": {
+    "ornekTr": "Geçen hafta sana bağırdığım için özür dilemek istiyorum.",
+    "ara": {
+     "yer": "a",
+     "soru": "Hangi durumda özür dileriz? Dokun.",
+     "cumle": "{We win a race.} {+We break a friend's phone.} {We eat breakfast.}"
+    }
+   },
+   "say something in Italian": {
+    "ornekTr": "Adam Fransızca bir şey söyledi."
+   },
+   "tell a joke": {
+    "ornekTr": "Daniel bize çok komik bir fıkra anlattı.",
+    "ara": {
+     "yer": "a",
+     "soru": "Komik bir şey anlatan kim? Dokun.",
+     "cumle": "{Ece} is telling us her address, {Selin} is telling us the time, and {+Mert} is telling a joke."
+    }
+   },
+   "tell a lie": {
+    "ornekTr": "Hiç yalan söyledin mi?",
+    "ara": {
+     "yer": "a",
+     "soru": "Ali'nin yalanı hangi cümlede? Dokun.",
+     "cumle": "Ali doesn't have any pets. He said, {“I'm twelve.”} {+“My dog ate my homework.”} {“I'm tired.”}",
+     "yanlis": "Ali'nin köpeği yok."
+    }
+   },
+   "tell the truth": {
+    "ornekTr": "Her zaman doğruyu söylemelisin."
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "{{tell}}: {{a joke}}, {{{a lie|sorry}}}, {{the truth}}, {{a story}}, {{someone a secret}}."
+   },
+   {
+    "i": 3,
+    "c": "Geçmiş: {{said}}, {{{told|telled}}}."
+   }
+  ]
+ }
 }
