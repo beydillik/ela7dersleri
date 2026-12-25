@@ -1,0 +1,271 @@
+{
+ "id": "u7k2",
+ "unite": "7. Ünite: Sürdürülebilir Yaşam ve Enerji",
+ "baslik": "Ekoloji Piramidi ve Biyolojik Birikim",
+ "sayfalar": "s. 139–143",
+ "giris": "Doğada otlar çok, kartallar neden az? Bu konuda canlıları bir piramide dizeceğiz. Sonra enerjinin ve zararlı maddelerin bu piramitte nasıl değiştiğini göreceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Ekoloji Piramidi",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M47.0 38 L60.0 12 H60.0 L73.0 38 Z' fill='#8c3f55' stroke='#dfe6ff' stroke-width='1.5' stroke-linejoin='round'/><path d='M36.0 60 L47.0 38 H73.0 L84.0 60 Z' fill='#8a5a2f' stroke='#dfe6ff' stroke-width='1.5' stroke-linejoin='round'/><path d='M25.0 82 L36.0 60 H84.0 L95.0 82 Z' fill='#35609e' stroke='#dfe6ff' stroke-width='1.5' stroke-linejoin='round'/><path d='M14.0 104 L25.0 82 H95.0 L106.0 104 Z' fill='#2f7d5b' stroke='#dfe6ff' stroke-width='1.5' stroke-linejoin='round'/><g transform='translate(60 29) scale(0.26 0.26)'><path d='M8 14 L22 30 L30 20 L18 4Z' fill='#4b3220'/><path d='M-12 -8 Q4 -22 18 -2 Q26 14 14 22 Q-8 26 -12 4Z' fill='#6b4a30'/><path d='M-12 0 Q-4 -4 2 6 Q4 18 -2 22 Q-12 18 -12 0Z' fill='#8a6444'/><path d='M-8 6 l3 3 M-2 8 l3 3' stroke='#4b3220' stroke-width='1.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M-8 13 l3 3 M-2 15 l3 3' stroke='#4b3220' stroke-width='1.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='-10' cy='-14' r='11' fill='#f5f1e6'/><path d='M-19 -18 Q-32 -18 -29 -5 Q-26 -10 -18 -10Z' fill='#ffc53d'/><circle cx='-13' cy='-15' r='2.4' fill='#141a30'/><circle cx='-13.7' cy='-15.7' r='0.8' fill='#fff'/><path d='M-18 -20 L-8 -18' stroke='#1b2340' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M2 -6 Q24 -8 24 20 Q10 18 2 -6Z' fill='#4b3220'/><path d='M-6 22 l-3 6 M0 23 l0 6 M5 22 l3 6' stroke='#ffc53d' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(60 50) scale(0.3 0.3)'><path d='M30 16 Q18 26 12 12 Q6 -4 -2 10 Q-10 24 -14 4 L-14 -8' stroke='#5fae57' stroke-width='9' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M30 16 Q18 26 12 12 Q6 -4 -2 10 Q-10 24 -14 4' stroke='#d6e67a' stroke-width='1.8' fill='none' stroke-dasharray='4 5' stroke-linecap='round' stroke-linejoin='round'/><ellipse cx='-19' cy='-13' rx='12' ry='8.5' fill='#6dc064'/><circle cx='-22' cy='-15' r='2.2' fill='#141a30'/><circle cx='-22.7' cy='-15.7' r='0.8' fill='#fff'/><path d='M-31 -11 L-37 -10 M-37 -10 l-3 -3 M-37 -10 l-3 2' stroke='#ff6b6b' stroke-width='1.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(60 72) scale(0.32 0.32)'><circle cx='23' cy='10' r='6' fill='#fff'/><ellipse cx='8' cy='9' rx='17' ry='13' fill='#b9a28c'/><ellipse cx='-7' cy='-21' rx='4' ry='12' fill='#b9a28c' transform='rotate(-8 -7 -21)'/><ellipse cx='0' cy='-20' rx='4' ry='12' fill='#cdb8a4' transform='rotate(12 0 -20)'/><ellipse cx='-7' cy='-20' rx='1.8' ry='8' fill='#f3b6b6' transform='rotate(-8 -7 -20)'/><circle cx='-10' cy='-3' r='11' fill='#c7b19b'/><circle cx='-14' cy='-5' r='2.2' fill='#141a30'/><circle cx='-14.7' cy='-5.7' r='0.8' fill='#fff'/><circle cx='-21' cy='-1' r='1.8' fill='#e58a8a'/><ellipse cx='12' cy='20' rx='11' ry='4.5' fill='#c7b19b'/><ellipse cx='-5' cy='20' rx='7' ry='3.5' fill='#c7b19b'/></g><g transform='translate(45 94) scale(0.3 0.3)'><path d='M-20 24 Q-24 2 -28 -8 Q-14 2 -12 24Z M-10 24 Q-12 -6 -18 -22 Q0 -6 0 24Z M-2 24 Q0 -12 6 -28 Q12 -8 8 24Z M8 24 Q12 0 24 -14 Q22 6 18 24Z' fill='#57c46a'/><path d='M-14 24 Q-12 8 -6 0 Q-4 12 -4 24Z M4 24 Q8 8 14 2 Q14 14 12 24Z' fill='#8ee08f'/><ellipse cx='0' cy='24' rx='26' ry='3.5' fill='#3a7d46'/></g><g transform='translate(75 94) scale(0.3 0.3)'><path d='M-20 24 Q-24 2 -28 -8 Q-14 2 -12 24Z M-10 24 Q-12 -6 -18 -22 Q0 -6 0 24Z M-2 24 Q0 -12 6 -28 Q12 -8 8 24Z M8 24 Q12 0 24 -14 Q22 6 18 24Z' fill='#57c46a'/><path d='M-14 24 Q-12 8 -6 0 Q-4 12 -4 24Z M4 24 Q8 8 14 2 Q14 14 12 24Z' fill='#8ee08f'/><ellipse cx='0' cy='24' rx='26' ry='3.5' fill='#3a7d46'/></g></svg>",
+   "aciklama": "Bir ekosistemdeki canlı sayısını, enerji akışını ve toplam canlı kütlesini gösteren modeldir.",
+   "ek": "En altta üreticiler, üstünde sırayla tüketiciler yer alır.",
+   "akilda": "Altta üretici, üstte tüketiciler",
+   "soru": {
+    "soru": "Ekoloji piramidinin en altında kim bulunur?",
+    "secenekler": [
+     "Etçiller",
+     "Ayrıştırıcılar",
+     "Üreticiler"
+    ],
+    "dogru": 2,
+    "ipucu": "Kendi besinini yapan canlıyı hatırla.",
+    "aciklama": "En geniş basamakta üreticiler bulunur. (s. 141)"
+   }
+  },
+  {
+   "ad": "Beslenme Basamağı",
+   "renk": "#3a86c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M47.0 38 L60.0 12 H60.0 L73.0 38 Z' fill='#3b4466' stroke='#dfe6ff' stroke-width='1.5' stroke-linejoin='round'/><path d='M36.0 60 L47.0 38 H73.0 L84.0 60 Z' fill='#3b4466' stroke='#dfe6ff' stroke-width='1.5' stroke-linejoin='round'/><path d='M25.0 82 L36.0 60 H84.0 L95.0 82 Z' fill='#4aa3ff' stroke='#dfe6ff' stroke-width='1.5' stroke-linejoin='round'/><path d='M14.0 104 L25.0 82 H95.0 L106.0 104 Z' fill='#3b4466' stroke='#dfe6ff' stroke-width='1.5' stroke-linejoin='round'/><path d='M8 71 H24 M8 71 l6 -4 M8 71 l6 4' stroke='#ffd166' stroke-width='0'/><text x='60' y='75' text-anchor='middle' fill='#fff' font-size='11' font-weight='700'>1 kat</text></svg>",
+   "aciklama": "Piramitte çizgilerle ayrılmış her bölümdür.",
+   "ek": "Üreticiler ve tüketiciler ayrı bölümlerde yer alır. Ayrıştırıcılar her bölümde bulunduğu için yan yüzde gösterilir.",
+   "akilda": "Piramidin her katı",
+   "soru": {
+    "soru": "Ayrıştırıcılar neden piramidin yan yüzünde gösterilir?",
+    "secenekler": [
+     "En büyük canlılar oldukları için",
+     "Her basamakta bulundukları için",
+     "Besinlerini kendileri ürettikleri için"
+    ],
+    "dogru": 1,
+    "ipucu": "Mantar ve bakteriler hangi basamakta iş yapıyordu?",
+    "aciklama": "Ayrıştırıcılar her basamakta bulunur, bu yüzden yan yüzde gösterilir. (s. 141)"
+   }
+  },
+  {
+   "ad": "Birey Sayısı",
+   "renk": "#c99a06",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(18 98) scale(0.36 0.36)'><path d='M-20 24 Q-24 2 -28 -8 Q-14 2 -12 24Z M-10 24 Q-12 -6 -18 -22 Q0 -6 0 24Z M-2 24 Q0 -12 6 -28 Q12 -8 8 24Z M8 24 Q12 0 24 -14 Q22 6 18 24Z' fill='#57c46a'/><path d='M-14 24 Q-12 8 -6 0 Q-4 12 -4 24Z M4 24 Q8 8 14 2 Q14 14 12 24Z' fill='#8ee08f'/><ellipse cx='0' cy='24' rx='26' ry='3.5' fill='#3a7d46'/></g><g transform='translate(35 98) scale(0.36 0.36)'><path d='M-20 24 Q-24 2 -28 -8 Q-14 2 -12 24Z M-10 24 Q-12 -6 -18 -22 Q0 -6 0 24Z M-2 24 Q0 -12 6 -28 Q12 -8 8 24Z M8 24 Q12 0 24 -14 Q22 6 18 24Z' fill='#57c46a'/><path d='M-14 24 Q-12 8 -6 0 Q-4 12 -4 24Z M4 24 Q8 8 14 2 Q14 14 12 24Z' fill='#8ee08f'/><ellipse cx='0' cy='24' rx='26' ry='3.5' fill='#3a7d46'/></g><g transform='translate(52 98) scale(0.36 0.36)'><path d='M-20 24 Q-24 2 -28 -8 Q-14 2 -12 24Z M-10 24 Q-12 -6 -18 -22 Q0 -6 0 24Z M-2 24 Q0 -12 6 -28 Q12 -8 8 24Z M8 24 Q12 0 24 -14 Q22 6 18 24Z' fill='#57c46a'/><path d='M-14 24 Q-12 8 -6 0 Q-4 12 -4 24Z M4 24 Q8 8 14 2 Q14 14 12 24Z' fill='#8ee08f'/><ellipse cx='0' cy='24' rx='26' ry='3.5' fill='#3a7d46'/></g><g transform='translate(69 98) scale(0.36 0.36)'><path d='M-20 24 Q-24 2 -28 -8 Q-14 2 -12 24Z M-10 24 Q-12 -6 -18 -22 Q0 -6 0 24Z M-2 24 Q0 -12 6 -28 Q12 -8 8 24Z M8 24 Q12 0 24 -14 Q22 6 18 24Z' fill='#57c46a'/><path d='M-14 24 Q-12 8 -6 0 Q-4 12 -4 24Z M4 24 Q8 8 14 2 Q14 14 12 24Z' fill='#8ee08f'/><ellipse cx='0' cy='24' rx='26' ry='3.5' fill='#3a7d46'/></g><g transform='translate(86 98) scale(0.36 0.36)'><path d='M-20 24 Q-24 2 -28 -8 Q-14 2 -12 24Z M-10 24 Q-12 -6 -18 -22 Q0 -6 0 24Z M-2 24 Q0 -12 6 -28 Q12 -8 8 24Z M8 24 Q12 0 24 -14 Q22 6 18 24Z' fill='#57c46a'/><path d='M-14 24 Q-12 8 -6 0 Q-4 12 -4 24Z M4 24 Q8 8 14 2 Q14 14 12 24Z' fill='#8ee08f'/><ellipse cx='0' cy='24' rx='26' ry='3.5' fill='#3a7d46'/></g><g transform='translate(103 98) scale(0.36 0.36)'><path d='M-20 24 Q-24 2 -28 -8 Q-14 2 -12 24Z M-10 24 Q-12 -6 -18 -22 Q0 -6 0 24Z M-2 24 Q0 -12 6 -28 Q12 -8 8 24Z M8 24 Q12 0 24 -14 Q22 6 18 24Z' fill='#57c46a'/><path d='M-14 24 Q-12 8 -6 0 Q-4 12 -4 24Z M4 24 Q8 8 14 2 Q14 14 12 24Z' fill='#8ee08f'/><ellipse cx='0' cy='24' rx='26' ry='3.5' fill='#3a7d46'/></g><g transform='translate(35 68) scale(0.45 0.45)'><circle cx='23' cy='10' r='6' fill='#fff'/><ellipse cx='8' cy='9' rx='17' ry='13' fill='#b9a28c'/><ellipse cx='-7' cy='-21' rx='4' ry='12' fill='#b9a28c' transform='rotate(-8 -7 -21)'/><ellipse cx='0' cy='-20' rx='4' ry='12' fill='#cdb8a4' transform='rotate(12 0 -20)'/><ellipse cx='-7' cy='-20' rx='1.8' ry='8' fill='#f3b6b6' transform='rotate(-8 -7 -20)'/><circle cx='-10' cy='-3' r='11' fill='#c7b19b'/><circle cx='-14' cy='-5' r='2.2' fill='#141a30'/><circle cx='-14.7' cy='-5.7' r='0.8' fill='#fff'/><circle cx='-21' cy='-1' r='1.8' fill='#e58a8a'/><ellipse cx='12' cy='20' rx='11' ry='4.5' fill='#c7b19b'/><ellipse cx='-5' cy='20' rx='7' ry='3.5' fill='#c7b19b'/></g><g transform='translate(60 68) scale(0.45 0.45)'><circle cx='23' cy='10' r='6' fill='#fff'/><ellipse cx='8' cy='9' rx='17' ry='13' fill='#b9a28c'/><ellipse cx='-7' cy='-21' rx='4' ry='12' fill='#b9a28c' transform='rotate(-8 -7 -21)'/><ellipse cx='0' cy='-20' rx='4' ry='12' fill='#cdb8a4' transform='rotate(12 0 -20)'/><ellipse cx='-7' cy='-20' rx='1.8' ry='8' fill='#f3b6b6' transform='rotate(-8 -7 -20)'/><circle cx='-10' cy='-3' r='11' fill='#c7b19b'/><circle cx='-14' cy='-5' r='2.2' fill='#141a30'/><circle cx='-14.7' cy='-5.7' r='0.8' fill='#fff'/><circle cx='-21' cy='-1' r='1.8' fill='#e58a8a'/><ellipse cx='12' cy='20' rx='11' ry='4.5' fill='#c7b19b'/><ellipse cx='-5' cy='20' rx='7' ry='3.5' fill='#c7b19b'/></g><g transform='translate(85 68) scale(0.45 0.45)'><circle cx='23' cy='10' r='6' fill='#fff'/><ellipse cx='8' cy='9' rx='17' ry='13' fill='#b9a28c'/><ellipse cx='-7' cy='-21' rx='4' ry='12' fill='#b9a28c' transform='rotate(-8 -7 -21)'/><ellipse cx='0' cy='-20' rx='4' ry='12' fill='#cdb8a4' transform='rotate(12 0 -20)'/><ellipse cx='-7' cy='-20' rx='1.8' ry='8' fill='#f3b6b6' transform='rotate(-8 -7 -20)'/><circle cx='-10' cy='-3' r='11' fill='#c7b19b'/><circle cx='-14' cy='-5' r='2.2' fill='#141a30'/><circle cx='-14.7' cy='-5.7' r='0.8' fill='#fff'/><circle cx='-21' cy='-1' r='1.8' fill='#e58a8a'/><ellipse cx='12' cy='20' rx='11' ry='4.5' fill='#c7b19b'/><ellipse cx='-5' cy='20' rx='7' ry='3.5' fill='#c7b19b'/></g><g transform='translate(60 34) scale(0.6 0.6)'><path d='M8 14 L22 30 L30 20 L18 4Z' fill='#4b3220'/><path d='M-12 -8 Q4 -22 18 -2 Q26 14 14 22 Q-8 26 -12 4Z' fill='#6b4a30'/><path d='M-12 0 Q-4 -4 2 6 Q4 18 -2 22 Q-12 18 -12 0Z' fill='#8a6444'/><path d='M-8 6 l3 3 M-2 8 l3 3' stroke='#4b3220' stroke-width='1.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M-8 13 l3 3 M-2 15 l3 3' stroke='#4b3220' stroke-width='1.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='-10' cy='-14' r='11' fill='#f5f1e6'/><path d='M-19 -18 Q-32 -18 -29 -5 Q-26 -10 -18 -10Z' fill='#ffc53d'/><circle cx='-13' cy='-15' r='2.4' fill='#141a30'/><circle cx='-13.7' cy='-15.7' r='0.8' fill='#fff'/><path d='M-18 -20 L-8 -18' stroke='#1b2340' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M2 -6 Q24 -8 24 20 Q10 18 2 -6Z' fill='#4b3220'/><path d='M-6 22 l-3 6 M0 23 l0 6 M5 22 l3 6' stroke='#ffc53d' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g></svg>",
+   "aciklama": "Piramitte yukarı çıkıldıkça genellikle birey sayısı azalır.",
+   "ek": "Toplam canlı kütlesi de azalır. Ot çok, tavşan daha az, kartal en azdır.",
+   "akilda": "Yukarıda az, aşağıda çok",
+   "soru": {
+    "soru": "Bir ormanda genellikle hangisi en çok sayıdadır?",
+    "secenekler": [
+     "Otlar",
+     "Yılanlar",
+     "Kartallar"
+    ],
+    "dogru": 0,
+    "ipucu": "Piramidin en geniş yerinde kim vardı?",
+    "aciklama": "Birey sayısı en fazla olan basamak, üreticilerin basamağıdır. (s. 141)"
+   }
+  },
+  {
+   "ad": "Vücut Büyüklüğü",
+   "renk": "#c2552d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(24 92) scale(0.4 0.4)'><path d='M6 6 L18 -16 L28 18 M-2 8 L-8 20 M-10 7 L-18 19' stroke='#4d8f2c' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M-26 -2 Q-24 -10 -14 -9 L26 0 Q28 5 22 7 L-14 10 Q-26 10 -26 -2Z' fill='#86c94a'/><path d='M-10 -8 Q10 -12 30 0 L-6 3Z' fill='#a9e06e'/><path d='M-24 -7 Q-26 -20 -14 -25 M-21 -8 Q-20 -18 -6 -21' stroke='#4d8f2c' stroke-width='1.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='-20' cy='-2' r='2.2' fill='#141a30'/><circle cx='-20.7' cy='-2.7' r='0.8' fill='#fff'/><path d='M0 6 L16 -12' stroke='#6cae37' stroke-width='4.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(54 82) scale(0.62 0.62)'><path d='M-2 18 V26 M6 18 V26' stroke='#e09a3a' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M14 0 L34 -8 L32 2 L16 10Z' fill='#2f6fb4'/><ellipse cx='2' cy='4' rx='19' ry='15' fill='#4f9be0'/><ellipse cx='-5' cy='9' rx='12' ry='9.5' fill='#ffd9b0'/><circle cx='-14' cy='-9' r='11' fill='#4f9be0'/><path d='M-24 -11 L-34 -6 L-23 -4Z' fill='#f2a93b'/><circle cx='-17' cy='-11' r='2.2' fill='#141a30'/><circle cx='-17.7' cy='-11.7' r='0.8' fill='#fff'/><path d='M-2 -2 Q14 -6 20 6 Q8 14 -2 8Z' fill='#2f6fb4'/></g><g transform='translate(92 68) scale(0.95 0.95)'><path d='M8 14 L22 30 L30 20 L18 4Z' fill='#7a4e28'/><path d='M-12 -8 Q4 -22 18 -2 Q26 14 14 22 Q-8 26 -12 4Z' fill='#a5713f'/><path d='M-12 0 Q-4 -4 2 6 Q4 18 -2 22 Q-12 18 -12 0Z' fill='#f1dfc2'/><path d='M-8 6 l3 3 M-2 8 l3 3' stroke='#7a4e28' stroke-width='1.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M-8 13 l3 3 M-2 15 l3 3' stroke='#7a4e28' stroke-width='1.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='-10' cy='-14' r='11' fill='#7a4e28'/><path d='M-19 -18 Q-32 -18 -29 -5 Q-26 -10 -18 -10Z' fill='#ffc53d'/><circle cx='-13' cy='-15' r='2.4' fill='#141a30'/><circle cx='-13.7' cy='-15.7' r='0.8' fill='#fff'/><path d='M-18 -20 L-8 -18' stroke='#1b2340' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M2 -6 Q24 -8 24 20 Q10 18 2 -6Z' fill='#7a4e28'/><path d='M-6 22 l-3 6 M0 23 l0 6 M5 22 l3 6' stroke='#ffc53d' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g></svg>",
+   "aciklama": "Piramitte yukarı çıkıldıkça genellikle tek tek canlıların vücudu büyür.",
+   "ek": "Dikkat: Azalan toplam kütledir, büyüyen tek bir canlının boyudur.",
+   "akilda": "Tepedekiler daha iri",
+   "soru": {
+    "soru": "Piramitte yukarı çıkıldıkça hangisi genellikle artar?",
+    "secenekler": [
+     "Birey sayısı",
+     "Tek bir canlının büyüklüğü",
+     "Toplam canlı kütlesi"
+    ],
+    "dogru": 1,
+    "ipucu": "Çekirgeyi ve şahini yan yana düşün.",
+    "aciklama": "Yukarı çıkıldıkça bireyin vücut büyüklüğü genellikle artar. (s. 141)"
+   }
+  },
+  {
+   "ad": "Enerji Aktarımı",
+   "renk": "#d6517d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14' y='22' width='18' height='74' rx='3' fill='#ffd166'/><rect x='39' y='62' width='18' height='34' rx='3' fill='#ffd166'/><rect x='64' y='82' width='18' height='14' rx='3' fill='#ffd166'/><rect x='89' y='91' width='18' height='5' rx='3' fill='#ffd166'/><path d='M10 98 H112' stroke='#dfe6ff' stroke-width='2'/></svg>",
+   "aciklama": "Enerjinin beslenme yoluyla üreticiden tüketicilere geçmesidir.",
+   "ek": "Canlı, aldığı enerjinin çok büyük kısmını yaşamak için harcar. Üst basamağa çok azı geçer.",
+   "akilda": "Yukarı doğru azalarak geçer",
+   "soru": {
+    "soru": "Tavşan, ottan aldığı enerjinin çoğunu ne yapar?",
+    "secenekler": [
+     "Yılana aktarır",
+     "Toprağa bırakır",
+     "Yaşamak için harcar"
+    ],
+    "dogru": 2,
+    "ipucu": "Tavşan gün boyu neler yapar?",
+    "aciklama": "Enerjinin çok büyük kısmı yaşamsal faaliyetlere harcanır. (s. 141)"
+   }
+  },
+  {
+   "ad": "Biyolojik Birikim",
+   "renk": "#8e5bd0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M47.0 38 L60.0 12 H60.0 L73.0 38 Z' fill='#8c3f55' stroke='#dfe6ff' stroke-width='1.5' stroke-linejoin='round'/><path d='M36.0 60 L47.0 38 H73.0 L84.0 60 Z' fill='#8a5a2f' stroke='#dfe6ff' stroke-width='1.5' stroke-linejoin='round'/><path d='M25.0 82 L36.0 60 H84.0 L95.0 82 Z' fill='#35609e' stroke='#dfe6ff' stroke-width='1.5' stroke-linejoin='round'/><path d='M14.0 104 L25.0 82 H95.0 L106.0 104 Z' fill='#2f7d5b' stroke='#dfe6ff' stroke-width='1.5' stroke-linejoin='round'/><circle cx='56' cy='28' r='2.3' fill='#d9a6ff'/><circle cx='60' cy='33' r='2.3' fill='#d9a6ff'/><circle cx='64' cy='28' r='2.3' fill='#d9a6ff'/><circle cx='60' cy='23' r='2.3' fill='#d9a6ff'/><circle cx='54' cy='34' r='2.3' fill='#d9a6ff'/><circle cx='66' cy='34' r='2.3' fill='#d9a6ff'/><circle cx='50' cy='46' r='2.3' fill='#d9a6ff'/><circle cx='58' cy='50' r='2.3' fill='#d9a6ff'/><circle cx='66' cy='46' r='2.3' fill='#d9a6ff'/><circle cx='72' cy='54' r='2.3' fill='#d9a6ff'/><circle cx='48' cy='55' r='2.3' fill='#d9a6ff'/><circle cx='44' cy='70' r='2.3' fill='#d9a6ff'/><circle cx='60' cy='74' r='2.3' fill='#d9a6ff'/><circle cx='76' cy='68' r='2.3' fill='#d9a6ff'/><circle cx='36' cy='94' r='2.3' fill='#d9a6ff'/><circle cx='66' cy='95' r='2.3' fill='#d9a6ff'/></svg>",
+   "aciklama": "Bazı zararlı maddelerin, beslenme yoluyla alınıp canlının vücudunda birikmesidir.",
+   "ek": "Bir kısmı boşaltımla atılır, kalanı birikir. Yukarı çıktıkça zehirli madde artar; gökdoğan bu yüzden zarar görür.",
+   "akilda": "Zehir tepede en çok",
+   "soru": {
+    "soru": "Mısır, mısır kurdu, serçe, leylek zincirinde zehir en çok kimde birikir?",
+    "secenekler": [
+     "Leylekte",
+     "Mısırda",
+     "Mısır kurdunda"
+    ],
+    "dogru": 0,
+    "ipucu": "Piramitte en üstte hangisi var?",
+    "aciklama": "Yukarı çıkıldıkça biriken zehirli madde artar; en üstte leylek var. (s. 142)"
+   }
+  },
+  {
+   "ad": "Doğal Denge",
+   "renk": "#1f8a8a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M60 30 V96 M40 98 H80 M22 40 H98' stroke='#dfe6ff' stroke-width='4' stroke-linecap='round'/><path d='M22 40 L10 66 H34 Z M98 40 L86 66 H110 Z' fill='none' stroke='#dfe6ff' stroke-width='2'/><g transform='translate(22 56) scale(0.4 0.4)'><path d='M-20 24 Q-24 2 -28 -8 Q-14 2 -12 24Z M-10 24 Q-12 -6 -18 -22 Q0 -6 0 24Z M-2 24 Q0 -12 6 -28 Q12 -8 8 24Z M8 24 Q12 0 24 -14 Q22 6 18 24Z' fill='#57c46a'/><path d='M-14 24 Q-12 8 -6 0 Q-4 12 -4 24Z M4 24 Q8 8 14 2 Q14 14 12 24Z' fill='#8ee08f'/><ellipse cx='0' cy='24' rx='26' ry='3.5' fill='#3a7d46'/></g><g transform='translate(98 58) scale(0.38 0.38)'><path d='M6 6 L18 -16 L28 18 M-2 8 L-8 20 M-10 7 L-18 19' stroke='#4d8f2c' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M-26 -2 Q-24 -10 -14 -9 L26 0 Q28 5 22 7 L-14 10 Q-26 10 -26 -2Z' fill='#86c94a'/><path d='M-10 -8 Q10 -12 30 0 L-6 3Z' fill='#a9e06e'/><path d='M-24 -7 Q-26 -20 -14 -25 M-21 -8 Q-20 -18 -6 -21' stroke='#4d8f2c' stroke-width='1.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='-20' cy='-2' r='2.2' fill='#141a30'/><circle cx='-20.7' cy='-2.7' r='0.8' fill='#fff'/><path d='M0 6 L16 -12' stroke='#6cae37' stroke-width='4.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><circle cx='60' cy='28' r='6' fill='#ffd166'/></svg>",
+   "aciklama": "Bir canlının sayısı değişince, zincirdeki öteki canlıların sayısı da değişir.",
+   "ek": "Çekirge azalırsa çimen çoğalır; kirpi ve tilki azalır. Bu yüzden her canlı önemlidir.",
+   "akilda": "Biri azalırsa hepsi etkilenir",
+   "soru": {
+    "soru": "İlaçlama yüzünden çekirgeler azaldı. Çekirge yiyen kirpilere ne olur?",
+    "secenekler": [
+     "Çoğalırlar",
+     "Azalırlar",
+     "Hiç etkilenmezler"
+    ],
+    "dogru": 1,
+    "ipucu": "Kirpinin besini ne oldu?",
+    "aciklama": "Besini azalan kirpilerin sayısı da azalır. (s. 139’daki etkinlikten)"
+   }
+  }
+ ],
+ "gruplar": [
+  {
+   "soru": "Piramitte yukarı çıkıldıkça genellikle ne olur?",
+   "kutular": [
+    {
+     "etiket": "Artar",
+     "uyeler": [
+      "Vücut Büyüklüğü",
+      "Biyolojik Birikim"
+     ]
+    },
+    {
+     "etiket": "Azalır",
+     "uyeler": [
+      "Birey Sayısı",
+      "Enerji Aktarımı"
+     ]
+    }
+   ]
+  }
+ ],
+ "akildaKalsin": [
+  "Ekoloji piramidinin en altında üreticiler bulunur.",
+  "Yukarı çıktıkça genellikle birey sayısı ve toplam kütle azalır.",
+  "Yukarı çıktıkça aktarılan enerji azalır.",
+  "Yukarı çıktıkça biriken zararlı madde artar.",
+  "Bir canlının sayısı değişince bütün zincir etkilenir."
+ ],
+ "sorular": [
+  {
+   "soru": "Buğday, fare, baykuş zincirinden piramit yapıyorsun. Tepeye hangisini koyarsın?",
+   "secenekler": [
+    "Buğdayı",
+    "Fareyi",
+    "Baykuşu"
+   ],
+   "dogru": 2,
+   "ipucu": "Önce kim kimi yer, sırala. Son sıradaki nereye gelir?",
+   "aciklama": "Tüketiciler sırayla yukarı dizilir; zincirin sonundaki baykuş tepeye gelir. (s. 141)",
+   "kavram": "Ekoloji Piramidi"
+  },
+  {
+   "soru": "Bir ekosistemde K’den 5, L’den 200, M’den 9000 birey var. Üretici hangisi olabilir?",
+   "secenekler": [
+    "M",
+    "L",
+    "K"
+   ],
+   "dogru": 0,
+   "ipucu": "Piramidin hangi basamağında birey sayısı en fazladır?",
+   "aciklama": "Birey sayısı genellikle üreticilerde en fazladır: M. (s. 141)",
+   "kavram": "Birey Sayısı"
+  },
+  {
+   "soru": "Dört basamaklı bir piramitte aktarılan enerji en çok hangi canlılar arasındadır?",
+   "secenekler": [
+    "İkincil ve üçüncül tüketici",
+    "Üretici ve birincil tüketici",
+    "Birincil ve ikincil tüketici"
+   ],
+   "dogru": 1,
+   "ipucu": "Sarı çubuklar yukarı çıktıkça nasıl değişiyordu?",
+   "aciklama": "Enerji yukarı çıktıkça azalır; en fazlası en alttan bir üste geçer. (s. 141)",
+   "kavram": "Enerji Aktarımı"
+  },
+  {
+   "soru": "Piramitte aşağı indikçe birey sayısı ve biriken zararlı madde nasıl değişir?",
+   "secenekler": [
+    "İkisi de artar.",
+    "Sayı azalır, zararlı madde artar.",
+    "Sayı artar, zararlı madde azalır."
+   ],
+   "dogru": 2,
+   "ipucu": "Yukarı çıkarken olanları tersine çevir.",
+   "aciklama": "Aşağıda birey sayısı fazla, biriken zararlı madde azdır. (s. 141–142)",
+   "kavram": "Biyolojik Birikim"
+  },
+  {
+   "soru": "Gökdoğanlar, çevre kirliliğini izlemek için neden önemlidir?",
+   "secenekler": [
+    "Kirlilikten kolayca etkilendikleri için",
+    "Çok hızlı uçtukları için",
+    "Bitkiyle beslendikleri için"
+   ],
+   "dogru": 0,
+   "ipucu": "Vücutlarında biriken kirleticiler onlara ne yapıyordu?",
+   "aciklama": "Kirleticilerden kolay etkilenirler; bu yüzden ekosistemin sağlığını gösterirler. (s. 142)",
+   "kavram": "Biyolojik Birikim"
+  },
+  {
+   "soru": "Yonca, tavşan, tilki zincirinde tavşanlar hastalanıp azaldı. Hangisi beklenir?",
+   "secenekler": [
+    "Yonca azalır, tilki artar.",
+    "Yonca artar, tilki azalır.",
+    "Yonca da tilki de artar."
+   ],
+   "dogru": 1,
+   "ipucu": "Yoncayı yiyen azaldı. Tilkinin besini ne oldu?",
+   "aciklama": "Yoncayı yiyen azalınca yonca artar; besini azalan tilki azalır. (s. 139’daki etkinlik gibi)",
+   "kavram": "Doğal Denge"
+  },
+  {
+   "soru": "Bir piramitte mantarı en alt basamağa yazan Efe’nin hatası nedir?",
+   "secenekler": [
+    "Mantar en üstte olmalıydı.",
+    "Mantar tüketici basamağına yazılmalıydı.",
+    "Mantar yalnız bir basamağa yazılamaz."
+   ],
+   "dogru": 2,
+   "ipucu": "Ayrıştırıcılar piramidin neresinde gösteriliyordu?",
+   "aciklama": "Mantar ayrıştırıcıdır; her basamakta bulunduğu için yan yüzde gösterilir. (s. 141)",
+   "kavram": "Beslenme Basamağı"
+  },
+  {
+   "soru": "“Kartal tavşandan büyük ama kartalların toplam kütlesi tavşanlarınkinden az.” Bu nasıl olur?",
+   "secenekler": [
+    "Kartalların sayısı çok az olduğu için",
+    "Kartallar etle beslendiği için",
+    "Tavşanlar yerde yaşadığı için"
+   ],
+   "dogru": 0,
+   "ipucu": "Kaç kartal, kaç tavşan var, düşün.",
+   "aciklama": "Yukarıda birey büyüktür ama sayı azdır; toplam kütle azalır. (s. 141)",
+   "kavram": "Vücut Büyüklüğü"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
