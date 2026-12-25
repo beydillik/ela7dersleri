@@ -10,7 +10,7 @@
    "renk": "#ff9f5a",
    "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,62 V98 A22,22 0 0 0 22,120 H98 A22,22 0 0 0 120,98 V62 Z' fill='#2673b4'/><path d='M0,62 H120' stroke='#bfe6ff' stroke-width='2'/><path d='M17.1,26.0 L60,62' fill='none' stroke='#ffd166' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M44.5,49.0 L36.1,46.6 L40.6,41.2 Z' fill='#ffd166'/><path d='M60,62 L90.0,104.5' fill='none' stroke='#ff9f5a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M79.4,89.5 L71.9,84.9 L77.6,80.9 Z' fill='#ff9f5a'/></svg>",
    "aciklama": "Işığın, yoğunluğu farklı bir saydam ortama geçerken doğrultu ve hız değiştirmesine ışığın kırılması denir.",
-   "ek": "Su dolu bardaktaki kalem bu yüzden kırılmış gibi görünür.",
+   "ek": "Işın yüzeye eğik gelince kırılır. Su dolu bardaktaki kalem bu yüzden kırılmış gibi görünür.",
    "akilda": "Doğrultu ve hız değişir",
    "soru": {
     "soru": "Işık hangi durumda kırılır?",
@@ -68,7 +68,7 @@
    "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,62 V98 A22,22 0 0 0 22,120 H98 A22,22 0 0 0 120,98 V62 Z' fill='#2673b4'/><path d='M0,62 H120' stroke='#bfe6ff' stroke-width='2'/><path d='M60,12 L60,112' fill='none' stroke='#fff' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='4 4'/><path d='M60,62 L90.0,104.5' fill='none' stroke='#ff9f5a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M79.4,89.5 L71.9,84.9 L77.6,80.9 Z' fill='#ff9f5a'/></svg>",
    "aciklama": "Yoğunluğu farklı saydam ortama geçerken doğrultu değiştiren ışındır.",
    "ek": "Havadan suya geçişte kırılan ışın sudadır.",
-   "akilda": "Yön değiştirip giden",
+   "akilda": "İkinci ortamda ilerleyen",
    "soru": {
     "soru": "Öbür ortama geçerken doğrultu değiştiren ışının adı nedir?",
     "secenekler": [
@@ -77,7 +77,7 @@
      "Normal"
     ],
     "dogru": 0,
-    "ipucu": "Doğrultu değiştirmek, kırılmak demektir.",
+    "ipucu": "Bir ışın yüzeye ulaşır, öbürü yüzeyden sonra yol alır. Soru hangisini anlatıyor?",
     "aciklama": "Doğrultu değiştiren ışın, kırılan ışındır. (s. 18)"
    }
   },
@@ -92,11 +92,11 @@
     "soru": "Gelme açısı hangi ikisinin arasındadır?",
     "secenekler": [
      "Gelen ışın ile su yüzeyi",
-     "Kırılan ışın ile su yüzeyi",
+     "Kırılan ışın ile normal",
      "Gelen ışın ile normal"
     ],
     "dogru": 2,
-    "ipucu": "Açılar yüzeyden değil, kesikli çizgiden ölçülür.",
+    "ipucu": "Açının adında hangi ışın geçiyor? Açıları hangi çizgiye göre ölçüyorduk?",
     "aciklama": "Gelme açısı, gelen ışın ile normal arasındadır. (s. 18)"
    }
   },
@@ -189,7 +189,7 @@
     "Yalnız doğrultusu"
    ],
    "dogru": 0,
-   "ipucu": "Kırılmanın tanımında iki şey sayılıyor.",
+   "ipucu": "Kendine iki soru sor: Işın aynı doğrultuda mı gitti? Aynı hızla mı ilerledi?",
    "aciklama": "Işık kırılırken hem doğrultusu hem hızı değişir. (s. 18)",
    "kavram": "Işığın Kırılması"
   },
@@ -220,15 +220,15 @@
    "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Hava ve su arasında ışının yolu' style='max-width:380px;width:100%'><rect width='300' height='180' rx='16' fill='#2f3f74'/><path d='M0,90 V164 A16,16 0 0 0 16,180 H284 A16,16 0 0 0 300,164 V90 Z' fill='#2673b4'/><path d='M0,90 H300' stroke='#bfe6ff' stroke-width='2'/><text x='12' y='82' font-size='11' font-weight='700' fill='#c9d3f2' text-anchor='start' font-family='sans-serif'>HAVA</text><text x='12' y='106' font-size='11' font-weight='700' fill='#e6f5ff' text-anchor='start' font-family='sans-serif'>SU</text><path d='M150,14 L150,170' fill='none' stroke='#fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='5 5'/><text x='160' y='22' font-size='13' font-weight='700' fill='#fff' text-anchor='start' font-family='sans-serif'>N</text><path d='M77.2,28.9 L150,90' fill='none' stroke='#ffd166' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M119.0,64.0 L107.2,60.5 L113.5,53.0 Z' fill='#ffd166'/><path d='M150,90 L200.7,161.9' fill='none' stroke='#ffd166' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M181.9,135.3 L171.5,128.9 L179.5,123.3 Z' fill='#ffd166'/></svg>"
   },
   {
-   "soru": "“Gelme açısı, gelen ışın ile su yüzeyi arasındaki açıdır.” Bu cümlenin doğrusu hangisidir?",
+   "soru": "Gelen ışın ile normal arasında 50 derece, gelen ışın ile su yüzeyi arasında 40 derece var. Gelme açısı kaç derecedir?",
    "secenekler": [
-    "Gelen ışın ile normal arasındaki açıdır.",
-    "Kırılan ışın ile normal arasındaki açıdır.",
-    "Gelen ışın ile kırılan ışın arasındaki açıdır."
+    "50",
+    "40",
+    "90"
    ],
    "dogru": 0,
-   "ipucu": "Açıları yüzeyden değil, neden ölçüyorduk?",
-   "aciklama": "Gelme açısı, gelen ışın ile yüzeyin normali arasındadır. (s. 18)",
+   "ipucu": "Açıları hangi çizgiye göre ölçüyorduk?",
+   "aciklama": "Gelme açısı, gelen ışın ile normal arasındadır: 50 derece. (s. 18)",
    "kavram": "Gelme Açısı"
   },
   {

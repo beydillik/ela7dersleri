@@ -5,15 +5,15 @@ import os, runpy
 I = runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "_isik.py")); globals().update({k: v for k, v in I.items() if not k.startswith("__")})
 
 # ---------- 1. bölüm: bardaktaki kalem ----------
-_ust, _alt = [(238, 62), (207.5, 138)], [(222, 140), (188, 244)]
+_ust, _alt = [(238, 62), (207.5, 138)], [(193, 141), (158, 238)]
 KALEM = lambda id_, P, uc, gizli: (f"<g id='{id_}'{' class=' + chr(39) + 'iz-gizli' + chr(39) if gizli else ''}><path d='M{P[0][0]},{P[0][1]} L{P[1][0]},{P[1][1]}' stroke='#1f9e5a' stroke-width='13' stroke-linecap='{'round' if uc else 'butt'}'/>"
                                    f"<path d='M{P[0][0]},{P[0][1]} L{P[1][0]},{P[1][1]}' stroke='#7fe0a8' stroke-width='3'/></g>")
 BARDAK = sahne("Bardaktaki kalem",
     KALEM("kalem-duz", [(238, 62), (165, 244)], True, False)
     + "<g id='su' class='iz-gizli'><path d='M143,140 H277 L271,259 Q270,266 261,266 H159 Q150,266 149,259 Z' fill='#3f9ee0' opacity='.75'/><ellipse cx='210' cy='140' rx='67' ry='8' fill='#8fd0ff'/></g>"
-    + KALEM("kalem-alt", _alt, True, True) + KALEM("kalem-ust", _ust, True, True)
+    + "<g id='gercek' class='iz-gizli'><path d='M206,142 L165,244' stroke='#dff3ff' stroke-width='11' stroke-linecap='round' opacity='.35'/></g>" + KALEM("kalem-alt", _alt, True, True) + KALEM("kalem-ust", _ust, True, True)
     + "<path d='M138,84 L148,258 Q149,268 159,268 H261 Q271,268 272,258 L282,84' fill='#dff3ff' fill-opacity='.08' stroke='#dff3ff' stroke-width='3.5' stroke-linejoin='round'/><ellipse cx='210' cy='84' rx='72' ry='9' fill='none' stroke='#dff3ff' stroke-width='2.5'/>"
-    + goz("goz", 50, 128) + isin("isin-su", [(188, 226), (146, 201)], ok=.5) + isin("isin-hava", [(146, 201), (68, 131)], ok=.5)
+    + goz("goz", 50, 128) + isin("isin-su", [(172, 226), (147, 211)], ok=.5) + isin("isin-hava", [(147, 211), (68, 131)], ok=.5)
     + etiket("l-hava", 306, 96, 262, 116, 344, 88, ["Hava:", "az yoğun"]) + etiket("l-suy", 302, 200, 258, 200, 344, 196, ["Su:", "çok yoğun"], renk="#8fd0ff"))
 
 # ---------- 2.–3. bölüm: havadan suya giren ışın ----------
@@ -55,10 +55,10 @@ IZLE = {
         {"baslik": "Bardaktaki kalem", "sahne": BARDAK, "adimlar": [
             {"s": "Boş bir bardağın içinde bir kalem var. Kalem düz görünüyor.", "isaret": "kalem-duz", "vurgu": ["kalem-duz"]},
             {"s": "Şimdi bardağı suyla dolduralım. Kalem kırılmış gibi görünüyor!", "kapa": ["kalem-duz"], "ac": ["su", "kalem-ust", "kalem-alt"], "vurgu": ["kalem-alt"], "isaret": "kalem-alt"},
-            {"s": "Kalem aslında sapasağlam. Kalemin suyun içindeki kısmından gözümüze ışık ışınları gelir.", "ac": ["goz", "isin-su"], "vurgu": ["isin-su"], "isaret": "isin-su"},
+            {"s": "Kalem aslında sapasağlam. Kalemin suyun içindeki kısmından gözümüze ışık ışınları gelir.", "ac": ["goz", "gercek", "isin-su"], "vurgu": ["isin-su"], "isaret": "isin-su"},
             {"s": "Bu ışınlar sudan havaya geçerken doğrultu değiştirir. Biz de kalemin alt kısmını başka bir yerde görürüz.", "ac": ["isin-hava"], "vurgu": ["isin-hava"], "isaret": "goz"},
             {"s": "Bunun nedeni, suyun havadan daha yoğun bir ortam olmasıdır.", "ac": ["l-hava", "l-suy"], "vurgu": ["l-suy"], "isaret": "l-suy"},
-            {"s": "Akılda kalsın: Kalem kırılmaz, ondan gelen ışınlar yön değiştirir.", "vurgu": ["kalem-alt"], "isaret": "kalem-alt"}],
+            {"s": "Akılda kalsın: Kalem kırılmaz, ondan gelen ışınlar doğrultu değiştirir.", "vurgu": ["kalem-alt"], "isaret": "kalem-alt"}],
          "ozet": [1, 2, 3, 5],
          "ara": {"sonra": 1, "soru": "Kalemin yeri değişmiş gibi görünen kısmına dokun.", "hedef": "kalem-alt", "dokun": ["kalem-ust", "kalem-alt"]},
          "sor": {"soru": "Kalemin alt ucundan gelen ışınlar göze ulaşırken hangi yolu izledi?", "secenekler": ["Havadan suya geçti", "Sudan havaya geçti"], "dogru": 1,
@@ -66,11 +66,11 @@ IZLE = {
         {"baslik": "Işık nasıl kırılır?", "sahne": KIRILMA, "adimlar": [
             {"s": "Burada iki saydam ortam var: üstte hava, altta su.", "vurgu": ["t-hava", "t-su"], "isaret": "sinir"},
             {"s": "Havadan suya, eğik bir ışık ışını gönderelim.", "ac": ["isin-g"], "vurgu": ["lazer"], "isaret": "lazer"},
-            {"s": "Işın suya girince yön değiştirdi. Yani doğrultusu değişti.", "ac": ["isin-k"], "vurgu": ["isin-k"], "isaret": "isin-k"},
+            {"s": "Işın suya girince dümdüz gitmedi. Doğrultusu değişti.", "ac": ["isin-k"], "vurgu": ["isin-k"], "isaret": "isin-k"},
             {"s": "Kesikli çizgiye bak. Işın kırılmasaydı bu yoldan dümdüz giderdi.", "ac": ["dogrultu", "l-dg"], "vurgu": ["dogrultu"], "isaret": "dogrultu"},
             {"s": "Yalnız doğrultusu değil, suya geçince hızı da değişir.", "ac": ["foton"], "yol": {"n": "foton", "p": ["y-g", "y-k"]}},
             {"s": "Işığın yoğunluğu farklı bir saydam ortama geçerken doğrultu ve hız değiştirmesine ışığın kırılması denir.", "kapa": ["foton"], "ac": ["t-ad"], "vurgu": ["t-ad"], "isaret": "t-ad"},
-            {"s": "Akılda kalsın: Işık, iki saydam ortam arasında geçiş yaparken kırılır.", "vurgu": ["sinir"], "isaret": "sinir"}],
+            {"s": "Akılda kalsın: Işık, başka bir saydam ortama eğik geçerken kırılır.", "vurgu": ["sinir"], "isaret": "sinir"}],
          "ozet": [1, 2, 3, 5],
          "sor": {"soru": "Işın suda gerçekte hangi yoldan gitti? Dokun.", "hedef": "isin-k", "ad": "Kırılan ışın",
                  "ipucu": "Işının suya girince ne yaptığından söz eden cümleyi hatırla."}},

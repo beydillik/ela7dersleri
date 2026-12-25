@@ -39,7 +39,7 @@
      "Düz cam"
     ],
     "dogru": 0,
-    "ipucu": "Okuma gözlüğü, büyüteçle aynı merceği kullanır.",
+    "ipucu": "Dede yazıları daha büyük görmek istiyor. Hangi mercek büyük gösterir?",
     "aciklama": "Okuma gözlüğünde ince kenarlı mercek vardır. (s. 27)"
    }
   },
@@ -54,7 +54,7 @@
     "soru": "Uzağı görmekte zorlananların gözlüğünde hangi mercek bulunur?",
     "secenekler": [
      "İnce kenarlı",
-     "Yakınsak",
+     "Düz cam",
      "Kalın kenarlı"
     ],
     "dogru": 2,
@@ -66,7 +66,7 @@
    "ad": "Kapı Dürbünü",
    "renk": "#b5651d",
    "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='16' y='10' width='88' height='100' rx='6' fill='#7a4a26'/><circle cx='60' cy='56' r='30' fill='#20284a' stroke='#d9b45a' stroke-width='5'/><g transform='translate(60 62) scale(.5)'><circle cy='-18' r='9' fill='#f2c9a5'/><path d='M-12,-6 H12 L14,22 H-14 Z' fill='#4f8fd0'/></g></svg>",
-   "aciklama": "Dışarıyı küçük ama geniş bir alan olarak gösterir. Kalın kenarlı mercek kullanılır.",
+   "aciklama": "Dışarıdaki cisimleri olduğundan küçük gösterir. Böylece geniş bir alanı görürüz. Kalın kenarlı mercek kullanılır.",
    "ek": "Kapıyı açmadan dışarıdakileri görebiliriz.",
    "akilda": "Geniş alanı gösterir",
    "soru": {
@@ -172,15 +172,15 @@
  ],
  "sorular": [
   {
-   "soru": "Can yakındaki yazıyı okuyor ama uzaktaki tahtayı göremiyor. Gözlüğünde hangi mercek olmalıdır?",
+   "soru": "Can yakındaki yazıyı okuyor ama uzaktaki tahtayı net göremiyor. Gözlüğündeki mercek ışığa ne yapar?",
    "secenekler": [
-    "Kalın kenarlı",
-    "İnce kenarlı",
-    "Yakınsak"
+    "Dağıtır",
+    "Toplar",
+    "Hiç kırmaz"
    ],
    "dogru": 0,
-   "ipucu": "Can’ın sorunu uzağı görmek.",
-   "aciklama": "Uzağı görmekte zorlananların gözlüğünde kalın kenarlı mercek bulunur. (s. 28)",
+   "ipucu": "Önce Can’ın gözlüğünde hangi mercek olduğunu bul.",
+   "aciklama": "Can’ın gözlüğünde kalın kenarlı mercek vardır; bu mercek ışığı dağıtır. (s. 28)",
    "kavram": "Uzak Gözlüğü"
   },
   {
@@ -203,19 +203,19 @@
     "Büyüteç – okuma gözlüğü"
    ],
    "dogru": 2,
-   "ipucu": "İkisi de ince kenarlı olan çifti bul.",
+   "ipucu": "Her aracın merceğini tek tek düşün: Işığı topluyor mu, dağıtıyor mu?",
    "aciklama": "Büyüteçte ve okuma gözlüğünde ince kenarlı mercek kullanılır. (s. 27)",
    "kavram": "Büyüteç"
   },
   {
-   "soru": "Kapı dürbününde neden ince kenarlı mercek kullanılmaz?",
+   "soru": "Kapı dürbününde neden kalın kenarlı mercek kullanılır?",
    "secenekler": [
-    "Cam olmadığı için",
-    "Geniş alanı göstermek için küçülten mercek gerektiği için",
-    "Pahalı olduğu için"
+    "Cisimleri büyüttüğü için",
+    "Cisimleri küçük gösterip geniş alanı sığdırdığı için",
+    "Işığı bir noktada topladığı için"
    ],
    "dogru": 1,
-   "ipucu": "Kapı dürbününden bakınca dışarısı küçük görünür.",
+   "ipucu": "O küçücük delikten koridorun ne kadarını görürsün?",
    "aciklama": "Geniş alanı görmek için cisimleri küçük gösteren kalın kenarlı mercek kullanılır. (s. 28)",
    "kavram": "Kapı Dürbünü"
   },
@@ -227,43 +227,43 @@
     "Kapı dürbünü"
    ],
    "dogru": 0,
-   "ipucu": "Gök cisimlerini neyle inceleriz?",
+   "ipucu": "Öbür iki araç ne için üretilmişti?",
    "aciklama": "Teleskop görüntüyü büyütür, nesneler ayrıntılı incelenir. (s. 32)",
    "kavram": "Mikroskop ve Teleskop"
   },
   {
-   "soru": "Gözlük, kamera ve cep telefonundaki merceklerin ortak görevi nedir?",
+   "soru": "Hangi araçtaki merceğin görevi görüntüyü netleştirmektir?",
    "secenekler": [
-    "Görüntüyü yansıtmak",
-    "Işığı tamamen durdurmak",
-    "Görüntüyü netleştirmek"
+    "Mikroskop",
+    "Büyüteç",
+    "Fotoğraf makinesi"
    ],
    "dogru": 2,
-   "ipucu": "Bulanık bir fotoğraf ister miydin?",
-   "aciklama": "Bu araçlardaki mercekler görüntüyü netleştirir. (s. 32)",
+   "ipucu": "Öbür ikisi görüntüye ne yapıyordu?",
+   "aciklama": "Fotoğraf makinesindeki mercek görüntüyü netleştirir. Öbür ikisi görüntüyü büyütür. (s. 32)",
    "kavram": "Fotoğraf Makinesi"
   },
   {
-   "soru": "Öğretmen, küçük bir resmi büyütüp sınıfın perdesine yansıtacak. Hangi aracı kullanır?",
+   "soru": "Projeksiyon cihazını mikroskoptan ayıran nedir?",
    "secenekler": [
-    "Projeksiyon cihazı",
-    "Mikroskop",
-    "Fotoğraf makinesi"
+    "Görüntüyü perdeye yansıtması",
+    "Görüntüyü büyütmesi",
+    "Yapısında mercek olması"
    ],
    "dogru": 0,
-   "ipucu": "İki iş yapıyor: büyütmek ve yansıtmak.",
-   "aciklama": "Projeksiyon cihazı görüntüyü büyütüp yansıtır. (s. 32)",
+   "ipucu": "İkisinde de ortak olanları ele.",
+   "aciklama": "İkisi de görüntüyü büyütür; projeksiyon cihazı görüntüyü ayrıca yansıtır. (s. 32)",
    "kavram": "Projeksiyon Cihazı"
   },
   {
-   "soru": "Bir araç cisimleri olduğundan büyük ve düz gösteriyor. Bu araçta hangi mercek vardır?",
+   "soru": "Saatçi küçücük vidaları büyük görmek istiyor. Merceğinin şekli nasıl olmalıdır?",
    "secenekler": [
-    "Kalın kenarlı",
-    "İnce kenarlı",
-    "Iraksak"
+    "Ortası ince, kenarları kalın",
+    "Ortası kalın, kenarları ince",
+    "Her yeri aynı kalınlıkta"
    ],
    "dogru": 1,
-   "ipucu": "Büyüteci düşün.",
+   "ipucu": "Büyüten merceğin adını hatırla; adı şeklini söyler.",
    "aciklama": "İnce kenarlı mercek, yakındaki cisimleri büyük ve düz gösterir. (s. 27)",
    "kavram": "Büyüteç"
   }

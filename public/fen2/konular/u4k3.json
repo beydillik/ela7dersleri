@@ -29,7 +29,7 @@
    "renk": "#d64550",
    "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M60,18 Q92,60 60,102 Q28,60 60,18 Z' fill='#9fdcff' fill-opacity='.55' stroke='#d8f1ff' stroke-width='2'/><path d='M54.4,36.9 Q48.0,55.8 50.4,68.4' fill='none' stroke='#fff' stroke-width='3' opacity='.6' stroke-linecap='round'/><path d='M8,60 L112,60' fill='none' stroke='#ff9fb0' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='4 4'/><circle cx='60' cy='60' r='5' fill='#ff5d6c' stroke='#fff' stroke-width='2'/><text x='90' y='53' font-size='14' font-weight='700' fill='#f5f6fa' text-anchor='middle' font-family='sans-serif'>O</text></svg>",
    "aciklama": "Asal eksen üzerinde, merceğin tam ortasında bulunduğu varsayılan noktadır. O harfiyle gösterilir.",
-   "ek": "Merceğin ortasından yatay geçtiği kabul edilen çizgi, asal eksendir. Bu noktadan geçen ışın kırılmaz.",
+   "ek": "Asal eksen, merceğin ortasından yatay geçtiği kabul edilen çizgidir. Optik merkezden geçen ışın kırılmaz.",
    "akilda": "Tam ortadaki O",
    "soru": {
     "soru": "Optik merkezden geçen ışına ne olur?",
@@ -77,7 +77,7 @@
      "Merceğin kenarını"
     ],
     "dogru": 1,
-    "ipucu": "Kartın ilk cümlesinin sonunda yazıyor.",
+    "ipucu": "Animasyonda ışınlar F noktasında ne yapıyordu?",
     "aciklama": "Odak noktası F harfiyle gösterilir. (s. 27)"
    }
   },
@@ -96,7 +96,7 @@
      "Göz ile merceğin"
     ],
     "dogru": 0,
-    "ipucu": "Kartta iki harf var.",
+    "ipucu": "Odak noktasının nereye olan uzaklığını ölçüyorduk?",
     "aciklama": "Odak uzaklığı, optik merkez (O) ile odak noktası (F) arasıdır. (s. 27)"
    }
   },
@@ -164,14 +164,14 @@
    "kavram": "İnce Kenarlı Mercek"
   },
   {
-   "soru": "Kırılan ışınlar birbirinden uzaklaşıyorsa mercek hangisidir?",
+   "soru": "Paralel ışınlar mercekten çıkar çıkmaz birbirinden uzaklaşıyor. Bu mercek hangisidir?",
    "secenekler": [
     "Kalın kenarlı mercek",
     "İnce kenarlı mercek",
-    "Büyüteç"
+    "İkisi de olabilir"
    ],
    "dogru": 0,
-   "ipucu": "Işığı dağıtan merceği düşün.",
+   "ipucu": "Bir mercek ışığı topluyor, öbürü ne yapıyordu?",
    "aciklama": "Kalın kenarlı mercek ışınları dağıtır. (s. 28)",
    "kavram": "Kalın Kenarlı Mercek"
   },
@@ -192,10 +192,10 @@
    "secenekler": [
     "Kalın kenarlı mercek",
     "İnce kenarlı mercek",
-    "Yakınsak mercek"
+    "İkisi de"
    ],
    "dogru": 0,
-   "ipucu": "İnce kenarlı merceğin ok uçları dışa bakar.",
+   "ipucu": "Ok uçlarının şeklini merceğin kenarlarına benzet.",
    "aciklama": "Kalın kenarlı mercek, uçları içe dönük okla gösterilir. (s. 28)",
    "kavram": "Kalın Kenarlı Mercek",
    "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Uçları içe dönük çift taraflı ok' style='max-width:130px'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M60,30 V90 M48,18 L60,31 L72,18 M48,102 L60,89 L72,102' fill='none' stroke='#fff' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/></svg>"
@@ -232,7 +232,7 @@
     "Asal eksen"
    ],
    "dogru": 1,
-   "ipucu": "F odak noktası, O optik merkez.",
+   "ipucu": "F harfi hangi noktayı gösteriyordu?",
    "aciklama": "Odak noktası ile optik merkez arası, odak uzaklığıdır. (s. 27)",
    "kavram": "Odak Uzaklığı"
   },

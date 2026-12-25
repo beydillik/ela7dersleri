@@ -41,7 +41,7 @@ RENK = ["#ff4b4b", "#ff9a3c", "#ffe14d", "#46d06a", "#4aa3ff", "#4256d6", "#9b4b
 ADLAR = ["kırmızı", "turuncu", "sarı", "yeşil", "mavi", "lacivert", "mor"]
 _t = [.42 + .013 * i * 1.15 for i in range(8)]
 _c = [(r1(170 + 80 * t), r1(60 + 155 * t)) for t in _t]
-_e = [(312, 104 + 20 * i) for i in range(8)]
+_e = [(312, 122 + 18 * i) for i in range(8)]
 GIR = (130, 137.5)
 _yel = "".join(f"<path d='M{GIR[0]},{GIR[1]} L{_c[i][0]},{_c[i][1]} L{_c[i + 1][0]},{_c[i + 1][1]} Z' fill='{RENK[i]}' opacity='.75'/><path d='M{_c[i][0]},{_c[i][1]} L{_e[i][0]},{_e[i][1]} L{_e[i + 1][0]},{_e[i + 1][1]} L{_c[i + 1][0]},{_c[i + 1][1]} Z' fill='{RENK[i]}'/>" for i in range(7))
 _yay = lambda cx, cy, R, w: "".join(f"<path d='M{cx - R + w * i},{cy} A{R - w * i},{R - w * i} 0 0 1 {cx + R - w * i},{cy}' fill='none' stroke='{RENK[i]}' stroke-width='{w + .6}'/>" for i in range(7))
@@ -49,7 +49,7 @@ PRIZMA = sahne("Prizma ve renkler", "<g id='renkler' class='iz-gizli'>" + _yel +
     + "<path id='prizma' d='M170,60 L90,215 L250,215 Z' fill='#cfeaff' fill-opacity='.22' stroke='#e6f5ff' stroke-width='3' stroke-linejoin='round'/><path d='M170,60 L250,215 L276,196 L190,56 Z' fill='#cfeaff' fill-opacity='.12' stroke='#e6f5ff' stroke-width='1.5' stroke-linejoin='round'/>"
     + isin("isin-b", [(18, 176), GIR], "#ffffff", 6)
     + f"<g id='giris' class='iz-gizli'><circle cx='{GIR[0]}' cy='{GIR[1]}' r='13' fill='#fff' fill-opacity='.12' stroke='{SARI}' stroke-width='3'/></g><g id='cikis' class='iz-gizli'><circle cx='{(_c[0][0] + _c[7][0]) / 2:.1f}' cy='{(_c[0][1] + _c[7][1]) / 2:.1f}' r='16' fill='#fff' fill-opacity='.12' stroke='{SARI}' stroke-width='3'/></g>"
-    + yazi("l-beyaz", 50, 200, ["beyaz ışık"], boy=14) + "<g id='l-adlar' class='iz-gizli'>" + "".join(f"<text x='318' y='{119 + 20 * i}' fill='{'#8f9dff' if i == 5 else '#c08cf0' if i == 6 else RENK[i]}' font-size='14' font-weight='700'>{a}</text>" for i, a in enumerate(ADLAR)) + "</g>"
+    + yazi("l-beyaz", 50, 200, ["beyaz ışık"], boy=14) + "<g id='l-adlar' class='iz-gizli'>" + "".join(f"<text x='318' y='{135 + 18 * i}' fill='{'#8f9dff' if i == 5 else '#c08cf0' if i == 6 else RENK[i]}' font-size='14' font-weight='700'>{a}</text>" for i, a in enumerate(ADLAR)) + "</g>"
     + "<g id='doga' class='iz-gizli'><rect width='400' height='300' fill='#7db7e8'/><path d='M0,236 Q100,206 200,232 T400,226 V300 H0 Z' fill='#4f9e4a'/>" + _yay(200, 240, 170, 9)
     + "<g fill='#e9f1fb'><ellipse cx='62' cy='60' rx='40' ry='18'/><ellipse cx='88' cy='48' rx='28' ry='18'/></g>" + "".join(f"<path d='M{x},{y} q-4,8 0,11 q4,-3 0,-11 Z' fill='#e6f5ff'/>" for x, y in ((44, 86), (62, 98), (80, 86), (98, 96), (50, 116), (88, 118))) + "</g>"
     + "<g id='kopuk' class='iz-gizli'>" + "".join(f"<g transform='translate({x} {y})'><circle r='{r}' fill='#fff' fill-opacity='.18' stroke='#fff' stroke-width='1.5'/><path d='M{-r * .75:.1f},{-r * .2:.1f} A{r * .78:.1f},{r * .78:.1f} 0 0 1 {r * .1:.1f},{-r * .77:.1f}' stroke='#ff7ad1' stroke-width='4' fill='none' stroke-linecap='round'/><path d='M{r * .72:.1f},{r * .2:.1f} A{r * .75:.1f},{r * .75:.1f} 0 0 1 {-r * .1:.1f},{r * .74:.1f}' stroke='#46d0c0' stroke-width='4' fill='none' stroke-linecap='round'/><path d='M{-r * .5:.1f},{r * .1:.1f} A{r * .5:.1f},{r * .5:.1f} 0 0 1 {r * .1:.1f},{-r * .5:.1f}' stroke='#ffe14d' stroke-width='3' fill='none' stroke-linecap='round'/></g>" for x, y, r in ((170, 196, 30), (232, 214, 22), (212, 158, 17))) + "</g>")
@@ -65,7 +65,7 @@ IZLE = {
             {"s": "Şimdi ışını izle. Az yoğun havadan, çok yoğun suya geçiyor.", "kapa": ["kagit"], "ac": ["foton", "l-az", "l-cok"], "yol": {"n": "foton", "p": ["y-g", "y-k"]}},
             {"s": "Işın suda dümdüz gitmedi, normale yaklaşacak şekilde kırıldı.", "kapa": ["foton"], "ac": ["dogrultu", "don"], "vurgu": ["don"], "isaret": "don"},
             {"s": "Normale yaklaşınca aradaki açı küçülür. Bu yüzden kırılma açısı, gelme açısından küçüktür.", "ac": ["a-gelme", "a-kirilma", "l-gelme", "l-kirilma"], "vurgu": ["a-kirilma", "l-kirilma"], "isaret": "l-kirilma"},
-            {"s": "Akılda kalsın: Az yoğundan çok yoğuna geçen ışın, normale yaklaşır.", "vurgu": ["normal"], "isaret": "l-n"}],
+            {"s": "Akılda kalsın: Az yoğundan çok yoğuna geçen ışın, normale yaklaşır.", "kapa": ["a-gelme", "a-kirilma", "l-gelme", "l-kirilma"], "vurgu": ["normal"], "isaret": "l-n"}],
          "ozet": [0, 3, 4, 5],
          "ara": {"sonra": 3, "soru": "Kırılan ışın hangi çizgiye yaklaştı? Dokun.", "hedef": "normal", "dokun": ["normal", "dogrultu"]},
          "sor": {"soru": "Işık havadan suya geçti. Hangi açı daha büyüktür?", "secenekler": ["Gelme açısı", "Kırılma açısı"], "dogru": 0, "ipucu": "İki açıyı karşılaştıran cümleyi hatırla."}},
@@ -86,14 +86,14 @@ IZLE = {
             {"s": "Şimdi iki yol düşün. Işık birinde havada, birinde suda ilerliyor.", "kapa": ["dik"], "ac": ["yaris", "yol-hava", "yol-su"], "isaret": "yol-hava"},
             {"s": "Havada ışık hızlıdır. Su daha yoğun olduğu için ışık orada yavaşlar.", "ac": ["l-yh", "l-ys"], "vurgu": ["yol-su", "l-ys"], "isaret": "l-ys"},
             {"s": "Işık sudan yeniden havaya çıkarsa tekrar hızlanır.", "vurgu": ["yol-hava", "l-yh"], "isaret": "l-yh"},
-            {"s": "Akılda kalsın: Saydam ortamın yoğunluğu arttıkça ışığın hızı azalır.", "isaret": "t-yaris"}],
+            {"s": "Akılda kalsın: Saydam ortamın yoğunluğu arttıkça ışığın hızı azalır.", "kapa": ["l-yh", "l-ys"], "isaret": "t-yaris"}],
          "ozet": [1, 3, 4, 6],
          "ara": {"sonra": 4, "soru": "Işığın yavaşladığı yol hangisi? Dokun.", "hedef": "yol-su", "dokun": ["yol-hava", "yol-su"]},
-         "sor": {"soru": "Suya dik giren ışının nesi değişir?", "secenekler": ["Doğrultusu", "Hızı"], "dogru": 1, "ipucu": "Dik gelen ışının sudaki yolculuğundan söz eden cümleleri hatırla."}},
+         "sor": {"soru": "Işık sudan yeniden havaya çıkınca ne olur?", "secenekler": ["Hızlanır", "Yavaşlar"], "dogru": 0, "ipucu": "İki yolu karşılaştırdığımız cümleleri hatırla."}},
         {"baslik": "Beyaz ışığın renkleri", "sahne": PRIZMA, "adimlar": [
             {"s": "Güneş ışığına beyaz ışık denir. Aslında içinde bütün renkler vardır.", "ac": ["isin-b", "l-beyaz"], "vurgu": ["isin-b"], "isaret": "l-beyaz"},
             {"s": "Beyaz ışığı saydam bir prizmaya gönderelim. Işık prizmaya girerken kırılır.", "ac": ["giris"], "vurgu": ["giris"], "isaret": "giris"},
-            {"s": "Prizmadan çıkarken yeniden kırılır ve renklere ayrılır.", "ac": ["cikis", "renkler"], "vurgu": ["cikis"], "isaret": "cikis"},
+            {"s": "Prizmadan çıkarken yeniden kırılır. Böylece renklere ayrılır.", "ac": ["cikis", "renkler"], "vurgu": ["cikis"], "isaret": "cikis"},
             {"s": "Renkler şöyle sıralanır: kırmızı, turuncu, sarı, yeşil, mavi, lacivert ve mor.", "kapa": ["giris", "cikis"], "ac": ["l-adlar"], "vurgu": ["renkler"], "isaret": "l-adlar"},
             {"s": "Gökkuşağı da böyle oluşur. Güneş ışığı, yağmur damlalarında kırılır.", "kapa": ["l-adlar", "l-beyaz"], "ac": ["doga"], "vurgu": [], "isaret": "doga"},
             {"s": "Sabun köpüğünde de bazen gökkuşağının renklerini görebilirsin.", "ac": ["kopuk"], "vurgu": ["kopuk"], "isaret": "kopuk"},

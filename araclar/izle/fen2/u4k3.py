@@ -38,22 +38,22 @@ KALIN = sahne("Kalın kenarlı mercek", kesik("eksen", [(16, 150), (384, 150)], 
     + yazi("l-simge", 358, 122, ["Kısa", "gösterimi"], "end", 13) + yazi("l-ad", 100, 40, ["KALIN KENARLI", "(ıraksak)"], boy=15, renk=SARI)
     + grup("kapi", zemin() + "<rect x='30' y='14' width='340' height='272' rx='10' fill='#7a4a26'/><rect x='52' y='32' width='296' height='236' rx='8' fill='none' stroke='#5e3617' stroke-width='5'/><circle cx='200' cy='150' r='104' fill='#20284a' stroke='#d9b45a' stroke-width='10'/>"
            "<path d='M128,82 L172,122 H228 L272,82 M128,218 L172,182 H228 L272,218 M172,122 V182 M228,122 V182' stroke='#7f8fc4' stroke-width='2.5' fill='none'/>" + "<rect x='186' y='134' width='28' height='48' fill='#3a4678'/>" + insan(160, 178, .62) + insan(238, 180, .55))
-    + yazi("l-kapi", 200, 282, ["küçük ama geniş görünür"], boy=13)
+    + yazi("l-kapi", 200, 282, ["cisimler küçük, alan geniş"], boy=13)
     + grup("gozluk", zemin() + "<g><circle cx='148' cy='150' r='38' fill='#9fdcff' fill-opacity='.35' stroke='#ffd166' stroke-width='6'/><circle cx='252' cy='150' r='38' fill='#9fdcff' fill-opacity='.35' stroke='#ffd166' stroke-width='6'/><path d='M186,146 Q200,134 214,146 M110,144 L86,134 M290,144 L314,134' fill='none' stroke='#ffd166' stroke-width='6' stroke-linecap='round'/></g>")
     + yazi("l-gozluk", 200, 222, ["uzak gözlüğü"], boy=14))
 
-_od = (246, 240)
+_od = (192, 268)
 _ag = lambda x, y, b: f"<g transform='translate({x} {y}) scale({b})'><rect x='-6' y='0' width='12' height='46' fill='#7a4a26'/><path d='M0,-74 L34,-18 H-34 Z M0,-48 L40,10 H-40 Z' fill='#2f7d46'/></g>"
 ORMAN = sahne("Ormandaki şişe", "<rect width='400' height='200' fill='#8cc7f0'/><path d='M0,176 Q120,150 240,170 T400,162 V300 H0 Z' fill='#9fae4f'/>"
     "<circle id='gunes' cx='62' cy='46' r='24' fill='#ffd166' stroke='#fff3c4' stroke-width='4'/>" + _ag(330, 150, 1.05) + _ag(262, 138, .8) + _ag(384, 160, .9) + _ag(24, 176, .7)
-    + "<g id='ot'>" + "".join(f"<path d='M{x},{y} l-5,-14 M{x},{y} l1,-17 M{x},{y} l7,-13' stroke='#c9a03a' stroke-width='2.5' stroke-linecap='round'/>" for x, y in ((226, 256), (240, 262), (254, 260), (268, 256), (246, 252), (214, 262), (280, 262))) + "</g>"
+    + "<g id='ot'>" + "".join(f"<path d='M{x},{y} l-5,-14 M{x},{y} l1,-17 M{x},{y} l7,-13' stroke='#c9a03a' stroke-width='2.5' stroke-linecap='round'/>" for x, y in ((172, 270), (184, 276), (198, 276), (212, 271), (158, 276), (226, 277), (192, 268))) + "</g>"
     + "<g id='sise'><g transform='translate(160 206) rotate(-8)'><path d='M-46,-19 H26 Q40,-17 46,-8 H60 V8 H46 Q40,17 26,19 H-46 Q-53,19 -53,12 V-12 Q-53,-19 -46,-19 Z' fill='#cfeeff' fill-opacity='.65' stroke='#fff' stroke-width='2.5'/><rect x='60' y='-9' width='10' height='18' rx='2' fill='#3f7fd0'/><path d='M-50,-5 H36 Q32,14 24,16 H-45 Q-50,16 -50,11 Z' fill='#5fb4ee' opacity='.7'/><path d='M-40,-12 H18' stroke='#fff' stroke-width='3' stroke-linecap='round' opacity='.8'/></g></g>"
-    + grup("isinlar", "".join(isin(f"i{i}", [a, b, _od], "#fff1a8", 2.6, gizli=False, ok=.5) for i, (a, b) in enumerate((((82, 62), (136, 192)), ((90, 54), (160, 188)), ((96, 44), (184, 184))))))
+    + grup("isinlar", "".join(isin(f"i{i}", [a, b, _od], "#fff1a8", 2.6, gizli=False, ok=.5) for i, (a, b) in enumerate((((60, 90), (131, 206)), ((84, 82), (160, 206)), ((108, 74), (187, 203))))))
     + grup("parilti", f"<circle cx='{_od[0]}' cy='{_od[1]}' r='9' fill='#fff' opacity='.9'/><circle cx='{_od[0]}' cy='{_od[1]}' r='16' fill='#ffd166' opacity='.45'/>")
-    + grup("duman", "<g class='iz-yavas'>" + "".join(f"<circle cx='{x}' cy='{y}' r='{r}' fill='#d5d9e6' opacity='.7'/>" for x, y, r in ((248, 214, 9), (256, 196, 12), (246, 176, 15), (260, 156, 17))) + "</g>")
-    + grup("alev", "<g class='iz-kipir'><path d='M224,262 Q222,238 236,226 Q236,238 244,234 Q242,214 256,200 Q256,220 268,230 Q276,242 272,262 Z' fill='#ff7a2f'/><path d='M234,262 Q232,246 244,240 Q246,248 252,238 Q262,248 262,262 Z' fill='#ffd84d'/></g>")
-    + grup("obur", "<rect x='34' y='214' width='196' height='70' rx='14' fill='#1b2340' opacity='.9'/><path d='M54,232 H80 L77,266 H57 Z' fill='#cfeeff' fill-opacity='.5' stroke='#fff' stroke-width='2'/><ellipse cx='122' cy='252' rx='19' ry='11' fill='#7ecb8f' fill-opacity='.7' stroke='#fff' stroke-width='2'/><path d='M172,236 q14,8 28,0 l6,30 q-20,8 -40,0 Z' fill='#e9f1fb' fill-opacity='.55' stroke='#fff' stroke-width='2'/>")
-    + yazi("l-obur", 132, 280, ["bardak · şişe tabanı · poşet"], boy=11.5, kalin=False)
+    + grup("duman", "<g class='iz-yavas'>" + "".join(f"<circle cx='{x}' cy='{y}' r='{r}' fill='#d5d9e6' opacity='.7'/>" for x, y, r in ((198, 216, 8), (208, 198, 11), (200, 176, 14), (212, 152, 16))) + "</g>")
+    + grup("alev", "<g transform='translate(192 276) scale(.8) translate(-248 -262)'><g class='iz-kipir'><path d='M224,262 Q222,238 236,226 Q236,238 244,234 Q242,214 256,200 Q256,220 268,230 Q276,242 272,262 Z' fill='#ff7a2f'/><path d='M234,262 Q232,246 244,240 Q246,248 252,238 Q262,248 262,262 Z' fill='#ffd84d'/></g></g>")
+    + grup("obur", "<g transform='translate(160 -186)'><rect x='34' y='214' width='196' height='70' rx='14' fill='#1b2340' opacity='.9'/><path d='M54,232 H80 L77,266 H57 Z' fill='#cfeeff' fill-opacity='.5' stroke='#fff' stroke-width='2'/><ellipse cx='122' cy='252' rx='19' ry='11' fill='#7ecb8f' fill-opacity='.7' stroke='#fff' stroke-width='2'/><path d='M172,236 q14,8 28,0 l6,30 q-20,8 -40,0 Z' fill='#e9f1fb' fill-opacity='.55' stroke='#fff' stroke-width='2'/></g>")
+    + yazi("l-obur", 292, 94, ["bardak · şişe tabanı · poşet"], boy=11.5, kalin=False)
     + grup("cop", "<g transform='translate(330 236)'><path d='M-20,-22 H20 L16,34 H-16 Z' fill='#2f9e6e' stroke='#fff' stroke-width='2'/><rect x='-24' y='-30' width='48' height='9' rx='3' fill='#2f9e6e' stroke='#fff' stroke-width='2'/><path d='M-7,-12 L-5,24 M7,-12 L5,24' stroke='#fff' stroke-width='2.5'/></g>"))
 
 IZLE = {
@@ -78,11 +78,11 @@ IZLE = {
             {"s": "Asal eksene paralel ışınlar gönderelim. Mercek onları kırar ve bir noktada toplar.", "ac": ["isinlar"], "vurgu": ["isinlar"], "isaret": "mercek"},
             {"s": "Işınların toplandığı noktaya odak noktası denir. F harfiyle gösterilir.", "ac": ["n-f", "l-f"], "vurgu": ["n-f", "l-f"], "isaret": "l-f"},
             {"s": "Odak noktasının optik merkeze olan uzaklığına odak uzaklığı denir.", "ac": ["olcu", "l-olcu"], "vurgu": ["olcu", "l-olcu"], "isaret": "l-olcu"},
-            {"s": "Bu merceğe yakın duran cisim büyük ve düz görünür. Büyüteçte ve okuma gözlüğünde ince kenarlı mercek kullanılır.", "kapa": ["l-ad", "l-simge", "l-f", "l-olcu", "simge"], "ac": ["buy", "l-buy"], "vurgu": ["l-buy"], "isaret": "l-buy"},
+            {"s": "Bu merceğe yakın duran cisim büyük ve düz görünür. Büyüteçte ve okuma gözlüğünde ince kenarlı mercek kullanılır.", "kapa": ["l-ad", "l-simge", "l-f", "l-olcu", "olcu", "simge"], "ac": ["buy", "l-buy"], "vurgu": ["l-buy"], "isaret": "l-buy"},
             {"s": "Akılda kalsın: İnce kenarlı mercek ışığı toplar.", "kapa": ["buy", "l-buy"], "isaret": "mercek"}],
          "ozet": [0, 2, 3, 6],
          "ara": {"sonra": 3, "soru": "Işınlar hangi noktada toplandı? Dokun.", "hedef": "n-f", "dokun": ["n-f", "n-o"], "gizle": ["l-o"]},
-         "sor": {"soru": "Odak uzaklığını nereden nereye ölçeriz?", "secenekler": ["Optik merkezden odak noktasına", "Merceğin üst ucundan alt ucuna"], "dogru": 0, "ipucu": "Yeşil ölçü çizgisi çıkınca söylenen cümleyi hatırla."}},
+         "sor": {"soru": "Büyüteçle yakındaki böceğe bakınca onu nasıl görürüz?", "secenekler": ["Küçük ve ters", "Büyük ve düz"], "dogru": 1, "ipucu": "Yaprağın üstündeki böceğe baktığımız sahneyi hatırla."}},
         {"baslik": "Kalın kenarlı mercek", "sahne": KALIN, "adimlar": [
             {"s": "Ortası ince, kenarları kalın olan merceğe kalın kenarlı mercek denir. Öbür adı ıraksak mercektir.", "ac": ["l-ad"], "vurgu": ["mercek", "l-ad"], "isaret": "mercek"},
             {"s": "Çizimlerde uçları içe dönük, çift taraflı okla gösterilir.", "ac": ["simge", "l-simge"], "vurgu": ["simge"], "isaret": "l-simge"},
@@ -92,17 +92,17 @@ IZLE = {
             {"s": "Uzağı görmekte zorlananların gözlüğünde de kalın kenarlı mercek bulunur.", "kapa": ["kapi", "l-kapi"], "ac": ["gozluk", "l-gozluk"], "vurgu": ["gozluk"], "isaret": "gozluk"},
             {"s": "Akılda kalsın: Kalın kenarlı mercek ışığı dağıtır.", "kapa": ["gozluk", "l-gozluk"], "isaret": "mercek"}],
          "ozet": [0, 2, 3, 6],
-         "ara": {"sonra": 3, "soru": "Kesikli çizgiler hangi noktada kesişti? Dokun.", "hedef": "n-f", "dokun": ["n-f", "n-o"], "gizle": ["l-o"]},
+         "ara": {"sonra": 3, "soru": "Beyaz kesikli çizgiler hangi noktada kesişti? Dokun.", "hedef": "n-f", "dokun": ["n-f", "n-o"], "gizle": ["l-o"]},
          "sor": {"soru": "Dış kapı dürbününden bakınca dışarısı nasıl görünür?", "secenekler": ["Olduğundan büyük", "Olduğundan küçük"], "dogru": 1, "ipucu": "Kapı dürbününden söz eden cümleleri hatırla."}},
         {"baslik": "Ormandaki şişe", "sahne": ORMAN, "adimlar": [
             {"s": "Biri ormana bir şişe atmış. Şişenin içinde su var.", "vurgu": ["sise"], "isaret": "sise"},
             {"s": "Su dolu şişe, ince kenarlı mercek gibi davranır.", "vurgu": ["sise"], "isaret": "sise"},
             {"s": "Güneş ışınları şişeden geçerken kırılır ve bir noktada toplanır.", "ac": ["isinlar", "parilti"], "vurgu": ["parilti"], "isaret": "parilti"},
             {"s": "Işığın toplandığı yerdeki kuru otlar tutuşabilir. Orman yangınları böyle de çıkabilir.", "ac": ["duman", "alev"], "vurgu": ["alev"], "isaret": "alev"},
-            {"s": "Cam bardak, şişe tabanı ve şeffaf poşet de aynı tehlikeyi oluşturur.", "ac": ["obur", "l-obur"], "vurgu": ["obur"], "isaret": "obur"},
+            {"s": "Cam bardak, şişe tabanı ve su dolu şeffaf poşet de aynı tehlikeyi oluşturur.", "ac": ["obur", "l-obur"], "vurgu": ["obur"], "isaret": "obur"},
             {"s": "Akılda kalsın: Çöpünü doğaya bırakma. Çevreni temiz tutarak ormanı korursun.", "kapa": ["alev", "duman", "isinlar", "parilti", "obur", "l-obur", "sise"], "ac": ["cop"], "vurgu": ["cop"], "isaret": "cop"}],
          "ozet": [1, 2, 3, 5],
-         "sor": {"soru": "Kuru otları tutuşturan neydi?", "secenekler": ["Bir noktada toplanan ışık", "Şişeden dökülen su"], "dogru": 0, "ipucu": "Güneş ışınlarının şişeden geçince ne yaptığından söz eden cümleyi hatırla."}},
+         "sor": {"soru": "Bunlardan hangisi ormanda aynı tehlikeyi oluşturur?", "secenekler": ["Su dolu şeffaf poşet", "Tahta kaşık"], "dogru": 0, "ipucu": "Şişeye benzeyen öbür çöpleri saydığımız cümleyi hatırla."}},
     ],
     "kartlar": {
         "Mercek": {"bolum": 0, "kadar": 1, "vurgu": ["mercek"], "klip": [0, 2]},
