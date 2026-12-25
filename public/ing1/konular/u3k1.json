@@ -1143,5 +1143,55 @@
    "kavram": "stay"
   }
  ],
- "testSoru": 10
+ "testSoru": 10,
+ "hizli": {
+  "kart": {
+   "grow up": {
+    "ek": "Örnek: {{I grew up in Venice.}} Venedik'te büyüdüm.",
+    "ornekTr": "On iki yaşına kadar orada büyüdü."
+   },
+   "move": {
+    "ek": "Tanımı: {{To go from one residence or location to another.}}",
+    "ornekTr": "Sonra 1954'te Manchester'a taşındık."
+   },
+   "graduate": {
+    "ek": "Tanımı: {{To receive a diploma.}} Okulun adından önce {{from}} gelir.",
+    "ornekTr": "Dört yıl önce üniversiteden mezun oldu.",
+    "ara": {
+     "yer": "a",
+     "soru": "Diplomayı hangi cümlede almış? Dokun.",
+     "cumle": "{My aunt started university in 2015.} {+She graduated in 2019.} {Now she works at a bank.}"
+    }
+   },
+   "be born": {
+    "ornekTr": "Louis Braille 1809'da Fransa'da doğdu.",
+    "ara": {
+     "yer": "a",
+     "soru": "“Doğdu” anlamını veren parça hangisi? Dokun.",
+     "cumle": "{My cousin} {+was born} {in Bursa} {in winter}."
+    }
+   },
+   "stay": {
+    "ornekTr": "Öğretmenleri onun öğrenmekte zorlandığını söyledi, bu yüzden okulu bıraktı ve çoğu zaman evde kaldı.",
+    "ara": {
+     "yer": "a",
+     "soru": "Şehrinden ayrılmayan kim? Dokun.",
+     "cumle": "{+Selin} stayed in Antalya, but {Mert} moved to Ankara and {Kerem} moved to Bursa."
+    }
+   },
+   "study": {
+    "ornekTr": "Evet, okulda her zaman çok çalışırdım."
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "{{grow up}} → {{grew up}} {büyüdü|mezun oldu}; {{move}} → {{moved}} taşındı; {{stay}} → {{stayed}} kaldı."
+   },
+   {
+    "i": 3,
+    "c": "{{study}} → {{{studied|studyed}}} okudu; {{graduate}} → {{graduated}} mezun oldu."
+   }
+  ]
+ }
 }

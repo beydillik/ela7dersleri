@@ -83,7 +83,7 @@ with sync_playwright() as pw:
             continue
         p.click("#hkBox [data-hk-ileri]")
     p.wait_for_selector(".hap-liste"); ok(f"Hap bilgi: {len(D['akildaKalsin'])} madde", p.locator(".hap-liste > li").count() == len(D["akildaKalsin"]))
-    for h in ((V or {}).get("hap") or D.get("hizli", {}).get("hap", [])): p.click(f".hap-bos.okunuyor[data-hap-bos='{h['i']}'] [data-hs='{h['c'].split('{')[1].split('|')[0]}']", timeout=30000)
+    for h in ((V or {}).get("hap") or D.get("hizli", {}).get("hap", [])): p.click(f".hap-bos.okunuyor[data-hap-bos='{h['i']}'] [data-hs=\"{re.search(r'[{]([^{}|]+)[|]', h['c'])[1]}\"]", timeout=30000)
     p.wait_for_function("document.querySelectorAll('.hap-liste .bekliyor').length === 0 && !document.querySelector('.hap-liste .okunuyor')", timeout=30000); resim(p, "4-hap")
     p.click("#hkBox [data-hk-ileri]")
     if OYUN: p.wait_for_selector(".hk-oyun"); p.wait_for_timeout(200); resim(p, "5-oyun"); ok("Kısa oyun açıldı", len(p.inner_text("#hkOyun")) > 20); p.click(".hk-oyun > .stage-nav [data-hk-ileri]")

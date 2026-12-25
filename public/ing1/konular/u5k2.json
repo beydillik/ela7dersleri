@@ -1111,5 +1111,62 @@
    "kavram": "prefer … to …"
   }
  ],
- "testSoru": 10
+ "testSoru": 10,
+ "hizli": {
+  "kart": {
+   "prefer": {
+    "ek": "{{He}} / {{She}} ile {{prefers}} olur: {{Tom prefers watching talk shows to reality shows.}}",
+    "ornekTr": "Spor programlarını tercih ederim."
+   },
+   "prefer … to …": {
+    "ek": "{{than}} kullanılmaz: {{prefer sitcoms to reality shows}} doğru. {{I prefer watching the news to the discussion programmes.}}",
+    "ornekTr": "Komedi dizilerini gerçeklik şovlarına tercih ederim, çünkü komikler.",
+    "ara": {
+     "yer": "a",
+     "soru": "Kız kardeşim hangisini daha az seviyor? Dokun.",
+     "cumle": "{My sister} prefers {tea} to {+milk}.",
+     "yanlis": "{{to}}'dan sonra gelen, daha az sevilendir."
+    }
+   },
+   "favourite": {
+    "ek": "Soru: {{What's your favourite TV show?}} Amerikan yazımı {{favorite}}.",
+    "ornekTr": "En sevdiğim sohbet programı başladı."
+   },
+   "Which programmes do you prefer watching?": {
+    "ek": "Cevap: {{I prefer sports programmes.}} ya da {{I like documentaries and quiz shows.}}",
+    "ornekTr": "Gerçekten mi? Hangi programları izlemeyi tercih edersin?",
+    "ara": {
+     "yer": "a",
+     "soru": "Karşısındakinin tercihini soran cümle hangisi? Dokun.",
+     "cumle": "{What time is it?} {+Which games do you prefer playing?} {Did you do your homework?}"
+    }
+   },
+   "boring": {
+    "ek": "Benzeri {{dull}}. Zıtları {{interesting}}, {{amusing}}.",
+    "ornekTr": "Sohbet programlarını sevmem. Bence sıkıcılar."
+   },
+   "amusing": {
+    "ornekTr": "Eğlenceli programları tercih ederim.",
+    "ara": {
+     "yer": "a",
+     "soru": "Güldüren film hangisi? Dokun.",
+     "cumle": "{The first film} was boring, {+the second one} was amusing, and {the last one} was dull."
+    }
+   },
+   "educational": {
+    "ek": "Benzerleri {{educative}} ve {{informative}}.",
+    "ornekTr": "Belgeselleri ve bilgi yarışmalarını severim. Eğiticiler."
+   }
+  },
+  "hap": [
+   {
+    "i": 3,
+    "c": "{{prefer X to Y}}: {X'i Y'ye|Y'yi X'e} tercih etmek ({{than}} değil!)."
+   },
+   {
+    "i": 5,
+    "c": "Sıfatlar: {{boring}} sıkıcı, {{amusing}} {eğlenceli|üzücü}, {{educational}} eğitici."
+   }
+  ]
+ }
 }

@@ -984,5 +984,61 @@
    "kavram": "documentary"
   }
  ],
- "testSoru": 10
+ "testSoru": 10,
+ "hizli": {
+  "kart": {
+   "news": {
+    "ek": "Maria haberleri hiç kaçırmaz: {{It is good to know what is going on in the world.}}",
+    "ornekTr": "En sevdiğim TV programı haberlerdir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Fırtınayı hangi programdan öğrenmişler? Dokun.",
+     "cumle": "We watched {a funny film} and {a cartoon}. Then we learned about the storm from {+the news}."
+    }
+   },
+   "sitcom": {
+    "ek": "{{A group of people usually appear in funny situations in every episode.}} Çoğulu {{sitcoms}}.",
+    "ornekTr": "En sevdiğim komedi dizisi vardı."
+   },
+   "documentary": {
+    "ek": "{{Watch them and learn the secrets of the past, present and future.}} Çoğulu {{documentaries}}.",
+    "ornekTr": "Uzay hakkında ilginç bir belgesel izledim.",
+    "ara": {
+     "yer": "a",
+     "soru": "Arıları hangi program anlatmış? Dokun.",
+     "cumle": "{+A documentary} taught me how bees make honey. My brother watched {a sitcom} and {a football match}."
+    }
+   },
+   "quiz show": {
+    "ek": "{{Quiz shows? I watch them because I can test myself.}} Çoğulu {{quiz shows}}.",
+    "ornekTr": "Bilgi yarışmalarını da severim."
+   },
+   "reality show": {
+    "ornekTr": "Komedi dizilerini gerçeklik şovlarına tercih ederim, çünkü komikler."
+   },
+   "soap opera": {
+    "ek": "Maria pembe dizileri sevmez: {{They are boring.}} Çoğulu {{soap operas}}.",
+    "ornekTr": "Pembe dizileri hiç izlemem."
+   },
+   "commercial": {
+    "ek": "{{Companies try to sell their products by introducing them in very short films.}} Çoğulu {{commercials}}.",
+    "ornekTr": "Reklamlar ekrana gelince birçok kişi kanalı değiştirir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Bir ürünü satmaya çalışan hangisi? Dokun.",
+     "cumle": "We watched {a film}. Then {+a commercial} showed us {a new phone}."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "{{sitcom}} komedi dizisi; {{soap opera}} {pembe dizi|yarışma}."
+   },
+   {
+    "i": 5,
+    "c": "{{commercial}} reklam: {ürünü|haberi} kısa filmle tanıtır."
+   }
+  ]
+ }
 }

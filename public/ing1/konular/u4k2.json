@@ -1012,5 +1012,60 @@
    "kavram": "destroy"
   }
  ],
- "testSoru": 10
+ "testSoru": 10,
+ "hizli": {
+  "kart": {
+   "extinct": {
+    "ek": "{{become extinct}}: nesli tükenmek. {{They became extinct because people killed and hunted them.}}",
+    "ornekTr": "Dünyada hiç Dodo kuşu yok."
+   },
+   "endangered": {
+    "ek": "{{This means there aren't many tigers in the world.}}",
+    "ornekTr": "Aslında kaplanların nesli tehlikede.",
+    "ara": {
+     "yer": "a",
+     "soru": "Nesli tehlikede olan hayvanlar hangi cümlede? Dokun.",
+     "cumle": "{There aren't any dinosaurs today.} {+There are only a few of these birds in the world.} {There are millions of cats.}",
+     "yanlis": "Çok az kalmışsa nesli tehlikededir."
+    }
+   },
+   "hunt": {
+    "ek": "Geçmiş hâli {{hunted}}. Kaplanlar da avlanır: {{They attack and hunt at night.}}",
+    "ornekTr": "İnsanlar yıllarca vahşi hayvanları derileri, kürkleri ya da dişleri için avladı."
+   },
+   "fur": {
+    "ek": "Benzer: {{skin}} deri. {{Stop hunting the animals for their skin, fur or teeth.}}",
+    "ornekTr": "Kaplanların güzel, siyah ve turuncu çizgili kürkleri vardır."
+   },
+   "tusk": {
+    "ornekTr": "Fildişleri ve hortumu vardır.",
+    "ara": {
+     "yer": "a",
+     "soru": "Filin dişlerini hangi parça söylüyor? Dokun.",
+     "cumle": "This old elephant has {small eyes}, {+two white tusks} and {very big ears}."
+    }
+   },
+   "destroy": {
+    "ornekTr": "Tarla yapmak için onların yaşam alanlarını yok ettiler."
+   },
+   "pollute": {
+    "ornekTr": "Çevreyi de kirlettiler.",
+    "ara": {
+     "yer": "a",
+     "soru": "Suyu kirleten hangisi? Dokun.",
+     "cumle": "{The children} cleaned the beach, but {+the old factory} polluted {the river}."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "{{extinct}}: {hiç kalmadı|çok az kaldı} (Dodo kuşu)."
+   },
+   {
+    "i": 3,
+    "c": "Hayvanlar kürkleri ({{fur}}), derileri ({{skin}}) ve fildişleri ({{{tusks|wings}}}) için avlandı."
+   }
+  ]
+ }
 }

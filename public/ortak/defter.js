@@ -7713,7 +7713,7 @@
         onBitti: x => { KAYIT.olay("film-bitti", { sureSn: x.sure }); bitir(p); sonDugme(p, $(".iz-son", box)); } });
     }
     function kartAdim(p, oto) {
-      const i = A[p].k, hz = ((d.hizli || {}).kart || {})[d.kavramlar[i].ad] || {}, k = hz.ek === undefined ? d.kavramlar[i] : { ...d.kavramlar[i], ek: hz.ek };   // Hızlı'da kaynak notları (kitap dışı, s. … sorar) okunmaz
+      const i = A[p].k, hz = ((d.hizli || {}).kart || {})[d.kavramlar[i].ad] || {}, { ara: _a, ...kisa } = hz, k = { ...d.kavramlar[i], ...kisa };   // kisa (ek, aciklama, ornekTr): Hızlı'da kaynak notları (kitap dışı, s. … sorar) yok
       const q = qd[p] = qd[p] || { wrong: [], result: undefined };
       box.innerHTML = bilgiKartHTML({ ...d, kavramlar: d.kavramlar.map((x, j) => j === i ? k : x) }, i, nav(k.soru ? "Anladım, soru gelsin" : ileriAd()));
       const ara = araAcik && hz.ara && !q.ara && !st.b.includes(p) ? kartAra(k, hz.ara, () => { q.ara = true; }) : null; let gec = false;
@@ -7741,16 +7741,17 @@
       const goster = (cb, sesli) => {
         gizle(); const t1 = simdi(), g = $(".info-grid", box); let cagri = false; g.classList.add("ka-soluk");
         kutu = document.createElement("div"); kutu.className = "iz-ara kart-ara";
-        kutu.innerHTML = `<div class="ka-soru"><b>✋ Sıra sende</b><span>${rx(a.soru)}</span></div><p class="ka-cumle">${esc(a.cumle).replace(/\n/g, "<br>").replace(/\{(\+?)([^}]+)\}/g, (m, d, t) => `<button type="button" data-ka="${d ? 1 : 0}">${t}</button>`)}</p><div class="ka-geri" aria-live="polite"></div>`;
+        kutu.innerHTML = `<div class="ka-soru"><b>✋ Sıra sende</b><span>${rx(a.soru)}</span></div><p class="ka-cumle"${isEn() ? ' lang="en"' : ""}>${esc(a.cumle).replace(/\n/g, "<br>").replace(/\{(\+?)([^}]+)\}/g, (m, d, t) => `<button type="button" data-ka="${d ? 1 : 0}">${t}</button>`)}</p><div class="ka-geri" aria-live="polite"></div>`;
         g.after(kutu); kutu.scrollIntoView({ block: "nearest", behavior: "smooth" });
         const benim = kutu, konus = (t, fn) => sesli ? SES.konus(t, { bitti: fn }) : setTimeout(fn, 1800);
         if (sesli) SES.konus(a.soru, { bitti: () => { if (kutu === benim && !oldu) bekle = setTimeout(() => { if (kutu === benim && !oldu && benim.isConnected) { cagri = true; SES.konus(araCagri(a)); } }, 10000); } });
         $$("[data-ka]", kutu).forEach(b => b.onclick = () => {
           if (oldu) return; oldu = true; clearTimeout(bekle); bitince(); const dogru = b.dataset.ka === "1", h = $("[data-ka='1']", kutu);
           const t = dogru ? "Evet, burası! Dikkatle dinliyorsun." : `Burası değil. ${a.yanlis || "Bak, doğrusu burası."}`;
-          h.classList.add("dogru"); if (!dogru) b.classList.add("yanlis"); kutu.classList.add("bitti", dogru ? "dogru" : "yanlis"); $(".ka-geri", kutu).textContent = `${dogru ? "✓" : "👉"} ${t}`;
+          h.classList.add("dogru"); if (!dogru) b.classList.add("yanlis"); kutu.classList.add("bitti", dogru ? "dogru" : "yanlis"); $(".ka-geri", kutu).innerHTML = rx(`${dogru ? "✓" : "👉"} ${t}`);
           KAYIT.olay("ara-soru", { kavram: k.ad, kart: true, soru: a.soru, cevap: b.textContent, sonuc: dogru ? 1 : 0, sureSn: +((simdi() - t1) / 1000).toFixed(1), cagri });
-          konus(t, () => setTimeout(() => { if (!benim.isConnected) return; g.classList.remove("ka-soluk"); cb(); }, 400));
+          // İngilizce ders: geri bildirimden sonra cümle İngilizce sesle okunur ("·" ile ayrılmış parçalar cümle değildir, okunmaz)
+          konus(isEn() && !a.cumle.includes("·") ? `${t} {{${a.cumle.replace(/\{\+?|\}/g, "")}}}` : t, () => setTimeout(() => { if (!benim.isConnected) return; g.classList.remove("ka-soluk"); cb(); }, 400));
         });
       };
       return { sonra: 1 + say(k.aciklama) + (a.yer === "e" ? say(k.ek) : 0), oldu: () => oldu, acik: () => !!kutu, goster, gizle, salla: () => ogSalla(kutu) };
@@ -7760,10 +7761,12 @@
       const L = d.akildaKalsin, h0 = simdi(), sesli = () => ayar().kartOku !== false && store.get("ela7:kartSes", true) !== false;
       const B = {}, cv = qd[p] = qd[p] || {};   // B: madde sırası → {on, son, sec, dogru}; cv: verilen cevaplar
       const HB = (V && V.hap) || (d.hizli || {}).hap;
-      if (araAcik && HB && !st.b.includes(p)) HB.forEach(h => { const m = /^(.*)\{([^}]+)\}(.*)$/.exec(h.c); if (m && L[h.i] !== undefined) { const o = m[2].split("|"); B[h.i] = { on: m[1], son: m[3], sec: shuffle(o), dogru: o[0] }; } });
+      if (araAcik && HB && !st.b.includes(p)) HB.forEach(h => { const m = /^(.*?)\{([^{}|]+\|[^{}]+)\}(.*)$/.exec(h.c); if (m && L[h.i] !== undefined) {
+        const o = m[2].split("|"), en = m[1].split("{{").length > m[1].split("}}").length, t = s => en ? s.replace(/\{\{\s*\}\}/g, "") : s;   // en: boşluk {{İngilizce}} parçanın içinde; parça iki yanda kapatılıp açılır
+        B[h.i] = { on: t(en ? m[1] + "}}" : m[1]), son: t(en ? "{{" + m[3] : m[3]), sec: shuffle(o), dogru: o[0], dil: en ? ' lang="en"' : "" }; } });
       const bos = i => B[i] && !(i in cv), kalan = () => Object.keys(B).filter(bos).length;
-      const satir = i => bos(i) ? `<div class="hap-bos" data-hap-bos="${i}"><i aria-hidden="true">${i + 1}</i><span>${rx(B[i].on)}<b class="hap-yer">?</b>${rx(B[i].son)}</span><span class="hap-sec">${B[i].sec.map(o => `<button type="button" data-hs="${esc(o)}">${esc(o)}</button>`).join("")}</span></div>`
-        : `<button type="button" data-hap="${i}"><i aria-hidden="true">${i + 1}</i><span>${B[i] ? `${rx(B[i].on)}<b class="hap-kelime${cv[i] ? "" : " gosterildi"}">${esc(B[i].dogru)}</b>${rx(B[i].son)}` : rx(L[i])}</span></button>`;
+      const satir = i => bos(i) ? `<div class="hap-bos" data-hap-bos="${i}"><i aria-hidden="true">${i + 1}</i><span>${rx(B[i].on)}<b class="hap-yer">?</b>${rx(B[i].son)}</span><span class="hap-sec">${B[i].sec.map(o => `<button type="button"${B[i].dil} data-hs="${esc(o)}">${esc(o)}</button>`).join("")}</span></div>`
+        : `<button type="button" data-hap="${i}"><i aria-hidden="true">${i + 1}</i><span>${B[i] ? `${rx(B[i].on)}<b class="hap-kelime${cv[i] ? "" : " gosterildi"}"${B[i].dil}>${esc(B[i].dogru)}</b>${rx(B[i].son)}` : rx(L[i])}</span></button>`;
       box.innerHTML = `<div class="stage hk-hap"><div class="kicker">💊 Hap bilgi</div><h3>Aklında bunlar kalsın</h3>${Object.keys(B).length ? `<p class="ek">Soru işareti gelince kelimeyi sen tamamla.</p>` : ""}
         <ol class="hap-liste">${L.map((a, i) => `<li>${satir(i)}</li>`).join("")}</ol>
         <div class="row"><button type="button" class="btn ghost" data-hap-oku>${ICON.ses}${esc(botAd())} okusun</button></div>${nav(ileriAd())}</div>`;

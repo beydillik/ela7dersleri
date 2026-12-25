@@ -1055,5 +1055,54 @@
    "kavram": "award"
   }
  ],
- "testSoru": 10
+ "testSoru": 10,
+ "hizli": {
+  "kart": {
+   "raise": {
+    "ek": "Tanımı: {{To bring up children.}}",
+    "ornekTr": "Jack üç çocuğu tek başına yetiştirdi.",
+    "ara": {
+     "yer": "a",
+     "soru": "Çocuk yetiştiren kim? Dokun.",
+     "cumle": "{+Our neighbour} raised two boys, {my aunt} got engaged in May, and {my uncle} got married last year."
+    }
+   },
+   "career": {
+    "ek": "Örnek: {{an excellent career in photography}} fotoğrafçılıkta mükemmel bir kariyer.",
+    "ornekTr": "Arkadaşım James'in fotoğrafçılıkta mükemmel bir kariyeri var."
+   },
+   "award": {
+    "ek": "Tanımı: {{A reward for winning a contest or competition.}} Ödül kazanmak: {{win an award}}.",
+    "ornekTr": "Birçok ülkede konser verdi ve birkaç müzik ödülü kazandı.",
+    "ara": {
+     "yer": "a",
+     "soru": "Başarısı için ona verilen şey hangisi? Dokun.",
+     "cumle": "Ece won {+an award} for {a short story} in {the school magazine}."
+    }
+   },
+   "die": {
+    "ek": "Tanımı: {{To stop living, to pass away.}} Biyografiler genelde bununla biter.",
+    "ornekTr": "L. Braille 1852'de öldü."
+   },
+   "get married": {
+    "ek": "Soru: {{When did you get married?}}",
+    "ornekTr": "2016'da evlendi ve şimdi mutlu.",
+    "ara": {
+     "yer": "a",
+     "soru": "Evlendiğini söyleyen parça hangisi? Dokun.",
+     "cumle": "My sister {got engaged} in June and {+got married} in {September}."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "{{get married}} → {{{got|gets} married}} evlendi."
+   },
+   {
+    "i": 3,
+    "c": "{{career}} meslek hayatı; {{award}} {ödül|yarışma}: {{won an award}}."
+   }
+  ]
+ }
 }

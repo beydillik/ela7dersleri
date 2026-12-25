@@ -1093,5 +1093,59 @@
    "kavram": "in / on + tarih"
   }
  ],
- "testSoru": 10
+ "testSoru": 10,
+ "hizli": {
+  "kart": {
+   "Why did you …?": {
+    "ek": "Cevap {{To}} ile de başlayabilir: {{To find a better job in here.}}",
+    "ornekTr": "Neden New York'a taşındın?",
+    "ara": {
+     "yer": "a",
+     "soru": "Sebebi hangi parça söylüyor? Dokun.",
+     "cumle": "{I stayed at home} {yesterday} {+because I was ill}."
+    }
+   },
+   "Did you …?": {
+    "ek": "Örnek: {{Did you always live in Manchester?}} — {{No. I was born in Birmingham.}}",
+    "ornekTr": "Hep Manchester'da mı yaşadın?"
+   },
+   "at the age of": {
+    "ek": "Örnek: {{graduate from the Paris Conservatory at the age of 15}}",
+    "ornekTr": "2010'da 72 yaşında öldü."
+   },
+   "When / Where were you born?": {
+    "ek": "Biri için: {{When was Samuel Morse born?}} Cevap: {{He was born in 1791.}}",
+    "ornekTr": "Ne zaman ve nerede doğdun?"
+   },
+   "When did you …?": {
+    "ek": "Cevap bir zaman söyler: {{In 1976.}} ya da {{Two years later.}}",
+    "ornekTr": "Ne zaman evlendin?",
+    "ara": {
+     "yer": "a",
+     "soru": "Yalın hâlde kalan fiil hangisi? Dokun.",
+     "cumle": "When {did} {your brother} {+start} {school}?"
+    }
+   },
+   "in / on + tarih": {
+    "ek": "{{Louis Braille was born in 1809.}} — {{Mehmed II was born on 30th March 1432.}}",
+    "ornekTr": "3 Mayıs 1481'de öldü.",
+    "ara": {
+     "yer": "a",
+     "soru": "Hangisinin önüne {{on}} gelir? Dokun.",
+     "cumle": "{1998} · {+23rd April 2015} · {2020}",
+     "yanlis": "Yalnız yıl varsa {{in}} gelir."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Diğer olaylar: {{When did you …?}} — {{did}}'den sonra fiil {yalın|geçmiş hâlde}."
+   },
+   {
+    "i": 4,
+    "c": "Yıl {{in 1809}}; gün ve ay {{{on|in} 3rd May}}; yaş {{at the age of 72}}."
+   }
+  ]
+ }
 }

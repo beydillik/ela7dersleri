@@ -1046,5 +1046,58 @@
    "kavram": "mammal"
   }
  ],
- "testSoru": 10
+ "testSoru": 10,
+ "hizli": {
+  "kart": {
+   "jungle": {
+    "ek": "Soru: {{Does it live in the jungle?}}",
+    "ornekTr": "Vahşi hayvanlar ormanda yaşar."
+   },
+   "mammal": {
+    "ornekTr": "Doğduklarında sütle beslenirler."
+   },
+   "bird": {
+    "ornekTr": "Kuşlar dünyanın her yerinde ve her yaşam alanında yaşar."
+   },
+   "reptile": {
+    "ornekTr": "Vücutlarını pullar ya da kemiksi plakalar kaplar.",
+    "ara": {
+     "yer": "e",
+     "soru": "Vücudu pullarla kaplı hayvan hangisi? Dokun.",
+     "cumle": "We saw {+a crocodile}, {a horse} and {an owl} at the zoo."
+    }
+   },
+   "wildlife": {
+    "ornekTr": "Yaban hayatı, evcilleştirilmemiş hayvanları ifade eder."
+   },
+   "habitat": {
+    "ek": "{{Deserts, forests, grasslands, rainforests, etc. are all the habitats of these animals.}}",
+    "ornekTr": "Ormanlar hayvanların yaşam alanıdır.",
+    "ara": {
+     "yer": "a",
+     "soru": "Ayının yaşam alanı hangi parçada? Dokun.",
+     "cumle": "{The brown bear} {+lives in the mountains} and {eats fish}."
+    }
+   },
+   "desert": {
+    "ek": "{{A camel can live without water for one week.}}",
+    "ornekTr": "Develer çölde uzun süre hayatta kalabilir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Çok az su olan yer hangisi? Dokun.",
+     "cumle": "{The forest} gets a lot of rain and {the lake} is full of water, but {+the desert} is very dry."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Memeliler {sıcakkanlı|soğukkanlı} ve tüylüdür, yavruları sütle beslenir."
+   },
+   {
+    "i": 4,
+    "c": "Yaşam alanı {{{habitat|wildlife}}}; orman {{jungle}}; çöl {{desert}}."
+   }
+  ]
+ }
 }

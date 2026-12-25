@@ -1097,5 +1097,60 @@
    "kavram": "should"
   }
  ],
- "testSoru": 10
+ "testSoru": 10,
+ "hizli": {
+  "kart": {
+   "shouldn't": {
+    "ek": "Emri öneriye çevirelim: {{Don't destroy the animal habitats.}} → {{We shouldn't destroy the animal habitats.}}",
+    "ornekTr": "Hayvanları avlamamalıyız.",
+    "ara": {
+     "yer": "a",
+     "soru": "Yapılmaması gereken şey hangi cümlede? Dokun.",
+     "cumle": "{We should be quiet in the library.} {+You shouldn't eat too much sugar.} {I can swim very fast.}"
+    }
+   },
+   "stop hunting": {
+    "ek": "{{We should stop hunting.}} {{I guess we should stop harming wildlife as soon as possible.}}",
+    "ornekTr": "Hayvanları derileri, kürkleri ya da dişleri için avlamayı bırakın.",
+    "ara": {
+     "yer": "a",
+     "soru": "Hangi işi bırakmalıyız? Dokun.",
+     "cumle": "We should {clean the beach}, {plant trees} and stop {+using plastic bags}."
+    }
+   },
+   "feed": {
+    "aciklama": "Beslemek, yiyecek vermek demektir.",
+    "ornekTr": "Sokak hayvanlarını besleyin.",
+    "ara": {
+     "yer": "a",
+     "soru": "Köpeğe yiyecek veren kim? Dokun.",
+     "cumle": "{Ali} is washing the dog, {+Ece} is feeding it, and {Kerem} is taking photos."
+    }
+   },
+   "should": {
+    "ornekTr": "Hayvanlara saygı göstermeliyiz, çünkü aynı dünyayı paylaşıyoruz."
+   },
+   "What should we do?": {
+    "ek": "Soru: {{What should we do?}} Cevap: {{Governments should educate people.}}",
+    "ornekTr": "Yaban hayatını korumak için ne yapmalıyız?"
+   },
+   "protect": {
+    "ornekTr": "Hayvanların yaşam alanlarını koruyun, yoksa hepsi ölecek."
+   },
+   "educate": {
+    "ek": "{{Governments should educate people.}}",
+    "ornekTr": "İnsanları yaban hayatı hakkında eğitin, böylece onu nasıl koruyacaklarını öğrenebilirler."
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "Öneri istemek: {{What {should|did} we do?}}"
+   },
+   {
+    "i": 5,
+    "c": "Emirden öneriye: {{Don't destroy …}} → {{We {shouldn't|should} destroy …}}"
+   }
+  ]
+ }
 }
