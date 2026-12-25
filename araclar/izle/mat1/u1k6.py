@@ -149,6 +149,7 @@ BOLUM1 = {
         ad("Şimdi sıra sende. Yeni işleme dikkatle bak.", kapa=["y-isr", "y-op"], ac=["soruOrn"]),
     ],
     "ozet": [1, 3, 4],
+    "ara": {"sonra": 3, "soru": "Çıkarma yapılacağını gösteren eksi hangisi? Dokun.", "hedef": "op1", "dokun": ["op1", "a-i"], "gizle": ["y-op", "y-isr"]},
     "sor": {"soru": f"8 {M} ({M}3) işleminde sayının işareti olan eksiye dokun.", "hedef": "q-isr", "ad": "üçün önündeki eksi",
             "ipucu": "Sayının parçası olan işaretten söz eden cümleyi hatırla."},
 }
@@ -189,7 +190,7 @@ B3 = svg("Eksi üç artı eksi dört: işaretler aynı",
          + "<g id='r2' class='iz-gizli'>" + yazi(None, 200, 110, "işaretsiz bak = mutlak değer", "#c9d3f2", 12)
          + f"<text x='125' y='140' text-anchor='middle' {FONT} font-size='24' fill='{OPC}'><tspan fill='{NEG}'>|{M}3|</tspan> = 3</text>"
          + f"<text x='275' y='140' text-anchor='middle' {FONT} font-size='24' fill='{OPC}'><tspan fill='{NEG}'>|{M}4|</tspan> = 4</text></g>"
-         + "<g id='r3' class='iz-gizli'>" + yazi(None, 140, 186, "3 + 4 = 7", OPC, 24) + yazi(None, 222, 186, "→", "#c9d3f2", 24)
+         + "<g id='r3' class='iz-gizli'>" + yazi("r3-t", 140, 186, "3 + 4 = 7", OPC, 24) + yazi(None, 222, 186, "→", "#c9d3f2", 24)
          + kapsul("kR", 285, 188, -7) + "</g>"
          + dogru([("d-m3", -3), ("d-m7", -7)])
          + kay("y-p1", X(0), PY, 200, 22, 250, 120) + kay("y-p2", 200, 22, X(-3), PY, 30, 110) + zipla("y-p3", -3, -7)
@@ -208,6 +209,7 @@ BOLUM3 = {
         ad("Akılda kalsın: İşaretler aynıysa topla, işareti koru.", vurgu=["kR"]),
     ],
     "ozet": [1, 3, 6],
+    "ara": {"sonra": 3, "soru": "Eksi üç artı eksi dördün sonucu hangisi? Dokun.", "hedef": "kR", "dokun": ["kR", "ka", "kb", "r3-t"]},
     "sor": {"soru": f"({M}6) + ({M}2) kaçtır?", "secenekler": [f"{M}4", f"{M}8"], "dogru": 1,
             "ipucu": "İşaretler aynı olunca ne yapıldığını söyleyen cümleyi hatırla."},
 }
@@ -217,7 +219,7 @@ B4 = svg("Eksi yedi artı üç: işaretler farklı",
          sayi("a", 125, 68, -7, par=True, kap="gizli") + op("op1", 200, 68, "+") + sayi("b", 268, 68, 3, gizli_arti=True, kap="gizli")
          + "<g id='r2' class='iz-gizli'>" + yazi(None, 200, 110, "işaretsiz bak: büyükten küçüğü çıkar", "#c9d3f2", 12)
          + yazi(None, 200, 140, "7 − 3 = 4", OPC, 24) + "</g>"
-         + "<g id='r3' class='iz-gizli'>" + yazi(None, 138, 184, "büyüğün işareti: eksi", NEG, 13) + yazi(None, 238, 186, "→", "#c9d3f2", 24)
+         + "<g id='r3' class='iz-gizli'>" + yazi("r3-t", 138, 184, "büyüğün işareti: eksi", NEG, 13) + yazi(None, 238, 186, "→", "#c9d3f2", 24)
          + kapsul("kR", 290, 188, -4) + "</g>"
          + "<g id='r4' class='iz-gizli'>" + yazi(None, 200, 124, "Sola ne kadar, sağa o kadar", "#c9d3f2", 12)
          + f"<text x='200' y='164' text-anchor='middle' {FONT} font-size='28' fill='{OPC}'><tspan fill='{NEG}'>({M}3)</tspan> + <tspan fill='{POS}'>3</tspan> = <tspan fill='{ZER}'>0</tspan></text></g>"
@@ -240,6 +242,7 @@ BOLUM4 = {
         ad("Akılda kalsın: İşaretler farklıysa işaretsiz bak, büyükten küçüğü çıkar. Büyüğün işaretini koy.", vurgu=["ka", "kb"]),
     ],
     "ozet": [2, 3, 6],
+    "ara": {"sonra": 3, "soru": "Sonucun işaretini hangi sayı belirledi? Dokun.", "hedef": "ka", "dokun": ["ka", "kb"], "gizle": ["r3-t"]},
     "sor": {"soru": f"({M}2) + 9 kaçtır?", "secenekler": ["+7", f"{M}7"], "dogru": 0,
             "ipucu": "Sonucun işaretini nereden aldığımızı söyleyen cümleyi hatırla."},
 }
@@ -271,12 +274,16 @@ BOLUM5 = {
         ad("Akılda kalsın: Önce çıkarmayı çevir, sonra işaretlere bak.", vurgu=["okA"]),
     ],
     "ozet": [1, 2, 5],
+    "ara": {"sonra": 3, "soru": "İşlemin toplamaya çevrilmiş hâli hangisi? Dokun.", "hedef": "r2", "dokun": ["r2", "ka", "op1", "kb"], "gizle": ["okA"]},
     "sor": {"soru": f"6 {M} ({M}2) toplamaya çevrilince hangisi olur?", "secenekler": [f"6 + ({M}2)", "6 + (+2)"], "dogru": 1,
             "ipucu": "Çevirince çıkarmadan sonraki sayıya ne olduğunu söyleyen cümleyi hatırla."},
 }
 
 IZLE = {
     "baslik": "Pisi çözüyor: tam sayılarla toplama ve çıkarma",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 1, "c": "Aynı işaret: mutlak değerleri {topla|çıkar}, ortak işareti koru."},
+            {"i": 2, "c": "Farklı işaret: büyükten küçüğü çıkar, {büyüğün|küçüğün} işaretini koy."}],
     "bolumler": [BOLUM1, BOLUM2, BOLUM3, BOLUM4, BOLUM5],
     "kartlar": {
         "Toplama Bir Yolculuktur": {"bolum": 1, "kadar": 4, "vurgu": ["pisi", "d-p5"], "klip": [3, 4]},

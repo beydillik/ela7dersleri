@@ -302,7 +302,7 @@
       "test-basla": "Test ya da Ara Durak taraması başladı", "test-bitti": "Test ya da tarama bitti (ilk1/ilk2/ilk0 ilk deneme sonuçları)",
       "oyun-ac": "Tekrar oyunu açıldı", oyun: "Oyun turu bitti (yanlis = yanlış dokunuş sayısı)", "oyun-rastgele": "Oyunda 1,5 sn'den kısa arayla art arda yanlış dokunuş",
       robot: "Robot (Hece, Kuark…) bir uyarı ya da yönlendirme gösterdi", "robot-cevap": "Ela robot mesajındaki bir düğmeye dokundu",
-      "bak-slayt": "Konuya Bak'ta slayt değişti (adim / toplam)", "beceri-anlat": "Beceri Atölyesi: Pisi seviyeyi anlattı (ilk girişte ya da 'anlatsın' düğmesiyle)", "tekrar-sira": "Animasyon ve Beceri sayfasında 'Sırayla tekrar et' başladı (toplam parça)", "tekrar-sira-bitti": "Sırayla tekrar bitti", "beceri-birlikte": "Beceri Atölyesi: Pisi iki örneği adım adım çözdü (animasyonu olmayan seviyede 'Önce birlikte bakalım'; animasyonlu seviyede İzle'den sonra 'Bir örneği adım adım çöz')", "beceri-izle": "Beceri Atölyesi: seviyenin animasyon bölümü izlendi ve sorusu cevaplandı (seviye, neden: once 'Önce izle' / ilk seviyeye ilk giriş / birlikte 4 turda geçilemeyince; kaynakKonu, izBolum, sonuc 1 ilk seferde, 2 ipucuyla, 0 gösterildi; sureSn)", "beceri-ac": "Matematik Beceri Atölyesi açıldı", "beceri-basla": "Beceri Atölyesi turu başladı (bc toplama: seviye 1 aynı işaret, 2 farklı işaret, 3 çıkarmayı çevirme, 4 karışık; bc isaret: 1 kelimeden sayıya, 2 sayıyı tanı)", "beceri-soru": "Beceri Atölyesi sorusu (soru, cevap, sonuc 1/2/0; sayıyı tanıda tur: dokun / isaret / hangi ve hata: tani; kelimeden sayıda tur: kelime, kelime (işaret veren söz), hata: kelime işaret ters / sifir başlangıç çizgisi / sayi; hata: yanlış cevapların adımı — cevir: çıkarmayı toplamaya çevirmedi, islem: aynı işarette çıkardı ya da farklı işarette topladı, isaret: sayı doğru işaret yanlış, hesap: kural doğru hesap yanlış; adimli: kademeli adımlar soruldu mu, sureSn)", "beceri-adim-sec": "Beceri Atölyesi kademeli adım cevabı (adim: cevir / isaret / kelime (bu söz hangi işareti verir), sonuc 1 ilk seferde, 2 ikinci)", "beceri-adim": "Beceri Atölyesi kademeli adımlar o seviyede kapandı (6 soru art arda doğru) ya da geri açıldı (son 4 sorunun 2'si ilk denemede yanlış)", "beceri-tur": "Beceri Atölyesi turu bitti (dogru, ilk, toplam, sureDk, hatalar)", "dedektif-ac": "İşlem Dedektifi açıldı", "dedektif-anlat": "İşlem Dedektifi: Pisi seviyeyi anlattı (seviye)", "dedektif-basla": "İşlem Dedektifi turu başladı (seviye)", "dedektif-adim-sec": "İşlem Dedektifi adımı (adim: neden = ne soruluyor, ifade = işlemi seç, tahmin; sonuc 1 ilk seçimde, 2 ikincide, 0 gösterildi; tip: degisim / fark; dt kapla: neden = yüzleri mi içi mi, birim = br / br² / br³, tip kapla / kapaksiz / doldur / yer (uzayda kapladığı yer); dt problem: neden = ne isteniyor, ifade = planı seç, birim = birimler aynı mı, tip kutu / kapla / yuk (suyun yüksekliği) / ekle (eklenen cisim) / su / m3)", "dedektif-soru": "İşlem Dedektifi problemi (seviye, tip: degisim = son durum / fark, baglam, soru, islem, cevap, sonuc 1 hepsi ilk seferde / 2 cevap bulundu / 0 gösterildi; hata: yanlış adımlar sırayla — neden, ifade, tahmin, hesap:<cevir|islem|isaret|hesap>, seviye 0'da tani; sureSn)", "dedektif-tur": "İşlem Dedektifi turu bitti (dogru, ilk, toplam, sureDk, hatalar: ilk yanlış adımlar)", "robot-soru": "Ela robota (yapay zekâ) bir soru yazdı", "kart-ses": "Kavram kartında robot sesi açıldı ya da kapatıldı (durum: acik / kapali; cihazda hatırlanır)", "izle-tekrar": "Ara Durak Hatırla ve İzle'de bir animasyon bölümü (kaynakKonu, izBolum/toplam; 4 Aralık 2026'dan beri önce kısa özet izlenir, sonra soru: sonuc 1 ilk seferde, 2 ipucuyla, 0 gösterildi; 1 değilse bölüm baştan izlendi (tam: true) ve soru yeniden soruldu, sonra: o ikinci sonuç; 3–4 Aralık 2026 kayıtlarında soru özetten önce, animasyonsuz sorulmuştu; sureSn; hizli: true → konudaki Hızlı Tekrar: önce bölüm 1,25 kat hızla izlendi, sonra soru; sonra/tam yok)", hatirla: "Ara Durak Hatırla'da kartı açıp kendi değerlendirdi (sonuc 1 hatırladım, 0 hatırlamadım; kaynakKonu kavramın konusu)", "atolye-tur": "Okuma Atölyesi turu bitti", "rapor-ac": "Veli raporu açıldı", "sinav-basla": "Sınav Provası başladı", "sinav-bitti": "Sınav Provası bitti (dogru/toplam/bos, sureDk)",
+      "bak-slayt": "Konuya Bak'ta slayt değişti (adim / toplam)", "beceri-anlat": "Beceri Atölyesi: Pisi seviyeyi anlattı (ilk girişte ya da 'anlatsın' düğmesiyle)", "tekrar-sira": "Animasyon ve Beceri sayfasında 'Sırayla tekrar et' başladı (toplam parça)", "tekrar-sira-bitti": "Sırayla tekrar bitti", "beceri-birlikte": "Beceri Atölyesi: Pisi iki örneği adım adım çözdü (animasyonu olmayan seviyede 'Önce birlikte bakalım'; animasyonlu seviyede İzle'den sonra 'Bir örneği adım adım çöz')", "beceri-izle": "Beceri Atölyesi: seviyenin animasyon bölümü izlendi ve sorusu cevaplandı (seviye, neden: once 'Önce izle' / ilk seviyeye ilk giriş / birlikte 4 turda geçilemeyince; kaynakKonu, izBolum, sonuc 1 ilk seferde, 2 ipucuyla, 0 gösterildi; sureSn)", "beceri-ac": "Matematik Beceri Atölyesi açıldı (hizliYer: ⚡ Hızlı'dan gelindiyse nereden: menu / basta / sonda)", "beceri-basla": "Beceri Atölyesi turu başladı (bc toplama: seviye 1 aynı işaret, 2 farklı işaret, 3 çıkarmayı çevirme, 4 karışık; bc isaret: 1 kelimeden sayıya, 2 sayıyı tanı)", "beceri-soru": "Beceri Atölyesi sorusu (soru, cevap, sonuc 1/2/0; sayıyı tanıda tur: dokun / isaret / hangi ve hata: tani; kelimeden sayıda tur: kelime, kelime (işaret veren söz), hata: kelime işaret ters / sifir başlangıç çizgisi / sayi; hata: yanlış cevapların adımı — cevir: çıkarmayı toplamaya çevirmedi, islem: aynı işarette çıkardı ya da farklı işarette topladı, isaret: sayı doğru işaret yanlış, hesap: kural doğru hesap yanlış; adimli: kademeli adımlar soruldu mu, sureSn)", "beceri-adim-sec": "Beceri Atölyesi kademeli adım cevabı (adim: cevir / isaret / kelime (bu söz hangi işareti verir), sonuc 1 ilk seferde, 2 ikinci)", "beceri-adim": "Beceri Atölyesi kademeli adımlar o seviyede kapandı (6 soru art arda doğru) ya da geri açıldı (son 4 sorunun 2'si ilk denemede yanlış)", "beceri-tur": "Beceri Atölyesi turu bitti (dogru, ilk, toplam, sureDk, hatalar)", "dedektif-ac": "İşlem Dedektifi açıldı (hizliYer: menu / sonda)", "dedektif-anlat": "İşlem Dedektifi: Pisi seviyeyi anlattı (seviye)", "dedektif-basla": "İşlem Dedektifi turu başladı (seviye)", "dedektif-adim-sec": "İşlem Dedektifi adımı (adim: neden = ne soruluyor, ifade = işlemi seç, tahmin; sonuc 1 ilk seçimde, 2 ikincide, 0 gösterildi; tip: degisim / fark; dt kapla: neden = yüzleri mi içi mi, birim = br / br² / br³, tip kapla / kapaksiz / doldur / yer (uzayda kapladığı yer); dt problem: neden = ne isteniyor, ifade = planı seç, birim = birimler aynı mı, tip kutu / kapla / yuk (suyun yüksekliği) / ekle (eklenen cisim) / su / m3)", "dedektif-soru": "İşlem Dedektifi problemi (seviye, tip: degisim = son durum / fark, baglam, soru, islem, cevap, sonuc 1 hepsi ilk seferde / 2 cevap bulundu / 0 gösterildi; hata: yanlış adımlar sırayla — neden, ifade, tahmin, hesap:<cevir|islem|isaret|hesap>, seviye 0'da tani; sureSn)", "dedektif-tur": "İşlem Dedektifi turu bitti (dogru, ilk, toplam, sureDk, hatalar: ilk yanlış adımlar)", "robot-soru": "Ela robota (yapay zekâ) bir soru yazdı", "kart-ses": "Kavram kartında robot sesi açıldı ya da kapatıldı (durum: acik / kapali; cihazda hatırlanır)", "izle-tekrar": "Ara Durak Hatırla ve İzle'de bir animasyon bölümü (kaynakKonu, izBolum/toplam; 4 Aralık 2026'dan beri önce kısa özet izlenir, sonra soru: sonuc 1 ilk seferde, 2 ipucuyla, 0 gösterildi; 1 değilse bölüm baştan izlendi (tam: true) ve soru yeniden soruldu, sonra: o ikinci sonuç; 3–4 Aralık 2026 kayıtlarında soru özetten önce, animasyonsuz sorulmuştu; sureSn; hizli: true → konudaki Hızlı Tekrar: önce bölüm 1,25 kat hızla izlendi, sonra soru; sonra/tam yok)", hatirla: "Ara Durak Hatırla'da kartı açıp kendi değerlendirdi (sonuc 1 hatırladım, 0 hatırlamadım; kaynakKonu kavramın konusu)", "atolye-tur": "Okuma Atölyesi turu bitti", "rapor-ac": "Veli raporu açıldı", "sinav-basla": "Sınav Provası başladı", "sinav-bitti": "Sınav Provası bitti (dogru/toplam/bos, sureDk)",
       "hata-neden": "Cevabı gösterilen yanlıştan sonra Ela 'Neden yanlış yaptın?' sorusuna cevap verdi (sureSn: yanlıştan seçime kadar geçen süre)",
       "hata-acele": "Yanlıştan sonra açıklamayı okumadan ileri düğmesine dokundu (robot uyardı)",
       "sinav-inceleme": "Sınav Provası'ndan sonra yanlışlarını tek tek incelemeyi bitirdi", "sinav-yeniden": "Sınav Provası'nın yanlışlarını yeniden çözdü (dogru/toplam)",
@@ -997,7 +997,7 @@
   // Beceri / Dedektif açılınca menüde bağlı olduğu konunun ünitesi genişler (2. tema parçaları 1. temayı açıyordu; 17 Aralık 2026)
   const parcaUnite = konuId => { const i = S.ders.uniteler.findIndex(u => u.konular.some(k => k.id === konuId)); if (i >= 0 && i !== S.unit) { S.unit = i; S.agacUnit = null; } };
   function openBeceri(id) {
-    S.gorMenu = "detayli"; S.hk = null;
+    S.gorMenu = menuGor(); S.hk = null;
     SES.dur(); tts.stop(); yazilidanCik();
     if (S.konu === "beceri" && S.bc && (!id || id === S.bc.id)) id = S.bc.id;
     bcSec(id || bcSiradaki()); S.bcSev = null; parcaUnite(S.bc.once);
@@ -1006,10 +1006,10 @@
     if (location.hash.slice(1) !== h) history.replaceState(null, "", "#" + h);
     $$(".head-actions a").forEach(a => a.hasAttribute("data-bc-bas") ? a.setAttribute("aria-pressed", "true") : a.removeAttribute("aria-pressed"));
     $("#content").innerHTML = `<section class="konu-head bc-head"><div class="meta"><span>${esc(S.ders.ders)}</span><span class="pill">Her gün 5–8 dakika</span></div>
-      <h2>🧮 Beceri Atölyesi: ${esc(bcTanim(S.bc.id).baslik)}</h2></section><div class="panel" id="panel"></div>`;
-    bcAna($("#panel"));
+      <h2>🧮 Beceri Atölyesi: ${esc(bcTanim(S.bc.id).baslik)}</h2>${hkKonuyaHTML(S.bc.once)}</section><div class="panel" id="panel"></div>`;
+    bcAna($("#panel")); hkKonuyaBagla($("#content"));
     S.seritGuncelle && S.seritGuncelle(); S.onKonu && S.onKonu();
-    KAYIT.olay("beceri-ac");
+    KAYIT.olay("beceri-ac", hkYerAl());
   }
   // Başlıktaki "Beceri Atölyesi" düğmesi: ders sırasıyla geçilmemiş ilk beceri (hepsi bittiyse tekrar zamanı gelen, yoksa sonuncusu)
   function bcSiradaki() { const L = BCL(); return (L.find(b => !bcTamam(bcKayit.get(b.id), b.id)) || L.find(b => bcZaman(bcKayit.get(b.id), b.id)) || L[L.length - 1] || {}).id; }
@@ -3788,7 +3788,7 @@
         <div class="row">${yeniAcildi && sonraki ? `<button class="btn primary" data-yeni>${sonraki.no}. seviyeyi dene</button>` : ""}<button class="btn${yeniAcildi && sonraki ? " ghost" : " primary"}" data-tekrar>Bir tur daha</button>${!s.gecti && si2.tur >= BC_TAKILDI && !sv.tani ? `<button class="btn ghost" data-birlikte>${bcIslem(sv) ? "Önce birlikte bakalım" : `${esc(botAd())} bir daha anlatsın`}</button>` : ""}<button class="btn ghost" data-ana>Seviyelere dön</button></div></div>`;
       SES.konus(mesaj);
       const bbt = $("[data-birlikte]", root); if (bbt) bbt.onclick = () => { SES.dur(); bcYardim(root, si); };
-      siraDugme($(".stage .row", root), bcHash(S.bc.id));
+      siraDugme($(".stage .row", root), bcHash(S.bc.id)); hkTurSonu($(".stage .row", root), S.bc.once);
       $("[data-tekrar]", root).onclick = () => { SES.dur(); bcTur(root, si); };
       $("[data-ana]", root).onclick = () => { SES.dur(); bcAna(root); };
       const yb = $("[data-yeni]", root); if (yb) yb.onclick = () => { SES.dur(); bcBasla(root, si + 1); };
@@ -3955,7 +3955,7 @@
     let i = 0; DT_SEV.forEach((sv, j) => { if (j === 0 || (k.sev[DT_SEV[j - 1].no] || {}).gecti) i = j; }); return i; };
 
   function openDedektif(id) {
-    S.gorMenu = "detayli"; S.hk = null;
+    S.gorMenu = menuGor(); S.hk = null;
     SES.dur(); tts.stop(); yazilidanCik();
     dtSec(id || (S.konu === "dedektif" && S.dt && S.dt.id) || (DTL()[0] || {}).id); S.dtSev = null; parcaUnite(S.dt.sonra || S.dt.once);
     S.konu = "dedektif"; S.data = null; S.durakAsil = null; S.botBaslik = "İşlem Dedektifi"; renderNav();
@@ -3963,10 +3963,10 @@
     if (location.hash.slice(1) !== h) history.replaceState(null, "", "#" + h);
     $$(".head-actions a").forEach(a => a.removeAttribute("aria-pressed"));
     $("#content").innerHTML = `<section class="konu-head bc-head"><div class="meta"><span>${esc(S.ders.ders)}</span><span class="pill">Her gün 5–8 dakika</span></div>
-      <h2>🕵️ İşlem Dedektifi: ${esc(dtTanim(S.dt.id).baslik)}</h2></section><div class="panel" id="panel"></div>`;
-    dtAna($("#panel"));
+      <h2>🕵️ İşlem Dedektifi: ${esc(dtTanim(S.dt.id).baslik)}</h2>${hkKonuyaHTML(S.dt.sonra || S.dt.once)}</section><div class="panel" id="panel"></div>`;
+    dtAna($("#panel")); hkKonuyaBagla($("#content"));
     S.seritGuncelle && S.seritGuncelle(); S.onKonu && S.onKonu();
-    KAYIT.olay("dedektif-ac");
+    KAYIT.olay("dedektif-ac", hkYerAl());
   }
   function dtAna(root) {
     dtYerSev(null);
@@ -5254,7 +5254,7 @@
         <p class="ek">Bu seviyede ${si2.tur} tur · bu turda ${yuzde(si2.oran)} doğru${s.gecti ? "" : ` · sonraki seviye için bir turda ${yuzde(BC_ESIK)}`}.</p>
         <div class="row">${yeniAcildi && sonraki ? `<button class="btn primary" data-yeni>${sonraki.no}. seviyeyi dene</button>` : ""}<button class="btn${yeniAcildi && sonraki ? " ghost" : " primary"}" data-tekrar>Bir tur daha</button><button class="btn ghost" data-ana>Seviyelere dön</button></div></div>`;
       SES.konus(mesaj);
-      siraDugme($(".stage .row", root), dtHash(S.dt.id));
+      siraDugme($(".stage .row", root), dtHash(S.dt.id)); hkTurSonu($(".stage .row", root), S.dt.sonra || S.dt.once);
       $("[data-tekrar]", root).onclick = () => { SES.dur(); dtTur(root, si); };
       $("[data-ana]", root).onclick = () => { SES.dur(); dtAna(root); };
       const yb = $("[data-yeni]", root); if (yb) yb.onclick = () => { SES.dur(); dtBasla(root, si + 1); };
@@ -7596,7 +7596,7 @@
   const gorunum = () => { const v = ayar().gorunum, y = store.get(GOR_YEREL, null); return y && y.imza === v && ["hizli", "detayli"].includes(y.v) ? y.v : v; };
   const gorunumHTML = v => `<div class="gor-sec" role="group" aria-label="Görünüm">${GORUNUM_SECENEK.map(([k, a, t]) => `<button type="button" data-gor="${k}" aria-pressed="${k === v}" title="${esc(t)}">${a}</button>`).join("")}</div>`;
   // Sol menü hangi görünümü gösteriyor (24 Aralık 2026, Kemal: Hızlı seçiliyken menüde yalnız Hızlı'nın başlıkları dursun). Düğme menünün üstünde;
-  // menü kapalıyken (dar ekran, dar şerit) konu başlığında da görünür. Ara Durak ve beceriler Detaylı menüdedir.
+  // menü kapalıyken (dar ekran, dar şerit) konu başlığında da görünür. Ara Durak Detaylı menüdedir.
   const menuGor = () => document.body.classList.contains("sinif") ? "detayli" : S.gorMenu || gorunum();
   function gorunumSec(v) {
     if (menuGor() === v) return;
@@ -7605,6 +7605,21 @@
     if (S.data && !isDurak(S.data) && S.data.id === S.konu) renderKonu(konuNoOf(S.konu));
     renderNav();
   }
+  // Beceri ve Dedektif ⚡ Hızlı'da isteğe bağlı (25 Aralık 2026, Kemal'in isteği): açık konunun menüsünde (beceri önce, Dedektif sonra), konunun başında tek satır öneri,
+  // sonunda "bir tur" düğmeleri. Akışın adımı değildir, "Ödeve hazırsın" için gerekmez. Beceri sayfasından ve tur sonundan konuya tek dokunuşla dönülür.
+  const hkBc = id => BCL().filter(b => b.once === id), hkDt = id => DTL().filter(d => (d.sonra || d.once) === id);
+  const hkBugun = k => Object.values(k.sev).some(v => (v.turlar || []).some(t => new Date(t.t).toDateString() === new Date().toDateString()));   // bugün bir tur yapıldı mı
+  const hkYerAl = () => { const y = S.hkYer; S.hkYer = null; return y ? { hizliYer: y } : undefined; };
+  const hkKonuBul = id => menuGor() === "hizli" && allTopics().find(k => k.id === id && k.hazir);
+  const hkKonuya = id => { SES.dur(); S.donus = null; S.sira = null; S.hizliAc = "oyna"; openKonu(id, true); };
+  const hkKonuyaHTML = id => { const k = hkKonuBul(id); return k ? `<button type="button" class="btn ghost hk-konuya" data-hk-konuya="${esc(id)}">⚡ Konuya geç: ${esc(k.baslik)}</button>` : ""; };
+  const hkKonuyaBagla = r => $$("[data-hk-konuya]", r).forEach(b => b.onclick = () => hkKonuya(b.dataset.hkKonuya));
+  function hkTurSonu(kap, id) {
+    if (!kap || !hkKonuBul(id) || $(".sira-ileri", kap)) return;
+    kap.insertAdjacentHTML("beforeend", `<button type="button" class="btn ghost" data-hk-konuya="${esc(id)}">⚡ Konuya geç</button>`); hkKonuyaBagla(kap);
+  }
+  const hkBcAc = (id, yer) => { S.hkYer = yer; openBeceri(id); bcBasla($("#panel"), beceriTekrarSev(id)); };
+  const hkDtAc = (id, yer) => { S.hkYer = yer; openDedektif(id); dtBasla($("#panel"), dtTekrarSev()); };
   const gorunumBagla = () => $$("#content [data-gor]").forEach(b => b.onclick = () => gorunumSec(b.dataset.gor));
 
   // Kısa oyun: İngilizce'de Dinle ve Bul; diğerlerinde tek gruplama ya da 5'lik eşleştirme (cevabı adında geçen çiftler alınmaz);
@@ -7639,7 +7654,7 @@
     S.tab = "hizli-konu"; if (ilkTab !== "hizli-konu" || !S.sekmeKayit) KAYIT.olay("sekme"); S.sekmeKayit = true;
     S.gorMenu = "hizli"; S.hk = null;
     c.innerHTML = `<section class="konu-head hk-head"><div class="hk-bas"><h2>${esc(d.baslik)}</h2><span class="hk-yer" id="hkYer"></span>${gorunumHTML("hizli")}</div>
-      <nav class="hk-serit" id="hkSerit" aria-label="Bölümler"></nav></section><div class="hk-kutu" id="hkBox"><p class="ek">Yükleniyor…</p></div>`;
+      <nav class="hk-serit" id="hkSerit" aria-label="Bölümler"></nav></section><div class="hk-hazir" id="hkHazir" hidden></div><div class="hk-kutu" id="hkBox"><p class="ek">Yükleniyor…</p></div>`;
     gorunumBagla();
     S.seritGuncelle && S.seritGuncelle(); S.onKonu && S.onKonu();
     const V = izSayi(d) ? await izVeri(id) : null, F = V && d.film ? await filmVeri(id) : null, box = $("#hkBox", c);
@@ -7647,17 +7662,20 @@
     const nIz = V ? V.bolumler.length : 0, oyun = hkOyun(d, !!V), araAcik = !sira && ayar().araSoru !== false;   // ara sorular (dur, göster + boşluklu hap); "Sırayla tekrar et"te yok
     const A = [...(V ? V.bolumler.flatMap((b, i) => !F || !d.film.yerine.includes(i) ? [{ t: "izle", b: i, ad: b.baslik, ikon: i + 1 }] : i === d.film.yerine[0] ? [{ t: "film", ad: "Film: " + F.baslik, ikon: "🎥" }] : []) : d.kavramlar.map((k, i) => ({ t: "kart", k: i, ad: k.ad, ikon: i + 1 }))),
       ...(sira ? [] : [{ t: "hap", ad: "Hap bilgi", ikon: "💊" }, ...(oyun ? [{ t: "oyun", ad: oyun.ad, ikon: oyun.ikon }] : []), { t: "son", ad: "Ödev", ikon: "✏️" }])];
+    const oner = sira ? null : hkBc(id).find(b => { const m = bcMenuDurum(b.id); return (!m.tamam || m.zaman) && !hkBugun(bcKayit.get(b.id)); }), oe = $("#hkHazir", c);
+    if (oner) { oe.innerHTML = `<span>🧮 İstersen önce hazırlan: <b>${esc(oner.ad || "Beceri")}</b></span><button type="button" class="btn ghost" data-hk-hazir>Bir tur yap</button>`; $("[data-hk-hazir]", oe).onclick = () => hkBcAc(oner.id, "basta"); }
     const kk = key("hk:" + id), kayitli = sira ? null : store.get(kk, null);
     const st = kayitli && kayitli.n === A.length && kayitli.p < A.length - 1 ? kayitli : { n: A.length, p: 0, b: [], s: {} };
     const yaz = () => { if (!sira) store.set(kk, st); };
     const qd = {};   // kart ve soru durumları (bu açılışta)
     let t0 = 0, dinle = 0;   // dinle: hap okuması sırasında bölüm değişirse eski okuma dursun
-    const basladi = () => { if (t0) return; t0 = simdi(); KAYIT.olay("hizli-konu-basla", { tur: V ? "izle" : "kart", adim: st.p + 1, toplam: A.length }); };
+    // animasyon başlayınca öneri çekilir: ara soru küçük ekranda sahneyle birlikte sığsın
+    const basladi = () => { if (t0) return; t0 = simdi(); if (V) oe.hidden = true; KAYIT.olay("hizli-konu-basla", { tur: V ? "izle" : "kart", adim: st.p + 1, toplam: A.length }); };
     box.addEventListener("click", basladi, true);
     const serit = () => { const s = $("#hkSerit", c);
       s.innerHTML = A.map((a, i) => `<button type="button" class="hk-ad${st.b.includes(i) ? " bitti" : ""}${["izle", "kart", "film"].includes(a.t) ? "" : " kucuk"}" data-hk="${i}" aria-current="${i === st.p}" title="${esc(a.ad)}">${["izle", "kart", "film"].includes(a.t) ? "<span>" : ""}<i aria-hidden="true">${st.b.includes(i) ? "✓" : a.ikon}</i> <span${isEn() && a.t === "kart" ? ' lang="en"' : ""}>${esc(a.ad)}</span>${["izle", "kart", "film"].includes(a.t) ? "</span>" : ""}</button>`).join("");
       $$("[data-hk]", s).forEach(b => b.onclick = () => git(+b.dataset.hk));
-      $("#hkYer", c).textContent = `${st.p + 1} / ${A.length}`;
+      $("#hkYer", c).textContent = `${st.p + 1} / ${A.length}`; oe.hidden = !oner || !!(V && t0) || st.p > 0 || st.b.length > 0;
       S.hk = { id, A, st, git }; renderNav();   // sol menüde açık konunun altında bölümler
       const cur = $("[aria-current=true]", s); if (cur && s.scrollWidth > s.clientWidth) s.scrollLeft = cur.offsetLeft - s.clientWidth / 2 + cur.clientWidth / 2; };
     const bitir = p => { if (!st.b.includes(p)) st.b.push(p); yaz(); serit(); };
@@ -7755,7 +7773,7 @@
         wireQuestion($(".q", e), k.soru, { state: D[i], kavram: k, ogren: true, onDone: r => { results.set(k.ad, r); if (i < oyun.ks.length - 1) ie.hidden = false; else tamam(); } }); });
     }
     function sonAdim(p) {
-      const v = Object.values(st.s), ilk = v.filter(r => r === 1).length, bc = BCL().find(b => b.once === id), eksik = A.findIndex((a, i) => ["izle", "kart", "film"].includes(a.t) && !st.b.includes(i));
+      const v = Object.values(st.s), ilk = v.filter(r => r === 1).length, eksik = A.findIndex((a, i) => ["izle", "kart", "film"].includes(a.t) && !st.b.includes(i));
       if (eksik < 0 && !st.b.includes(p)) {   // bütün bölümler görüldüyse bitti sayılır (oyun atlanabilir)
         const o = store.get(key("hizli-bitti:" + id), null);
         store.set(key("hizli-bitti:" + id), { t: gun(), kez: ((o && o.kez) || 0) + 1, ilk, toplam: v.length });
@@ -7763,12 +7781,14 @@
       }
       const mesaj = eksik >= 0 ? `<b>${esc(A[eksik].ad)}</b> bölümüne henüz bakmadın. Ona da bakalım mı?`
         : `${v.length ? `${v.length} sorunun <b>${ilk}</b> tanesini ilk seferde bildin. ${ilk === v.length ? "Çok dikkatli izledin!" : "İpuçlarını da iyi kullandın."} ` : ""}Şimdi <b>ödevine başla</b>. Takıldığın yerde yukarıdan o bölüme dokun, yeniden bakalım.`;
+      const by = k => hkBugun(k) ? " ✓" : "", turlar = hkDt(id).map(d => `<button class="btn ghost" data-hk-dt="${esc(d.id)}">🕵️ ${esc(d.ad || "İşlem Dedektifi")}${by(dtKayit.get(d.id))}</button>`).join("")
+        + hkBc(id).map(b => `<button class="btn ghost" data-hk-bc="${esc(b.id)}">🧮 Beceri: ${esc(b.ad || "Hazırlık")}${by(bcKayit.get(b.id))}</button>`).join("");
       box.innerHTML = `<div class="stage hk-son"><div class="kicker">${eksik >= 0 ? "Az kaldı" : "Bitti"}</div><h3>${eksik >= 0 ? "Bakmadığın bölüm var" : "Ödeve hazırsın!"}</h3>${robotDer(mesaj, "buyuk")}
-        <div class="row">${eksik >= 0 ? `<button class="btn primary" data-hk-git="${eksik}">Bölüme git ▶</button>` : ""}${bc ? `<button class="btn" data-hk-bc>🧮 Beceri: ${esc(bc.ad || "Hazırlık")} (bir tur)</button>` : ""}
-        <button class="btn" data-hk-test>${ICON.test}Testi çöz</button>${snr ? `<button class="btn" data-hk-snr>Sonraki konu ▶</button>` : ""}<button class="btn ghost" data-hk-bastan>Baştan izle</button></div></div>`;
+        <div class="row">${eksik >= 0 ? `<button class="btn primary" data-hk-git="${eksik}">Bölüme git ▶</button>` : ""}
+        <button class="btn" data-hk-test>${ICON.test}Testi çöz</button>${snr ? `<button class="btn" data-hk-snr>Sonraki konu ▶</button>` : ""}<button class="btn ghost" data-hk-bastan>Baştan izle</button></div>${turlar ? `<div class="hk-tur"><p class="ek">Ödevden önce bir tur ister misin? (isteğe bağlı)</p><div class="row">${turlar}</div></div>` : ""}</div>`;
       const bag = (s, fn) => { const e = $(s, box); if (e) e.onclick = fn; };
       bag("[data-hk-git]", () => git(eksik));
-      bag("[data-hk-bc]", () => { openBeceri(bc.id); bcBasla($("#panel"), beceriTekrarSev(bc.id)); });
+      $$("[data-hk-bc]", box).forEach(b => b.onclick = () => hkBcAc(b.dataset.hkBc, "sonda")); $$("[data-hk-dt]", box).forEach(b => b.onclick = () => hkDtAc(b.dataset.hkDt, "sonda"));
       bag("[data-hk-test]", () => { setTab("test"); konuyaKaydir(); });
       bag("[data-hk-snr]", () => { S.donus = null; S.hizliAc = "oyna"; openKonu(snr.id, true); });
       bag("[data-hk-bastan]", () => { st.b = []; st.s = {}; Object.keys(qd).forEach(k => delete qd[k]); git(0); });
@@ -10466,14 +10486,19 @@
   }
   const menuSec = v => { store.set(MENU_YEREL, { v, imza: menuImza(ayar()) }); KAYIT.olay("menu", { secim: v }); };
   const uniteNo = (u, i) => u.no > 0 ? String(u.no) : u.no === 0 ? u.ad.trim()[0] : String(i + 1);
-  // ⚡ Hızlı menüsü: yalnız konular; açık konunun altında bölümleri (animasyonlar / kartlar, hap bilgi, oyun, ödev). Ara Durak ve beceri satırı yok.
+  // ⚡ Hızlı menüsü: yalnız konular; açık konunun altında bölümleri (animasyonlar / kartlar, hap bilgi, oyun, ödev). Ara Durak yok. Açık konunun becerisi bölümlerden önce, Dedektif sonra (isteğe bağlı).
   function hizliAgac(u, i, acik) {
     const hz = u.konular.filter(k => k.hazir && !isDurak(k)), bit = k => !!store.get(key("hizli-bitti:" + k.id), null), n = hz.filter(bit).length, ac = i === acik;
     if (!hz.length) return "";
     const say = `<span class="u-say${n === hz.length ? " hepsi" : ""}" title="${n} / ${hz.length} konu Hızlı'da bitti">${n}/${hz.length}</span>`;
-    const alt = k => { const h = S.hk; if (!h || h.id !== k.id || S.konu !== k.id) return "";
-      return `<div class="yan-alt hk-alt" role="group" aria-label="Bölümler">${h.A.map((a, j) => { const b = h.st.b.includes(j);
-        return `<button class="topic alt${b ? " bitti" : ""}" data-hkgit="${j}" aria-current="${j === h.st.p}"><span class="num">${b ? "✓" : a.ikon}</span><span class="t-ad"${isEn() && a.t === "kart" ? ' lang="en"' : ""}>${esc(a.ad)}</span></button>`; }).join("")}</div>`; };
+    const bcA = S.konu === "beceri" && S.bc, dtA = S.konu === "dedektif" && S.dt, etkin = bcA ? bcA.once : dtA ? dtA.sonra || dtA.once : S.konu;
+    const parca = (at, x, ikon, m, su, sev) => `<button class="topic alt beceri" data-${at}="${esc(x.id)}" aria-current="${su}" title="İsteğe bağlı"><span class="num">${ikon}</span><span class="t-ad">${esc(x.ad || "Beceri")}</span>${m.zaman ? '<span class="due">tekrar zamanı</span>' : ""}${m.tamam ? '<span class="tik tik-tamam" title="Beceri tamamlandı">✓</span>' : m.basladi ? '<span class="tik tik-yarim" title="Beceriye başlandı"></span>' : ""}</button>${su ? sev() : ""}`;
+    const alt = k => { const h = S.hk, bol = h && h.id === k.id && S.konu === k.id; if (etkin !== k.id) return "";
+      const on = hkBc(k.id).map(b => parca("beceri", b, "🧮", bcMenuDurum(b.id), !!bcA && bcA.id === b.id, () => sevAltHTML(BC_SEV, bcKayit.get(), S.bcSev, "bsevgit"))).join("");
+      const son = hkDt(k.id).map(d => parca("dedektif", d, "🕵️", dtMenuDurum(d.id), !!dtA && dtA.id === d.id, () => sevAltHTML(DT_SEV, dtKayit.get(), S.dtSev, "dsevgit"))).join("");
+      if (!bol && !on && !son) return "";
+      return `<div class="yan-alt hk-alt" role="group" aria-label="Bölümler">${on}${!bol ? "" : h.A.map((a, j) => { const b = h.st.b.includes(j);
+        return `<button class="topic alt${b ? " bitti" : ""}" data-hkgit="${j}" aria-current="${j === h.st.p}"><span class="num">${b ? "✓" : a.ikon}</span><span class="t-ad"${isEn() && a.t === "kart" ? ' lang="en"' : ""}>${esc(a.ad)}</span></button>`; }).join("")}${son}</div>`; };
     return `<button class="yan-unite${i === S.unit ? " bu" : ""}" data-u="${i}" aria-expanded="${ac}"><span class="ok" aria-hidden="true"></span><span class="ad">${esc(u.ad)}</span>${say}</button>${!ac ? "" : `<div class="yan-konular">${hz.map((k, no) =>
       `<button class="topic" data-id="${esc(k.id)}" aria-current="${S.konu === k.id}"><span class="num">${no + 1}</span><span class="t-ad">${esc(k.baslik)}</span>${bit(k) ? `<span class="tik tik-hizli" title="Hızlı bitti" aria-label="Hızlı bitti">⚡</span>` : ""}</button>${alt(k)}`).join("")}</div>`}`;
   }
@@ -10551,9 +10576,9 @@
         else { if (S.konu !== "dedektif") openDedektif(S.dt && S.dt.id); dtBasla($("#panel"), +sg.dataset.dsevgit); }
         return; }
       const db = e.target.closest("[data-dedektif]");
-      if (db) { document.body.classList.remove("menu-goz", "cekmece-acik"); S.donus = null; const h = dtHash(db.dataset.dedektif); if (location.hash.slice(1) === h) openDedektif(db.dataset.dedektif); else location.hash = h; return; }
+      if (db) { if (menuGor() === "hizli") S.hkYer = "menu"; document.body.classList.remove("menu-goz", "cekmece-acik"); S.donus = null; const h = dtHash(db.dataset.dedektif); if (location.hash.slice(1) === h) openDedektif(db.dataset.dedektif); else location.hash = h; return; }
       const bb = e.target.closest("[data-beceri]");
-      if (bb) { document.body.classList.remove("menu-goz", "cekmece-acik"); S.donus = null; const h = bcHash(bb.dataset.beceri); if (location.hash.slice(1) === h) openBeceri(bb.dataset.beceri); else location.hash = h; return; }
+      if (bb) { if (menuGor() === "hizli") S.hkYer = "menu"; document.body.classList.remove("menu-goz", "cekmece-acik"); S.donus = null; const h = bcHash(bb.dataset.beceri); if (location.hash.slice(1) === h) openBeceri(bb.dataset.beceri); else location.hash = h; return; }
       const t = e.target.closest(".topic"); if (t && !t.disabled) { document.body.classList.remove("menu-goz", "cekmece-acik"); S.donus = null;
         if (!document.body.classList.contains("sinif")) { if (menuGor() === "hizli") S.hizliAc = "oyna"; else S.detayAc = true; }   // menü hangi görünümdeyse konu onunla açılır
         openKonu(t.dataset.id, true); return; }

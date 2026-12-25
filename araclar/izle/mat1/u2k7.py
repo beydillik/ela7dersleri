@@ -31,6 +31,7 @@ BOLUM1 = {
         ad("Şimdi sıra sende. Soruyu dikkatle oku.", kapa=["y-1", "y-2", "minik", "su", "sise", "y-hac", "y-en"]),
     ],
     "ozet": [2, 3, 4],
+    "ara": {"sonra": 2, "soru": "Bir litre su şimdi nerede? Dokun.", "hedef": "kap", "dokun": ["kap", "sise"], "es": {"su": "kap"}},
     "sor": {"soru": "Hangi küp kap 1 mL suyla tam dolar?", "secenekler": ["Ayrıtı 1 dm olan küp", "Ayrıtı 1 cm olan küp"], "dogru": 1,
             "ipucu": "Mililitreden söz eden cümleyi hatırla."},
 }
@@ -56,6 +57,7 @@ BOLUM2 = {
         ad("Şimdi sıra sende. Basamakları say.", kapa=["y-b1", "y-b2", "y-b3", "y-d0", "y-d1", "y-d2", "y-d3", "y-es"]),
     ],
     "ozet": [1, 2, 3, 4],
+    "ara": {"sonra": 3, "soru": "Litreden iki basamak aşağıda hangisi var? Dokun.", "hedef": "b2", "dokun": ["b2", "b0", "b1", "b3"]},
     "sor": {"soru": "6 cL kaç mL'dir?", "secenekler": ["60 mL", "600 mL"], "dogru": 0,
             "ipucu": "Sıvıda bir basamağın kaç olduğunu söyleyen cümleyi hatırla."},
 }
@@ -83,12 +85,16 @@ BOLUM3 = {
         ad("Şimdi sıra sende. Bu kaba dikkatle bak.", kapa=["y-once", "y-sonra", "y-fark", "y-cm"]),
     ],
     "ozet": [1, 2, 3, 4],
+    "ara": {"sonra": 3, "soru": "Taşın hacmini hangi yazı söylüyor? Dokun.", "hedef": "y-fark", "dokun": ["y-fark", "y-once", "y-sonra"]},
     "sor": {"soru": "Taşı sudan çıkarırsak ve hiç su dökülmezse su hangi çizgiye iner?", "secenekler": ["250 mL", "100 mL"], "dogru": 1,
             "ipucu": "Taş yokken kapta ne kadar su olduğunu söyleyen cümleyi hatırla."},
 }
 
 IZLE = {
     "baslik": "Pisi su dolduruyor: sıvı birimleri",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 2, "c": "1\u00a0L = 10\u00a0dL = 100\u00a0cL = 1000\u00a0mL; sıvıda her basamak {× 10|× 1000}."},
+            {"i": 4, "c": "Düzgün olmayan cismin hacmi = su seviyesindeki {fark|toplam}."}],
     "bolumler": [BOLUM1, BOLUM2, BOLUM3],
     "kartlar": {
         "Litre": {"bolum": 0, "kadar": 2, "vurgu": ["sise"], "klip": [1, 3]},

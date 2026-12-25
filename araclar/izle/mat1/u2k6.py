@@ -33,6 +33,7 @@ BOLUM1 = {
         ad("Şimdi sıra sende. Soruyu dikkatle oku.", kapa=["dolu", "kat", "sira", "y-kat", "y-hep", "y-for"], yol=["y-p2"]),
     ],
     "ozet": [2, 3, 4, 5],
+    "ara": {"sonra": 4, "soru": "Tabana dizdiğimiz yüz kutu hangisi? Dokun.", "hedef": "kat", "dokun": ["kat", "dolu", "kutu"], "gizle": ["y-kat", "y-hep"]},
     "sor": {"soru": "Koliye yalnız 5 katman kutu dizdik. Kolide kaç kutu var?", "secenekler": ["500", "50"], "dogru": 0,
             "ipucu": "Bir katmanda kaç kutu olduğunu söyleyen cümleyi hatırla."},
 }
@@ -58,6 +59,7 @@ BOLUM2 = {
         ad("Şimdi sıra sende. Birimlerin yerine dikkatle bak.", kapa=["y-b1", "y-b2", "y-b3", "y-as", "y-yu"]),
     ],
     "ozet": [2, 3, 4, 5],
+    "ara": {"sonra": 1, "soru": "Küp şekerin hacmini hangi birimle ölçeriz? Dokun.", "hedef": "b2", "dokun": ["b2", "b0", "b1", "b3"], "gizle": ["seker", "kont"]},
     "sor": {"soru": "Bir hacmi mm³'ten cm³'e çevirince yazdığımız sayı ne olur?", "secenekler": ["Büyür", "Küçülür"], "dogru": 1,
             "ipucu": "Pisi'nin basamak değiştirdiği cümleleri hatırla."},
 }
@@ -105,6 +107,7 @@ BOLUM3 = {
         ad("Şimdi sıra sende. Yeni bir sayı geliyor.", kapa=["u0", "r1", "v2", "ok2", "y-b", "y-son2"], ac=["soruOrn"]),
     ],
     "ozet": [1, 2, 3, 6],
+    "ara": {"sonra": 3, "soru": "Virgülün kaç kez kayacağını hangisi söyler? Dokun.", "hedef": "y-c", "dokun": ["y-c", "r0", "r1", "s1"], "es": {"s2": "s1"}, "gizle": ["y-son"]},
     "sor": {"soru": "1,2 dm³ kaç cm³'tür?", "secenekler": ["1200 cm³", "12 cm³"], "dogru": 0,
             "ipucu": "Virgülün kaç kez kaydığını söyleyen cümleyi hatırla."},
 }
@@ -127,12 +130,16 @@ BOLUM4 = {
         ad("Şimdi sıra sende. Yeni kutunun ayrıtlarına dikkatle bak.", kapa=["kutu", "d-en", "d-boy", "d-yuk", "y-ayni", "y-car"], ac=["soruOrn"]),
     ],
     "ozet": [1, 2, 3],
+    "ara": {"sonra": 2, "soru": "Birimi hiç değişmeyen ayrıt hangisi? Dokun.", "hedef": "d-boy", "dokun": ["d-boy", "d-en", "d-yuk"]},
     "sor": {"soru": "Bu kutunun hacmi kaç dm³'tür?", "secenekler": ["60 dm³", "6 dm³"], "dogru": 1,
             "ipucu": "Birimler karışıkken önce ne yaptığımızı söyleyen cümleyi hatırla."},
 }
 
 IZLE = {
     "baslik": "Pisi basamaklarda: hacim birimleri",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 1, "c": "Büyük hacimler {büyük|küçük} birimle, küçük hacimler küçük birimle ölçülür."},
+            {"i": 3, "c": "Basamakta aşağı inerken {× 1000|× 10}, yukarı çıkarken ÷ 1000."}],
     "bolumler": [BOLUM1, BOLUM2, BOLUM3, BOLUM4],
     "kartlar": {
         "Metreküp": {"bolum": 0, "kadar": 1, "vurgu": ["koli"], "klip": [0, 2]},

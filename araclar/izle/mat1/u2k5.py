@@ -27,6 +27,7 @@ BOLUM1 = {
         ad("Şimdi sıra sende. Bu kutunun tabanında altı küplük bir katman var.", kapa=["kutu", "r1", "r2", "k2", "k3", "y-sira", "y-kat", "y-uc", "y-top"], ac=["soruOrn"], yol=["y-p2"]),
     ],
     "ozet": [1, 3, 4],
+    "ara": {"sonra": 4, "soru": "En son yerleştirdiğimiz katman hangisi? Dokun.", "hedef": "k3", "dokun": ["k3", "k2", "r1"], "es": {"r2": "r1"}},
     "sor": {"soru": "Bir katmanda 6 küp var. Kutu 4 katmanla doluyor. Kutuya kaç küp sığar?", "secenekler": ["24", "10"], "dogru": 0,
             "ipucu": "Ahmet'in bütün küpleri nasıl bulduğunu söyleyen cümleyi hatırla."},
 }
@@ -52,6 +53,7 @@ BOLUM2 = {
         ad("Şimdi sıra sende. Yeni kutunun ayrıtlarına dikkatle bak.", kapa=["kutu", "taban", "o-en", "o-boy", "o-yuk", "y-taban", "y-tad", "y-hac", "y-for"], ac=["soruOrn"], yol=["y-p2"]),
     ],
     "ozet": [1, 3, 5],
+    "ara": {"sonra": 2, "soru": "Kaç katman sığacağını hangi ayrıt söyler? Dokun.", "hedef": "o-yuk", "dokun": ["o-yuk", "o-en", "o-boy"]},
     "sor": {"soru": "Bu kutuya alttan üste kaç katman birim küp sığar?", "secenekler": ["4 katman", "2 katman"], "dogru": 1,
             "ipucu": "Kaç katman sığdığını hangi ayrıttan anladığımızı söyleyen cümleyi hatırla."},
 }
@@ -78,6 +80,7 @@ BOLUM3 = {
         ad("Şimdi sıra sende. Bu küpün her ayrıtı iki birim.", kapa=["kprizma", "y-br"], ac=["soruOrn"], yol=["y-p2"]),
     ],
     "ozet": [1, 3, 5],
+    "ara": {"sonra": 2, "soru": "Üç tane üçün çarpımının kısa yazılışı hangisi? Dokun.", "hedef": "y-us", "dokun": ["y-us", "y-tab", "y-hac"]},
     "sor": {"soru": "Ayrıtı 2 br olan bu küpün hacmi kaçtır?", "secenekler": ["8 br³", "6 br³"], "dogru": 0,
             "ipucu": "Küpte üç ayrıtla ne yaptığımızı söyleyen cümleyi hatırla."},
 }
@@ -101,6 +104,7 @@ BOLUM4 = {
         ad("Şimdi sıra sende.", kapa=["y-ayni", "y-bir", "y-iki"], yol=["y-p2"]),
     ],
     "ozet": [2, 3, 4],
+    "ara": {"sonra": 3, "soru": "Yerini değiştirdiğimiz küpler hangileri? Dokun.", "hedef": "sag", "dokun": ["sag", "sol"]},
     "sor": {"soru": "Bu küplerin hepsini tek sıra yan yana dizip uzun bir prizma yapsak hacmi ne olur?", "secenekler": ["Büyür", "Aynı kalır"], "dogru": 1,
             "ipucu": "Küp ekleyip eklemediğimizi söyleyen cümleyi hatırla."},
 }
@@ -126,12 +130,16 @@ BOLUM5 = {
         ad("Şimdi sıra sende. Soruyu dikkatle oku.", kapa=["y-1", "y-2", "y-3", "y-sekiz", "y-0", "arka", "yan", "ust", "ilk"], yol=["y-p2"]),
     ],
     "ozet": [1, 4, 5],
+    "ara": {"sonra": 2, "soru": "Eni büyüyünce eklenen küpler hangileri? Dokun.", "hedef": "yan", "dokun": ["yan", "ust", "ilk"]},
     "sor": {"soru": "Hacmi 10 br³ olan bir prizmanın yalnız boyu 2 katına çıkarıldı. Yeni hacmi kaçtır?", "secenekler": ["80 br³", "20 br³"], "dogru": 1,
             "ipucu": "Yalnız yükseklik değiştiğinde hacme ne olduğunu söyleyen cümleyi hatırla."},
 }
 
 IZLE = {
     "baslik": "Pisi sayıyor: prizmanın hacmi",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 1, "c": "Hacim = {taban alanı|taban çevresi} × yükseklik = a · b · c."},
+            {"i": 2, "c": "Hangi yüz taban olursa olsun hacim {aynı|farklı} çıkar."}],
     "bolumler": [BOLUM1, BOLUM2, BOLUM3, BOLUM4, BOLUM5],
     "kartlar": {
         "Katman": {"bolum": 0, "kadar": 5, "vurgu": ["y-top"], "klip": [1, 5]},

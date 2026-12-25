@@ -99,6 +99,7 @@ BOLUM1 = {
         ad("Şimdi sıra sende. Kutunun üstündeki üç sarı noktaya dikkatle bak.", kapa=["y-ayrit", "y-kose", "y-say"], ac=["soruOrn"], yol=["y-p2"]),
     ],
     "ozet": [1, 2, 3],
+    "ara": {"sonra": 3, "soru": "Sarı işaretlerden hangisi köşeyi gösteriyor? Dokun.", "hedef": "y-kose", "dokun": ["y-kose", "y-ayrit"]},
     "sor": {"soru": "Bir ayrıtın ortasında duran sarı noktaya dokun.", "hedef": "q-ayrit", "ad": "ön yüzün üst ayrıtındaki nokta",
             "ipucu": "Ayrıtın ne olduğunu söyleyen cümleyi hatırla."},
 }
@@ -231,12 +232,16 @@ BOLUM5 = {
         ad("Şimdi sıra sende. Yeni açınıma dikkatle bak.", kapa=["net1", "y-kars", "net2", "y-bin", "y-sart"], ac=["soruOrn"], yol=["y-p2"]),
     ],
     "ozet": [2, 5, 6],
+    "ara": {"sonra": 5, "soru": "Kapanınca kutu olan açınım hangisi? Dokun.", "hedef": "net1", "dokun": ["net1", "net2"], "gizle": ["y-bin", "y-kars"]},
     "sor": {"soru": "Bu açınım kapanınca bir kutu olur mu?", "secenekler": ["Olmaz, iki yüz üst üste biner.", "Olur, kapanınca kutu olur."], "dogru": 1,
             "ipucu": "Üç şartı söyleyen cümleyi hatırla: yüz sayısı, eş yüzler, binme."},
 }
 
 IZLE = {
     "baslik": "Pisi gösteriyor: prizma ve açınımı",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 4, "c": "Bir kutunun {birden fazla|yalnız bir} açınımı olabilir."},
+            {"i": 5, "c": "Açınım kapanınca eş yüzler {karşılıklı|yan yana} gelmeli, yüzler üst üste binmemeli."}],
     "bolumler": [BOLUM1, BOLUM2, BOLUM3, BOLUM4, BOLUM5],
     "kartlar": {
         "Dikdörtgenler Prizması": {"bolum": 0, "kadar": 1, "vurgu": ["kutu"], "klip": [0, 1]},

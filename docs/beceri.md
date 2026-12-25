@@ -23,6 +23,7 @@ uygulayarak çözebilmesi. Matematik planının ilk fazı (sonra: İşlem Dedekt
   `prefers-reduced-motion` ile durur. Doğruda çabaya övgü sesli.
 - **Tur sonu:** ilk denemede / ipucuyla / birlikte öğrendik; en çok zorlandığı adım robot mesajında.
 - Robot (Pisi'ye sor) atölyedeyken u1k6 bağlamıyla cevaplar.
+- **⚡ Hızlı görünümde (25 Aralık 2026):** beceri ve Dedektif açık konunun menüsünde, başındaki öneride ve son ekranında isteğe bağlı durur; ayrıntı `docs/izle.md` → "Hızlı / Detaylı".
 
 ## Kayıt
 - Cihazda `ela7:mat1:beceri` = `{sev: {no: {turlar: [{t, d, n, i, h}], gecti}}, adim: {no: {acik, son, nson}}, son: [son 24 soru]}` (buluta eşitlenir).

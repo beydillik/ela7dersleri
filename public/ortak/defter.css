@@ -1825,6 +1825,7 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .iz-sahne.iz-ara-acik { box-shadow: 0 0 0 4px var(--gold); }
 .iz-ara { max-width: 760px; width: 100%; margin: 0 auto; display: flex; align-items: center; gap: 6px 14px; flex-wrap: wrap; background: var(--gold-soft); border: 2px solid var(--gold); border-radius: 14px; padding: 8px 16px; font-size: 1.15rem; font-weight: 700; }
 .iz-ara[hidden], .iz-kontrol[hidden] { display: none; }
+@media (max-width: 700px) { body:has(.iz-ara-acik) .bot-fab { visibility: hidden; } }   /* soru kutusunun köşesine binmesin */
 .iz-ara.dogru { background: var(--ok-soft); border-color: var(--ok); }
 .iz-sahne .bulamac .lok-ic { fill: #c9a227; }
 .iz-sahne .kucuk .lok-ic { transform: scale(.6); transform-box: fill-box; transform-origin: center; }
@@ -2177,6 +2178,13 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .hk-ad[aria-current="true"] { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
 .hk-ad:hover { border-color: var(--accent); }
 .hk-kutu { margin-top: 8px; }
+/* Beceri / Dedektif Hızlı'da isteğe bağlı (25 Aralık 2026) */
+.hk-hazir { display: flex; align-items: center; justify-content: space-between; gap: 6px 14px; flex-wrap: wrap; margin-top: 8px; padding: 5px 6px 5px 14px; border: 2px dashed var(--line); border-radius: 12px; background: var(--surface); font-size: 16px; }
+.hk-hazir[hidden] { display: none; }
+.hk-hazir .btn { min-height: 38px; padding: 4px 16px; }
+.hk-hazir:not([hidden]) + .hk-kutu .iz-sahne { max-width: min(860px, max(460px, calc((100vh - 280px) * 4 / 3))); }
+.hk-tur { border-top: 2px dashed var(--line); padding-top: 10px; display: grid; gap: 8px; }
+.hk-konuya { justify-self: start; min-height: 40px; }
 .hk-kutu .stage { min-height: 0; gap: 12px; }
 .hk-hap h3, .hk-son h3 { font-size: 28px; }
 .hk-kutu .iz-sahne { max-width: min(860px, max(500px, calc((100vh - 225px) * 4 / 3))); }

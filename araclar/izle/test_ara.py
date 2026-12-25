@@ -17,9 +17,11 @@ SES = """(() => { const v = [{name: 'Microsoft Ahmet Online (Natural)', lang: 't
   Object.defineProperty(window, 'speechSynthesis', { value: ss, configurable: true }); window.SpeechSynthesisUtterance = function (t) { this.text = t; }; })();"""
 OLAY = """() => new Promise(r => { const q = indexedDB.open('ela7kayit'); q.onsuccess = () => { const t = q.result.transaction('olaylar').objectStore('olaylar').getAll(); t.onsuccess = () => r(t.result); }; })"""
 # hedefin gerçekten çizilen bir noktası (ekran koordinatı); kay: o noktadan bu kadar piksel yanı
-NOKTA = """([id, kay]) => { const g = document.querySelector('.iz-sahne svg #' + id), ps = [g, ...g.querySelectorAll('path, circle, rect, ellipse, polygon, line')].filter(x => x.getPointAtLength);
+NOKTA = """([id, kay]) => { const g = document.querySelector('.iz-sahne svg #' + id), ara = g.getAttribute('data-ara') || id, ps = [g, ...g.querySelectorAll('path, circle, rect, ellipse, polygon, line')].filter(x => x.getPointAtLength);
   for (const p of ps) for (let f = .5, k = 0; k < 9; k++, f = (f + .11) % 1) { const n = p.getPointAtLength(p.getTotalLength() * f), m = p.getScreenCTM(), x = n.x * m.a + n.y * m.c + m.e + kay, y = n.x * m.b + n.y * m.d + m.f, e = document.elementFromPoint(x, y);
-    if (e && e.closest('.iz-sahne svg') && (kay || e.closest('#' + id) || (e.closest('[data-ara]') && e.closest('[data-ara]').getAttribute('data-ara') === id))) return [x, y]; } return null; }"""
+    if (e && e.closest('.iz-sahne svg') && (kay || e.closest('#' + id) || (e.closest('[data-ara]') && e.closest('[data-ara]').getAttribute('data-ara') === ara))) return [x, y]; }
+  for (const t of [g, ...g.querySelectorAll('text, tspan')].filter(x => x.getNumberOfChars)) for (const r of t.getClientRects()) for (const f of [.5, .3, .7]) { const x = r.left + r.width * f + kay, y = r.top + r.height * .5, e = document.elementFromPoint(x, y);   // yalnız yazıdan oluşan hedef (Matematik)
+    if (e && e.closest('.iz-sahne svg') && (kay || e.closest('#' + id) || (e.closest('[data-ara]') && e.closest('[data-ara]').getAttribute('data-ara') === ara))) return [x, y]; } return null; }"""
 # robotun söylediği ile verideki yazıyı karşılaştırırken Romen rakamı sesli hâline çevrilir ("III. Ahmed" → "Üçüncü Ahmed"; defter.js mathSay ile aynı)
 _ROMA = dict(zip("I II III IV V VI VII VIII IX X XI XII".split(), ["Birinci", "İkinci", "Üçüncü", "Dördüncü", "Beşinci", "Altıncı", "Yedinci", "Sekizinci", "Dokuzuncu", "Onuncu", "On Birinci", "On İkinci"]))
 def sesad(s): return re.sub(r"(^|[\s(\"“])(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.(?=\s+[A-ZÇĞİÖŞÜ])", lambda m: m.group(1) + _ROMA[m.group(2)], s)
@@ -90,7 +92,8 @@ with sync_playwright() as pw:
     p = sayfa(b, {"gorunum": "hizli", "araSoru": False}); p.goto(f"http://localhost:8765/{KOD}/#{KONU}/hizli"); git(p, B[0][0]); p.wait_for_selector(".iz-soru:not([hidden])", timeout=60000); ok("Ayar kapalı: ara soru yok", sesad(B[0][1]["ara"]["soru"]) not in p.evaluate("window.__soz"))
     if H: git(p, hs); ok("Ayar kapalı: hap boşluksuz", p.locator(".hap-bos").count() == 0)
     # Detaylı
-    p = sayfa(b, {"gorunum": "detayli"}); p.goto(f"http://localhost:8765/{KOD}/#{KONU}"); p.click("[data-tab=ogren]"); p.click(".iz-baslat"); p.wait_for_selector(".iz-soru:not([hidden])", timeout=60000); ok("Detaylı: ara soru yok", sesad(B[0][1]["ara"]["soru"]) not in p.evaluate("window.__soz"))
+    p = sayfa(b, {"gorunum": "detayli"}); _h = {k: v for k, v in D.items() if k != "hazirlik"}; p.route(f"**/konular/{KONU}.json*", lambda r: r.fulfill(json=_h))   # Matematik'te Öğren'in başındaki Hazırlık atlanır
+    p.goto(f"http://localhost:8765/{KOD}/#{KONU}"); p.click("[data-tab=ogren]"); p.click(".iz-baslat"); p.wait_for_selector(".iz-soru:not([hidden])", timeout=60000); ok("Detaylı: ara soru yok", sesad(B[0][1]["ara"]["soru"]) not in p.evaluate("window.__soz"))
     # tablet ve telefon: soru ekranda
     for ad, w, h in (("tablet", 1180, 820), ("telefon", 390, 844)):
         p = sayfa(b, {"gorunum": "hizli"}, w, h); p.goto(f"http://localhost:8765/{KOD}/#{KONU}/hizli"); p.wait_for_selector(".iz-sahne"); p.locator("[data-hkgit]").nth(B[0][0]).dispatch_event("click")

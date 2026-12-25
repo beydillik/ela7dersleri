@@ -53,9 +53,9 @@ with sync_playwright() as pw:
     say = p.locator("[data-hkgit]").count(); ok(f"Şerit: {N} bölüm + hap{' + oyun' if OYUN else ''} + ödev", say == N + 2 + OYUN, str(say))
     ok("Hızlı'da sekme yok; başlamadan ses yok", p.locator(".tab").count() == 0 and (V is None or not p.evaluate("window.__soz.length")))
     resim(p, "1-ilk")
-    ok("Hızlı menüsünde yalnız konular ve bölümler (Ara Durak, beceri yok)", p.locator("#yan .topic.durak, #yan .topic.beceri").count() == 0 and p.locator("#yan .topic:not(.alt)").count() >= 1)
+    ok("Hızlı menüsünde konular ve bölümler; Ara Durak yok, beceri / Dedektif yalnız Matematik'te açık konunun altında", p.locator("#yan .topic.durak, #yan .topic.beceri:not(.hk-alt .topic)").count() == 0 and (KOD.startswith("mat") or p.locator("#yan .topic.beceri").count() == 0) and p.locator("#yan .topic:not(.alt)").count() >= 1)
     y = p.evaluate("(document.querySelector('.iz-sahne') || document.querySelector('#hkBox .stage')).getBoundingClientRect().top - document.querySelector('.masthead').getBoundingClientRect().bottom")
-    ok("Üst taraf tek satır (içerik bandın en çok 100 px altında)", y <= 100, str(y))
+    ok("Üst taraf tek satır (içerik bandın en çok 100 px altında)", y <= (150 if p.is_visible("#hkHazir") else 100), str(y))   # Matematik: beceri önerisi bir satır ekler
     # önce atlayarak sona git: bitti sayılmamalı
     p.locator("[data-hkgit]").last.click(); ok("Bölümler görülmeden 'bitti' sayılmaz", "Bakmadığın bölüm" in p.inner_text("#hkBox") and ls(p, f"hizli-bitti:{KONU}") is None)
     p.click("[data-hk-git]"); atlanan = 0

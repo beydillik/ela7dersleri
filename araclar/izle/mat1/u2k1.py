@@ -73,6 +73,7 @@ BOLUM1 = {
         ad("Şimdi sıra sende. Okların yazıları kalkıyor, dikkatle bak.", yol=["y-p4"]),
     ],
     "ozet": [2, 3, 5],
+    "ara": {"sonra": 4, "soru": "Yapıya tepeden bakan ok hangisi? Dokun.", "hedef": "ok-ust", "dokun": ["ok-ust", "ok-arka", "ok-sag", "ok-sol"]},
     "sor": {"soru": "Yapıya soldan bakan oka dokun.", "hedef": "ok-sol", "ad": "soldaki ok",
             "ipucu": "Yapının önünde durduğunu düşün: sol elin hangi tarafta kalıyor?"},
 }
@@ -106,6 +107,7 @@ BOLUM2 = {
         ad("Şimdi sıra sende. Yeni yapıya ve üç çizime dikkatle bak.", kapa=["yapi", "duvar", "onKop", "l-s1", "l-s2", "l-s3", "y-top"], ac=["soruOrn"], yol=["y-p2"]),
     ],
     "ozet": [1, 3, 5],
+    "ara": {"sonra": 3, "soru": "Arkada olduğu hâlde önden görünen kule hangisi? Dokun.", "hedef": "c212", "dokun": ["c212", "c101", "c010", "c200"], "es": {"c211": "c212", "c210": "c212", "c100": "c101", "c000": "c200"}},
     "sor": {"soru": "Yeni yapının önden görünümüne dokun.", "hedef": "q-on", "ad": "ortadaki çizim",
             "ipucu": "Her sütunda en yüksek kuleyi saymaktan söz eden cümleyi hatırla."},
 }
@@ -138,6 +140,7 @@ BOLUM3 = {
         ad("Şimdi sıra sende. Yeni yapıya dikkatle bak, kule kule say.", kapa=["yapi", "gGrid", "e-grid", "y-alt", "y-say", "y-fark"], ac=["soruOrn"], yol=["y-p2"]),
     ],
     "ozet": [1, 2, 5],
+    "ara": {"sonra": 2, "soru": "Hangi sıranın bütün küpleri önden görünür? Dokun.", "hedef": "onSira", "dokun": ["onSira", "arkaSira"]},
     "sor": {"soru": "Yeni yapıya önden bakınca kaç küp görünmez?", "secenekler": ["2", "1"], "dogru": 0,
             "ipucu": "Bütün küpleri ve önden görünen kareleri saymaktan söz eden cümleyi hatırla."},
 }
@@ -170,6 +173,7 @@ BOLUM4 = {
         ad("Şimdi sıra sende. Yeni yapıya ve üç çizime dikkatle bak.", kapa=["yapi", "ustKop", "yanKop", "y-ust", "y-sag", "l-onu", "l-ons"], ac=["soruOrn"], yol=["y-p3"]),
     ],
     "ozet": [1, 2, 4],
+    "ara": {"sonra": 4, "soru": "Ön tarafı solda kalan görünüm hangisi? Dokun.", "hedef": "yanKop", "dokun": ["yanKop", "ustKop"], "es": {"y-sag": "yanKop", "y-ust": "ustKop"}},
     "sor": {"soru": "Yeni yapının üstten görünümüne dokun.", "hedef": "q-ust", "ad": "sağdaki çizim",
             "ipucu": "Üstten bakınca ön tarafın nerede kaldığını söyleyen cümleyi hatırla."},
 }
@@ -207,6 +211,7 @@ BOLUM5 = {
         ad("Şimdi sıra sende. Üstteki çizime ve alttaki üç çizime dikkatle bak.", kapa=["onG", "y-on", "ayna", "kopya", "y-arka", "y-sol", "ustG", "kopya2", "y-ua"], ac=["soruOrn"], yol=["y-p2"]),
     ],
     "ozet": [1, 2, 4],
+    "ara": {"sonra": 3, "soru": "Arkaya geçince gördüğümüz çizim hangisi? Dokun.", "hedef": "kopya", "dokun": ["kopya", "onG"], "gizle": ["y-arka", "y-on", "y-sol"]},
     "sor": {"soru": "Üstten görünümü bu olan yapının alttan görünümüne dokun.", "hedef": "q-alt", "ad": "soldaki çizim",
             "ipucu": "Üst ile altın hangi doğruya göre simetrik olduğunu söyleyen cümleyi hatırla."},
 }
@@ -218,6 +223,9 @@ assert sum(map(sum, Q3)) - len(gor(Q3, "on")) == 2 and sum(map(sum, H3)) == 7 an
 
 IZLE = {
     "baslik": "Pisi gösteriyor: cisimlerin farklı yönlerden görünümleri",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 2, "c": "Öndeki küp arkasındakini {saklar|gösterir}; tek yönden bakmak yanıltabilir."},
+            {"i": 3, "c": "Üstten görünümde ön taraf {aşağıda|yukarıda} kalır."}],
     "bolumler": [BOLUM1, BOLUM2, BOLUM3, BOLUM4, BOLUM5],
     "kartlar": {
         "Altı Yön": {"bolum": 0, "kadar": 5, "vurgu": ["oklar"], "klip": [2, 5]},
