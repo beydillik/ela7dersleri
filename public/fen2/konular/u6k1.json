@@ -1,0 +1,310 @@
+{
+ "id": "u6k1",
+ "unite": "6. Ünite: Elektriklenme",
+ "baslik": "Günlük Hayatta ve Teknolojide Elektriklenme",
+ "sayfalar": "s. 105–110",
+ "giris": "Kazağını giyerken çıtırtı duydun mu? Bunun adı elektriklenme. Bu konuda elektriklenmeyi günlük hayatta tanıyacağız. Sonra süpürge, klima ve yazıcı gibi araçların ondan nasıl yararlandığını göreceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Elektriklenme",
+   "renk": "#3a7bd5",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='32' cy='60' r='22' fill='#46548c' stroke='#8fa0d8' stroke-width='2.5'/><ellipse cx='23.2' cy='46.4' rx='5.3' ry='2.4' fill='#fff' opacity='.35' transform='rotate(-30 23.2 46.4)'/><circle cx='88' cy='60' r='22' fill='#46548c' stroke='#8fa0d8' stroke-width='2.5'/><ellipse cx='79.2' cy='46.4' rx='5.3' ry='2.4' fill='#fff' opacity='.35' transform='rotate(-30 79.2 46.4)'/><circle cx='26' cy='52' r='6' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M22.9 52 H29.1 M26 48.9 V55.1' stroke='#fff' stroke-width='1.6' stroke-linecap='round'/><circle cx='82' cy='52' r='6' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M78.9 52 H85.1 M82 48.9 V55.1' stroke='#fff' stroke-width='1.6' stroke-linecap='round'/><circle cx='82' cy='68' r='6' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M78.9 68 H85.1 M82 64.9 V71.1' stroke='#fff' stroke-width='1.6' stroke-linecap='round'/><circle cx='26' cy='68' r='6' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M22.9 68 H29.1 M26 64.9 V71.1' stroke='#fff' stroke-width='1.6' stroke-linecap='round'/><circle cx='60' cy='44' r='7' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M56.4 44 H63.6' stroke='#fff' stroke-width='1.7' stroke-linecap='round'/><circle cx='96' cy='60' r='7' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M92.4 60 H99.6' stroke='#fff' stroke-width='1.7' stroke-linecap='round'/><path d='M38,40 Q58,18 80,34' fill='none' stroke='#5aa9ff' stroke-width='3' stroke-linecap='round'/><path d='M85,39 L72,36 L81,27 Z' fill='#5aa9ff'/></svg>",
+   "aciklama": "Negatif yüklü parçacıkların, yani elektronların, bir cisimden ötekine geçmesidir.",
+   "ek": "Saçını tararken saçın ile tarak arasında bu geçiş olur.",
+   "akilda": "Elektronlar yer değiştirir",
+   "soru": {
+    "soru": "Elektriklenme sırasında cisimler arasında ne geçer?",
+    "secenekler": [
+     "Elektronlar",
+     "Protonlar",
+     "Nötronlar"
+    ],
+    "dogru": 0,
+    "ipucu": "Negatif yüklü parçacığın adını hatırla.",
+    "aciklama": "Elektriklenme, negatif yüklü parçacıkların yani elektronların yer değiştirmesidir. (s. 107)"
+   }
+  },
+  {
+   "ad": "Çıtırtı",
+   "renk": "#d6517d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M28,104 Q30,76 60,76 Q90,76 92,104 Z' fill='#c9455a'/><path d='M36,92 H84 M34,100 H86' stroke='#f3a9b4' stroke-width='3'/><path d='M44,32 L21,25' stroke='#7a4a2a' stroke-width='3' stroke-linecap='round'/><path d='M49,30 L34,22' stroke='#7a4a2a' stroke-width='3' stroke-linecap='round'/><path d='M55,28 L48,19' stroke='#7a4a2a' stroke-width='3' stroke-linecap='round'/><path d='M60,26 L60,16' stroke='#7a4a2a' stroke-width='3' stroke-linecap='round'/><path d='M65,28 L72,19' stroke='#7a4a2a' stroke-width='3' stroke-linecap='round'/><path d='M71,30 L86,22' stroke='#7a4a2a' stroke-width='3' stroke-linecap='round'/><path d='M76,32 L99,25' stroke='#7a4a2a' stroke-width='3' stroke-linecap='round'/><g transform='translate(60 54)'><circle r='20' fill='#f3c9a5'/><circle cx='-7' cy='-2' r='2.4' fill='#1b2340'/><circle cx='7' cy='-2' r='2.4' fill='#1b2340'/><path d='M-6,8 q6,5 12,0' fill='none' stroke='#1b2340' stroke-width='2' stroke-linecap='round'/><path d='M-20,-4 Q-16,-22 0,-22 Q16,-22 20,-4 Q8,-14 -20,-4 Z' fill='#7a4a2a'/></g><g transform='translate(20 66) scale(1.1)'><path d='M0,-10 L-6,2 H0 L-3,11 L7,-2 H1 L4,-10 Z' fill='#ffe14d'/></g><g transform='translate(100 66) scale(1.1)'><path d='M0,-10 L-6,2 H0 L-3,11 L7,-2 H1 L4,-10 Z' fill='#ffe14d'/></g></svg>",
+   "aciklama": "Yün kazak giyerken ya da bir arkadaşınla tokalaşırken çıtırtı duyabilirsin. Bu, elektriklenmedir.",
+   "ek": "Kaydıraktan kayarken, kediyi severken de olur. Saçların havaya kalkabilir, canın hafifçe yanabilir.",
+   "akilda": "Kazakta, tarakta, kaydırakta",
+   "soru": {
+    "soru": "Yün kazak giyerken duyulan çıtırtının nedeni nedir?",
+    "secenekler": [
+     "Kazağın ıslak olması",
+     "Elektriklenme",
+     "Kazağın dar olması"
+    ],
+    "dogru": 1,
+    "ipucu": "Kazak ile saçların arasında ne geçiyordu?",
+    "aciklama": "Kazak ile saç arasında elektron geçişi olur; bu elektriklenmedir. (s. 106–107)"
+   }
+  },
+  {
+   "ad": "Elektrikli Süpürge",
+   "renk": "#c2571a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M66,62 Q70,18 40,24 Q22,28 22,92' fill='none' stroke='#9fb0e0' stroke-width='6' stroke-linecap='round'/><path d='M10,94 H36 L32,104 H12 Z' fill='#dfe6ff'/><path d='M52,96 V74 Q52,58 72,58 H88 Q108,60 108,82 V96 Z' fill='#d6517d'/><circle cx='64' cy='98' r='8' fill='#dfe6ff'/><circle cx='98' cy='98' r='8' fill='#dfe6ff'/><rect x='68' y='66' width='30' height='20' rx='6' fill='#f5e6c8'/><circle cx='76' cy='72' r='2.6' fill='#8a6a4a'/><circle cx='84' cy='78' r='2.6' fill='#8a6a4a'/><circle cx='91' cy='73' r='2.6' fill='#8a6a4a'/><circle cx='78' cy='81' r='2.6' fill='#8a6a4a'/><circle cx='90' cy='82' r='2.6' fill='#8a6a4a'/><circle cx='10' cy='86' r='2.6' fill='#c9b79a'/><circle cx='18' cy='82' r='2.6' fill='#c9b79a'/><circle cx='30' cy='84' r='2.6' fill='#c9b79a'/><circle cx='14' cy='76' r='2.6' fill='#c9b79a'/></svg>",
+   "aciklama": "Toz torbalı süpürgede havadaki toz, torbada tutunur. Bunda elektriklenmeden de yararlanılır.",
+   "ek": "Böylece emilen toz yeniden havaya karışmaz.",
+   "akilda": "Tozu torbada tutar",
+   "soru": {
+    "soru": "Toz torbalı süpürgede elektriklenme neyi sağlar?",
+    "secenekler": [
+     "Motorun sessiz çalışmasını",
+     "Kablonun uzamasını",
+     "Tozun torbada tutunmasını"
+    ],
+    "dogru": 2,
+    "ipucu": "Süpürgenin içindeki torbayı düşün.",
+    "aciklama": "Havadaki tozun torbada tutunması için elektriklenmeden yararlanılır. (s. 109)"
+   }
+  },
+  {
+   "ad": "Filtre ve Klima",
+   "renk": "#2a8f8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14' y='20' width='92' height='34' rx='8' fill='#f5f6fa'/><path d='M22,44 H98' stroke='#9fb0e0' stroke-width='3'/><circle cx='96' cy='30' r='3' fill='#57d68d'/><rect x='34' y='66' width='52' height='36' rx='4' fill='none' stroke='#dfe6ff' stroke-width='3'/><path d='M34,78 H86 M34,90 H86 M47,66 V102 M60,66 V102 M73,66 V102' stroke='#dfe6ff' stroke-width='1.6'/><circle cx='41' cy='72' r='3.4' fill='#8a6a4a'/><circle cx='54' cy='84' r='3.4' fill='#8a6a4a'/><circle cx='66' cy='72' r='3.4' fill='#8a6a4a'/><circle cx='80' cy='84' r='3.4' fill='#8a6a4a'/><circle cx='47' cy='96' r='3.4' fill='#8a6a4a'/><circle cx='66' cy='96' r='3.4' fill='#8a6a4a'/><path d='M18,64 q-6,8 0,16 q6,8 0,16 M102,64 q6,8 0,16 q-6,8 0,16' fill='none' stroke='#8fd0ff' stroke-width='3' stroke-linecap='round'/></svg>",
+   "aciklama": "Davlumbaz ve baca filtrelerinde yağ, duman ve is filtreye tutunur. Klimada toz ve dumanı bir tutucu çeker.",
+   "ek": "İkisi de havayı temizler.",
+   "akilda": "Kirli havayı temizler",
+   "soru": {
+    "soru": "Klimanın içindeki tutucu neyi çeker?",
+    "secenekler": [
+     "Toz ve dumanı",
+     "Işığı",
+     "Sesi"
+    ],
+    "dogru": 0,
+    "ipucu": "Klimadan geçen havada ne olabilir?",
+    "aciklama": "Havadaki duman ve toz gibi kirleticiler elektriklenme sayesinde tutucu tarafından çekilir. (s. 109)"
+   }
+  },
+  {
+   "ad": "Boyama",
+   "renk": "#b3363b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M50,92 V78 L62,60 H94 L106,78 V92 Z' fill='#e5484d'/><path d='M65,76 L71,66 H88 L96,76 Z' fill='#cfeaff'/><circle cx='64' cy='93' r='8' fill='#0e1530' stroke='#dfe6ff' stroke-width='3'/><circle cx='94' cy='93' r='8' fill='#0e1530' stroke='#dfe6ff' stroke-width='3'/><rect x='12' y='34' width='16' height='34' rx='4' fill='#dfe6ff'/><rect x='15' y='26' width='10' height='9' rx='2' fill='#9fb0e0'/><circle cx='34' cy='30' r='2.8' fill='#ff8f93'/><circle cx='42' cy='36' r='2.8' fill='#ff8f93'/><circle cx='42' cy='26' r='2.8' fill='#ff8f93'/><circle cx='50' cy='42' r='2.8' fill='#ff8f93'/><circle cx='52' cy='30' r='2.8' fill='#ff8f93'/><circle cx='60' cy='48' r='2.8' fill='#ff8f93'/><circle cx='62' cy='36' r='2.8' fill='#ff8f93'/><circle cx='70' cy='54' r='2.8' fill='#ff8f93'/><circle cx='74' cy='42' r='2.8' fill='#ff8f93'/><circle cx='82' cy='50' r='2.8' fill='#ff8f93'/></svg>",
+   "aciklama": "Fabrikada otomobil ve beyaz eşya boyanırken elektriklenmeden yararlanılır. Boya, yüzeye eşit dağılır.",
+   "ek": "Hiç boşluk kalmaz.",
+   "akilda": "Boya eşit dağılır",
+   "soru": {
+    "soru": "Elektriklenme sayesinde boya otomobilin yüzeyine nasıl dağılır?",
+    "secenekler": [
+     "Yalnız kenarlara",
+     "Her yere eşit",
+     "Damla damla"
+    ],
+    "dogru": 1,
+    "ipucu": "Boyanan yüzeyde boş yer kalıyor muydu?",
+    "aciklama": "Boya, yüzeye boşluk kalmayacak şekilde eşit dağılır. (s. 109)"
+   }
+  },
+  {
+   "ad": "Parmak İzi",
+   "renk": "#7d5bd0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M34,76 V52 Q34,22 60,22 Q86,22 86,52 V76 Q86,102 60,102 Q34,102 34,76 Z' fill='#f3d9bd'/><path d='M54,82 V54 Q54,48 60,48 Q66,48 66,54 V82' fill='none' stroke='#5a4632' stroke-width='2.6' stroke-linecap='round'/><path d='M47,80 V54 Q47,41 60,41 Q73,41 73,54 V80' fill='none' stroke='#5a4632' stroke-width='2.6' stroke-linecap='round'/><path d='M40,78 V54 Q40,34 60,34 Q80,34 80,54 V78' fill='none' stroke='#5a4632' stroke-width='2.6' stroke-linecap='round'/><circle cx='20' cy='30' r='2.6' fill='#c9d3f2'/><circle cx='26' cy='44' r='2.6' fill='#c9d3f2'/><circle cx='98' cy='36' r='2.6' fill='#c9d3f2'/><circle cx='94' cy='52' r='2.6' fill='#c9d3f2'/><circle cx='18' cy='60' r='2.6' fill='#c9d3f2'/><circle cx='102' cy='68' r='2.6' fill='#c9d3f2'/><circle cx='24' cy='84' r='2.6' fill='#c9d3f2'/><circle cx='98' cy='88' r='2.6' fill='#c9d3f2'/></svg>",
+   "aciklama": "Olay yeri uzmanları parmak izinin üzerine ince toz uygular. Toz, elektriklenme sayesinde ize yapışır.",
+   "ek": "Böylece görünmeyen iz ortaya çıkar.",
+   "akilda": "Toz ize yapışır",
+   "soru": {
+    "soru": "Uzman, yüzeydeki parmak izini nasıl görünür yapar?",
+    "secenekler": [
+     "Yüzeyi ıslatarak",
+     "Yüzeyi ısıtarak",
+     "İze toz yapıştırarak"
+    ],
+    "dogru": 2,
+    "ipucu": "Uzman, izin üzerine ne uyguluyordu?",
+    "aciklama": "Tozlama yönteminde toz, parmak izine yapışır. (s. 109)"
+   }
+  },
+  {
+   "ad": "Lazer Yazıcı",
+   "renk": "#5f6bb8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='34' y='16' width='52' height='26' fill='#f5f6fa'/><rect x='18' y='40' width='84' height='38' rx='8' fill='#8fa0d8'/><circle cx='90' cy='52' r='3.5' fill='#57d68d'/><rect x='30' y='66' width='60' height='6' rx='3' fill='#1b2340'/><path d='M34,70 H86 V104 H34 Z' fill='#fff'/><path d='M42,80 H78 M42,88 H72 M42,96 H76' stroke='#1b2340' stroke-width='3.4' stroke-linecap='round'/></svg>",
+   "aciklama": "Yazıcının mürekkebi, toner adlı bir tozdur. Toner, elektriklenme sayesinde kâğıdın yüzeyine çekilir.",
+   "ek": "Sonra ısı ile kâğıda sabitlenir.",
+   "akilda": "Toneri kâğıda çeker",
+   "soru": {
+    "soru": "Lazer yazıcıda toner tozu kâğıdın yüzeyine nasıl çekilir?",
+    "secenekler": [
+     "Elektriklenme ile",
+     "Rüzgâr ile",
+     "Su ile"
+    ],
+    "dogru": 0,
+    "ipucu": "Bu konudaki bütün araçların ortak yanını düşün.",
+    "aciklama": "Toner tozu elektriklenme ile kâğıdın yüzeyine çekilir. (s. 109)"
+   }
+  }
+ ],
+ "gruplar": [
+  {
+   "soru": "Elektriklenme burada ne işe yarar?",
+   "kutular": [
+    {
+     "etiket": "Havadaki kiri tutar",
+     "uyeler": [
+      "Elektrikli Süpürge",
+      "Filtre ve Klima"
+     ]
+    },
+    {
+     "etiket": "Boyayı ya da tozu yüzeye yapıştırır",
+     "uyeler": [
+      "Boyama",
+      "Parmak İzi",
+      "Lazer Yazıcı"
+     ]
+    }
+   ]
+  }
+ ],
+ "biliyorMusun": [
+  "Yunan filozof Thales, yüne sürttüğü kehribarın toz kırıntılarını ve kedi kıllarını çektiğini gözlemledi. Elektrik kelimesi, Yunanca kehribar anlamına gelen “elektron”dan gelir. (s. 110)"
+ ],
+ "akildaKalsin": [
+  "Elektriklenmede elektronlar bir cisimden ötekine geçer.",
+  "Yün kazaktaki, taraktaki ve kaydıraktaki çıtırtı elektriklenmedir.",
+  "Süpürge torbası, baca filtresi ve klima havadaki kiri tutar.",
+  "Elektriklenme sayesinde boya yüzeye eşit dağılır.",
+  "Parmak izinde toz ize, lazer yazıcıda toner kâğıda yapışır."
+ ],
+ "sorular": [
+  {
+   "soru": "Nil yün kazağını giyerken saçı elektron kaybetti. Bu elektronlara ne oldu?",
+   "secenekler": [
+    "Yok oldular",
+    "Kazağa geçtiler",
+    "Protona dönüştüler"
+   ],
+   "dogru": 1,
+   "ipucu": "Birbirine değen iki şeyi düşün.",
+   "aciklama": "Yün kazak giyerken kazak ile saç arasında elektron geçişi olur. (s. 107)",
+   "kavram": "Elektriklenme"
+  },
+  {
+   "soru": "Hangisi elektriklenmeye örnektir?",
+   "secenekler": [
+    "Buzun erimesi",
+    "Suyun kaynaması",
+    "Kaydıraktan kayarken çıtırtı duyulması"
+   ],
+   "dogru": 2,
+   "ipucu": "Kartlardaki günlük örnekleri hatırla.",
+   "aciklama": "Kaydıraktan kayarken duyulan çıtırtı elektriklenmedir. (s. 106)",
+   "kavram": "Çıtırtı"
+  },
+  {
+   "soru": "Mutfaktaki davlumbazın filtresi çıkarıldı. Yemek pişerken çıkan yağ ve duman ne olur?",
+   "secenekler": [
+    "Tutulmadan havayla gider",
+    "Suya dönüşür",
+    "Tencereye geri döner"
+   ],
+   "dogru": 0,
+   "ipucu": "Filtrenin görevini düşün. Filtre yoksa bu işi kim yapar?",
+   "aciklama": "Yağ, duman ve is filtreye tutunur; filtre yoksa tutulmaz. (s. 109’daki bilgiyle)",
+   "kavram": "Filtre ve Klima"
+  },
+  {
+   "soru": "Fabrikada boyanan buzdolabının yüzeyinde hiç boşluk kalmadı. Bunu ne sağladı?",
+   "secenekler": [
+    "Buzdolabının ağırlığı",
+    "Boyanın rengi",
+    "Boyamada elektriklenmeden yararlanılması"
+   ],
+   "dogru": 2,
+   "ipucu": "Otomobil boyamayı anlatan kartı hatırla.",
+   "aciklama": "Elektriklenme, boyanın beyaz eşya yüzeyine eşit dağılmasını sağlar. (s. 109)",
+   "kavram": "Boyama"
+  },
+  {
+   "soru": "Lazer yazıcıdan çıkan kâğıtta toner elle silinince dağılmıyor. Neden?",
+   "secenekler": [
+    "Isı ile sabitlendiği için",
+    "Kâğıt ıslak olduğu için",
+    "Toner çok koyu olduğu için"
+   ],
+   "dogru": 0,
+   "ipucu": "Toner kâğıda çekildikten sonra ne oluyordu?",
+   "aciklama": "Kâğıda çekilen toner tozu ısı ile sabitlenir. (s. 109)",
+   "kavram": "Lazer Yazıcı"
+  },
+  {
+   "soru": "Ayşe, odasındaki dumanlı havayı temizlemek istiyor. Elektriklenmeden yararlanan hangi araç ona yardım eder?",
+   "secenekler": [
+    "Lazer yazıcı",
+    "Klima",
+    "Ütü"
+   ],
+   "dogru": 1,
+   "ipucu": "Hangi aracın içinden odanın havası geçer?",
+   "aciklama": "Klimadan geçen havadaki duman ve toz, elektriklenme sayesinde tutulur. (s. 109)",
+   "kavram": "Filtre ve Klima"
+  },
+  {
+   "soru": "Hangisi elektriklenmenin teknolojideki kullanım alanlarından biri değildir?",
+   "secenekler": [
+    "Lazer yazıcı",
+    "Elektrikli süpürge",
+    "Su ısıtıcısı"
+   ],
+   "dogru": 2,
+   "ipucu": "Kartlarda gördüğün araçları tek tek hatırla.",
+   "aciklama": "Lazer yazıcı ve süpürge elektriklenmeden yararlanır, su ısıtıcısı yararlanmaz. (s. 109, 121)",
+   "kavram": "Elektrikli Süpürge"
+  },
+  {
+   "soru": "Parmak izi çıkarma ile lazer yazıcı hangi yönden birbirine benzer?",
+   "secenekler": [
+    "İkisinde de su kullanılır.",
+    "İkisinde de toz bir yüzeye tutunur.",
+    "İkisi de havayı temizler."
+   ],
+   "dogru": 1,
+   "ipucu": "Uzmanın ve yazıcının kullandığı maddeyi düşün.",
+   "aciklama": "Birinde toz parmak izine, ötekinde toner tozu kâğıda tutunur. (s. 109)",
+   "kavram": "Parmak İzi"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Çıtırtı": {
+    "ara": {
+     "yer": "e",
+     "soru": "Elektriklenme yaşayan çocuk hangisi? Dokun.",
+     "cumle": "{Efe çorbasını kaşıkla karıştırdı.} {+Duru battaniyeden çıkınca saçları havaya kalktı.} {Nil topu duvara attı.}",
+     "yanlis": "Duyulan çıtırtıyı ve kalkan saçları düşün."
+    }
+   },
+   "Filtre ve Klima": {
+    "ara": {
+     "yer": "a",
+     "soru": "Kirli havadaki yağı tutan parça hangisi? Dokun.",
+     "cumle": "Usta davlumbazın {lambasını}, {düğmesini} ve {+filtresini} değiştirdi."
+    }
+   },
+   "Lazer Yazıcı": {
+    "ara": {
+     "yer": "a",
+     "soru": "Yazıcının mürekkep yerine kullandığı hangisi? Dokun.",
+     "cumle": "Görevli, yazıcıya yeni bir {kablo}, {kâğıt} ve {+toner} taktı."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "Süpürge torbası, baca filtresi ve klima havadaki kiri {tutar|üretir}."
+   },
+   {
+    "i": 3,
+    "c": "Elektriklenme sayesinde boya yüzeye {eşit|damla damla} dağılır."
+   }
+  ]
+ }
+}
