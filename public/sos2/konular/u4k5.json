@@ -1,0 +1,254 @@
+{
+ "id": "u4k5",
+ "unite": "4. Öğrenme Alanı: Yaşayan Demokrasimiz",
+ "baslik": "Dünyada Demokrasinin Yolculuğu",
+ "sayfalar": "s. 39–40",
+ "giris": "Demokrasi bir günde ortaya çıkmadı. Bu konuda Atina'nın meydanından bugüne uzanan yolculuğun önemli duraklarını göreceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Doğrudan Demokrasi",
+   "renk": "#2f6fd0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 70) scale(0.72)'><rect x='-62' y='-6' width='124' height='6' fill='#c9bf9f' stroke='#1b2340' stroke-width='.8'/><rect x='-57' y='-12' width='114' height='6' fill='#d8cfae' stroke='#1b2340' stroke-width='.8'/><rect x='-50' y='-56' width='100' height='44' fill='#a89a78'/><rect x='-50' y='-56' width='8' height='44' fill='#f1ead8' stroke='#1b2340' stroke-width='.8'/><rect x='-32' y='-56' width='8' height='44' fill='#f1ead8' stroke='#1b2340' stroke-width='.8'/><rect x='-13' y='-56' width='8' height='44' fill='#f1ead8' stroke='#1b2340' stroke-width='.8'/><rect x='5' y='-56' width='8' height='44' fill='#f1ead8' stroke='#1b2340' stroke-width='.8'/><rect x='24' y='-56' width='8' height='44' fill='#f1ead8' stroke='#1b2340' stroke-width='.8'/><rect x='42' y='-56' width='8' height='44' fill='#f1ead8' stroke='#1b2340' stroke-width='.8'/><rect x='-55' y='-63' width='110' height='8' fill='#f1ead8' stroke='#1b2340'/><path d='M-57.0,-63 L0,-87 L57.0,-63 Z' fill='#f1ead8' stroke='#1b2340'/></g><g transform='translate(30.0 100) scale(0.75)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(50.0 95) scale(0.75)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(70.0 100) scale(0.75)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(90.0 95) scale(0.75)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(30 46) scale(0.62)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#8fe0b0' stroke='#1b2340' stroke-width='1.2'/><text x='0' y='-16' text-anchor='middle' fill='#1b2340' font-size='13' font-weight='700'>evet</text></g><g transform='translate(92 46) scale(0.62)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H14 L8,0 L4,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#ffc08a' stroke='#1b2340' stroke-width='1.2'/><text x='0' y='-16' text-anchor='middle' fill='#1b2340' font-size='13' font-weight='700'>hayır</text></g></svg>",
+   "aciklama": "Halkın kararlara aracısız, kendi oyuyla katılmasıdır. İlk örnekleri Antik Yunan'da, Atina'da görüldü.",
+   "ek": "Oy hakkı olan vatandaşlar meydanda toplanır, kanunlar için evet ya da hayır derdi.",
+   "akilda": "Meydanda evet, hayır",
+   "soru": {
+    "soru": "Atina'da vatandaşlar kanunları nerede oylardı?",
+    "secenekler": [
+     "Meydanda",
+     "Sarayda",
+     "Mahkemede"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesindeki yeri hatırla.",
+    "aciklama": "Atina vatandaşları meydanlarda toplanarak evet-hayır oyu kullanırdı. (s. 39)"
+   }
+  },
+  {
+   "ad": "On İki Levha Kanunları",
+   "renk": "#8a5a44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(21.0 36) scale(0.4)'><path d='M-17,24 V-14 Q-17,-26 0,-26 Q17,-26 17,-14 V24 Z' fill='#c98f4a' stroke='#1b2340' stroke-width='1.3'/><path d='M-10,-12 H10 M-10,-4 H10 M-10,4 H10 M-10,12 H4' stroke='#6b4a2b' stroke-width='2.2' stroke-linecap='round'/></g><g transform='translate(36.6 36) scale(0.4)'><path d='M-17,24 V-14 Q-17,-26 0,-26 Q17,-26 17,-14 V24 Z' fill='#c98f4a' stroke='#1b2340' stroke-width='1.3'/><path d='M-10,-12 H10 M-10,-4 H10 M-10,4 H10 M-10,12 H4' stroke='#6b4a2b' stroke-width='2.2' stroke-linecap='round'/></g><g transform='translate(52.2 36) scale(0.4)'><path d='M-17,24 V-14 Q-17,-26 0,-26 Q17,-26 17,-14 V24 Z' fill='#c98f4a' stroke='#1b2340' stroke-width='1.3'/><path d='M-10,-12 H10 M-10,-4 H10 M-10,4 H10 M-10,12 H4' stroke='#6b4a2b' stroke-width='2.2' stroke-linecap='round'/></g><g transform='translate(67.8 36) scale(0.4)'><path d='M-17,24 V-14 Q-17,-26 0,-26 Q17,-26 17,-14 V24 Z' fill='#c98f4a' stroke='#1b2340' stroke-width='1.3'/><path d='M-10,-12 H10 M-10,-4 H10 M-10,4 H10 M-10,12 H4' stroke='#6b4a2b' stroke-width='2.2' stroke-linecap='round'/></g><g transform='translate(83.4 36) scale(0.4)'><path d='M-17,24 V-14 Q-17,-26 0,-26 Q17,-26 17,-14 V24 Z' fill='#c98f4a' stroke='#1b2340' stroke-width='1.3'/><path d='M-10,-12 H10 M-10,-4 H10 M-10,4 H10 M-10,12 H4' stroke='#6b4a2b' stroke-width='2.2' stroke-linecap='round'/></g><g transform='translate(99.0 36) scale(0.4)'><path d='M-17,24 V-14 Q-17,-26 0,-26 Q17,-26 17,-14 V24 Z' fill='#c98f4a' stroke='#1b2340' stroke-width='1.3'/><path d='M-10,-12 H10 M-10,-4 H10 M-10,4 H10 M-10,12 H4' stroke='#6b4a2b' stroke-width='2.2' stroke-linecap='round'/></g><g transform='translate(21.0 72) scale(0.4)'><path d='M-17,24 V-14 Q-17,-26 0,-26 Q17,-26 17,-14 V24 Z' fill='#c98f4a' stroke='#1b2340' stroke-width='1.3'/><path d='M-10,-12 H10 M-10,-4 H10 M-10,4 H10 M-10,12 H4' stroke='#6b4a2b' stroke-width='2.2' stroke-linecap='round'/></g><g transform='translate(36.6 72) scale(0.4)'><path d='M-17,24 V-14 Q-17,-26 0,-26 Q17,-26 17,-14 V24 Z' fill='#c98f4a' stroke='#1b2340' stroke-width='1.3'/><path d='M-10,-12 H10 M-10,-4 H10 M-10,4 H10 M-10,12 H4' stroke='#6b4a2b' stroke-width='2.2' stroke-linecap='round'/></g><g transform='translate(52.2 72) scale(0.4)'><path d='M-17,24 V-14 Q-17,-26 0,-26 Q17,-26 17,-14 V24 Z' fill='#c98f4a' stroke='#1b2340' stroke-width='1.3'/><path d='M-10,-12 H10 M-10,-4 H10 M-10,4 H10 M-10,12 H4' stroke='#6b4a2b' stroke-width='2.2' stroke-linecap='round'/></g><g transform='translate(67.8 72) scale(0.4)'><path d='M-17,24 V-14 Q-17,-26 0,-26 Q17,-26 17,-14 V24 Z' fill='#c98f4a' stroke='#1b2340' stroke-width='1.3'/><path d='M-10,-12 H10 M-10,-4 H10 M-10,4 H10 M-10,12 H4' stroke='#6b4a2b' stroke-width='2.2' stroke-linecap='round'/></g><g transform='translate(83.4 72) scale(0.4)'><path d='M-17,24 V-14 Q-17,-26 0,-26 Q17,-26 17,-14 V24 Z' fill='#c98f4a' stroke='#1b2340' stroke-width='1.3'/><path d='M-10,-12 H10 M-10,-4 H10 M-10,4 H10 M-10,12 H4' stroke='#6b4a2b' stroke-width='2.2' stroke-linecap='round'/></g><g transform='translate(99.0 72) scale(0.4)'><path d='M-17,24 V-14 Q-17,-26 0,-26 Q17,-26 17,-14 V24 Z' fill='#c98f4a' stroke='#1b2340' stroke-width='1.3'/><path d='M-10,-12 H10 M-10,-4 H10 M-10,4 H10 M-10,12 H4' stroke='#6b4a2b' stroke-width='2.2' stroke-linecap='round'/></g><text x='60' y='106' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>Roma</text></svg>",
+   "aciklama": "Antik Roma'da hazırlanan yazılı kanunlardır.",
+   "ek": "Hukuk herkes için geçerli ve yazılı oldu. Bu, adaletin sağlanmasında önemli bir adımdı.",
+   "akilda": "Yazılı, herkese geçerli",
+   "soru": {
+    "soru": "On İki Levha Kanunları nerede hazırlandı?",
+    "secenekler": [
+     "Fransa'da",
+     "Antik Roma'da",
+     "İngiltere'de"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "On İki Levha Kanunları Antik Roma'da oluşturuldu. (s. 39)"
+   }
+  },
+  {
+   "ad": "Veda Hutbesi",
+   "renk": "#c2562d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M12,78 L34,54 L48,66 L68,36 L90,64 L108,52 V92 H12 Z' fill='#c99a62'/><g transform='translate(24.0 98) scale(0.7)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(42.0 93) scale(0.7)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(60.0 98) scale(0.7)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(78.0 93) scale(0.7)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(96.0 98) scale(0.7)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(36 28) scale(1)'><g transform='translate(0 0) scale(0.7)'><path d='M0,-18 V16 M-10,17 H10 M-20,-13 H20' stroke='#e0a800' stroke-width='3' stroke-linecap='round' fill='none'/><circle cy='-18' r='3' fill='#e0a800'/><path d='M-20,-13 L-27,4 H-13 Z M20,-13 L13,4 H27 Z' fill='none' stroke='#e0a800' stroke-width='1.5'/><path d='M-28,4 a8,6 0 0 0 16,0 Z M12,4 a8,6 0 0 0 16,0 Z' fill='#e0a800'/></g></g><g transform='translate(92 26) scale(0.6)'><path d='M0,-20 L18,-13 V3 Q16,17 0,24 Q-16,17 -18,3 V-13 Z' fill='#2f9e6e' stroke='#fff' stroke-width='2.5'/><path d='M-8,2 l6,7 l11,-14' stroke='#fff' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><text x='60' y='113' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>632</text></svg>",
+   "aciklama": "Hz. Muhammed'in (sav) 632 yılında, vefatından önce halka yaptığı son konuşmadır.",
+   "ek": "Adalet, eşitlik ve ahlaki değerler üzerine kurulu bir toplumu teşvik eder. İnsanların haklarının korunmasını ister.",
+   "akilda": "Adalet, eşitlik, haklar",
+   "soru": {
+    "soru": "Veda Hutbesi nedir?",
+    "secenekler": [
+     "Bir kralın imzaladığı sözleşme",
+     "Bir meclisin yaptığı kanun",
+     "Hz. Muhammed'in halka son konuşması"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesi bunu anlatıyor.",
+    "aciklama": "Veda Hutbesi, Hz. Muhammed'in vefatından önce halka yönelik son konuşmasıdır. (s. 39)"
+   }
+  },
+  {
+   "ad": "Magna Carta",
+   "renk": "#6a3d9a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(42 92) scale(1.35)'><path d='M-14,0 Q-16,-26 0,-27 Q16,-26 14,0 Z' fill='#a3343c' stroke='#1b2340'/><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#6a3d9a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(0 -36) scale(0.8)'><path d='M-9,0 L-11,-12 L-4,-6 L0,-15 L4,-6 L11,-12 L9,0 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1'/></g></g><ellipse cx='42' cy='92' rx='30' ry='8' fill='none' stroke='#ffd166' stroke-width='3' stroke-dasharray='6 4'/><g transform='translate(88 58) scale(1.5)'><path d='M-10,-13 H5 L10,-8 V13 H-10 Z' fill='#f3dfb0' stroke='#5c6aa0'/><path d='M-6,-6 H3 M-6,-1 H6 M-6,4 H6 M-6,9 H2' stroke='#7d8bb8' stroke-width='1.5'/></g><text x='88' y='98' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>1215</text></svg>",
+   "aciklama": "Magna Carta (okunuşu: Magna Karta), 1215'te İngiltere'de imzalanan sözleşmedir. Kralın yetkilerini tarihte ilk kez sınırladı.",
+   "ek": "İngiltere'de 1689'daki Haklar Bildirisi ile de parlamentonun üstünlüğü tanındı.",
+   "akilda": "Krala sınır",
+   "soru": {
+    "soru": "Magna Carta hangi ülkede imzalandı?",
+    "secenekler": [
+     "İngiltere",
+     "Fransa",
+     "Osmanlı Devleti"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesinde ülkenin adı geçiyor.",
+    "aciklama": "Magna Carta 1215'te İngiltere'de imzalandı. (s. 39)"
+   }
+  },
+  {
+   "ad": "Amerikan ve Fransız Bildirgeleri",
+   "renk": "#1d6fa3",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(36 50) scale(1.7)'><path d='M-10,-13 H5 L10,-8 V13 H-10 Z' fill='#fff' stroke='#5c6aa0'/><path d='M-6,-6 H3 M-6,-1 H6 M-6,4 H6 M-6,9 H2' stroke='#7d8bb8' stroke-width='1.5'/></g><g transform='translate(84 50) scale(1.7)'><path d='M-10,-13 H5 L10,-8 V13 H-10 Z' fill='#cfe6ff' stroke='#5c6aa0'/><path d='M-6,-6 H3 M-6,-1 H6 M-6,4 H6 M-6,9 H2' stroke='#7d8bb8' stroke-width='1.5'/></g><text x='36' y='92' text-anchor='middle' fill='#ffd166' font-size='15' font-weight='700'>1776</text><text x='84' y='92' text-anchor='middle' fill='#ffd166' font-size='15' font-weight='700'>1789</text></svg>",
+   "aciklama": "1776 Amerikan Bağımsızlık Bildirgesi, bütün insanların eşit yaratıldığını söyledi. 1789'da Fransa'da İnsan ve Yurttaş Hakları Bildirgesi hazırlandı.",
+   "ek": "Fransa'daki bildirge, Fransız İhtilali'nden sonra yazıldı. Herkesin temel haklara sahip olduğunu kabul etti.",
+   "akilda": "1776 ve 1789",
+   "soru": {
+    "soru": "Fransa'daki bildirge hangi olaydan sonra hazırlandı?",
+    "secenekler": [
+     "II. Dünya Savaşı",
+     "Fransız İhtilali",
+     "Meşrutiyet'in ilanı"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın üçüncü cümlesini hatırla.",
+    "aciklama": "İnsan ve Yurttaş Hakları Bildirgesi, Fransız İhtilali sonrasında hazırlandı. (s. 40)"
+   }
+  },
+  {
+   "ad": "Evrensel Bildirge",
+   "renk": "#2e7d4f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 46) scale(1)'><circle r='28' fill='#4f9be0' stroke='#fff' stroke-width='2'/><g transform='translate(0 0) scale(0.9333333333333333)'><path d='M-20,-14 q8,-10 18,-6 q4,6 -4,10 q2,10 -6,12 q-10,-4 -8,-16 Z M6,-4 q10,-6 16,2 q0,12 -10,18 q-8,-8 -6,-20 Z M-8,16 q8,-2 10,6 q-6,4 -10,-6 Z' fill='#6cc070'/></g></g><g transform='translate(20 100) scale(0.75)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(40 100) scale(0.75)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(60 100) scale(0.75)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(80 100) scale(0.75)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(100 100) scale(0.75)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><text x='60' y='114' text-anchor='middle' fill='#ffd166' font-size='12' font-weight='700'>1948</text></svg>",
+   "aciklama": "Birleşmiş Milletler, 1948'de İnsan Hakları Evrensel Bildirgesi'ni kabul etti.",
+   "ek": "Temel haklar ırk, renk, cinsiyet, dil ve din ayrımı olmadan bütün insanlar içindir.",
+   "akilda": "Bütün insanlar için",
+   "soru": {
+    "soru": "Evrensel Bildirge kimler için geçerlidir?",
+    "secenekler": [
+     "Yalnız Fransızlar",
+     "Yalnız milletvekilleri",
+     "Bütün insanlar"
+    ],
+    "dogru": 2,
+    "ipucu": "Evrensel sözcüğü sana ne düşündürüyor?",
+    "aciklama": "Bildirge, temel hak ve özgürlüklerin tüm insanlar için geçerli olduğunu kabul eder. (s. 40)"
+   }
+  },
+  {
+   "ad": "Osmanlı Devleti'nde Demokratikleşme",
+   "renk": "#c99a06",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12' y='76' width='46' height='26' fill='#c9a86a'/><rect x='58' y='56' width='50' height='46' fill='#7fb3c2'/><g transform='translate(25 74) scale(0.9)'><rect x='-11' y='-30' width='22' height='30' fill='#f3dfb0' stroke='#1b2340'/><rect x='-14' y='-34' width='28' height='6' rx='3' fill='#c98f4a' stroke='#1b2340' stroke-width='.8'/><rect x='-14' y='-3' width='28' height='6' rx='3' fill='#c98f4a' stroke='#1b2340' stroke-width='.8'/><path d='M-6,-22 H6 M-6,-16 H6 M-6,-10 H2' stroke='#8a5a2e' stroke-width='1.8'/></g><g transform='translate(45 74) scale(0.9)'><rect x='-11' y='-30' width='22' height='30' fill='#f3dfb0' stroke='#1b2340'/><rect x='-14' y='-34' width='28' height='6' rx='3' fill='#c98f4a' stroke='#1b2340' stroke-width='.8'/><rect x='-14' y='-3' width='28' height='6' rx='3' fill='#c98f4a' stroke='#1b2340' stroke-width='.8'/><path d='M-6,-22 H6 M-6,-16 H6 M-6,-10 H2' stroke='#8a5a2e' stroke-width='1.8'/></g><g transform='translate(83 55) scale(0.42)'><rect x='-55' y='-40' width='110' height='40' fill='#e9dcb5' stroke='#1b2340'/><rect x='-59' y='-47' width='118' height='8' fill='#c0563a' stroke='#1b2340'/><rect x='-47' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-33' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-19' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-5' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='9' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='23' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='37' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-22' y='-60' width='44' height='13' fill='#e9dcb5' stroke='#1b2340'/><rect x='-60' y='-3' width='120' height='5' fill='#9aa4b8'/></g></svg>",
+   "aciklama": "Osmanlı Hükûmeti, devletin birliğini korumak için Tanzimat ve Islahat fermanlarını yayımladı.",
+   "ek": "Sonra I. ve II. Meşrutiyet ilan edildi. Meclis açıldı, halk sınırlı da olsa yönetime katıldı.",
+   "akilda": "Önce ferman, sonra meclis",
+   "soru": {
+    "soru": "Osmanlı Devleti'nde meclisin açılmasını hangisi sağladı?",
+    "secenekler": [
+     "Meşrutiyet'in ilanı",
+     "Veda Hutbesi",
+     "Magna Carta"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartta \"sonra\" sözcüğüyle başlayan cümleyi hatırla.",
+    "aciklama": "I. ve II. Meşrutiyet ilan edilerek meclis açıldı. (s. 40)"
+   }
+  }
+ ],
+ "biliyorMusun": [
+  "İnsan Hakları Evrensel Bildirgesi'nin tarihi 10 Aralık 1948'dir. (s. 40)"
+ ],
+ "akildaKalsin": [
+  "Atina'da vatandaşlar meydanda toplanır, kararları doğrudan oylardı.",
+  "On İki Levha Kanunları yazılıydı ve herkes için geçerliydi.",
+  "Veda Hutbesi adaleti, eşitliği ve hakların korunmasını öğütler.",
+  "Magna Carta, kralın yetkilerini tarihte ilk kez sınırladı.",
+  "İnsan Hakları Evrensel Bildirgesi bütün insanlar için geçerlidir.",
+  "Osmanlı Devleti'nde Meşrutiyet ile meclis açıldı."
+ ],
+ "sorular": [
+  {
+   "soru": "Bir köyde herkes toplandı. Yeni yol için tek tek evet ya da hayır dedi. Bu yöntem hangisine benzer?",
+   "secenekler": [
+    "Atina'daki doğrudan demokrasiye",
+    "Magna Carta'ya",
+    "Meşrutiyet'e"
+   ],
+   "dogru": 0,
+   "ipucu": "Köylüler yerlerine birini seçti mi, kendileri mi karar verdi?",
+   "aciklama": "Doğrudan demokraside vatandaşlar kararlar için kendileri evet-hayır oyu kullanır. (s. 39)",
+   "kavram": "Doğrudan Demokrasi"
+  },
+  {
+   "soru": "Çok eski bir çağda biri \"Kurallar yazılı değil ki, nereden bileyim?\" diyor. Bu sorunu hangisi çözdü?",
+   "secenekler": [
+    "Magna Carta",
+    "On İki Levha Kanunları",
+    "Haklar Bildirisi"
+   ],
+   "dogru": 1,
+   "ipucu": "Bu kişinin neye ihtiyacı var?",
+   "aciklama": "On İki Levha Kanunları Roma'da yazılıydı ve herkes için geçerliydi. (s. 39)",
+   "kavram": "On İki Levha Kanunları"
+  },
+  {
+   "soru": "Tarihte bir krala ilk kez \"Yetkinin bir sınırı var.\" diyen belge hangisidir?",
+   "secenekler": [
+    "Evrensel Bildirge",
+    "Tanzimat Fermanı",
+    "Magna Carta"
+   ],
+   "dogru": 2,
+   "ipucu": "Bu belgeden önce kralın yetkisi nasıldı?",
+   "aciklama": "Magna Carta ile kralın yetkileri tarihte ilk kez sınırlandırıldı. (s. 39)",
+   "kavram": "Magna Carta"
+  },
+  {
+   "soru": "Hangi sıralama eskiden yeniye doğrudur?",
+   "secenekler": [
+    "Atina meydanı – Magna Carta – Evrensel Bildirge",
+    "Magna Carta – Evrensel Bildirge – Atina meydanı",
+    "Atina meydanı – Evrensel Bildirge – Magna Carta"
+   ],
+   "dogru": 0,
+   "ipucu": "Üç durağın tarihini tek tek hatırla.",
+   "aciklama": "Atina MÖ 6. yüzyıl, Magna Carta 1215, Evrensel Bildirge 1948. (s. 39–40)",
+   "kavram": "Evrensel Bildirge"
+  },
+  {
+   "soru": "1776 ve 1789 bildirgelerinin ortak yönü hangisidir?",
+   "secenekler": [
+    "İkisi de Osmanlı Devleti'nde yayımlandı",
+    "İkisi de kralın yetkilerini artırdı",
+    "İkisi de eşitliği ve özgürlüğü savundu"
+   ],
+   "dogru": 2,
+   "ipucu": "İki bildirgede de geçen kavramları düşün.",
+   "aciklama": "İki bildirge de özgürlük ve eşitlik kavramlarına yer verir. (s. 40)",
+   "kavram": "Amerikan ve Fransız Bildirgeleri"
+  },
+  {
+   "soru": "Bir ülke \"Bizim dilimizi konuşmayanın hakkı yoktur.\" diyor. 1948 bildirgesine göre bu söz neden yanlıştır?",
+   "secenekler": [
+    "Dil öğrenmek zor olduğu için",
+    "Haklar dile göre değişmediği için",
+    "O ülke çok uzak olduğu için"
+   ],
+   "dogru": 1,
+   "ipucu": "Bildirge insanlar arasında ayrım yapıyor muydu?",
+   "aciklama": "Haklar ırk, renk, cinsiyet, dil veya din ayrımı olmadan herkes için geçerlidir. (s. 40)",
+   "kavram": "Evrensel Bildirge"
+  },
+  {
+   "soru": "Osmanlı Hükûmeti Tanzimat ve Islahat fermanlarıyla neyi korumak istedi?",
+   "secenekler": [
+    "Yabancı devletlerin haklarını",
+    "Devletin birliğini",
+    "Eski kanunları"
+   ],
+   "dogru": 1,
+   "ipucu": "O günlerde ülkede isyanlar vardı. Tehlikede olan neydi?",
+   "aciklama": "Fermanlar, isyanların önüne geçmek ve devletin birliğini korumak için yayımlandı. (s. 40)",
+   "kavram": "Osmanlı Devleti'nde Demokratikleşme"
+  },
+  {
+   "soru": "Hangi eşleştirme doğrudur?",
+   "secenekler": [
+    "Veda Hutbesi – 632",
+    "Haklar Bildirisi – 1215",
+    "Magna Carta – 1789"
+   ],
+   "dogru": 0,
+   "ipucu": "Her belgenin yılını tek tek düşün.",
+   "aciklama": "Veda Hutbesi 632, Magna Carta 1215, Haklar Bildirisi 1689 yılındadır. (s. 39)",
+   "kavram": "Veda Hutbesi"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

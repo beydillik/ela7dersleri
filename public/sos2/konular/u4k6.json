@@ -1,0 +1,288 @@
+{
+ "id": "u4k6",
+ "unite": "4. Öğrenme Alanı: Yaşayan Demokrasimiz",
+ "baslik": "Demokrasinin Temel Nitelikleri",
+ "sayfalar": "s. 41–48",
+ "giris": "Demokrasi, halkın iktidarı demektir. Bu konuda bir ülkeyi demokratik yapan temel nitelikleri tek tek öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "İnsan Haklarına Saygı",
+   "renk": "#c2562d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 42) scale(1.35)'><path d='M0,-20 L18,-13 V3 Q16,17 0,24 Q-16,17 -18,3 V-13 Z' fill='#2f9e6e' stroke='#fff' stroke-width='2.5'/><path d='M-8,2 l6,7 l11,-14' stroke='#fff' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(27.0 102) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(49.0 97) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(71.0 102) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(93.0 97) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></svg>",
+   "aciklama": "Demokraside alınan bütün kararlar insan haklarına uygun olmalıdır.",
+   "ek": "Din, dil, ırk ya da düşünce farkı kimseyi üstün yapmaz. Haklar anayasa ile güvence altındadır.",
+   "akilda": "Kimse üstün değil",
+   "soru": {
+    "soru": "Demokraside insan hakları ne ile güvence altına alınır?",
+    "secenekler": [
+     "Anayasayla",
+     "Reklamlarla",
+     "Sınavlarla"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "İnsan hak ve özgürlükleri anayasa ile güvence altına alınır. (s. 42)"
+   }
+  },
+  {
+   "ad": "Özgürlük",
+   "renk": "#2f6fd0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M22,46 q10,-14 18,0 q8,-14 18,0 M66,30 q8,-11 14,0 q6,-11 14,0' stroke='#9fd8ff' stroke-width='4' fill='none' stroke-linecap='round'/><g transform='translate(60 102) scale(1.35)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M48,76 L32,62 M72,76 L88,62' stroke='#4f7cff' stroke-width='6' stroke-linecap='round'/></svg>",
+   "aciklama": "Özgürlük, insanın baskı olmadan kendi isteğine göre karar vermesidir.",
+   "ek": "Özgürlük sorumluluk da yükler. Kendi özgürlüğümüz, başkasının özgürlüğünü kısıtlamamalıdır.",
+   "akilda": "Baskı yok, sorumluluk var",
+   "soru": {
+    "soru": "Özgürlük bize hangisini de yükler?",
+    "secenekler": [
+     "Ayrıcalık",
+     "Sorumluluk",
+     "Ceza"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Özgürlük, bireylere bazı sorumluluklar da yükler. (s. 42)"
+   }
+  },
+  {
+   "ad": "Eşitlik",
+   "renk": "#2e7d4f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(30 82) scale(1.2)'><path d='M-9,-24 Q-11,-42 0,-41 Q11,-42 9,-24 Z' fill='#5a3a26' stroke='#1b2340' stroke-width='.8'/><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M-7,-32 Q-5,-40 0,-39 Q5,-40 7,-32 Q0,-37 -7,-32 Z' fill='#5a3a26'/></g><g transform='translate(60 64) scale(1)'><path d='M-13,-6 H13 M-13,6 H13' stroke='#fff' stroke-width='6' stroke-linecap='round'/></g><g transform='translate(90 82) scale(1.2)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><text x='60' y='106' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>aynı hak</text></svg>",
+   "aciklama": "Eşitlik, herkesin haklardan ve fırsatlardan aynı şekilde yararlanmasıdır.",
+   "ek": "Eşitlik yalnız oy vermekle sınırlı değildir. Bütün hak ve özgürlükler için geçerlidir.",
+   "akilda": "Aynı hak, aynı fırsat",
+   "soru": {
+    "soru": "Eşitlik nerede geçerlidir?",
+    "secenekler": [
+     "Yalnız oy verirken",
+     "Yalnız okulda",
+     "Bütün hak ve özgürlüklerde"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Bireyler hak ve özgürlüklerini kullanırken de eşittir. (s. 43)"
+   }
+  },
+  {
+   "ad": "Seçme ve Seçilme Hakkı",
+   "renk": "#7a5ce0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 96) scale(1.1)'><rect x='-30' y='-46' width='60' height='46' rx='4' fill='#e8eefc' stroke='#1b2340' stroke-width='1.5'/><rect x='-34' y='-54' width='68' height='10' rx='3' fill='#7d9bff' stroke='#1b2340' stroke-width='1.5'/><rect x='-13' y='-51' width='26' height='3.4' rx='1.5' fill='#1b2340'/><path d='M-18,-10 L-4,-14 L-2,-6 L-16,-2 Z M2,-12 L16,-9 L14,-2 L0,-5 Z M-10,-20 L4,-21 L4,-14 L-10,-13 Z' fill='#fff' stroke='#8fa3d8'/></g><g transform='translate(60 28) scale(1.4)'><rect x='-11' y='-7' width='22' height='14' rx='1.5' fill='#fff' stroke='#5c6aa0'/><path d='M-11,-6 L0,2 L11,-6' fill='none' stroke='#5c6aa0' stroke-width='1.2'/></g></svg>",
+   "aciklama": "Vatandaşlar oy vererek yöneticilerini seçer. Aday olup seçilebilirler de.",
+   "ek": "Oy gizli verilir, sayım herkese açık yapılır. Herkesin yalnızca bir oyu vardır.",
+   "akilda": "Gizli oy, açık sayım",
+   "soru": {
+    "soru": "Seçimde oyların sayımı nasıl yapılır?",
+    "secenekler": [
+     "Herkese açık",
+     "Gizlice",
+     "Telefonla"
+    ],
+    "dogru": 0,
+    "ipucu": "Sayımdan söz eden cümleyi hatırla.",
+    "aciklama": "Oyların sayım ve dökümü herkese açık yapılır. (s. 44)"
+   }
+  },
+  {
+   "ad": "Millî Egemenlik",
+   "renk": "#c0563a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 58) scale(0.8)'><rect x='-55' y='-40' width='110' height='40' fill='#e9dcb5' stroke='#1b2340'/><rect x='-59' y='-47' width='118' height='8' fill='#c0563a' stroke='#1b2340'/><rect x='-47' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-33' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-19' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-5' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='9' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='23' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='37' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-22' y='-60' width='44' height='13' fill='#e9dcb5' stroke='#1b2340'/><rect x='-60' y='-3' width='120' height='5' fill='#9aa4b8'/></g><g transform='translate(20.0 104) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(40.0 99) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(60.0 104) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(80.0 99) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(100.0 104) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></svg>",
+   "aciklama": "Millî egemenlik, halkın kendi kendini yönetme gücüdür.",
+   "ek": "Halk bu gücü, seçtiği milletvekilleri aracılığıyla kullanır.",
+   "akilda": "Yönetme gücü halkta",
+   "soru": {
+    "soru": "Millî egemenlik ne demektir?",
+    "secenekler": [
+     "Bir kişinin ülkeyi yönetmesi",
+     "Halkın kendi kendini yönetme gücü",
+     "Mahkemelerin karar vermesi"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Millî egemenlik, halkın kendi kendini yönetme gücüdür. (s. 45)"
+   }
+  },
+  {
+   "ad": "Çoğulculuk ve Katılımcılık",
+   "renk": "#a8429a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(32 62) scale(0.8)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#9fc4ff' stroke='#1b2340' stroke-width='1.2'/><path d='M-14,-25 H14 M-14,-18 H6' stroke='#1b2340' stroke-width='2.5'/></g><g transform='translate(62 44) scale(0.8)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#8fe0b0' stroke='#1b2340' stroke-width='1.2'/><path d='M-14,-25 H14 M-14,-18 H6' stroke='#1b2340' stroke-width='2.5'/></g><g transform='translate(90 64) scale(0.8)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H14 L8,0 L4,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#ffc08a' stroke='#1b2340' stroke-width='1.2'/><path d='M-14,-25 H14 M-14,-18 H6' stroke='#1b2340' stroke-width='2.5'/></g><g transform='translate(24.0 104) scale(0.9)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(48.0 99) scale(0.9)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(72.0 104) scale(0.9)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(96.0 99) scale(0.9)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></svg>",
+   "aciklama": "Çoğulculuk, farklı görüşlerin yönetime katılmasıdır. Katılımcılık ise vatandaşın kararlarda söz sahibi olmasıdır.",
+   "ek": "Katılımcı vatandaş oy vermekle yetinmez. Görüşünü söyler, sivil toplum kuruluşlarında görev alır.",
+   "akilda": "Çok ses, etkin vatandaş",
+   "soru": {
+    "soru": "Toplumun tek sesli değil, çok sesli olmasına ne denir?",
+    "secenekler": [
+     "Katılımcılık",
+     "Millî egemenlik",
+     "Çoğulculuk"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Çoğulculuk, toplumun çok sesli olmasını ifade eder. (s. 45)"
+   }
+  },
+  {
+   "ad": "Hukukun Üstünlüğü",
+   "renk": "#5f6bb8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 82) scale(0.85)'><rect x='-46' y='-8' width='92' height='8' fill='#9aa4b8' stroke='#1b2340'/><rect x='-42' y='-46' width='84' height='38' fill='#aab6d6'/><rect x='-38' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='-16' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='8' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='30' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><path d='M-49.0,-46 L0,-78 L49.0,-46 Z' fill='#dfe6f5' stroke='#1b2340'/><g transform='translate(0 -56) scale(0.42)'><g transform='translate(0 0) scale(1)'><path d='M0,-18 V16 M-10,17 H10 M-20,-13 H20' stroke='#b8860b' stroke-width='3' stroke-linecap='round' fill='none'/><circle cy='-18' r='3' fill='#b8860b'/><path d='M-20,-13 L-27,4 H-13 Z M20,-13 L13,4 H27 Z' fill='none' stroke='#b8860b' stroke-width='1.5'/><path d='M-28,4 a8,6 0 0 0 16,0 Z M12,4 a8,6 0 0 0 16,0 Z' fill='#b8860b'/></g></g></g><text x='60' y='106' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>herkes uyar</text></svg>",
+   "aciklama": "Hiç kimse kanunların üstünde değildir. Yöneticiler de kanunlara uyar.",
+   "ek": "Mahkemeler bağımsız ve tarafsızdır, baskı altında kalmadan karar verir.",
+   "akilda": "Kanun herkese",
+   "soru": {
+    "soru": "Mahkemeler nasıl karar vermelidir?",
+    "secenekler": [
+     "Baskı altında kalmadan",
+     "Yöneticiye sorarak",
+     "Halk oylaması yaparak"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Bağımsız ve tarafsız yargı, mahkemelerin baskıdan uzak karar vermesini sağlar. (s. 46)"
+   }
+  }
+ ],
+ "biliyorMusun": [
+  "Demokrasi sözcüğü eski Yunancadan gelir: demos halk, kratos iktidar demektir. (s. 41)"
+ ],
+ "akildaKalsin": [
+  "Demokrasi, halkın iktidarı demektir.",
+  "Özgürlüğümüz, başkasının özgürlüğünü kısıtlamamalıdır.",
+  "Oy gizli verilir, sayım herkese açık yapılır.",
+  "Çoğulculuk, farklı görüşlerin yönetime katılmasıdır.",
+  "Katılımcı vatandaş yalnız oy vermekle yetinmez.",
+  "Hiç kimse kanunların üstünde değildir."
+ ],
+ "sorular": [
+  {
+   "soru": "Tuna, arkadaşlarının sözünü sürekli kesiyor. \"Ben özgürüm!\" diyor. Tuna neyi unutmuş?",
+   "secenekler": [
+    "Oy vermeyi",
+    "Başkasının özgürlüğünü kısıtlamamayı",
+    "Sınıf başkanını seçmeyi"
+   ],
+   "dogru": 1,
+   "ipucu": "Tuna konuşurken arkadaşları ne yapamıyor?",
+   "aciklama": "Kişi özgürlüğünü kullanırken başkalarının özgürlüğünü kısıtlamamalıdır. (s. 42)",
+   "kavram": "Özgürlük"
+  },
+  {
+   "soru": "Bir yarışmada köyden ve şehirden gelen çocuklara aynı süre ve aynı sorular verildi. Bu hangi niteliğe örnektir?",
+   "secenekler": [
+    "Eşitlik",
+    "Millî egemenlik",
+    "Katılımcılık"
+   ],
+   "dogru": 0,
+   "ipucu": "Çocuklara verilen fırsatları karşılaştır.",
+   "aciklama": "Eşitlik, herkesin hak ve fırsatlar açısından aynı şekilde muamele görmesidir. (s. 43)",
+   "kavram": "Eşitlik"
+  },
+  {
+   "soru": "Sınıf başkanı seçiminde herkes adayının adını yüksek sesle söyledi. Hangi seçim ilkesi bozuldu?",
+   "secenekler": [
+    "Açık sayım",
+    "Eşit oy",
+    "Gizli oy"
+   ],
+   "dogru": 2,
+   "ipucu": "Arkadaşının kime oy verdiğini bilmeli misin?",
+   "aciklama": "Oy vermenin gizli olması seçimin temel ilkelerindendir. (s. 44)",
+   "kavram": "Seçme ve Seçilme Hakkı"
+  },
+  {
+   "soru": "Bir kurum, Lina'ya \"Dinin farklı, sana hizmet vermiyoruz.\" dedi. Bu olay hangi niteliğe aykırıdır?",
+   "secenekler": [
+    "İnsan haklarına saygı",
+    "Açık sayım",
+    "Millî egemenlik"
+   ],
+   "dogru": 0,
+   "ipucu": "Lina neden hizmet alamadı? Bu, bir insana yapılabilir mi?",
+   "aciklama": "Farklı din, dil, ırk veya düşüncedeki kişiler kanunlar karşısında eşittir. (s. 42)",
+   "kavram": "İnsan Haklarına Saygı"
+  },
+  {
+   "soru": "Bir yönetici \"Bu kanun bana işlemez.\" dedi. Bu söz hangi niteliğe uymaz?",
+   "secenekler": [
+    "Çoğulculuk",
+    "Hukukun üstünlüğü",
+    "Seçme hakkı"
+   ],
+   "dogru": 1,
+   "ipucu": "Yönetici kendini nerede görüyor?",
+   "aciklama": "Yöneticiler dâhil herkes kanunlara uymak zorundadır. (s. 46)",
+   "kavram": "Hukukun Üstünlüğü"
+  },
+  {
+   "soru": "Mahalleli, sel önlemleri için yapılan toplantıda söz aldı ve önerilerini anlattı. Bu hangisine örnektir?",
+   "secenekler": [
+    "Gizli oy",
+    "Eşit oy",
+    "Katılımcılık"
+   ],
+   "dogru": 2,
+   "ipucu": "Mahalleli, karar verilirken ne yaptı?",
+   "aciklama": "Katılımcı vatandaşlar, kendilerini ilgilendiren karar alma süreçlerine katılır. (s. 46)",
+   "kavram": "Çoğulculuk ve Katılımcılık"
+  },
+  {
+   "soru": "Kaya Bey \"Çok vergi ödüyorum, iki oy kullanmalıyım.\" diyor. Hangi ilke buna izin vermez?",
+   "secenekler": [
+    "Eşit oy",
+    "Gizli oy",
+    "Açık sayım"
+   ],
+   "dogru": 0,
+   "ipucu": "Kaya Bey'in kaç oyu olmalı?",
+   "aciklama": "Eşit oy, herkesin yalnızca bir oy hakkına sahip olmasıdır. (s. 44)",
+   "kavram": "Seçme ve Seçilme Hakkı"
+  },
+  {
+   "soru": "Hangi ülkede millî egemenlik vardır?",
+   "secenekler": [
+    "Yöneticileri komşu ülkenin seçtiği ülkede",
+    "Yöneticileri halkın seçtiği ülkede",
+    "Yönetimin babadan oğula geçtiği ülkede"
+   ],
+   "dogru": 1,
+   "ipucu": "Her ülkede yönetme gücü kimde?",
+   "aciklama": "Halk, seçtiği yöneticiler aracılığı ile yönetimde söz sahibi olur. (s. 45)",
+   "kavram": "Millî Egemenlik"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Özgürlük": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim başkasının özgürlüğünü kısıtlıyor? Dokun.",
+     "cumle": "{Elif boş saatinde resim yapmayı seçti.} {+Burak salıncaktan inmiyor, kimseye sıra vermiyor.} {Sena sevdiği kitabı okudu.}"
+    }
+   },
+   "Seçme ve Seçilme Hakkı": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi cümlede bir seçim kuralı bozuldu? Dokun.",
+     "cumle": "{Kerem zarfını perdenin arkasında kapattı.} {Görevliler, seçmenlerin kimliğine baktı.} {+Nur Hanım, komşusunun yerine de zarf attı.}"
+    }
+   },
+   "Çoğulculuk ve Katılımcılık": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim karar sürecine katılıyor? Dokun.",
+     "cumle": "{+Aslı, bisiklet yolu için muhtarlığa öneri götürdü.} {Ozan \"Beni ilgilendirmez.\" deyip eve gitti.} {Merve, yol bitince olanları fark etti.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Demokrasi, {halkın|kralın} iktidarı demektir."
+   },
+   {
+    "i": 2,
+    "c": "Oy gizli verilir, sayım herkese {açık|kapalı} yapılır."
+   }
+  ]
+ }
+}

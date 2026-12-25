@@ -1,0 +1,288 @@
+{
+ "id": "u4k8",
+ "unite": "4. Öğrenme Alanı: Yaşayan Demokrasimiz",
+ "baslik": "Günlük Hayatta Demokrasi ve Karşılaştığı Sorunlar",
+ "sayfalar": "s. 59–65",
+ "giris": "Demokrasi yalnız sandıkta değil; evde, okulda ve sokakta da yaşar. Bu konuda demokrasiyi nasıl yaşadığımızı ve nelerin ona zarar verdiğini öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Ailede Demokrasi",
+   "renk": "#c2562d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 66) scale(1.05)'><rect x='-20' y='-28' width='40' height='28' fill='#f4ecd4' stroke='#1b2340'/><path d='M-25.0,-28 L0,-46 L25.0,-28 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-5' y='-16' width='10' height='16' fill='#6b4a2b'/><rect x='8' y='-22' width='8' height='8' fill='#7fb3e0' stroke='#1b2340' stroke-width='.6'/></g><g transform='translate(28 104) scale(0.95)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(50 104) scale(0.95)'><path d='M-9,-24 Q-11,-42 0,-41 Q11,-42 9,-24 Z' fill='#5a3a26' stroke='#1b2340' stroke-width='.8'/><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M-7,-32 Q-5,-40 0,-39 Q5,-40 7,-32 Q0,-37 -7,-32 Z' fill='#5a3a26'/></g><g transform='translate(72 104) scale(0.72)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(92 104) scale(0.65)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></svg>",
+   "aciklama": "Demokrasi ilk önce ailede öğrenilir. Aile üyeleri birbirinin fikrine değer verir ve işleri paylaşır.",
+   "ek": "Kararlara herkes katılır. Bu, öz güveni ve sorumluluk bilincini artırır.",
+   "akilda": "İlk okul, aile",
+   "soru": {
+    "soru": "Ailede kararlara herkesin katılması neyi artırır?",
+    "secenekler": [
+     "Öz güveni",
+     "Ev işini",
+     "Harçlığı"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Kararlara tüm bireylerin katılması öz güveni ve sorumluluk bilincini artırır. (s. 59)"
+   }
+  },
+  {
+   "ad": "Okulda Demokrasi",
+   "renk": "#c99a06",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 72) scale(1)'><rect x='-42' y='-36' width='84' height='36' fill='#ffe3b0' stroke='#1b2340'/><rect x='-14' y='-50' width='28' height='50' fill='#ffd08a' stroke='#1b2340'/><path d='M-18.0,-50 L0,-64 L18.0,-50 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-36' y='-27' width='10' height='11' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='26' y='-27' width='10' height='11' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-6' y='-15' width='12' height='15' fill='#6b4a2b'/><circle cy='-38' r='5' fill='#fff' stroke='#1b2340' stroke-width='.8'/><path d='M0,-41 V-38 H2.5' stroke='#1b2340' fill='none'/></g><g transform='translate(34 106) scale(0.8)'><rect x='-15' y='-22' width='10' height='17' rx='3' fill='#e0565b' stroke='#1b2340' stroke-width='.8'/><g transform='translate(0 0) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(9 -4) scale(0.42)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#ffd166' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g></g><g transform='translate(60 96) scale(1.1)'><rect x='-11' y='-7' width='22' height='14' rx='1.5' fill='#fff' stroke='#5c6aa0'/><path d='M-11,-6 L0,2 L11,-6' fill='none' stroke='#5c6aa0' stroke-width='1.2'/></g><g transform='translate(86 106) scale(0.8)'><rect x='-15' y='-22' width='10' height='17' rx='3' fill='#e0565b' stroke='#1b2340' stroke-width='.8'/><g transform='translate(0 0) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(9 -4) scale(0.42)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#ffd166' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g></g></svg>",
+   "aciklama": "Sınıf başkanını oylamayla seçmek ve sınıf kurallarını birlikte hazırlamak okulda demokrasidir.",
+   "ek": "Herkesin fikrini yargılamadan dinler, hak ve sorumluluklarımıza göre davranırız.",
+   "akilda": "Birlikte seç, birlikte karar ver",
+   "soru": {
+    "soru": "Okulda arkadaşlarımızın fikrini nasıl dinlemeliyiz?",
+    "secenekler": [
+     "Gülerek",
+     "Yargılamadan",
+     "Sözünü keserek"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Herkesin fikrini yargılamadan dinlemek okulda demokrasinin göstergesidir. (s. 60)"
+   }
+  },
+  {
+   "ad": "Toplumda Demokrasi",
+   "renk": "#2e7d4f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(28 78) scale(0.8)'><rect x='-20' y='-70' width='40' height='70' fill='#cfd9f3' stroke='#1b2340'/><rect x='-14' y='-64' width='10' height='9' fill='#ffd98a' stroke='#1b2340' stroke-width='.6'/><rect x='-14' y='-49' width='10' height='9' fill='#ffd98a' stroke='#1b2340' stroke-width='.6'/><rect x='-14' y='-34' width='10' height='9' fill='#ffd98a' stroke='#1b2340' stroke-width='.6'/><rect x='4' y='-64' width='10' height='9' fill='#ffd98a' stroke='#1b2340' stroke-width='.6'/><rect x='4' y='-49' width='10' height='9' fill='#ffd98a' stroke='#1b2340' stroke-width='.6'/><rect x='4' y='-34' width='10' height='9' fill='#ffd98a' stroke='#1b2340' stroke-width='.6'/><rect x='-5' y='-15' width='10' height='15' fill='#6b4a2b'/></g><g transform='translate(84 78) scale(0.55)'><rect x='-42' y='-42' width='84' height='42' fill='#f4ecd4' stroke='#1b2340'/><path d='M-47.0,-42 L0,-62 L47.0,-42 Z' fill='#8a6bb8' stroke='#1b2340'/><rect x='-34' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-19' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='11' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='26' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><path d='M-7,0 V-20 Q0,-28 7,-20 V0 Z' fill='#6b4a2b'/><rect x='-46' y='-3' width='92' height='4' fill='#9aa4b8'/></g><g transform='translate(20.0 104) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(40.0 99) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(60.0 104) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(80.0 99) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(100.0 104) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></svg>",
+   "aciklama": "Ailede ve okulda öğrendiğimiz demokrasi toplum hayatına yansır.",
+   "ek": "Böyle bir toplumda saygı, sevgi, eşitlik ve adalet öne çıkar. Halk, ülkeyi ilgilendiren konulara ve seçimlere katılır.",
+   "akilda": "Evden topluma",
+   "soru": {
+    "soru": "Demokrasinin yerleştiği toplumda hangisi öne çıkar?",
+    "secenekler": [
+     "Baskı",
+     "Ayrımcılık",
+     "Saygı"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartta sayılan değerleri hatırla.",
+    "aciklama": "Demokrasinin yerleştiği toplumda saygı, sevgi, eşitlik ve adalet öne çıkar. (s. 60)"
+   }
+  },
+  {
+   "ad": "Askerî Darbe",
+   "renk": "#5c677d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 74) scale(0.85)'><rect x='-55' y='-40' width='110' height='40' fill='#cfd4df' stroke='#1b2340'/><rect x='-59' y='-47' width='118' height='8' fill='#5c677d' stroke='#1b2340'/><rect x='-47' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-33' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-19' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-5' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='9' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='23' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='37' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-22' y='-60' width='44' height='13' fill='#cfd4df' stroke='#1b2340'/><rect x='-60' y='-3' width='120' height='5' fill='#9aa4b8'/></g><g transform='rotate(-8 60 56)'><rect x='14' y='48' width='92' height='15' rx='3' fill='#c0392b' stroke='#fff' stroke-width='1.5'/></g><text x='60' y='102' text-anchor='middle' fill='#ffd166' font-size='10.5' font-weight='700'>demokrasi durdu</text></svg>",
+   "aciklama": "Askerî darbe, seçilmiş yöneticilerin askerî güçle görevden alınmasıdır. Ülkemizde 27 Mayıs 1960 ve 12 Eylül 1980'de yaşandı.",
+   "ek": "Demokrasi bir süre durdu. Partiler kapatıldı, temel hak ve özgürlükler kısıtlandı.",
+   "akilda": "Halk iradesi yok sayılır",
+   "soru": {
+    "soru": "Ülkemizde 12 Eylül 1980'de ne yaşandı?",
+    "secenekler": [
+     "Askerî darbe",
+     "İlk çok partili seçim",
+     "Cumhuriyet'in ilanı"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartta iki tarih vardı. İkisinde de aynı tür olay yaşandı.",
+    "aciklama": "27 Mayıs 1960 ve 12 Eylül 1980'de askerî darbeler yaşandı. (s. 61)"
+   }
+  },
+  {
+   "ad": "15 Temmuz Darbe Girişimi",
+   "renk": "#a3343c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 38) scale(1.15)'><path d='M0,-20 L18,-13 V3 Q16,17 0,24 Q-16,17 -18,3 V-13 Z' fill='#c0392b' stroke='#fff' stroke-width='2.5'/><path d='M-8,2 l6,7 l11,-14' stroke='#fff' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(20.0 82) scale(0.78)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(40.0 77) scale(0.78)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(60.0 82) scale(0.78)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(80.0 77) scale(0.78)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(100.0 82) scale(0.78)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(15.0 106) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(33.0 101) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(51.0 106) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(69.0 101) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(87.0 106) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(105.0 101) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#8a5a44' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></svg>",
+   "aciklama": "15 Temmuz'da bir grup, darbe yapmaya kalkıştı. Her yaştan vatandaş meydanlara çıktı.",
+   "ek": "Halk darbe girişimine karşı kenetlendi, demokrasiye ve millî iradeye sahip çıktı.",
+   "akilda": "Halk demokrasiye sahip çıktı",
+   "soru": {
+    "soru": "Vatandaşlar 15 Temmuz'da nerede toplandı?",
+    "secenekler": [
+     "Okullarda",
+     "Meydanlarda",
+     "Mahkemelerde"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "81 ilde vatandaşlar meydanlara akın etti. (s. 61)"
+   }
+  },
+  {
+   "ad": "Antidemokratik Uygulama",
+   "renk": "#7a5ce0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 62) scale(1.25)'><rect x='-24' y='-30' width='48' height='42' rx='3' fill='#fff' stroke='#5c6aa0'/><rect x='-18' y='-24' width='36' height='7' fill='#5c677d'/><path d='M-18,-10 H4 M-18,-3 H4 M-18,4 H4' stroke='#9aa4b8' stroke-width='3'/><rect x='8' y='-12' width='11' height='18' fill='#c9d3f2'/></g><path d='M26,26 L94,94 M94,26 L26,94' stroke='#ff6b6b' stroke-width='7' stroke-linecap='round'/></svg>",
+   "aciklama": "Antidemokratik, demokratik olmayan demektir. Bu uygulamalar halkın yönetime katılmasını engeller, hak ve özgürlükleri kısıtlar.",
+   "ek": "İnsanlara inancı yüzünden ayrımcılık yapmak buna örnektir. Gazetecilerin haber yapmasını engellemek de öyledir.",
+   "akilda": "Hakları kısıtlar",
+   "soru": {
+    "soru": "\"Antidemokratik\" ne demektir?",
+    "secenekler": [
+     "Çok eski",
+     "Halkın seçtiği",
+     "Demokratik olmayan"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Antidemokratik, demokratik olmayan demektir. (s. 62)"
+   }
+  },
+  {
+   "ad": "Adalet ve Eşitlik",
+   "renk": "#1d6fa3",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 50) scale(1)'><g transform='translate(0 0) scale(1.35)'><path d='M0,-18 V16 M-10,17 H10 M-20,-13 H20' stroke='#e0a800' stroke-width='3' stroke-linecap='round' fill='none'/><circle cy='-18' r='3' fill='#e0a800'/><path d='M-20,-13 L-27,4 H-13 Z M20,-13 L13,4 H27 Z' fill='none' stroke='#e0a800' stroke-width='1.5'/><path d='M-28,4 a8,6 0 0 0 16,0 Z M12,4 a8,6 0 0 0 16,0 Z' fill='#e0a800'/></g></g><text x='60' y='102' text-anchor='middle' fill='#ffd166' font-size='12' font-weight='700'>herkesin hakkı</text></svg>",
+   "aciklama": "Eşitlik, kuralların herkese aynı şekilde uygulanmasıdır. Adalet ise herkesin hakkının gözetilmesidir.",
+   "ek": "Adaletin olduğu toplumda insanlar arasında ayrım yapılmaz. Huzur ve güven artar.",
+   "akilda": "Ayrım yok, hak var",
+   "soru": {
+    "soru": "Herkesin hakkının gözetilmesine ne denir?",
+    "secenekler": [
+     "Adalet",
+     "Çoğulculuk",
+     "Darbe"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Adalet, hakların korunmasını ve herkesin hakkının gözetilmesini sağlar. (s. 64)"
+   }
+  }
+ ],
+ "biliyorMusun": [
+  "Güney Afrika'da ırk ayrımı döneminde siyahi nüfus temel haklarından mahrum bırakıldı. (s. 65)"
+ ],
+ "akildaKalsin": [
+  "Demokrasi ilk önce ailede öğrenilir.",
+  "Sınıf başkanını oylamayla seçmek okulda demokrasidir.",
+  "Askerî darbede seçilmiş yöneticiler zorla görevden alınır.",
+  "15 Temmuz'da halk, darbe girişimine karşı meydanlara çıktı.",
+  "Antidemokratik uygulamalar hak ve özgürlükleri kısıtlar.",
+  "Adalet, herkesin hakkının gözetilmesidir."
+ ],
+ "sorular": [
+  {
+   "soru": "Yıldız ailesinde yemeği baba, sofrayı çocuklar, bulaşığı anne üstleniyor. Bu ailede hangisi vardır?",
+   "secenekler": [
+    "İş bölümü ve ortak sorumluluk",
+    "Baskıcı bir tutum",
+    "Emir ve ceza"
+   ],
+   "dogru": 0,
+   "ipucu": "İşlerin hepsi bir kişinin üstünde mi?",
+   "aciklama": "İş bölümü yaparak eşit sorumluluk almak ailede demokrasinin göstergesidir. (s. 59)",
+   "kavram": "Ailede Demokrasi"
+  },
+  {
+   "soru": "Bir evde kararları tek kişi veriyor. \"Neden?\" diye soran ceza alıyor. Bu evde ne eksiktir?",
+   "secenekler": [
+    "Kural koyma",
+    "Fikirlere değer verme",
+    "Karar verme"
+   ],
+   "dogru": 1,
+   "ipucu": "Soru soran kişiye nasıl davranılıyor?",
+   "aciklama": "Demokratik ailede üyeler birbirinin fikrine değer verir. (s. 59)",
+   "kavram": "Ailede Demokrasi"
+  },
+  {
+   "soru": "Öğrenciler, seçmeli derslerini kendileri belirledi. Bu hangi ilkenin sonucudur?",
+   "secenekler": [
+    "Gizli oy",
+    "Laiklik",
+    "Katılım"
+   ],
+   "dogru": 2,
+   "ipucu": "Öğrenciler bu kararın dışında mı kaldı, içinde mi yer aldı?",
+   "aciklama": "Seçmeli dersleri öğrencilerin belirlemesi katılım ilkesinin sonucudur. (s. 60)",
+   "kavram": "Okulda Demokrasi"
+  },
+  {
+   "soru": "Nijer'de 2023'te seçilmiş cumhurbaşkanını askerî güçler görevden aldı. Böyle bir olay halkın en çok hangi hakkına zarar verir?",
+   "secenekler": [
+    "Seçme hakkına",
+    "Dinlenme hakkına",
+    "Eğitim hakkına"
+   ],
+   "dogru": 0,
+   "ipucu": "Cumhurbaşkanını o göreve kim getirmişti?",
+   "aciklama": "Darbe, halkın iradesine ve seçme-seçilme hakkına zarar verir. (s. 61–62)",
+   "kavram": "Askerî Darbe"
+  },
+  {
+   "soru": "Deniz, evde ve okulda kararlara katılarak büyüdü. Toplumda ondan ne beklenir?",
+   "secenekler": [
+    "Yalnız kendi sözünü dinletmesi",
+    "Seçimlere katılıp fikrini söylemesi",
+    "Kararları hep başkasına bırakması"
+   ],
+   "dogru": 1,
+   "ipucu": "Evde öğrendiği alışkanlık nereye yansır?",
+   "aciklama": "Ailede ve okulda edinilen demokratik deneyimler toplum hayatına yansır. (s. 60)",
+   "kavram": "Toplumda Demokrasi"
+  },
+  {
+   "soru": "15 Temmuz'da çocuk, genç, yaşlı herkes aynı amaçla meydanlardaydı. Amaçları neydi?",
+   "secenekler": [
+    "Bayram kutlamak",
+    "Yeni bir kanun yapmak",
+    "Millî iradeye sahip çıkmak"
+   ],
+   "dogru": 2,
+   "ipucu": "O gece neye karşı çıkıyorlardı?",
+   "aciklama": "Vatandaşlar demokrasiye ve millî iradeye sahip çıktı. (s. 61)",
+   "kavram": "15 Temmuz Darbe Girişimi"
+  },
+  {
+   "soru": "Savaş olan bir bölgede gazetecilerin haber yapmasına izin verilmiyor. Hangi özgürlük kısıtlanmıştır?",
+   "secenekler": [
+    "Basın özgürlüğü",
+    "İnanç özgürlüğü",
+    "Eğitim özgürlüğü"
+   ],
+   "dogru": 0,
+   "ipucu": "Gazetecinin işi nedir?",
+   "aciklama": "Gazetecilerin engellenmesi basın özgürlüğünün kısıtlanmasıdır. (s. 63)",
+   "kavram": "Antidemokratik Uygulama"
+  },
+  {
+   "soru": "Bir ülkede uzun yıllar siyahlar, beyazlarla aynı otobüse binemedi. Bu durum hangisine aykırıdır?",
+   "secenekler": [
+    "Trafik kurallarına",
+    "Eşitliğe",
+    "Gizli oya"
+   ],
+   "dogru": 1,
+   "ipucu": "Otobüse binmek için insanlar neye göre ayrılmış?",
+   "aciklama": "Eşitlik, kuralların herkese aynı şekilde uygulanmasıdır. (s. 64–65)",
+   "kavram": "Adalet ve Eşitlik"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Ailede Demokrasi": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi ailede karar birlikte alınıyor? Dokun.",
+     "cumle": "{Dayısı, Efe'nin odasını ona sormadan boyadı.} {+Evdekiler konuşup tatil yerini oyladı.} {Abla, filmi herkesin yerine seçti.}"
+    }
+   },
+   "Antidemokratik Uygulama": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi davranış özgürlüğü kısıtlıyor? Dokun.",
+     "cumle": "{Okul gazetesi bütün öğrencilerden yazı istedi.} {Başkan toplantıda herkese söz verdi.} {+Görevli, beğenmediği yazının basılmasını yasakladı.}"
+    }
+   },
+   "Adalet ve Eşitlik": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kural hangi cümlede herkese uygulanıyor? Dokun.",
+     "cumle": "{+Hakem, iki takımın hatasına da düdük çaldı.} {Görevli, komşusunu sıranın önüne aldı.} {Hakem, kuzeninin hatasını görmezden geldi.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Demokrasi ilk önce {ailede|mecliste} öğrenilir."
+   },
+   {
+    "i": 4,
+    "c": "Antidemokratik uygulamalar hak ve özgürlükleri {kısıtlar|korur}."
+   }
+  ]
+ }
+}

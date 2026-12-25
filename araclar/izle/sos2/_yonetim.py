@@ -73,3 +73,19 @@ def isarayan(): return kisi(0, 0, "#5c8a5a", 1) + f"<path d='M-15,-20 L0,-17 L15
 def hakim(): return kisi(0, 0, "#2d2d3a", 1) + "<path d='M-5,-24 L0,-13 L5,-24' fill='#e0565b'/>"
 def cekic(): return "<g transform='rotate(-28)'><rect x='-13' y='-8' width='26' height='15' rx='3' fill='#a9743f' stroke='#1b2340'/><rect x='-2.5' y='7' width='5' height='26' rx='2' fill='#8a5a2e' stroke='#1b2340' stroke-width='.8'/></g>"
 def kartsvg(*ic): return "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/>" + "".join(ic) + "</svg>"
+# ---------- demokrasi tarihi parçaları (u4k5–u4k8; 26 Aralık 2026) ----------
+def tapinak(renk="#f1ead8"):   # Antik çağ yapısı (≈ 120 × 92)
+    return (f"<rect x='-62' y='-6' width='124' height='6' fill='#c9bf9f' stroke='{KOYU}' stroke-width='.8'/><rect x='-57' y='-12' width='114' height='6' fill='#d8cfae' stroke='{KOYU}' stroke-width='.8'/><rect x='-50' y='-56' width='100' height='44' fill='#a89a78'/>"
+            + "".join(f"<rect x='{x - 4}' y='-56' width='8' height='44' fill='{renk}' stroke='{KOYU}' stroke-width='.8'/>" for x in (-46, -28, -9, 9, 28, 46)) + f"<rect x='-55' y='-63' width='110' height='8' fill='{renk}' stroke='{KOYU}'/>" + cati(106, -63, 24, renk, 4))
+def levha(): return f"<path d='M-17,24 V-14 Q-17,-26 0,-26 Q17,-26 17,-14 V24 Z' fill='#c98f4a' stroke='{KOYU}' stroke-width='1.3'/><path d='M-10,-12 H10 M-10,-4 H10 M-10,4 H10 M-10,12 H4' stroke='#6b4a2b' stroke-width='2.2' stroke-linecap='round'/>"
+def tac(): return f"<path d='M-9,0 L-11,-12 L-4,-6 L0,-15 L4,-6 L11,-12 L9,0 Z' fill='{SARI}' stroke='{KOYU}' stroke-width='1'/>"
+def kral(): return "<path d='M-14,0 Q-16,-26 0,-27 Q16,-26 14,0 Z' fill='#a3343c' stroke='#1b2340'/>" + kisi(0, 0, "#6a3d9a", 1) + koy(tac(), 0, -36, .8)
+def kadin(renk="#c86bd6"): return "<path d='M-9,-24 Q-11,-42 0,-41 Q11,-42 9,-24 Z' fill='#5a3a26' stroke='#1b2340' stroke-width='.8'/>" + kisi(0, 0, renk, 1) + "<path d='M-7,-32 Q-5,-40 0,-39 Q5,-40 7,-32 Q0,-37 -7,-32 Z' fill='#5a3a26'/>"
+def dunya_kure(r=30): return f"<circle r='{r}' fill='#4f9be0' stroke='#fff' stroke-width='2'/>" + koy("<path d='M-20,-14 q8,-10 18,-6 q4,6 -4,10 q2,10 -6,12 q-10,-4 -8,-16 Z M6,-4 q10,-6 16,2 q0,12 -10,18 q-8,-8 -6,-20 Z M-8,16 q8,-2 10,6 q-6,4 -10,-6 Z' fill='#6cc070'/>", 0, 0, r / 30)
+def kalkan(renk="#2f9e6e"): return f"<path d='M0,-20 L18,-13 V3 Q16,17 0,24 Q-16,17 -18,3 V-13 Z' fill='{renk}' stroke='#fff' stroke-width='2.5'/><path d='M-8,2 l6,7 l11,-14' stroke='#fff' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/>"
+def ferman(): return f"<rect x='-11' y='-30' width='22' height='30' fill='#f3dfb0' stroke='{KOYU}'/><rect x='-14' y='-34' width='28' height='6' rx='3' fill='#c98f4a' stroke='{KOYU}' stroke-width='.8'/><rect x='-14' y='-3' width='28' height='6' rx='3' fill='#c98f4a' stroke='{KOYU}' stroke-width='.8'/><path d='M-6,-22 H6 M-6,-16 H6 M-6,-10 H2' stroke='#8a5a2e' stroke-width='1.8'/>"
+def yaprak(gun, ay, yil=""):   # takvim yaprağı (≈ 60 × 62)
+    return (f"<rect x='-30' y='-58' width='60' height='58' rx='5' fill='#fff' stroke='{KOYU}' stroke-width='1.3'/><path d='M-30,-53 q0,-5 5,-5 H25 q5,0 5,5 V-46 H-30 Z' fill='#e0565b'/><path d='M-15,-62 V-53 M15,-62 V-53' stroke='{KOYU}' stroke-width='3' stroke-linecap='round'/>"
+            + ((T(0, -27, gun, 20, KOYU) + T(0, -16, ay, 11, KOYU) + T(0, -5, yil, 10, "#5c677d")) if yil else (T(0, -23, gun, 23, KOYU) + T(0, -9, ay, 11, KOYU))))
+def tabela(id_, x, y, s, w=130): return f"<g id='{id_}'><rect x='{x - w / 2}' y='{y - 15}' width='{w}' height='21' rx='7' fill='{KOYU}' fill-opacity='.88' stroke='{SARI}'/>{T(x, y, s, 12.5, SARI)}</g>"
+def buyutec(): return "<circle r='15' fill='#cfe6ff' fill-opacity='.45' stroke='#ffd166' stroke-width='4.5'/><path d='M11,11 L23,23' stroke='#ffd166' stroke-width='7' stroke-linecap='round'/>"
