@@ -1,0 +1,254 @@
+{
+ "id": "u5k1",
+ "unite": "5. Ünite: Maddenin Doğasına Yolculuk",
+ "baslik": "Atomun Yapısı",
+ "sayfalar": "s. 45–49",
+ "giris": "Kum havuzu uzaktan tek parça gibi görünür ama kum tanelerinden oluşur. Peki maddeler neyden oluşur? Bu konuda atomu ve atomun içindeki proton, nötron ve elektronu tanıyacağız.",
+ "kavramlar": [
+  {
+   "ad": "Atom",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 60)'><g transform='translate(-25 -22)'><circle r='12.6' fill='#38bfae' stroke='#101630' stroke-width='1.3'/><circle cx='-4.4' cy='-4.8' r='2.8' fill='#fff' opacity='.5'/></g><g transform='translate(0 -22)'><circle r='12.6' fill='#38bfae' stroke='#101630' stroke-width='1.3'/><circle cx='-4.4' cy='-4.8' r='2.8' fill='#fff' opacity='.5'/></g><g transform='translate(25 -22)'><circle r='12.6' fill='#38bfae' stroke='#101630' stroke-width='1.3'/><circle cx='-4.4' cy='-4.8' r='2.8' fill='#fff' opacity='.5'/></g><g transform='translate(-37 0)'><circle r='12.6' fill='#38bfae' stroke='#101630' stroke-width='1.3'/><circle cx='-4.4' cy='-4.8' r='2.8' fill='#fff' opacity='.5'/></g><g transform='translate(-12 0)'><circle r='12.6' fill='#38bfae' stroke='#101630' stroke-width='1.3'/><circle cx='-4.4' cy='-4.8' r='2.8' fill='#fff' opacity='.5'/></g><g transform='translate(12 0)'><circle r='12.6' fill='#38bfae' stroke='#101630' stroke-width='1.3'/><circle cx='-4.4' cy='-4.8' r='2.8' fill='#fff' opacity='.5'/></g><g transform='translate(37 0)'><circle r='12.6' fill='#38bfae' stroke='#101630' stroke-width='1.3'/><circle cx='-4.4' cy='-4.8' r='2.8' fill='#fff' opacity='.5'/></g><g transform='translate(-25 22)'><circle r='12.6' fill='#38bfae' stroke='#101630' stroke-width='1.3'/><circle cx='-4.4' cy='-4.8' r='2.8' fill='#fff' opacity='.5'/></g><g transform='translate(0 22)'><circle r='12.6' fill='#38bfae' stroke='#101630' stroke-width='1.3'/><circle cx='-4.4' cy='-4.8' r='2.8' fill='#fff' opacity='.5'/></g><g transform='translate(25 22)'><circle r='12.6' fill='#38bfae' stroke='#101630' stroke-width='1.3'/><circle cx='-4.4' cy='-4.8' r='2.8' fill='#fff' opacity='.5'/></g></g></svg>",
+   "aciklama": "Maddeleri oluşturan çok küçük taneciklere atom denir.",
+   "ek": "Kum taneleri nasıl kum havuzunu oluşturuyorsa atomlar da bir araya gelerek maddeyi oluşturur.",
+   "akilda": "Maddenin küçük taneciği",
+   "soru": {
+    "soru": "Maddeleri oluşturan çok küçük taneciklere ne denir?",
+    "secenekler": [
+     "Hücre",
+     "Atom",
+     "Kum tanesi"
+    ],
+    "dogru": 1,
+    "ipucu": "Bilgi kartının ilk cümlesine bak.",
+    "aciklama": "Maddeler, atom adı verilen çok küçük taneciklerin bir araya gelmesiyle oluşur. (s. 47)"
+   }
+  },
+  {
+   "ad": "Çekirdek",
+   "renk": "#c99a06",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 58)'><circle r='44' fill='none' stroke='#7d9bff' stroke-width='1.6' stroke-dasharray='4 3'/><circle r='25' fill='#ffd166' opacity='.25'/><g transform='translate(0.0 -14.0)'><circle r='7.5' fill='#ff7a4d' stroke='#1b2340' stroke-width='0.6'/><circle cx='-2.6' cy='-3.0' r='1.5' fill='#fff' opacity='.55'/><path d='M-3.8,0 H3.8 M0,-3.8 V3.8' stroke='#fff' stroke-width='1.5' stroke-linecap='round'/></g><g transform='translate(12.1 7.0)'><circle r='7.5' fill='#ff7a4d' stroke='#1b2340' stroke-width='0.6'/><circle cx='-2.6' cy='-3.0' r='1.5' fill='#fff' opacity='.55'/><path d='M-3.8,0 H3.8 M0,-3.8 V3.8' stroke='#fff' stroke-width='1.5' stroke-linecap='round'/></g><g transform='translate(-12.1 7.0)'><circle r='7.5' fill='#ff7a4d' stroke='#1b2340' stroke-width='0.6'/><circle cx='-2.6' cy='-3.0' r='1.5' fill='#fff' opacity='.55'/><path d='M-3.8,0 H3.8 M0,-3.8 V3.8' stroke='#fff' stroke-width='1.5' stroke-linecap='round'/></g><g transform='translate(0 0)'><circle r='7.5' fill='#aab3c5' stroke='#1b2340' stroke-width='0.6'/><circle cx='-2.6' cy='-3.0' r='1.5' fill='#fff' opacity='.55'/></g><g transform='translate(12.1 -7.0)'><circle r='7.5' fill='#aab3c5' stroke='#1b2340' stroke-width='0.6'/><circle cx='-2.6' cy='-3.0' r='1.5' fill='#fff' opacity='.55'/></g><g transform='translate(0.0 14.0)'><circle r='7.5' fill='#aab3c5' stroke='#1b2340' stroke-width='0.6'/><circle cx='-2.6' cy='-3.0' r='1.5' fill='#fff' opacity='.55'/></g><g transform='translate(-12.1 -7.0)'><circle r='7.5' fill='#aab3c5' stroke='#1b2340' stroke-width='0.6'/><circle cx='-2.6' cy='-3.0' r='1.5' fill='#fff' opacity='.55'/></g></g></svg>",
+   "aciklama": "Atomun merkezindeki bölüme çekirdek denir; içinde proton ve nötron bulunur.",
+   "ek": "Atomun kütlesinin neredeyse tamamını çekirdek oluşturur.",
+   "akilda": "Atomun ağır merkezi",
+   "soru": {
+    "soru": "Atomun çekirdeğinde hangi parçacıklar bulunur?",
+    "secenekler": [
+     "Yalnız elektronlar",
+     "Elektronlar ve protonlar",
+     "Protonlar ve nötronlar"
+    ],
+    "dogru": 2,
+    "ipucu": "Bilgi kartında merkezde nelerin bulunduğu yazıyor.",
+    "aciklama": "Proton ve nötronlar atomun çekirdeğinde bulunur. (s. 47)"
+   }
+  },
+  {
+   "ad": "Proton",
+   "renk": "#d9541f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 60)'><g transform='translate(0 0)'><circle r='34' fill='#ff7a4d' stroke='#1b2340' stroke-width='2.7'/><circle cx='-11.9' cy='-13.6' r='6.8' fill='#fff' opacity='.55'/><path d='M-17.0,0 H17.0 M0,-17.0 V17.0' stroke='#fff' stroke-width='6.8' stroke-linecap='round'/></g></g></svg>",
+   "aciklama": "Proton, çekirdekte bulunan pozitif (+) yüklü parçacıktır.",
+   "ek": "Atomun kimliğini proton belirler: Farklı maddelerin atomlarında proton sayıları da farklıdır. Sembolü p⁺.",
+   "akilda": "Artı yüklü, kimliği belirler",
+   "soru": {
+    "soru": "Protonun yükü nasıldır?",
+    "secenekler": [
+     "Pozitif (+)",
+     "Negatif (−)",
+     "Yüksüz (nötr)"
+    ],
+    "dogru": 0,
+    "ipucu": "Karttaki resimde parçacığın üstündeki işarete bak.",
+    "aciklama": "Protonlar pozitif (+) yüklü parçacıklardır. (s. 47)"
+   }
+  },
+  {
+   "ad": "Nötron",
+   "renk": "#5f6b7a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 60)'><g transform='translate(0 0)'><circle r='34' fill='#aab3c5' stroke='#1b2340' stroke-width='2.7'/><circle cx='-11.9' cy='-13.6' r='6.8' fill='#fff' opacity='.55'/></g></g></svg>",
+   "aciklama": "Nötron, çekirdekte bulunan yüksüz (nötr) parçacıktır.",
+   "ek": "Nötron, proton ile birlikte atomun kütlesini belirler. Sembolü n⁰.",
+   "akilda": "Yükü olmayan parçacık",
+   "soru": {
+    "soru": "Atomdaki hangi parçacığın yükü yoktur?",
+    "secenekler": [
+     "Proton",
+     "Nötron",
+     "Elektron"
+    ],
+    "dogru": 1,
+    "ipucu": "“Nötr” sözü hangi parçacığın adına benziyor?",
+    "aciklama": "Nötronlar yüksüz (nötr) parçacıklardır. (s. 47)"
+   }
+  },
+  {
+   "ad": "Elektron",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 60)'><circle r='42' fill='none' stroke='#7d9bff' stroke-width='1.6' stroke-dasharray='4 3'/><g transform='translate(0 0)'><circle r='9' fill='#ff7a4d' stroke='#1b2340' stroke-width='0.7'/><circle cx='-3.1' cy='-3.6' r='1.8' fill='#fff' opacity='.55'/><path d='M-4.5,0 H4.5 M0,-4.5 V4.5' stroke='#fff' stroke-width='1.8' stroke-linecap='round'/></g><g transform='translate(34.4 -24.1)'><circle r='12' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.0'/><circle cx='-4.2' cy='-4.8' r='2.4' fill='#fff' opacity='.55'/><path d='M-6.0,0 H6.0' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/></g><g transform='translate(-34.4 24.1)'><circle r='12' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.0'/><circle cx='-4.2' cy='-4.8' r='2.4' fill='#fff' opacity='.55'/><path d='M-6.0,0 H6.0' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/></g></g></svg>",
+   "aciklama": "Elektron, çekirdeğin çevresinde çok hızlı hareket eden negatif (−) yüklü parçacıktır.",
+   "ek": "Kütlesi çok azdır: Yaklaşık 2000 elektron, bir proton kadar gelir. Sembolü e⁻.",
+   "akilda": "Eksi yüklü ve çok hafif",
+   "soru": {
+    "soru": "Elektronlar atomun neresinde bulunur?",
+    "secenekler": [
+     "Katmanlarda",
+     "Çekirdeğin içinde",
+     "Çekirdeğin tam ortasında"
+    ],
+    "dogru": 0,
+    "ipucu": "Bilgi kartında elektronun nerede hareket ettiği yazıyor.",
+    "aciklama": "Elektronlar çekirdeğin çevresindeki katmanlarda bulunur. (s. 49)"
+   }
+  },
+  {
+   "ad": "Katman",
+   "renk": "#6741d9",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 60)'><circle r='48' fill='#7d9bff' opacity='.14'/><circle r='48' fill='none' stroke='#ffd166' stroke-width='3'/><circle r='29' fill='none' stroke='#7d9bff' stroke-width='1.6' stroke-dasharray='4 3'/><g transform='translate(0 0)'><circle r='8' fill='#ff7a4d' stroke='#1b2340' stroke-width='0.6'/><circle cx='-2.8' cy='-3.2' r='1.6' fill='#fff' opacity='.55'/><path d='M-4.0,0 H4.0 M0,-4.0 V4.0' stroke='#fff' stroke-width='1.6' stroke-linecap='round'/></g><g transform='translate(-41.6 -24.0)'><circle r='6' fill='#5aa9ff' stroke='#1b2340' stroke-width='0.6'/><circle cx='-2.1' cy='-2.4' r='1.2' fill='#fff' opacity='.55'/><path d='M-3.0,0 H3.0' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g><g transform='translate(41.6 -24.0)'><circle r='6' fill='#5aa9ff' stroke='#1b2340' stroke-width='0.6'/><circle cx='-2.1' cy='-2.4' r='1.2' fill='#fff' opacity='.55'/><path d='M-3.0,0 H3.0' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g><g transform='translate(0.0 48.0)'><circle r='6' fill='#5aa9ff' stroke='#1b2340' stroke-width='0.6'/><circle cx='-2.1' cy='-2.4' r='1.2' fill='#fff' opacity='.55'/><path d='M-3.0,0 H3.0' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g><g transform='translate(27.3 9.9)'><circle r='6' fill='#5aa9ff' stroke='#1b2340' stroke-width='0.6'/><circle cx='-2.1' cy='-2.4' r='1.2' fill='#fff' opacity='.55'/><path d='M-3.0,0 H3.0' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g><g transform='translate(-27.3 -9.9)'><circle r='6' fill='#5aa9ff' stroke='#1b2340' stroke-width='0.6'/><circle cx='-2.1' cy='-2.4' r='1.2' fill='#fff' opacity='.55'/><path d='M-3.0,0 H3.0' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g></g></svg>",
+   "aciklama": "Elektronların bulunma ihtimalinin fazla olduğu alanlara katman denir.",
+   "ek": "Elektronların bulunabildiği son katman, atomun yarıçapını belirler.",
+   "akilda": "Elektronların yeri",
+   "soru": {
+    "soru": "Katman ne demektir?",
+    "secenekler": [
+     "Protonların toplandığı merkez",
+     "Elektronların bulunma ihtimalinin fazla olduğu alan",
+     "Atomun en ağır parçacığı"
+    ],
+    "dogru": 1,
+    "ipucu": "Bilgi kartının ilk cümlesini bir daha oku.",
+    "aciklama": "Elektronların bulunma ihtimalinin fazla olduğu alanlara katman denir. (s. 48)"
+   }
+  }
+ ],
+ "gruplar": [
+  {
+   "soru": "Parçacık mı, atomun bölümü mü?",
+   "kutular": [
+    {
+     "etiket": "Atomun içindeki parçacık",
+     "uyeler": [
+      "Proton",
+      "Nötron",
+      "Elektron"
+     ]
+    },
+    {
+     "etiket": "Atomun bölümü",
+     "uyeler": [
+      "Çekirdek",
+      "Katman"
+     ]
+    }
+   ]
+  }
+ ],
+ "akildaKalsin": [
+  "Maddeleri oluşturan çok küçük taneciklere atom denir.",
+  "Atom iki kısımdır: çekirdek ve katmanlar.",
+  "Proton ve nötron çekirdekte bulunur.",
+  "Elektron, çekirdeğin çevresindeki katmanlarda bulunur.",
+  "Atomun kimliğini proton belirler.",
+  "Proton artı, elektron eksi yüklüdür; nötron yüksüzdür."
+ ],
+ "sorular": [
+  {
+   "soru": "Atom hangi iki kısımdan oluşur?",
+   "secenekler": [
+    "Proton ve nötron",
+    "Çekirdek ve katmanlar",
+    "Hücre ve çekirdek"
+   ],
+   "dogru": 1,
+   "ipucu": "Atomun merkezini ve merkezin çevresini düşün.",
+   "aciklama": "Atom, çekirdek ve katmanlar olmak üzere iki kısımdan oluşur. (s. 48)",
+   "kavram": "Çekirdek"
+  },
+  {
+   "soru": "Atomdaki parçacıkların yükleri hangisinde doğru verilmiştir?",
+   "secenekler": [
+    "Proton eksi, nötron artı, elektron yüksüz",
+    "Proton yüksüz, nötron eksi, elektron artı",
+    "Proton artı, nötron yüksüz, elektron eksi"
+   ],
+   "dogru": 2,
+   "ipucu": "Önce nötronun yükünü hatırla, sonra ötekilere bak.",
+   "aciklama": "Proton pozitif, elektron negatif yüklüdür; nötron yüksüzdür. (s. 47)",
+   "kavram": "Nötron"
+  },
+  {
+   "soru": "Bir atomun kimliğini anlamak için neye bakılır?",
+   "secenekler": [
+    "Proton sayısına",
+    "Elektronların hızına",
+    "Nötronların yüküne"
+   ],
+   "dogru": 0,
+   "ipucu": "Farklı maddelerin atomlarında hangi parçacığın sayısı farklıydı?",
+   "aciklama": "Atomun kimliğini belirleyen parçacık protondur. Farklı maddelerin atomlarında proton sayıları farklıdır. (s. 48)",
+   "kavram": "Proton"
+  },
+  {
+   "soru": "Atomun kütlesi hesaplanırken elektronlar neden dikkate alınmaz?",
+   "secenekler": [
+    "Elektronların yükü olmadığı için",
+    "Elektronların kütlesi yok denecek kadar az olduğu için",
+    "Elektronlar çekirdekte bulunduğu için"
+   ],
+   "dogru": 1,
+   "ipucu": "Tartıda elektronları neyle karşılaştırmıştık?",
+   "aciklama": "Elektronun kütlesi, proton ve nötronun kütlesi yanında yok denecek kadar azdır. (s. 48)",
+   "kavram": "Elektron"
+  },
+  {
+   "soru": "Hangisi nötron için doğrudur?",
+   "secenekler": [
+    "Yüksüzdür ve çekirdekte bulunur",
+    "Eksi yüklüdür ve katmanlarda bulunur",
+    "Artı yüklüdür ve çekirdekte bulunur"
+   ],
+   "dogru": 0,
+   "ipucu": "Nötron ile “nötr” sözünün bağını düşün.",
+   "aciklama": "Nötronlar yüksüzdür ve çekirdekte bulunur. (s. 49)",
+   "kavram": "Nötron"
+  },
+  {
+   "soru": "Elektronların yeri neden tam olarak tespit edilemez?",
+   "secenekler": [
+    "Yüksüz oldukları için",
+    "Çekirdeğin içinde oldukları için",
+    "Çok hızlı hareket ettikleri için"
+   ],
+   "dogru": 2,
+   "ipucu": "Elektronların nasıl hareket ettiğini hatırla.",
+   "aciklama": "Elektronlar çekirdeğin etrafında çok hızlı hareket ettiğinden yerleri tespit edilemez. (s. 48)",
+   "kavram": "Katman"
+  },
+  {
+   "soru": "Kum havuzunu bir maddeye benzetirsek kum taneleri neyi temsil eder?",
+   "secenekler": [
+    "Atomları",
+    "Katmanları",
+    "Elektronları"
+   ],
+   "dogru": 0,
+   "ipucu": "Kum taneleri bir araya gelip havuzu oluşturuyordu. Maddeyi ne oluşturur?",
+   "aciklama": "Kum tanelerinin kum havuzunu oluşturması gibi atomlar da bir araya gelerek maddeyi oluşturur. (s. 47)",
+   "kavram": "Atom"
+  },
+  {
+   "soru": "Protonun ve nötronun ortak özelliği hangisidir?",
+   "secenekler": [
+    "İkisi de artı yüklüdür",
+    "İkisi de katmanlarda hareket eder",
+    "İkisi de çekirdekte bulunur"
+   ],
+   "dogru": 2,
+   "ipucu": "İkisinin atomdaki yerini düşün.",
+   "aciklama": "Proton da nötron da çekirdekte bulunur. (s. 49)",
+   "kavram": "Çekirdek"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
