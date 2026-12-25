@@ -943,5 +943,51 @@
    ]
   }
  ],
- "testSoru": 10
+ "testSoru": 10,
+ "hizli": {
+  "kart": {
+   "Karşılaştırma Ölçütü": {
+    "ek": "Kitap, “Sağlıklı Aile” metnini bir izleme içeriğiyle dört ölçüte göre karşılaştırtır: saygı, zorbalık, empati ve sevgi odaklı iletişim (s. 150).",
+    "ara": {
+     "yer": "a",
+     "soru": "İki mevsime neye göre bakılmış? Dokun.",
+     "cumle": "{Kış}, {+sıcaklık bakımından} {yazdan} çok farklıdır."
+    }
+   },
+   "Benzerlik ve Farklılık": {
+    "ek": "Benzerliği “ikisi de, benzer şekilde” ile; farklılığı “oysa, ise, -den farklı olarak” ile anlatabilirsin.",
+    "ara": {
+     "yer": "a",
+     "soru": "İki kardeşin ortak yönü hangisi? Dokun.",
+     "cumle": "{Ali uzun}, {Can ise kısa boyludur}; {+yüzmeyi Ali de Can da çok sever}."
+    }
+   },
+   "Metinleri Karşılaştırma": {
+    "ek": ""
+   },
+   "Grafik Okuma": {
+    "ek": "Kitaptaki grafik 2010–2016 yılları arasında Türkiye'de genel ağ üzerinden yapılan telefon aramalarını gösterir: Yatay eksende yıllar, dikey eksende arama sayısı vardır (s. 151)."
+   },
+   "Grafikten Yargı Doğrulama": {
+    "ek": "Dikkat: Grafik sayıları gösterir, sebepleri söylemez."
+   },
+   "Artış ve Azalma": {
+    "ara": {
+     "yer": "a",
+     "soru": "Satış hangi ayda bir önceki aya göre azalmış? Dokun.",
+     "cumle": "Kitap satışı: {Ocak 40} · {Şubat 65} · {+Mart 50} · {Nisan 70}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 3,
+    "c": "Grafikte önce {başlığı ve eksenleri|en uzun çubuğu} oku."
+   },
+   {
+    "i": 5,
+    "c": "Yargıyı grafikteki sayıyla kanıtla; grafik {sebebi|sayıları} söylemez."
+   }
+  ]
+ }
 }

@@ -900,5 +900,48 @@
    ]
   }
  ],
- "testSoru": 10
+ "testSoru": 10,
+ "hizli": {
+  "kart": {
+   "Kısa Çizgi: Arasında, Ve, İle": {
+    "ek": "Kitaptaki örnekler: “Ankara-Bakü arasındaki iletişim”, “Türkçe-İngilizce çeviri sözlüğü”, “Aydın-İzmir güzergâhı” (s. 142)."
+   },
+   "Eğik Çizgi: Adres": {
+    "ek": "Kitaptaki örnek: Gül Sokak No.: 14/5 Kızılay/Ankara (s. 163). “14/5”, 14 numaralı binanın 5 numaralı dairesi demektir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Bu adreste semt hangisi? Dokun.",
+     "cumle": "Menekşe Sokak No.: {12}/{4} {+Alsancak}/{İzmir}"
+    }
+   },
+   "Eğik Çizgi: Tarih": {
+    "ek": "Kitaptaki örnek: Söyleşi “12/04/2025 tarihinde” yapılacak (s. 163). Bu, 12 Nisan 2025 demektir. Tarih noktayla da yazılabilir: 12.04.2025."
+   },
+   "Kısa Çizgi mi, Eğik Çizgi mi?": {
+    "ek": "Kitabın tema sonu etkinliğinde iki işaret karışık sorulur: Erzurum-Bingöl, Kurtuluş/Ankara, 1940-1960, -den/-dan, Beşiktaş-Fenerbahçe (s. 168). “Kısa çizgi mi, eğik çizgi mi?” sorusunu sorarak karar ver.",
+    "ara": {
+     "yer": "a",
+     "soru": "Eğik çizgi hangi boşluğa gelir? Dokun.",
+     "cumle": "{Bursa ( ) Eskişehir yolu} · {+zarftaki Bornova ( ) İzmir} · {2010 ( ) 2016 yılları}"
+    }
+   },
+   "Kısa Çizgi: -den -e": {
+    "ara": {
+     "yer": "a",
+     "soru": "Başlangıcı ve bitişi gösteren söz hangisi? Dokun.",
+     "cumle": "Kurs {cumartesi günü}, {+09.30-11.00 arasında}, {okulun salonunda} yapılacak."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Kısa çizgi “{-den -e kadar|gibi}” anlamı verir: 14.00-16.00."
+   },
+   {
+    "i": 3,
+    "c": "Tarihte eğik çizgi: {gün/ay/yıl|ay/gün/yıl}, 12/04/2025."
+   }
+  ]
+ }
 }

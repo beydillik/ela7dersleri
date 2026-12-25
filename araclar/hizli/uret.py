@@ -1,0 +1,51 @@
+"""⚡ Hızlı, animasyonsuz konu: araclar/hizli/<kod>.py → konu dosyasında `hizli` alanı. Hata varsa hiçbir şey yazmaz. Kullanım: python3 -I araclar/hizli/uret.py tr1 [konu…]"""
+import json, os, re, runpy, sys
+K = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+kod = sys.argv[1]; V = runpy.run_path(f"{K}/araclar/hizli/{kod}.py")["KONU"]; sec = sys.argv[2:] or list(V); hata = []; yaz = []
+kel = lambda s: re.findall(r"[\wçğıöşüÇĞİÖŞÜâîû]+", s)
+def cumleler(s):   # defter.js sesCumleler ile aynı bölme (sayfa atıfı cümlenin parçası)
+    t, out, c = s.split(), [], []
+    for i, w in enumerate(t):
+        c.append(w); n = t[i + 1] if i + 1 < len(t) else None; b = " ".join(c)
+        if (re.search(r'[.!?…]["”)\]}]*$', w) or re.search(r"\(s\.\s?\d[^()]*\)$", b)) and (n is None or re.match(r'[A-ZÇĞİÖŞÜÂÎÛ0-9"“({]', n)) and not re.match(r"^(X?(IX|IV|V?I{0,3}))\.$", w) and not re.match(r"^\(?(s|ss|vb|vs|örn|bkz|yy|Dr|Prof|No|SB|WB)\.$", w, re.I) and not re.match(r"^\(s\b", n or ""): out.append(b); c = []
+    return out + ([" ".join(c)] if c else [])
+for k in sec:
+    y = f"{K}/public/{kod}/konular/{k}.json"; d = json.load(open(y, encoding="utf-8")); v = V[k]; h = lambda m: hata.append(f"{k}: {m}")
+    KV = {x["ad"]: x for x in d["kavramlar"]}; kart = {}; once = sonra = 0
+    eski = " ".join(json.dumps(x, ensure_ascii=False) for x in [d["sorular"], d.get("kisaCevap"), [x.get("soru") for x in d["kavramlar"]]])
+    for ad, bas in v["gec"].items():
+        if ad not in KV: h(f"kavram yok: {ad}"); continue
+        C = cumleler(KV[ad].get("ek") or ""); at = []
+        for b in bas:
+            e = [i for i, c in enumerate(C) if c.startswith(b)]
+            if len(e) != 1: h(f"{ad}: çıkarılacak cümle bulunamadı / tek değil: {b} → {len(e)}")
+            at += e
+        kart.setdefault(ad, {})["ek"] = " ".join(c for i, c in enumerate(C) if i not in at)
+    for x in d["kavramlar"]:   # "(kitap dışı …)" ayraçları da Hızlı'da okunmaz
+        e = kart.get(x["ad"], {}).get("ek", x.get("ek") or ""); t = re.sub(r"\s*\((?:[^()]*, )?(?:örnek )?kitap dışı[^()]*\)|\s*\([^()]*biz saydık\)", "", e).replace(".”.", ".”")
+        if t != e: kart.setdefault(x["ad"], {})["ek"] = t
+    for ad, a in v["ara"].items():
+        if ad not in KV: h(f"kavram yok: {ad}"); continue
+        yer, soru, cum = a[:3]; P = re.findall(r"\{(\+?)([^}]+)\}", cum)
+        if yer not in ("a", "e"): h(f"{ad}: yer")
+        if sum(1 for p in P if p[0]) != 1 or not 2 <= len(P) <= 4: h(f"{ad}: 2–4 parça, tek doğru olmalı")
+        if len(kel(soru)) > 9: h(f"{ad}: soru 9 kelimeyi geçiyor")
+        if not soru.endswith("?"): h(f"{ad}: soru ? ile bitmeli")
+        dog = next((p[1] for p in P if p[0]), ""); ort = {w.lower() for w in kel(soru) if len(w) > 3} & {w.lower() for w in kel(dog)}
+        if ort: h(f"{ad}: soruda cevabın kelimesi geçiyor: {ort}")
+        if soru in eski: h(f"{ad}: soru konuda var")
+        kart.setdefault(ad, {})["ara"] = {"yer": yer, "soru": soru + " Dokun.", "cumle": cum, **({"yanlis": a[3]} if len(a) > 3 else {})}
+    hap = []
+    for i, c in v["hap"]:
+        m = re.match(r"^(.+)\{([^}]+)\}(.*)$", c)
+        if not m or len(m[2].split("|")) != 2: h(f"hap {i}: tek boşluk, 2 seçenek"); continue
+        if m[1] + m[2].split("|")[0] + m[3] != d["akildaKalsin"][i]: h(f"hap {i}: akildaKalsin ile aynı değil")
+        hap.append({"i": i, "c": c})
+    for x in d["kavramlar"]:
+        s = lambda ek: round(len(kel(" ".join([x["ad"], x["aciklama"], ek or "", x["akilda"]]))) * .43)
+        once += s(x.get("ek")); sonra += s(kart.get(x["ad"], {}).get("ek", x.get("ek")))
+    d["hizli"] = {"kart": kart, "hap": hap}; yaz.append((y, d))
+    print(f"{k}: cümlede göster {len(v['ara'])} | boşluklu hap {len(hap)} | kısaltılan kart {len(v['gec'])} | tahmini kart okuma {once} → {sonra} sn")
+if hata: print("HATA:", *hata, sep="\n"); sys.exit(1)
+for y, d in yaz: open(y, "w", encoding="utf-8").write(json.dumps(d, ensure_ascii=False, indent=1) + "\n")
+print("Yazıldı.")

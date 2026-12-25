@@ -930,5 +930,49 @@
    ]
   }
  ],
- "testSoru": 10
+ "testSoru": 10,
+ "hizli": {
+  "kart": {
+   "Şiirin Bölümleri ve Mısra Sayısı": {
+    "ek": "Karacaoğlan'ın “Öğüt” şiiri 5 dörtlükten oluşur; her dörtlükte 4 mısra vardır (s. 156).",
+    "ara": {
+     "yer": "a",
+     "soru": "Bu bölümün üçüncü mısrası hangisi? Dokun.",
+     "cumle": "{Yağmur yağar ince ince}\n{Dallar eğilir sessizce}\n{+Kuş konar penceremize}\n{Umut girer evimize}"
+    }
+   },
+   "Kafiye ve Ahenk": {
+    "ek": "“Öğüt”ün dördüncü dörtlüğünde ilk üç mısra “bendini, fendini, kendini” diye biter; her dörtlüğün son mısrası da “… olma” sözüyle biter (s. 156). Mısra sonunda aynen tekrar eden ek ya da kelimeye redif denir (1. Tema, Konu 8).",
+    "ara": {
+     "yer": "a",
+     "soru": "“Kış” ile ses benzerliği olan kelime hangisi? Dokun.",
+     "cumle": "Bahçemize geldi kış,\n{Dallar} {bembeyaz} {+nakış}."
+    }
+   },
+   "Dizede Benzetme": {
+    "ek": "Kitaptaki Necip Fazıl Kısakürek dizelerinde şair, serin karanlıkları ıslak bir yorgana benzetir ve “gibi” kelimesini kullanır. Âşık Veysel de kara toprağı sadık bir dosta (yâre) benzetir; burada “gibi” yoktur (s. 160)."
+   },
+   "Dizede Kişileştirme": {
+    "ek": "Kitaptaki Cahit Sıtkı Tarancı dizelerinde şair, yıllardır dost bildiği aynalara neden düşman göründüklerini sorar (s. 160). Dostluk ve düşmanlık insana aittir; aynalara verilmiştir.",
+    "ara": {
+     "yer": "a",
+     "soru": "İnsan olmadığı hâlde insan gibi davranan hangisi? Dokun.",
+     "cumle": "{Çocuklar} eve koşarken {+rüzgâr} {ağaçların} arasında şarkı söylüyordu."
+    }
+   },
+   "İki Şiiri Biçimce Karşılaştırma": {
+    "ek": "“Öğüt” (s. 156) ve kitaptaki “Söz Söyle” parçası (s. 159) dörtlüklerle yazılmıştır ve mısra sonlarında ses benzerliği vardır. Farkları hece sayısındadır: “Öğüt”ün mısraları 11, “Söz Söyle”ninkiler 8 hecelidir. Behçet Necatigil'in “Sevgilerde” şiiri (s. 166) ise dörtlüklere ayrılmamıştır, hece sayısı düzenli değildir ve kafiyesi yoktur."
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Mısra sonlarındaki ses benzerliği {kafiyedir|hecedir}; şiire ahenk verir."
+   },
+   {
+    "i": 3,
+    "c": "“Gibi” varsa {benzetme|abartma}; insan gibi davranıyorsa kişileştirme."
+   }
+  ]
+ }
 }

@@ -66,7 +66,9 @@ with sync_playwright() as pw:
             if i == 1: resim(p, "2-soru"); g = p.evaluate("(() => { const s = document.querySelector('.iz-sahne').getBoundingClientRect(), q = document.querySelector('.iz-soru').getBoundingClientRect(); return [s.top, s.bottom, q.top, q.bottom, s.right <= q.left + 1]; })()"); ok("Soru animasyonun yanında (kaydırma gerekmez)", g[4] and g[3] < 768, str(g))
             izsoru(p, V["bolumler"][i])
         else:
-            k = D["kavramlar"][i]; p.wait_for_selector("#hkBox [data-hk-ileri]:not(.kilitli)", timeout=30000)
+            k = D["kavramlar"][i]
+            if "ara" in D.get("hizli", {}).get("kart", {}).get(k["ad"], {}): p.wait_for_selector(".kart-ara", timeout=20000); p.click(".kart-ara [data-ka='1']")   # cümlede göster
+            p.wait_for_selector("#hkBox [data-hk-ileri]:not(.kilitli)", timeout=30000)
             if i == 0: resim(p, "2-kart")
             p.click("#hkBox [data-hk-ileri]")
             if k.get("soru"):
@@ -81,7 +83,7 @@ with sync_playwright() as pw:
             continue
         p.click("#hkBox [data-hk-ileri]")
     p.wait_for_selector(".hap-liste"); ok(f"Hap bilgi: {len(D['akildaKalsin'])} madde", p.locator(".hap-liste > li").count() == len(D["akildaKalsin"]))
-    for h in (V or {}).get("hap", []): p.click(f".hap-bos.okunuyor[data-hap-bos='{h['i']}'] [data-hs='{h['c'].split('{')[1].split('|')[0]}']", timeout=30000)
+    for h in ((V or {}).get("hap") or D.get("hizli", {}).get("hap", [])): p.click(f".hap-bos.okunuyor[data-hap-bos='{h['i']}'] [data-hs='{h['c'].split('{')[1].split('|')[0]}']", timeout=30000)
     p.wait_for_function("document.querySelectorAll('.hap-liste .bekliyor').length === 0 && !document.querySelector('.hap-liste .okunuyor')", timeout=30000); resim(p, "4-hap")
     p.click("#hkBox [data-hk-ileri]")
     if OYUN: p.wait_for_selector(".hk-oyun"); p.wait_for_timeout(200); resim(p, "5-oyun"); ok("Kısa oyun açıldı", len(p.inner_text("#hkOyun")) > 20); p.click(".hk-oyun > .stage-nav [data-hk-ileri]")

@@ -861,5 +861,45 @@
    ]
   }
  ],
- "testSoru": 10
+ "testSoru": 10,
+ "hizli": {
+  "kart": {
+   "Pekiştirme Nasıl Yapılır?": {
+    "ek": "Kitaptaki örnekler: ter-temiz, dos-doğru, ap-açık, sım-sıcak (s. 131). Bazen araya “a” ya da “e” girer: sapasağlam, düpedüz."
+   },
+   "Pekiştirmeler Bitişik Yazılır": {
+    "ek": "İkilemelerle karıştırma: İkilemeler ayrı yazılır (1. Tema, Konu 5): yavaş yavaş; pekiştirme ise bitişik: upuzun.",
+    "ara": {
+     "yer": "e",
+     "soru": "Pekiştirme değil, ikileme olan söz hangisi? Dokun.",
+     "cumle": "{Dümdüz} yolda {+ağır ağır} yürüdük, {sapsarı} yapraklara bastık."
+    }
+   },
+   "Ünlemin Parantez İçinde Kullanımı": {
+    "ek": "Kitaptaki örnek: Karşımdaki kişi o kadar etkili bir dinleyici (!) ki ben konuşurken gözünü telefon ekranından bir saniye bile ayırmadı (s. 154). Kişi aslında iyi bir dinleyici değildir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Parantez içinde ünlem hangi sözden sonra gelir? Dokun.",
+     "cumle": "O kadar {+hızlı} ki {iki saatte} yalnızca {bir soru} çözdü."
+    }
+   },
+   "Pekiştirme Nedir?": {
+    "ara": {
+     "yer": "a",
+     "soru": "Anlamı güçlendirilmiş kelime hangisi? Dokun.",
+     "cumle": "Bahçede {+yepyeni} bir {salıncak} {hafifçe} sallanıyordu."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Pekiştirme anlamı {güçlendirir|zayıflatır}: temiz → tertemiz."
+   },
+   {
+    "i": 4,
+    "c": "Alaylı sözden hemen sonra (!) gelir: söz {tersini|aynısını} anlatır."
+   }
+  ]
+ }
 }

@@ -886,5 +886,47 @@
    ]
   }
  ],
- "testSoru": 10
+ "testSoru": 10,
+ "hizli": {
+  "kart": {
+   "Yargı ve Gerçekleşme Zamanı": {
+    "ek": "Kitap dört başlık verir: yargının gerçekleşme anından öncesi, gerçekleşme anı, gerçekleşme anından sonrası ve yargının sürekliliği (s. 141). Zamanı fiile gelen ek gösterir.",
+    "ara": {
+     "yer": "e",
+     "soru": "Zamanı gösteren ek hangi kelimede? Dokun.",
+     "cumle": "{Komşumuz} {bize} {sıcak ekmek} {+getirmiş}."
+    }
+   },
+   "Gerçekleşme Anından Öncesi": {
+    "ek": "Kitaptaki örnekler: “selamlaş-tı-k”, “katıl-mış”, “söyle-di” (s. 141). “-iyordu” geçmişte bir süre devam eden işi anlatır: “Yağmur yağıyordu.”"
+   },
+   "Zamanı Gösteren Kelimeler": {
+    "ek": "Kitaptaki cümlelerde bu ikili birlikte kullanılır: “Bu sabah … selamlaştık”, “Şu an … hazırlıyorum”, “Haftaya … gelecek”, “her zaman … gelir” (s. 141). Uyuşmayan cümle yanlış olur: “Yarın gittim.”"
+   },
+   "Gerçekleşme Anından Sonrası": {
+    "ara": {
+     "yer": "a",
+     "soru": "Henüz olmamış işi hangisi anlatıyor? Dokun.",
+     "cumle": "Bisikletimi {tamir ettim}. Tekerleklerini {temizliyorum}. Parkta {+süreceğim}."
+    }
+   },
+   "Yargının Sürekliliği": {
+    "ara": {
+     "yer": "a",
+     "soru": "Her zaman yapılan işi hangisi anlatıyor? Dokun.",
+     "cumle": "{okudum} · {okuyorum} · {+okurum} · {okuyacağım}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "Anı: {-iyor, -mekte|-ecek, -acak} (tam şimdi)."
+   },
+   {
+    "i": 5,
+    "c": "Zaman kelimesi ile ek {uyuşmalı|farklı olmalı}: “yarın gittim” olmaz."
+   }
+  ]
+ }
 }

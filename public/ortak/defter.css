@@ -1825,8 +1825,19 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .iz-sahne.iz-ara-acik { box-shadow: 0 0 0 4px var(--gold); }
 .iz-ara { max-width: 760px; width: 100%; margin: 0 auto; display: flex; align-items: center; gap: 6px 14px; flex-wrap: wrap; background: var(--gold-soft); border: 2px solid var(--gold); border-radius: 14px; padding: 8px 16px; font-size: 1.15rem; font-weight: 700; }
 .iz-ara[hidden], .iz-kontrol[hidden] { display: none; }
-@media (max-width: 700px) { body:has(.iz-ara-acik) .bot-fab { visibility: hidden; } }   /* soru kutusunun köşesine binmesin */
+@media (max-width: 700px) { body:has(.iz-ara-acik, .kart-ara:not(.bitti)) .bot-fab { visibility: hidden; } }   /* soru kutusunun köşesine binmesin */
 .iz-ara.dogru { background: var(--ok-soft); border-color: var(--ok); }
+/* kartta "cümlede göster" (animasyonsuz konu) */
+.info-grid.ka-soluk { opacity: .45; transition: opacity .2s; }
+.kart-ara { display: block; max-width: none; margin: 14px 0 4px; padding: 12px 16px; }
+.kart-ara .ka-soru { display: flex; align-items: center; gap: 6px 14px; flex-wrap: wrap; }
+.kart-ara .ka-cumle { margin: 10px 0 4px; font-size: 1.15em; font-weight: 500; line-height: 2.7; }
+.kart-ara [data-ka] { font: inherit; line-height: 1.5; color: inherit; cursor: pointer; padding: 3px 10px; border-radius: 10px; border: 2px dashed var(--gold); background: var(--surface); }
+.kart-ara [data-ka]:hover { background: var(--gold-soft); }
+.kart-ara [data-ka].dogru { border: 2px solid var(--ok); background: var(--ok-soft); font-weight: 700; }
+.kart-ara [data-ka].yanlis { opacity: .5; text-decoration: line-through; }
+.kart-ara.bitti [data-ka] { cursor: default; }
+.ka-geri { min-height: 1.5em; font-weight: 700; }
 .iz-sahne .bulamac .lok-ic { fill: #c9a227; }
 .iz-sahne .kucuk .lok-ic { transform: scale(.6); transform-box: fill-box; transform-origin: center; }
 @media (prefers-reduced-motion: no-preference) {

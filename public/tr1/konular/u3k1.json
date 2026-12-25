@@ -889,5 +889,52 @@
    ]
   }
  ],
- "testSoru": 10
+ "testSoru": 10,
+ "hizli": {
+  "kart": {
+   "Duygunun Sebebi": {
+    "ek": "Hasan vapurda çok eğlenir. Kalan yolcular bilmediği bir dilde konuşmaya başlayınca onu bir durgunluk alır (s. 122). Sebep değişince duygu da değişti.",
+    "ara": {
+     "yer": "a",
+     "soru": "Ece'nin duygusunun sebebi hangisi? Dokun.",
+     "cumle": "{Ece}, {+en yakın arkadaşı şehre geri dönünce} {çok sevindi}."
+    }
+   },
+   "Duygunun İletişime Etkisi": {
+    "ek": "Hasan halasının evinde haftalarca susar (s. 123); anlamaya başladığı Arapçayı bile konuşmaz (s. 124). Eskici Türkçe konuşunca, altı aydır susan Hasan “durmadan, dinlenmeden” konuşur (s. 125)."
+   },
+   "Karakterin Gözünden Bakmak": {
+    "ek": "Hasan bir daha Türkçe konuşacak kimse bulamayacağına ağlar (s. 125). Onun gözünden dil; memleket, yakınlık ve kendini anlatabilmektir."
+   },
+   "Bölümün Başladığı Cümle": {
+    "ek": "Serim “Vapur rıhtımdan kalkıp...” diye başlar (s. 122). Düğüm, Hasan'ı bir durgunluk aldığı yerde başlar: Artık kimseyle anlaşamaz (s. 122). Çözüm “Fakat nihayet bütün ayakkabılar tamir edilmiş, iş bitmişti.” cümlesiyle başlar (s. 125).",
+    "ara": {
+     "yer": "a",
+     "soru": "Olayların yönü hangi cümlede değişiyor? Dokun.",
+     "cumle": "{Ali her sabah köpeğiyle parka giderdi.} {Köpeği topun peşinden koşardı.} {+Bir sabah köpeği ortadan kayboldu.} {Ali bütün gün onu aradı.}"
+    }
+   },
+   "Bölümler Arası Geçiş": {
+    "ek": "“Eskici”de “Fakat vapur...” durgunluğa (s. 122), “Bir gün halası...” eskicinin gelişine (s. 124), “Fakat nihayet...” vedalaşmaya (s. 125) geçirir."
+   },
+   "Hikâye Unsurları": {
+    "ek": "“Eskici”de mekân: vapur, tren ve halasının toprak evi (s. 122–124). Şahıslar: Hasan, halası ve eskici. Zaman: Hasan yaklaşık altı ay susar (s. 125).",
+    "ara": {
+     "yer": "a",
+     "soru": "Bu cümlede şahıs kadrosundan olan hangisi? Dokun.",
+     "cumle": "{O akşam} {+dedem} {eski istasyonda} treni bekledi."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Duygu konuşmayı değiştirir: Yalnız olan {susar|çok konuşur}, sevinen konuşur."
+   },
+   {
+    "i": 4,
+    "c": "Fakat, bir gün, nihayet gibi kelimeler bölümleri {bağlar|bitirir}."
+   }
+  ]
+ }
 }

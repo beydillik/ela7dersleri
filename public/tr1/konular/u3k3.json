@@ -863,5 +863,47 @@
    ]
   }
  ],
- "testSoru": 10
+ "testSoru": 10,
+ "hizli": {
+  "kart": {
+   "Giriş": {
+    "ek": "Kitaptaki “Sözün Değeri” metni şöyle başlar: “Bir söz; yalnızca söylendiği anda değil, bıraktığı iz kadar değerlidir.” (s. 167). İlk paragraf konuyu, yani iletişimi tanıtır."
+   },
+   "Yolu Metinde Bulma": {
+    "ek": "“Ya Hayır Söyle...” metninde Mevlana'nın sözü tanık göstermedir (s. 134). “«hayır»ın anlamı iyiliktir” tanımlamadır; selamlaşma sözlerinin sıralanması örneklendirmedir (s. 135). “Sözün Değeri”nde “Açık ve ölçülü bir ifade, belirsiz ve aceleci bir ifadeden daha etkilidir.” karşılaştırmadır (s. 167).",
+    "ara": {
+     "yer": "a",
+     "soru": "Hangi cümlede karşılaştırma yapılıyor? Dokun.",
+     "cumle": "{Tren, raylar üzerinde giden bir taşıttır.} {+Tren, otobüsten daha hızlı gider.} {Tren, ovada yılan gibi kıvrılır.}"
+    }
+   },
+   "Anlatıma Katkısı": {
+    "ek": ""
+   },
+   "Gelişme": {
+    "ara": {
+     "yer": "a",
+     "soru": "Gelişme bölümünde yer alacak cümle hangisi? Dokun.",
+     "cumle": "{Spor yapmak çok yararlıdır.} {+Örneğin yüzmek kaslarımızı güçlendirir.} {Kısacası spor bizi sağlıklı tutar.}"
+    }
+   },
+   "Bölümler Arası Akış": {
+    "ara": {
+     "yer": "e",
+     "soru": "Bu cümlede sebep hangi parçada? Dokun.",
+     "cumle": "{+Elektrik kesildi}, bu yüzden {maçı izleyemedik}; {oysa çok beklemiştik}."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Gelişme açıklar ve destekler; {en uzun|en kısa} bölümdür."
+   },
+   {
+    "i": 2,
+    "c": "Sonuç toparlar, {ana fikri|başlığı} vurgular: “Sonuç olarak...”"
+   }
+  ]
+ }
 }

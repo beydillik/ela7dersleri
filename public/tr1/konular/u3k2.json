@@ -873,5 +873,52 @@
    ]
   }
  ],
- "testSoru": 10
+ "testSoru": 10,
+ "hizli": {
+  "kart": {
+   "Anahtar Söz Varlığı": {
+    "ek": "“Hayır” kelimesi metnin her yerinde geçer (s. 134–135); bu, konunun ipucudur."
+   },
+   "Metindeki Anlam ve Sözlük Anlamı": {
+    "ek": "Örnek: “başkalarının selamını kelamını yeğliyoruz” (s. 135) cümlesinde “yeğlemek”, tercih etmek demektir."
+   },
+   "Eş Sesli Kelimeler": {
+    "ek": "Metinde “hayır” iyilik demektir: “«hayır»ın anlamı iyiliktir” (s. 135). Günlük konuşmada ise “hayır” olumsuz cevaptır: “Hayır, gelmiyorum.”",
+    "ara": {
+     "yer": "a",
+     "soru": "“Gül” hangisinde bir çiçeğin adı? Dokun.",
+     "cumle": "Dedem anneme {+kırmızı bir gül} verdi. Fotoğraf çekilirken {biraz gül}, {bize bakıp gül}."
+    }
+   },
+   "Deyim": {
+    "ek": "Metinde “ağzını hayra aç” deyimi geçer; yazar anlamını da verir: kötü şeyler konuşma (s. 135). Deyimin kelimeleri değiştirilemez: “Ağzını iyiye aç.” denmez.",
+    "ara": {
+     "yer": "a",
+     "soru": "Gerçek anlamından ayrı, kalıplaşmış söz hangisi? Dokun.",
+     "cumle": "Ağabeyim {kırık vazoyu} {görünce} {+küplere bindi}."
+    }
+   },
+   "Kalıp İfade": {
+    "ek": "Yazar selamlaşma ve dilek sözlerini sıralar: «hayırlı geceler», «hayırlı işler», «günaydın» (s. 134–135). Kalıp ifade bir durumu karşılar; deyim ise cümleye mecaz bir anlam katar."
+   },
+   "Öznel ve Nesnel İfade": {
+    "ek": "Öznel: “Her kelime, hazinemin bir altınıdır sanki” (s. 134). Nesnel: “«Hayır işlemek», iyi bir iş yapmak demektir.” (s. 135). “Güzel, bence, en iyi” gibi kelimeler çoğu zaman öznelliğin ipucudur.",
+    "ara": {
+     "yer": "a",
+     "soru": "Herkesin kontrol edebileceği bilgi hangisi? Dokun.",
+     "cumle": "{Bu kitabı çok sevdim.} {+Kitap 120 sayfadır.} {Kapağı da harika olmuş.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 3,
+    "c": "Deyim {kalıplaşmıştır|her yerde değişir}, çoğunlukla mecaz anlam taşır."
+   },
+   {
+    "i": 5,
+    "c": "Nesnel ifade {kanıtlanır|kanıtlanamaz}; öznel ifade kişisel görüştür."
+   }
+  ]
+ }
 }

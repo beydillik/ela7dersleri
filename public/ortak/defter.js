@@ -310,7 +310,7 @@
       izle: "Öğren'in İzle (animasyon) adımında bir bölüm ve sonundaki soru bitti (izBolum, toplam, sonuc 1 ilk denemede / 2 ikinci / 0 gösterildi, sureSn bölümde geçen süre, sesli: en az bir cümle sesli okundu mu, altyazi: alt yazı açık mıydı, tekrar: bölüm daha önce bitmişti). 3 Aralık 2026 2. turdan beri her bölüm ayrı Öğren adımı",
       "izle-bitti": "İzle adımındaki bütün bölümler ilk kez bitti",
       "gorunum": "Hızlı / Detaylı düğmesine dokunuldu (secim: hizli / detayli)", "hizli-konu-basla": "⚡ Hızlı görünümde konuya başlandı (tur: izle = animasyonlu, kart = sesli kavram kartları; adim: başladığı adım, toplam)", "hizli-konu-bitti": "⚡ Hızlı görünümde bütün adımlar bitti (toplam: cevaplanan bölüm / kart sorusu, ilk: ilk seferde doğru, sureSn: bu açılışta geçen süre)", "film-soru": "⚡ Hızlı: filmdeki durakta soru (soruNo, sonuc: 1 ilk seferde, 2 ipucuyla, 0 gösterildi)", "film-bitti": "⚡ Hızlı: film sonuna kadar izlendi (sureSn)", "hap": "⚡ Hızlı: hap bilgiler (dinlendi: true sonuna kadar okundu; sureSn)",
-      "ara-soru": "⚡ Hızlı: animasyon bölümünün ortasında 'dur, göster' (izBolum, soru, sonuc: 1 doğru yere dokundu, 0 yanlış; tek hak, puana yazılmaz; sureSn: soru görününce dokunana kadar geçen süre — uzunsa dalmış olabilir; cagri: true → 10 sn dokunmayınca robot bir kez yeniden seslendi)",
+      "ara-soru": "⚡ Hızlı: animasyon bölümünün ortasında 'dur, göster' (izBolum, soru, sonuc: 1 doğru yere dokundu, 0 yanlış; tek hak, puana yazılmaz; sureSn: soru görününce dokunana kadar geçen süre — uzunsa dalmış olabilir; cagri: true → 10 sn dokunmayınca robot bir kez yeniden seslendi); kart: true → animasyonsuz konuda kart okunurken 'cümlede göster' (kavram, cevap: dokunduğu parça)",
       "hap-bosluk": "⚡ Hızlı: hap bilgide boşluklu cümle (soru, cevap, sonuc: 1 doğru, 0 yanlış; tek hak, puana yazılmaz; sureSn: sıra o cümleye gelince seçene kadar; cagri: robot yeniden seslendi)", "hap-atla": "⚡ Hızlı: hap bilgide boşluk doldurmadan geçti (kalan)",
       "hizli-basla": "Konudaki 🎬 Hızlı Tekrar başladı (izBolum: başladığı bölüm, toplam)", "hizli-bitti": "Hızlı Tekrar bitti (toplam: cevaplanan bölüm sorusu, ilk: ilk seferde doğru, sureSn)",
       "izle-klip": "İzle'li konunun kavram kartında \"Animasyonda izle\" ile o kavramın animasyon parçasını izledi (kavram, izBolum)",
@@ -6209,7 +6209,7 @@
 
   // İzle'li konuda bilgi kartı: Kuark kartı cümle cümle okur, okunan cümle sarı. İlk okumada Devam okuma bitince açılır
   // (bekleme çubuğunun yerine; Öğren bir kez bittiyse beklemez). Dokunuşla gelinmediyse (sayfa yenilendi) ses düğmesine ("Dinlemek için dokun") dokunulur.
-  function kartOkuKur(stage, d, k, next, ileri, oto) {
+  function kartOkuKur(stage, d, k, next, ileri, oto, ara) {   // ara: kart içinde "cümlede göster" (⚡ Hızlı, kartAra)
     const okKey = key("kart-okundu:" + S.konu), okundu = store.get(okKey, {}), kilit = !okundu[k.ad] && !store.get(key("ogren-bitti:" + S.konu), false) && !document.body.classList.contains("sinif");
     if (izSayi(d)) izKare($("#izKare", stage), S.konu, d, k);
     const L = kartCumleler(k), btn = $("[data-kart-oku]", stage);
@@ -6246,8 +6246,9 @@
         if (!stage.isConnected || c !== calisma) return;
         isle(i);
         if (i >= L.length) { btn.classList.remove("okuyor"); acKilit(); return; }
-        SES.konus(L[i], { bitti: () => { i++; tek(); } });
+        SES.konus(L[i], { bitti: () => { i++; if (ara && !ara.oldu() && c === calisma && stage.isConnected && i === ara.sonra) { isle(-1); return ara.goster(() => tek(), true); } tek(); } });
       };
+      if (ara) ara.gizle();
       tek();
     };
     btn.onclick = () => {
@@ -7712,11 +7713,18 @@
         onBitti: x => { KAYIT.olay("film-bitti", { sureSn: x.sure }); bitir(p); sonDugme(p, $(".iz-son", box)); } });
     }
     function kartAdim(p, oto) {
-      const i = A[p].k, k = d.kavramlar[i], q = qd[p] = qd[p] || { wrong: [], result: undefined };
-      box.innerHTML = bilgiKartHTML(d, i, nav(k.soru ? "Anladım, soru gelsin" : ileriAd()));
-      const sonra = () => k.soru ? soru() : (bitir(p), git(p + 1));
+      const i = A[p].k, hz = ((d.hizli || {}).kart || {})[d.kavramlar[i].ad] || {}, k = hz.ek === undefined ? d.kavramlar[i] : { ...d.kavramlar[i], ek: hz.ek };   // Hızlı'da kaynak notları (kitap dışı, s. … sorar) okunmaz
+      const q = qd[p] = qd[p] || { wrong: [], result: undefined };
+      box.innerHTML = bilgiKartHTML({ ...d, kavramlar: d.kavramlar.map((x, j) => j === i ? k : x) }, i, nav(k.soru ? "Anladım, soru gelsin" : ileriAd()));
+      const ara = araAcik && hz.ara && !q.ara && !st.b.includes(p) ? kartAra(k, hz.ara, () => { q.ara = true; }) : null; let gec = false;
+      const devam = () => k.soru ? soru() : (bitir(p), git(p + 1));
+      const sonra = () => {   // ses kapalıysa cümle, kart okunduktan sonra gelir; ekrandaki soru bir kez hatırlatılır, ikinci dokunuşta geçilir
+        if (!ara || ara.oldu()) return devam();
+        if (ara.acik()) { if (gec) return devam(); gec = true; return ara.salla(); }
+        if (kartOkuVar(d) && store.get("ela7:kartSes", true) !== false) return devam();
+        ara.goster(devam, false); };
       navBagla(sonra);
-      if (kartOkuVar(d)) kartOkuKur(box, d, k, $("[data-hk-ileri]", box), sonra, oto);
+      if (kartOkuVar(d)) kartOkuKur(box, d, k, $("[data-hk-ileri]", box), sonra, oto, ara);
       function soru() {
         SES.dur(); box.innerHTML = `<div class="stage"><div class="kicker">Soru · ${esc(k.ad)}</div><div class="hk-soru">${questionHTML(k.soru)}</div>${nav(ileriAd())}</div>`;
         navBagla(() => git(p + 1)); $("[data-hk-geri]", box).disabled = false; $("[data-hk-geri]", box).onclick = () => kartAdim(p, true);
@@ -7725,11 +7733,34 @@
           onDone: r => { results.set(k.ad, r); if (!(p in st.s)) st.s[p] = r; bitir(p); ile.disabled = false; } });
       }
     }
-    // Boşluklu hap (izle verisinde `hap: [{i, c: "… {doğru|çeldirici} …"}]`): robot boşluğa kadar okur, kelimeyi Ela seçer, sonra cümlenin tamamı okunur. Tek hak, puana yazılmaz.
+    // "Cümlede göster" (animasyonsuz konu; 25 Aralık 2026, ilk Türkçe 3. tema): robot kartı okurken durur, Ela az önce anlatılanı bir cümlede dokunarak gösterir.
+    // Veri: d.hizli.kart[kavram].ara = {yer: "a" (açıklamadan sonra) | "e" (kart bitince), soru, cumle: "… {+doğru} … {öbür} …", yanlis?}. Tek hak, puana yazılmaz.
+    function kartAra(k, a, bitince) {
+      const say = s => s ? sesCumleler(s).length : 0; let kutu = null, oldu = false, bekle = 0;
+      const gizle = () => { clearTimeout(bekle); if (kutu) kutu.remove(); kutu = null; $(".info-grid", box) && $(".info-grid", box).classList.remove("ka-soluk"); };
+      const goster = (cb, sesli) => {
+        gizle(); const t1 = simdi(), g = $(".info-grid", box); let cagri = false; g.classList.add("ka-soluk");
+        kutu = document.createElement("div"); kutu.className = "iz-ara kart-ara";
+        kutu.innerHTML = `<div class="ka-soru"><b>✋ Sıra sende</b><span>${rx(a.soru)}</span></div><p class="ka-cumle">${esc(a.cumle).replace(/\n/g, "<br>").replace(/\{(\+?)([^}]+)\}/g, (m, d, t) => `<button type="button" data-ka="${d ? 1 : 0}">${t}</button>`)}</p><div class="ka-geri" aria-live="polite"></div>`;
+        g.after(kutu); kutu.scrollIntoView({ block: "nearest", behavior: "smooth" });
+        const benim = kutu, konus = (t, fn) => sesli ? SES.konus(t, { bitti: fn }) : setTimeout(fn, 1800);
+        if (sesli) SES.konus(a.soru, { bitti: () => { if (kutu === benim && !oldu) bekle = setTimeout(() => { if (kutu === benim && !oldu && benim.isConnected) { cagri = true; SES.konus(araCagri(a)); } }, 10000); } });
+        $$("[data-ka]", kutu).forEach(b => b.onclick = () => {
+          if (oldu) return; oldu = true; clearTimeout(bekle); bitince(); const dogru = b.dataset.ka === "1", h = $("[data-ka='1']", kutu);
+          const t = dogru ? "Evet, burası! Dikkatle dinliyorsun." : `Burası değil. ${a.yanlis || "Bak, doğrusu burası."}`;
+          h.classList.add("dogru"); if (!dogru) b.classList.add("yanlis"); kutu.classList.add("bitti", dogru ? "dogru" : "yanlis"); $(".ka-geri", kutu).textContent = `${dogru ? "✓" : "👉"} ${t}`;
+          KAYIT.olay("ara-soru", { kavram: k.ad, kart: true, soru: a.soru, cevap: b.textContent, sonuc: dogru ? 1 : 0, sureSn: +((simdi() - t1) / 1000).toFixed(1), cagri });
+          konus(t, () => setTimeout(() => { if (!benim.isConnected) return; g.classList.remove("ka-soluk"); cb(); }, 400));
+        });
+      };
+      return { sonra: 1 + say(k.aciklama) + (a.yer === "e" ? say(k.ek) : 0), oldu: () => oldu, acik: () => !!kutu, goster, gizle, salla: () => ogSalla(kutu) };
+    }
+    // Boşluklu hap (izle verisinde ya da animasyonsuz konuda d.hizli içinde `hap: [{i, c: "… {doğru|çeldirici} …"}]`): robot boşluğa kadar okur, kelimeyi Ela seçer, sonra cümlenin tamamı okunur. Tek hak, puana yazılmaz.
     function hapAdim(p, oto) {
       const L = d.akildaKalsin, h0 = simdi(), sesli = () => ayar().kartOku !== false && store.get("ela7:kartSes", true) !== false;
       const B = {}, cv = qd[p] = qd[p] || {};   // B: madde sırası → {on, son, sec, dogru}; cv: verilen cevaplar
-      if (araAcik && V && V.hap && !st.b.includes(p)) V.hap.forEach(h => { const m = /^(.*)\{([^}]+)\}(.*)$/.exec(h.c); if (m && L[h.i] !== undefined) { const o = m[2].split("|"); B[h.i] = { on: m[1], son: m[3], sec: shuffle(o), dogru: o[0] }; } });
+      const HB = (V && V.hap) || (d.hizli || {}).hap;
+      if (araAcik && HB && !st.b.includes(p)) HB.forEach(h => { const m = /^(.*)\{([^}]+)\}(.*)$/.exec(h.c); if (m && L[h.i] !== undefined) { const o = m[2].split("|"); B[h.i] = { on: m[1], son: m[3], sec: shuffle(o), dogru: o[0] }; } });
       const bos = i => B[i] && !(i in cv), kalan = () => Object.keys(B).filter(bos).length;
       const satir = i => bos(i) ? `<div class="hap-bos" data-hap-bos="${i}"><i aria-hidden="true">${i + 1}</i><span>${rx(B[i].on)}<b class="hap-yer">?</b>${rx(B[i].son)}</span><span class="hap-sec">${B[i].sec.map(o => `<button type="button" data-hs="${esc(o)}">${esc(o)}</button>`).join("")}</span></div>`
         : `<button type="button" data-hap="${i}"><i aria-hidden="true">${i + 1}</i><span>${B[i] ? `${rx(B[i].on)}<b class="hap-kelime${cv[i] ? "" : " gosterildi"}">${esc(B[i].dogru)}</b>${rx(B[i].son)}` : rx(L[i])}</span></button>`;
@@ -10333,7 +10364,7 @@
            ["hedefliTekrar", "Testten sonra hedefli kısa tekrar", "Konu testinde ilk denemede tamamlanma eşiğinin altında kalınca yalnız yanlış yapılan kavramların kartları gösterilir; okuduktan sonra testi yeniden çözer."],
            ["hataDur", "Yanlıştan sonra açıklamayı okut", "Cevabı gösterilen yanlışta (Test, Tarama, Sınav Provası) ilerleme düğmesi açıklamanın uzunluğuna göre 5–12 sn kapalı kalır; Ela “Neden yanlış yaptın?” sorusunu cevaplayınca geçer."],
            ["kuarkIsaret", "Animasyonda robot anlattığı yeri işaret etsin", "İzle adımında ders robotu (ör. Kuark) anlattığı organın yanına süzülüp onu gösterir; soru gelince köşesine döner. Dikkatini dağıtıyorsa kapat."],
-           ["araSoru", "Hızlı'da ara sorular (dur, göster)", "Animasyon bölümünün ortasında durup az önce anlatılan yere dokunmasını ister; hap bilgide iki kelimeyi Ela tamamlar. Tek hak, puana yazılmaz. Sıkıyorsa kapat. Şimdilik yalnız Fen “Kalp, Damarlar ve Kan Dolaşımı” konusunda."],
+           ["araSoru", "Hızlı'da ara sorular (dur, göster)", "Animasyon bölümünün ortasında durup az önce anlatılan yere dokunmasını ister; hap bilgide iki kelimeyi Ela tamamlar. Tek hak, puana yazılmaz. Sıkıyorsa kapat. Animasyonsuz konuda (Türkçe) robot kartı okurken durur, Ela bir cümlede dokunur."],
            ["kartOku", "Kavram kartlarını robot okusun", "Öğren'de her kavram kartını dersin robotu sesli okur, okunan cümle sarı olur; ilk okumada “Devam” okuma bitince açılır (Öğren bir kez bittiyse beklemez). İzle'li konularda her zaman açık. Kapalıysa eski düzen: “Dinle” düğmesi ve (açıksa) okuma beklemesi."],
            ["sinavAnlik", "Sınav Provası'nda cevabı hemen göster", "Açıksa her sorudan sonra doğru mu yanlış mı ve açıklaması görünür. Kapalıysa okuldaki gibi sonuçlar sınavın sonunda; yanlışlar sonuç sayfasında tek tek incelenir. Yeni başlayan provada geçerli olur."]].map(([k, a, t]) => `<label class="rp-sw"><input type="checkbox" data-ayar="${k}" ${ay[k] ? "checked" : ""} ${ayarKilit ? "disabled" : ""}><span><b>${a}</b><small>${t}</small></span></label>`).join("")}
       </div>
