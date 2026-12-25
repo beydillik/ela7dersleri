@@ -86,3 +86,4 @@ IZLE = {
         "Molekül Modeli": {"bolum": 1, "kadar": 4, "vurgu": ["e-ayni"], "klip": [3, 5]},
     },
 }
+IZLE["sesHazir"] = True   # Kemal animasyonu onayladı (25 Aralık 2026)

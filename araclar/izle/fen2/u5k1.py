@@ -97,3 +97,4 @@ IZLE = {
         "Katman": {"bolum": 2, "kadar": 4, "vurgu": ["kat", "l-kat"], "klip": [2, 5]},
     },
 }
+IZLE["sesHazir"] = True   # Kemal animasyonu onayladı (25 Aralık 2026)

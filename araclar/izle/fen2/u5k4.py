@@ -96,3 +96,4 @@ IZLE = {
         "Su ve Karbon Dioksit": {"bolum": 2, "kadar": 3, "vurgu": ["su", "co2"], "klip": [1, 3]},
     },
 }
+IZLE["sesHazir"] = True   # Kemal animasyonu onayladı (25 Aralık 2026)

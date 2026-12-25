@@ -90,3 +90,4 @@ IZLE = {
         "Hipotez ve Teori": {"bolum": 3, "kadar": 5, "vurgu": ["k-hip", "k-teo"], "klip": [2, 6]},
     },
 }
+IZLE["sesHazir"] = True   # Kemal animasyonu onayladı (25 Aralık 2026)
