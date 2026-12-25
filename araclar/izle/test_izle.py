@@ -47,7 +47,7 @@ with sync_playwright() as pw:
     if LISTE:
         page.route(f"**/{KOD}/ses/liste.json", lambda r: r.fulfill(body=json.dumps(LISTE), content_type="application/json"))
         page.route(f"**/{KOD}/ses/*.mp3", lambda r: (mp3.append(r.request.url), r.fulfill(status=404, body="")))
-    page.add_init_script(SES + "localStorage.setItem('ela7:ayar', JSON.stringify({mod:'ozel', sikBekle:true, oyunKilit:true, ogrenKilit:true, hataDur:true, kartBekle:true, tamamEsik:75}));")
+    page.add_init_script(SES + "localStorage.setItem('ela7:ayar', JSON.stringify({mod:'ozel', gorunum:'detayli', sikBekle:true, oyunKilit:true, ogrenKilit:true, hataDur:true, kartBekle:true, tamamEsik:75}));")
     # Konunun önünde beceri yoksa Öğren "Hazır mısın?" ile başlar (ör. mat1 u2k2); bu test İzle'yi sınar: hazırlığı olmayan konu dosyası verilir
     _kd = json.load(open(f"public/{KOD}/konular/{KONU}.json", encoding="utf-8")); _kd.pop("hazirlik", None)
     page.route(f"**/{KOD}/konular/{KONU}.json", lambda r: r.fulfill(body=json.dumps(_kd, ensure_ascii=False), content_type="application/json"))

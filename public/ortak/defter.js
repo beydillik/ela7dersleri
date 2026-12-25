@@ -7595,14 +7595,16 @@
   const GOR_YEREL = "ela7:gorunum-el";
   const GORUNUM_SECENEK = [["hizli", "⚡ Hızlı", "Konular kısa akışla açılır: animasyon ya da sesli kartlar, hap bilgi, kısa oyun, sonra ödev."],
     ["detayli", "📖 Detaylı", "Konular sekmeli hâliyle açılır: Öğren, Konuya Bak, Tekrar, Test."]];
-  const gorunum = () => { const v = ayar().gorunum, y = store.get(GOR_YEREL, null); return y && y.imza === v && ["hizli", "detayli"].includes(y.v) ? y.v : v; };
+  // Dersin açılış görünümü (ders.json "gorunum": 2. dönem dersleri önce yalnız Hızlı için hazırlanır; 25 Aralık 2026): veli seçmediyse bağlı olmayan cihazda da bu gelir.
+  const gorunumVars = () => { const sec = (store.get("ela7:ayar", {}) || {}).gorunum; return !["hizli", "detayli"].includes(sec) && S.ders && S.ders.gorunum || ayar().gorunum; };
+  const gorunum = () => { const v = gorunumVars(), y = store.get(GOR_YEREL, null); return y && y.imza === v && ["hizli", "detayli"].includes(y.v) ? y.v : v; };
   const gorunumHTML = v => `<div class="gor-sec" role="group" aria-label="Görünüm">${GORUNUM_SECENEK.map(([k, a, t]) => `<button type="button" data-gor="${k}" aria-pressed="${k === v}" title="${esc(t)}">${a}</button>`).join("")}</div>`;
   // Sol menü hangi görünümü gösteriyor (24 Aralık 2026, Kemal: Hızlı seçiliyken menüde yalnız Hızlı'nın başlıkları dursun). Düğme menünün üstünde;
   // menü kapalıyken (dar ekran, dar şerit) konu başlığında da görünür. Ara Durak Detaylı menüdedir.
   const menuGor = () => document.body.classList.contains("sinif") ? "detayli" : S.gorMenu || gorunum();
   function gorunumSec(v) {
     if (menuGor() === v) return;
-    SES.dur(); store.set(GOR_YEREL, { v, imza: ayar().gorunum }); KAYIT.olay("gorunum", { secim: v }); S.gorMenu = v;
+    SES.dur(); store.set(GOR_YEREL, { v, imza: gorunumVars() }); KAYIT.olay("gorunum", { secim: v }); S.gorMenu = v;
     S.hizliAc = null; S.detayAc = null;
     if (S.data && !isDurak(S.data) && S.data.id === S.konu) renderKonu(konuNoOf(S.konu));
     renderNav();

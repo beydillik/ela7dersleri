@@ -44,7 +44,7 @@ with sync_playwright() as pw:
     b = pw.chromium.launch(); ctx = b.new_context(viewport={"width": 1366, "height": 768}); p = ctx.new_page(); hata = []
     p.on("console", lambda m: hata.append(m.text) if m.type == "error" and "ERR_" not in m.text and "404" not in m.text else None); p.on("pageerror", lambda e: hata.append("PAGEERROR " + str(e)))
     p.route("**/fonts.g*/**", lambda r: r.abort()); p.route(f"**/{KOD}/ses/*", lambda r: r.fulfill(status=404, body="")); p.add_init_script(SES)
-    p.add_init_script("try { if (!localStorage.getItem('ela7:ayar')) localStorage.setItem('ela7:ayar', JSON.stringify({ogrenKilit: true, sikBekle: false})) } catch (e) {}")
+    p.add_init_script("try { if (!localStorage.getItem('ela7:ayar')) localStorage.setItem('ela7:ayar', JSON.stringify({gorunum: 'detayli', ogrenKilit: true, sikBekle: false})) } catch (e) {}")
     ac(p, KONU); p.wait_for_selector(".tab")
     ok("Bağlı olmayan cihazda Detaylı açılır, sekmeler yerinde", p.is_visible("[data-tab=ogren]") and p.get_attribute("#yan [data-gor=detayli]", "aria-pressed") == "true")
     p.click("[data-tab=test]"); ok("Öğren de Hızlı da bitmeden Test kilitli", "Önce Öğren" in p.inner_text("#panel"))

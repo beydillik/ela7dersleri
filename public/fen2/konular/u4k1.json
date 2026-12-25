@@ -1,0 +1,274 @@
+{
+ "id": "u4k1",
+ "unite": "4. Ünite: Işığın Kırılması ve Mercekler",
+ "baslik": "Işığın Kırılması",
+ "sayfalar": "s. 15–18",
+ "giris": "Su dolu bardaktaki kalem neden kırık görünür? Göldeki balıklar neden yüzeye yakın durur gibidir? Bu konuda ışığın kırılmasını, gelen ve kırılan ışını, normali ve açıları öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Işığın Kırılması",
+   "renk": "#ff9f5a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,62 V98 A22,22 0 0 0 22,120 H98 A22,22 0 0 0 120,98 V62 Z' fill='#2673b4'/><path d='M0,62 H120' stroke='#bfe6ff' stroke-width='2'/><path d='M17.1,26.0 L60,62' fill='none' stroke='#ffd166' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M44.5,49.0 L36.1,46.6 L40.6,41.2 Z' fill='#ffd166'/><path d='M60,62 L90.0,104.5' fill='none' stroke='#ff9f5a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M79.4,89.5 L71.9,84.9 L77.6,80.9 Z' fill='#ff9f5a'/></svg>",
+   "aciklama": "Işığın, yoğunluğu farklı bir saydam ortama geçerken doğrultu ve hız değiştirmesine ışığın kırılması denir.",
+   "ek": "Su dolu bardaktaki kalem bu yüzden kırılmış gibi görünür.",
+   "akilda": "Doğrultu ve hız değişir",
+   "soru": {
+    "soru": "Işık hangi durumda kırılır?",
+    "secenekler": [
+     "Aynı ortamda ilerlerken",
+     "Eğik gelip başka bir saydam ortama geçerken",
+     "Karanlıkta kalınca"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartta ışığın nereye geçtiği yazıyor.",
+    "aciklama": "Işık, yoğunluğu farklı bir saydam ortama eğik geçerken kırılır. (s. 18)"
+   }
+  },
+  {
+   "ad": "Yüzeyin Normali",
+   "renk": "#6c7bd9",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,62 V98 A22,22 0 0 0 22,120 H98 A22,22 0 0 0 120,98 V62 Z' fill='#2673b4'/><path d='M0,62 H120' stroke='#bfe6ff' stroke-width='2'/><path d='M60,12 L60,112' fill='none' stroke='#fff' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='4 4'/><text x='70' y='20' font-size='13' font-weight='700' fill='#fff' text-anchor='start' font-family='sans-serif'>N</text><path d='M60,52 L70,52 L70,62' fill='none' stroke='#ffd166' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+   "aciklama": "Işının yüzeye değdiği yerden dik çizildiği varsayılan kesikli çizgidir.",
+   "ek": "Kısaca N harfiyle gösterilir.",
+   "akilda": "Dik kesikli çizgi",
+   "soru": {
+    "soru": "Normal, yüzeye göre nasıl çizilir?",
+    "secenekler": [
+     "Yüzeye dik",
+     "Yüzeye paralel",
+     "Yüzeyin üstüne yatık"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesinde “dik” mi “yatık” mı yazıyor?",
+    "aciklama": "Normal, yüzeye 90 derecelik açıyla, dik çizilir. (s. 18)"
+   }
+  },
+  {
+   "ad": "Gelen Işın",
+   "renk": "#c99a06",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,62 V98 A22,22 0 0 0 22,120 H98 A22,22 0 0 0 120,98 V62 Z' fill='#2673b4'/><path d='M0,62 H120' stroke='#bfe6ff' stroke-width='2'/><path d='M60,12 L60,112' fill='none' stroke='#fff' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='4 4'/><path d='M17.1,26.0 L60,62' fill='none' stroke='#ffd166' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M44.5,49.0 L36.1,46.6 L40.6,41.2 Z' fill='#ffd166'/></svg>",
+   "aciklama": "Bir saydam ortamdan gelip farklı bir saydam ortama ulaşan ışındır.",
+   "ek": "Havadan suya geçişte gelen ışın havadadır.",
+   "akilda": "Yüzeye ulaşan",
+   "soru": {
+    "soru": "Lazer havada, su altta. Gelen ışın hangi ortamdadır?",
+    "secenekler": [
+     "Suda",
+     "Havada",
+     "İkisinde de"
+    ],
+    "dogru": 1,
+    "ipucu": "Işın nereden yola çıkıyor?",
+    "aciklama": "Işın havadan gelip suya ulaşıyor; gelen ışın havadadır. (s. 18)"
+   }
+  },
+  {
+   "ad": "Kırılan Işın",
+   "renk": "#e07b39",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,62 V98 A22,22 0 0 0 22,120 H98 A22,22 0 0 0 120,98 V62 Z' fill='#2673b4'/><path d='M0,62 H120' stroke='#bfe6ff' stroke-width='2'/><path d='M60,12 L60,112' fill='none' stroke='#fff' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='4 4'/><path d='M60,62 L90.0,104.5' fill='none' stroke='#ff9f5a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M79.4,89.5 L71.9,84.9 L77.6,80.9 Z' fill='#ff9f5a'/></svg>",
+   "aciklama": "Yoğunluğu farklı saydam ortama geçerken doğrultu değiştiren ışındır.",
+   "ek": "Havadan suya geçişte kırılan ışın sudadır.",
+   "akilda": "Yön değiştirip giden",
+   "soru": {
+    "soru": "Öbür ortama geçerken doğrultu değiştiren ışının adı nedir?",
+    "secenekler": [
+     "Kırılan ışın",
+     "Gelen ışın",
+     "Normal"
+    ],
+    "dogru": 0,
+    "ipucu": "Doğrultu değiştirmek, kırılmak demektir.",
+    "aciklama": "Doğrultu değiştiren ışın, kırılan ışındır. (s. 18)"
+   }
+  },
+  {
+   "ad": "Gelme Açısı",
+   "renk": "#d6517d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,62 V98 A22,22 0 0 0 22,120 H98 A22,22 0 0 0 120,98 V62 Z' fill='#2673b4'/><path d='M0,62 H120' stroke='#bfe6ff' stroke-width='2'/><g ><path d='M60,62 L41.6,46.6 A24,24 0 0 1 60.0,38.0 Z' fill='#ff8fb1' fill-opacity='.45' stroke='#ff8fb1' stroke-width='2'/></g><path d='M60,12 L60,112' fill='none' stroke='#fff' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='4 4'/><path d='M17.1,26.0 L60,62' fill='none' stroke='#ffd166' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M44.5,49.0 L36.1,46.6 L40.6,41.2 Z' fill='#ffd166'/></svg>",
+   "aciklama": "Gelen ışın ile yüzeyin normali arasındaki açıdır.",
+   "ek": "Su yüzeyi ile ışın arasındaki açı değildir.",
+   "akilda": "İlk ortamdaki açı",
+   "soru": {
+    "soru": "Gelme açısı hangi ikisinin arasındadır?",
+    "secenekler": [
+     "Gelen ışın ile su yüzeyi",
+     "Kırılan ışın ile su yüzeyi",
+     "Gelen ışın ile normal"
+    ],
+    "dogru": 2,
+    "ipucu": "Açılar yüzeyden değil, kesikli çizgiden ölçülür.",
+    "aciklama": "Gelme açısı, gelen ışın ile normal arasındadır. (s. 18)"
+   }
+  },
+  {
+   "ad": "Kırılma Açısı",
+   "renk": "#7d5bd0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,62 V98 A22,22 0 0 0 22,120 H98 A22,22 0 0 0 120,98 V62 Z' fill='#2673b4'/><path d='M0,62 H120' stroke='#bfe6ff' stroke-width='2'/><g ><path d='M60,62 L60.0,90.0 A28,28 0 0 0 76.1,84.9 Z' fill='#b79bff' fill-opacity='.45' stroke='#b79bff' stroke-width='2'/></g><path d='M60,12 L60,112' fill='none' stroke='#fff' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='4 4'/><path d='M60,62 L90.0,104.5' fill='none' stroke='#ff9f5a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M79.4,89.5 L71.9,84.9 L77.6,80.9 Z' fill='#ff9f5a'/></svg>",
+   "aciklama": "Kırılan ışın ile yüzeyin normali arasındaki açıdır.",
+   "ek": "Işının geçtiği ikinci ortamda oluşur.",
+   "akilda": "İkinci ortamdaki açı",
+   "soru": {
+    "soru": "Işık havadan suya geçti. Kırılma açısı nerede oluşur?",
+    "secenekler": [
+     "Suda",
+     "Havada",
+     "Lazerin içinde"
+    ],
+    "dogru": 0,
+    "ipucu": "Kırılan ışın hangi ortamda ilerliyor?",
+    "aciklama": "Kırılan ışın sudadır; kırılma açısı da suda oluşur. (s. 18)"
+   }
+  },
+  {
+   "ad": "Görünen Yer",
+   "renk": "#2a8f8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,62 V98 A22,22 0 0 0 22,120 H98 A22,22 0 0 0 120,98 V62 Z' fill='#2673b4'/><path d='M0,62 H120' stroke='#bfe6ff' stroke-width='2'/><g ><g transform='translate(62 98) scale(1 1)' opacity='1'><path d='M14,0 L28,-10 L25,0 L28,10 Z' fill='#ffb03a'/><ellipse rx='18' ry='10' fill='#ffb03a'/><path d='M-2,-9 Q4,-17 9,-7 Z' fill='#e07f1f'/><circle cx='-10' cy='-2' r='2.6' fill='#fff'/><circle cx='-10.6' cy='-2' r='1.3' fill='#1b2340'/><path d='M-3,-5 Q1,0 -3,5' fill='none' stroke='#e07f1f' stroke-width='1.3'/></g></g><g ><g transform='translate(62 78) scale(1 1)' opacity='0.45'><path d='M14,0 L28,-10 L25,0 L28,10 Z' fill='#ffb03a'/><ellipse rx='18' ry='10' fill='#ffb03a'/><path d='M-2,-9 Q4,-17 9,-7 Z' fill='#e07f1f'/><circle cx='-10' cy='-2' r='2.6' fill='#fff'/><circle cx='-10.6' cy='-2' r='1.3' fill='#1b2340'/><path d='M-3,-5 Q1,0 -3,5' fill='none' stroke='#e07f1f' stroke-width='1.3'/></g></g><text x='60' y='34' font-size='11' font-weight='700' fill='#f5f6fa' text-anchor='middle' font-family='sans-serif'>yakın görünür</text></svg>",
+   "aciklama": "Işık kırıldığı için cisimleri gerçekte oldukları yerden farklı bir yerde görürüz.",
+   "ek": "Havadan bakan, sudaki cismi daha yakında görür. Sudan bakan ise havadaki cismi daha uzakta görür.",
+   "akilda": "Gerçek konumdan farklı",
+   "soru": {
+    "soru": "Suyun içindeki dalgıç, iskeledeki balıkçıyı nasıl görür?",
+    "secenekler": [
+     "Olduğundan daha yakında",
+     "Tam olduğu yerde",
+     "Olduğundan daha uzakta"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın son cümlesinde sudan bakan kişi anlatılıyor.",
+    "aciklama": "Sudan havaya bakan dalgıç, balıkçıyı olduğundan daha uzakta görür. (s. 18)"
+   }
+  }
+ ],
+ "gruplar": [
+  {
+   "soru": "Çizgi mi, açı mı?",
+   "kutular": [
+    {
+     "etiket": "Çizgi ya da ışın",
+     "uyeler": [
+      "Yüzeyin Normali",
+      "Gelen Işın",
+      "Kırılan Işın"
+     ]
+    },
+    {
+     "etiket": "Açı",
+     "uyeler": [
+      "Gelme Açısı",
+      "Kırılma Açısı"
+     ]
+    }
+   ]
+  }
+ ],
+ "akildaKalsin": [
+  "Işık, başka bir saydam ortama geçerken doğrultu ve hız değiştirir.",
+  "Normal, yüzeye dik çizilen kesikli çizgidir; N harfiyle gösterilir.",
+  "Gelen ışın yüzeye ulaşır, kırılan ışın öbür ortamda ilerler.",
+  "Gelme açısı ve kırılma açısı normale göre ölçülür.",
+  "Balıkçı dalgıcı daha yakında, dalgıç balıkçıyı daha uzakta görür."
+ ],
+ "sorular": [
+  {
+   "soru": "Çay bardağındaki kaşık, bardağın dışından bakınca neden kırık görünür?",
+   "secenekler": [
+    "Çay sıcak olduğu için",
+    "Kaşıktan gelen ışık ortam değiştirirken kırıldığı için",
+    "Kaşık çayın içinde eğildiği için"
+   ],
+   "dogru": 1,
+   "ipucu": "Suyun içindeki cisimden gelen ışınları düşün.",
+   "aciklama": "Kaşıktan gelen ışınlar başka bir saydam ortama geçerken kırılır. (s. 15, 18)",
+   "kavram": "Işığın Kırılması"
+  },
+  {
+   "soru": "Bir ışın havadan suya eğik geçiyor. Işının neleri değişir?",
+   "secenekler": [
+    "Doğrultusu ve hızı",
+    "Yalnız hızı",
+    "Yalnız doğrultusu"
+   ],
+   "dogru": 0,
+   "ipucu": "Kırılmanın tanımında iki şey sayılıyor.",
+   "aciklama": "Işık kırılırken hem doğrultusu hem hızı değişir. (s. 18)",
+   "kavram": "Işığın Kırılması"
+  },
+  {
+   "soru": "Şekilde K ışını havadan geliyor, L ışını suda ilerliyor. Kırılan ışın hangisidir?",
+   "secenekler": [
+    "K",
+    "N",
+    "L"
+   ],
+   "dogru": 2,
+   "ipucu": "Kırılan ışın, öbür ortama geçtikten sonraki ışındır.",
+   "aciklama": "Işın suya geçince doğrultu değiştirmiş; kırılan ışın L’dir. (s. 18)",
+   "kavram": "Kırılan Işın",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Hava ve su arasında ışının yolu' style='max-width:380px;width:100%'><rect width='300' height='180' rx='16' fill='#2f3f74'/><path d='M0,90 V164 A16,16 0 0 0 16,180 H284 A16,16 0 0 0 300,164 V90 Z' fill='#2673b4'/><path d='M0,90 H300' stroke='#bfe6ff' stroke-width='2'/><text x='12' y='82' font-size='11' font-weight='700' fill='#c9d3f2' text-anchor='start' font-family='sans-serif'>HAVA</text><text x='12' y='106' font-size='11' font-weight='700' fill='#e6f5ff' text-anchor='start' font-family='sans-serif'>SU</text><path d='M150,14 L150,170' fill='none' stroke='#fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='5 5'/><text x='160' y='22' font-size='13' font-weight='700' fill='#fff' text-anchor='start' font-family='sans-serif'>N</text><path d='M77.2,28.9 L150,90' fill='none' stroke='#ffd166' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M119.0,64.0 L107.2,60.5 L113.5,53.0 Z' fill='#ffd166'/><path d='M150,90 L200.7,161.9' fill='none' stroke='#ffd166' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M181.9,135.3 L171.5,128.9 L179.5,123.3 Z' fill='#ffd166'/><text x='75.2' y='50.9' font-size='14' font-weight='700' fill='#f5f6fa' text-anchor='middle' font-family='sans-serif'>K</text><text x='216.7' y='157.9' font-size='14' font-weight='700' fill='#f5f6fa' text-anchor='middle' font-family='sans-serif'>L</text></svg>"
+  },
+  {
+   "soru": "Şekildeki N çizgisi neyi gösterir?",
+   "secenekler": [
+    "Su yüzeyini",
+    "Yüzeyin normalini",
+    "Kırılan ışını"
+   ],
+   "dogru": 1,
+   "ipucu": "Kesikli ve yüzeye dik çizilmiş.",
+   "aciklama": "Yüzeye dik çizilen kesikli çizgi, yüzeyin normalidir. (s. 18)",
+   "kavram": "Yüzeyin Normali",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Hava ve su arasında ışının yolu' style='max-width:380px;width:100%'><rect width='300' height='180' rx='16' fill='#2f3f74'/><path d='M0,90 V164 A16,16 0 0 0 16,180 H284 A16,16 0 0 0 300,164 V90 Z' fill='#2673b4'/><path d='M0,90 H300' stroke='#bfe6ff' stroke-width='2'/><text x='12' y='82' font-size='11' font-weight='700' fill='#c9d3f2' text-anchor='start' font-family='sans-serif'>HAVA</text><text x='12' y='106' font-size='11' font-weight='700' fill='#e6f5ff' text-anchor='start' font-family='sans-serif'>SU</text><path d='M150,14 L150,170' fill='none' stroke='#fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='5 5'/><text x='160' y='22' font-size='13' font-weight='700' fill='#fff' text-anchor='start' font-family='sans-serif'>N</text><path d='M77.2,28.9 L150,90' fill='none' stroke='#ffd166' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M119.0,64.0 L107.2,60.5 L113.5,53.0 Z' fill='#ffd166'/><path d='M150,90 L200.7,161.9' fill='none' stroke='#ffd166' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><path d='M181.9,135.3 L171.5,128.9 L179.5,123.3 Z' fill='#ffd166'/></svg>"
+  },
+  {
+   "soru": "“Gelme açısı, gelen ışın ile su yüzeyi arasındaki açıdır.” Bu cümlenin doğrusu hangisidir?",
+   "secenekler": [
+    "Gelen ışın ile normal arasındaki açıdır.",
+    "Kırılan ışın ile normal arasındaki açıdır.",
+    "Gelen ışın ile kırılan ışın arasındaki açıdır."
+   ],
+   "dogru": 0,
+   "ipucu": "Açıları yüzeyden değil, neden ölçüyorduk?",
+   "aciklama": "Gelme açısı, gelen ışın ile yüzeyin normali arasındadır. (s. 18)",
+   "kavram": "Gelme Açısı"
+  },
+  {
+   "soru": "Bir ışın sudan havaya çıkıyor. Kırılma açısı hangi ortamdadır?",
+   "secenekler": [
+    "Suda",
+    "Havada",
+    "Suyun dibinde"
+   ],
+   "dogru": 1,
+   "ipucu": "Önce kırılan ışının hangi ortamda ilerlediğini bul.",
+   "aciklama": "Işın havaya geçtiği için kırılan ışın ve kırılma açısı havadadır. (s. 18)",
+   "kavram": "Kırılma Açısı"
+  },
+  {
+   "soru": "Göl kenarındaki Merve, balıkları yüzeye yakın görüyor. Balıklar gerçekte nerededir?",
+   "secenekler": [
+    "Gördüğünden daha derinde",
+    "Gördüğü yerin üstünde",
+    "Tam gördüğü yerde"
+   ],
+   "dogru": 0,
+   "ipucu": "Havadan bakan kişi, sudaki cismi daha yakında görür.",
+   "aciklama": "Balıklar daha yakın görünür; gerçekte daha derindedirler. (s. 15, 18)",
+   "kavram": "Görünen Yer"
+  },
+  {
+   "soru": "Kovanın içindeki bilyeyi göremeyen Ali, kovaya su dolunca bilyeyi görüyor. Bunun nedeni nedir?",
+   "secenekler": [
+    "Bilyenin suda büyümesi",
+    "Bilyenin yukarı çıkması",
+    "Bilyeden gelen ışınların kırılıp göze ulaşması"
+   ],
+   "dogru": 2,
+   "ipucu": "Su eklenince ışınlar iki farklı ortamdan geçer.",
+   "aciklama": "Bilyeden gelen ışınlar sudan havaya geçerken kırılır ve göze ulaşır. (s. 18’deki bilgiyle)",
+   "kavram": "Işığın Kırılması"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
