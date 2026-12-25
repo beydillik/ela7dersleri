@@ -285,5 +285,44 @@
    "aciklama": "Paralel çizgilerin toplandığı ortak noktaya kaçma noktası denir. (s. 36)",
    "kavram": "Kaçma Noktası"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Ufuk Çizgisi": {
+    "ek": "Denize bakınca gökyüzü ile suyun birleştiği yeri düşün."
+   },
+   "Üç Görünüş": {
+    "ek": "İpucu: Nesneyi bir prizma gibi hayal edip çizersen işin kolaylaşır.",
+    "ara": {
+     "yer": "a",
+     "soru": "Üstten görünüşü çizen kim? Dokun.",
+     "cumle": "{Ali masanın ön ayaklarını çizdi}, {+Ece yalnız masanın yuvarlak yüzünü çizdi}, {Mert masanın yan ayaklarını çizdi}."
+    }
+   },
+   "Teknik Resim": {
+    "ara": {
+     "yer": "a",
+     "soru": "Teknik resim olan hangisi? Dokun.",
+     "cumle": "{bir tatil fotoğrafı} · {+bir pompanın parçalarını ve ölçülerini gösteren çizim} · {bir masal kahramanının resmi}"
+    }
+   },
+   "Perspektif": {
+    "ara": {
+     "yer": "e",
+     "soru": "Resimde en uzakta duran hangisi? Dokun.",
+     "cumle": "Yol boyunca {kocaman bir araba}, {orta boy bir araba} ve {+minicik bir araba} çizilmiş."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Teknik resim: üç boyutlu nesnenin {iki|üç} boyutlu çizimi."
+   },
+   {
+    "i": 3,
+    "c": "Önce ufuk çizgisi çizilir; çizgiler {kaçma noktasında|cismin içinde} buluşur."
+   }
+  ]
+ }
 }

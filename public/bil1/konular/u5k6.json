@@ -339,5 +339,57 @@
    "aciklama": "Program tanıtım kartı, afiş, broşür, video ve dijital sunumu sayar. (program)",
    "kavram": "Mimari Tasarımın Sunumu"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Çatı Tipleri": {
+    "ek": "Çatı yapının üst örtüsüdür; kar, yağmur, rüzgâr ve güneşe karşı korur.",
+    "aciklama": "Çatılar farklı biçimlerde yapılır. Beşik, düz, tek eğimli, piramit, kelebek ve M şekli bunlardandır."
+   },
+   "Temel": {
+    "ek": "Temel kirişi ve temel pabucu temelin parçalarıdır. Ağacın kökü gibi düşünebilirsin."
+   },
+   "Ev Planı": {
+    "ek": "Planlarda yatak odaları, banyo, mutfak, salon ve veranda görülür.",
+    "ara": {
+     "yer": "a",
+     "soru": "Ev planından öğrenilen bilgi hangisi? Dokun.",
+     "cumle": "{evin fiyatı} · {evde kimin oturduğu} · {+mutfağın salona açıldığı}"
+    }
+   },
+   "Kuş Bakışı Çizim": {
+    "ek": "Önce evin yapılacağı arazi coğrafi koşullara göre kuş bakışı çizilir, sonra ev bu arsanın üstüne yerleştirilir."
+   },
+   "Kolon ve Kiriş": {
+    "ek": "Kiriş, döşeme ve duvarlardan gelen yükü kolonlara iletir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Kolon gibi görev yapan hangisi? Dokun.",
+     "cumle": "Kampta {+çadırı ayakta tutan direkler}, {yumuşak bir minder} ve {bir fener} var."
+    }
+   },
+   "Mimari Tasarımın Sunumu": {
+    "ek": "Sunum planlanır, tasarlanır, uygulanır ve değerlendirilir. Tanıtım kartı, afiş, broşür, video ya da dijital sunu hazırlanabilir."
+   },
+   "Konut Tasarım Soruları": {
+    "ek": "Çizim yaparken iklim, aile yapısı, geçim kaynağı ve hobiler unutulmamalıdır. Sonra tasarımın bunlara uygun olup olmadığına bakılır, eksikler tamamlanır.",
+    "ara": {
+     "yer": "a",
+     "soru": "Dayımın evini tasarlarken hangi bilgi işe yarar? Dokun.",
+     "cumle": "{Dayım dün sinemaya gitti.} {+Dayım resim yapmayı seviyor.} {Dayımın adı Kerem.}",
+     "yanlis": "Hobiler evin tasarımını etkiler."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Ev planı odaları gösterir; kuş bakışı {yukarıdan|karşıdan} bakıştır."
+   },
+   {
+    "i": 3,
+    "c": "Temel, yükü {zemine|çatıya} verir."
+   }
+  ]
+ }
 }

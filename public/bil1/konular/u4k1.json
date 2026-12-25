@@ -318,5 +318,44 @@
    "aciklama": "Arşivleme kolaylaşır, bilgiye erişim süresi kısalır, tasarımcının iş yükü azalır. (s. 60)",
    "kavram": "BDT'nin Yararları"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Konstrüksiyon": {
+    "ek": "Bir binanın ya da köprünün iskeleti gibi düşün."
+   },
+   "Simülasyon": {
+    "aciklama": "Simülasyon, bir şeyin bilgisayarda modellenip denenmesidir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Simülasyon hangi cümlede var? Dokun.",
+     "cumle": "{+Köprüden geçen kamyonlar önce ekranda denendi.} {Köprü yapıldı, üstünden kamyon geçti.} {Köprünün önünde fotoğraf çekildi.}"
+    }
+   },
+   "Bilgisayar Destekli Tasarım": {
+    "ara": {
+     "yer": "a",
+     "soru": "Bilgisayar destekli tasarım yapan kim? Dokun.",
+     "cumle": "{Ali koltuğu kâğıda çizdi}, {+Ece koltuğu ekranda çizip parçalarını birleştirdi}, {Mert koltuğun fotoğrafını çekti}."
+    }
+   },
+   "Yapım Sürecinin Takibi": {
+    "ara": {
+     "yer": "a",
+     "soru": "Yapım işini takip eden kim? Dokun.",
+     "cumle": "Bilgisayarda {Ali oyun oynadı}, {Mert müzik dinledi}, {+Ayşe Hanım bugün kaç işçinin geldiğine baktı}."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "BDT: parça {önce|en son} bilgisayarda oluşturulur."
+   },
+   {
+    "i": 2,
+    "c": "Konstrüksiyon: yapıyı {taşıyan|süsleyen} parçaların bütünü."
+   }
+  ]
+ }
 }

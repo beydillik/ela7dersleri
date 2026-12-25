@@ -277,5 +277,43 @@
    "aciklama": "Doku elemandır; çeşitlilik ve birlik ilkedir. (s. 24, 27)",
    "kavram": "Eleman mı, İlke mi?"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Birlik (Bütünlük)": {
+    "ek": "Çizgi, renk, malzeme ve doku tutarlı kullanılır: klasik mobilyalı bir odaya klasik perde uyar.",
+    "ara": {
+     "yer": "a",
+     "soru": "Odanın birliğini bozan eşya hangisi? Dokun.",
+     "cumle": "Deniz temalı odada {dalga desenli perde}, {balıklı halı} ve {+uzay gemili yastık} var."
+    }
+   },
+   "Eleman mı, İlke mi?": {
+    "ek": "Oran ikisinde de geçer: eleman olarak büyüklük karşılaştırması, ilke olarak parçanın bütünle ilişkisi.",
+    "ara": {
+     "yer": "a",
+     "soru": "Parçayı değil, düzeni anlatan cümle hangisi? Dokun.",
+     "cumle": "{Afişte üç mavi çizgi var.} {Kâğıdın yüzeyi pürüzlü.} {+Yazılar iki yana eşit dağılmış.}",
+     "yanlis": "Çizgi ve doku birer parçadır."
+    }
+   },
+   "Çeşitlilik": {
+    "ara": {
+     "yer": "a",
+     "soru": "Çeşitlilik hangi cümlede var? Dokun.",
+     "cumle": "{Bütün balonlar aynı boyda ve kırmızıydı.} {+Balonların biri yıldız, biri kalp, biri kocaman bir ayıydı.} {Hiç balon asmadık.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "Çeşitlilik: {farklılık|aynılık} ve zıtlıklar bir arada."
+   },
+   {
+    "i": 4,
+    "c": "Elemanlar parçalardır, ilkeler parçaların {düzenidir|adıdır}."
+   }
+  ]
+ }
 }

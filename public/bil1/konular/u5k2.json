@@ -320,5 +320,55 @@
    "aciklama": "Karşılaştırmada ölçü, biçim, aydınlatma, ses yalıtımı, renk, doku ve estetiğe bakılır. (s. 74)",
    "kavram": "İşlev-Mekân İlişkisi"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "İşlevsellik": {
+    "ek": "Örneğin bir okulda sınıflar aydınlık, koridorlar kalabalığa yetecek kadar geniş olmalıdır."
+   },
+   "Mekânsal Analoji": {
+    "ek": "İkinci ünitedeki analojiyi hatırla: iki şey arasında benzerlik kurmak. Örneğin kütüphanede de müzede de sessiz ve aydınlık bir ortam gerekir. İki binayı ışık, renk, doku ve ölçü yönünden karşılaştırabilirsin.",
+    "ara": {
+     "yer": "a",
+     "soru": "Mekânsal analoji yapan kim? Dokun.",
+     "cumle": "{+Ece yurt ile otelin ortak yanlarını yazdı}, {Ali otelin katlarını saydı}, {Mert otelin resmini çizdi}."
+    }
+   },
+   "İş Merkezleri": {
+    "ek": ""
+   },
+   "Konut": {
+    "ek": "Örnekler: daire, villa, yalı, köşk."
+   },
+   "Hizmet Binaları": {
+    "ek": "Örnekler: hastane, okul, liman, tiyatro, sinema, camiler, kiliseler.",
+    "ara": {
+     "yer": "a",
+     "soru": "Hizmet binası olan hangisi? Dokun.",
+     "cumle": "Otobüsten {bir villa}, {+bir tiyatro} ve {bir fabrika} gördük."
+    }
+   },
+   "Mühendislik Yapıları": {
+    "ek": "Bunlara sanat yapıları da denir."
+   },
+   "İşlev-Mekân İlişkisi": {
+    "ek": "Bir mekânı incelerken dört soru sorulur: En önemli işlevi nedir? Fiziksel ve biçimsel özellikleri nelerdir? Aydınlatma ve ses yalıtımı nasıldır? Nerelere yapılmalıdır?",
+    "ara": {
+     "yer": "a",
+     "soru": "Işığı işine uygun olan yer hangisi? Dokun.",
+     "cumle": "{karanlık bir ameliyathane} · {karanlık bir sınıf} · {+karanlık bir sinema salonu}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 3,
+    "c": "Mühendislik (sanat) yapıları: köprü, viyadük, {baraj|villa}, kanalizasyon, yol."
+   },
+   {
+    "i": 5,
+    "c": "Mekânsal analoji: mekânları karşılaştırıp {benzerlik|hata} bulmak."
+   }
+  ]
+ }
 }

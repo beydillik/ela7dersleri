@@ -325,5 +325,40 @@
    "aciklama": "Orijin, eksenlerin kesiştiği (0,0) noktasıdır. (s. 62)",
    "kavram": "Orijin"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "İki Boyut": {
+    "ara": {
+     "yer": "a",
+     "soru": "İki boyutlu olan hangisi? Dokun.",
+     "cumle": "Odada {bir top}, {+duvara düşen bir gölge} ve {bir ayakkabı kutusu} var."
+    }
+   },
+   "Üç Boyut": {
+    "ara": {
+     "yer": "a",
+     "soru": "Derinliği de olan hangisi? Dokun.",
+     "cumle": "{tahtaya çizilmiş bir üçgen} · {deftere çizilmiş bir çizgi} · {+bir parça buz}"
+    }
+   },
+   "Koordinat": {
+    "ara": {
+     "yer": "a",
+     "soru": "Koordinat gibi yer bildiren hangisi? Dokun.",
+     "cumle": "Sinema biletinde {filmin adı}, {+“C sırası, 7. koltuk”} ve {biletin fiyatı} yazıyor."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Nokta boyutsuz; çizgi {tek|iki} boyutlu (uzunluk)."
+   },
+   {
+    "i": 2,
+    "c": "Üç boyut: en, boy, derinlik; {hacim|açı} bulunur."
+   }
+  ]
+ }
 }

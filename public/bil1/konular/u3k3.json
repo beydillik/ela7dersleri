@@ -313,5 +313,48 @@
    "aciklama": "Ölçümlerin sınırlar içinde kalıp kalmadığını gösteren grafik kontrol diyagramıdır. (program)",
    "kavram": "Kontrol Diyagramı"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Beyin Fırtınası": {
+    "ek": "Fikirlere gülünmez; ilginç görünen fikir de yazılır. Önemli olan fikirlerin çok olmasıdır.",
+    "ara": {
+     "yer": "a",
+     "soru": "Beyin fırtınasının kuralını bozan kim? Dokun.",
+     "cumle": "{Ali üç fikir söyledi}, {Selin hepsini tahtaya yazdı}, {+Mert “Bu çok saçma!” dedi}."
+    }
+   },
+   "Balık Kılçığı Diyagramı": {
+    "ek": "Kılçıklara nedenler yazılır; her neden için 'Bu niçin oldu?' diye sorulur."
+   },
+   "Karar Diyagramı": {
+    "ek": "Ağaç dalları gibi ayrılır; böylece hangi seçeneği seçeceğimize daha kolay karar veririz. Karar ağacı diye de bilinir."
+   },
+   "Kontrol Diyagramı": {
+    "ek": "Grafikte bir alt, bir üst sınır çizgisi vardır. Sınırın dışına çıkan ölçüm bir sorun olduğunu haber verir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Olması gereken aralığa girmeyen ölçüm hangisi? Dokun.",
+     "cumle": "Sınırlar 20 ile 25 arası. Ölçümler: {21} · {24} · {+31} · {22}"
+    }
+   },
+   "Problem": {
+    "ara": {
+     "yer": "a",
+     "soru": "Problem olan durum hangisi? Dokun.",
+     "cumle": "{Bugün hava güneşli.} {+Kapı gıcırdayıp bebeği uyandırıyor.} {En sevdiğim renk mavi.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "Hipotez: {geçici|kesin} çözüm."
+   },
+   {
+    "i": 3,
+    "c": "Beyin fırtınası: çok fikir, {eleştiri|yazı} yok."
+   }
+  ]
+ }
 }

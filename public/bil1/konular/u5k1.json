@@ -320,5 +320,55 @@
    "aciklama": "Bir yapıyı güzel bulmak estetik algıyla ilgilidir. (program)",
    "kavram": "Estetik Algı"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Peyzaj Tasarımı": {
+    "ek": "Mimarlık evrensel bir meslektir. Dinî yapılardan saraylara, basit evlere kadar her açık ve kapalı mekân mimarlığın konusudur.",
+    "ara": {
+     "yer": "a",
+     "soru": "Peyzaj tasarımıyla ilgili iş hangisi? Dokun.",
+     "cumle": "Okul için {sınıfları boyadılar}, {yeni sıralar aldılar}, {+girişin önüne çiçekli bir meydan çizdiler}."
+    }
+   },
+   "Mimari Mekân": {
+    "ek": "Mekânlar kapalı (oda, sınıf) ya da açık (avlu, bahçe) olabilir."
+   },
+   "Estetik Algı": {
+    "ek": "Bir bina yalnız işe yaramamalı, göze de güzel gelmelidir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Estetik algıyı anlatan cümle hangisi? Dokun.",
+     "cumle": "{Köprü iki yılda bitti.} {+Köprünün kemerlerine bakmaya doyamadım.} {Köprüden her gün kamyonlar geçiyor.}"
+    }
+   },
+   "Mimar": {
+    "ek": "Mimari ise bu yapıları uygun ölçüde tasarlama ve inşa etme sanatı ve bilimidir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Mimar olan kim? Dokun.",
+     "cumle": "{Ahmet Usta duvarı ördü}, {+Defne Hanım okulun planını hazırlayıp ustaları yönlendirdi}, {Kerem Bey daireyi satın aldı}."
+    }
+   },
+   "Mimari Tasarım": {
+    "ek": "İnsanlar barınmak, yaşamak ve doğal şartlardan korunmak için mekâna ihtiyaç duyar. Mimari tasarım coğrafi yapıdan, iklimden ve kültürden etkilenir."
+   },
+   "Mimar Sinan": {
+    "ek": "Bir yeniçeriyken mimari zekâsıyla öne çıktı. Kalıplara bağlı kalmadan denemeler yaptı. Toplam 375 mimari eseri vardır."
+   },
+   "Mimarın Görevleri": {
+    "ek": "Ayrıca binanın şehrin imar planına uygun olup olmadığını inceler, binayı kullanacak kişilerin isteklerini ve bütçesini öğrenir, mühendislerle birlikte çalışır, değişiklik ya da onarım için plan hazırlar."
+   }
+  },
+  "hap": [
+   {
+    "i": 3,
+    "c": "Mimar Sinan: {Osmanlı'nın|Roma'nın} büyük mimarı, 375 eser."
+   },
+   {
+    "i": 4,
+    "c": "Peyzaj tasarımı: binayı saran {dış çevrenin|duvarların} tasarımı."
+   }
+  ]
+ }
 }

@@ -350,5 +350,50 @@
     ]
    }
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Şekil": {
+    "ek": "",
+    "ara": {
+     "yer": "a",
+     "soru": "Geometrik olan hangisi? Dokun.",
+     "cumle": "Ece deftere {bir çakıl taşı}, {+bir altıgen} ve {bir su damlası} çizdi."
+    }
+   },
+   "Biçim-Form": {
+    "ek": ""
+   },
+   "Mekân": {
+    "ek": ""
+   },
+   "Çizgi": {
+    "ek": "Göz nesneyi görür, el çizgiyle çizer. Çizgi düz, dalgalı ya da zikzak olabilir."
+   },
+   "Nokta": {
+    "ara": {
+     "yer": "a",
+     "soru": "Nokta görevi yapan hangisi? Dokun.",
+     "cumle": "Haritada {+evimizin üstünde minik kırmızı bir işaret}, {uzun bir yol} ve {geniş bir göl} vardı."
+    }
+   },
+   "Aralık": {
+    "ara": {
+     "yer": "a",
+     "soru": "Aralığı hangi cümle anlatıyor? Dokun.",
+     "cumle": "{Ağaçlar çok uzundu.} {Salıncak kırmızıydı.} {+İki ağacın ortasına bir hamak sığdı.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "Şekil {iki|üç} boyutludur: geometrik ya da organik."
+   },
+   {
+    "i": 5,
+    "c": "Mekân: dolu (pozitif) ve boş ({negatif|organik}) alanlar."
+   }
+  ]
+ }
 }

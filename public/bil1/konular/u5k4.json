@@ -333,5 +333,56 @@
    "aciklama": "Torf evler İzlanda'dadır. (s. 78)",
    "kavram": "Torf Ev"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Topografya": {
+    "ek": "Ev yapılacak arazinin düz mü eğimli mi olduğu tasarımı değiştirir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Topografyayı anlatan cümle hangisi? Dokun.",
+     "cumle": "{+Köy, iki yüksek tepenin arasında.} {Köyde beş yüz kişi yaşıyor.} {Köyde çok yağmur yağıyor.}"
+    }
+   },
+   "İnanç ve Kültür": {
+    "ek": "Bir Müslüman ailenin evinin düzenini; ailenin yapısı, çocukların eğitimi, yaşlılara saygı ve mahremiyet belirler. Başka inançtakilerin evlerini de kendi değerleri belirler. Çizimdeki pagoda, Budistlerin dinî yapısıdır; katları farklı büyüklüktedir."
+   },
+   "İklim": {
+    "ek": "İnsanlar evlerini iklime göre planlar. Kuzeye gittikçe pencereler küçülür, çatılar dikleşir. Güneyde geniş avlulu, büyük pencereli, yayvan çatılı, kalın duvarlı yapılar görülür.",
+    "ara": {
+     "yer": "a",
+     "soru": "İklimi anlatan cümle hangisi? Dokun.",
+     "cumle": "{Bugün öğlen yağmur yağdı.} {+Burada kışlar her yıl uzun ve karlı geçer.} {Şu an rüzgâr esiyor.}",
+     "yanlis": "Tek bir günün havası iklim değildir."
+    }
+   },
+   "Coğrafi Yapı": {
+    "ek": "Eğimli arazideki yapılar ovadakilerden farklıdır. Deniz ve göl kıyısında büyük camlar, geniş odalar ve teras düşünülür. Yaylalarda ısıyı koruyan duvarlar ve rüzgâra karşı güçlendirilmiş çatılar yapılır."
+   },
+   "Tulou Evleri": {
+    "ek": "Akarsu kenarlarına ve dağ eteklerine kurulur. Rüzgârı keser, depreme dayanıklıdır, sağlamdır, aile bütünlüğünü korur ve savunmaya uygundur. Toprak, ince kum, kireç, yapışkan pirinç, şeker kamışı, bambu ve ahşap karıştırılıp sıkıştırılarak yapılır."
+   },
+   "İglo": {
+    "ek": "İglo hava akımlarına tamamen kapalıdır ve iç ile dış arasında çok az yüzey bırakır. Dondurucu soğuğa karşı güçlü koruma sağlar."
+   },
+   "Torf Ev": {
+    "ek": "İzlanda'nın kışları çok soğuktur ve eskiden malzeme azdı. Taş temel üzerine ahşap iskelet kurulur, kalın toprak tabakasıyla kaplanır. Toprak, ahşap ve taş evlere göre çok daha iyi yalıtım sağlar.",
+    "ara": {
+     "yer": "a",
+     "soru": "Torf ev hangi cümlede anlatılıyor? Dokun.",
+     "cumle": "{Duvarları kar bloklarındandı.} {Yuvarlaktı ve bir kaleye benziyordu.} {+Çatısında ot büyüyordu.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "İklim: {uzun süreli|bir günlük} hava olaylarının ortalaması."
+   },
+   {
+    "i": 2,
+    "c": "Kuzeyde {küçük|geniş} pencere, dik çatı; güneyde geniş avlu, büyük pencere, kalın duvar."
+   }
+  ]
+ }
 }

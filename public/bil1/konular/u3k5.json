@@ -305,5 +305,41 @@
    "aciklama": "Ergonomi toplumsal sorunlarda sosyolojik çalışmalardan yararlanır. (s. 43)",
    "kavram": "Sosyoloji"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Ergonomik Düzenleme": {
+    "aciklama": "Bir çalışan, arkasındaki raftan tabaka almak için her seferinde dönüyordu. Tabakalar önündeki kancaya asılınca bu gereksiz hareket kalktı.",
+    "ara": {
+     "yer": "a",
+     "soru": "Gereksiz hareketi kaldıran iş hangisi? Dokun.",
+     "cumle": "Babam yemek yaparken yorulmamak için {+tuzluğu ocağın yanına koydu}, {şarkı söyledi}, {önlüğünü değiştirdi}."
+    }
+   },
+   "Ergonomi": {
+    "ara": {
+     "yer": "a",
+     "soru": "İnsana uygun olan eşya hangisi? Dokun.",
+     "cumle": "Odada {eli acıtan bir kulp}, {+sırtı destekleyen bir sandalye} ve {çok alçak bir masa} var."
+    }
+   },
+   "Antropometri": {
+    "ara": {
+     "yer": "a",
+     "soru": "Antropometri bilgisi hangi iş için gerekir? Dokun.",
+     "cumle": "{bisikletin rengini seçmek} · {bisiklete zil almak} · {+bisikletin selesini bacak boyuna göre ayarlamak}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "Antropometri: insanın {vücut ölçüleri|duyguları}."
+   },
+   {
+    "i": 4,
+    "c": "Ergonomik düzenleme gereksiz hareketi {kaldırır|artırır}."
+   }
+  ]
+ }
 }

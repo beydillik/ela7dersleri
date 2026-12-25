@@ -333,5 +333,56 @@
    "aciklama": "Tipik Karadeniz evinde alt kat hayvan barınağı, üst kat yaşam alanıdır. (s. 75)",
    "kavram": "Karadeniz Evi"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Yaşam Biçimi": {
+    "ek": "Barınma günlük yaşamla doğrudan ilgilidir. İnsanlar yapım teknikleri geliştirdi; evler bölgeye, iklime ve teknik olanaklara göre zamanla değişti.",
+    "ara": {
+     "yer": "a",
+     "soru": "Evin yaşam biçimine göre yapıldığını hangisi gösteriyor? Dokun.",
+     "cumle": "{Evin kapısı yeşil.} {Ev geçen yıl satıldı.} {+Balıkçı, ağları için evine depo ekledi.}"
+    }
+   },
+   "Karadeniz Evi": {
+    "ek": "Karadeniz'de yöresel malzeme olarak ahşap kullanılır."
+   },
+   "Toplu Konut": {
+    "aciklama": "Toplu konut, aynı yerde birlikte yapılmış çok sayıda konuttur.",
+    "ek": "1980 sonrasında göçler büyük kentlerde konut açığı yarattı. Tarım alanları imara açıldı, konut yatırım ve tüketim nesnesi oldu ve toplu konutlar ortaya çıktı.",
+    "ara": {
+     "yer": "a",
+     "soru": "Toplu konut olan hangisi? Dokun.",
+     "cumle": "{ormanda tek bir kulübe} · {+aynı sitede yan yana yirmi apartman} · {eski bir değirmen}"
+    }
+   },
+   "Kültürel Kanıt": {
+    "ek": "Geleneksel Türk evleri kültürümüzü gelecek nesillere tanıtır. Safranbolu, Harran ve Kapadokya evleri kültürel mimarimizin örnekleridir."
+   },
+   "Kapadokya Evleri": {
+    "ek": "Çok uzun zaman önce yanardağ külleri yumuşak bir tüf tabakası oluşturdu. Yağmur ve rüzgâr bu tabakayı aşındırınca peribacaları ortaya çıktı. Taşlar hava ile temas edene kadar yumuşak olduğu için kolay oyulur."
+   },
+   "Safranbolu Evleri": {
+    "ek": "Adını safran bitkisinden alır. Zengin kültürel mirasını iyi koruduğu için UNESCO Dünya Miras Listesi'ne alınmıştır."
+   },
+   "Harran Evleri": {
+    "ek": "Bölgede tuğla bol, ağaç az olduğu için kubbeler tuğladan yapılmıştır. Yazları sıcak, kışları soğuk olan Harran'da kubbeli yapı evi yazın serin, kışın sıcak tutar. Kubbeli evlerin tarihi çok eskilere gider.",
+    "ara": {
+     "yer": "a",
+     "soru": "Harran evini anlatan cümle hangisi? Dokun.",
+     "cumle": "{Kayaya oyulmuştu.} {Alt katında inekler vardı.} {+Çatısı ters duran bir dondurma külahına benziyordu.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "Yapılar {kültürün|havanın} kanıtıdır."
+   },
+   {
+    "i": 5,
+    "c": "Safranbolu: UNESCO mirası; Harran: {tuğladan|ahşaptan} konik kubbeli evler."
+   }
+  ]
+ }
 }

@@ -326,5 +326,40 @@
    "aciklama": "İyi bir web sitesi ürünleri dünya genelinde pazarlamak için görece ucuz bir yoldur. (s. 56)",
    "kavram": "Göze ve Kulağa Hitap Eden Araçlar"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Yeniden Tasarım": {
+    "ara": {
+     "yer": "a",
+     "soru": "Tasarımını geliştiren kim? Dokun.",
+     "cumle": "Çantalar çok ağır çıktı. {Ali çantasını attı}, {+Ece daha hafif kumaşla bir daha yaptı}, {Mert hiçbir şey yapmadı}."
+    }
+   },
+   "Afiş": {
+    "ara": {
+     "yer": "e",
+     "soru": "Afişe en uygun mesaj hangisi? Dokun.",
+     "cumle": "{“Musluğu açık bırakırsak su boşa akar ve bu yüzden zamanla hepimiz susuz kalabiliriz.”} {+“Suyu boşa harcama, musluğu hemen kapat!”} {“Bu afişi iki günde hazırladık.”}"
+    }
+   },
+   "Göze ve Kulağa Hitap Eden Araçlar": {
+    "ara": {
+     "yer": "a",
+     "soru": "En etkili tanıtım hangisi? Dokun.",
+     "cumle": "Ürünümüzü {radyoda anlattık}, {gazetede yazdık}, {+sergide gösterip anlattık}."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Eksikler düzeltilir; tasarım süreci {döngüseldir|tek seferliktir}."
+   },
+   {
+    "i": 3,
+    "c": "Afiş: kısa mesaj (5–6 kelime), {canlı|soluk} renk."
+   }
+  ]
+ }
 }

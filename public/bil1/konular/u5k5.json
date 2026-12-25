@@ -320,5 +320,55 @@
    "aciklama": "Gün ışığı ve gürültü çevreyle uyumu gösterir; kapı numarası göstermez. (program)",
    "kavram": "Doğal Işık Durumu"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Erişilebilirlik": {
+    "ek": "Örneğin merdiven yanındaki rampa ve geniş kapılar tekerlekli sandalyeyle girişi kolaylaştırır.",
+    "ara": {
+     "yer": "a",
+     "soru": "Tekerlekli sandalye kullananı zorlayan hangisi? Dokun.",
+     "cumle": "Kütüphanede {+girişte yüksek bir basamak}, {geniş bir kapı} ve {büyük bir asansör} var."
+    }
+   },
+   "Antropometri ve Konut": {
+    "ek": "Bunu Ergonomi konusunda da görmüştük. Örneğin mutfak tezgâhı çok alçak ya da çok yüksek olursa kullanmak zorlaşır."
+   },
+   "Manzara": {
+    "ek": "Ev tasarlanırken güzel bir manzaraya bakan pencereler düşünülür. Deniz ve göl kıyısındaki evlerde büyük camlar ve teras yapılır."
+   },
+   "Gürültü": {
+    "ek": "Taşıtlardan, sanayiden, inşaatlardan ve eğlence yerlerinden gelen istenmeyen sesler çevresel gürültüdür. Ev yapılırken gürültü kaynaklarından uzak durulur ya da ses yalıtımı yapılır.",
+    "ara": {
+     "yer": "a",
+     "soru": "Gürültü olan ses hangisi? Dokun.",
+     "cumle": "Evin önünde {kuşlar ötüyor}, {yapraklar hışırdıyor}, {+iş makineleri gece gündüz çalışıyor}."
+    }
+   },
+   "Sürdürülebilir Konut": {
+    "ek": "Üçüncü ünitedeki sürdürülebilirliği hatırla. Konutta yöreye özgü malzeme kullanmak önerilir: Karadeniz'de ahşap, İç Anadolu'da kerpiç ya da taş."
+   },
+   "Konutun Yönü": {
+    "ek": "Ülkemiz gibi kuzey yarım küredeki soğuk iklimlerde binalar güneş ısısından çok yararlanmak için güneye yönlendirilir ve güney cephedeki cam yüzey artırılır. Sıcak iklimlerde ise doğrudan güneşin ısıtmasından korunulur."
+   },
+   "Doğal Işık Durumu": {
+    "ek": "Gün ışığı yenilenebilir bir kaynaktır. İyi kullanılırsa lambalar için harcanan enerji azalır, göz rahat eder ve sağlığa iyi gelir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Gün ışığından yararlanan kim? Dokun.",
+     "cumle": "{Ali perdeyi kapatıp lambayı yaktı}, {+Ece masasını pencerenin önüne taşıdı}, {Mert el feneriyle okudu}."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Yön ve gün ışığı: soğukta {güneye|kuzeye} bak; gün ışığı enerji tasarrufu sağlar."
+   },
+   {
+    "i": 2,
+    "c": "Gürültü: {istenmeyen|sevilen} ses; ses yalıtımı yapılır."
+   }
+  ]
+ }
 }

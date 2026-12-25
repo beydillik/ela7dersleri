@@ -313,5 +313,45 @@
    "aciklama": "Sürdürülebilirlik bugünün ihtiyacını karşılarken gelecek nesilleri de düşünmektir. (program)",
    "kavram": "Sürdürülebilirlik"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "İşlevsel": {
+    "ek": "Ürün zorlanmadan, kolayca kullanılabilmelidir.",
+    "ara": {
+     "yer": "a",
+     "soru": "İşlevsel olmayan ürün hangisi? Dokun.",
+     "cumle": "Çantada {sağlam bir cetvel}, {+kâğıdı kesmeyen bir makas} ve {iyi yazan bir kalem} var."
+    }
+   },
+   "Yalın": {
+    "ek": "Şunu da sor: Bakımı kolay mı? Tamir edilebilir mi?"
+   },
+   "Sürdürülebilirlik": {
+    "ek": "",
+    "ara": {
+     "yer": "a",
+     "soru": "Gelecek nesilleri de düşünen davranış hangisi? Dokun.",
+     "cumle": "{+aynı matarayı yıllarca kullanmak} · {ışıkları bütün gece açık bırakmak} · {kâğıdın tek yüzüne yazıp atmak}"
+    }
+   },
+   "Estetik": {
+    "ara": {
+     "yer": "a",
+     "soru": "Estetik hakkında konuşan kim? Dokun.",
+     "cumle": "{Ali: “Tutması rahat.”} {Ece: “Çok dayanıklı.”} {+Mert: “Rengi ve şekli çok hoş.”}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Özgün-yenilikçi: benzerlerinden {ayrı|pahalı} ve üstün."
+   },
+   {
+    "i": 2,
+    "c": "İşlevsel: işe yarar; yalın: {sade|süslü} ve anlaşılır."
+   }
+  ]
+ }
 }

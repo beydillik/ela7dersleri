@@ -277,5 +277,40 @@
    "aciklama": "Araştırmanın uygulanmasında kurumlardan da bilgi toplanır. (s. 41)",
    "kavram": "Araştırma"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Sorun": {
+    "ara": {
+     "yer": "e",
+     "soru": "Araştırmaya hangisiyle başlanabilir? Dokun.",
+     "cumle": "{“Acaba ne araştırsam?”} {“Okulumuz çok güzel, değil mi?”} {+“Bahçede günde kaç şişe çöpe atılıyor?”}"
+    }
+   },
+   "Araştırma": {
+    "ara": {
+     "yer": "a",
+     "soru": "Veri toplayan kim? Dokun.",
+     "cumle": "{Ali afiş boyadı}, {+Ece yirmi kişiye kaçta uyuduğunu sordu}, {Mert slayt hazırladı}."
+    }
+   },
+   "Sunum": {
+    "ara": {
+     "yer": "a",
+     "soru": "Öneri olan cümle hangisi? Dokun.",
+     "cumle": "{+Şişelerimizi yeniden doldurmalıyız.} {Elli kişiyle konuştuk.} {Kitaplardan yararlandık.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Plan: {amaca|soruna} giden yol."
+   },
+   {
+    "i": 3,
+    "c": "Veriler güvenilir ve {eksiksiz|eğlenceli} olmalı."
+   }
+  ]
+ }
 }

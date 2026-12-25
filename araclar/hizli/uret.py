@@ -3,6 +3,7 @@
 import glob, json, os, re, runpy, sys
 K = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 kod = sys.argv[1]; V = {a: b for y in sorted(glob.glob(f"{K}/araclar/hizli/{kod}.py") + glob.glob(f"{K}/araclar/hizli/{kod}_*.py")) for a, b in runpy.run_path(y)["KONU"].items()}; sec = sys.argv[2:] or list(V); hata = []; yaz = []
+M = runpy.run_path(f"{K}/araclar/hizli/{kod}.py") if os.path.exists(f"{K}/araclar/hizli/{kod}.py") else {}
 EN = json.load(open(f"{K}/public/{kod}/ders.json", encoding="utf-8")).get("dil") == "en"
 kel = lambda s: re.findall(r"[\wçğıöşüÇĞİÖŞÜâîû]+", s)
 def cumleler(s):   # defter.js sesCumleler ile aynı bölme (sayfa atıfı cümlenin parçası)
@@ -34,6 +35,16 @@ for k in sec:
             m = kart.get(ad, {}).get(alan, KV[ad].get(alan) or "")
             if m.count(a) != 1: h(f"{ad}: kısaltılacak parça bulunamadı / tek değil: {a}")
             kart.setdefault(ad, {})[alan] = m.replace(a, b).strip()
+    for ad, a in v.get("yeni", {}).items():   # {kavram: yeni ek}: notla iç içe geçmiş ek baştan yazılır
+        if ad not in KV: h(f"kavram yok: {ad}"); continue
+        kart.setdefault(ad, {})["ek"] = a
+    for x in d["kavramlar"]:   # NOT_SIL: [(kalıp, yerine)] derse özgü kaynak notları; NOT_YASAK: kalırsa hata
+        for alan in ("aciklama", "ek") if "NOT_SIL" in M else ():
+            e = kart.get(x["ad"], {}).get(alan, x.get(alan) or ""); t = e
+            for a, b in M["NOT_SIL"]: t = re.sub(a, b, t)
+            t = t.strip()
+            if t != e: kart.setdefault(x["ad"], {})[alan] = t
+            if re.search(M["NOT_YASAK"], t): h(f"{x['ad']}: {alan} içinde kaynak notu kaldı: {t}")
     if EN:
         for x in d["kavramlar"]:
             for alan in ("aciklama", "ek", "ornekTr"):

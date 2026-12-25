@@ -304,5 +304,46 @@
    "aciklama": "Kullanımı biten ürünü başka bir amaç için kullanmak ikincil kullanımdır. (s. 51)",
    "kavram": "İkincil Kullanım"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Kişisel Korunma": {
+    "ek": "Örneğin koruyucu gözlük ya da eldiven.",
+    "ara": {
+     "yer": "a",
+     "soru": "Kendini doğru koruyan kim? Dokun.",
+     "cumle": "{Ali gözlüğünü cebine koydu}, {+Ece gözlüğünü takıp çalıştı}, {Mert eldivenini evde unuttu}."
+    }
+   },
+   "İkincil Kullanım": {
+    "ek": "Burada ürün ham maddeye dönüşmez, olduğu gibi başka işe kullanılır.",
+    "ara": {
+     "yer": "a",
+     "soru": "İkincil kullanım hangi cümlede var? Dokun.",
+     "cumle": "{Cam şişeler eritilip yeni cam yapıldı.} {+Eski çoraptan kukla yaptık.} {Kâğıtları çöpe attık.}",
+     "yanlis": "Eritilen cam ham madde olur; o geri dönüşümdür."
+    }
+   },
+   "İş Güvenliği": {
+    "ek": "Yasaklayıcı ve uyarıcı tabelalara, işaretlere uyulur. Gerekli önlemler alınırsa iş kazalarının neredeyse hepsi önlenebilir."
+   },
+   "Kazaya Karşı Dikkat": {
+    "ara": {
+     "yer": "a",
+     "soru": "Kazaya yol açabilecek davranan kim? Dokun.",
+     "cumle": "{Selin makası yerine koydu}, {Ece masayı temizledi}, {+Ali elinde makasla arkadaşını kovaladı}."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 3,
+    "c": "Geri dönüşüm: atık yeniden {ham madde|çöp} olur."
+   },
+   {
+    "i": 4,
+    "c": "İkincil kullanım: biten ürünü {başka|aynı} işe kullan."
+   }
+  ]
+ }
 }

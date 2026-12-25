@@ -298,5 +298,49 @@
     ]
    }
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Biçimsel ve İşlevsel Değişiklik": {
+    "ek": "Yaptığımız değişikliğin özgün taraflarını çizim üstünde gösteririz.",
+    "ara": {
+     "yer": "a",
+     "soru": "Yaptığı iş değişen ürün hangisi? Dokun.",
+     "cumle": "{Bardağı maviye boyadık}, {tabağı kare yaptık}, {+eski merdiveni kitaplık olarak kullandık}."
+    }
+   },
+   "Ürün Analizi": {
+    "ek": "",
+    "ara": {
+     "yer": "a",
+     "soru": "Ürün analizi sorusu hangisi? Dokun.",
+     "cumle": "{“Bu lambayı kim aldı?”} {+“Bu lamba çocuğun elini yakar mı?”} {“Lamba hangi gün geldi?”}"
+    }
+   },
+   "Analoji": {
+    "ek": "Analojiyi sözle, çizimle ya da maketle gösterebiliriz. Örnek: kuşun kanadı ile uçağın kanadı.",
+    "ara": {
+     "yer": "a",
+     "soru": "Hangi cümlede analoji kurulmuş? Dokun.",
+     "cumle": "{Şemsiyeyi dolaba koydum.} {+Şemsiyeyi mantar şapkası gibi çizdim.} {Şemsiyem yağmurda ıslandı.}"
+    }
+   },
+   "Yeniden Yorumlama": {
+    "ek": "Ürünün ne işe yaradığından (bağlamından) kopmadan çizimle ve renklendirmeyle yeni hâlini gösteririz."
+   },
+   "Taslaktan Özgün Ürüne": {
+    "ek": "Özgün, yani benzerlerinden farklı ve sana ait bir ürün ortaya çıkar."
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Analoji: birbirine {benzeyen|hiç benzemeyen} iki şeyi ilişkilendirmek."
+   },
+   {
+    "i": 1,
+    "c": "Yeniden yorumlama: anlamını {bozmadan|bozarak} kendi fikrinle dönüştürmek."
+   }
+  ]
+ }
 }

@@ -282,5 +282,43 @@
    "aciklama": "Ritmik etki farklı veya zıt elemanlarla da sağlanabilir. (s. 27)",
    "kavram": "Ritim"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Denge": {
+    "ek": "İki tarafın aynı olduğu dengeye simetrik, farklı ama yine dengeli olana asimetrik denge denir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Dengeli görünen raf hangisi? Dokun.",
+     "cumle": "{Birinci rafta bütün kitaplar solda.} {+İkinci rafta solda üç, sağda üç kitap var.} {Üçüncü rafta tek kitap var, o da sağda.}"
+    }
+   },
+   "Hareket": {
+    "ek": "Eğik çizgiler, oklar ve hız çizgileri hareket hissi verir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Resimde hareket hissini hangisi veriyor? Dokun.",
+     "cumle": "Resimde {+saçları geriye uçan bir koşucu}, {gri bir duvar} ve {kapalı bir kapı} var."
+    }
+   },
+   "Zıtlık": {
+    "ek": "Zıtlık, tasarımı ilgi çekici yapar; çeşitlilik ilkesi de zıtlıkları içerir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Zıtlık hangi cümlede var? Dokun.",
+     "cumle": "{Mavi duvara mavi tablo astık.} {Yan yana iki küçük kutu koyduk.} {+Dev bir vazonun yanına minik bir fincan koyduk.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Ritim: elemanların uyumlu {tekrarı|zıtlığı}."
+   },
+   {
+    "i": 3,
+    "c": "Vurgu: göz alıcı {odak noktası|boşluk}."
+   }
+  ]
+ }
 }

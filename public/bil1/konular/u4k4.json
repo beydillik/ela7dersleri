@@ -325,5 +325,49 @@
    "aciklama": "Dikkat çekme ilkesinde önemli noktalar belirginleştirilir. (s. 64; açıklama kitap dışı)",
    "kavram": "Parçalara Bölme ve Dikkat Çekme"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Sunum İlkeleri": {
+    "aciklama": "Bilgisayarla sunu hazırlarken dikkat edilecek ilkeler üç gruptur: konu dışı işlemleri azaltma, temel süreçleri yönetme ve üretici süreçleri geliştirme ilkeleri.",
+    "ek": "Bu ilkelerden bazıları: tutarlılık, dikkat çekme, gereksizlik, parçalara bölme."
+   },
+   "Sunu": {
+    "ek": "Slayta resim, film, ses, şekil, metin kutusu ve animasyon eklenebilir. PowerPoint sunu hazırlama programlarından biridir."
+   },
+   "Tutarlılık ve Gereksizlik": {
+    "ek": "Gereksizlik ilkesi: aynı bilgiyi hem resim, hem sesli anlatım, hem de yazı olarak üç kez vermeye gerek yoktur; resim ve anlatım birlikte yeterlidir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Sunudan çıkarılması gereken hangisi? Dokun.",
+     "cumle": "Penguen sunusunda {penguen fotoğrafı}, {+yarış arabası sesi} ve {buzul videosu} var."
+    }
+   },
+   "Parçalara Bölme ve Dikkat Çekme": {
+    "ek": "Böylece izleyen kişi konuyu adım adım ve kolay izler.",
+    "ara": {
+     "yer": "a",
+     "soru": "Dikkat çekme ilkesini kullanan kim? Dokun.",
+     "cumle": "{+Ece önemli tarihi büyük ve kırmızı yazdı}, {Ali her şeyi aynı renk yaptı}, {Mert slaytı sildi}."
+    }
+   },
+   "Çoklu Ortam": {
+    "ara": {
+     "yer": "a",
+     "soru": "Çoklu ortam kullanan kim? Dokun.",
+     "cumle": "{Ali konuyu yalnız okudu}, {Ece konuyu yalnız tahtaya yazdı}, {+Selin film, müzik ve resimle anlattı}."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 3,
+    "c": "İlk basamak {konu tespiti|müzik seçimi}, son basamak değerlendirme ve sunma."
+   },
+   {
+    "i": 4,
+    "c": "İlkeler üç grupta; gereksizi çıkar, konuyu {parçala|uzat}, önemliyi belirt."
+   }
+  ]
+ }
 }

@@ -283,5 +283,40 @@
    "aciklama": "Prototip, tasarım aşamasından sonra gelir. (s. 47)",
    "kavram": "Prototip"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Maket": {
+    "ara": {
+     "yer": "a",
+     "soru": "Maket olan hangisi? Dokun.",
+     "cumle": "Masada {köprünün fotoğrafı}, {+köprünün kartondan, yüz kat küçük kopyası} ve {köprünün kâğıda çizimi} vardı."
+    }
+   },
+   "Prototip": {
+    "ara": {
+     "yer": "a",
+     "soru": "Prototip hangi cümlede yapılmış? Dokun.",
+     "cumle": "{Kalemliğin resmini çizdik.} {+Fabrikaya vermeden önce bir tane yapıp denedik.} {Mağazada bin tane sattık.}"
+    }
+   },
+   "Uygulama Takvimi": {
+    "ara": {
+     "yer": "a",
+     "soru": "Uygulama takviminden alınan cümle hangisi? Dokun.",
+     "cumle": "{+Kesme işi pazartesi başlar, salı biter.} {Kutu çok güzel oldu.} {Karton kahverengi olsun.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "Maket: ölçekle {küçültülmüş|büyütülmüş} kopya; ölçüler doğru olmalı."
+   },
+   {
+    "i": 3,
+    "c": "Prototip: üretimden {önceki|sonraki} ilk örnek."
+   }
+  ]
+ }
 }

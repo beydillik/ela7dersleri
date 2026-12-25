@@ -333,5 +333,53 @@
    "aciklama": "Canva görsel iletişim tasarımı için kullanılır; diğer ikisi kitapta CAD programı olarak geçer. (s. 62)",
    "kavram": "CAD Programları"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Üç Boyutlu Çizim": {
+    "ek": "Taslak çizimler üç boyutlu görsele dönüştürülür. Temel üç boyutlu nesneler: piramit, küp, küre."
+   },
+   "Işık, Doku ve Malzeme": {
+    "ek": "Işık parlaklık ve gölge verir, doku yüzeyin pürüzünü gösterir, malzeme nesnenin neyden yapıldığını (ahşap, metal gibi) hissettirir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Topu daha gerçek gösteren iş hangisi? Dokun.",
+     "cumle": "Ece ekrandaki topu {küçülttü}, {başka klasöre taşıdı}, {+gölgelendirip deri gibi gösterdi}."
+    }
+   },
+   "Resim ve Grafik Programları": {
+    "aciklama": "Resim ve grafik işlemek için hazırlanmış programlar da vardır. Photoshop, Corel ve Picasa bunlardandır.",
+    "ek": "Canva ile görsel iletişim tasarımı (afiş, davetiye gibi) ürünler hazırlanabilir; birçok web 2.0 aracıyla da tasarım yapılabilir."
+   },
+   "İki Boyutlu Çizim": {
+    "ek": "Temel iki boyutlu şekiller: çokgen, elips, dikdörtgen, daire. Paint programıyla 2B çizim yapılabilir."
+   },
+   "Taslak Çizim": {
+    "ek": "Önce taslak hazırlanır, sonra taslak tasarım programlarıyla bilgisayarda ürüne dönüştürülür.",
+    "ara": {
+     "yer": "a",
+     "soru": "Taslak çizen kim? Dokun.",
+     "cumle": "{+Ece robotunu kâğıda karaladı}, {Ali robotunu ekranda boyadı}, {Mert robotunu yazıcıda bastı}."
+    }
+   },
+   "CAD Programları": {
+    "ek": "CAD programlarından bazıları: AutoCAD, Solid Edge 2D Drafting, KitchenDraw, ZWCAD Standart, Autodesk Alias Automotive, Autodesk Maya. Üç boyutlu tasarımlar bu programlarla yapılabilir.",
+    "ara": {
+     "yer": "a",
+     "soru": "CAD programı hangi iş için gerekir? Dokun.",
+     "cumle": "{arkadaşına mektup yazmak} · {+bir evin planını milimetresine kadar çizmek} · {şarkı dinlemek}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Önce {elle taslak|üç boyutlu baskı}, sonra bilgisayarda çizim."
+   },
+   {
+    "i": 4,
+    "c": "Tinkercad: {kurulumsuz|kurulumlu}, çevrimiçi, 2B-3B."
+   }
+  ]
+ }
 }

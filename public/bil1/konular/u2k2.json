@@ -297,5 +297,47 @@
    "aciklama": "Renk, ışığın cisimlere çarpıp yansımasıyla oluşur. (s. 24)",
    "kavram": "Renk"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Renk": {
+    "ek": "Sıcak renkler (kırmızı, turuncu) uyarır; soğuk renkler (mavi, yeşil) gevşetir ve dinlendirir.",
+    "ara": {
+     "yer": "e",
+     "soru": "Rengi dinlendiren yer hangisi? Dokun.",
+     "cumle": "{Mutfak ateş rengine}, {koridor portakal rengine}, {+yatak odası ise deniz rengine} boyandı."
+    }
+   },
+   "Valör (Değer)": {
+    "ek": "Açıktan koyuya sıralanan renk tonlarıyla gölgelendirme yapılır."
+   },
+   "Doku": {
+    "ek": "Gerçek doku elle hissedilir (ağaç kabuğu). Resimde çizilerek gösterilen dokuya yapay doku denir."
+   },
+   "Işık-Gölge": {
+    "ara": {
+     "yer": "a",
+     "soru": "Hangi iş gölgenin yönünü değiştirir? Dokun.",
+     "cumle": "{Vazoyu boyadık.} {+Feneri pencereden kapıya taşıdık.} {Vazoya su koyduk.}"
+    }
+   },
+   "Oran": {
+    "ara": {
+     "yer": "a",
+     "soru": "Oranı yanlış çizilen hangisi? Dokun.",
+     "cumle": "Resimde {dağ evden büyük}, {çiçek ağaçtan küçük}, {+kedi otobüsten büyük} çizilmiş."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Sıcak renk uyarır, soğuk renk {dinlendirir|kızdırır}."
+   },
+   {
+    "i": 2,
+    "c": "Valör: bir rengin {açıklık-koyuluk|sıcaklık-soğukluk} derecesi."
+   }
+  ]
+ }
 }

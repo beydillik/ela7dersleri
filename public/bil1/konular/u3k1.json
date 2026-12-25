@@ -315,5 +315,50 @@
    "aciklama": "Planlamada ergonomi, estetik, yenilikçilik, işlevsellik gibi niteliklere özen gösterilir. (s. 34)",
    "kavram": "Planlama ve Uygulama"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Problem Odaklı Düşünme": {
+    "ek": "Problemin parçaları ve neyle ölçüleceği belirlenir. Örnek: 'Çantam ağır' → kitaplar mı, çanta mı, askısı mı?",
+    "ara": {
+     "yer": "a",
+     "soru": "Problem odaklı düşünen kim? Dokun.",
+     "cumle": "{Ali “Telefonum bozuk” deyip üzüldü.} {+Ece “Şarjı mı, ekranı mı, sesi mi bozuk?” diye baktı.} {Mert hemen yeni telefon istedi.}"
+    }
+   },
+   "Beş Temel Basamak": {
+    "aciklama": "Tasarımı beş basamaklı bir merdiven gibi düşün: problemi tanımlama, bilgi toplama, yaratıcılık ve buluş, çözüm bulma, uygulama."
+   },
+   "Tasarım Süreci": {
+    "ek": "Altı aşaması var: problemi tanımlama, öneri geliştirme-araştırma, görselleştirme, planlama, uygulama, değerlendirme ve sunma."
+   },
+   "Yaratıcılık ve Buluş Süreci": {
+    "ek": "Bu basamak en önemli aşamadır."
+   },
+   "Görselleştirme": {
+    "ara": {
+     "yer": "a",
+     "soru": "Fikrini görselleştiren kim? Dokun.",
+     "cumle": "{+Selin düşündüğü köprüyü oyun hamuruyla yaptı}, {Ali aklında tuttu}, {Mert ise vazgeçti}."
+    }
+   },
+   "Değerlendirme ve Sunma": {
+    "ara": {
+     "yer": "a",
+     "soru": "Değerlendirme aşamasını hangi parça anlatıyor? Dokun.",
+     "cumle": "Kuş evi için {problemi yazdık}, {malzeme seçtik}, {+işe yarıyor mu diye baktık}."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Beş basamak: problem, bilgi, yaratıcılık-buluş, {çözüm|satış}, uygulama."
+   },
+   {
+    "i": 2,
+    "c": "En önemli basamak: {yaratıcılık ve buluş|uygulama} (hipotez)."
+   }
+  ]
+ }
 }
