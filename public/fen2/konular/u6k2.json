@@ -1,0 +1,234 @@
+{
+ "id": "u6k2",
+ "unite": "6. Ünite: Elektriklenme",
+ "baslik": "Elektrik Yükleri",
+ "sayfalar": "s. 110–116",
+ "giris": "Atomun içinde artı ve eksi yükler var. Bu konuda bir cismin ne zaman pozitif, ne zaman negatif, ne zaman nötr olduğunu sayarak bulacağız. Şimşeğin ve yıldırımın nasıl oluştuğunu da öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Elektrik Yükleri",
+   "renk": "#c2571a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='38' cy='60' r='24' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M25.5 60 H50.5 M38 47.5 V72.5' stroke='#fff' stroke-width='5.8' stroke-linecap='round'/><circle cx='84' cy='60' r='24' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M71.5 60 H96.5' stroke='#fff' stroke-width='5.8' stroke-linecap='round'/></svg>",
+   "aciklama": "İki tür elektrik yükü vardır: pozitif (+) ve negatif (−). Proton pozitif, elektron negatif yüklüdür.",
+   "ek": "Nötron elektrik yükü taşımaz.",
+   "akilda": "Proton +, elektron −",
+   "soru": {
+    "soru": "Atomda negatif yüklü parçacık hangisidir?",
+    "secenekler": [
+     "Proton",
+     "Nötron",
+     "Elektron"
+    ],
+    "dogru": 2,
+    "ipucu": "Animasyonda mavi çizilen parçacığın adını hatırla.",
+    "aciklama": "Elektron negatif, proton pozitif yüklüdür; nötron yüksüzdür. (s. 111)"
+   }
+  },
+  {
+   "ad": "Elektron Alışverişi",
+   "renk": "#3a7bd5",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='10' y='38' width='40' height='52' rx='8' fill='#46548c' stroke='#8fa0d8' stroke-width='2'/><rect x='70' y='38' width='40' height='52' rx='8' fill='#46548c' stroke='#8fa0d8' stroke-width='2'/><circle cx='22' cy='52' r='7' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M18.4 52 H25.6 M22 48.4 V55.6' stroke='#fff' stroke-width='1.7' stroke-linecap='round'/><circle cx='22' cy='74' r='7' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M18.4 74 H25.6 M22 70.4 V77.6' stroke='#fff' stroke-width='1.7' stroke-linecap='round'/><circle cx='82' cy='52' r='7' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M78.4 52 H85.6 M82 48.4 V55.6' stroke='#fff' stroke-width='1.7' stroke-linecap='round'/><circle cx='82' cy='74' r='7' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M78.4 74 H85.6 M82 70.4 V77.6' stroke='#fff' stroke-width='1.7' stroke-linecap='round'/><circle cx='38' cy='74' r='7' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M34.4 74 H41.6' stroke='#fff' stroke-width='1.7' stroke-linecap='round'/><circle cx='98' cy='52' r='7' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M94.4 52 H101.6' stroke='#fff' stroke-width='1.7' stroke-linecap='round'/><circle cx='98' cy='74' r='7' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M94.4 74 H101.6' stroke='#fff' stroke-width='1.7' stroke-linecap='round'/><circle cx='60' cy='26' r='8' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M55.8 26 H64.2' stroke='#fff' stroke-width='1.9' stroke-linecap='round'/><path d='M34,34 Q42,22 49,24 M71,24 Q82,22 87,31' fill='none' stroke='#5aa9ff' stroke-width='3' stroke-linecap='round'/><path d='M91,38 L80,32 L90,26 Z' fill='#5aa9ff'/></svg>",
+   "aciklama": "Atomların elektron kazanması ya da kaybetmesi elektriklenmedir.",
+   "ek": "Protonlar yerinde kalır.",
+   "akilda": "Biri verir, öteki alır",
+   "soru": {
+    "soru": "Bir cismin atomlarının elektron kazanmasına ya da kaybetmesine ne denir?",
+    "secenekler": [
+     "Elektriklenme",
+     "Erime",
+     "Isınma"
+    ],
+    "dogru": 0,
+    "ipucu": "Bu ünitenin adını düşün.",
+    "aciklama": "Maddeyi oluşturan atomların elektron kazanması ya da kaybetmesi elektriklenmedir. (s. 112)"
+   }
+  },
+  {
+   "ad": "Nötr Cisim",
+   "renk": "#5c677d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='60' cy='60' r='44' fill='#46548c' stroke='#8fa0d8' stroke-width='2.5'/><ellipse cx='42.4' cy='32.7' rx='10.6' ry='4.8' fill='#fff' opacity='.35' transform='rotate(-30 42.4 32.7)'/><circle cx='42' cy='37' r='10' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M36.8 37 H47.2 M42 31.8 V42.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/><circle cx='78' cy='60' r='10' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M72.8 60 H83.2 M78 54.8 V65.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/><circle cx='42' cy='83' r='10' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M36.8 83 H47.2 M42 77.8 V88.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/><circle cx='78' cy='37' r='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M72.8 37 H83.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/><circle cx='42' cy='60' r='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M36.8 60 H47.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/><circle cx='78' cy='83' r='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M72.8 83 H83.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/></svg>",
+   "aciklama": "Pozitif yük miktarı, negatif yük miktarına eşit olan cisimdir.",
+   "ek": "İçinde yük vardır, ama artılar ve eksiler eşittir.",
+   "akilda": "Artı = eksi",
+   "soru": {
+    "soru": "Nötr cisim için hangisi doğrudur?",
+    "secenekler": [
+     "Hiç yükü yoktur.",
+     "Pozitif ve negatif yükleri eşittir.",
+     "Yalnız protonu vardır."
+    ],
+    "dogru": 1,
+    "ipucu": "Animasyondaki ilk kürenin artılarını ve eksilerini hatırla.",
+    "aciklama": "Nötr cismin pozitif yük miktarı, negatif yük miktarına eşittir. (s. 116)"
+   }
+  },
+  {
+   "ad": "Pozitif Yüklü Cisim",
+   "renk": "#b3363b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='60' cy='60' r='44' fill='#46548c' stroke='#8fa0d8' stroke-width='2.5'/><ellipse cx='42.4' cy='32.7' rx='10.6' ry='4.8' fill='#fff' opacity='.35' transform='rotate(-30 42.4 32.7)'/><circle cx='42' cy='37' r='10' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M36.8 37 H47.2 M42 31.8 V42.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/><circle cx='78' cy='37' r='10' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M72.8 37 H83.2 M78 31.8 V42.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/><circle cx='42' cy='83' r='10' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M36.8 83 H47.2 M42 77.8 V88.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/><circle cx='78' cy='83' r='10' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M72.8 83 H83.2 M78 77.8 V88.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/><circle cx='42' cy='60' r='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M36.8 60 H47.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/><circle cx='78' cy='60' r='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M72.8 60 H83.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/></svg>",
+   "aciklama": "Pozitif yük miktarı, negatif yük miktarından fazla olan cisimdir.",
+   "ek": "Nötr bir cisim elektron kaybederse böyle olur.",
+   "akilda": "Artısı fazla",
+   "soru": {
+    "soru": "Bir cismin pozitif yüklü olması ne demektir?",
+    "secenekler": [
+     "Artısı eksisinden fazladır.",
+     "İçinde hiç elektron yoktur.",
+     "Artısı eksisine eşittir."
+    ],
+    "dogru": 0,
+    "ipucu": "İkinci küredeki yükleri gözünde canlandır.",
+    "aciklama": "Pozitif yük miktarı negatif yük miktarından fazlaysa cisim pozitif yüklüdür. (s. 116)"
+   }
+  },
+  {
+   "ad": "Negatif Yüklü Cisim",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='60' cy='60' r='44' fill='#46548c' stroke='#8fa0d8' stroke-width='2.5'/><ellipse cx='42.4' cy='32.7' rx='10.6' ry='4.8' fill='#fff' opacity='.35' transform='rotate(-30 42.4 32.7)'/><circle cx='42' cy='60' r='10' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M36.8 60 H47.2 M42 54.8 V65.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/><circle cx='78' cy='60' r='10' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M72.8 60 H83.2 M78 54.8 V65.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/><circle cx='42' cy='37' r='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M36.8 37 H47.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/><circle cx='78' cy='37' r='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M72.8 37 H83.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/><circle cx='42' cy='83' r='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M36.8 83 H47.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/><circle cx='78' cy='83' r='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M72.8 83 H83.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/></svg>",
+   "aciklama": "Negatif yük miktarı, pozitif yük miktarından fazla olan cisimdir.",
+   "ek": "Nötr bir cisim elektron kazanırsa böyle olur.",
+   "akilda": "Eksisi fazla",
+   "soru": {
+    "soru": "Nötr bir cisim elektron kazanırsa ne olur?",
+    "secenekler": [
+     "Nötr kalır.",
+     "Pozitif yüklenir.",
+     "Negatif yüklenir."
+    ],
+    "dogru": 2,
+    "ipucu": "Elektron hangi yükü taşıyordu?",
+    "aciklama": "Elektron kazanan nötr cisimde negatif yük fazla olur. (s. 116)"
+   }
+  },
+  {
+   "ad": "Şimşek ve Yıldırım",
+   "renk": "#7d5bd0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(38 36) scale(0.48)' fill='#8793b5'><ellipse rx='62' ry='24' cy='10'/><circle cx='-26' cy='-6' r='24'/><circle cx='8' cy='-16' r='30'/><circle cx='36' cy='-2' r='20'/></g><g transform='translate(86 38) scale(0.46)' fill='#76829f'><ellipse rx='62' ry='24' cy='10'/><circle cx='-26' cy='-6' r='24'/><circle cx='8' cy='-16' r='30'/><circle cx='36' cy='-2' r='20'/></g><path d='M56,38 L62,46 L66,34 L72,42' fill='none' stroke='#ffe14d' stroke-width='3.5' stroke-linejoin='round' stroke-linecap='round'/><path d='M88,56 L78,74 H86 L80,94 L98,70 H88 L94,56 Z' fill='#ffe14d'/><path d='M8,100 Q60,92 112,100 V104 Q104,114 98,114 H22 Q12,112 8,104 Z' fill='#3f8f52'/></svg>",
+   "aciklama": "Hareket eden bulutlar sürtünme ile elektriklenir. Yükler bulutlar arasında aktarılınca şimşek oluşur.",
+   "ek": "Yük, bulut ile yeryüzü arasında aktarılırsa yıldırım oluşur.",
+   "akilda": "Şimşek: buluttan buluta",
+   "soru": {
+    "soru": "Bulutlardaki elektrik yükleri birbirine aktarılınca ne oluşur?",
+    "secenekler": [
+     "Gökkuşağı",
+     "Şimşek",
+     "Yıldırım"
+    ],
+    "dogru": 1,
+    "ipucu": "Yük yeryüzüne indi mi, yoksa bulutlarda mı kaldı?",
+    "aciklama": "Yüklerin bulutlar arasında aktarılması ile şimşek oluşur. (s. 114)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Proton pozitif, elektron negatif yüklüdür. Nötron yük taşımaz.",
+  "Elektriklenmede elektronlar yer değiştirir, protonlar yerinde kalır.",
+  "Pozitif ve negatif yük miktarı eşitse cisim nötrdür.",
+  "Elektron kaybeden nötr cisim pozitif yüklenir.",
+  "Elektron kazanan nötr cisim negatif yüklenir.",
+  "Şimşek bulutlar arasında, yıldırım bulut ile yeryüzü arasında oluşur."
+ ],
+ "sorular": [
+  {
+   "soru": "Şekildeki kürenin yükü nasıldır?",
+   "secenekler": [
+    "Negatif",
+    "Pozitif",
+    "Nötr"
+   ],
+   "dogru": 1,
+   "ipucu": "Önce artıları, sonra eksileri say.",
+   "aciklama": "6 artı, 3 eksi var. Pozitif yük fazla olduğu için küre pozitif yüklüdür. (s. 116)",
+   "kavram": "Pozitif Yüklü Cisim",
+   "svg": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='İçinde 6 artı ve 3 eksi yük olan küre' style='max-width:380px;width:100%'><rect width='300' height='150' rx='16' fill='#1b2340'/><circle cx='150' cy='75' r='62' fill='#46548c' stroke='#8fa0d8' stroke-width='2.5'/><ellipse cx='125.2' cy='36.6' rx='14.9' ry='6.8' fill='#fff' opacity='.35' transform='rotate(-30 125.2 36.6)'/><circle cx='126' cy='46' r='11' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M120.3 46 H131.7 M126 40.3 V51.7' stroke='#fff' stroke-width='2.6' stroke-linecap='round'/><circle cx='174' cy='52' r='11' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M168.3 52 H179.7 M174 46.3 V57.7' stroke='#fff' stroke-width='2.6' stroke-linecap='round'/><circle cx='114' cy='78' r='11' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M108.3 78 H119.7 M114 72.3 V83.7' stroke='#fff' stroke-width='2.6' stroke-linecap='round'/><circle cx='152' cy='74' r='11' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M146.3 74 H157.7 M152 68.3 V79.7' stroke='#fff' stroke-width='2.6' stroke-linecap='round'/><circle cx='170' cy='102' r='11' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M164.3 102 H175.7 M170 96.3 V107.7' stroke='#fff' stroke-width='2.6' stroke-linecap='round'/><circle cx='138' cy='108' r='11' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M132.3 108 H143.7 M138 102.3 V113.7' stroke='#fff' stroke-width='2.6' stroke-linecap='round'/><circle cx='150' cy='30' r='11' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M144.3 30 H155.7' stroke='#fff' stroke-width='2.6' stroke-linecap='round'/><circle cx='190' cy='78' r='11' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M184.3 78 H195.7' stroke='#fff' stroke-width='2.6' stroke-linecap='round'/><circle cx='114' cy='104' r='11' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M108.3 104 H119.7' stroke='#fff' stroke-width='2.6' stroke-linecap='round'/></svg>"
+  },
+  {
+   "soru": "Bir cisimde 8 pozitif, 8 negatif yük var. Bu cisim nasıldır?",
+   "secenekler": [
+    "Nötr",
+    "Pozitif yüklü",
+    "Negatif yüklü"
+   ],
+   "dogru": 0,
+   "ipucu": "İki sayıyı karşılaştır.",
+   "aciklama": "Pozitif ve negatif yük miktarı eşitse cisim nötrdür. (s. 116)",
+   "kavram": "Nötr Cisim"
+  },
+  {
+   "soru": "Bir cisimde 4 pozitif, 7 negatif yük var. Bu cismin nötr olması için ne olmalı?",
+   "secenekler": [
+    "3 elektron kazanmalı",
+    "4 elektron kaybetmeli",
+    "3 elektron kaybetmeli"
+   ],
+   "dogru": 2,
+   "ipucu": "Kaç eksi giderse artılarla eksiler eşitlenir?",
+   "aciklama": "7 − 3 = 4: Cisim 3 elektron kaybederse 4 pozitif, 4 negatif yükü kalır. (s. 116’daki bilgiyle)",
+   "kavram": "Nötr Cisim"
+  },
+  {
+   "soru": "Nötr bir balon 5 elektron kazandı. Balonun proton sayısı nasıl değişir?",
+   "secenekler": [
+    "5 artar",
+    "Değişmez",
+    "5 azalır"
+   ],
+   "dogru": 1,
+   "ipucu": "Hangi parçacıklar yer değiştiriyordu?",
+   "aciklama": "Elektriklenmede yalnız elektronlar yer değiştirir; proton sayısı aynı kalır. (s. 112’deki bilgiyle)",
+   "kavram": "Elektron Alışverişi"
+  },
+  {
+   "soru": "Başta nötr olan bir cisim, pozitif yüklü hâle geldi. Bu cisme ne oldu?",
+   "secenekler": [
+    "Elektron kaybetti",
+    "Proton kazandı",
+    "Elektron kazandı"
+   ],
+   "dogru": 0,
+   "ipucu": "Artının fazla olması için hangi yük azalmalı?",
+   "aciklama": "Elektron kaybeden cisimde pozitif yük fazla kalır. (s. 116)",
+   "kavram": "Pozitif Yüklü Cisim"
+  },
+  {
+   "soru": "Grafiğe göre negatif yüklü cisim hangisidir?",
+   "secenekler": [
+    "L cismi",
+    "M cismi",
+    "K cismi"
+   ],
+   "dogru": 2,
+   "ipucu": "Önce hangi rengin hangi yükü gösterdiğine bak. Sonra her cismin iki sütununu karşılaştır.",
+   "aciklama": "K cisminde 2 pozitif, 6 negatif yük var: negatif yük fazla. (s. 116’daki bilgiyle)",
+   "kavram": "Negatif Yüklü Cisim",
+   "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='K, L ve M cisimlerinin yük miktarları grafiği' style='max-width:380px;width:100%'><rect width='300' height='200' rx='16' fill='#1b2340'/><path d='M34,150 H290' stroke='#41508a' stroke-width='1'/><text x='24' y='154' font-size='11' font-weight='700' fill='#c9d3f2' text-anchor='middle' font-family='sans-serif'>0</text><path d='M34,130 H290' stroke='#41508a' stroke-width='1'/><text x='24' y='134' font-size='11' font-weight='700' fill='#c9d3f2' text-anchor='middle' font-family='sans-serif'>1</text><path d='M34,110 H290' stroke='#41508a' stroke-width='1'/><text x='24' y='114' font-size='11' font-weight='700' fill='#c9d3f2' text-anchor='middle' font-family='sans-serif'>2</text><path d='M34,90 H290' stroke='#41508a' stroke-width='1'/><text x='24' y='94' font-size='11' font-weight='700' fill='#c9d3f2' text-anchor='middle' font-family='sans-serif'>3</text><path d='M34,70 H290' stroke='#41508a' stroke-width='1'/><text x='24' y='74' font-size='11' font-weight='700' fill='#c9d3f2' text-anchor='middle' font-family='sans-serif'>4</text><path d='M34,50 H290' stroke='#41508a' stroke-width='1'/><text x='24' y='54' font-size='11' font-weight='700' fill='#c9d3f2' text-anchor='middle' font-family='sans-serif'>5</text><path d='M34,30 H290' stroke='#41508a' stroke-width='1'/><text x='24' y='34' font-size='11' font-weight='700' fill='#c9d3f2' text-anchor='middle' font-family='sans-serif'>6</text><rect x='60' y='110' width='22' height='40' fill='#ff7a4d'/><rect x='84' y='30' width='22' height='120' fill='#5aa9ff'/><text x='83' y='168' font-size='14' font-weight='700' fill='#fff' text-anchor='middle' font-family='sans-serif'>K</text><rect x='140' y='70' width='22' height='80' fill='#ff7a4d'/><rect x='164' y='70' width='22' height='80' fill='#5aa9ff'/><text x='163' y='168' font-size='14' font-weight='700' fill='#fff' text-anchor='middle' font-family='sans-serif'>L</text><rect x='220' y='50' width='22' height='100' fill='#ff7a4d'/><rect x='244' y='110' width='22' height='40' fill='#5aa9ff'/><text x='243' y='168' font-size='14' font-weight='700' fill='#fff' text-anchor='middle' font-family='sans-serif'>M</text><rect x='52' y='180' width='11' height='11' fill='#ff7a4d'/><text x='68' y='190' font-size='12' font-weight='700' fill='#fff' text-anchor='start' font-family='sans-serif'>pozitif yük</text><rect x='172' y='180' width='11' height='11' fill='#5aa9ff'/><text x='188' y='190' font-size='12' font-weight='700' fill='#fff' text-anchor='start' font-family='sans-serif'>negatif yük</text></svg>"
+  },
+  {
+   "soru": "Şimşek ile yıldırımı birbirinden ayıran nedir?",
+   "secenekler": [
+    "Birinin gündüz, ötekinin gece olması",
+    "Yükün nereye aktarıldığı",
+    "Birinde yük bulunmaması"
+   ],
+   "dogru": 1,
+   "ipucu": "Animasyondaki iki çizimi yan yana düşün. Ne farklıydı?",
+   "aciklama": "Şimşekte yük bulutlar arasında, yıldırımda bulut ile yeryüzü arasında aktarılır. (s. 114)",
+   "kavram": "Şimşek ve Yıldırım"
+  },
+  {
+   "soru": "Fırtınada bulutlar nasıl elektriklenir?",
+   "secenekler": [
+    "Güneşte ısınarak",
+    "Yere dokunarak",
+    "Hareket ederken sürtünerek"
+   ],
+   "dogru": 2,
+   "ipucu": "Hava akımı bulutlara ne yapıyordu?",
+   "aciklama": "Hava akımının etkisiyle hareket eden bulutlarda sürtünme ile elektriklenme olur. (s. 114)",
+   "kavram": "Şimşek ve Yıldırım"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
