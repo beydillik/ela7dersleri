@@ -52,7 +52,7 @@
   const ROMA_SIRA = { I: "Birinci", II: "İkinci", III: "Üçüncü", IV: "Dördüncü", V: "Beşinci", VI: "Altıncı", VII: "Yedinci", VIII: "Sekizinci", IX: "Dokuzuncu", X: "Onuncu", XI: "On birinci", XII: "On ikinci" };
   const BIRIM_SOZ = { m: "metre", dm: "desimetre", cm: "santimetre", mm: "milimetre", dL: "desilitre", cL: "santilitre", mL: "mililitre" };
   const noktaSay = s => S.ders && !/^mat/.test(S.ders.kod) ? s.replace(/\s·(?=\s|$)/g, ",") : s;   // "·" yalnız Matematik'te "çarpı"; öteki derslerde ayraçtır (25 Aralık 2026)
-  const mathSay = s => noktaSay(String(s))
+  const mathSay = s => noktaSay(String(s)).replace(/(^|[^\p{L}])Hz\.\s*/gu, "$1Hazreti ")
     .replace(/\s*\((?:SB |WB )?s\.\s?\d[^)]*\)/g, "")   // sayfa notu sesli okunmaz (5 Aralık 2026)
     .replace(/(^|[\s("“])(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.(?=\s+[A-ZÇĞİÖŞÜ])/g, (m, o, r) => o + ROMA_SIRA[r])
     .replace(/(\d*),(\d*)\[\[d:(\d+)\]\]/g, (m, a, b, c) => `${a || "0"} virgül ${b ? b + " " : ""}devreden ${c}`).replace(/\[\[d:(\d+)\]\]/g, " devreden $1")
@@ -137,7 +137,7 @@
   const sesCumleler = s => {
     const t = String(s || "").trim().split(/\s+/).filter(Boolean), out = []; let c = [];
     const acik = x => (x.split("{{").length - x.split("}}").length) || (x.split("[[").length - x.split("]]").length);   // {{İngilizce}} ve [[kesir]] içinde bölme
-    t.forEach((w, i) => { c.push(w); const n = t[i + 1]; if ((/[.!?…]["”)\]}]*$/.test(w) || /\((?:SB |WB )?s\.\s?\d[^()]*\)$/.test(c.join(" "))) && (!n || /^[A-ZÇĞİÖŞÜÂÎÛ0-9"“({]/.test(n)) && !acik(c.join(" ")) && !/^(X{0,1}(IX|IV|V?I{0,3}))\.$/.test(w) && !/^\(?(s|ss|vb|vs|örn|bkz|yy|Dr|Prof|No|SB|WB)\.$/i.test(w) && !/^\((s|SB|WB)\b/.test(n || "")) { out.push(c.join(" ")); c = []; } });
+    t.forEach((w, i) => { c.push(w); const n = t[i + 1]; if ((/[.!?…]["”)\]}]*$/.test(w) || /\((?:SB |WB )?s\.\s?\d[^()]*\)$/.test(c.join(" "))) && (!n || /^[A-ZÇĞİÖŞÜÂÎÛ0-9"“({]/.test(n)) && !acik(c.join(" ")) && !/^(X{0,1}(IX|IV|V?I{0,3}))\.$/.test(w) && !/^\(?(s|ss|vb|vs|örn|bkz|yy|Dr|Prof|Hz|No|SB|WB)\.$/i.test(w) && !/^\((s|SB|WB)\b/.test(n || "")) { out.push(c.join(" ")); c = []; } });
     if (c.length) out.push(c.join(" "));
     return out;
   };

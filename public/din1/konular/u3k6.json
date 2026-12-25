@@ -366,5 +366,40 @@
    "aciklama": "Abdal, Allah'a içtenlikle ibadet edenlere verilen addır. (s. 112)",
    "kavram": "Abdal Musa Cemi"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Görgü Cemi": {
+    "ara": {
+     "yer": "a",
+     "soru": "Bir yılı gözden geçiren kim? Dokun.",
+     "cumle": "{Ada okul için yeni bir defter seçti.} {+Kaan “Bu yıl neyi iyi yaptım, neyi düzeltmeliyim?” diye düşündü.} {Ece takvime tatil günlerini yazdı.}"
+    }
+   },
+   "İkrar Cemi": {
+    "ara": {
+     "yer": "e",
+     "soru": "İkrar kelimesinin anlamına uyan davranış hangisi? Dokun.",
+     "cumle": "Öğretmen görev dağıtıyordu. {Mert sessizce oturdu}, {+Okan herkesin önünde “Bu görev bende, yapacağım.” dedi}, {Nil pencereden baktı}."
+    }
+   },
+   "Musahiplik": {
+    "ara": {
+     "yer": "a",
+     "soru": "Dayanışma ve paylaşmayı gösteren cümle hangisi? Dokun.",
+     "cumle": "{İki arkadaş aynı sınıftaydı.} {Okula ayrı yollardan giderlerdi.} {+Biri hastalanınca öbürü ders notlarını ona getirirdi.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "Görgü cemi: {yılda bir|ayda bir}, bir yılın muhasebesi, görgü kurbanı."
+   },
+   {
+    "i": 3,
+    "c": "İkrar cemi: yola girdiğini sözlü olarak ifade etmek. Abdal Musa cemi: dargınları {barıştırmak|yola almak}."
+   }
+  ]
+ }
 }

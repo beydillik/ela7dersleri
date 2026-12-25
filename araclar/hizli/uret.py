@@ -10,7 +10,7 @@ def cumleler(s):   # defter.js sesCumleler ile aynı bölme (sayfa atıfı cüml
     for i, w in enumerate(t):
         c.append(w); n = t[i + 1] if i + 1 < len(t) else None; b = " ".join(c)
         if b.count("{{") != b.count("}}") or b.count("[[") != b.count("]]"): continue
-        if (re.search(r'[.!?…]["”)\]}]*$', w) or re.search(r"\((?:SB |WB )?s\.\s?\d[^()]*\)$", b)) and (n is None or re.match(r'[A-ZÇĞİÖŞÜÂÎÛ0-9"“({]', n)) and not re.match(r"^(X?(IX|IV|V?I{0,3}))\.$", w) and not re.match(r"^\(?(s|ss|vb|vs|örn|bkz|yy|Dr|Prof|No|SB|WB)\.$", w, re.I) and not re.match(r"^\((s|SB|WB)\b", n or ""): out.append(b); c = []
+        if (re.search(r'[.!?…]["”)\]}]*$', w) or re.search(r"\((?:SB |WB )?s\.\s?\d[^()]*\)$", b)) and (n is None or re.match(r'[A-ZÇĞİÖŞÜÂÎÛ0-9"“({]', n)) and not re.match(r"^(X?(IX|IV|V?I{0,3}))\.$", w) and not re.match(r"^\(?(s|ss|vb|vs|örn|bkz|yy|Dr|Prof|Hz|No|SB|WB)\.$", w, re.I) and not re.match(r"^\((s|SB|WB)\b", n or ""): out.append(b); c = []
     return out + ([" ".join(c)] if c else [])
 for k in sec:
     y = f"{K}/public/{kod}/konular/{k}.json"; d = json.load(open(y, encoding="utf-8")); v = V[k]; h = lambda m: hata.append(f"{k}: {m}")

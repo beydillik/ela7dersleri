@@ -348,5 +348,43 @@
    "aciklama": "Hacı Bektaş Veli Horasan'dan Anadolu'ya gelmiştir. (s. 103)",
    "kavram": "Alevilik Bektaşilik"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Tasavvufi Yorumların Amaçları": {
+    "ek": "Dil ve kalple Allah'ı zikretmek ve ibadet bilinci kazanmak da amaçlarındandır. Bir hadiste şöyle buyrulur: \"Müminlerin iman açısından en mükemmel olanı, ahlakı en iyi olanıdır.\" (Buhari, \"Edeb\", 39) (s. 100)"
+   },
+   "Tasavvuf": {
+    "ara": {
+     "yer": "e",
+     "soru": "Bir huyunu güzelleştiren kim? Dokun.",
+     "cumle": "{Ece her gün parka gidiyor.} {Selin yeni bir çanta aldı.} {+Kerem artık kimseyle alay etmiyor.}"
+    }
+   },
+   "Yesevilik": {
+    "ara": {
+     "yer": "e",
+     "soru": "Sabırlı ve yumuşak huylu davranan kim? Dokun.",
+     "cumle": "Sıra çok uzundu. {Mert söylendi}, {+Zeynep gülümseyerek bekledi}, {Burak öne geçmeye çalıştı}."
+    }
+   },
+   "Nakşibendilik": {
+    "ara": {
+     "yer": "e",
+     "soru": "Doğduğu yere dönüp öğrenci yetiştiren kim? Dokun.",
+     "cumle": "{Burcu okulunu bitirip büyük şehre taşındı.} {+Emre okulunu bitirip kendi köyünde öğretmen oldu.} {Deniz başka bir ülkede ders veriyor.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 4,
+    "c": "Mevlevilik: Mevlana; {Konya|Yesi}, sema. Nakşibendilik: Bahaeddin Nakşibend; Buhara."
+   },
+   {
+    "i": 5,
+    "c": "Alevilik Bektaşilik: {Hacı Bektaş Veli|Abdülkadir Geylani}; Hz. Ali ve Ehlibeyt sevgisi."
+   }
+  ]
+ }
 }

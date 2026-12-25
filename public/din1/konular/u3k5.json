@@ -333,5 +333,43 @@
    "aciklama": "Mevlana Haftası her yıl 7–17 Aralık arasında düzenlenir. (s. 109)",
    "kavram": "Mevlana Haftası ve Şebiarus"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Sema, Semah ve Zikir": {
+    "ek": "Semah, Alevi ve Bektaşilerin cem törenlerinde dönerek yapılan ritüeldir."
+   },
+   "Mevlana'nın Yedi Öğüdü": {
+    "ara": {
+     "yer": "a",
+     "soru": "Akarsu gibi davranan kim? Dokun.",
+     "cumle": "{Defne arkadaşının hatasını kimseye söylemedi.} {+Ayşe harçlığıyla arkadaşına kitap aldı.} {Burak ağlayan kardeşine sarıldı.}"
+    }
+   },
+   "Sosyal Yardımlaşma": {
+    "ara": {
+     "yer": "a",
+     "soru": "Dergâhlardaki yardıma en çok benzeyen hangisi? Dokun.",
+     "cumle": "Kar yağınca {okullar tatil oldu}, {çocuklar kartopu oynadı}, {+belediye yolda kalanlara çorba ve yatak verdi}."
+    }
+   },
+   "Mevlana Haftası ve Şebiarus": {
+    "ara": {
+     "yer": "a",
+     "soru": "Mevlana Haftası etkinliklerini hangi gün görebiliriz? Dokun.",
+     "cumle": "Konya'ya {3 Aralık'ta}, {+12 Aralık'ta} ya da {25 Aralık'ta} gidebiliriz."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Sema {Mevlevilikte|Kadirilikte}, semah Alevilik Bektaşilikte, zikir Kadirilik ve Nakşibendilikte."
+   },
+   {
+    "i": 3,
+    "c": "Mesnevi – Mevlana, Divan-ı Hikmet – {Ahmed Yesevi|Mevlana}, Makalat – Hacı Bektaş Veli, Fütûhu'l-Gayb – Abdülkadir Geylani."
+   }
+  ]
+ }
 }

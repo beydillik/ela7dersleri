@@ -310,5 +310,40 @@
    "aciklama": "Eşarilik Türkiye'nin Doğu ve Güneydoğu Anadolu Bölgelerinde yaygındır. (s. 97)",
    "kavram": "Yaygın Oldukları Yerler"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Yorum Biçimleri": {
+    "ara": {
+     "yer": "a",
+     "soru": "İtikadi yorumlar hangi soruyla ilgilenir? Dokun.",
+     "cumle": "{Oruç ne zaman başlar?} · {Cömertlik neden güzeldir?} · {+Meleklere iman ne demektir?}"
+    }
+   },
+   "İtikat": {
+    "ara": {
+     "yer": "a",
+     "soru": "İtikat kelimesinin anlamına uyan parça hangisi? Dokun.",
+     "cumle": "Kardeşim {yarıştan önce kararsızdı}, {biraz çalıştı}, {+sonunda başaracağına bütün kalbiyle inandı}."
+    }
+   },
+   "Matüridilik": {
+    "ara": {
+     "yer": "e",
+     "soru": "İpucundan sonuç çıkaran cümle hangisi? Dokun.",
+     "cumle": "{Yağmuru çok severim.} {+Yerler ıslak, demek ki gece yağmur yağmış.} {Keşke yarın da yağsa.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "İtikat {iman|ibadet} ile eş anlamlıdır; temeli Allah'ın varlığı ve birliğidir."
+   },
+   {
+    "i": 3,
+    "c": "Eşarilik: Ebülhasan Eşari; bazı konuların ancak {vahiyle|akılla} bilinebileceğini savunur."
+   }
+  ]
+ }
 }

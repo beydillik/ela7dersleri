@@ -312,5 +312,40 @@
    "aciklama": "Fıkıh ibadetlerle ilgili hükümleri açıklar; bu da fıkhi yorumların konusudur. (s. 98)",
    "kavram": "Fıkıh"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Fıkıh": {
+    "ara": {
+     "yer": "a",
+     "soru": "Bir görevimizi anlatan cümle hangisi? Dokun.",
+     "cumle": "{Kuşlar sonbaharda göç eder.} {+Borcumuzu zamanında ödemeliyiz.} {Deniz bugün çok dalgalı.}"
+    }
+   },
+   "Ayrıntıdaki Farklılıklar": {
+    "ara": {
+     "yer": "a",
+     "soru": "Ailenin hemfikir olduğu konu hangisi? Dokun.",
+     "cumle": "{+Hepimiz pikniğe gitmek istedik}; {annem göl kenarını}, {babam ormanı} seçti."
+    }
+   },
+   "Hanefilik": {
+    "ara": {
+     "yer": "e",
+     "soru": "İşe yarayan kolay çözüm hangisi? Dokun.",
+     "cumle": "Sınıfta herkes aynı anda konuşuyordu. {Uzun uzun şikâyet ettik.} {Hiçbir şey yapmadık.} {+Sırayla söz aldık, herkes birbirini duydu.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 3,
+    "c": "Malikilik: Malik bin Enes; {Medine|Bağdat} halkının uygulamaları."
+   },
+   {
+    "i": 4,
+    "c": "Şafiilik: İmam Şafii; {Doğu ve Güneydoğu Anadolu'da|Ege ve Akdeniz'de} yaygın."
+   }
+  ]
+ }
 }

@@ -308,5 +308,40 @@
    "aciklama": "Dini anlamada başvurulan temel kaynak Kur'an-ı Kerim'dir. (s. 89)",
    "kavram": "Kaynakların Yorumlanması"
   }
- ]
+ ],
+ "hizli": {
+  "kart": {
+   "Din Anlayışı": {
+    "ara": {
+     "yer": "a",
+     "soru": "Elif'in kendi anlayışını gösteren cümle hangisi? Dokun.",
+     "cumle": "{Elif iyilikle ilgili bir ayet okudu.} {Ayeti defterine yazdı.} {+“Bence komşuma yardım etmek de iyiliktir.” dedi.}"
+    }
+   },
+   "İnsanın Yapısı": {
+    "ara": {
+     "yer": "a",
+     "soru": "Dedemin ağaca farklı bakmasının sebebi hangisi? Dokun.",
+     "cumle": "{Aynı ağaca baktık}; {dedem}, {+yıllarca marangozluk yaptığı için} {tahtasını düşündü}."
+    }
+   },
+   "Yorum Farklılıkları Zenginliktir": {
+    "ara": {
+     "yer": "e",
+     "soru": "Farklılığa saygı gösteren söz hangisi? Dokun.",
+     "cumle": "{“Bu konuyu hiç konuşmayalım.”} {+“Senin düşünceni de dinlemek isterim.”} {“Herkes benim gibi düşünmeli.”}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Din Allah'tan gelir; temel ilkeleri {değişmez|değişir}."
+   },
+   {
+    "i": 1,
+    "c": "Din anlayışı, insanların dini anlama ve yorumlamasıdır; kişiye ve zamana göre {değişebilir|değişmez}."
+   }
+  ]
+ }
 }
