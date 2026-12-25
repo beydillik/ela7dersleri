@@ -1,0 +1,234 @@
+{
+ "id": "u5k10",
+ "unite": "5. Ünite: Maddenin Doğasına Yolculuk",
+ "baslik": "Karışımların Ayrılması",
+ "sayfalar": "s. 89–95",
+ "giris": "Deniz suyundan tuz, ham petrolden benzin elde edilir. Bu konuda bir karışımı ayırmak için hangi yöntemi seçeceğimizi öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Yöntem Seçimi",
+   "renk": "#5f6b7a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14' y='22' width='92' height='20' rx='7' fill='#2a3a70'/><text x='60' y='36' text-anchor='middle' font-family='sans-serif' font-size='10' fill='#f5f6fa' font-weight='700'>tanecik boyutu</text><rect x='14' y='48' width='92' height='20' rx='7' fill='#2a3a70'/><text x='60' y='62' text-anchor='middle' font-family='sans-serif' font-size='10' fill='#f5f6fa' font-weight='700'>yoğunluk</text><rect x='14' y='74' width='92' height='20' rx='7' fill='#2a3a70'/><text x='60' y='88' text-anchor='middle' font-family='sans-serif' font-size='10' fill='#f5f6fa' font-weight='700'>kaynama noktası</text><text x='60' y='111' text-anchor='middle' font-family='sans-serif' font-size='10' fill='#ffd166' font-weight='700'>hangisi farklı?</text></svg>",
+   "aciklama": "Karışımlar fiziksel yollarla ayrılır. Yöntem, maddelerin farklı olan özelliğine göre seçilir.",
+   "ek": "Tanecik boyutu, çözünürlük, yoğunluk, erime ve kaynama noktası bu özelliklerdendir.",
+   "akilda": "Önce farkı bul",
+   "soru": {
+    "soru": "Ayırma yöntemini neye göre seçeriz?",
+    "secenekler": [
+     "Maddelerin farklı özelliğine göre",
+     "Kabın rengine göre",
+     "Karışımın adına göre"
+    ],
+    "dogru": 0,
+    "ipucu": "Bilgi kartında “göre” kelimesinin önüne bak.",
+    "aciklama": "Yöntem, maddelerin özellik farklarına göre belirlenir. (s. 90)"
+   }
+  },
+  {
+   "ad": "Süzme, Eleme, Mıknatıs",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M22 34 H98 L66 72 V92 H54 V72 Z' fill='#dfe6ff' opacity='.85'/><path d='M34 40 H86 L62 68 H58 Z' fill='#fbf6e6'/><circle cx='52' cy='54' r='3.4' fill='#c98b4a' stroke='#0e1530' stroke-width='1.2'/><circle cx='60' cy='52' r='3.4' fill='#c98b4a' stroke='#0e1530' stroke-width='1.2'/><circle cx='68' cy='54' r='3.4' fill='#c98b4a' stroke='#0e1530' stroke-width='1.2'/><circle cx='56' cy='60' r='3.4' fill='#c98b4a' stroke='#0e1530' stroke-width='1.2'/><circle cx='64' cy='60' r='3.4' fill='#c98b4a' stroke='#0e1530' stroke-width='1.2'/><path d='M60 96 V104' stroke='#5ab4f0' stroke-width='4' stroke-linecap='round'/><text x='60' y='22' text-anchor='middle' font-family='sans-serif' font-size='10' fill='#f5f6fa' font-weight='700'>kum-su</text></svg>",
+   "aciklama": "Kum-su karışımı süzülür, kepekli un elenir. Mıknatıs ise demir gibi maddeleri çeker.",
+   "ek": "Suda çözünmüş bir katı süzülemez; suyla birlikte süzgeçten geçer.",
+   "akilda": "Daha önce öğrendiğimiz yollar",
+   "soru": {
+    "soru": "Kum ile suyu nasıl ayırırız?",
+    "secenekler": [
+     "Mıknatısla",
+     "Süzerek",
+     "Dondurarak"
+    ],
+    "dogru": 1,
+    "ipucu": "Bilgi kartının ilk cümlesine bak.",
+    "aciklama": "Kum suda çözünmediği için süzgeçte kalır. (s. 91, 94)"
+   }
+  },
+  {
+   "ad": "Buharlaştırma",
+   "renk": "#1d6fa3",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M22 56 H98 Q94 82 74 82 H46 Q26 82 22 56Z' fill='#5ab4f0' stroke='#dfe6ff' stroke-width='2.5'/><path d='M42 48 q-6 -8 0 -16 q6 -8 0 -16' stroke='#fff' stroke-width='2.5' fill='none' opacity='.8'/><path d='M60 48 q-6 -8 0 -16 q6 -8 0 -16' stroke='#fff' stroke-width='2.5' fill='none' opacity='.8'/><path d='M78 48 q-6 -8 0 -16 q6 -8 0 -16' stroke='#fff' stroke-width='2.5' fill='none' opacity='.8'/><rect x='46' y='72' width='6' height='6' fill='#fff'/><rect x='57' y='72' width='6' height='6' fill='#fff'/><rect x='68' y='72' width='6' height='6' fill='#fff'/><path d='M60 108 q10 -12 0 -22 q-2 8 -7 12 q-5 6 7 10Z' fill='#ff9f3a'/></svg>",
+   "aciklama": "Katı-sıvı çözeltisindeki sıvının buharlaştırılıp uzaklaştırıldığı yöntemdir.",
+   "ek": "Tuzlu suyu ısıtırsak su havaya karışır, tuz kapta kalır.",
+   "akilda": "Su uçar, tuz kalır",
+   "soru": {
+    "soru": "Tuzlu su kabında su uçunca ne kalır?",
+    "secenekler": [
+     "Hiçbir şey",
+     "Yağ",
+     "Tuz"
+    ],
+    "dogru": 2,
+    "ipucu": "Bilgi kartının ikinci cümlesinin sonuna bak.",
+    "aciklama": "Su buharlaşınca kapta tuz kalır. (s. 94)"
+   }
+  },
+  {
+   "ad": "Ayırma Hunisi",
+   "renk": "#c99a06",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M40 18 H80 Q92 44 66 70 V88 H54 V70 Q28 44 40 18Z' fill='#5ab4f0' stroke='#dfe6ff' stroke-width='2.5'/><path d='M40 18 H80 Q87 33 82 46 H38 Q33 33 40 18Z' fill='#f2c14e'/><rect x='46' y='76' width='28' height='7' rx='3' fill='#ff7a4d'/><text x='98' y='36' text-anchor='middle' font-family='sans-serif' font-size='10' fill='#f5f6fa' font-weight='700'>yağ</text><text x='98' y='62' text-anchor='middle' font-family='sans-serif' font-size='10' fill='#f5f6fa' font-weight='700'>su</text><path d='M60 92 V104' stroke='#5ab4f0' stroke-width='4' stroke-linecap='round'/></svg>",
+   "aciklama": "Birbiri içinde çözünmeyen iki sıvıyı yoğunluk farkıyla ayırır.",
+   "ek": "Yoğunluğu büyük olan sıvı altta, küçük olan üstte kalır. Zeytinyağı-su karışımı böyle ayrılır.",
+   "akilda": "Üstte yağ, altta su",
+   "soru": {
+    "soru": "Ayırma hunisinde altta hangi sıvı bulunur?",
+    "secenekler": [
+     "Yoğunluğu büyük olan",
+     "Yoğunluğu küçük olan",
+     "Rengi açık olan"
+    ],
+    "dogru": 0,
+    "ipucu": "Bilgi kartının ikinci cümlesine bak.",
+    "aciklama": "Yoğunluğu büyük olan sıvı altta kalır. (s. 94)"
+   }
+  },
+  {
+   "ad": "Damıtma",
+   "renk": "#c2410c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M26 30 H38 V48 A17 17 0 1 1 26 48Z' fill='#5ab4f0' stroke='#dfe6ff' stroke-width='2.5'/><path d='M36 34 L84 62 V78' stroke='#dfe6ff' stroke-width='5' fill='none'/><rect x='72' y='90' width='24' height='8' rx='4' fill='#ffe08a' opacity='.75'/><path d='M70 78 V94 Q70 100 76 100 H92 Q98 100 98 94 V78' fill='none' stroke='#dfe6ff' stroke-width='2.5' stroke-linecap='round'/><path d='M32 104 q10 -12 0 -22 q-2 8 -7 12 q-5 6 7 10Z' fill='#ff9f3a'/><text x='80' y='40' text-anchor='middle' font-family='sans-serif' font-size='10' fill='#ffd166' font-weight='700'>soğur</text></svg>",
+   "aciklama": "Birbiri içinde çözünmüş sıvıları kaynama noktası farkıyla ayırır.",
+   "ek": "Kaynama noktası düşük olan sıvı önce buharlaşır. Buhar başka bir kapta soğutulup yeniden sıvı yapılır. Ham petrolden benzin böyle elde edilir.",
+   "akilda": "Kaynat, soğut, topla",
+   "soru": {
+    "soru": "Damıtmada önce hangi sıvı buharlaşır?",
+    "secenekler": [
+     "Kaynama noktası yüksek olan",
+     "Kaynama noktası düşük olan",
+     "Rengi koyu olan"
+    ],
+    "dogru": 1,
+    "ipucu": "Bilgi kartında “önce” kelimesini bul.",
+    "aciklama": "Kaynama noktası düşük olan sıvı önce kaynar. (s. 94)"
+   }
+  }
+ ],
+ "gruplar": [
+  {
+   "soru": "Bu yöntem hangi karışımı ayırır?",
+   "kutular": [
+    {
+     "etiket": "Çözeltiyi",
+     "uyeler": [
+      "Buharlaştırma",
+      "Damıtma"
+     ]
+    },
+    {
+     "etiket": "Çözelti olmayanı",
+     "uyeler": [
+      "Ayırma Hunisi",
+      "Süzme, Eleme, Mıknatıs"
+     ]
+    }
+   ]
+  }
+ ],
+ "akildaKalsin": [
+  "Karışımlar fiziksel yollarla ayrılır; yöntem, maddelerin farkına göre seçilir.",
+  "Suda çözünmüş katı, süzmeyle ayrılmaz.",
+  "Tuzlu sudan tuz, buharlaştırma ile elde edilir.",
+  "Ayırma hunisi, birbiri içinde çözünmeyen sıvıları ayırır.",
+  "Ayırma hunisinde yoğunluğu büyük olan sıvı altta kalır.",
+  "Damıtma, sıvıları kaynama noktası farkıyla ayırır."
+ ],
+ "sorular": [
+  {
+   "soru": "Bir karışımı ayırmadan önce ilk olarak ne yapmalıyız?",
+   "secenekler": [
+    "Hemen ısıtmalıyız",
+    "Maddelerin hangi özelliği farklı, ona bakmalıyız",
+    "Üzerine su eklemeliyiz"
+   ],
+   "dogru": 1,
+   "ipucu": "Yöntemi neye göre seçiyorduk?",
+   "aciklama": "Yöntem, maddelerin farklı özelliklerine göre seçilir. (s. 90)",
+   "kavram": "Yöntem Seçimi"
+  },
+  {
+   "soru": "Kepekli unda un ile kepeği ayırmak için hangisi kullanılır?",
+   "secenekler": [
+    "Elek",
+    "Ayırma hunisi",
+    "Termometre"
+   ],
+   "dogru": 0,
+   "ipucu": "Tanecik boyutları farklı iki katı var.",
+   "aciklama": "Unun tanecikleri küçüktür, elekten geçer; kepek üstte kalır. (s. 90–91)",
+   "kavram": "Süzme, Eleme, Mıknatıs"
+  },
+  {
+   "soru": "Tuzlu suyu süzersek tuzu neden ayıramayız?",
+   "secenekler": [
+    "Tuz çok ağır olduğu için",
+    "Süzgeç ıslandığı için",
+    "Tuz suda çözündüğü için"
+   ],
+   "dogru": 2,
+   "ipucu": "Tuzun suyla birlikte süzgeçten geçtiğini hatırla.",
+   "aciklama": "Katı, sıvıda çözünmüşse süzme yöntemi kullanılamaz. (s. 94)",
+   "kavram": "Süzme, Eleme, Mıknatıs"
+  },
+  {
+   "soru": "Şekerli sudaki şekeri elde etmek için hangi yöntem uygundur?",
+   "secenekler": [
+    "Buharlaştırma",
+    "Mıknatısla ayırma",
+    "Ayırma hunisi"
+   ],
+   "dogru": 0,
+   "ipucu": "Şekerli su, katı-sıvı çözeltisidir.",
+   "aciklama": "Katı-sıvı çözeltisinde sıvı buharlaştırılır, katı kalır. (s. 94)",
+   "kavram": "Buharlaştırma"
+  },
+  {
+   "soru": "Hangi karışım ayırma hunisiyle ayrılır?",
+   "secenekler": [
+    "Alkol-su",
+    "Tuz-su",
+    "Zeytinyağı-su"
+   ],
+   "dogru": 2,
+   "ipucu": "Birbiri içinde çözünmeyen iki sıvı ara.",
+   "aciklama": "Zeytinyağı suda çözünmez; ayırma hunisiyle ayrılır. (s. 94)",
+   "kavram": "Ayırma Hunisi"
+  },
+  {
+   "soru": "Zeytinyağı neden suyun üstünde kalır?",
+   "secenekler": [
+    "Kaynama noktası düşük olduğu için",
+    "Yoğunluğu sudan küçük olduğu için",
+    "Suda çözündüğü için"
+   ],
+   "dogru": 1,
+   "ipucu": "Hunide üstte ve altta kalan sıvıları karşılaştır.",
+   "aciklama": "Yoğunluğu küçük olan sıvı üstte kalır. (s. 94)",
+   "kavram": "Ayırma Hunisi"
+  },
+  {
+   "soru": "Alkol-su karışımı hangi yöntemle ayrılır?",
+   "secenekler": [
+    "Süzme",
+    "Damıtma",
+    "Eleme"
+   ],
+   "dogru": 1,
+   "ipucu": "İki sıvı birbiri içinde çözünmüş; kaynama noktaları farklı.",
+   "aciklama": "Sıvı-sıvı çözeltileri kaynama noktası farkıyla, damıtmayla ayrılır. (s. 94)",
+   "kavram": "Damıtma"
+  },
+  {
+   "soru": "Damıtmada buhar soğutulunca ne olur?",
+   "secenekler": [
+    "Katı tuza dönüşür",
+    "Havaya karışır",
+    "Yeniden sıvı olur"
+   ],
+   "dogru": 2,
+   "ipucu": "Buhar soğuk borudan geçince ne damlıyordu?",
+   "aciklama": "Buhar soğuyunca yoğuşur, yani yeniden sıvı olur. (s. 94)",
+   "kavram": "Damıtma"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
