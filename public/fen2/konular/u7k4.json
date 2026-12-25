@@ -1,0 +1,270 @@
+{
+ "id": "u7k4",
+ "unite": "7. Ünite: Sürdürülebilir Yaşam ve Enerji",
+ "baslik": "Su Ayak İzi ve Tasarruf",
+ "sayfalar": "s. 149–156",
+ "giris": "Bir tişörtün, bir ekmeğin yapımında bile su harcanır. Bu konuda bu gizli suyu nasıl ölçtüğümüzü ve nasıl azaltacağımızı öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Doğrudan Su Kullanımı",
+   "renk": "#1f6fb5",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M22 34 H70 Q84 34 84 50 V58 H70 V52 Q70 48 64 48 H22 Z' fill='#c9d3f2'/><rect x='38' y='20' width='16' height='14' rx='3' fill='#9aa3b5'/><rect x='26' y='14' width='40' height='8' rx='4' fill='#e5484d'/><path d='M77 82 m0 -14 q11 14 8 21 q-3 7 -8 7 q-5 0 -8 -7 q-3 -7 8 -21Z' fill='#4aa8e8'/><path d='M77 106 m0 -8.4 q6.6 8.4 4.8 12.6 q-1.7999999999999998 4.2 -4.8 4.2 q-3.0 0 -4.8 -4.2 q-1.7999999999999998 -4.2 4.8 -12.6Z' fill='#4aa8e8'/></svg>",
+   "aciklama": "Musluktan akan suyu içerken, yıkanırken ve temizlik yaparken kullanmaktır.",
+   "ek": "Günde yaklaşık 2 litre su içmeliyiz. Banyo, tuvalet, mutfak gibi yerlerde ise günde ortalama 150–200 litre harcarız.",
+   "akilda": "İçme, banyo, temizlik",
+   "soru": {
+    "soru": "Hangisi doğrudan su kullanımıdır?",
+    "secenekler": [
+     "Ekmek almak",
+     "Duş almak",
+     "Defter almak"
+    ],
+    "dogru": 1,
+    "ipucu": "Hangisinde musluk açılıyor?",
+    "aciklama": "Yeme, içme ve temizlikte kullanılan su doğrudan kullanımdır. (s. 150–151)"
+   }
+  },
+  {
+   "ad": "Dolaylı Su Kullanımı",
+   "renk": "#c2552d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M38 26 L18 40 L28 58 L36 52 V100 H84 V52 L92 58 L102 40 L82 26 Q60 42 38 26Z' fill='#f5f6fa'/><path d='M60 72 m0 -15.400000000000002 q12.100000000000001 15.400000000000002 8.8 23.1 q-3.3000000000000003 7.700000000000001 -8.8 7.700000000000001 q-5.5 0 -8.8 -7.700000000000001 q-3.3000000000000003 -7.700000000000001 8.8 -23.1Z' fill='#4aa8e8'/></svg>",
+   "aciklama": "Yediğimiz, giydiğimiz ve kullandığımız ürünler yapılırken harcanan sudur.",
+   "ek": "Pamuk yetişirken, tişört dikilirken, defter üretilirken su kullanılır. Et üretimi ve ulaşım da su harcatır. Bu suyu görmeyiz.",
+   "akilda": "Ürünün içindeki gizli su",
+   "soru": {
+    "soru": "Bir tişört için su ilk nerede kullanılmaya başlanır?",
+    "secenekler": [
+     "Mağazada",
+     "Çamaşır makinesinde",
+     "Pamuk tarlasında"
+    ],
+    "dogru": 2,
+    "ipucu": "Tişörtün kumaşı neyden yapılır?",
+    "aciklama": "Pamuk bitkisi yetişirken de su kullanır. (s. 149–150)"
+   }
+  },
+  {
+   "ad": "Su Ayak İzi",
+   "renk": "#8e5bd0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><ellipse cx='58' cy='74' rx='20' ry='30' fill='#4aa8e8'/><ellipse cx='60' cy='56' rx='24' ry='18' fill='#4aa8e8'/><circle cx='82' cy='32' r='8' fill='#4aa8e8'/><circle cx='66' cy='25' r='6.5' fill='#4aa8e8'/><circle cx='52' cy='25' r='5.5' fill='#4aa8e8'/><circle cx='41' cy='29' r='5' fill='#4aa8e8'/><circle cx='32' cy='36' r='4.5' fill='#4aa8e8'/></svg>",
+   "aciklama": "Doğrudan ve dolaylı kullanılan suyun toplamını gösteren ölçüttür.",
+   "ek": "Bir kişinin günlük toplamı ortalama 7000 litreyi bulur. Ürünlerin, bölgelerin ve ülkelerin de su ayak izi olur.",
+   "akilda": "Gerçek tüketimin toplamı",
+   "soru": {
+    "soru": "Su ayak izi neyi gösterir?",
+    "secenekler": [
+     "Harcanan suyun toplamını",
+     "Yalnız içtiğimiz suyu",
+     "Yalnız eşyalar için harcanan suyu"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartta hangi iki kullanım toplanıyordu?",
+    "aciklama": "Doğrudan ve dolaylı su kullanımını birlikte gösterir. (s. 150)"
+   }
+  },
+  {
+   "ad": "İzi Küçültmek",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g fill='#4aa8e8'><ellipse cx='34' cy='66' rx='17' ry='27'/><circle cx='52' cy='30' r='6'/><circle cx='41' cy='26' r='5'/><circle cx='30' cy='27' r='4.5'/><circle cx='20' cy='32' r='4'/></g><path d='M58 64 H72' stroke='#ffd166' stroke-width='5'/><path d='M82 64 L70 56 V72Z' fill='#ffd166'/><g fill='#7be0a8'><ellipse cx='97' cy='72' rx='8' ry='13'/><circle cx='105' cy='54' r='3'/><circle cx='99' cy='52' r='2.6'/><circle cx='93' cy='53' r='2.4'/></g></svg>",
+   "aciklama": "İhtiyacın kadar alır, yemeği israf etmez, eşyanı uzun süre kullanırsan daha az su harcanır.",
+   "ek": "Söküğünü diktirmek, küçülen giysini başkasına vermek de işe yarar. Böylece daha az atık su oluşur.",
+   "akilda": "İhtiyacın kadar al, uzun kullan",
+   "soru": {
+    "soru": "Küçülen pantolonunu ne yaparsan su tasarrufu olur?",
+    "secenekler": [
+     "Çöpe atarım.",
+     "Dolapta saklarım.",
+     "Başkasına veririm."
+    ],
+    "dogru": 2,
+    "ipucu": "Yeni bir pantolon üretilmesine gerek kalır mı?",
+    "aciklama": "Bağışlanan giysi yeniden kullanılır, yenisi için su harcanmaz. (s. 155’teki etkinlikten)"
+   }
+  },
+  {
+   "ad": "Mavi Su Ayak İzi",
+   "renk": "#3a86c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0 58 H120 V98 A22 22 0 0 1 98 120 H22 A22 22 0 0 1 0 98Z' fill='#8a6444'/><path d='M10 58 Q34 80 58 58Z' fill='#4aa8e8'/><path d='M10 98 Q40 88 66 96 T112 96 V108 Q86 114 60 109 T10 109Z' fill='#4aa8e8'/><rect x='78' y='38' width='24' height='22' fill='#c9d3f2'/><path d='M74 40 L90 26 L106 40Z' fill='#e5484d'/><path d='M90 46 V94' stroke='#1b2340' stroke-width='3' stroke-dasharray='4 3'/></svg>",
+   "aciklama": "Bir ürün için kullanılan yer altı ve yer üstü tatlı su miktarıdır.",
+   "ek": "İçme, tarla sulama ve sanayi suyu buna girer. Su ayak izinin üç parçasından biridir; ötekiler yeşil ve gridir.",
+   "akilda": "Kuyudan, gölden, nehirden alınan",
+   "soru": {
+    "soru": "Hangisi mavi su ayak izini büyütür?",
+    "secenekler": [
+     "Denizde yüzmek",
+     "Kuyudan çekilen suyla sulama",
+     "Güneşte kuruyan çamaşır"
+    ],
+    "dogru": 1,
+    "ipucu": "Her birinde suyun nereden geldiğini düşün.",
+    "aciklama": "Kuyu suyu yer altı tatlı suyudur; kullanılınca mavi su ayak izi büyür. (s. 156)"
+   }
+  },
+  {
+   "ad": "Sınırlı Tatlı Su",
+   "renk": "#d6517d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M34 24 H86 L80 104 H40 Z' fill='#dfe6ff' fill-opacity='.2' stroke='#dfe6ff' stroke-width='3' stroke-linejoin='round'/><path d='M41.5 90 H78.5 L77.6 102 H42.4Z' fill='#4aa8e8'/><text x='60' y='62' font-size='17' font-weight='700' fill='#ffd166' text-anchor='middle' font-family='sans-serif'>az!</text></svg>",
+   "aciklama": "Su doğada döner durur ama temiz ve kullanılabilir su azdır, tükenebilir.",
+   "ek": "Nüfus arttıkça kirlenme de artıyor. 22 Mart Dünya Su Günü, suyu korumayı hatırlatır.",
+   "akilda": "Döngü var, yine de tükenebilir",
+   "soru": {
+    "soru": "Temiz su kaynakları için hangisi doğrudur?",
+    "secenekler": [
+     "Tükenebilir.",
+     "Hiç bitmez.",
+     "Her yıl iki katına çıkar."
+    ],
+    "dogru": 0,
+    "ipucu": "Suyun döngüsü, temiz suyun hep yeteceği anlamına gelir mi?",
+    "aciklama": "Kullanılabilir temiz su sınırlıdır, bu yüzden tükenebilir. (s. 154)"
+   }
+  }
+ ],
+ "biliyorMusun": [
+  "Dünya’daki bütün su 333 bardağa dolsaydı, bunun yalnız 1 bardağı kullanılabilir olurdu. (s. 154)"
+ ],
+ "akildaKalsin": [
+  "Musluktan akan su doğrudan, ürünlerin yapımında harcanan su dolaylı kullanımdır.",
+  "Su ayak izi, doğrudan ve dolaylı kullanılan suyun toplamıdır.",
+  "İhtiyacın kadar alırsan su ayak izin küçülür.",
+  "Küçük su ayak izi, daha az atık su demektir.",
+  "Temiz su kaynakları sınırlıdır, tükenebilir."
+ ],
+ "sorular": [
+  {
+   "soru": "Ela günde 2 litre su içiyor. Günlük toplam su kullanımı neden bundan çok daha fazladır?",
+   "secenekler": [
+    "Yediği ve giydiği her şey için de su harcandığı için",
+    "Günde yalnız bir kez su içtiği için",
+    "Yağmur suyu da ona sayıldığı için"
+   ],
+   "dogru": 0,
+   "ipucu": "Kahvaltını, defterini ve tişörtünü düşün.",
+   "aciklama": "Banyo, yemek, giysi gibi pek çok alanda da su kullanılır. (s. 150)",
+   "kavram": "Su Ayak İzi"
+  },
+  {
+   "soru": "Hangisinde hem doğrudan hem dolaylı su harcanır?",
+   "secenekler": [
+    "Yeni bir kitap alıp okumak",
+    "Musluktan su içmek",
+    "Yeni bir tişört alıp onu yıkamak"
+   ],
+   "dogru": 2,
+   "ipucu": "Önce ürünün yapılışını, sonra evde olanı düşün.",
+   "aciklama": "Tişört üretilirken dolaylı, yıkanırken doğrudan su harcanır. (s. 150–151)",
+   "kavram": "Dolaylı Su Kullanımı"
+  },
+  {
+   "soru": "“Ülkelerin su ayak izi olmaz, yalnız insanların olur.” Bu söz için ne dersin?",
+   "secenekler": [
+    "Doğru, yalnız insanlar su içer.",
+    "Yanlış, ülkelerin ve ürünlerin de olur.",
+    "Yanlış, yalnız ürünlerin olur."
+   ],
+   "dogru": 1,
+   "ipucu": "Su ayak izi kartında insanlardan başka nelerin adı geçiyordu?",
+   "aciklama": "Su ayak izi bireye, ürüne, bölgeye ya da ülkeye ait olabilir. (s. 150)",
+   "kavram": "Su Ayak İzi"
+  },
+  {
+   "soru": "Tarık okula yürüyor ve az et yiyor. Tuna arabayla gidiyor ve çok et yiyor. Hangisinin su ayak izi daha küçük olabilir?",
+   "secenekler": [
+    "Tuna’nın",
+    "İkisininki eşittir",
+    "Tarık’ın"
+   ],
+   "dogru": 2,
+   "ipucu": "İkisinin yediğini ve yolculuğunu karşılaştır.",
+   "aciklama": "Ulaşım ve hayvansal gıdaların üretimi su ayak izini etkiler; Tarık daha az tüketiyor. (s. 151, 156)",
+   "kavram": "İzi Küçültmek"
+  },
+  {
+   "soru": "Bir kot pantolonun su ayak izi yaklaşık 10.000 litredir. Hangisi su tasarrufu sağlar?",
+   "secenekler": [
+    "Söküğünü diktirip giymeye devam etmek",
+    "İndirimde bir tane daha almak",
+    "Modası geçince atmak"
+   ],
+   "dogru": 0,
+   "ipucu": "Hangisinde yeni pantolon üretilmez?",
+   "aciklama": "Eşyayı onarıp uzun süre kullanmak, yenisi için su harcanmasını önler. (s. 155)",
+   "kavram": "İzi Küçültmek"
+  },
+  {
+   "soru": "Yağmur suyunu biriktirip bahçeyi onunla sularsan mavi su ayak izin nasıl değişir?",
+   "secenekler": [
+    "Büyür, çünkü bahçe sulanır.",
+    "Küçülür, çünkü kuyudan daha az su çekilir.",
+    "Değişmez, çünkü yine su kullanılır."
+   ],
+   "dogru": 1,
+   "ipucu": "Yağmur suyunu kullanınca hangi sudan daha az alırsın?",
+   "aciklama": "Yer altı ve yer üstü suyu daha az kullanıldığı için mavi su ayak izi azalır. (s. 156’daki bilgiyle)",
+   "kavram": "Mavi Su Ayak İzi"
+  },
+  {
+   "soru": "Su doğada sürekli döndüğü hâlde neden temiz su sıkıntısı olabilir?",
+   "secenekler": [
+    "Döngü yazın durduğu için",
+    "Yağmur tuzlu yağdığı için",
+    "Kirlenme arttığı ve temiz su az olduğu için"
+   ],
+   "dogru": 2,
+   "ipucu": "Döngüdeki suyun hepsi temiz ve kullanılabilir mi?",
+   "aciklama": "Temiz, kullanılabilir su sınırlıdır; nüfus arttıkça tatlı su daha çok kirlenir. (s. 154)",
+   "kavram": "Sınırlı Tatlı Su"
+  },
+  {
+   "soru": "Evde doğrudan su kullanımını azaltmak istiyorsun. Hangisini yaparsın?",
+   "secenekler": [
+    "Duş süresini kısaltırım.",
+    "Daha az kâğıt kullanırım.",
+    "Eski tişörtümü giymeye devam ederim."
+   ],
+   "dogru": 0,
+   "ipucu": "Hangisinde musluktan akan su azalır?",
+   "aciklama": "Banyoda harcanan su doğrudan kullanımdır; ötekiler dolaylı suyu azaltır. (s. 150)",
+   "kavram": "Doğrudan Su Kullanımı"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Dolaylı Su Kullanımı": {
+    "ara": {
+     "yer": "e",
+     "soru": "Görmediğimiz su hangi cümlede harcandı? Dokun.",
+     "cumle": "{Deniz ellerini yıkadı.} {+Fabrikada yeni bir masa yapıldı.} {Ece bir bardak su içti.}",
+     "yanlis": "Suyun bir ürün yapılırken harcandığı cümleyi ara."
+    }
+   },
+   "İzi Küçültmek": {
+    "ara": {
+     "yer": "e",
+     "soru": "Daha az su harcanmasını sağlayan kim? Dokun.",
+     "cumle": "{Arda çok kalem aldı, çoğunu hiç kullanmadı.} {+Selin tabağına yiyeceği kadar yemek aldı.} {Kerem yarım ekmeği çöpe attı.}"
+    }
+   },
+   "Mavi Su Ayak İzi": {
+    "ara": {
+     "yer": "a",
+     "soru": "Mavi su ayak izini hangisi büyütür? Dokun.",
+     "cumle": "{Buğdaylar yalnız yağmurla büyüdü.} {+Fabrika kumaş boyamak için gölden su aldı.} {Yelkenli denizde yol aldı.}",
+     "yanlis": "Nehirden, gölden ya da yer altından su alınan cümleyi ara."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Su ayak izi, doğrudan ve dolaylı kullanılan suyun {toplamıdır|farkıdır}."
+   },
+   {
+    "i": 3,
+    "c": "Küçük su ayak izi, daha {az|çok} atık su demektir."
+   }
+  ]
+ }
+}
