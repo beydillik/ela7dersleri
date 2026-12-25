@@ -1,0 +1,313 @@
+{
+ "id": "u7k3",
+ "unite": "7. Ünite: Sürdürülebilir Yaşam ve Enerji",
+ "baslik": "Su Kaynakları ve Atık Su",
+ "sayfalar": "s. 144–149",
+ "giris": "Dünya’nın büyük kısmı suyla kaplı. Peki bunun ne kadarını kullanabiliyoruz, kirlenen su nereye gidiyor? Bu konuda bunları öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Tuzlu ve Tatlı Su",
+   "renk": "#1f6fb5",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='60' cy='54' r='40' fill='#1d5f9e'/><path d='M60 54 L60 14 A40 40 0 0 1 66.3 14.5 Z' fill='#9fe3ff'/><text x='60' y='62' font-size='16' font-weight='700' fill='#f5f6fa' text-anchor='middle' font-family='sans-serif'>%97,5</text><text x='92' y='20' font-size='11' font-weight='700' fill='#9fe3ff' text-anchor='middle' font-family='sans-serif'>%2,5</text><text x='60' y='110' font-size='10' font-weight='700' fill='#f5f6fa' text-anchor='middle' font-family='sans-serif'>koyu mavi: tuzlu</text></svg>",
+   "aciklama": "Dünya’daki suyun yaklaşık yüzde 97,5’i tuzlu, yalnız yüzde 2,5’i tatlıdır.",
+   "ek": "Tuzlu suyu okyanuslar ve denizler oluşturur. Buzullar, yer altı suları, göller ve nehirler tatlı sudur.",
+   "akilda": "Okyanus çok, içilecek az",
+   "soru": {
+    "soru": "Dünya’daki suyun çoğu nerededir?",
+    "secenekler": [
+     "Göllerde",
+     "Okyanus ve denizlerde",
+     "Yer altında"
+    ],
+    "dogru": 1,
+    "ipucu": "Yüzde 97,5’lik büyük dilim hangi sulardı?",
+    "aciklama": "Suyun yaklaşık %97,5’i tuzludur; tuzlu suyu okyanus ve denizler oluşturur. (s. 146)"
+   }
+  },
+  {
+   "ad": "Buzullar",
+   "renk": "#3a9ad9",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0 98 V66 H120 V98 A22 22 0 0 1 98 120 H22 A22 22 0 0 1 0 98Z' fill='#1d5f9e'/><path d='M30 66 L44 34 L58 44 L72 22 L92 66 Z' fill='#f5fbff'/><path d='M72 22 L78 66 H92 Z M44 34 L48 66 H30 Z' fill='#cfeaff'/><path d='M26 70 H96 L82 104 L58 112 L38 98 Z' fill='#9fd6f5' opacity='.75'/></svg>",
+   "aciklama": "Tatlı suyun en büyük kısmı, yaklaşık yüzde 69’u, buzullarda ve buz dağlarındadır.",
+   "ek": "Bu su donmuş olduğu için kolay kullanılamaz. Tatlı suyun yaklaşık yüzde 30’u yer altında, yüzde 1’i yüzeydedir.",
+   "akilda": "Tatlı ama donmuş",
+   "soru": {
+    "soru": "Tatlı suyun en büyük bölümü nerededir?",
+    "secenekler": [
+     "Buzullarda",
+     "Nehirlerde",
+     "Bataklıklarda"
+    ],
+    "dogru": 0,
+    "ipucu": "Yüzde 69’luk pay kimindi?",
+    "aciklama": "Tatlı suyun yaklaşık %69’u buzullar ve buz dağlarıdır. (s. 146)"
+   }
+  },
+  {
+   "ad": "Kullanılabilir Su",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0 50 Q30 40 60 50 T120 48 V98 A22 22 0 0 1 98 120 H22 A22 22 0 0 1 0 98Z' fill='#8a6444'/><path d='M14 48 Q40 72 74 50 Z' fill='#4aa8e8'/><path d='M10 94 Q34 82 60 92 T110 90 V104 Q84 112 60 106 T10 106Z' fill='#4aa8e8' opacity='.85'/><text x='44' y='38' font-size='12' font-weight='700' fill='#f5f6fa' text-anchor='middle' font-family='sans-serif'>göl</text><text x='60' y='82' font-size='11' font-weight='700' fill='#f5f6fa' text-anchor='middle' font-family='sans-serif'>yer altı suyu</text></svg>",
+   "aciklama": "Canlıların kolayca kullanabildiği tatlı sudur; toplam suyun çok az bir kısmıdır.",
+   "ek": "Çoğu nehir ve göl gibi yüzey sularından, daha azı yer altından gelir.",
+   "akilda": "Nehir, göl, yer altı",
+   "soru": {
+    "soru": "Kullandığımız suyun çoğu nereden sağlanır?",
+    "secenekler": [
+     "Buzullardan",
+     "Denizlerden",
+     "Nehir ve göllerden"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartta iki kaynak var. Çoğu hangisinden?",
+    "aciklama": "Kullanılabilir suyun çoğu, nehir ve göl gibi yüzey sularından sağlanır. (s. 146)"
+   }
+  },
+  {
+   "ad": "Atık Su",
+   "renk": "#5f6b7a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M20 36 H76 V62 H62 V50 H20 Z' fill='#c9d3f2'/><rect x='14' y='30' width='10' height='26' rx='3' fill='#9aa3b5'/><path d='M69 80 m0 -9.799999999999999 q7.699999999999999 9.799999999999999 5.6 14.7 q-2.0999999999999996 4.8999999999999995 -5.6 4.8999999999999995 q-3.5 0 -5.6 -4.8999999999999995 q-2.0999999999999996 -4.8999999999999995 5.6 -14.7Z' fill='#8f8a5a'/><path d='M18 104 Q38 96 60 104 T104 104 V110 H18Z' fill='#7d774c'/><circle cx='92' cy='88' r='4' fill='#c48bff'/><circle cx='84' cy='98' r='3' fill='#ff8f7d'/></svg>",
+   "aciklama": "Kullanım sonucunda kirlenmiş ya da özellikleri değişmiş sudur.",
+   "ek": "Evlerde oluşana evsel, fabrikalarda oluşana endüstriyel, tarlalarda oluşana tarımsal atık su denir. Çoğu evlerden gelir.",
+   "akilda": "Kullanılıp kirlenen",
+   "soru": {
+    "soru": "Hangisi atık sudur?",
+    "secenekler": [
+     "Yağmur damlası",
+     "Bulaşıktan çıkan köpüklü su",
+     "Dağdan inen dere"
+    ],
+    "dogru": 1,
+    "ipucu": "Hangisi kullanılıp kirlenmiş?",
+    "aciklama": "Bulaşık yıkarken kirlenen su, evsel atık sudur. (s. 148)"
+   }
+  },
+  {
+   "ad": "Fabrika ve Tarla Suyu",
+   "renk": "#c2552d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M10 74 V46 L26 56 V46 L42 56 V46 L58 56 V74 Z' fill='#9aa3b5'/><rect x='14' y='24' width='9' height='26' fill='#c9d3f2'/><path d='M64 74 H112 M70 74 q2 -16 6 -20 M84 74 q2 -16 6 -20 M98 74 q2 -16 6 -20' stroke='#57c46a' stroke-width='4' fill='none' stroke-linecap='round'/><path d='M34 78 V92 M88 78 V92' stroke='#c48bff' stroke-width='5' stroke-dasharray='5 4'/><path d='M10 98 Q34 90 60 98 T110 98 V108 H10Z' fill='#4aa8e8'/></svg>",
+   "aciklama": "Fabrikalardan kimyasal maddeler, tarlalardan ilaç ve suni gübre sulara karışabilir.",
+   "ek": "Bu kirlilik sudaki canlılara zarar verir. Kirleticiler, su doğaya bırakılmadan önce uzaklaştırılmalıdır.",
+   "akilda": "Kimyasal, ilaç, gübre",
+   "soru": {
+    "soru": "Tarlalardan sulara hangi kirleticiler karışabilir?",
+    "secenekler": [
+     "Kullanılmış yemek yağı",
+     "Bulaşık deterjanı",
+     "Tarım ilacı ve suni gübre"
+    ],
+    "dogru": 2,
+    "ipucu": "Çiftçi tarlada ne kullanır?",
+    "aciklama": "Tarımda kullanılan pestisit, ilaç ve suni gübreler su kaynaklarına karışabilir. (s. 149)"
+   }
+  },
+  {
+   "ad": "Kullanılmış Yağ",
+   "renk": "#a67c00",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M40 34 H72 V46 Q82 52 82 64 V100 Q82 108 74 108 H38 Q30 108 30 100 V64 Q30 52 40 46Z' fill='#dfe6ff' fill-opacity='.35' stroke='#dfe6ff' stroke-width='2.5'/><rect x='42' y='22' width='28' height='12' rx='3' fill='#e5484d'/><path d='M31 70 H81 V100 Q81 107 74 107 H38 Q31 107 31 100Z' fill='#d9a22b'/><path d='M92 60 l8 8 l14 -18' stroke='#7be0a8' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+   "aciklama": "Kızartma yağı lavaboya dökülmez; biriktirilip atık yağ toplama merkezine verilir.",
+   "ek": "Lavaboya dökülen yağ, kirli suyun temizlenmesini zorlaştırır.",
+   "akilda": "Lavaboya değil, toplama merkezine",
+   "soru": {
+    "soru": "Kızartmadan kalan yağı ne yapmalıyız?",
+    "secenekler": [
+     "Bir kapta biriktirip toplama merkezine vermeliyiz.",
+     "Sıcak suyla lavaboya dökmeliyiz.",
+     "Bahçedeki toprağa dökmeliyiz."
+    ],
+    "dogru": 0,
+    "ipucu": "Yağı toplayan bir yer vardı.",
+    "aciklama": "Kullanılmış yağlar biriktirilip atık yağ toplama merkezlerine bırakılmalıdır. (s. 148)"
+   }
+  },
+  {
+   "ad": "Su Arıtma Tesisi",
+   "renk": "#1f8a8a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12' y='44' width='40' height='30' rx='5' fill='#8f8a5a' stroke='#dfe6ff' stroke-width='2'/><rect x='68' y='44' width='40' height='30' rx='5' fill='#4aa8e8' stroke='#dfe6ff' stroke-width='2'/><path d='M54 59 H63' stroke='#ffd166' stroke-width='4'/><path d='M68 59 L60 53 V65Z' fill='#ffd166'/><circle cx='24' cy='56' r='3' fill='#c48bff'/><circle cx='36' cy='64' r='3' fill='#ff8f7d'/><circle cx='42' cy='53' r='2.5' fill='#c48bff'/><text x='32' y='94' font-size='12' font-weight='700' fill='#f5f6fa' text-anchor='middle' font-family='sans-serif'>kirli</text><text x='88' y='94' font-size='12' font-weight='700' fill='#f5f6fa' text-anchor='middle' font-family='sans-serif'>temiz</text></svg>",
+   "aciklama": "Kirlenen suyu temizleyen yerdir; temizlenen su yeniden doğaya döner.",
+   "ek": "Bu işlem için enerji gerekir. Az su kirletirsen hem suyu hem enerjiyi korursun.",
+   "akilda": "Kirleticileri ayırır",
+   "soru": {
+    "soru": "Az su kirletmek neden enerji tasarrufu da sağlar?",
+    "secenekler": [
+     "Arıtma için enerji gerektiği için",
+     "Kirli su hiç arıtılmadığı için",
+     "Az su kendiliğinden temizlendiği için"
+    ],
+    "dogru": 0,
+    "ipucu": "Tesisteki makineler neyle çalışır?",
+    "aciklama": "Su arıtma tesisleri enerjiyle çalışır; az atık su, az enerji demektir. (s. 148)"
+   }
+  }
+ ],
+ "gruplar": [
+  {
+   "soru": "Doğadaki su mu, kullanınca oluşan atık mı?",
+   "kutular": [
+    {
+     "etiket": "Doğadaki su",
+     "uyeler": [
+      "Tuzlu ve Tatlı Su",
+      "Buzullar",
+      "Kullanılabilir Su"
+     ]
+    },
+    {
+     "etiket": "Kullanınca oluşan atık",
+     "uyeler": [
+      "Atık Su",
+      "Fabrika ve Tarla Suyu",
+      "Kullanılmış Yağ"
+     ]
+    }
+   ]
+  }
+ ],
+ "biliyorMusun": [
+  "Mimar Sinan, 16. yüzyılda Kırk Çeşme Su Tesisi ile İstanbul’a 55 kilometre uzaktan su getirdi. (s. 147)",
+  "Sarnıç, su yollarından ve yağmurdan gelen suyun biriktirildiği yerdir. Yerebatan Sarnıcı kapalı bir sarnıçtır. (s. 147)"
+ ],
+ "akildaKalsin": [
+  "Dünya’daki suyun çok büyük kısmı tuzludur.",
+  "Tatlı suyun en büyük kısmı buzullardadır.",
+  "Kullanılabilir suyun çoğu nehir ve göllerden gelir.",
+  "Atık su evlerde, fabrikalarda ve tarlalarda oluşur; çoğu evlerden gelir.",
+  "Kullanılmış yağ lavaboya dökülmez, toplama merkezine verilir.",
+  "Arıtma tesisinde temizlenen su doğaya döner."
+ ],
+ "sorular": [
+  {
+   "soru": "Dünya’daki bütün suyu 100 bardağa koyduğunu düşün. Kaç bardağı tatlı su olur?",
+   "secenekler": [
+    "Yaklaşık 97 bardak",
+    "Yaklaşık yarısı",
+    "2–3 bardak"
+   ],
+   "dogru": 2,
+   "ipucu": "Tuzlu suyun payı ne kadar büyüktü?",
+   "aciklama": "Suyun yaklaşık %2,5’i tatlıdır. (s. 146)",
+   "kavram": "Tuzlu ve Tatlı Su"
+  },
+  {
+   "soru": "Tatlı su kaynakları çoktan aza nasıl sıralanır?",
+   "secenekler": [
+    "Buzullar, yer altı suları, yüzey suları",
+    "Buzullar, yüzey suları, yer altı suları",
+    "Yer altı suları, yüzey suları, buzullar"
+   ],
+   "dogru": 0,
+   "ipucu": "Yüzde 69, yüzde 30, yüzde 1… Hangisi kimin?",
+   "aciklama": "Buzullar yaklaşık %69, yer altı suları %30, yüzey suları %1’dir. (s. 146)",
+   "kavram": "Buzullar"
+  },
+  {
+   "soru": "Dünya’da bu kadar çok su varken neden tasarruf etmeliyiz?",
+   "secenekler": [
+    "Denizler tamamen kuruduğu için",
+    "Kullanabildiğimiz su çok az olduğu için",
+    "Suyun çoğu yer altında olduğu için"
+   ],
+   "dogru": 1,
+   "ipucu": "Suyun hangi kısmını kullanabiliyoruz?",
+   "aciklama": "Canlılar, sudan yalnız çok az bir kısmı kullanabilir. (s. 146)",
+   "kavram": "Kullanılabilir Su"
+  },
+  {
+   "soru": "Çamaşır makinesinden çıkan kirli su, hangi tür atık sudur?",
+   "secenekler": [
+    "Tarımsal",
+    "Endüstriyel",
+    "Evsel"
+   ],
+   "dogru": 2,
+   "ipucu": "Makine nerede çalışıyor?",
+   "aciklama": "Evde oluşan atık su, evsel atık sudur. (s. 148)",
+   "kavram": "Atık Su"
+  },
+  {
+   "soru": "Bir boya fabrikası, atık suyunu nehre bırakmadan önce ne yapmalıdır?",
+   "secenekler": [
+    "Kirleticileri sudan ayırmalı",
+    "Suya temiz su karıştırmalı",
+    "Suyu yalnız gece boşaltmalı"
+   ],
+   "dogru": 0,
+   "ipucu": "Kirletici suda kalırsa nehirdeki canlılara ne olur?",
+   "aciklama": "Kirleticiler, özel yöntemlerle sudan ayrıştırılarak uzaklaştırılmalıdır. (s. 149)",
+   "kavram": "Fabrika ve Tarla Suyu"
+  },
+  {
+   "soru": "Mira’nın annesi kızartma yağını lavaboya döküyor. Bunun zararı nedir?",
+   "secenekler": [
+    "Evde daha çok su harcatır.",
+    "Atık suyun temizlenmesini zorlaştırır.",
+    "Musluktan akan suyu azaltır."
+   ],
+   "dogru": 1,
+   "ipucu": "Lavabodan giden su, doğaya dönmeden önce nereden geçer?",
+   "aciklama": "Lavaboya dökülen yağ, atık suyun temizlenmesini zorlaştırır. (s. 148)",
+   "kavram": "Kullanılmış Yağ"
+  },
+  {
+   "soru": "Bir tişört üretilirken su kirlendi, sonra tesiste temizlendi. Bu su en son nereye gider?",
+   "secenekler": [
+    "Tesiste sonsuza kadar bekler.",
+    "Fabrikanın deposunda kalır.",
+    "Yeniden su kaynaklarına karışır."
+   ],
+   "dogru": 2,
+   "ipucu": "Tesis suyu temizledi. Bu su yeniden işe yarasın diye nereye bırakılır?",
+   "aciklama": "Temizlenen su çevreye döner, su kaynaklarını besler ve döngü tamamlanır. (s. 149)",
+   "kavram": "Su Arıtma Tesisi"
+  },
+  {
+   "soru": "Çiftçi, tarlaya gereğinden çok gübre atarsa yakındaki göle ne olabilir?",
+   "secenekler": [
+    "Gölün suyu temizlenir.",
+    "Göl kirlenir, canlılar zarar görür.",
+    "Hiçbir şey olmaz, gübre hep tarlada kalır."
+   ],
+   "dogru": 1,
+   "ipucu": "Tarladaki gübre nereye karışabilir?",
+   "aciklama": "Suni gübre su kaynaklarına karışıp çevreyi tehdit eder. (s. 149’daki bilgiyle)",
+   "kavram": "Fabrika ve Tarla Suyu"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Tuzlu ve Tatlı Su": {
+    "ara": {
+     "yer": "e",
+     "soru": "Tatlı suda yüzen kim? Dokun.",
+     "cumle": "{Ada yazın Ege Denizi’nde yüzdü.} {+Kaan köydeki derede yüzdü.} {Zeynep okyanus kıyısında yüzdü.}"
+    }
+   },
+   "Atık Su": {
+    "ara": {
+     "yer": "a",
+     "soru": "Atık su hangi cümlede oluşuyor? Dokun.",
+     "cumle": "{Bulutlar denizin üstünde toplandı.} {+Annem kovadaki suyla yerleri sildi.} {Irmak taşların arasından aktı.}",
+     "yanlis": "Bir iş için kullanılıp kirlenen suyu ara."
+    }
+   },
+   "Su Arıtma Tesisi": {
+    "ara": {
+     "yer": "e",
+     "soru": "Daha az su kirleten kim? Dokun.",
+     "cumle": "{Ozan meyveleri açık musluğun altında yıkadı.} {+Nil meyveleri bir kap suda yıkadı.} {Emre bulaşık makinesini yarı boş çalıştırdı.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Tatlı suyun en büyük kısmı {buzullardadır|göllerdedir}."
+   },
+   {
+    "i": 4,
+    "c": "Kullanılmış yağ lavaboya dökülmez, {toplama merkezine|çöp kamyonuna} verilir."
+   }
+  ]
+ }
+}
