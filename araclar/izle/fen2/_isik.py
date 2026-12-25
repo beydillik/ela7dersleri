@@ -73,8 +73,8 @@ SU_DEFS = "<defs><linearGradient id='suG' x1='0' y1='0' x2='0' y2='1'><stop offs
 
 def ortamlar(y=150, ad=True):
     """Üstte hava, altta su; y = sınır."""
-    return (SU_DEFS + f"<path d='M0,{y} V22 A22,22 0 0 1 22,0 H378 A22,22 0 0 1 400,22 V{y} Z' fill='url(#havaG)'/>"
-            f"<path d='M0,{y} V278 A22,22 0 0 0 22,300 H378 A22,22 0 0 0 400,278 V{y} Z' fill='url(#suG)'/>"
+    return (SU_DEFS + f"<rect width='400' height='{y}' fill='url(#havaG)'/>"
+            f"<rect y='{y}' width='400' height='{300 - y}' fill='url(#suG)'/>"
             f"<path id='sinir' d='M0,{y} H400' stroke='#bfe6ff' stroke-width='2.5'/>"
             + (yazi("t-hava", 14, y - 12, "HAVA", "start", 13, "#c9d3f2", gizli=False) + yazi("t-su", 14, y + 22, "SU", "start", 13, "#e6f5ff", gizli=False) if ad else ""))
 

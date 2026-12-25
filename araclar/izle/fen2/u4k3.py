@@ -44,7 +44,7 @@ KALIN = sahne("Kalın kenarlı mercek", kesik("eksen", [(16, 150), (384, 150)], 
 
 _od = (246, 240)
 _ag = lambda x, y, b: f"<g transform='translate({x} {y}) scale({b})'><rect x='-6' y='0' width='12' height='46' fill='#7a4a26'/><path d='M0,-74 L34,-18 H-34 Z M0,-48 L40,10 H-40 Z' fill='#2f7d46'/></g>"
-ORMAN = sahne("Ormandaki şişe", "<path d='M0,200 V22 A22,22 0 0 1 22,0 H378 A22,22 0 0 1 400,22 V200 Z' fill='#8cc7f0'/><path d='M0,176 Q120,150 240,170 T400,162 V278 A22,22 0 0 1 378,300 H22 A22,22 0 0 1 0,278 Z' fill='#9fae4f'/>"
+ORMAN = sahne("Ormandaki şişe", "<rect width='400' height='200' fill='#8cc7f0'/><path d='M0,176 Q120,150 240,170 T400,162 V300 H0 Z' fill='#9fae4f'/>"
     "<circle id='gunes' cx='62' cy='46' r='24' fill='#ffd166' stroke='#fff3c4' stroke-width='4'/>" + _ag(330, 150, 1.05) + _ag(262, 138, .8) + _ag(384, 160, .9) + _ag(24, 176, .7)
     + "<g id='ot'>" + "".join(f"<path d='M{x},{y} l-5,-14 M{x},{y} l1,-17 M{x},{y} l7,-13' stroke='#c9a03a' stroke-width='2.5' stroke-linecap='round'/>" for x, y in ((226, 256), (240, 262), (254, 260), (268, 256), (246, 252), (214, 262), (280, 262))) + "</g>"
     + "<g id='sise'><g transform='translate(160 206) rotate(-8)'><path d='M-46,-19 H26 Q40,-17 46,-8 H60 V8 H46 Q40,17 26,19 H-46 Q-53,19 -53,12 V-12 Q-53,-19 -46,-19 Z' fill='#cfeeff' fill-opacity='.65' stroke='#fff' stroke-width='2.5'/><rect x='60' y='-9' width='10' height='18' rx='2' fill='#3f7fd0'/><path d='M-50,-5 H36 Q32,14 24,16 H-45 Q-50,16 -50,11 Z' fill='#5fb4ee' opacity='.7'/><path d='M-40,-12 H18' stroke='#fff' stroke-width='3' stroke-linecap='round' opacity='.8'/></g></g>"
