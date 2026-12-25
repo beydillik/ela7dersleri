@@ -20,7 +20,7 @@
      "Her zaman sıvı hâldedir"
     ],
     "dogru": 1,
-    "ipucu": "Bilgi kartında “tek çeşit” sözünü bul.",
+    "ipucu": "Bilgi kartının ilk cümlesini bir daha oku.",
     "aciklama": "Yapısında tek çeşit atom ya da molekül bulunduran maddelere saf madde denir. (s. 61)"
    }
   },
@@ -36,7 +36,7 @@
     "secenekler": [
      "Aynı cins atomlardan",
      "Farklı cins atomlardan",
-     "İki cins atomdan"
+     "Yalnız metal atomlarından"
     ],
     "dogru": 0,
     "ipucu": "Bilgi kartının ilk sözlerine bak.",
@@ -49,7 +49,7 @@
    "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 40)'><g transform='translate(-15.0 0)'><circle r='18.8' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-6.6' cy='-7.1' r='4.1' fill='#fff' opacity='.5'/></g><g transform='translate(15.0 0)'><circle r='18.8' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-6.6' cy='-7.1' r='4.1' fill='#fff' opacity='.5'/></g></g><g transform='translate(60 86)'><g transform='translate(-15.0 0)'><circle r='18.8' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-6.6' cy='-7.1' r='4.1' fill='#fff' opacity='.5'/></g><g transform='translate(15.0 0)'><circle r='18.8' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-6.6' cy='-7.1' r='4.1' fill='#fff' opacity='.5'/></g></g></svg>",
    "aciklama": "Oksijen, yapısında tek cins atom bulunan bir elementtir.",
    "ek": "Oksijenin atomları ikişer ikişer moleküller oluşturur. Yine de bütün atomları aynı cinstir.",
-   "akilda": "İkili moleküllü ama tek cins",
+   "akilda": "Molekülü iki atomlu, atomları tek cins",
    "soru": {
     "soru": "Oksijen neden elementtir?",
     "secenekler": [
@@ -116,7 +116,7 @@
     ],
     "dogru": 2,
     "ipucu": "Bilgi kartının ikinci cümlesine bak.",
-    "aciklama": "Karbon dioksit, yapısında farklı cins atomlar bulundurur: karbon ve oksijen. (s. 61)"
+    "aciklama": "Karbon dioksit, yapısında farklı cins atomlar bulundurur: karbon ve oksijen. (s. 61, 75)"
    }
   }
  ],
@@ -180,13 +180,13 @@
   {
    "soru": "Hangisi kimyasal yolla bile başka maddelere ayrıştırılamaz?",
    "secenekler": [
-    "Demir",
+    "Bakır",
     "Su",
     "Karbon dioksit"
    ],
    "dogru": 0,
    "ipucu": "Hangisi tek cins atomdan oluşuyor?",
-   "aciklama": "Demir elementtir; elementler fiziksel ve kimyasal yollarla başka maddelere ayrıştırılamaz. (s. 61)",
+   "aciklama": "Bakır elementtir; elementler fiziksel ve kimyasal yollarla başka maddelere ayrıştırılamaz. (s. 61)",
    "kavram": "Demir ve Bakır"
   },
   {
@@ -209,7 +209,7 @@
     "Saf olmayan madde"
    ],
    "dogru": 0,
-   "ipucu": "Topların sayısına değil, renginin aynı olup olmadığına bak.",
+   "ipucu": "Topların renklerinin aynı olup olmadığına bak.",
    "aciklama": "Bütün atomlar aynı cins olduğu için bu madde elementtir. Oksijen böyledir. (s. 61)",
    "kavram": "Oksijen"
   },

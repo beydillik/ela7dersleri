@@ -71,7 +71,7 @@ IZLE = {
          "sor": {"soru": "Günümüzde gerçeğe en yakın kabul edilen model hangisidir?", "secenekler": ["Bohr atom modeli", "Modern atom teorisi"], "dogru": 1, "ipucu": "“Gerçeğe en yakın” sözünün geçtiği cümleyi hatırla."}},
         {"baslik": "Bilimsel bilgi değişebilir", "sahne": BILIM, "adimlar": [
             {"s": "Sırayı bir daha görelim: Dalton, Thomson, Rutherford, Bohr ve modern atom teorisi.", "ac": ["m0", "m1", "m2", "m3", "m4"], "vurgu": ["m0", "m1", "m2", "m3", "m4"], "isaret": "m2"},
-            {"s": "Atom hakkındaki görüşler hep değişti. Çünkü bilimsel bilgi kesin değildir; yeni bilgilerle gelişir.", "vurgu": ["m0", "m4"], "isaret": "m4"},
+            {"s": "Atom hakkındaki görüşler zamanla değişti. Çünkü bilimsel bilgi değişmez değildir; yeni bilgilerle gelişir.", "vurgu": ["m0", "m4"], "isaret": "m4"},
             {"s": "Bir bilim insanı, soruna önce geçici bir çözüm önerir. Buna hipotez denir.", "ac": ["k-hip"], "vurgu": ["k-hip"], "isaret": "k-hip"},
             {"s": "Hipotez, uzun süren deney ve gözlemlerle sınanır.", "ac": ["ok1", "k-den"], "vurgu": ["k-den"], "isaret": "k-den"},
             {"s": "Doğrulanırsa teoriye dönüşür. Teoriler, neden ve nasıl sorularına cevap arar.", "ac": ["ok2", "k-teo"], "vurgu": ["k-teo"], "isaret": "k-teo"},

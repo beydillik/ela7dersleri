@@ -11,7 +11,7 @@
    "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 38)'><circle r='14.4' fill='#38bfae' stroke='#101630' stroke-width='1.3'/><circle cx='-5.0' cy='-5.5' r='3.2' fill='#fff' opacity='.5'/></g><g transform='translate(84 56)'><circle r='14.4' fill='#38bfae' stroke='#101630' stroke-width='1.3'/><circle cx='-5.0' cy='-5.5' r='3.2' fill='#fff' opacity='.5'/></g><g transform='translate(44 88)'><circle r='14.4' fill='#38bfae' stroke='#101630' stroke-width='1.3'/><circle cx='-5.0' cy='-5.5' r='3.2' fill='#fff' opacity='.5'/></g></svg>",
    "aciklama": "Atomlar doğada tek başlarına bulunabilir.",
    "ek": "Atomlar bir araya gelip gruplar hâlinde de bulunabilir.",
-   "akilda": "Hiçbirine bağlı değil",
+   "akilda": "Başka atoma bağlı değil",
    "soru": {
     "soru": "Atomlar doğada nasıl bulunabilir?",
     "secenekler": [
@@ -59,7 +59,7 @@
     ],
     "dogru": 2,
     "ipucu": "Karttaki iki kırmızı topu düşün.",
-    "aciklama": "Oksijen molekülünde iki oksijen atomu vardır. Moleküller aynı cins atomlardan oluşabilir. (s. 56)"
+    "aciklama": "Oksijen molekülünde iki oksijen atomu vardır. Moleküller aynı cins atomlardan oluşabilir. (s. 56, 76)"
    }
   },
   {
@@ -77,8 +77,8 @@
      "Üç atomu olduğu için"
     ],
     "dogru": 1,
-    "ipucu": "Atomların sayısına değil, cinsine bak.",
-    "aciklama": "Su molekülünde hidrojen ve oksijen atomları vardır; bunlar farklı cins atomlardır. (s. 56)"
+    "ipucu": "Karttaki su molekülünün hangi atomlardan oluştuğunu oku.",
+    "aciklama": "Su molekülünde hidrojen ve oksijen atomları vardır; bunlar farklı cins atomlardır. (s. 56, 75)"
    }
   },
   {
@@ -97,7 +97,7 @@
     ],
     "dogru": 2,
     "ipucu": "Topları değil, renkleri say.",
-    "aciklama": "Karbon dioksitte karbon ve oksijen olmak üzere iki cins atom vardır. Atomların çeşidi maddeye göre değişir. (s. 56)"
+    "aciklama": "Karbon dioksitte karbon ve oksijen olmak üzere iki cins atom vardır. Atomların çeşidi maddeye göre değişir. (s. 56, 75)"
    }
   },
   {
@@ -195,7 +195,7 @@
    ],
    "dogru": 2,
    "ipucu": "Önce üç atomu olan molekülü bul.",
-   "aciklama": "Su molekülünde iki hidrojen ve bir oksijen atomu vardır: üç atom, iki cins. (s. 56)",
+   "aciklama": "Su molekülünde iki hidrojen ve bir oksijen atomu vardır: üç atom, iki cins. (s. 75)",
    "kavram": "Farklı Cins Atomlu Molekül"
   },
   {
@@ -211,9 +211,9 @@
    "kavram": "Molekül Modeli"
   },
   {
-   "soru": "Bir maddeden başka bir maddeye geçince molekülde ne değişebilir?",
+   "soru": "Farklı maddelerin moleküllerinde ne farklı olabilir?",
    "secenekler": [
-    "Hiçbir şey değişmez",
+    "Hiçbir şey farklı olmaz",
     "Atomların sayısı ve çeşidi",
     "Yalnız molekülün adı"
    ],
@@ -243,7 +243,7 @@
    ],
    "dogru": 1,
    "ipucu": "İki molekülde ortak olan özellikleri ele.",
-   "aciklama": "Hidrojen molekülündeki atomlar aynı cinstir; su molekülünde ise iki cins atom vardır. (s. 56)",
+   "aciklama": "Hidrojen molekülündeki atomlar aynı cinstir; su molekülünde ise iki cins atom vardır. (s. 75, 76)",
    "kavram": "Aynı Cins Atomlu Molekül"
   }
  ],

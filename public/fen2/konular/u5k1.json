@@ -77,7 +77,7 @@
      "Elektron"
     ],
     "dogru": 1,
-    "ipucu": "“Nötr” sözü hangi parçacığın adına benziyor?",
+    "ipucu": "Karttaki parçacığın üstünde artı ya da eksi işareti var mı, bak.",
     "aciklama": "Nötronlar yüksüz (nötr) parçacıklardır. (s. 47)"
    }
   },
@@ -85,7 +85,7 @@
    "ad": "Elektron",
    "renk": "#2364c7",
    "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 60)'><circle r='42' fill='none' stroke='#7d9bff' stroke-width='1.6' stroke-dasharray='4 3'/><g transform='translate(0 0)'><circle r='9' fill='#ff7a4d' stroke='#1b2340' stroke-width='0.7'/><circle cx='-3.1' cy='-3.6' r='1.8' fill='#fff' opacity='.55'/><path d='M-4.5,0 H4.5 M0,-4.5 V4.5' stroke='#fff' stroke-width='1.8' stroke-linecap='round'/></g><g transform='translate(34.4 -24.1)'><circle r='12' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.0'/><circle cx='-4.2' cy='-4.8' r='2.4' fill='#fff' opacity='.55'/><path d='M-6.0,0 H6.0' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/></g><g transform='translate(-34.4 24.1)'><circle r='12' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.0'/><circle cx='-4.2' cy='-4.8' r='2.4' fill='#fff' opacity='.55'/><path d='M-6.0,0 H6.0' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/></g></g></svg>",
-   "aciklama": "Elektron, çekirdeğin çevresinde çok hızlı hareket eden negatif (−) yüklü parçacıktır.",
+   "aciklama": "Elektron, çekirdeğin çevresindeki katmanlarda çok hızlı hareket eden negatif (−) yüklü parçacıktır.",
    "ek": "Kütlesi çok azdır: Yaklaşık 2000 elektron, bir proton kadar gelir. Sembolü e⁻.",
    "akilda": "Eksi yüklü ve çok hafif",
    "soru": {
@@ -93,7 +93,7 @@
     "secenekler": [
      "Katmanlarda",
      "Çekirdeğin içinde",
-     "Çekirdeğin tam ortasında"
+     "Atomun dışında"
     ],
     "dogru": 0,
     "ipucu": "Bilgi kartında elektronun nerede hareket ettiği yazıyor.",
@@ -144,7 +144,7 @@
  ],
  "akildaKalsin": [
   "Maddeleri oluşturan çok küçük taneciklere atom denir.",
-  "Atom iki kısımdır: çekirdek ve katmanlar.",
+  "Atom iki kısımdan oluşur: çekirdek ve katmanlar.",
   "Proton ve nötron çekirdekte bulunur.",
   "Elektron, çekirdeğin çevresindeki katmanlarda bulunur.",
   "Atomun kimliğini proton belirler.",
@@ -179,11 +179,11 @@
    "soru": "Bir atomun kimliğini anlamak için neye bakılır?",
    "secenekler": [
     "Proton sayısına",
-    "Elektronların hızına",
-    "Nötronların yüküne"
+    "Nötron sayısına",
+    "Katman sayısına"
    ],
    "dogru": 0,
-   "ipucu": "Farklı maddelerin atomlarında hangi parçacığın sayısı farklıydı?",
+   "ipucu": "Atomun kimliğini belirleyen parçacığı hatırla.",
    "aciklama": "Atomun kimliğini belirleyen parçacık protondur. Farklı maddelerin atomlarında proton sayıları farklıdır. (s. 48)",
    "kavram": "Proton"
   },
@@ -219,7 +219,7 @@
     "Çok hızlı hareket ettikleri için"
    ],
    "dogru": 2,
-   "ipucu": "Elektronların nasıl hareket ettiğini hatırla.",
+   "ipucu": "Katmanların anlatıldığı cümleleri hatırla.",
    "aciklama": "Elektronlar çekirdeğin etrafında çok hızlı hareket ettiğinden yerleri tespit edilemez. (s. 48)",
    "kavram": "Katman"
   },

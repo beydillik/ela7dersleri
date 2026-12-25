@@ -55,7 +55,7 @@ IZLE = {
             {"s": "Atom da kendinden küçük parçacıklardan oluşur: proton, nötron ve elektron.", "ac": ["parcalar", "l-par"], "vurgu": ["parcalar"], "isaret": "l-par"},
             {"s": "Akılda kalsın: Kum taneleri havuzu, atomlar da maddeleri oluşturur.", "kapa": ["parcalar", "l-par"], "vurgu": ["b1", "b2"], "isaret": "b2"}],
          "ozet": [2, 3, 4, 5],
-         "sor": {"soru": "Atomun içinde daha küçük parçacıklar var mı?", "secenekler": ["Evet, vardır", "Hayır, atom en küçük parçadır"], "dogru": 0, "ipucu": "“Proton, nötron ve elektron” sözlerinin geçtiği cümleyi hatırla."}},
+         "sor": {"soru": "Atomun içinde daha küçük parçacıklar var mı?", "secenekler": ["Evet, vardır", "Hayır, atom en küçük parçadır"], "dogru": 0, "ipucu": "“Parçacık” sözünün geçtiği cümleyi hatırla."}},
         {"baslik": "Atomun merkezi: çekirdek", "sahne": ATOM, "adimlar": [
             {"s": "Bu bir atom modeli. Atom iki kısımdan oluşur: ortada çekirdek, çevresinde katmanlar.", "ac": ["l-cek", "l-kat"], "vurgu": ["l-cek", "l-kat"], "isaret": "cek"},
             {"s": "Önce merkeze yaklaşalım. Çekirdeğin içinde iki çeşit parçacık var: proton ve nötron.", "kapa": ["l-cek", "l-kat", "kat", "elk"], "sinif": {"kamera": "+yakin"}, "isaret": None, "sure": 4200},

@@ -58,7 +58,7 @@
      "Az"
     ],
     "dogru": 1,
-    "ipucu": "Türkçe adının ilk harfi seni yanıltmasın.",
+    "ipucu": "Karttaki dört elementi sırayla hatırla.",
     "aciklama": "Azotun sembolü N'dir. (s. 63)"
    }
   },
@@ -77,7 +77,7 @@
      "S"
     ],
     "dogru": 0,
-    "ipucu": "Sembol, Türkçe adına benzemiyor.",
+    "ipucu": "Karttaki sırayı hatırla: helyum, sodyum, magnezyum, klor.",
     "aciklama": "Sodyumun sembolü Na'dır. (s. 63)"
    }
   },
@@ -96,7 +96,7 @@
      "Cu"
     ],
     "dogru": 2,
-    "ipucu": "Bakırın sembolü Türkçe adının ilk harfiyle başlamaz.",
+    "ipucu": "Karttaki sırayı hatırla: demir, bakır, çinko, gümüş.",
     "aciklama": "Bakırın sembolü Cu'dur. (s. 64)"
    }
   },
@@ -115,7 +115,7 @@
      "C"
     ],
     "dogru": 1,
-    "ipucu": "Cıvanın sembolü iki harflidir ve Türkçe adına benzemez.",
+    "ipucu": "Karttaki beş elementi sırayla hatırla.",
     "aciklama": "Cıvanın sembolü Hg'dir. (s. 64)"
    }
   }
@@ -162,7 +162,7 @@
     "Alüminyum"
    ],
    "dogru": 1,
-   "ipucu": "Sembolün ilk harfi, elementin Türkçe adıyla aynı harf.",
+   "ipucu": "İki harfli sembollerin kartını hatırla.",
    "aciklama": "Mg, magnezyumun sembolüdür. (s. 63)",
    "kavram": "İki Harfli Semboller"
   },
@@ -198,7 +198,7 @@
     "Gümüş – Au"
    ],
    "dogru": 1,
-   "ipucu": "Altın ile gümüşün sembolleri yer değiştirmiş olabilir mi?",
+   "ipucu": "Her elementin sembolünü tek tek söyle, sonra karşılaştır.",
    "aciklama": "Demir Fe, altın Au, gümüş Ag ile gösterilir. (s. 64)",
    "kavram": "Demir, Bakır, Çinko, Gümüş"
   },
@@ -210,7 +210,7 @@
     "S ve P"
    ],
    "dogru": 2,
-   "ipucu": "İkisi de tek harfli ve Türkçe adlarıyla aynı harfle başlamıyor.",
+   "ipucu": "Tek harfli sembollerin kartını hatırla.",
    "aciklama": "Kükürt S, fosfor P ile gösterilir. (s. 63)",
    "kavram": "Tek Harfli Semboller"
   },
@@ -246,7 +246,7 @@
     "Flor"
    ],
    "dogru": 2,
-   "ipucu": "Ne, Ar ve F sembollerini adlarıyla eşleştir.",
+   "ipucu": "Her elementin sembolünü aklından yaz, harflerini say.",
    "aciklama": "Flor F, neon Ne, argon Ar ile gösterilir. (s. 63)",
    "kavram": "Tek Harfli Semboller"
   }

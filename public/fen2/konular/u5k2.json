@@ -54,7 +54,7 @@
     "soru": "Rutherford atomun hangi kısmını keşfetmiştir?",
     "secenekler": [
      "Elektron bulutunu",
-     "Üzümlerini",
+     "Elektronlarını",
      "Çekirdeğini"
     ],
     "dogru": 2,
@@ -154,12 +154,12 @@
   {
    "soru": "Atom modellerinin geçmişten günümüze sırası hangisidir?",
    "secenekler": [
-    "Thomson, Dalton, Bohr, Rutherford",
+    "Dalton, Rutherford, Thomson, Bohr",
     "Dalton, Thomson, Rutherford, Bohr",
     "Bohr, Rutherford, Thomson, Dalton"
    ],
    "dogru": 1,
-   "ipucu": "En eski model, içi dolu küreydi.",
+   "ipucu": "Önce elektron mu keşfedildi, çekirdek mi? Bunu düşün.",
    "aciklama": "Dalton 1805, Thomson 1897, Rutherford 1912, Bohr 1913. (s. 55)",
    "kavram": "Bohr Atom Modeli"
   },
@@ -176,7 +176,7 @@
    "kavram": "Democritus ve Dalton"
   },
   {
-   "soru": "Atomu parçalanamayan berk bir küreye benzeten kimdir?",
+   "soru": "Atomu parçalanamayan sert (berk) bir küreye benzeten kimdir?",
    "secenekler": [
     "Thomson",
     "Rutherford",

@@ -34,7 +34,7 @@ SAY = svg("Atom sayısı ve atom çeşidi",
 
 IZLE = {
     "baslik": "Atomlar bir araya gelince",
-    "hap": [{"i": 1, "c": "Atomların belirli oranlarda bir araya gelerek oluşturduğu gruba {molekül|çekirdek} denir."}, {"i": 4, "c": "Molekülün atom sayısı ve {çeşidi|kokusu} maddeye göre değişir."}],
+    "hap": [{"i": 1, "c": "Atomların belirli oranlarda bir araya gelerek oluşturduğu gruba {molekül|çekirdek} denir."}, {"i": 4, "c": "Molekülün atom sayısı ve {çeşidi|yaşı} maddeye göre değişir."}],
     "bolumler": [
         {"baslik": "Tek başına ya da birlikte", "sahne": TEK, "adimlar": [
             {"s": "Atomlar doğada nasıl bulunur? İki yol var.", "ac": ["t-panel1", "t-panel2"], "isaret": "t-panel1"},
@@ -42,7 +42,7 @@ IZLE = {
             {"s": "Bazen de atomlar bir araya gelir ve grup oluşturur.", "ac": ["ax", "bx"], "sinif": {"ax": "+b", "bx": "+b"}, "sure": 3400, "isaret": None},
             {"s": "Atomların belirli oranlarda bir araya gelerek oluşturduğu bu gruplara molekül denir.", "kapa": ["ax", "bx"], "ac": ["mol", "l-mol"], "vurgu": ["mol", "l-mol"], "isaret": "l-mol"},
             {"s": "Bir moleküldeki atomlar aynı cins de olabilir, farklı cins de.", "vurgu": ["mol"], "isaret": "l-mol"},
-            {"s": "Akılda kalsın: Molekül, bir araya gelmiş atomların oluşturduğu gruptur.", "vurgu": ["l-mol"], "isaret": "l-mol"}],
+            {"s": "Akılda kalsın: Atomlar tek başına da bulunabilir, molekül hâlinde de.", "vurgu": ["tek", "mol"], "isaret": "t-panel2"}],
          "ozet": [1, 3, 4, 5],
          "ara": {"sonra": 3, "soru": "Moleküller hangi kutuda? Dokun.", "hedef": "mol", "dokun": ["tek", "mol"]},
          "sor": {"soru": "Molekül oluşması için ne gerekir?", "secenekler": ["Atomların tek tek durması", "Atomların bir araya gelmesi"], "dogru": 1, "ipucu": "“Grup” sözünün geçtiği cümleyi hatırla."}},
@@ -51,8 +51,8 @@ IZLE = {
             {"s": "Bu, oksijen molekülü. İki oksijen atomu bir araya gelmiş.", "ac": ["oks", "l-oks"], "vurgu": ["oks"], "isaret": "oks"},
             {"s": "Bu da hidrojen molekülü. İki hidrojen atomu bir araya gelmiş.", "ac": ["hid", "l-hid"], "vurgu": ["hid"], "isaret": "hid"},
             {"s": "Molekül modelinde aynı cins atomlar aynı renk ve aynı büyüklükte yapılır.", "ac": ["e-ayni"], "vurgu": ["oks", "e-ayni"], "isaret": "e-ayni"},
-            {"s": "İki molekülün rengi ve büyüklüğü farklı. Çünkü oksijen atomu ile hidrojen atomu aynı cins değildir.", "vurgu": ["oks", "hid"], "isaret": "hid"},
-            {"s": "Akılda kalsın: Aynı cins atomlar da molekül oluşturabilir.", "vurgu": ["oks", "hid"], "isaret": "oks"}],
+            {"s": "İki moleküldeki topların rengi ve büyüklüğü farklı. Çünkü oksijen atomu ile hidrojen atomu aynı cins değildir.", "vurgu": ["oks", "hid"], "isaret": "hid"},
+            {"s": "Akılda kalsın: Aynı cins atomlar da molekül oluşturabilir.", "kapa": ["e-ayni"], "vurgu": ["hid"], "isaret": "hid"}],
          "ozet": [1, 2, 3, 5],
          "sor": {"soru": "Oksijen molekülünde kaç cins atom vardır?", "secenekler": ["Bir cins", "İki cins"], "dogru": 0, "ipucu": "Atomların sayısını değil, rengini düşün."}},
         {"baslik": "Farklı cins atomlar", "sahne": FARK, "bas": {"ac": ["su"]}, "adimlar": [
