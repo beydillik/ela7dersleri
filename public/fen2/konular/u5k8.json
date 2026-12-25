@@ -1,0 +1,253 @@
+{
+ "id": "u5k8",
+ "unite": "5. Ünite: Maddenin Doğasına Yolculuk",
+ "baslik": "Karışımlar ve Çözeltiler",
+ "sayfalar": "s. 79–83",
+ "giris": "Salata, ayran, limonata, hava… Hepsi birer karışım. Bu konuda karışımların ikiye ayrıldığını ve tuzun suda nasıl kaybolmuş gibi göründüğünü öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Karışım",
+   "renk": "#c2410c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M16 58 H104 Q100 100 60 100 Q20 100 16 58Z' fill='#dfe6ff'/><circle cx='38' cy='54' r='11' fill='#e5484d' stroke='#0e1530' stroke-width='1.2'/><circle cx='60' cy='48' r='12' fill='#57b86a' stroke='#0e1530' stroke-width='1.2'/><circle cx='82' cy='54' r='11' fill='#e5484d' stroke='#0e1530' stroke-width='1.2'/><circle cx='50' cy='40' r='8' fill='#ffb03a' stroke='#0e1530' stroke-width='1.2'/><circle cx='74' cy='38' r='8' fill='#8fd18f' stroke='#0e1530' stroke-width='1.2'/><text x='60' y='114' text-anchor='middle' font-family='sans-serif' font-size='10' fill='#f5f6fa' font-weight='700'>salata</text></svg>",
+   "aciklama": "En az iki farklı maddenin bir araya gelmesiyle oluşan, saf olmayan maddeye karışım denir.",
+   "ek": "Karışımın belirli bir oranı ve formülü yoktur. Maddelerin kimyasal yapısı değişmez; fiziksel yollarla ayrılabilir.",
+   "akilda": "Saf değil, formülü yok",
+   "soru": {
+    "soru": "Karışım en az kaç farklı maddeden oluşur?",
+    "secenekler": [
+     "1",
+     "2",
+     "10"
+    ],
+    "dogru": 1,
+    "ipucu": "Bilgi kartının başındaki sayıya bak.",
+    "aciklama": "Karışım en az iki farklı maddeden oluşur. (s. 80)"
+   }
+  },
+  {
+   "ad": "Heterojen Karışım",
+   "renk": "#c99a06",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='32' y='40' width='56' height='54' rx='4' fill='#5ab4f0' opacity='.75'/><path d='M30 24 V90 Q30 96 36 96 H84 Q90 96 90 90 V24' fill='none' stroke='#dfe6ff' stroke-width='2.5' stroke-linecap='round'/><circle cx='40' cy='44' r='4' fill='#c98b4a'/><circle cx='48' cy='42' r='4' fill='#c98b4a'/><circle cx='57' cy='45' r='4' fill='#c98b4a'/><circle cx='66' cy='42' r='4' fill='#c98b4a'/><circle cx='75' cy='44' r='4' fill='#c98b4a'/><circle cx='82' cy='42' r='4' fill='#c98b4a'/><circle cx='52' cy='48' r='4' fill='#c98b4a'/><circle cx='70' cy='48' r='4' fill='#c98b4a'/><text x='60' y='114' text-anchor='middle' font-family='sans-serif' font-size='10' fill='#f5f6fa' font-weight='700'>talaş-su</text></svg>",
+   "aciklama": "Her yerinde aynı özelliğin görülmediği karışımlara heterojen karışım denir.",
+   "ek": "Maddeler eşit dağılmamıştır. Salata, toprak, süt, ayran, çorba ve zeytinyağı-su örnektir.",
+   "akilda": "Her yeri aynı değil",
+   "soru": {
+    "soru": "Heterojen karışımda maddeler nasıl dağılır?",
+    "secenekler": [
+     "Eşit dağılmaz",
+     "Her yere eşit dağılır",
+     "Tamamen yok olur"
+    ],
+    "dogru": 0,
+    "ipucu": "Bilgi kartında “eşit” kelimesini bul.",
+    "aciklama": "Heterojen karışımda maddeler eşit dağılmaz. (s. 81)"
+   }
+  },
+  {
+   "ad": "Homojen Karışım",
+   "renk": "#2f7fd6",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='32' y='40' width='56' height='54' rx='4' fill='#5ab4f0' opacity='.75'/><path d='M30 24 V90 Q30 96 36 96 H84 Q90 96 90 90 V24' fill='none' stroke='#dfe6ff' stroke-width='2.5' stroke-linecap='round'/><circle cx='40' cy='50' r='2' fill='#fff'/><circle cx='40' cy='64' r='2' fill='#fff'/><circle cx='40' cy='78' r='2' fill='#fff'/><circle cx='40' cy='90' r='2' fill='#fff'/><circle cx='50' cy='50' r='2' fill='#fff'/><circle cx='50' cy='64' r='2' fill='#fff'/><circle cx='50' cy='78' r='2' fill='#fff'/><circle cx='50' cy='90' r='2' fill='#fff'/><circle cx='60' cy='50' r='2' fill='#fff'/><circle cx='60' cy='64' r='2' fill='#fff'/><circle cx='60' cy='78' r='2' fill='#fff'/><circle cx='60' cy='90' r='2' fill='#fff'/><circle cx='70' cy='50' r='2' fill='#fff'/><circle cx='70' cy='64' r='2' fill='#fff'/><circle cx='70' cy='78' r='2' fill='#fff'/><circle cx='70' cy='90' r='2' fill='#fff'/><circle cx='80' cy='50' r='2' fill='#fff'/><circle cx='80' cy='64' r='2' fill='#fff'/><circle cx='80' cy='78' r='2' fill='#fff'/><circle cx='80' cy='90' r='2' fill='#fff'/><text x='60' y='114' text-anchor='middle' font-family='sans-serif' font-size='10' fill='#f5f6fa' font-weight='700'>şekerli su</text></svg>",
+   "aciklama": "Her yerinde aynı özelliğin görüldüğü karışımlara homojen karışım denir.",
+   "ek": "Dışarıdan tek bir madde gibi görünür. Tuzlu su, hava, kolonya ve metal para örnektir.",
+   "akilda": "Her yeri aynı",
+   "soru": {
+    "soru": "Homojen karışım dışarıdan nasıl görünür?",
+    "secenekler": [
+     "Tabaka tabaka",
+     "Parça parça",
+     "Tek bir madde gibi"
+    ],
+    "dogru": 2,
+    "ipucu": "Bilgi kartının ikinci cümlesine bak.",
+    "aciklama": "Homojen karışım tek bir madde gibi görünür. (s. 81)"
+   }
+  },
+  {
+   "ad": "Çözelti",
+   "renk": "#0f8f8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='16' y='50' width='30' height='30' rx='4' fill='#5ab4f0' opacity='.75'/><path d='M14 34 V76 Q14 82 20 82 H42 Q48 82 48 76 V34' fill='none' stroke='#dfe6ff' stroke-width='2.5' stroke-linecap='round'/><text x='31' y='98' text-anchor='middle' font-family='sans-serif' font-size='9' fill='#f5f6fa' font-weight='700'>çözücü</text><text x='56' y='64' text-anchor='middle' font-family='sans-serif' font-size='18' fill='#ffd166' font-weight='700'>+</text><rect x='66' y='60' width='7' height='7' fill='#fff'/><rect x='74' y='60' width='7' height='7' fill='#fff'/><rect x='74' y='52' width='7' height='7' fill='#fff'/><rect x='82' y='60' width='7' height='7' fill='#fff'/><text x='78' y='98' text-anchor='middle' font-family='sans-serif' font-size='9' fill='#f5f6fa' font-weight='700'>çözünen</text><text x='104' y='64' text-anchor='middle' font-family='sans-serif' font-size='16' fill='#ffd166' font-weight='700'>=</text><text x='60' y='114' text-anchor='middle' font-family='sans-serif' font-size='11' fill='#ffd166' font-weight='700'>çözelti</text></svg>",
+   "aciklama": "Homojen karışımların özel adı çözeltidir. Çözelti, çözücü ile çözünenden oluşur.",
+   "ek": "Genellikle miktarı az olan çözünen, fazla olan çözücüdür. Su ile yapılan çözeltilerde çözücü daima sudur. Bazı katı-katı çözeltilere alaşım denir: çelik gibi.",
+   "akilda": "Özel adlı homojen",
+   "soru": {
+    "soru": "Tuzlu suda çözünen madde hangisidir?",
+    "secenekler": [
+     "Su",
+     "Tuz",
+     "Bardak"
+    ],
+    "dogru": 1,
+    "ipucu": "Hangi maddenin miktarı daha az?",
+    "aciklama": "Tuz suyun içinde dağılır; çözünen tuzdur. (s. 81)"
+   }
+  },
+  {
+   "ad": "Çözünme",
+   "renk": "#7a4fd0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='30' cy='40' r='9' fill='#9b6dff' stroke='#0e1530' stroke-width='1.2'/><text x='30' y='43.96' text-anchor='middle' font-family='sans-serif' font-size='11' fill='#fff' font-weight='700'>+</text><circle cx='88' cy='34' r='10' fill='#3fbf6f' stroke='#0e1530' stroke-width='1.2'/><text x='88' y='38.32' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#fff' font-weight='700'>−</text><circle cx='40' cy='84' r='10' fill='#3fbf6f' stroke='#0e1530' stroke-width='1.2'/><text x='40' y='88.32' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#fff' font-weight='700'>−</text><circle cx='92' cy='82' r='9' fill='#9b6dff' stroke='#0e1530' stroke-width='1.2'/><text x='92' y='85.96' text-anchor='middle' font-family='sans-serif' font-size='11' fill='#fff' font-weight='700'>+</text><circle cx='60' cy='34' r='6' fill='#e5484d' stroke='#0e1530' stroke-width='1.2'/><circle cx='54' cy='39' r='3.4' fill='#f5f6fa' stroke='#0e1530' stroke-width='1.2'/><circle cx='66' cy='39' r='3.4' fill='#f5f6fa' stroke='#0e1530' stroke-width='1.2'/><circle cx='58' cy='62' r='6' fill='#e5484d' stroke='#0e1530' stroke-width='1.2'/><circle cx='52' cy='67' r='3.4' fill='#f5f6fa' stroke='#0e1530' stroke-width='1.2'/><circle cx='64' cy='67' r='3.4' fill='#f5f6fa' stroke='#0e1530' stroke-width='1.2'/><circle cx='28' cy='62' r='6' fill='#e5484d' stroke='#0e1530' stroke-width='1.2'/><circle cx='22' cy='67' r='3.4' fill='#f5f6fa' stroke='#0e1530' stroke-width='1.2'/><circle cx='34' cy='67' r='3.4' fill='#f5f6fa' stroke='#0e1530' stroke-width='1.2'/><circle cx='90' cy='58' r='6' fill='#e5484d' stroke='#0e1530' stroke-width='1.2'/><circle cx='84' cy='63' r='3.4' fill='#f5f6fa' stroke='#0e1530' stroke-width='1.2'/><circle cx='96' cy='63' r='3.4' fill='#f5f6fa' stroke='#0e1530' stroke-width='1.2'/><circle cx='66' cy='88' r='6' fill='#e5484d' stroke='#0e1530' stroke-width='1.2'/><circle cx='60' cy='93' r='3.4' fill='#f5f6fa' stroke='#0e1530' stroke-width='1.2'/><circle cx='72' cy='93' r='3.4' fill='#f5f6fa' stroke='#0e1530' stroke-width='1.2'/><text x='60' y='113' text-anchor='middle' font-family='sans-serif' font-size='10' fill='#f5f6fa' font-weight='700'>tuz suda</text></svg>",
+   "aciklama": "Çözünenin, çözücü içinde iyon ya da moleküllerine kadar ayrılmasına çözünme denir.",
+   "ek": "Tanecikler birbirinden uzaklaşır ve çözücünün her yerine dağılır. Tuz suda iyonlarına ayrılır.",
+   "akilda": "Tanecikler dağılır",
+   "soru": {
+    "soru": "Çözünürken tanecikler ne yapar?",
+    "secenekler": [
+     "Birbirinden uzaklaşır",
+     "Birbirine yapışır",
+     "Yok olur"
+    ],
+    "dogru": 0,
+    "ipucu": "Bilgi kartında taneciklerin hareketini bul.",
+    "aciklama": "Çözünenin tanecikleri birbirinden uzaklaşıp her yere dağılır. (s. 81)"
+   }
+  },
+  {
+   "ad": "Elektrik İleten Çözelti",
+   "renk": "#d9601f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='32' y='66' width='56' height='32' rx='4' fill='#5ab4f0' opacity='.75'/><path d='M30 56 V94 Q30 100 36 100 H84 Q90 100 90 94 V56' fill='none' stroke='#dfe6ff' stroke-width='2.5' stroke-linecap='round'/><path d='M42 84 V30 H52 M78 84 V30 H68' stroke='#dfe6ff' stroke-width='2.5' fill='none'/><circle cx='60' cy='28' r='11' fill='#ffd166' stroke='#0e1530' stroke-width='1.2'/><path d='M60 8 V13 M42 14 L46 18 M78 14 L74 18' stroke='#ffd166' stroke-width='2.5' stroke-linecap='round'/><text x='60' y='114' text-anchor='middle' font-family='sans-serif' font-size='10' fill='#f5f6fa' font-weight='700'>tuzlu su</text></svg>",
+   "aciklama": "Suda iyonlarına ayrışan maddelerin çözeltisi elektrik akımını iletir. Tuzlu su buna örnektir.",
+   "ek": "Şeker suda iyonlarına ayrışmaz. Bu yüzden şekerli su elektrik akımını iletmez.",
+   "akilda": "İyon varsa ampul yanar",
+   "soru": {
+    "soru": "Hangisi elektrik akımını iletmez?",
+    "secenekler": [
+     "Tuzlu su",
+     "İkisi de iletmez",
+     "Şekerli su"
+    ],
+    "dogru": 2,
+    "ipucu": "Hangi madde iyonlarına ayrışmaz?",
+    "aciklama": "Şeker iyonlarına ayrışmadığı için şekerli su akımı iletmez. (s. 81)"
+   }
+  }
+ ],
+ "gruplar": [
+  {
+   "soru": "Her yerinde aynı özellik görülür mü?",
+   "kutular": [
+    {
+     "etiket": "Görülür",
+     "uyeler": [
+      "Homojen Karışım",
+      "Çözelti",
+      "Elektrik İleten Çözelti"
+     ]
+    },
+    {
+     "etiket": "Görülmez",
+     "uyeler": [
+      "Heterojen Karışım"
+     ]
+    }
+   ]
+  }
+ ],
+ "akildaKalsin": [
+  "Karışım saf değildir; belirli oranı ve formülü yoktur.",
+  "Homojen karışımın her yeri aynıdır: tuzlu su, hava, kolonya.",
+  "Heterojen karışımın her yeri aynı değildir: ayran, çorba, toprak.",
+  "Homojen karışımın özel adı çözeltidir.",
+  "Suyla yapılan çözeltilerde çözücü daima sudur.",
+  "Tuzlu su elektrik akımını iletir, şekerli su iletmez."
+ ],
+ "sorular": [
+  {
+   "soru": "Karışımlar için hangisi doğrudur?",
+   "secenekler": [
+    "Formülle gösterilir",
+    "Belirli bir oranı yoktur",
+    "Saf maddedir"
+   ],
+   "dogru": 1,
+   "ipucu": "Salataya istediğimiz kadar domates koyabiliyorduk.",
+   "aciklama": "Karışımı oluşturan maddelerin belirli bir oranı yoktur. (s. 80)",
+   "kavram": "Karışım"
+  },
+  {
+   "soru": "Şeker suya karışınca şekerin kimyasal yapısına ne olur?",
+   "secenekler": [
+    "Değişmez",
+    "Suya dönüşür",
+    "Yeni bir maddeye dönüşür"
+   ],
+   "dogru": 0,
+   "ipucu": "Karışımda yeni madde oluşur mu, hatırla.",
+   "aciklama": "Karışımda maddelerin kimyasal yapısı değişmez, yeni madde oluşmaz. (s. 80)",
+   "kavram": "Karışım"
+  },
+  {
+   "soru": "Hangisi heterojen karışımdır?",
+   "secenekler": [
+    "Kolonya",
+    "Hava",
+    "Ayran"
+   ],
+   "dogru": 2,
+   "ipucu": "Dikkat: tek bir madde gibi görünen her karışım homojen değildir.",
+   "aciklama": "Ayran heterojen, kolonya ile hava homojen karışımdır. (s. 81)",
+   "kavram": "Heterojen Karışım"
+  },
+  {
+   "soru": "Bir karışımın üstünden de altından da alınan örnek tamamen aynı. Bu nasıl bir karışımdır?",
+   "secenekler": [
+    "Homojen",
+    "Heterojen",
+    "Tabakalı"
+   ],
+   "dogru": 0,
+   "ipucu": "Her yeri aynı olan karışımın adını hatırla.",
+   "aciklama": "Her yerinde aynı özellik görülen karışım homojendir. (s. 81)",
+   "kavram": "Homojen Karışım"
+  },
+  {
+   "soru": "Alkollü suda alkol sudan fazladır. Çözücü hangisidir?",
+   "secenekler": [
+    "Alkol",
+    "Su",
+    "İkisi de değil"
+   ],
+   "dogru": 1,
+   "ipucu": "Su ile yapılan çözeltilerin özel kuralını hatırla.",
+   "aciklama": "Su ile yapılan çözeltilerde, miktarı az da olsa çözücü daima sudur. (s. 81)",
+   "kavram": "Çözelti"
+  },
+  {
+   "soru": "Çelik, tunç ve lehim gibi katı-katı çözeltilere ne denir?",
+   "secenekler": [
+    "Bileşik",
+    "Element",
+    "Alaşım"
+   ],
+   "dogru": 2,
+   "ipucu": "Metaller eritilip karıştırılıyor, sonra soğutuluyordu.",
+   "aciklama": "Bazı katı-katı çözeltilere alaşım denir. (s. 83)",
+   "kavram": "Çözelti"
+  },
+  {
+   "soru": "Tuz suya atılınca hangi taneciklere ayrılır?",
+   "secenekler": [
+    "Hidrojen ve oksijene",
+    "Sodyum ve klor iyonlarına",
+    "Şeker moleküllerine"
+   ],
+   "dogru": 1,
+   "ipucu": "Tuzun formülü NaCl'dir.",
+   "aciklama": "Tuz suda Na⁺ ve Cl⁻ iyonlarına ayrılır. (s. 81)",
+   "kavram": "Çözünme"
+  },
+  {
+   "soru": "Tuzlu su neden elektrik akımını iletir?",
+   "secenekler": [
+    "İçinde iyonlar olduğu için",
+    "Renksiz olduğu için",
+    "Sudan ağır olduğu için"
+   ],
+   "dogru": 0,
+   "ipucu": "Ampul yanan bardakta tanecikler nasıldı?",
+   "aciklama": "İyonlarına ayrışan bileşiklerin çözeltisi elektrik akımını iletir. (s. 81)",
+   "kavram": "Elektrik İleten Çözelti"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
