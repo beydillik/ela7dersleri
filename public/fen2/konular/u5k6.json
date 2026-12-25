@@ -29,7 +29,7 @@
    "renk": "#2f7fd6",
    "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='60' cy='58' r='20' fill='none' stroke='#7f8fc0' stroke-width='1.5' stroke-dasharray='3 3'/><circle cx='60' cy='58' r='40' fill='none' stroke='#7f8fc0' stroke-width='1.5' stroke-dasharray='3 3'/><circle cx='60' cy='58' r='10' fill='#ff7a4d' stroke='#0e1530' stroke-width='1.2'/><text x='60' y='61.6' text-anchor='middle' font-family='sans-serif' font-size='10' fill='#fff' font-weight='700'>4+</text><circle cx='40' cy='58' r='5' fill='#5aa9ff'/><path d='M37.4 58 H42.6' stroke='#fff' stroke-width='1.6'/><circle cx='80' cy='58' r='5' fill='#5aa9ff'/><path d='M77.4 58 H82.6' stroke='#fff' stroke-width='1.6'/><circle cx='60' cy='18' r='5' fill='#5aa9ff'/><path d='M57.4 18 H62.6' stroke='#fff' stroke-width='1.6'/><circle cx='60' cy='98' r='5' fill='#5aa9ff'/><path d='M57.4 98 H62.6' stroke='#fff' stroke-width='1.6'/><text x='60' y='115' text-anchor='middle' font-family='sans-serif' font-size='11' fill='#ffd166' font-weight='700'>2 · 2</text></svg>",
    "aciklama": "Elektronlar, çekirdeğin çevresindeki katmanlara içten dışa doğru yerleşir.",
-   "ek": "İlk katmanda en fazla 2 elektron bulunur. Sonraki iki katmanda en fazla 8 elektron bulunur.",
+   "ek": "İlk katmanda en fazla 2 elektron bulunur. Sonraki iki katmanın her birinde en fazla 8 elektron bulunur.",
    "akilda": "2, 8, 8 kuralı",
    "soru": {
     "soru": "İlk katmanda en fazla kaç elektron bulunur?",
@@ -144,7 +144,7 @@
  "akildaKalsin": [
   "Periyodik tabloda elementler artan proton sayısına göre dizilir.",
   "Yatay satırlar periyot, dikey sütunlar gruptur.",
-  "İlk katmanda en fazla 2, sonraki iki katmanda en fazla 8 elektron bulunur.",
+  "İlk katmanda en fazla 2, sonraki iki katmanın her birinde en fazla 8 elektron bulunur.",
   "Elektron veren atom, artı yüklü iyon olur.",
   "Katman sayısı periyot, son katmandaki elektron sayısı grup numarasını verir.",
   "Helyum istisnadır: 2 elektronu vardır ama son gruptadır."
@@ -199,15 +199,15 @@
    "kavram": "İyon"
   },
   {
-   "soru": "12 protonu ve 10 elektronu olan taneciğin yükü nedir?",
+   "soru": "13 protonu ve 10 elektronu olan taneciğin yükü nedir?",
    "secenekler": [
-    "+2",
-    "−2",
-    "+22"
+    "+3",
+    "−3",
+    "+23"
    ],
    "dogru": 0,
    "ipucu": "Artılarla eksileri karşılaştır: hangisi kaç fazla?",
-   "aciklama": "12 artı, 10 eksi yük vardır; 2 artı yük fazladır. (s. 71)",
+   "aciklama": "13 artı, 10 eksi yük vardır; 3 artı yük fazladır. (s. 71)",
    "kavram": "İyon"
   },
   {

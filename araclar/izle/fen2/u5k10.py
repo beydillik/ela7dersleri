@@ -44,7 +44,7 @@ while len(_coz) < 24:
 _tane = [(140 + i * 8, 203) for i in range(15)] + [(152 + i * 8, 196) for i in range(12)] + [(176 + i * 8, 189) for i in range(6)]
 S2 = svg("Tuzlu suyun buharlaştırılması",
     g("deniz", "<path d='M0 190 Q50 174 100 190 T200 190 T300 190 T400 190 V300 H0Z' fill='#2f7fc4'/><path d='M0 216 Q50 202 100 216 T200 216 T300 216 T400 216 V300 H0Z' fill='#2468a8'/><circle cx='330' cy='70' r='28' fill='#ffd166'/>"
-        "<path d='M60 176 L96 120 L132 176Z' fill='#fff'/><path d='M78 176 L96 140 L118 176Z' fill='#e3e8f7'/>" + T(200, 60, "Deniz suyundan tuz", 18) + T(96, 108, "?", 26, SARI))
+        + T(200, 60, "Deniz suyundan tuz", 18) + T(200, 128, "tuz?", 26, SARI))
     + g("duz", f"<g id='sivi'><rect class='iz-afin' x='0' y='0' width='1' height='1' fill='{SU}' fill-opacity='.6' style='--a:matrix(148,0,0,86,126,126);--b:matrix(148,0,0,44,126,168)'/></g>"
         + g("sivi2", f"<rect x='126' y='190' width='148' height='22' fill='{SU}' fill-opacity='.6'/>")
         + g("tuz", "".join(afin(f"<rect x='{x}' y='{y}' width='6.5' height='6.5' rx='1' fill='#fff'/>", 0, round((200 - y) * .5, 1)) for x, y in _coz), False)
@@ -90,7 +90,7 @@ S4 = svg("Damıtma düzeneği",
     + g("alk2", "<rect x='253' y='240' width='66' height='31' rx='5' fill='#ffb3d1' fill-opacity='.85'/>")
     + "<path d='M52 236 H128' stroke='#8c97ad' stroke-width='5' stroke-linecap='round'/>" + g("ates", alev(80, 274, .9) + alev(98, 276, 1.05))
     + "<g transform='translate(90 26) scale(.75)'>" + termo(0, 0, 40, "#ff5d5d") + "</g>"
-    + "<path id='y-b' d='M90 170 V92 L286 178 V204' fill='none' stroke='none'/>"
+    + "<path id='y-b' d='M90 170 V92 L252 161' fill='none' stroke='none'/>"
     + g("buhar", "<circle r='8' fill='#ffb3d1' opacity='.85'/><circle cx='-9' cy='6' r='6' fill='#ffb3d1' opacity='.7'/><circle cx='9' cy='7' r='5' fill='#ffb3d1' opacity='.7'/>", ek=" transform='translate(90 170)'")
     + g("damla", "<g class='iz-damla'>" + "".join("<circle class='dm' cx='286' cy='208' r='4' fill='#ffb3d1' style='--dx:0px;--dy:30px'/>" for _ in range(3)) + "</g>")
     + yazi("l-ka", 192, 200, ["alkol + su"], 14, "#fff") + yazi("l-kay", 192, 224, ["alkol önce", "kaynar"], 14, "#ffb3d1")
@@ -146,7 +146,7 @@ IZLE = {
          "adimlar": [
              {"s": "Alkol suda çözünür. Tabaka oluşmaz, bu yüzden ayırma hunisi işe yaramaz.", "ac": ["l-ka"], "vurgu": ["l-ka"], "isaret": "balon"},
              {"s": "Ama kaynama noktaları farklıdır. Isıtınca kaynama noktası düşük olan alkol önce kaynar ve buharlaşır.", "ac": ["ates", "buhar", "l-kay"], "vurgu": ["l-kay"], "isaret": "l-kay"},
-             {"s": "Buhar soğuk borudan geçerken soğur ve yeniden sıvı olur.", "ac": ["l-sog"], "yol": {"n": "buhar", "p": ["y-b"]}, "vurgu": ["l-sog"], "isaret": "l-sog", "sure": 5000},
+             {"s": "Buhar soğuk borudan geçerken soğur ve yeniden sıvı olur.", "ac": ["l-sog", "damla"], "yol": {"n": "buhar", "p": ["y-b"]}, "vurgu": ["l-sog"], "isaret": "l-sog", "sure": 5000},
              {"s": "Alkol öteki kapta birikir, su balonda kalır. Bu yönteme damıtma denir.", "kapa": ["buhar", "alk1", "l-ka", "l-kay"], "ac": ["damla", "alk2", "l-alk", "l-kalan", "t-da"], "vurgu": ["alk2", "l-alk", "t-da"], "isaret": "l-alk"},
              {"s": "Ham petrolden benzin ve mazot da damıtmayla elde edilir. Damıtma imbiği, Câbir bin Hayyân'ın eseridir.", "ac": ["petrol"], "isaret": None},
              {"s": "Akılda kalsın: Damıtma, sıvı-sıvı çözeltilerini kaynama noktası farkıyla ayırır.", "kapa": ["petrol", "damla", "ates", "l-alk", "l-kalan"], "vurgu": ["t-da"], "isaret": "t-da"}],

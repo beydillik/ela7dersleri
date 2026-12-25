@@ -36,6 +36,7 @@ S1 = svg("Periyodik tablo",
     + g("b-kutu", f"<rect x='{X0 + 6 * GX - 1}' y='{Y0 + 5 * GY - 1}' width='{GX + 2}' height='{GY + 2}' rx='5' fill='#ffd166' fill-opacity='.32' stroke='#ffd166' stroke-width='2.5'/>", tik=True)
     + g("gez", f"<rect x='-10.5' y='-12' width='21' height='24' rx='5' fill='none' stroke='#fff' stroke-width='3'/>", ek=f" transform='translate({X0 + 9.5} {Y0 + 11})'")
     + f"<path id='y-gez1' d='M{X0 + 9.5},{Y0 + 11} H{X0 + 17.5 * GX}' fill='none' stroke='none'/><path id='y-gez2' d='M{X0 + 9.5},{Y0 + GY + 11} H{X0 + 17.5 * GX}' fill='none' stroke='none'/><path id='y-gez3' d='M{X0 + 9.5},{Y0 + 2 * GY + 11} H{X0 + 17.5 * GX}' fill='none' stroke='none'/>"
+    + g("t-sade", T(200, 290, "sadeleştirilmiş çizim", 11, SOLUK, False))
     + yazi("t-bas", 200, 30, "PERİYODİK TABLO", 18, SARI)
     + yazi("l-sira", 200, 62, "proton sayısı artar →", 14, "#fff")
     + g("n-ilk", _kutu(0, "H", "", 1) + _kutu(1, "He", "", 2) + _kutu(2, "Li", "", 3))
@@ -105,7 +106,7 @@ IZLE = {
         {"baslik": "Elementlerin rafları", "sahne": S1, "bas": {"ac": ["raf"]},
          "adimlar": [
              {"s": "Kütüphanede kitaplar benzer özelliklerine göre raflara dizilir. Böylece aradığını kolayca bulursun.", "vurgu": ["raf"], "isaret": None},
-             {"s": "Elementler de böyle düzenlenir. Bilinen bütün elementlerin sınıflandırıldığı tabloya periyodik tablo denir. Tabloda 118 element vardır.", "kapa": ["raf"], "ac": ["tablo", "t-bas"], "vurgu": ["t-bas"], "isaret": "t-bas"},
+             {"s": "Elementler de böyle düzenlenir. Bilinen bütün elementlerin sınıflandırıldığı tabloya periyodik tablo denir. Tabloda 118 element vardır.", "kapa": ["raf"], "ac": ["tablo", "t-bas", "t-sade"], "vurgu": ["t-bas"], "isaret": "t-bas"},
              {"s": "Elementler, artan proton sayısına göre sırayla dizilir. Proton sayısı, elementin atom numarasıdır.", "ac": ["gez", "l-sira"], "yol": {"n": "gez", "p": ["y-gez1", "y-gez2", "y-gez3"]}, "isaret": "l-sira"},
              {"s": "Hidrojenin 1, helyumun 2, lityumun 3 protonu vardır.", "kapa": ["gez", "l-sira", "t-bas"], "ac": ["n-ilk"], "vurgu": ["c-H", "c-He", "c-Li"], "isaret": "c-Li"},
              {"s": "Tablonun yatay satırlarına periyot denir. Tabloda 7 periyot vardır.", "kapa": ["n-ilk"], "ac": ["t-bas", "b-per", "l-per"], "vurgu": ["b-per"], "isaret": "b-per"},

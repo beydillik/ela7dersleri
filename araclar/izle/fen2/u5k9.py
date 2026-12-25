@@ -85,7 +85,8 @@ S3 = ikili("Sıcaklığın etkisi", "sıcak su", "musluk suyu",
 _sat = lambda id_, y, ad, a, b, renk: g(id_, kart(18, y, 364, 40, renk, "#7d9bff", 10) + T(34, y + 26, ad, 14.5, "#fff", True, "start") + T(206, y + 26, a, 15) + T(318, y + 26, b, 15), ek="")
 S4 = svg("Kontrollü deney",
     g("bard", f"<g transform='translate(170 14) scale(.52)'>{beher(0, 0, W, 140, 100)}</g><g transform='translate(282 14) scale(.52)'>{beher(0, 0, W, 140, 100)}</g>"
-      + "".join(f"<circle cx='{X + (i * 17) % 58}' cy='{68 + (i * 7) % 14}' r='1.8' fill='#fff'/>" for X in (178, 290) for i in range(12)) + T(82, 46, "2 bardak,", 15, SOLUK) + T(82, 66, "1 deney", 15, SOLUK), False)
+      + "".join(g(ad, "".join(f"<circle cx='{X + (i * 17) % 58}' cy='{68 + (i * 7) % 14}' r='1.8' fill='#fff'/>" for i in range(12)), False) for ad, X in (("dip1", 178), ("dip2", 290)))
+      + g("dag2", "".join(f"<circle cx='{round(282 + x * .52, 1)}' cy='{round(14 + (y - 74) * .52, 1)}' r='1.8' fill='#fff'/>" for x, y in _nokta)) + T(82, 46, "2 bardak,", 15, SOLUK) + T(82, 66, "1 deney", 15, SOLUK), False)
     + _sat("r-sic", 98, "Sıcaklık", "20 °C", "40 °C", "#2a3a70") + _sat("r-su", 144, "Su miktarı", "60 ml", "60 ml", "#2a3a70") + _sat("r-sek", 190, "Toz şeker", "20 g", "20 g", "#2a3a70")
     + g("r-sonuc", kart(18, 240, 296, 40, "#1f5a46", "#7be0a8", 10) + saat(42, 262, 11) + T(66, 266, "Çözünme hızı", 14.5, "#fff", True, "start") + T(240, 266, "ölçülür", 15))
     + g("l-bsz", "<rect x='92' y='90' width='92' height='17' rx='8' fill='#ffd166'/>" + T(138, 103, "BAĞIMSIZ", 11.5, "#1b2340"))
@@ -120,7 +121,7 @@ IZLE = {
              {"s": "Akılda kalsın: Karıştırmak çözünmeyi hızlandırır.", "vurgu": ["kas"], "isaret": "kas"}],
          "ozet": [2, 3, 6],
          "ara": {"sonra": 2, "soru": "Çevresine hep yeni su gelen şeker nerede? Dokun.", "hedef": "b-sol", "dokun": ["b-sol", "b-sag"], "es": {"kl2": "b-sol", "dl": "b-sol", "kr2": "b-sag"}},
-         "sor": {"soru": "Limonatadaki şekerin çabuk çözünmesini istiyorsun. Ne yaparsın?", "secenekler": ["Beklerim, hiç dokunmam", "Kaşıkla karıştırırım"], "dogru": 1, "ipucu": "Süreölçeri başlattığımız anı hatırla."}},
+         "sor": {"soru": "Limonatadaki şekerin çabuk çözünmesini istiyorsun. Ne yaparsın?", "secenekler": ["Beklerim, hiç dokunmam", "Kaşıkla karıştırırım"], "dogru": 1, "ipucu": "Hangi bardaktaki şekerin önce bittiğini hatırla."}},
         {"baslik": "Sıcak su, musluk suyu", "sahne": S3,
          "adimlar": [
              {"s": "Şimdi bir bardakta sıcak su, ötekinde eşit miktarda musluk suyu var.", "vurgu": ["t-sic", "t-sog"], "isaret": "t-sic"},
@@ -138,7 +139,7 @@ IZLE = {
              {"s": "Su miktarı ve şeker aynı kalıyor. Aynı tuttuklarımıza kontrol edilen değişken denir.", "ac": ["r-su", "r-sek", "l-kon"], "vurgu": ["r-su", "r-sek"], "isaret": "l-kon"},
              {"s": "Ölçtüğümüz sonuca bağımlı değişken denir. Burada bağımlı değişken, çözünme hızıdır.", "ac": ["r-sonuc", "l-bli"], "vurgu": ["r-sonuc"], "isaret": "l-bli"},
              {"s": "Her şeyi birden değiştirseydik, sonucu hangisinin değiştirdiğini bilemezdik.", "vurgu": ["r-su", "r-sek"], "isaret": "r-su"},
-             {"s": "Ama yalnız sıcaklık farklıydı. Öyleyse çözünme hızındaki farkın sebebi sıcaklıktır.", "vurgu": ["r-sic", "r-sonuc"], "isaret": "r-sic"},
+             {"s": "Ama yalnız sıcaklık farklıydı. Öyleyse çözünme hızındaki farkın sebebi sıcaklıktır.", "kapa": ["dip2"], "ac": ["dag2"], "vurgu": ["r-sic", "r-sonuc"], "isaret": "r-sic"},
              {"s": "Akılda kalsın: Kontrollü deneyde yalnız bir şeyi değiştiririz, ötekiler aynı kalır.", "vurgu": ["r-sic"], "isaret": "r-sic"}],
          "ozet": [1, 2, 3, 6],
          "ara": {"sonra": 2, "soru": "Bağımsız değişken hangi satırda? Dokun.", "hedef": "r-sic", "dokun": ["r-sic", "r-su", "r-sek"]},

@@ -59,6 +59,7 @@ S3 = svg("Çözelti: çözücü ve çözünen",
     + yazi("t-coz", 292, 40, "ÇÖZELTİ", 20, SARI)
     + g("i-tuz", kart(214, 66, 156, 62) + f"<g transform='translate(244 96)'>{_tuzluk}</g>") + yazi("l-nen", 312, 94, ["çözünen", "tuz (az)"], 15)
     + g("i-su", kart(214, 154, 156, 62) + f"<g transform='translate(242 182) scale(.95)'>{_surahi}</g>") + yazi("l-cucu", 318, 182, ["çözücü", "su (çok)"], 15)
+    + g("t-iki", T(312, 102, "tuz", 16) + T(318, 190, "su", 16))
     + yazi("t-arti", 292, 148, "+", 22, SARI)
     + g("alasim", "<rect width='400' height='300' rx='22' fill='#1b2340'/>"
         "<path d='M52 122 H148 L136 190 H64Z' fill='#5f6b7a' stroke='#aab3c5' stroke-width='3'/><ellipse cx='100' cy='122' rx='48' ry='10' fill='#ffb03a'/><ellipse cx='88' cy='121' rx='18' ry='4' fill='#ff7a4d'/>"
@@ -124,7 +125,7 @@ IZLE = {
              {"s": "Onu içinde dağıtan maddeye çözücü denir. Burada çözücü, sudur.", "ac": ["i-su", "l-cucu", "t-arti"], "vurgu": ["i-su", "l-cucu"], "isaret": "i-su"},
              {"s": "Genellikle miktarı az olan çözünen, fazla olan çözücüdür. Su ile yapılan çözeltilerde ise çözücü, az da olsa hep sudur.", "vurgu": ["i-su"], "isaret": "i-su"},
              {"s": "Katılar da çözelti oluşturabilir. Metaller eritilip karıştırılır ve soğutulur. Buna alaşım denir: çelik, tunç, lehim gibi.", "ac": ["alasim"], "isaret": None},
-             {"s": "Akılda kalsın: Çözücü ile çözünen birleşince çözelti olur.", "kapa": ["alasim", "l-nen", "l-cucu"], "vurgu": ["t-coz"], "isaret": "t-coz"}],
+             {"s": "Akılda kalsın: Çözücü ile çözünen birleşince çözelti olur.", "kapa": ["alasim", "l-nen", "l-cucu"], "ac": ["t-iki"], "vurgu": ["t-coz"], "isaret": "t-coz"}],
          "ozet": [0, 2, 3, 6],
          "sor": {"soru": "Bir sürahi suya biraz şeker attık. Çözücü hangisidir?", "secenekler": ["Şeker", "Su"], "dogru": 1, "ipucu": "Maddelerin miktarından söz eden cümleyi hatırla."}},
         {"baslik": "Tuz ve şeker suda", "sahne": S4,

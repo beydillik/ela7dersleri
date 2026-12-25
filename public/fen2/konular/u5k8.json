@@ -187,14 +187,14 @@
    "kavram": "Heterojen Karışım"
   },
   {
-   "soru": "Bir karışımın üstünden de altından da alınan örnek tamamen aynı. Bu nasıl bir karışımdır?",
+   "soru": "Hava neden homojen karışımdır?",
    "secenekler": [
-    "Homojen",
-    "Heterojen",
-    "Tabakalı"
+    "Her yerinde aynı özellik görüldüğü için",
+    "Gözle görülmediği için",
+    "Gaz olduğu için"
    ],
    "dogru": 0,
-   "ipucu": "Her yeri aynı olan karışımın adını hatırla.",
+   "ipucu": "Homojen karışımın tanımını hatırla.",
    "aciklama": "Her yerinde aynı özellik görülen karışım homojendir. (s. 81)",
    "kavram": "Homojen Karışım"
   },
@@ -235,15 +235,15 @@
    "kavram": "Çözünme"
   },
   {
-   "soru": "Tuzlu su neden elektrik akımını iletir?",
+   "soru": "Şekerli suda ampul neden yanmaz?",
    "secenekler": [
-    "İçinde iyonlar olduğu için",
-    "Renksiz olduğu için",
-    "Sudan ağır olduğu için"
+    "Şeker iyonlarına ayrılmadığı için",
+    "Şeker suda çözünmediği için",
+    "Şekerli su renksiz olduğu için"
    ],
    "dogru": 0,
-   "ipucu": "Ampul yanan bardakta tanecikler nasıldı?",
-   "aciklama": "İyonlarına ayrışan bileşiklerin çözeltisi elektrik akımını iletir. (s. 81)",
+   "ipucu": "Şekerin suda nasıl dağıldığını hatırla.",
+   "aciklama": "Şeker çözünür ama iyonlarına ayrılmaz; bu yüzden şekerli su akımı iletmez. (s. 81)",
    "kavram": "Elektrik İleten Çözelti"
   }
  ],

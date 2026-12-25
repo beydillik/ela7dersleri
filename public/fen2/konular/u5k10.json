@@ -144,14 +144,14 @@
    "kavram": "Yöntem Seçimi"
   },
   {
-   "soru": "Kepekli unda un ile kepeği ayırmak için hangisi kullanılır?",
+   "soru": "Kepekli un elenince kepek neden elekte kalır?",
    "secenekler": [
-    "Elek",
-    "Ayırma hunisi",
-    "Termometre"
+    "Taneleri undan büyük olduğu için",
+    "Suda çözünmediği için",
+    "Mıknatıs çektiği için"
    ],
    "dogru": 0,
-   "ipucu": "Tanecik boyutları farklı iki katı var.",
+   "ipucu": "Un ile kepeğin tanelerini karşılaştır.",
    "aciklama": "Unun tanecikleri küçüktür, elekten geçer; kepek üstte kalır. (s. 90–91)",
    "kavram": "Süzme, Eleme, Mıknatıs"
   },
@@ -216,15 +216,15 @@
    "kavram": "Damıtma"
   },
   {
-   "soru": "Damıtmada buhar soğutulunca ne olur?",
+   "soru": "Alkol-su karışımı ısıtılınca neden önce alkol buharlaşır?",
    "secenekler": [
-    "Katı tuza dönüşür",
-    "Havaya karışır",
-    "Yeniden sıvı olur"
+    "Yoğunluğu büyük olduğu için",
+    "Suda çözünmediği için",
+    "Kaynama noktası düşük olduğu için"
    ],
    "dogru": 2,
-   "ipucu": "Buhar soğuk borudan geçince ne damlıyordu?",
-   "aciklama": "Buhar soğuyunca yoğuşur, yani yeniden sıvı olur. (s. 94)",
+   "ipucu": "Damıtmada iki sıvının hangi farkından yararlanıyorduk?",
+   "aciklama": "Kaynama noktası düşük olan sıvı önce kaynar ve buharlaşır. (s. 94)",
    "kavram": "Damıtma"
   }
  ],

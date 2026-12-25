@@ -67,7 +67,7 @@
    "renk": "#7a4fd0",
    "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='42' cy='54' r='18' fill='#9b6dff' stroke='#0e1530' stroke-width='1.2'/><text x='42' y='58.68' text-anchor='middle' font-family='sans-serif' font-size='13' fill='#fff' font-weight='700'>Na</text><circle cx='77' cy='54' r='20' fill='#3fbf6f' stroke='#0e1530' stroke-width='1.2'/><text x='77' y='59.04' text-anchor='middle' font-family='sans-serif' font-size='14' fill='#fff' font-weight='700'>Cl</text><text x='60' y='102' text-anchor='middle' font-family='sans-serif' font-size='16' fill='#ffd166' font-weight='700'>NaCl</text></svg>",
    "aciklama": "Sofra tuzunun bilimsel adı sodyum klorürdür. Formülü NaCl'dir: 1 sodyum, 1 klor.",
-   "ek": "Hidrojen klorürün formülü HCl'dir: 1 hidrojen, 1 klor. Sodyum hidroksidin formülü NaOH'tır: 1 sodyum, 1 oksijen, 1 hidrojen.",
+   "ek": "Hidrojen klorürün formülü HCl'dir: 1 hidrojen, 1 klor. Sodyum hidroksidin formülü ise NaOH: 1 sodyum, 1 oksijen, 1 hidrojen.",
    "akilda": "Sofra tuzu",
    "soru": {
     "soru": "NaCl formülünde hangi elementler vardır?",
@@ -164,15 +164,15 @@
    "kavram": "Bileşik Formülü"
   },
   {
-   "soru": "Suyun formülünde hidrojenin yanındaki küçük 2 ne anlatır?",
+   "soru": "H₂O formülünde O harfinin yanında sayı yok. Bu ne demektir?",
    "secenekler": [
-    "2 hidrojen atomu olduğunu",
-    "2 su molekülü olduğunu",
-    "2 oksijen atomu olduğunu"
+    "1 oksijen atomu vardır",
+    "Hiç oksijen yoktur",
+    "2 oksijen atomu vardır"
    ],
    "dogru": 0,
-   "ipucu": "Küçük sayının hangi sembole ait olduğunu hatırla.",
-   "aciklama": "H₂O'daki 2, hidrojen atomlarının sayısıdır. (s. 75)",
+   "ipucu": "Yanında sayı olmayan sembolün kuralını hatırla.",
+   "aciklama": "Sembolün yanında sayı yoksa o atomdan 1 tane vardır. (s. 75)",
    "kavram": "Su"
   },
   {
