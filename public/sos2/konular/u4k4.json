@@ -1,0 +1,287 @@
+{
+ "id": "u4k4",
+ "unite": "4. Öğrenme Alanı: Yaşayan Demokrasimiz",
+ "baslik": "Yüksek Mahkemeler ve Cumhurbaşkanlığı Hükûmet Sistemi",
+ "sayfalar": "s. 30–34",
+ "giris": "Ülkemizde en üst kararları veren yüksek mahkemeler vardır. Bu konuda hangi mahkemenin hangi işe baktığını, yeni yönetim sistemimizi ve hakkımızı nasıl arayacağımızı öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Anayasa Mahkemesi",
+   "renk": "#7a5ce0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 78) scale(0.86)'><rect x='-46' y='-8' width='92' height='8' fill='#9aa4b8' stroke='#1b2340'/><rect x='-42' y='-46' width='84' height='38' fill='#aab6d6'/><rect x='-38' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='-16' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='8' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='30' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><path d='M-49.0,-46 L0,-78 L49.0,-46 Z' fill='#dfe6f5' stroke='#1b2340'/><g transform='translate(0 -56) scale(0.42)'><g transform='translate(0 0) scale(1)'><path d='M0,-18 V16 M-10,17 H10 M-20,-13 H20' stroke='#b8860b' stroke-width='3' stroke-linecap='round' fill='none'/><circle cy='-18' r='3' fill='#b8860b'/><path d='M-20,-13 L-27,4 H-13 Z M20,-13 L13,4 H27 Z' fill='none' stroke='#b8860b' stroke-width='1.5'/><path d='M-28,4 a8,6 0 0 0 16,0 Z M12,4 a8,6 0 0 0 16,0 Z' fill='#b8860b'/></g></g></g><g transform='translate(60 98) scale(0.8)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#c0453f' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><text x='60' y='112' text-anchor='middle' fill='#ffd166' font-size='10.5' font-weight='700'>kanunu denetler</text></svg>",
+   "aciklama": "Meclisin çıkardığı kanunların anayasaya uygun olup olmadığını denetler.",
+   "ek": "Anayasadaki temel hak ve özgürlükleri korur.",
+   "akilda": "Kanunu denetler",
+   "soru": {
+    "soru": "Anayasa Mahkemesi neyi denetler?",
+    "secenekler": [
+     "Pazardaki fiyatları",
+     "Kanunların anayasaya uygunluğunu",
+     "Okulların temizliğini"
+    ],
+    "dogru": 1,
+    "ipucu": "Mahkemenin adı bir ipucu veriyor.",
+    "aciklama": "Anayasa Mahkemesi, kanunların anayasaya uygun olup olmadığını denetler. (s. 31)"
+   }
+  },
+  {
+   "ad": "Yargıtay",
+   "renk": "#2e7d4f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 78) scale(0.86)'><rect x='-46' y='-8' width='92' height='8' fill='#9aa4b8' stroke='#1b2340'/><rect x='-42' y='-46' width='84' height='38' fill='#aab6d6'/><rect x='-38' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='-16' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='8' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='30' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><path d='M-49.0,-46 L0,-78 L49.0,-46 Z' fill='#dfe6f5' stroke='#1b2340'/><g transform='translate(0 -56) scale(0.42)'><g transform='translate(0 0) scale(1)'><path d='M0,-18 V16 M-10,17 H10 M-20,-13 H20' stroke='#b8860b' stroke-width='3' stroke-linecap='round' fill='none'/><circle cy='-18' r='3' fill='#b8860b'/><path d='M-20,-13 L-27,4 H-13 Z M20,-13 L13,4 H27 Z' fill='none' stroke='#b8860b' stroke-width='1.5'/><path d='M-28,4 a8,6 0 0 0 16,0 Z M12,4 a8,6 0 0 0 16,0 Z' fill='#b8860b'/></g></g></g><g transform='translate(18 98) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(102 98) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><text x='60' y='112' text-anchor='middle' fill='#ffd166' font-size='10.5' font-weight='700'>kişi ile kişi</text></svg>",
+   "aciklama": "Kişilerin arasındaki sorunlara bakan adli davaların en üst mahkemesidir.",
+   "ek": "Bu davalara önce yerel mahkemeler bakar.",
+   "akilda": "Kişi ile kişi",
+   "soru": {
+    "soru": "Yargıtay hangi davaların en üst mahkemesidir?",
+    "secenekler": [
+     "Adli davaların",
+     "Spor karşılaşmalarının",
+     "İdari davaların"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartta davanın türü yazıyor.",
+    "aciklama": "Yargıtay, adli davaların en üst yetkili mahkemesidir. (s. 31)"
+   }
+  },
+  {
+   "ad": "Danıştay",
+   "renk": "#c2562d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 78) scale(0.86)'><rect x='-46' y='-8' width='92' height='8' fill='#9aa4b8' stroke='#1b2340'/><rect x='-42' y='-46' width='84' height='38' fill='#aab6d6'/><rect x='-38' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='-16' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='8' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='30' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><path d='M-49.0,-46 L0,-78 L49.0,-46 Z' fill='#dfe6f5' stroke='#1b2340'/><g transform='translate(0 -56) scale(0.42)'><g transform='translate(0 0) scale(1)'><path d='M0,-18 V16 M-10,17 H10 M-20,-13 H20' stroke='#b8860b' stroke-width='3' stroke-linecap='round' fill='none'/><circle cy='-18' r='3' fill='#b8860b'/><path d='M-20,-13 L-27,4 H-13 Z M20,-13 L13,4 H27 Z' fill='none' stroke='#b8860b' stroke-width='1.5'/><path d='M-28,4 a8,6 0 0 0 16,0 Z M12,4 a8,6 0 0 0 16,0 Z' fill='#b8860b'/></g></g></g><g transform='translate(18 98) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(101 98) scale(0.36)'><rect x='-42' y='-42' width='84' height='42' fill='#f4ecd4' stroke='#1b2340'/><path d='M-47.0,-42 L0,-62 L47.0,-42 Z' fill='#8a6bb8' stroke='#1b2340'/><rect x='-34' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-19' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='11' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='26' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><path d='M-7,0 V-20 Q0,-28 7,-20 V0 Z' fill='#6b4a2b'/><rect x='-46' y='-3' width='92' height='4' fill='#9aa4b8'/></g><text x='60' y='112' text-anchor='middle' fill='#ffd166' font-size='10.5' font-weight='700'>devlet ile vatandaş</text></svg>",
+   "aciklama": "Devlet ve vatandaşlar arasındaki uyuşmazlıklara, yani idari davalara bakan en üst mahkemedir.",
+   "ek": "Bir vatandaş, bir devlet kurumunun kararından şikâyetçi olabilir.",
+   "akilda": "Devlet ile vatandaş",
+   "soru": {
+    "soru": "Danıştayın baktığı uyuşmazlıkta taraflar kimlerdir?",
+    "secenekler": [
+     "İki komşu",
+     "İki futbol takımı",
+     "Devlet ve vatandaş"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın son cümlesinde kim, kimden şikâyetçi?",
+    "aciklama": "Danıştay, devlet ve vatandaşlar arasındaki uyuşmazlıklara bakar. (s. 31)"
+   }
+  },
+  {
+   "ad": "Uyuşmazlık Mahkemesi",
+   "renk": "#5f6bb8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 78) scale(0.86)'><rect x='-46' y='-8' width='92' height='8' fill='#9aa4b8' stroke='#1b2340'/><rect x='-42' y='-46' width='84' height='38' fill='#aab6d6'/><rect x='-38' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='-16' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='8' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='30' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><path d='M-49.0,-46 L0,-78 L49.0,-46 Z' fill='#dfe6f5' stroke='#1b2340'/><g transform='translate(0 -56) scale(0.42)'><g transform='translate(0 0) scale(1)'><path d='M0,-18 V16 M-10,17 H10 M-20,-13 H20' stroke='#b8860b' stroke-width='3' stroke-linecap='round' fill='none'/><circle cy='-18' r='3' fill='#b8860b'/><path d='M-20,-13 L-27,4 H-13 Z M20,-13 L13,4 H27 Z' fill='none' stroke='#b8860b' stroke-width='1.5'/><path d='M-28,4 a8,6 0 0 0 16,0 Z M12,4 a8,6 0 0 0 16,0 Z' fill='#b8860b'/></g></g></g><path d='M14,92 H38 M30,86 L38,92 L30,98 M106,92 H82 M90,86 L82,92 L90,98' stroke='#ffd166' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/><text x='60' y='112' text-anchor='middle' fill='#ffd166' font-size='10.5' font-weight='700'>kim bakacak?</text></svg>",
+   "aciklama": "Adli ve idari yargı arasındaki görev uyuşmazlıklarını kesin olarak çözer.",
+   "ek": "Bir davaya hangisinin bakacağı belli olmazsa son kararı bu mahkeme verir.",
+   "akilda": "Davaya kim bakacak?",
+   "soru": {
+    "soru": "Uyuşmazlık Mahkemesinin kararı nasıldır?",
+    "secenekler": [
+     "Kesindir",
+     "Öneridir",
+     "Her yıl değişir"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesinde \"nasıl çözer\" sorusunun cevabı var.",
+    "aciklama": "Uyuşmazlık Mahkemesi uyuşmazlıkları kesin olarak çözer. (s. 31)"
+   }
+  },
+  {
+   "ad": "Parlamenter Sistem",
+   "renk": "#8a5a44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 52) scale(0.8)'><rect x='-55' y='-40' width='110' height='40' fill='#e9dcb5' stroke='#1b2340'/><rect x='-59' y='-47' width='118' height='8' fill='#c0563a' stroke='#1b2340'/><rect x='-47' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-33' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-19' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-5' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='9' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='23' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='37' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-22' y='-60' width='44' height='13' fill='#e9dcb5' stroke='#1b2340'/><rect x='-60' y='-3' width='120' height='5' fill='#9aa4b8'/></g><path d='M60,58 V70' stroke='#ffd166' stroke-width='4'/><path d='M53,68 H67 L60,77 Z' fill='#ffd166'/><g transform='translate(60 108) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#5c677d' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><text x='60' y='117' text-anchor='middle' fill='#ffd166' font-size='9.5' font-weight='700'>Meclis seçer</text></svg>",
+   "aciklama": "Türkiye'nin önceki yönetim sistemidir. Bu sistemde cumhurbaşkanını Meclis seçerdi.",
+   "ek": "Yürütme yetkisini başbakan ve Bakanlar Kurulu kullanırdı.",
+   "akilda": "Başbakan vardı",
+   "soru": {
+    "soru": "Parlamenter sistemde yürütme yetkisini kim kullanırdı?",
+    "secenekler": [
+     "Muhtarlar",
+     "Yüksek mahkemeler",
+     "Başbakan ve Bakanlar Kurulu"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Yürütme yetkisi başbakan ve Bakanlar Kurulu aracılığıyla kullanılırdı. (s. 32)"
+   }
+  },
+  {
+   "ad": "Cumhurbaşkanlığı Hükûmet Sistemi",
+   "renk": "#1d6fa3",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(27.0 42) scale(0.62)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(49.0 37) scale(0.62)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(71.0 42) scale(0.62)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(93.0 37) scale(0.62)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M60,46 V54' stroke='#ffd166' stroke-width='4'/><path d='M53,52 H67 L60,61 Z' fill='#ffd166'/><g transform='translate(60 102) scale(0.6)'><rect x='-42' y='-42' width='84' height='42' fill='#ffe9d6' stroke='#1b2340'/><path d='M-47.0,-42 L0,-62 L47.0,-42 Z' fill='#ff9f5a' stroke='#1b2340'/><rect x='-34' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-19' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='11' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='26' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><path d='M-7,0 V-20 Q0,-28 7,-20 V0 Z' fill='#6b4a2b'/><rect x='-46' y='-3' width='92' height='4' fill='#9aa4b8'/></g><text x='60' y='115' text-anchor='middle' fill='#ffd166' font-size='10' font-weight='700'>halk seçer</text></svg>",
+   "aciklama": "2018'de yürürlüğe giren yönetim sistemidir. Cumhurbaşkanını halk seçer, yürütme yetkisi cumhurbaşkanındadır.",
+   "ek": "Başbakanlık kaldırılmıştır. Cumhurbaşkanı ve Meclis seçimleri beş yılda bir, aynı gün yapılır.",
+   "akilda": "Halk seçer, başbakan yok",
+   "soru": {
+    "soru": "Bu sistemde cumhurbaşkanı ve Meclis seçimleri kaç yılda bir yapılır?",
+    "secenekler": [
+     "Beş",
+     "Üç",
+     "On"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "İki seçim beş yılda bir, aynı gün yapılır. (s. 32)"
+   }
+  },
+  {
+   "ad": "Hakkını Arama",
+   "renk": "#2a8f8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(22 88) scale(0.9)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(50 56) scale(1.1)'><path d='M-10,-13 H5 L10,-8 V13 H-10 Z' fill='#fff' stroke='#5c6aa0'/><path d='M-6,-6 H3 M-6,-1 H6 M-6,4 H6 M-6,9 H2' stroke='#7d8bb8' stroke-width='1.5'/></g><path d='M64,60 H76 M71,54 L77,60 L71,66' stroke='#ffd166' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/><g transform='translate(98 50) scale(0.36)'><rect x='-42' y='-42' width='84' height='42' fill='#f4ecd4' stroke='#1b2340'/><path d='M-47.0,-42 L0,-62 L47.0,-42 Z' fill='#8a6bb8' stroke='#1b2340'/><rect x='-34' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-19' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='11' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='26' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><path d='M-7,0 V-20 Q0,-28 7,-20 V0 Z' fill='#6b4a2b'/><rect x='-46' y='-3' width='92' height='4' fill='#9aa4b8'/></g><g transform='translate(97 96) scale(0.38)'><rect x='-46' y='-8' width='92' height='8' fill='#9aa4b8' stroke='#1b2340'/><rect x='-42' y='-46' width='84' height='38' fill='#aab6d6'/><rect x='-38' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='-16' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='8' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='30' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><path d='M-49.0,-46 L0,-78 L49.0,-46 Z' fill='#dfe6f5' stroke='#1b2340'/><g transform='translate(0 -56) scale(0.42)'><g transform='translate(0 0) scale(1)'><path d='M0,-18 V16 M-10,17 H10 M-20,-13 H20' stroke='#b8860b' stroke-width='3' stroke-linecap='round' fill='none'/><circle cy='-18' r='3' fill='#b8860b'/><path d='M-20,-13 L-27,4 H-13 Z M20,-13 L13,4 H27 Z' fill='none' stroke='#b8860b' stroke-width='1.5'/><path d='M-28,4 a8,6 0 0 0 16,0 Z M12,4 a8,6 0 0 0 16,0 Z' fill='#b8860b'/></g></g></g><text x='50' y='112' text-anchor='middle' fill='#ffd166' font-size='11' font-weight='700'>dilekçe</text></svg>",
+   "aciklama": "Bireyler dilekçe, başvuru ve şikâyet yoluyla devlet kurumlarına başvurabilir.",
+   "ek": "Sorun çözülmezse ve hakkı çiğnenirse mahkemeye gidebilir.",
+   "akilda": "Dilekçe, başvuru, mahkeme",
+   "soru": {
+    "soru": "Bir kuruma sorununu yazılı olarak nasıl iletirsin?",
+    "secenekler": [
+     "Oy vererek",
+     "Dilekçe yazarak",
+     "Kanun yaparak"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartta sayılan üç yoldan hangisi yazılır?",
+    "aciklama": "Bireyler dilekçe, başvuru ve şikâyet yoluyla idareye başvurabilir. (s. 34)"
+   }
+  }
+ ],
+ "biliyorMusun": [
+  "Cumhurbaşkanı adayının kırk yaşını doldurmuş ve yükseköğrenim yapmış olması gerekir. (s. 30)"
+ ],
+ "akildaKalsin": [
+  "Anayasa Mahkemesi, kanunların anayasaya uygunluğunu denetler.",
+  "Yargıtay, kişiler arasındaki davaların en üst mahkemesidir.",
+  "Danıştay, devlet ile vatandaş arasındaki davaların en üst mahkemesidir.",
+  "Cumhurbaşkanlığı Hükûmet Sistemi'nde cumhurbaşkanını halk seçer.",
+  "Haksızlığa uğrayan kişi, kuruma ya da mahkemeye başvurabilir."
+ ],
+ "sorular": [
+  {
+   "soru": "Yeni bir kanunun temel haklara aykırı olduğu düşünülüyor. Bunu hangi mahkeme inceler?",
+   "secenekler": [
+    "Yargıtay",
+    "Danıştay",
+    "Anayasa Mahkemesi"
+   ],
+   "dogru": 2,
+   "ipucu": "İncelenen şey bir kişi mi, bir kurum mu, bir kanun mu?",
+   "aciklama": "Kanunların anayasaya uygunluğunu Anayasa Mahkemesi denetler. (s. 31)",
+   "kavram": "Anayasa Mahkemesi"
+  },
+  {
+   "soru": "Ali Bey, borcunu ödemeyen komşusuna dava açtı. Bu tür davaların en üst mahkemesi hangisidir?",
+   "secenekler": [
+    "Danıştay",
+    "Yargıtay",
+    "Uyuşmazlık Mahkemesi"
+   ],
+   "dogru": 1,
+   "ipucu": "Davanın iki tarafını bul: İkisi de kişi mi?",
+   "aciklama": "Kişiler arasındaki adli davaların en üst mahkemesi Yargıtaydır. (s. 31)",
+   "kavram": "Yargıtay"
+  },
+  {
+   "soru": "Esra Hanım, belediyenin bir kararına karşı dava açtı. Bu tür davaların en üst mahkemesi hangisidir?",
+   "secenekler": [
+    "Danıştay",
+    "Yargıtay",
+    "Anayasa Mahkemesi"
+   ],
+   "dogru": 0,
+   "ipucu": "Davanın iki tarafını bul: Karşı taraf bir kişi mi, bir devlet kurumu mu?",
+   "aciklama": "Devlet ile vatandaş arasındaki idari davaların en üst mahkemesi Danıştaydır. (s. 31)",
+   "kavram": "Danıştay"
+  },
+  {
+   "soru": "Adli mahkeme \"Bu dava senin.\", idari mahkeme \"Hayır, senin.\" diyor. Son sözü kim söyler?",
+   "secenekler": [
+    "Yargıtay",
+    "Uyuşmazlık Mahkemesi",
+    "Türkiye Büyük Millet Meclisi"
+   ],
+   "dogru": 1,
+   "ipucu": "İki yargı kolu arasında ne yaşanıyor? Bir kelimeyle söyle.",
+   "aciklama": "Adli ve idari yargı arasındaki görev uyuşmazlığını Uyuşmazlık Mahkemesi çözer. (s. 31)",
+   "kavram": "Uyuşmazlık Mahkemesi"
+  },
+  {
+   "soru": "Eski bir gazetede \"Başbakan, bakanlarıyla toplandı.\" yazıyor. Bu haber hangi sistemin dönemindendir?",
+   "secenekler": [
+    "Cumhurbaşkanlığı Hükûmet Sistemi",
+    "Her iki sistemde de olabilir",
+    "Parlamenter sistem"
+   ],
+   "dogru": 2,
+   "ipucu": "Haberdeki makamlar bugün de var mı?",
+   "aciklama": "Başbakan parlamenter sistemde vardı. Yeni sistemde başbakanlık kaldırılmıştır. (s. 32)",
+   "kavram": "Parlamenter Sistem"
+  },
+  {
+   "soru": "İki sistemde cumhurbaşkanının seçilmesi nasıl değişti?",
+   "secenekler": [
+    "Önce Meclis, şimdi halk seçiyor",
+    "Önce halk, şimdi Meclis seçiyor",
+    "Önce mahkeme, şimdi bakanlar seçiyor"
+   ],
+   "dogru": 0,
+   "ipucu": "Bugün cumhurbaşkanı için sandığa kim gidiyor?",
+   "aciklama": "Parlamenter sistemde TBMM seçerdi; şimdi halk seçer. (s. 32)",
+   "kavram": "Cumhurbaşkanlığı Hükûmet Sistemi"
+  },
+  {
+   "soru": "Seçmenler sandıkta hem cumhurbaşkanı hem milletvekilleri için oy kullandı. Bunun nedeni nedir?",
+   "secenekler": [
+    "Sandıkların az olması",
+    "İki seçimin aynı gün yapılması",
+    "Mahkemenin böyle istemesi"
+   ],
+   "dogru": 1,
+   "ipucu": "Yeni sistemde iki seçimin tarihi nasıl belirlenmişti?",
+   "aciklama": "Cumhurbaşkanlığı ve TBMM seçimleri beş yılda bir, aynı gün yapılır. (s. 32)",
+   "kavram": "Cumhurbaşkanlığı Hükûmet Sistemi"
+  },
+  {
+   "soru": "Arda bir kuruma dilekçe verdi ama hakkının çiğnenmesi sürüyor. Şimdi hangi güce başvurmalıdır?",
+   "secenekler": [
+    "Yargı",
+    "Yasama",
+    "Yürütme"
+   ],
+   "dogru": 0,
+   "ipucu": "Adaleti sağlayan yerleri düşün.",
+   "aciklama": "Hak ihlalinde mahkemeye başvurarak hak aranabilir. (s. 34)",
+   "kavram": "Hakkını Arama"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Yargıtay": {
+    "ara": {
+     "yer": "e",
+     "soru": "İki kişi arasındaki sorun hangisi? Dokun.",
+     "cumle": "{+Kiracı ile ev sahibi anlaşamadı.} {Mehmet Bey valiliğin kararına itiraz etti.} {Meclis yeni bir kanun yaptı.}"
+    }
+   },
+   "Danıştay": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi olayda taraflardan biri devlet? Dokun.",
+     "cumle": "{Oya, çarptığı arabanın sahibiyle tartıştı.} {İki kardeş tarlayı paylaşamadı.} {+Öğretmen, bakanlığın verdiği atama kararına itiraz etti.}"
+    }
+   },
+   "Cumhurbaşkanlığı Hükûmet Sistemi": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi haber bu sisteme uyar? Dokun.",
+     "cumle": "{Başbakan yeni bakanlarını açıkladı.} {Cumhurbaşkanını milletvekilleri seçti.} {+Seçmenler bir günde iki seçim için oy verdi.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Yargıtay, {kişiler|ülkeler} arasındaki davaların en üst mahkemesidir."
+   },
+   {
+    "i": 3,
+    "c": "Cumhurbaşkanlığı Hükûmet Sistemi'nde cumhurbaşkanını {halk|Meclis} seçer."
+   }
+  ]
+ }
+}

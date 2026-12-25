@@ -1,0 +1,253 @@
+{
+ "id": "u4k3",
+ "unite": "4. Öğrenme Alanı: Yaşayan Demokrasimiz",
+ "baslik": "Yasama, Yürütme ve Yargı",
+ "sayfalar": "s. 28–31",
+ "giris": "Devletin üç temel gücü vardır: yasama, yürütme ve yargı. Bu konuda hangi gücün ne yaptığını, bir kanunun nasıl doğduğunu ve güçlerin birbirini nasıl dengelediğini göreceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Kuvvetler Ayrılığı",
+   "renk": "#5f6bb8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12' y='36' width='28' height='42' rx='6' fill='#5aa9ff'/><rect x='46' y='36' width='28' height='42' rx='6' fill='#ff9f5a'/><rect x='80' y='36' width='28' height='42' rx='6' fill='#57d68d'/><text x='26' y='62' text-anchor='middle' fill='#1b2340' font-size='16' font-weight='700'>1</text><text x='60' y='62' text-anchor='middle' fill='#1b2340' font-size='16' font-weight='700'>2</text><text x='94' y='62' text-anchor='middle' fill='#1b2340' font-size='16' font-weight='700'>3</text><text x='60' y='104' text-anchor='middle' fill='#ffd166' font-size='12' font-weight='700'>ayrı kurumlar</text></svg>",
+   "aciklama": "Yasama, yürütme ve yargının farklı kurumlar tarafından yerine getirilmesine kuvvetler ayrılığı denir.",
+   "ek": "Günümüzde ülkemizde bu ilke uygulanır.",
+   "akilda": "Üç güç, ayrı kurumlar",
+   "soru": {
+    "soru": "Bugün ülkemizde hangi ilke uygulanır?",
+    "secenekler": [
+     "Kuvvetler birliği",
+     "Kuvvetler ayrılığı",
+     "Meclis hükûmeti"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın son cümlesi bugünü anlatıyor.",
+    "aciklama": "Günümüzde yönetim sistemimizde kuvvetler ayrılığı ilkesi benimsenmiştir. (s. 29)"
+   }
+  },
+  {
+   "ad": "Kuvvetler Birliği",
+   "renk": "#8a5a44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 86) scale(0.88)'><rect x='-55' y='-40' width='110' height='40' fill='#e9dcb5' stroke='#1b2340'/><rect x='-59' y='-47' width='118' height='8' fill='#c0563a' stroke='#1b2340'/><rect x='-47' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-33' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-19' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-5' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='9' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='23' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='37' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-22' y='-60' width='44' height='13' fill='#e9dcb5' stroke='#1b2340'/><rect x='-60' y='-3' width='120' height='5' fill='#9aa4b8'/></g><circle cx='38' cy='24' r='8' fill='#5aa9ff'/><circle cx='60' cy='24' r='8' fill='#ff9f5a'/><circle cx='82' cy='24' r='8' fill='#57d68d'/><text x='60' y='107' text-anchor='middle' fill='#ffd166' font-size='12' font-weight='700'>tek elde</text></svg>",
+   "aciklama": "Yasama, yürütme ve yargının tek elde toplanmasına kuvvetler birliği denir.",
+   "ek": "Millî Mücadele Dönemi'nde uygulandı. O günlerde kararların hızlı alınması gerekiyordu.",
+   "akilda": "Güçler tek elde",
+   "soru": {
+    "soru": "Millî Mücadele Dönemi'nde hangisi uygulandı?",
+    "secenekler": [
+     "Kuvvetler ayrılığı",
+     "Halk oylaması",
+     "Kuvvetler birliği"
+    ],
+    "dogru": 2,
+    "ipucu": "O günlerde kararların nasıl alınması gerekiyordu?",
+    "aciklama": "Millî Mücadele Dönemi'nde kuvvetler birliği uygulanmıştır. (s. 28)"
+   }
+  },
+  {
+   "ad": "Yasama",
+   "renk": "#2f6fd0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 84) scale(0.9)'><rect x='-55' y='-40' width='110' height='40' fill='#dfe9ff' stroke='#1b2340'/><rect x='-59' y='-47' width='118' height='8' fill='#5aa9ff' stroke='#1b2340'/><rect x='-47' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-33' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-19' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-5' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='9' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='23' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='37' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-22' y='-60' width='44' height='13' fill='#dfe9ff' stroke='#1b2340'/><rect x='-60' y='-3' width='120' height='5' fill='#9aa4b8'/></g><g transform='translate(60 104) scale(0.75)'><path d='M-10,-13 H5 L10,-8 V13 H-10 Z' fill='#fff' stroke='#5c6aa0'/><path d='M-6,-6 H3 M-6,-1 H6 M-6,4 H6 M-6,9 H2' stroke='#7d8bb8' stroke-width='1.5'/></g><text x='60' y='22' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>TBMM</text></svg>",
+   "aciklama": "Yasama; kanun yapma, değiştirme ve kaldırma yetkisidir. Bu yetki Türkiye Büyük Millet Meclisinindir.",
+   "ek": "Mecliste 600 milletvekili vardır. Meclis bütçeyi kabul eder, savaş ilanına ve genel affa karar verir.",
+   "akilda": "Kanun yapar",
+   "soru": {
+    "soru": "Kanunu değiştirme yetkisi hangi kurumundur?",
+    "secenekler": [
+     "Türkiye Büyük Millet Meclisi",
+     "Mahkemeler",
+     "Belediyeler"
+    ],
+    "dogru": 0,
+    "ipucu": "Kanunu yapan, onu değiştirir de.",
+    "aciklama": "Kanun yapma, değiştirme ve kaldırma yetkisi TBMM'nindir. (s. 29)"
+   }
+  },
+  {
+   "ad": "Kanunun Yolculuğu",
+   "renk": "#c99a06",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M22,34 H94 V62 H26 V90 H90' stroke='#7d9bff' stroke-width='4' fill='none' stroke-dasharray='6 4'/><circle cx='22' cy='34' r='11' fill='#5aa9ff'/><text x='22' y='38' text-anchor='middle' fill='#1b2340' font-size='12' font-weight='700'>1</text><circle cx='94' cy='34' r='11' fill='#5aa9ff'/><text x='94' y='38' text-anchor='middle' fill='#1b2340' font-size='12' font-weight='700'>2</text><circle cx='60' cy='62' r='11' fill='#5aa9ff'/><text x='60' y='66' text-anchor='middle' fill='#1b2340' font-size='12' font-weight='700'>3</text><circle cx='26' cy='90' r='11' fill='#ff9f5a'/><text x='26' y='94' text-anchor='middle' fill='#1b2340' font-size='12' font-weight='700'>4</text><circle cx='94' cy='90' r='11' fill='#ffd166'/><text x='94' y='94' text-anchor='middle' fill='#1b2340' font-size='12' font-weight='700'>5</text><text x='60' y='114' text-anchor='middle' fill='#ffd166' font-size='11' font-weight='700'>5 durak</text></svg>",
+   "aciklama": "Milletvekilleri teklif sunar. Teklif komisyonda incelenir, sonra Genel Kurulda oylanır.",
+   "ek": "Kabul edilen kanunu cumhurbaşkanı imzalar. Kanun, Resmî Gazete'de yayımlanınca yürürlüğe girer.",
+   "akilda": "Teklif, komisyon, oylama, imza, yayın",
+   "soru": {
+    "soru": "Kanun teklifini Meclise kimler sunar?",
+    "secenekler": [
+     "Hâkimler",
+     "Milletvekilleri",
+     "Gazeteciler"
+    ],
+    "dogru": 1,
+    "ipucu": "Yolculuğun ilk durağını hatırla.",
+    "aciklama": "Teklif, TBMM Başkanlığına milletvekilleri tarafından sunulur. (s. 29)"
+   }
+  },
+  {
+   "ad": "Yürütme",
+   "renk": "#c2562d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 78) scale(1.05)'><rect x='-42' y='-42' width='84' height='42' fill='#ffe9d6' stroke='#1b2340'/><path d='M-47.0,-42 L0,-62 L47.0,-42 Z' fill='#ff9f5a' stroke='#1b2340'/><rect x='-34' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-19' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='11' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='26' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><path d='M-7,0 V-20 Q0,-28 7,-20 V0 Z' fill='#6b4a2b'/><rect x='-46' y='-3' width='92' height='4' fill='#9aa4b8'/></g><text x='60' y='103' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>uygular</text></svg>",
+   "aciklama": "Yürütme, kanunları uygulama ve ülkeyi yönetme yetkisidir. Ülkemizde bu yetki cumhurbaşkanınındır.",
+   "ek": "Cumhurbaşkanı; yardımcılarını, bakanları ve üst düzey yöneticileri atar.",
+   "akilda": "Kanunu uygular",
+   "soru": {
+    "soru": "Cumhurbaşkanı kimleri atar?",
+    "secenekler": [
+     "Milletvekillerini",
+     "Muhtarları",
+     "Bakanları"
+    ],
+    "dogru": 2,
+    "ipucu": "Hangileri seçimle göreve gelir?",
+    "aciklama": "Cumhurbaşkanı, yardımcılarını ve bakanları atar. (s. 30)"
+   }
+  },
+  {
+   "ad": "Yargı",
+   "renk": "#2e7d4f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 88) scale(1)'><rect x='-46' y='-8' width='92' height='8' fill='#9aa4b8' stroke='#1b2340'/><rect x='-42' y='-46' width='84' height='38' fill='#aab6d6'/><rect x='-38' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='-16' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='8' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='30' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><path d='M-49.0,-46 L0,-78 L49.0,-46 Z' fill='#dfe6f5' stroke='#1b2340'/><g transform='translate(0 -56) scale(0.42)'><g transform='translate(0 0) scale(1)'><path d='M0,-18 V16 M-10,17 H10 M-20,-13 H20' stroke='#b8860b' stroke-width='3' stroke-linecap='round' fill='none'/><circle cy='-18' r='3' fill='#b8860b'/><path d='M-20,-13 L-27,4 H-13 Z M20,-13 L13,4 H27 Z' fill='none' stroke='#b8860b' stroke-width='1.5'/><path d='M-28,4 a8,6 0 0 0 16,0 Z M12,4 a8,6 0 0 0 16,0 Z' fill='#b8860b'/></g></g></g><text x='60' y='108' text-anchor='middle' fill='#ffd166' font-size='12' font-weight='700'>adaleti sağlar</text></svg>",
+   "aciklama": "Yargı, adaletin gerçekleşmesini sağlayan güçtür. Bu yetkiyi bağımsız ve tarafsız mahkemeler kullanır.",
+   "ek": "Mahkemeler, vatandaşın hakkını hem devlete hem başka kişilere karşı korur.",
+   "akilda": "Adaleti sağlar",
+   "soru": {
+    "soru": "Yargı yetkisini kullanan mahkemeler nasıl olmalıdır?",
+    "secenekler": [
+     "Bağımsız ve tarafsız",
+     "Kalabalık ve büyük",
+     "Meclise bağlı"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ikinci cümlesinde iki özellik var.",
+    "aciklama": "Yargı yetkisini bağımsız ve tarafsız mahkemeler kullanır. (s. 31)"
+   }
+  },
+  {
+   "ad": "Denge ve Denetleme",
+   "renk": "#2a8f8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M60,30 L28,82 H92 Z' fill='none' stroke='#c9d3f2' stroke-width='4' stroke-dasharray='7 4'/><circle cx='60' cy='28' r='13' fill='#5aa9ff'/><circle cx='27' cy='82' r='13' fill='#ff9f5a'/><circle cx='93' cy='82' r='13' fill='#57d68d'/><text x='60' y='113' text-anchor='middle' fill='#ffd166' font-size='10.5' font-weight='700'>birbirini denetler</text></svg>",
+   "aciklama": "Üç güç birbirini denetler ve dengeler. Böylece güç tek elde toplanmaz, vatandaşların hakları korunur.",
+   "ek": "Cumhurbaşkanı bir kanunu yeniden görüşülsün diye Meclise geri gönderebilir. Mahkemeler de hukuka aykırı kanunu iptal edebilir.",
+   "akilda": "Birbirini denetler",
+   "soru": {
+    "soru": "Üç gücün birbirini denetlemesi neyi önler?",
+    "secenekler": [
+     "Seçim yapılmasını",
+     "Gücün tek elde toplanmasını",
+     "Yeni kanun yapılmasını"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Denge ve denetleme, gücün tek elde toplanmasını önler. (s. 31)"
+   }
+  }
+ ],
+ "biliyorMusun": [
+  "Cumhurbaşkanlığı forsundaki 16 yıldız, tarihteki 16 büyük Türk imparatorluğunu simgeler. Ortadaki güneş ise Türkiye Cumhuriyeti'dir. (s. 30)"
+ ],
+ "akildaKalsin": [
+  "Yasama kanun yapar, bu yetki Türkiye Büyük Millet Meclisinindir.",
+  "Yürütme kanunları uygular, bu yetki cumhurbaşkanınındır.",
+  "Yargı yetkisini bağımsız ve tarafsız mahkemeler kullanır.",
+  "Üç gücün ayrı kurumlarda olmasına kuvvetler ayrılığı denir.",
+  "Kanun, Resmî Gazete'de yayımlanınca yürürlüğe girer."
+ ],
+ "sorular": [
+  {
+   "soru": "Ormanları koruyan bir kanun yayımlandı. Bakanlık görevlileri ormana gidip kaçak kesimi durdurdu. Görevliler hangi gücün işini yaptı?",
+   "secenekler": [
+    "Yasama",
+    "Yargı",
+    "Yürütme"
+   ],
+   "dogru": 2,
+   "ipucu": "Kanun çoktan hazırdı. Görevliler onunla ne yaptı?",
+   "aciklama": "Yapılan kanunları yürütme uygular. (s. 28)",
+   "kavram": "Yürütme"
+  },
+  {
+   "soru": "Bir fabrika ile mahalle halkı anlaşamadı. Bu anlaşmazlığı hangi güç çözer?",
+   "secenekler": [
+    "Yargı",
+    "Yasama",
+    "Yürütme"
+   ],
+   "dogru": 0,
+   "ipucu": "Kim haklı, kim haksız? Buna karar veren yeri düşün.",
+   "aciklama": "Hakların korunmasını ve adaleti yargı sağlar. (s. 31)",
+   "kavram": "Yargı"
+  },
+  {
+   "soru": "Bir kanun teklifi komisyonda uygun bulundu. Sıradaki adım nedir?",
+   "secenekler": [
+    "Resmî Gazete'de yayımlanması",
+    "Genel Kurulda görüşülüp oylanması",
+    "Mahkemede incelenmesi"
+   ],
+   "dogru": 1,
+   "ipucu": "Yolculuğun duraklarını sırayla say.",
+   "aciklama": "Komisyondan geçen teklif Genel Kurulda görüşülür ve oylanır. (s. 29)",
+   "kavram": "Kanunun Yolculuğu"
+  },
+  {
+   "soru": "Hangisi Türkiye Büyük Millet Meclisinin görevidir?",
+   "secenekler": [
+    "Bütçeyi görüşüp kabul etmek",
+    "Bakanları atamak",
+    "Davalara bakmak"
+   ],
+   "dogru": 0,
+   "ipucu": "Mecliste neler görüşülür? Kartı gözünün önüne getir.",
+   "aciklama": "Bütçe tekliflerini görüşmek ve kabul etmek TBMM'nin görevidir. (s. 29)",
+   "kavram": "Yasama"
+  },
+  {
+   "soru": "Bir ülkede aynı kişi kanunu yapıyor, uyguluyor ve davalara da bakıyor. En büyük sakınca nedir?",
+   "secenekler": [
+    "Kanunların çok kısa olması",
+    "Seçimlerin kalabalık geçmesi",
+    "Onu kimsenin denetleyememesi"
+   ],
+   "dogru": 2,
+   "ipucu": "Bu kişi sana haksızlık yaparsa nereye gidersin?",
+   "aciklama": "Güç tek eldeyse denetleme olmaz, vatandaşların hakları güvencede kalmaz. (s. 31)",
+   "kavram": "Denge ve Denetleme"
+  },
+  {
+   "soru": "1921 Anayasası'na göre Meclis hem kanun yapıyor hem ülkeyi yönetiyordu. Bu durum hangisine örnektir?",
+   "secenekler": [
+    "Kuvvetler ayrılığı",
+    "Kuvvetler birliği",
+    "Halk oylaması"
+   ],
+   "dogru": 1,
+   "ipucu": "İki iş kaç kurumda toplanmış?",
+   "aciklama": "Yetkiler Mecliste toplandığı için bu sistem kuvvetler birliğidir. (s. 28)",
+   "kavram": "Kuvvetler Birliği"
+  },
+  {
+   "soru": "Hangisi yürütmenin işidir?",
+   "secenekler": [
+    "Savaş ilanına karar vermek",
+    "Üst düzey yöneticileri atamak",
+    "Genel af kararı çıkarmak"
+   ],
+   "dogru": 1,
+   "ipucu": "Yürütmenin başında kim var? O kişi neler yapıyordu?",
+   "aciklama": "Üst düzey yöneticileri cumhurbaşkanı atar. Öbür ikisi TBMM'nin görevidir. (s. 29–30)",
+   "kavram": "Yürütme"
+  },
+  {
+   "soru": "Hangi ülkede kuvvetler ayrılığı vardır?",
+   "secenekler": [
+    "Bir kurumun hem kanun yapıp hem davalara baktığı ülkede",
+    "Bir kurumun kanunu hem yapıp hem uyguladığı ülkede",
+    "Üç işi üç ayrı kurumun yaptığı ülkede"
+   ],
+   "dogru": 2,
+   "ipucu": "Her ülkede bir kurumun kaç iş yaptığına bak.",
+   "aciklama": "Üç görevi farklı kurumların yapmasına kuvvetler ayrılığı denir. (s. 28–29)",
+   "kavram": "Kuvvetler Ayrılığı"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

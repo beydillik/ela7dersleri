@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sosyal Bilgiler · 2. Dönem — Ela&#x27;nın Defteri</title>
+<meta name="description" content="Ela&#x27;nın 7. sınıf Sosyal Bilgiler defteri: konu anlatımı, oyunlar, testler.">
+<meta property="og:title" content="Sosyal Bilgiler · 2. Dönem — Ela&#x27;nın Defteri">
+<meta property="og:description" content="Ela&#x27;nın 7. sınıf Sosyal Bilgiler defteri: konu anlatımı, oyunlar, testler.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="../ortak/defter.css">
+<script>if (location.hash === "#yazili") document.documentElement.classList.add("yz-yukle");</script>
+</head>
+<body class="ders-sayfa">
+<!-- Bu dosya tüm dersler için aynıdır. Ders bilgisi ./ders.json, konular ./konular/ klasöründen okunur. -->
+<header class="masthead">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <button class="yan-ac-btn" id="yanAc" aria-label="Konu listesini aç">☰</button>
+    <div class="brand">
+      <a class="eyebrow" href="../">← Ela'nın 7. Sınıf Defteri</a>
+      <h1 id="dersBaslik">Yükleniyor…</h1>
+      <div class="eyebrow" id="dersEtiket" style="color:#cdd3e6"></div>
+    </div>
+    <div class="head-actions"><button class="head-btn" id="sinifBtn" aria-pressed="false">Sınıf modu</button></div>
+  </div>
+</header>
+<div class="duzen">
+  <aside class="yan" id="yan" aria-label="Konular"><div class="yan-tam"></div><div class="yan-ray"></div></aside>
+  <div class="wrap"><main id="content"><div class="notice">Konular yükleniyor…</div></main></div>
+</div>
+<div class="yan-perde" hidden></div>
+<script src="../ortak/defter.js"></script>
+</body>
+</html>

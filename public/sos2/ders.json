@@ -1,0 +1,283 @@
+{
+ "kod": "sos2",
+ "ders": "Sosyal Bilgiler",
+ "sinif": "7. Sınıf",
+ "donem": "2. Dönem",
+ "gorunum": "hizli",
+ "okuPilot": true,
+ "animasyon": true,
+ "tema": {
+  "ad": "sos",
+  "desen": "harita",
+  "font": "Zilla+Slab:wght@600;700"
+ },
+ "bot": {
+  "ad": "Pusula",
+  "tarayiciSes": "Emel",
+  "dugme": "Pusula'ya sor",
+  "svg": "<svg viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Pusula'><circle cx='32' cy='32' r='32' fill='#e8a33d'/><ellipse cx='18' cy='46' rx='5' ry='4.5' fill='#6cc070'/><ellipse cx='38' cy='46' rx='5' ry='4.5' fill='#6cc070'/><path d='M9 41l-5 3 6 1z' fill='#6cc070'/><circle cx='51' cy='34' r='7.5' fill='#6cc070'/><circle cx='53.5' cy='31.5' r='1.7' fill='#1b2340'/><path d='M51 37.5q2.5 1.8 5 0' stroke='#1b2340' stroke-width='1.6' fill='none' stroke-linecap='round'/><path d='M6 43a22 21 0 0 1 44 0z' fill='#2f6f4f'/><rect x='5' y='41' width='46' height='5' rx='2.5' fill='#1f4d37'/><circle cx='28' cy='31' r='8' fill='#f5f6fa' stroke='#1f4d37' stroke-width='1.5'/><path d='M28 23.5l2.6 7.5h-5.2z' fill='#e0503a'/><path d='M28 38.5l2.6-7.5h-5.2z' fill='#1b2340'/><circle cx='28' cy='31' r='1.4' fill='#e8a33d'/></svg>",
+  "karsilama": "Merhaba! Ben Pusula, Sosyal Bilgiler robotuyum. Şu an \"{konu}\" konusundayız. Ne merak ediyorsun?",
+  "oneriler": [
+   "Bu konuyu bana kısaca anlat",
+   "Bir örnekle açıklar mısın?",
+   "Bana kolay bir soru sor",
+   "Hangi kavramlar önemli?"
+  ]
+ },
+ "uniteler": [
+  {
+   "ad": "4. Öğrenme Alanı: Yaşayan Demokrasimiz",
+   "no": 4,
+   "konular": [
+    {
+     "id": "u4k1",
+     "baslik": "Cumhuriyet ve Atatürk Milliyetçiliği",
+     "sayfalar": "s. 14–16",
+     "kaynakSayfalar": [
+      [
+       14,
+       16
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u4k2",
+     "baslik": "Demokratik, Laik, Sosyal ve Hukuk Devleti",
+     "sayfalar": "s. 17–22",
+     "kaynakSayfalar": [
+      [
+       17,
+       22
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u4k3",
+     "baslik": "Yasama, Yürütme ve Yargı",
+     "sayfalar": "s. 28–31",
+     "kaynakSayfalar": [
+      [
+       28,
+       31
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u4k4",
+     "baslik": "Yüksek Mahkemeler ve Cumhurbaşkanlığı Hükûmet Sistemi",
+     "sayfalar": "s. 30–34",
+     "kaynakSayfalar": [
+      [
+       30,
+       34
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u4k5",
+     "baslik": "Dünyada Demokrasinin Yolculuğu",
+     "sayfalar": "s. 39–40",
+     "kaynakSayfalar": [
+      [
+       39,
+       40
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u4k6",
+     "baslik": "Demokrasinin Temel Nitelikleri",
+     "sayfalar": "s. 41–48",
+     "kaynakSayfalar": [
+      [
+       41,
+       48
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u4k7",
+     "baslik": "Türkiye'de Demokrasinin Gelişimi",
+     "sayfalar": "s. 26, 48–53",
+     "kaynakSayfalar": [
+      [
+       26,
+       26
+      ],
+      [
+       48,
+       53
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u4k8",
+     "baslik": "Günlük Hayatta Demokrasi ve Karşılaştığı Sorunlar",
+     "sayfalar": "s. 59–65",
+     "kaynakSayfalar": [
+      [
+       59,
+       65
+      ]
+     ],
+     "hazir": false
+    }
+   ]
+  },
+  {
+   "ad": "5. Öğrenme Alanı: Hayatımızdaki Ekonomi",
+   "no": 5,
+   "konular": [
+    {
+     "id": "u5k1",
+     "baslik": "Millî Kalkınma ve Türkiye İktisat Kongresi",
+     "sayfalar": "s. 76, 82–83, 87",
+     "kaynakSayfalar": [
+      [
+       76,
+       76
+      ],
+      [
+       82,
+       83
+      ],
+      [
+       87,
+       87
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k2",
+     "baslik": "Kalkınmanın Öncüleri",
+     "sayfalar": "s. 75–82",
+     "kaynakSayfalar": [
+      [
+       75,
+       82
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k3",
+     "baslik": "Günümüzün Millî Hamleleri",
+     "sayfalar": "s. 83–91",
+     "kaynakSayfalar": [
+      [
+       83,
+       91
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k4",
+     "baslik": "Ekonomik Gelişmişliğin Unsurları",
+     "sayfalar": "s. 97–99",
+     "kaynakSayfalar": [
+      [
+       97,
+       99
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k5",
+     "baslik": "Üretim, Dağıtım, Tüketim ve Tasarruf",
+     "sayfalar": "s. 95–100, 104–106",
+     "kaynakSayfalar": [
+      [
+       95,
+       100
+      ],
+      [
+       104,
+       106
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k6",
+     "baslik": "Gelişmiş ve Gelişmekte Olan Ülkeler",
+     "sayfalar": "s. 101–103",
+     "kaynakSayfalar": [
+      [
+       101,
+       103
+      ]
+     ],
+     "hazir": false
+    }
+   ]
+  },
+  {
+   "ad": "6. Öğrenme Alanı: Teknoloji ve Sosyal Bilimler",
+   "no": 6,
+   "konular": [
+    {
+     "id": "u6k1",
+     "baslik": "Bilim, Teknoloji ve Gelecek",
+     "sayfalar": "s. 118–124",
+     "kaynakSayfalar": [
+      [
+       118,
+       124
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u6k2",
+     "baslik": "Bilime Yön Verenler",
+     "sayfalar": "s. 114, 121",
+     "kaynakSayfalar": [
+      [
+       114,
+       114
+      ],
+      [
+       121,
+       121
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u6k3",
+     "baslik": "Sosyal Bilimler ve Çalışma Alanları",
+     "sayfalar": "s. 129–132",
+     "kaynakSayfalar": [
+      [
+       129,
+       132
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u6k4",
+     "baslik": "Problem Çözme ve Bilimsel Etik",
+     "sayfalar": "s. 136–140",
+     "kaynakSayfalar": [
+      [
+       136,
+       140
+      ]
+     ],
+     "hazir": false
+    }
+   ]
+  }
+ ]
+}

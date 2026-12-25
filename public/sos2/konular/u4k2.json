@@ -1,0 +1,234 @@
+{
+ "id": "u4k2",
+ "unite": "4. Öğrenme Alanı: Yaşayan Demokrasimiz",
+ "baslik": "Demokratik, Laik, Sosyal ve Hukuk Devleti",
+ "sayfalar": "s. 17–22",
+ "giris": "Türkiye Cumhuriyeti'nin dört devlet niteliği vardır: demokratik, laik, sosyal ve hukuk devleti. Bu konuda her birinin günlük hayatımızda nasıl göründüğüne bakacağız.",
+ "kavramlar": [
+  {
+   "ad": "Demokratik Devlet",
+   "renk": "#2f6fd0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 98) scale(1.05)'><rect x='-30' y='-46' width='60' height='46' rx='4' fill='#e8eefc' stroke='#1b2340' stroke-width='1.5'/><rect x='-34' y='-54' width='68' height='10' rx='3' fill='#7d9bff' stroke='#1b2340' stroke-width='1.5'/><rect x='-13' y='-51' width='26' height='3.4' rx='1.5' fill='#1b2340'/><path d='M-18,-10 L-4,-14 L-2,-6 L-16,-2 Z M2,-12 L16,-9 L14,-2 L0,-5 Z M-10,-20 L4,-21 L4,-14 L-10,-13 Z' fill='#fff' stroke='#8fa3d8'/></g><g transform='translate(60 28) scale(1.3)'><rect x='-11' y='-7' width='22' height='14' rx='1.5' fill='#fff' stroke='#5c6aa0'/><path d='M-11,-6 L0,2 L11,-6' fill='none' stroke='#5c6aa0' stroke-width='1.2'/></g><path d='M60,38 V43' stroke='#ffd166' stroke-width='3'/><text x='60' y='113' text-anchor='middle' fill='#ffd166' font-size='11' font-weight='700'>yetki halktan</text></svg>",
+   "aciklama": "Demokrasi, halkın egemenliğine dayanan yönetim biçimidir. Halk, yöneticilerini özgürce yapılan seçimlerle belirler.",
+   "ek": "Cumhurbaşkanı, milletvekilleri, belediye başkanları ve muhtarlar seçimle göreve gelir.",
+   "akilda": "Yetki halktan gelir",
+   "soru": {
+    "soru": "Demokraside yöneticiler göreve nasıl gelir?",
+    "secenekler": [
+     "Sınavla",
+     "Seçimle",
+     "Kurayla"
+    ],
+    "dogru": 1,
+    "ipucu": "Sandığın ne işe yaradığını düşün.",
+    "aciklama": "Halk yöneticilerini özgürce yapılan seçimlerle belirler. (s. 17)"
+   }
+  },
+  {
+   "ad": "Çoğulculuk",
+   "renk": "#8a5bd0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 52) scale(0.8)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.2'/></g><g transform='translate(86 46) scale(0.8)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H14 L8,0 L4,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#57d68d' stroke='#1b2340' stroke-width='1.2'/></g><g transform='translate(60 84) scale(0.8)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#ffb45a' stroke='#1b2340' stroke-width='1.2'/></g><text x='60' y='108' text-anchor='middle' fill='#ffd166' font-size='11' font-weight='700'>farklı görüşler</text></svg>",
+   "aciklama": "Demokratik devlette farklı görüşler ve partiler bulunabilir. Buna çoğulculuk denir.",
+   "ek": "Böylece farklı düşünceler de yönetime katılır.",
+   "akilda": "Çok görüş, çok parti",
+   "soru": {
+    "soru": "Çoğulculuk ne demektir?",
+    "secenekler": [
+     "Herkesin aynı şeyi düşünmesi",
+     "Bir ülkede nüfusun çok olması",
+     "Farklı görüşlere yer verilmesi"
+    ],
+    "dogru": 2,
+    "ipucu": "Balonların renkleri neden farklıydı?",
+    "aciklama": "Çoğulculukta farklı siyasi görüşler ve partiler faaliyet gösterebilir. (s. 18)"
+   }
+  },
+  {
+   "ad": "Laik Devlet",
+   "renk": "#1a7f86",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(22 54) scale(0.42)'><rect x='-30' y='-26' width='60' height='26' fill='#f1ead8' stroke='#1b2340'/><path d='M-24,-26 Q-24,-54 0,-56 Q24,-54 24,-26 Z' fill='#7fb3c2' stroke='#1b2340'/><path d='M0,-56 V-62' stroke='#ffd166' stroke-width='2.5'/><path d='M-7,0 V-13 Q0,-22 7,-13 V0 Z' fill='#6b4a2b'/><rect x='34' y='-66' width='8' height='66' fill='#f1ead8' stroke='#1b2340'/><rect x='31' y='-48' width='14' height='4' fill='#d8c99c' stroke='#1b2340' stroke-width='.7'/><path d='M33,-66 L38,-82 L43,-66 Z' fill='#7fb3c2' stroke='#1b2340'/></g><g transform='translate(62 54) scale(0.42)'><rect x='-10' y='-30' width='46' height='30' fill='#f6e4d4' stroke='#1b2340'/><path d='M-10,-30 L-4,-44 H36 L36,-30 Z' fill='#b5654a' stroke='#1b2340'/><rect x='-32' y='-54' width='22' height='54' fill='#f6e4d4' stroke='#1b2340'/><path d='M-35,-54 L-21,-72 L-7,-54 Z' fill='#b5654a' stroke='#1b2340'/><path d='M-21,-84 V-72 M-25,-80 H-17' stroke='#ffd166' stroke-width='2.5'/><circle cx='-21' cy='-42' r='4.5' fill='#7fb3e0' stroke='#1b2340' stroke-width='.8'/><path d='M-26,0 V-14 Q-21,-21 -16,-14 V0 Z' fill='#6b4a2b'/><rect x='4' y='-22' width='7' height='12' rx='3' fill='#7fb3e0'/><rect x='20' y='-22' width='7' height='12' rx='3' fill='#7fb3e0'/></g><g transform='translate(99 54) scale(0.42)'><rect x='-32' y='-40' width='64' height='40' fill='#e6ddf5' stroke='#1b2340'/><path d='M-32,-40 Q0,-70 32,-40 Z' fill='#8f7cc0' stroke='#1b2340'/><path d='M0,-37 L7,-25 H-7 Z M0,-21 L7,-33 H-7 Z' fill='none' stroke='#6a55a0' stroke-width='1.6'/><path d='M-7,0 V-11 Q0,-18 7,-11 V0 Z' fill='#6b4a2b'/><path d='M-26,-8 V-22 Q-21,-29 -16,-22 V-8 Z' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><path d='M16,-8 V-22 Q21,-29 26,-22 V-8 Z' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/></g><path d='M60,88 L26,58' stroke='#ffd166' stroke-width='2.5' stroke-dasharray='4 3'/><path d='M60,88 L60,58' stroke='#ffd166' stroke-width='2.5' stroke-dasharray='4 3'/><path d='M60,88 L94,58' stroke='#ffd166' stroke-width='2.5' stroke-dasharray='4 3'/><g transform='translate(60 106) scale(0.42)'><rect x='-42' y='-42' width='84' height='42' fill='#f4ecd4' stroke='#1b2340'/><path d='M-47.0,-42 L0,-62 L47.0,-42 Z' fill='#8a6bb8' stroke='#1b2340'/><rect x='-34' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-19' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='11' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='26' y='-34' width='8' height='11' rx='1' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><path d='M-7,0 V-20 Q0,-28 7,-20 V0 Z' fill='#6b4a2b'/><rect x='-46' y='-3' width='92' height='4' fill='#9aa4b8'/></g><text x='60' y='117' text-anchor='middle' fill='#ffd166' font-size='9' font-weight='700'>eşit mesafe</text></svg>",
+   "aciklama": "Laiklik, din ve devlet işlerinin birbirinden ayrılmasıdır. Laik devlet bütün dinlere eşit mesafededir.",
+   "ek": "İnsanlar istedikleri dine inanır ve ibadetlerini özgürce yapar.",
+   "akilda": "Bütün dinlere eşit",
+   "soru": {
+    "soru": "Laik devlette hangi işler birbirinden ayrılır?",
+    "secenekler": [
+     "Din ve devlet işleri",
+     "Eğitim ve sağlık işleri",
+     "Köy ve şehir işleri"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesinde iki iş sayılıyor.",
+    "aciklama": "Laiklik, din ve devlet işlerinin birbirinden ayrılmasıdır. (s. 19)"
+   }
+  },
+  {
+   "ad": "Sosyal Devlet",
+   "renk": "#c2562d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 60) scale(1.15)'><path d='M-34,-8 V-36 Q-34,-40 -30,-40 H12 V-30 H20 L32,-19 V-8 Z' fill='#fff' stroke='#1b2340' stroke-width='1.3'/><path d='M15,-27 H19 L27,-19 H15 Z' fill='#cfe6ff' stroke='#1b2340' stroke-width='.8'/><path d='M-34,-13 H32' stroke='#e0565b' stroke-width='3'/><circle cx='-11' cy='-27' r='9' fill='#2f9e6e'/><path d='M-11,-33 V-21 M-17,-27 H-5' stroke='#fff' stroke-width='4'/><circle cx='-20' cy='-7' r='7' fill='#2d2d3a'/><circle cx='-20' cy='-7' r='3' fill='#c9d3f2'/><circle cx='20' cy='-7' r='7' fill='#2d2d3a'/><circle cx='20' cy='-7' r='3' fill='#c9d3f2'/></g><g transform='translate(26 102) scale(0.85)'><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#8a6bb8' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M-7,-33 Q0,-42 7,-33 L7,-30 Q0,-35 -7,-30 Z' fill='#eef1f8'/><path d='M15,1 V-17 Q15,-22 10,-21' stroke='#a9743f' stroke-width='2.5' fill='none' stroke-linecap='round'/></g><g transform='translate(94 102) scale(0.95)'><rect x='-15' y='-22' width='10' height='17' rx='3' fill='#e0565b' stroke='#1b2340' stroke-width='.8'/><g transform='translate(0 0) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(9 -4) scale(0.42)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#ffd166' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g></g><text x='60' y='113' text-anchor='middle' fill='#ffd166' font-size='11' font-weight='700'>destek olur</text></svg>",
+   "aciklama": "Sosyal devlet, toplumun refahını yükseltmek için ekonomik ve sosyal alanlarda görev üstlenir.",
+   "ek": "Yoksul, özel gereksinimli ve işsiz kişilere destek olur. Öğrenci bursu ve yaşlı aylığı bunun örneğidir.",
+   "akilda": "İhtiyacı olana destek",
+   "soru": {
+    "soru": "Hangisi sosyal devletin bir çalışmasıdır?",
+    "secenekler": [
+     "Öğrencilere burs vermek",
+     "Oyları saymak",
+     "Meclise üye seçmek"
+    ],
+    "dogru": 0,
+    "ipucu": "Hangisi bir ihtiyacı karşılıyor?",
+    "aciklama": "Öğrenci bursu sosyal devletin destek çalışmalarındandır. (s. 20)"
+   }
+  },
+  {
+   "ad": "Hukuk Devleti",
+   "renk": "#2e7d4f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 48) scale(1.6)'><g transform='translate(0 0) scale(1)'><path d='M0,-18 V16 M-10,17 H10 M-20,-13 H20' stroke='#ffd166' stroke-width='3' stroke-linecap='round' fill='none'/><circle cy='-18' r='3' fill='#ffd166'/><path d='M-20,-13 L-27,4 H-13 Z M20,-13 L13,4 H27 Z' fill='none' stroke='#ffd166' stroke-width='1.5'/><path d='M-28,4 a8,6 0 0 0 16,0 Z M12,4 a8,6 0 0 0 16,0 Z' fill='#ffd166'/></g></g><g transform='translate(34.0 102) scale(0.6)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(60.0 97) scale(0.6)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(86.0 102) scale(0.6)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><text x='60' y='115' text-anchor='middle' fill='#fff' font-size='10' font-weight='700'>kanun önünde eşit</text></svg>",
+   "aciklama": "Hukuk devletinde vatandaşlar kanun önünde eşittir. Devlet de vatandaşlar da kanunlara göre hareket eder.",
+   "ek": "Adalet herkes için aynı biçimde uygulanır.",
+   "akilda": "Kanun önünde eşitlik",
+   "soru": {
+    "soru": "Hukuk devletinde kimler kanunlara uymak zorundadır?",
+    "secenekler": [
+     "Yalnız vatandaşlar",
+     "Yalnız devlet görevlileri",
+     "Devlet de vatandaşlar da"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Hukuk devletinde devlet ve vatandaşlar kanunlara göre hareket eder. (s. 21)"
+   }
+  },
+  {
+   "ad": "Hak Arama",
+   "renk": "#5f6bb8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(66 92) scale(0.95)'><rect x='-46' y='-8' width='92' height='8' fill='#9aa4b8' stroke='#1b2340'/><rect x='-42' y='-46' width='84' height='38' fill='#aab6d6'/><rect x='-38' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='-16' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='8' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><rect x='30' y='-46' width='8' height='38' fill='#dfe6f5' stroke='#1b2340' stroke-width='.8'/><path d='M-49.0,-46 L0,-78 L49.0,-46 Z' fill='#dfe6f5' stroke='#1b2340'/><g transform='translate(0 -56) scale(0.42)'><g transform='translate(0 0) scale(1)'><path d='M0,-18 V16 M-10,17 H10 M-20,-13 H20' stroke='#b8860b' stroke-width='3' stroke-linecap='round' fill='none'/><circle cy='-18' r='3' fill='#b8860b'/><path d='M-20,-13 L-27,4 H-13 Z M20,-13 L13,4 H27 Z' fill='none' stroke='#b8860b' stroke-width='1.5'/><path d='M-28,4 a8,6 0 0 0 16,0 Z M12,4 a8,6 0 0 0 16,0 Z' fill='#b8860b'/></g></g></g><g transform='translate(18 94) scale(1)'><g transform='translate(0 0) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><text x='60' y='111' text-anchor='middle' fill='#ffd166' font-size='11' font-weight='700'>mahkeme yolu açık</text></svg>",
+   "aciklama": "Bir sorun yaşayan kişi mahkemeye başvurup hakkını arayabilir. Buna yargı yolunun açık olması denir.",
+   "ek": "Mahkemeler bağımsızdır. Adalet ve hukuk kurallarına göre karar verir.",
+   "akilda": "Mahkeme yolu açık",
+   "soru": {
+    "soru": "Yargı yolunun açık olması bize ne sağlar?",
+    "secenekler": [
+     "Kanun yapabilmeyi",
+     "Mahkemede hakkımızı arayabilmeyi",
+     "Hâkim seçebilmeyi"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesindeki başvuruyu hatırla.",
+    "aciklama": "Kişiler mahkemeye başvurarak haklarını arayabilir. (s. 21)"
+   }
+  }
+ ],
+ "biliyorMusun": [
+  "2023'teki milletvekili genel seçiminde 55 milyondan fazla seçmen oy kullandı. (s. 17)"
+ ],
+ "akildaKalsin": [
+  "Demokratik devlette halk, yöneticilerini seçimle belirler.",
+  "Farklı görüşlere ve partilere yer verilmesine çoğulculuk denir.",
+  "Laik devlet bütün dinlere eşit mesafededir.",
+  "Sosyal devlet, ihtiyacı olanlara destek olur.",
+  "Hukuk devletinde herkes kanun önünde eşittir."
+ ],
+ "sorular": [
+  {
+   "soru": "Yeşilköy'de iki kişi muhtarlığa aday oldu. Köylüler oy verdi, çok oy alan muhtar oldu. Bu durum hangi niteliğe örnektir?",
+   "secenekler": [
+    "Sosyal devlet",
+    "Laik devlet",
+    "Demokratik devlet"
+   ],
+   "dogru": 2,
+   "ipucu": "Muhtarı kim belirledi?",
+   "aciklama": "Yöneticinin halkın oyuyla belirlenmesi demokratik devletin özelliğidir. (s. 17)",
+   "kavram": "Demokratik Devlet"
+  },
+  {
+   "soru": "Devlet, Kerem'e engelli maaşı bağladı. Bu hangi niteliğin sonucudur?",
+   "secenekler": [
+    "Sosyal devlet",
+    "Laik devlet",
+    "Demokratik devlet"
+   ],
+   "dogru": 0,
+   "ipucu": "Bu maaş Kerem'in hayatında neyi değiştirir?",
+   "aciklama": "Engelli maaşı, sosyal devletin destek çalışmalarındandır. (s. 20)",
+   "kavram": "Sosyal Devlet"
+  },
+  {
+   "soru": "Zehra camiye, arkadaşı Maria kiliseye gidiyor. Devlet iki dine de ayrıcalık tanımıyor. Bu hangi niteliği gösterir?",
+   "secenekler": [
+    "Hukuk devleti",
+    "Laik devlet",
+    "Sosyal devlet"
+   ],
+   "dogru": 1,
+   "ipucu": "Meydandaki yapıları ve ortadaki devlet binasını hatırla.",
+   "aciklama": "Laik devlet bütün dinlere eşit mesafededir. (s. 19)",
+   "kavram": "Laik Devlet"
+  },
+  {
+   "soru": "Belediye başkanı hız sınırını aştı. Ona da herkese yazılan ceza yazıldı. Bu olay neyi gösterir?",
+   "secenekler": [
+    "Görevlilerin ceza almadığını",
+    "Herkesin kanun önünde eşit olduğunu",
+    "Cezaları halkın yazdığını"
+   ],
+   "dogru": 1,
+   "ipucu": "Başkanın görevi cezayı değiştirdi mi?",
+   "aciklama": "Hukuk devletinde kanun, görevine bakılmadan herkese eşit uygulanır. (s. 21)",
+   "kavram": "Hukuk Devleti"
+  },
+  {
+   "soru": "Hangi eşleştirme yanlıştır?",
+   "secenekler": [
+    "Oy kullanmak – demokratik devlet",
+    "Mahkemeye başvurmak – hukuk devleti",
+    "Yaşlı aylığı – laik devlet"
+   ],
+   "dogru": 2,
+   "ipucu": "Her örnekte ne yapıldığını önce kendi sözünle söyle.",
+   "aciklama": "Yaşlı aylığı sosyal devlete örnektir. (s. 20)",
+   "kavram": "Sosyal Devlet"
+  },
+  {
+   "soru": "Bir ülkede tek parti var ve başka parti kurmak yasak. Bu ülkede demokrasinin hangi özelliği eksiktir?",
+   "secenekler": [
+    "Çoğulculuk",
+    "Vergi toplama",
+    "Evde sağlık hizmeti"
+   ],
+   "dogru": 0,
+   "ipucu": "Farklı görüştekiler bu ülkede ne yapamıyor?",
+   "aciklama": "Farklı görüş ve partilere izin verilmiyorsa çoğulculuk yoktur. (s. 18)",
+   "kavram": "Çoğulculuk"
+  },
+  {
+   "soru": "Ayten Hanım bir kurumun kararını haksız buluyor. Hukuk devletinde ne yapabilir?",
+   "secenekler": [
+    "Kendi kanununu yazabilir",
+    "Mahkemeye başvurabilir",
+    "Kararı veren kişiyi cezalandırabilir"
+   ],
+   "dogru": 1,
+   "ipucu": "Kararın haklı olup olmadığına kim bakar?",
+   "aciklama": "Yargı yolu açıktır; kişi mahkemeye başvurarak hakkını arar. (s. 21)",
+   "kavram": "Hak Arama"
+  },
+  {
+   "soru": "Hangi davranış laik devlete uymaz?",
+   "secenekler": [
+    "Bir dine ayrıcalık tanımak",
+    "İnanç özgürlüğünü korumak",
+    "Yasaları akla ve bilime göre yapmak"
+   ],
+   "dogru": 0,
+   "ipucu": "Meydandaki devlet binasını hatırla. Öbür yapılara nasıl davranıyordu?",
+   "aciklama": "Laik devlet hiçbir dine ayrıcalık tanımaz. (s. 19)",
+   "kavram": "Laik Devlet"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
