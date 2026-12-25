@@ -1,0 +1,256 @@
+{
+ "id": "u5k4",
+ "unite": "5. Ünite: Maddenin Doğasına Yolculuk",
+ "baslik": "Element ve Bileşik",
+ "sayfalar": "s. 58–62",
+ "giris": "Demir, oksijen ve su saf maddelerdir. Ama hepsi aynı türden değildir. Bu konuda atomların cinsine bakarak elementi ve bileşiği ayırt etmeyi öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Saf Madde",
+   "renk": "#1864ab",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='16' y='14' width='88' height='92' rx='12' fill='#232e58' stroke='#7d9bff' stroke-width='2'/><g transform='translate(40 32)'><g transform='translate(-12.0 8.0)'><circle r='8.0' fill='#f5f6fa' stroke='#101630' stroke-width='1.0'/><circle cx='-2.8' cy='-3.0' r='1.8' fill='#fff' opacity='.95'/></g><g transform='translate(12.0 8.0)'><circle r='8.0' fill='#f5f6fa' stroke='#101630' stroke-width='1.0'/><circle cx='-2.8' cy='-3.0' r='1.8' fill='#fff' opacity='.95'/></g><g transform='translate(0 -3.2)'><circle r='12.0' fill='#e5484d' stroke='#101630' stroke-width='1.0'/><circle cx='-4.2' cy='-4.6' r='2.6' fill='#fff' opacity='.5'/></g></g><g transform='translate(78 42)'><g transform='translate(-12.0 8.0)'><circle r='8.0' fill='#f5f6fa' stroke='#101630' stroke-width='1.0'/><circle cx='-2.8' cy='-3.0' r='1.8' fill='#fff' opacity='.95'/></g><g transform='translate(12.0 8.0)'><circle r='8.0' fill='#f5f6fa' stroke='#101630' stroke-width='1.0'/><circle cx='-2.8' cy='-3.0' r='1.8' fill='#fff' opacity='.95'/></g><g transform='translate(0 -3.2)'><circle r='12.0' fill='#e5484d' stroke='#101630' stroke-width='1.0'/><circle cx='-4.2' cy='-4.6' r='2.6' fill='#fff' opacity='.5'/></g></g><g transform='translate(40 60)'><g transform='translate(-12.0 8.0)'><circle r='8.0' fill='#f5f6fa' stroke='#101630' stroke-width='1.0'/><circle cx='-2.8' cy='-3.0' r='1.8' fill='#fff' opacity='.95'/></g><g transform='translate(12.0 8.0)'><circle r='8.0' fill='#f5f6fa' stroke='#101630' stroke-width='1.0'/><circle cx='-2.8' cy='-3.0' r='1.8' fill='#fff' opacity='.95'/></g><g transform='translate(0 -3.2)'><circle r='12.0' fill='#e5484d' stroke='#101630' stroke-width='1.0'/><circle cx='-4.2' cy='-4.6' r='2.6' fill='#fff' opacity='.5'/></g></g><g transform='translate(80 70)'><g transform='translate(-12.0 8.0)'><circle r='8.0' fill='#f5f6fa' stroke='#101630' stroke-width='1.0'/><circle cx='-2.8' cy='-3.0' r='1.8' fill='#fff' opacity='.95'/></g><g transform='translate(12.0 8.0)'><circle r='8.0' fill='#f5f6fa' stroke='#101630' stroke-width='1.0'/><circle cx='-2.8' cy='-3.0' r='1.8' fill='#fff' opacity='.95'/></g><g transform='translate(0 -3.2)'><circle r='12.0' fill='#e5484d' stroke='#101630' stroke-width='1.0'/><circle cx='-4.2' cy='-4.6' r='2.6' fill='#fff' opacity='.5'/></g></g><g transform='translate(46 88)'><g transform='translate(-12.0 8.0)'><circle r='8.0' fill='#f5f6fa' stroke='#101630' stroke-width='1.0'/><circle cx='-2.8' cy='-3.0' r='1.8' fill='#fff' opacity='.95'/></g><g transform='translate(12.0 8.0)'><circle r='8.0' fill='#f5f6fa' stroke='#101630' stroke-width='1.0'/><circle cx='-2.8' cy='-3.0' r='1.8' fill='#fff' opacity='.95'/></g><g transform='translate(0 -3.2)'><circle r='12.0' fill='#e5484d' stroke='#101630' stroke-width='1.0'/><circle cx='-4.2' cy='-4.6' r='2.6' fill='#fff' opacity='.5'/></g></g></svg>",
+   "aciklama": "Yapısında tek çeşit atom ya da molekül bulunduran maddelere saf madde denir.",
+   "ek": "Saf maddelerin ayırt edici özellikleri vardır: yoğunluk, erime noktası ve kaynama noktası gibi.",
+   "akilda": "Tek çeşit tanecik",
+   "soru": {
+    "soru": "Saf madde için hangisi doğrudur?",
+    "secenekler": [
+     "Farklı taneciklerin karışımıdır",
+     "Tek çeşit atom ya da molekül bulundurur",
+     "Her zaman sıvı hâldedir"
+    ],
+    "dogru": 1,
+    "ipucu": "Bilgi kartında “tek çeşit” sözünü bul.",
+    "aciklama": "Yapısında tek çeşit atom ya da molekül bulunduran maddelere saf madde denir. (s. 61)"
+   }
+  },
+  {
+   "ad": "Element",
+   "renk": "#5f6b7a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 60)'><g transform='translate(-28.4 -28.4)'><circle r='14.9' fill='#8a97b1' stroke='#101630' stroke-width='1.3'/><circle cx='-5.2' cy='-5.7' r='3.3' fill='#fff' opacity='.5'/></g><g transform='translate(0.0 -28.4)'><circle r='14.9' fill='#8a97b1' stroke='#101630' stroke-width='1.3'/><circle cx='-5.2' cy='-5.7' r='3.3' fill='#fff' opacity='.5'/></g><g transform='translate(28.4 -28.4)'><circle r='14.9' fill='#8a97b1' stroke='#101630' stroke-width='1.3'/><circle cx='-5.2' cy='-5.7' r='3.3' fill='#fff' opacity='.5'/></g><g transform='translate(-28.4 0.0)'><circle r='14.9' fill='#8a97b1' stroke='#101630' stroke-width='1.3'/><circle cx='-5.2' cy='-5.7' r='3.3' fill='#fff' opacity='.5'/></g><g transform='translate(0.0 0.0)'><circle r='14.9' fill='#8a97b1' stroke='#101630' stroke-width='1.3'/><circle cx='-5.2' cy='-5.7' r='3.3' fill='#fff' opacity='.5'/></g><g transform='translate(28.4 0.0)'><circle r='14.9' fill='#8a97b1' stroke='#101630' stroke-width='1.3'/><circle cx='-5.2' cy='-5.7' r='3.3' fill='#fff' opacity='.5'/></g><g transform='translate(-28.4 28.4)'><circle r='14.9' fill='#8a97b1' stroke='#101630' stroke-width='1.3'/><circle cx='-5.2' cy='-5.7' r='3.3' fill='#fff' opacity='.5'/></g><g transform='translate(0.0 28.4)'><circle r='14.9' fill='#8a97b1' stroke='#101630' stroke-width='1.3'/><circle cx='-5.2' cy='-5.7' r='3.3' fill='#fff' opacity='.5'/></g><g transform='translate(28.4 28.4)'><circle r='14.9' fill='#8a97b1' stroke='#101630' stroke-width='1.3'/><circle cx='-5.2' cy='-5.7' r='3.3' fill='#fff' opacity='.5'/></g></g></svg>",
+   "aciklama": "Aynı cins atomlardan oluşan saf maddelere element denir.",
+   "ek": "Elementler fiziksel ve kimyasal yollarla başka maddelere ayrıştırılamaz.",
+   "akilda": "Tek cins atomdan oluşan",
+   "soru": {
+    "soru": "Element hangi atomlardan oluşur?",
+    "secenekler": [
+     "Aynı cins atomlardan",
+     "Farklı cins atomlardan",
+     "İki cins atomdan"
+    ],
+    "dogru": 0,
+    "ipucu": "Bilgi kartının ilk sözlerine bak.",
+    "aciklama": "Aynı cins atomlardan oluşan saf maddelere element denir. (s. 61)"
+   }
+  },
+  {
+   "ad": "Oksijen",
+   "renk": "#c92a3a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 40)'><g transform='translate(-15.0 0)'><circle r='18.8' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-6.6' cy='-7.1' r='4.1' fill='#fff' opacity='.5'/></g><g transform='translate(15.0 0)'><circle r='18.8' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-6.6' cy='-7.1' r='4.1' fill='#fff' opacity='.5'/></g></g><g transform='translate(60 86)'><g transform='translate(-15.0 0)'><circle r='18.8' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-6.6' cy='-7.1' r='4.1' fill='#fff' opacity='.5'/></g><g transform='translate(15.0 0)'><circle r='18.8' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-6.6' cy='-7.1' r='4.1' fill='#fff' opacity='.5'/></g></g></svg>",
+   "aciklama": "Oksijen, yapısında tek cins atom bulunan bir elementtir.",
+   "ek": "Oksijenin atomları ikişer ikişer moleküller oluşturur. Yine de bütün atomları aynı cinstir.",
+   "akilda": "İkili moleküllü ama tek cins",
+   "soru": {
+    "soru": "Oksijen neden elementtir?",
+    "secenekler": [
+     "Molekülünde iki atom olduğu için",
+     "Gaz olduğu için",
+     "Bütün atomları aynı cins olduğu için"
+    ],
+    "dogru": 2,
+    "ipucu": "Element tanımındaki sözü hatırla.",
+    "aciklama": "Oksijen, yapısında tek cins atom bulundurur; bu yüzden elementtir. (s. 61)"
+   }
+  },
+  {
+   "ad": "Demir ve Bakır",
+   "renk": "#a65a1f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(33 60)'><g transform='translate(-11.7 -35.2)'><circle r='12.3' fill='#8a97b1' stroke='#101630' stroke-width='1.2'/><circle cx='-4.3' cy='-4.7' r='2.7' fill='#fff' opacity='.5'/></g><g transform='translate(11.7 -35.2)'><circle r='12.3' fill='#8a97b1' stroke='#101630' stroke-width='1.2'/><circle cx='-4.3' cy='-4.7' r='2.7' fill='#fff' opacity='.5'/></g><g transform='translate(-11.7 -11.7)'><circle r='12.3' fill='#8a97b1' stroke='#101630' stroke-width='1.2'/><circle cx='-4.3' cy='-4.7' r='2.7' fill='#fff' opacity='.5'/></g><g transform='translate(11.7 -11.7)'><circle r='12.3' fill='#8a97b1' stroke='#101630' stroke-width='1.2'/><circle cx='-4.3' cy='-4.7' r='2.7' fill='#fff' opacity='.5'/></g><g transform='translate(-11.7 11.7)'><circle r='12.3' fill='#8a97b1' stroke='#101630' stroke-width='1.2'/><circle cx='-4.3' cy='-4.7' r='2.7' fill='#fff' opacity='.5'/></g><g transform='translate(11.7 11.7)'><circle r='12.3' fill='#8a97b1' stroke='#101630' stroke-width='1.2'/><circle cx='-4.3' cy='-4.7' r='2.7' fill='#fff' opacity='.5'/></g><g transform='translate(-11.7 35.2)'><circle r='12.3' fill='#8a97b1' stroke='#101630' stroke-width='1.2'/><circle cx='-4.3' cy='-4.7' r='2.7' fill='#fff' opacity='.5'/></g><g transform='translate(11.7 35.2)'><circle r='12.3' fill='#8a97b1' stroke='#101630' stroke-width='1.2'/><circle cx='-4.3' cy='-4.7' r='2.7' fill='#fff' opacity='.5'/></g></g><g transform='translate(87 60)'><g transform='translate(-11.7 -35.2)'><circle r='12.3' fill='#d98a4b' stroke='#101630' stroke-width='1.2'/><circle cx='-4.3' cy='-4.7' r='2.7' fill='#fff' opacity='.5'/></g><g transform='translate(11.7 -35.2)'><circle r='12.3' fill='#d98a4b' stroke='#101630' stroke-width='1.2'/><circle cx='-4.3' cy='-4.7' r='2.7' fill='#fff' opacity='.5'/></g><g transform='translate(-11.7 -11.7)'><circle r='12.3' fill='#d98a4b' stroke='#101630' stroke-width='1.2'/><circle cx='-4.3' cy='-4.7' r='2.7' fill='#fff' opacity='.5'/></g><g transform='translate(11.7 -11.7)'><circle r='12.3' fill='#d98a4b' stroke='#101630' stroke-width='1.2'/><circle cx='-4.3' cy='-4.7' r='2.7' fill='#fff' opacity='.5'/></g><g transform='translate(-11.7 11.7)'><circle r='12.3' fill='#d98a4b' stroke='#101630' stroke-width='1.2'/><circle cx='-4.3' cy='-4.7' r='2.7' fill='#fff' opacity='.5'/></g><g transform='translate(11.7 11.7)'><circle r='12.3' fill='#d98a4b' stroke='#101630' stroke-width='1.2'/><circle cx='-4.3' cy='-4.7' r='2.7' fill='#fff' opacity='.5'/></g><g transform='translate(-11.7 35.2)'><circle r='12.3' fill='#d98a4b' stroke='#101630' stroke-width='1.2'/><circle cx='-4.3' cy='-4.7' r='2.7' fill='#fff' opacity='.5'/></g><g transform='translate(11.7 35.2)'><circle r='12.3' fill='#d98a4b' stroke='#101630' stroke-width='1.2'/><circle cx='-4.3' cy='-4.7' r='2.7' fill='#fff' opacity='.5'/></g></g></svg>",
+   "aciklama": "Demirin yapısında yalnız demir atomları, bakırın yapısında yalnız bakır atomları vardır.",
+   "ek": "İkisi de elementtir.",
+   "akilda": "Atomları dizili iki metal",
+   "soru": {
+    "soru": "Demir ve bakır hangi gruba girer?",
+    "secenekler": [
+     "Element",
+     "Bileşik",
+     "Saf olmayan madde"
+    ],
+    "dogru": 0,
+    "ipucu": "Atomlarının aynı cins olup olmadığını düşün.",
+    "aciklama": "Demir ve bakır, yapısında tek cins atom bulundurur; ikisi de elementtir. (s. 61)"
+   }
+  },
+  {
+   "ad": "Bileşik",
+   "renk": "#2f7d5b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 56)'><g transform='translate(-27.0 18.0)'><circle r='18.0' fill='#f5f6fa' stroke='#101630' stroke-width='1.3'/><circle cx='-6.3' cy='-6.8' r='4.0' fill='#fff' opacity='.95'/></g><g transform='translate(27.0 18.0)'><circle r='18.0' fill='#f5f6fa' stroke='#101630' stroke-width='1.3'/><circle cx='-6.3' cy='-6.8' r='4.0' fill='#fff' opacity='.95'/></g><g transform='translate(0 -7.2)'><circle r='27.0' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-9.4' cy='-10.3' r='5.9' fill='#fff' opacity='.5'/></g></g></svg>",
+   "aciklama": "Farklı cins atomların belirli oranlarda bir araya gelmesiyle oluşan saf maddelere bileşik denir.",
+   "ek": "Bileşikler yalnız kimyasal yollarla bileşenlerine ayrılabilir.",
+   "akilda": "Farklı atomlar bir arada",
+   "soru": {
+    "soru": "Bileşik nasıl oluşur?",
+    "secenekler": [
+     "Aynı cins atomların yan yana dizilmesiyle",
+     "Farklı cins atomların belirli oranlarda bir araya gelmesiyle",
+     "Bir elementin ısınmasıyla"
+    ],
+    "dogru": 1,
+    "ipucu": "Bilgi kartının ilk sözlerine bak.",
+    "aciklama": "Bileşik, farklı cins atomların belirli oranlarda bir araya gelmesiyle oluşur. (s. 61)"
+   }
+  },
+  {
+   "ad": "Su ve Karbon Dioksit",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 36)'><g transform='translate(-17.25 11.5)'><circle r='11.5' fill='#f5f6fa' stroke='#101630' stroke-width='1.3'/><circle cx='-4.0' cy='-4.4' r='2.5' fill='#fff' opacity='.95'/></g><g transform='translate(17.25 11.5)'><circle r='11.5' fill='#f5f6fa' stroke='#101630' stroke-width='1.3'/><circle cx='-4.0' cy='-4.4' r='2.5' fill='#fff' opacity='.95'/></g><g transform='translate(0 -4.6)'><circle r='17.2' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-6.0' cy='-6.6' r='3.8' fill='#fff' opacity='.5'/></g></g><g transform='translate(60 88)'><g transform='translate(-26.45 0)'><circle r='17.2' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-6.0' cy='-6.6' r='3.8' fill='#fff' opacity='.5'/></g><g transform='translate(26.45 0)'><circle r='17.2' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-6.0' cy='-6.6' r='3.8' fill='#fff' opacity='.5'/></g><g transform='translate(0 0)'><circle r='14.9' fill='#555d70' stroke='#c3cad9' stroke-width='1.3'/><circle cx='-5.2' cy='-5.7' r='3.3' fill='#fff' opacity='.5'/></g></g></svg>",
+   "aciklama": "Su ve karbon dioksitin yapısında farklı cins atomlar bulunur; ikisi de bileşiktir.",
+   "ek": "Suda hidrojen ve oksijen, karbon dioksitte karbon ve oksijen atomları vardır.",
+   "akilda": "İki cins atomlu örnekler",
+   "soru": {
+    "soru": "Karbon dioksit hangi atomlardan oluşur?",
+    "secenekler": [
+     "Yalnız karbon atomlarından",
+     "Hidrojen ve oksijen atomlarından",
+     "Karbon ve oksijen atomlarından"
+    ],
+    "dogru": 2,
+    "ipucu": "Bilgi kartının ikinci cümlesine bak.",
+    "aciklama": "Karbon dioksit, yapısında farklı cins atomlar bulundurur: karbon ve oksijen. (s. 61)"
+   }
+  }
+ ],
+ "gruplar": [
+  {
+   "soru": "Element mi, bileşik mi?",
+   "kutular": [
+    {
+     "etiket": "Element",
+     "uyeler": [
+      "Oksijen gazı",
+      "Demir",
+      "Bakır",
+      "Hidrojen gazı"
+     ]
+    },
+    {
+     "etiket": "Bileşik",
+     "uyeler": [
+      "Su",
+      "Karbon dioksit",
+      "Tuz"
+     ]
+    }
+   ]
+  }
+ ],
+ "akildaKalsin": [
+  "Saf maddede tek çeşit atom ya da molekül bulunur.",
+  "Element aynı cins atomlardan oluşur: oksijen, demir, bakır.",
+  "Bileşik farklı cins atomlardan oluşur: su, karbon dioksit.",
+  "Element başka maddelere ayrıştırılamaz.",
+  "Bileşik yalnız kimyasal yollarla bileşenlerine ayrılır.",
+  "Yoğunluk, erime ve kaynama noktası ayırt edici özelliklerdir."
+ ],
+ "sorular": [
+  {
+   "soru": "Element ve bileşiğin ortak özelliği hangisidir?",
+   "secenekler": [
+    "İkisi de farklı cins atomlardan oluşur",
+    "İkisi de saf maddedir",
+    "İkisi de kimyasal yolla ayrıştırılır"
+   ],
+   "dogru": 1,
+   "ipucu": "İki tanımda da geçen sözü bul.",
+   "aciklama": "Element de bileşik de saf maddedir. (s. 61)",
+   "kavram": "Saf Madde"
+  },
+  {
+   "soru": "Su ile alkolün kaynama noktaları neden farklıdır?",
+   "secenekler": [
+    "İkisi de sıvı olduğu için",
+    "İkisi de element olduğu için",
+    "Farklı saf maddeler oldukları için"
+   ],
+   "dogru": 2,
+   "ipucu": "Kaynama noktası nasıl bir özellikti?",
+   "aciklama": "Saf maddelerin kendilerine özgü ayırt edici özellikleri vardır. Kaynama noktası bunlardan biridir. (s. 61)",
+   "kavram": "Saf Madde"
+  },
+  {
+   "soru": "Hangisi kimyasal yolla bile başka maddelere ayrıştırılamaz?",
+   "secenekler": [
+    "Demir",
+    "Su",
+    "Karbon dioksit"
+   ],
+   "dogru": 0,
+   "ipucu": "Hangisi tek cins atomdan oluşuyor?",
+   "aciklama": "Demir elementtir; elementler fiziksel ve kimyasal yollarla başka maddelere ayrıştırılamaz. (s. 61)",
+   "kavram": "Demir ve Bakır"
+  },
+  {
+   "soru": "Bileşiği elementten ayıran özellik hangisidir?",
+   "secenekler": [
+    "Atomlardan oluşması",
+    "Farklı cins atomlardan oluşması",
+    "Saf madde olması"
+   ],
+   "dogru": 1,
+   "ipucu": "Elementte de bulunan özellikleri ele.",
+   "aciklama": "Element aynı cins, bileşik farklı cins atomlardan oluşur. (s. 61)",
+   "kavram": "Bileşik"
+  },
+  {
+   "soru": "Bir modelde bütün moleküller iki kırmızı toptan oluşuyor. Bu madde nedir?",
+   "secenekler": [
+    "Element",
+    "Bileşik",
+    "Saf olmayan madde"
+   ],
+   "dogru": 0,
+   "ipucu": "Topların sayısına değil, renginin aynı olup olmadığına bak.",
+   "aciklama": "Bütün atomlar aynı cins olduğu için bu madde elementtir. Oksijen böyledir. (s. 61)",
+   "kavram": "Oksijen"
+  },
+  {
+   "soru": "Bir maddenin yapısında hem karbon hem oksijen atomları birleşmiş hâlde bulunuyor. Bu madde nedir?",
+   "secenekler": [
+    "Yalnız karbondan oluşan bir element",
+    "Yalnız oksijenden oluşan bir element",
+    "Bir bileşik"
+   ],
+   "dogru": 2,
+   "ipucu": "Kaç cins atom birleşmiş?",
+   "aciklama": "Farklı cins atomların bir araya gelmesiyle oluşan saf madde bileşiktir. (s. 61)",
+   "kavram": "Bileşik"
+  },
+  {
+   "soru": "Hangi seçenekte yalnız bileşikler vardır?",
+   "secenekler": [
+    "Oksijen, su",
+    "Su, karbon dioksit",
+    "Demir, bakır"
+   ],
+   "dogru": 1,
+   "ipucu": "Her seçenekte iki maddeye de bak.",
+   "aciklama": "Su ve karbon dioksit, yapılarında farklı cins atomlar bulundurur. (s. 61)",
+   "kavram": "Su ve Karbon Dioksit"
+  },
+  {
+   "soru": "Element için hangisi yanlıştır?",
+   "secenekler": [
+    "Farklı cins atomlardan oluşur",
+    "Saf maddedir",
+    "Başka maddelere ayrıştırılamaz"
+   ],
+   "dogru": 0,
+   "ipucu": "Soru doğru olanı değil, yanlış olanı istiyor.",
+   "aciklama": "Element aynı cins atomlardan oluşur. Farklı cins atomlardan oluşan bileşiktir. (s. 61)",
+   "kavram": "Element"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
