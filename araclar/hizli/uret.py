@@ -1,8 +1,8 @@
 """⚡ Hızlı, animasyonsuz konu: araclar/hizli/<kod>.py → konu dosyasında `hizli` alanı. Hata varsa hiçbir şey yazmaz. Kullanım: python3 -I araclar/hizli/uret.py tr1 [konu…]
 İngilizce derste ayrıca: "(s. N)" notları silinir, "kisa" ile not kısaltılır, göster cümlesi İngilizce olmalı, boşluk {{…}} içinde olabilir."""
-import json, os, re, runpy, sys
+import glob, json, os, re, runpy, sys
 K = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-kod = sys.argv[1]; V = runpy.run_path(f"{K}/araclar/hizli/{kod}.py")["KONU"]; sec = sys.argv[2:] or list(V); hata = []; yaz = []
+kod = sys.argv[1]; V = {a: b for y in sorted(glob.glob(f"{K}/araclar/hizli/{kod}.py") + glob.glob(f"{K}/araclar/hizli/{kod}_*.py")) for a, b in runpy.run_path(y)["KONU"].items()}; sec = sys.argv[2:] or list(V); hata = []; yaz = []
 EN = json.load(open(f"{K}/public/{kod}/ders.json", encoding="utf-8")).get("dil") == "en"
 kel = lambda s: re.findall(r"[\wçğıöşüÇĞİÖŞÜâîû]+", s)
 def cumleler(s):   # defter.js sesCumleler ile aynı bölme (sayfa atıfı cümlenin parçası)

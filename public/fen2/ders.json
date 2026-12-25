@@ -1,0 +1,304 @@
+{
+ "kod": "fen2",
+ "ders": "Fen Bilimleri",
+ "sinif": "7. Sınıf",
+ "donem": "2. Dönem",
+ "gorunum": "hizli",
+ "okuPilot": true,
+ "animasyon": true,
+ "bot": {
+  "ad": "Kuark",
+  "ses": {
+   "model": "google/gemini-3.8-flash-lite-tts",
+   "ses": "Puck",
+   "talimat": "Sıcak, neşeli ve sabırlı bir robot öğretmen gibi konuş. 12 yaşında bir çocuğa anlatıyorsun: Türkçe, net ve doğal oku.",
+   "hiz": 1.1
+  },
+  "svg": "<svg viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Kuark'><circle cx='32' cy='32' r='32' fill='#ff7a33'/><ellipse cx='32' cy='36' rx='26' ry='9' fill='none' stroke='#f2c14e' stroke-width='2.5' transform='rotate(-18 32 36)'/><path d='M32 8v8' stroke='#1b2340' stroke-width='3' stroke-linecap='round'/><circle cx='32' cy='7' r='4' fill='#f2c14e'/><rect x='16' y='16' width='32' height='28' rx='10' fill='#f5f6fa'/><rect x='20' y='22' width='24' height='13' rx='6' fill='#1b2340'/><circle cx='27' cy='28.5' r='3.2' fill='#8ee3d6'/><circle cx='37' cy='28.5' r='3.2' fill='#8ee3d6'/><path d='M27 39q5 3.5 10 0' stroke='#1b2340' stroke-width='2.2' fill='none' stroke-linecap='round'/><rect x='22' y='44' width='20' height='10' rx='4' fill='#1b2340'/><circle cx='32' cy='49' r='2.5' fill='#f2c14e'/></svg>",
+  "karsilama": "Merhaba! Ben Kuark, Fen Bilimleri robotuyum. Şu an \"{konu}\" konusundayız. Ne merak ediyorsun?",
+  "oneriler": [
+   "Bu konuyu bana kısaca anlat",
+   "Bir örnekle açıklar mısın?",
+   "Bana kolay bir soru sor",
+   "Hangi kavramlar önemli?"
+  ]
+ },
+ "uniteler": [
+  {
+   "ad": "4. Ünite: Işığın Kırılması ve Mercekler",
+   "no": 4,
+   "konular": [
+    {
+     "id": "u4k1",
+     "baslik": "Işığın Kırılması",
+     "sayfalar": "s. 15–18",
+     "kaynakSayfalar": [
+      [
+       15,
+       18
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u4k2",
+     "baslik": "Kırılma Kanunları ve Renkler",
+     "sayfalar": "s. 19–22",
+     "kaynakSayfalar": [
+      [
+       19,
+       22
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u4k3",
+     "baslik": "İnce ve Kalın Kenarlı Mercekler",
+     "sayfalar": "s. 23–29",
+     "kaynakSayfalar": [
+      [
+       23,
+       29
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u4k4",
+     "baslik": "Merceklerin Kullanım Alanları",
+     "sayfalar": "s. 29–33",
+     "kaynakSayfalar": [
+      [
+       29,
+       33
+      ]
+     ],
+     "hazir": false
+    }
+   ]
+  },
+  {
+   "ad": "5. Ünite: Maddenin Doğasına Yolculuk",
+   "no": 5,
+   "konular": [
+    {
+     "id": "u5k1",
+     "baslik": "Atomun Yapısı",
+     "sayfalar": "s. 45–49",
+     "kaynakSayfalar": [
+      [
+       45,
+       49
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k2",
+     "baslik": "Geçmişten Günümüze Atom",
+     "sayfalar": "s. 50–55",
+     "kaynakSayfalar": [
+      [
+       50,
+       55
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k3",
+     "baslik": "Molekül",
+     "sayfalar": "s. 55–57",
+     "kaynakSayfalar": [
+      [
+       55,
+       57
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k4",
+     "baslik": "Element ve Bileşik",
+     "sayfalar": "s. 58–62",
+     "kaynakSayfalar": [
+      [
+       58,
+       62
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k5",
+     "baslik": "Element Sembolleri",
+     "sayfalar": "s. 63–65",
+     "kaynakSayfalar": [
+      [
+       63,
+       65
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k6",
+     "baslik": "Periyodik Tablo",
+     "sayfalar": "s. 66–75",
+     "kaynakSayfalar": [
+      [
+       66,
+       75
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k7",
+     "baslik": "Bileşik Formülleri",
+     "sayfalar": "s. 75–78",
+     "kaynakSayfalar": [
+      [
+       75,
+       78
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k8",
+     "baslik": "Karışımlar ve Çözeltiler",
+     "sayfalar": "s. 79–83",
+     "kaynakSayfalar": [
+      [
+       79,
+       83
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k9",
+     "baslik": "Çözünme Hızı",
+     "sayfalar": "s. 84–88",
+     "kaynakSayfalar": [
+      [
+       84,
+       88
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k10",
+     "baslik": "Karışımların Ayrılması",
+     "sayfalar": "s. 89–95",
+     "kaynakSayfalar": [
+      [
+       89,
+       95
+      ]
+     ],
+     "hazir": false
+    }
+   ]
+  },
+  {
+   "ad": "6. Ünite: Elektriklenme",
+   "no": 6,
+   "konular": [
+    {
+     "id": "u6k1",
+     "baslik": "Günlük Hayatta ve Teknolojide Elektriklenme",
+     "sayfalar": "s. 105–110",
+     "kaynakSayfalar": [
+      [
+       105,
+       110
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u6k2",
+     "baslik": "Elektrik Yükleri",
+     "sayfalar": "s. 110–115",
+     "kaynakSayfalar": [
+      [
+       110,
+       115
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u6k3",
+     "baslik": "Elektriklenme Çeşitleri ve Elektroskop",
+     "sayfalar": "s. 116–121",
+     "kaynakSayfalar": [
+      [
+       116,
+       121
+      ]
+     ],
+     "hazir": false
+    }
+   ]
+  },
+  {
+   "ad": "7. Ünite: Sürdürülebilir Yaşam ve Enerji",
+   "no": 7,
+   "konular": [
+    {
+     "id": "u7k1",
+     "baslik": "Besin Zinciri ve Besin Ağı",
+     "sayfalar": "s. 132–138",
+     "kaynakSayfalar": [
+      [
+       132,
+       138
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u7k2",
+     "baslik": "Ekoloji Piramidi ve Biyolojik Birikim",
+     "sayfalar": "s. 139–143",
+     "kaynakSayfalar": [
+      [
+       139,
+       143
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u7k3",
+     "baslik": "Su Kaynakları ve Atık Su",
+     "sayfalar": "s. 144–149",
+     "kaynakSayfalar": [
+      [
+       144,
+       149
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u7k4",
+     "baslik": "Su Ayak İzi ve Tasarruf",
+     "sayfalar": "s. 149–156",
+     "kaynakSayfalar": [
+      [
+       149,
+       156
+      ]
+     ],
+     "hazir": false
+    }
+   ]
+  }
+ ]
+}

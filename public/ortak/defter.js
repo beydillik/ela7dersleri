@@ -271,7 +271,7 @@
     alanlar: {
       v: "Kayıt biçimi sürümü (1)", k: "Olayın benzersiz kimliği", ts: "Zaman damgası (ms)", t: "Yerel tarih-saat (YYYY-AA-GGTss:dd:ss)",
       cihaz: "Cihaz kimliği (tarayıcıya özgü rastgele)", oturum: "Oturum kimliği (30 dk ara → yeni oturum)",
-      ders: "Ders kodu (tr1 Türkçe, mat1 Matematik, fen1 Fen, ing1 İngilizce MEB, own1 İngilizce Own It, sos1 Sosyal, din1 Din Kültürü, bil1 Teknoloji ve Tasarım)",
+      ders: "Ders kodu (tr1 Türkçe, mat1 Matematik, fen1 Fen 1. dönem, fen2 Fen 2. dönem, ing1 İngilizce MEB, own1 İngilizce Own It, sos1 Sosyal, din1 Din Kültürü, bil1 Teknoloji ve Tasarım)",
       konu: "Konu kimliği (u1k2 = 1. ünite 2. konu; u1t1 = 1. ünite Ara Durak 1; atolye:<metin> = Okuma Atölyesi; beceri = Matematik Beceri Atölyesi; dedektif = Matematik İşlem Dedektifi)", bc: "Beceri Atölyesi'nde hangi beceri (7 Aralık 2026'dan beri; isaret = Artı ve eksi gerçek hayatta, u1k1'in önünde: 1 kelimeden sayıya, 2 sayıyı tanı; toplama = Toplama ve çıkarma, u1k6'nın önünde: 1–4; alan yoksa toplama — eski kayıtlarda seviye 0 sayıyı tanıydı)", konuBaslik: "Konunun adı",
       bolum: "Ekran: ogren (Öğren), bak (Konuya Bak), tekrar (Tekrar oyunları), test (Test), okuma (Oku ve Dinle), izle / hatirla / tarama / oyunlar (Ara Durak; izle = Hatırla ve İzle), hizli (konudaki Hızlı Tekrar), hizli-konu (⚡ Hızlı görünüm: animasyon ya da kart → hap bilgi → kısa oyun), animasyon (Animasyonlar listesi), atolye, beceri, dedektif (İşlem Dedektifi), rapor",
       olay: "Olay türü (aşağıdaki 'olaylar' listesi)",
@@ -9786,7 +9786,7 @@
   // PIN'li. Rapor seçilen dersler ve dönem için JSON (Claude için, alan sözlüğüyle) ya da CSV (Excel) olarak iner.
   // Faz 3'te veri kaynağı Firebase olacak; görünüm aynı kalacak.
   // =================================================================
-  const DERS_LISTE = [["tr1", "Türkçe", "#c99a06"], ["mat1", "Matematik", "#1f9e8f"], ["fen1", "Fen Bilimleri", "#ff7a33"],
+  const DERS_LISTE = [["tr1", "Türkçe", "#c99a06"], ["mat1", "Matematik", "#1f9e8f"], ["fen1", "Fen Bilimleri", "#ff7a33"], ["fen2", "Fen Bilimleri (2. dönem)", "#ff7a33"],
     ["ing1", "İngilizce (MEB)", "#1d6fa3"], ["own1", "İngilizce (Own It)", "#7a5ce0"], ["sos1", "Sosyal Bilgiler", "#2f8f5f"],
     ["din1", "Din Kültürü", "#1a7f86"], ["bil1", "Teknoloji ve Tasarım", "#9b3fa6"]];
   const dersRenk = k => (DERS_LISTE.find(x => x[0] === k) || [])[2] || "#8a8fa3";
