@@ -1,0 +1,254 @@
+{
+ "id": "u5k9",
+ "unite": "5. Ünite: Maddenin Doğasına Yolculuk",
+ "baslik": "Çözünme Hızı",
+ "sayfalar": "s. 84–88",
+ "giris": "Çayına attığın şeker bazen hemen, bazen geç çözünür. Bu konuda çözünmeyi neyin hızlandırdığını ve bunu adil bir deneyle nasıl araştıracağımızı öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Çözünme Hızı",
+   "renk": "#0f8f8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='16' y='48' width='44' height='42' rx='4' fill='#5ab4f0' opacity='.75'/><path d='M14 34 V86 Q14 92 20 92 H56 Q62 92 62 86 V34' fill='none' stroke='#dfe6ff' stroke-width='2.5' stroke-linecap='round'/><rect x='26' y='72' width='12' height='12' rx='2' fill='#fff' stroke='#b9c4e6' stroke-width='1.2'/><rect x='40' y='74' width='9' height='9' rx='2' fill='#fff' stroke='#b9c4e6' stroke-width='1.2'/><circle cx='88' cy='54' r='20' fill='#fbf6e6' stroke='#ffd166' stroke-width='3'/><path d='M88 54 V42.0 M88 54 L97.0 58.0' stroke='#1b2340' stroke-width='2.5' stroke-linecap='round'/><text x='60' y='113' text-anchor='middle' font-family='sans-serif' font-size='10' fill='#f5f6fa' font-weight='700'>ne kadar sürede?</text></svg>",
+   "aciklama": "Bir maddenin birim zamanda bir çözücüde ne kadarının çözünebildiğini anlatan kavramdır.",
+   "ek": "Birim zaman, belirli bir süre demektir: örneğin bir saniye. Bu hızı temas yüzeyi, karıştırma ve sıcaklık etkiler.",
+   "akilda": "Belirli sürede erişilen miktar",
+   "soru": {
+    "soru": "Çözünme hızı neyi anlatır?",
+    "secenekler": [
+     "Maddenin rengini",
+     "Birim zamanda çözünen miktarı",
+     "Bardağın büyüklüğünü"
+    ],
+    "dogru": 1,
+    "ipucu": "Bilgi kartında “zamanda” kelimesini bul.",
+    "aciklama": "Birim zamanda ne kadar maddenin çözündüğünü anlatır. (s. 85)"
+   }
+  },
+  {
+   "ad": "Temas Yüzeyi",
+   "renk": "#2f7fd6",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='18' y='40' width='36' height='36' rx='2' fill='#fff' stroke='#b9c4e6' stroke-width='1.2'/><rect x='70' y='38' width='8' height='8' rx='2' fill='#fff' stroke='#b9c4e6' stroke-width='1.2'/><rect x='70' y='51' width='8' height='8' rx='2' fill='#fff' stroke='#b9c4e6' stroke-width='1.2'/><rect x='70' y='64' width='8' height='8' rx='2' fill='#fff' stroke='#b9c4e6' stroke-width='1.2'/><rect x='83' y='38' width='8' height='8' rx='2' fill='#fff' stroke='#b9c4e6' stroke-width='1.2'/><rect x='83' y='51' width='8' height='8' rx='2' fill='#fff' stroke='#b9c4e6' stroke-width='1.2'/><rect x='83' y='64' width='8' height='8' rx='2' fill='#fff' stroke='#b9c4e6' stroke-width='1.2'/><rect x='96' y='38' width='8' height='8' rx='2' fill='#fff' stroke='#b9c4e6' stroke-width='1.2'/><rect x='96' y='51' width='8' height='8' rx='2' fill='#fff' stroke='#b9c4e6' stroke-width='1.2'/><rect x='96' y='64' width='8' height='8' rx='2' fill='#fff' stroke='#b9c4e6' stroke-width='1.2'/><text x='36' y='98' text-anchor='middle' font-family='sans-serif' font-size='11' fill='#f5f6fa' font-weight='700'>küp</text><text x='86' y='98' text-anchor='middle' font-family='sans-serif' font-size='11' fill='#f5f6fa' font-weight='700'>toz</text></svg>",
+   "aciklama": "Şekerin suya değen yüzeyine temas yüzeyi denir. Bu yüzey büyüdükçe çözünme hızlanır.",
+   "ek": "Toz şekerin temas yüzeyi küp şekerden büyüktür. Bu yüzden toz şeker daha hızlı çözünür.",
+   "akilda": "Suya değen bölüm",
+   "soru": {
+    "soru": "Hangisinin suya değen yüzeyi daha büyüktür?",
+    "secenekler": [
+     "Eşit miktarda toz şeker",
+     "Bir küp şeker",
+     "İkisi aynıdır"
+    ],
+    "dogru": 0,
+    "ipucu": "Bilgi kartının ikinci cümlesine bak.",
+    "aciklama": "Toz şekerin temas yüzeyi büyüktür; küp şekerden önce çözünür. (s. 84)"
+   }
+  },
+  {
+   "ad": "Karıştırma",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='26' y='50' width='60' height='46' rx='4' fill='#5ab4f0' opacity='.75'/><path d='M24 34 V92 Q24 98 30 98 H82 Q88 98 88 92 V34' fill='none' stroke='#dfe6ff' stroke-width='2.5' stroke-linecap='round'/><path d='M76 14 L58 76' stroke='#dfe6ff' stroke-width='4' stroke-linecap='round'/><ellipse cx='56' cy='82' rx='8' ry='5' fill='#dfe6ff'/><path d='M36 66 Q56 54 78 66 M72 60 L79 67 L70 69' stroke='#ffd166' stroke-width='2.5' fill='none' stroke-linecap='round'/></svg>",
+   "aciklama": "Bir çözeltiyi kaşıkla karıştırmak çözünmeyi hızlandırır.",
+   "ek": "Karıştırmadığımız bardakta da şeker çözünür, ama daha uzun sürer.",
+   "akilda": "Kaşığı döndür",
+   "soru": {
+    "soru": "Karıştırılmayan bardakta küp şekere ne olur?",
+    "secenekler": [
+     "Hiç çözünmez",
+     "Daha hızlı çözünür",
+     "Daha yavaş çözünür"
+    ],
+    "dogru": 2,
+    "ipucu": "Bilgi kartının ikinci cümlesine bak.",
+    "aciklama": "Karıştırmak çözünmeyi hızlandırır; karıştırılmayan şeker daha uzun sürede çözünür. (s. 86)"
+   }
+  },
+  {
+   "ad": "Sıcaklık",
+   "renk": "#e63946",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='32' y='30' width='8' height='44' rx='4' fill='#fff'/><circle cx='36' cy='78' r='8' fill='#5aa9ff'/><rect x='34' y='60' width='4' height='14' fill='#5aa9ff'/><rect x='80' y='30' width='8' height='44' rx='4' fill='#fff'/><circle cx='84' cy='78' r='8' fill='#ff5d5d'/><rect x='82' y='38' width='4' height='36' fill='#ff5d5d'/><text x='36' y='104' text-anchor='middle' font-family='sans-serif' font-size='11' fill='#f5f6fa' font-weight='700'>yavaş</text><text x='84' y='104' text-anchor='middle' font-family='sans-serif' font-size='11' fill='#f5f6fa' font-weight='700'>hızlı</text></svg>",
+   "aciklama": "Suyun sıcaklığı arttıkça çözünme hızı artar.",
+   "ek": "Sıcak sudaki küp şeker, musluk suyundaki küp şekerden daha kısa sürede çözünür.",
+   "akilda": "Isıt, çabuk bitsin",
+   "soru": {
+    "soru": "Küp şeker hangisinde daha kısa sürede çözünür?",
+    "secenekler": [
+     "Buzlu suda",
+     "Sıcak suda",
+     "Musluk suyunda"
+    ],
+    "dogru": 1,
+    "ipucu": "Bilgi kartının ilk cümlesine bak.",
+    "aciklama": "Sıcaklık arttıkça çözünme hızı artar. (s. 87)"
+   }
+  },
+  {
+   "ad": "Bağımsız ve Bağımlı Değişken",
+   "renk": "#7a4fd0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12' y='24' width='96' height='28' rx='8' fill='#ff7a4d'/><text x='60' y='42' text-anchor='middle' font-family='sans-serif' font-size='10.5' fill='#f5f6fa' font-weight='700'>ben değiştiririm</text><path d='M60 55 V66 M55 62 L60 67 L65 62' stroke='#ffd166' stroke-width='2.5' fill='none' stroke-linecap='round'/><rect x='12' y='70' width='96' height='28' rx='8' fill='#2f9e6e'/><text x='60' y='88' text-anchor='middle' font-family='sans-serif' font-size='10.5' fill='#f5f6fa' font-weight='700'>sonucu ölçerim</text></svg>",
+   "aciklama": "Deneyde bizim değiştirdiğimiz şeye bağımsız değişken denir. Ondan etkilenen sonuca bağımlı değişken denir.",
+   "ek": "Örneğin suyun sıcaklığını değiştirip çözünme hızını ölçeriz. Sıcaklık bağımsız, çözünme hızı bağımlı değişkendir.",
+   "akilda": "Değiştirdiğim ve ölçtüğüm",
+   "soru": {
+    "soru": "Bağımsız değişken hangisidir?",
+    "secenekler": [
+     "Bizim değiştirdiğimiz şey",
+     "Ölçtüğümüz sonuç",
+     "Hep aynı kalan şey"
+    ],
+    "dogru": 0,
+    "ipucu": "Bilgi kartının ilk cümlesine bak.",
+    "aciklama": "Deneyde değiştirilen değişken bağımsız değişkendir. (s. 86)"
+   }
+  },
+  {
+   "ad": "Kontrol Edilen Değişken",
+   "renk": "#1d6fa3",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='18' y='48' width='32' height='34' rx='4' fill='#5ab4f0' opacity='.75'/><path d='M16 34 V78 Q16 84 22 84 H46 Q52 84 52 78 V34' fill='none' stroke='#dfe6ff' stroke-width='2.5' stroke-linecap='round'/><rect x='70' y='48' width='32' height='34' rx='4' fill='#5ab4f0' opacity='.75'/><path d='M68 34 V78 Q68 84 74 84 H98 Q104 84 104 78 V34' fill='none' stroke='#dfe6ff' stroke-width='2.5' stroke-linecap='round'/><text x='34' y='70' text-anchor='middle' font-family='sans-serif' font-size='10' fill='#fff' font-weight='700'>60 ml</text><text x='86' y='70' text-anchor='middle' font-family='sans-serif' font-size='10' fill='#fff' font-weight='700'>60 ml</text><text x='60' y='64' text-anchor='middle' font-family='sans-serif' font-size='16' fill='#ffd166' font-weight='700'>=</text><text x='60' y='106' text-anchor='middle' font-family='sans-serif' font-size='11' fill='#ffd166' font-weight='700'>aynı kalır</text></svg>",
+   "aciklama": "Deney boyunca aynı tuttuğumuz şeylere kontrol edilen değişken denir.",
+   "ek": "Her bardakta su ve şeker miktarı eşit olmalıdır. Böylece sonucu hangi etkenin değiştirdiğini anlarız.",
+   "akilda": "Her bardakta eşit",
+   "soru": {
+    "soru": "Kontrol edilen değişken deney boyunca nasıl olmalı?",
+    "secenekler": [
+     "Sürekli artmalı",
+     "Rastgele değişmeli",
+     "Aynı kalmalı"
+    ],
+    "dogru": 2,
+    "ipucu": "Bilgi kartında “aynı” kelimesini bul.",
+    "aciklama": "Kontrol edilen değişkenler bütün bardaklarda aynı tutulur. (s. 86)"
+   }
+  }
+ ],
+ "gruplar": [
+  {
+   "soru": "Hangisi hangi gruba girer?",
+   "kutular": [
+    {
+     "etiket": "Çözünmeyi hızlandırabilir",
+     "uyeler": [
+      "Temas Yüzeyi",
+      "Karıştırma",
+      "Sıcaklık"
+     ]
+    },
+    {
+     "etiket": "Deneydeki değişken türü",
+     "uyeler": [
+      "Bağımsız ve Bağımlı Değişken",
+      "Kontrol Edilen Değişken"
+     ]
+    }
+   ]
+  }
+ ],
+ "akildaKalsin": [
+  "Çözünme hızı, birim zamanda ne kadar madde çözündüğünü anlatır.",
+  "Toz şeker, küp şekerden hızlı çözünür: temas yüzeyi daha büyüktür.",
+  "Karıştırmak çözünmeyi hızlandırır.",
+  "Sıcaklık arttıkça çözünme hızı artar.",
+  "Deneyde değiştirdiğimiz bağımsız, ölçtüğümüz bağımlı değişkendir.",
+  "Kontrollü deneyde yalnız bir şey değiştirilir, ötekiler aynı kalır."
+ ],
+ "sorular": [
+  {
+   "soru": "Eşit miktarda iki madde aynı bardak büyüklüğünde suda çözünüyor. Hangisinin çözünme hızı daha büyüktür?",
+   "secenekler": [
+    "Uzun sürede çözünenin",
+    "Daha kısa sürede çözünenin",
+    "İkisi de aynıdır"
+   ],
+   "dogru": 1,
+   "ipucu": "Hızlı olan işini daha çabuk bitirir.",
+   "aciklama": "Miktar aynıysa daha kısa sürede çözünenin çözünme hızı büyüktür. (s. 85)",
+   "kavram": "Çözünme Hızı"
+  },
+  {
+   "soru": "Hangi şeker aynı sıcaklıktaki suda en hızlı çözünür?",
+   "secenekler": [
+    "Pudra şekeri",
+    "Küp şeker",
+    "Toz şeker"
+   ],
+   "dogru": 0,
+   "ipucu": "Tanecikleri en küçük olanın suya değen yüzeyi en büyüktür.",
+   "aciklama": "Tanecikler küçüldükçe temas yüzeyi büyür ve çözünme hızlanır. (s. 84, 86)",
+   "kavram": "Temas Yüzeyi"
+  },
+  {
+   "soru": "Tuz tanelerini ezip suya atmak çözünmeyi neden hızlandırır?",
+   "secenekler": [
+    "Suyu ısıttığı için",
+    "Tuzu artırdığı için",
+    "Temas yüzeyini büyüttüğü için"
+   ],
+   "dogru": 2,
+   "ipucu": "Ezince taneler küçülür. Suya değen bölüm nasıl değişir?",
+   "aciklama": "Küçük tanelerin suya değen yüzeyi daha büyüktür. (s. 84, 86)",
+   "kavram": "Temas Yüzeyi"
+  },
+  {
+   "soru": "Aynı sıcaklıkta iki bardak suya birer küp şeker atıldı. Yalnız birincisi karıştırıldı. Ne olur?",
+   "secenekler": [
+    "Birincisindeki önce çözünür",
+    "İkincisindeki önce çözünür",
+    "İkisi de çözünmez"
+   ],
+   "dogru": 0,
+   "ipucu": "Kaşığın çözünmeye etkisini hatırla.",
+   "aciklama": "Karıştırmak çözünmeyi hızlandırır. (s. 86)",
+   "kavram": "Karıştırma"
+  },
+  {
+   "soru": "Limonatasındaki şekerin daha yavaş çözündüğünü gören Ela ne yapmış olabilir?",
+   "secenekler": [
+    "Suyu ısıtmıştır",
+    "Soğuk su kullanmıştır",
+    "Daha çok karıştırmıştır"
+   ],
+   "dogru": 1,
+   "ipucu": "Hangisi çözünmeyi hızlandırmaz?",
+   "aciklama": "Sıcaklık azalınca çözünme yavaşlar; ısıtmak ve karıştırmak ise hızlandırır. (s. 86–87)",
+   "kavram": "Sıcaklık"
+  },
+  {
+   "soru": "Karıştırmanın çözünme hızına etkisi araştırılıyor. Bağımlı değişken hangisidir?",
+   "secenekler": [
+    "Karıştırma",
+    "Su miktarı",
+    "Çözünme hızı"
+   ],
+   "dogru": 2,
+   "ipucu": "Deneyde neyin sonucu ölçülüyor?",
+   "aciklama": "Ölçülen sonuç çözünme hızıdır; bağımlı değişken odur. (s. 85–86)",
+   "kavram": "Bağımsız ve Bağımlı Değişken"
+  },
+  {
+   "soru": "Bir bardakta 10 °C, ötekinde 50 °C su var; öteki her şey aynı. Bağımsız değişken nedir?",
+   "secenekler": [
+    "Suyun sıcaklığı",
+    "Şekerin miktarı",
+    "Çözünme hızı"
+   ],
+   "dogru": 0,
+   "ipucu": "İki bardakta farklı olan ne?",
+   "aciklama": "İki bardakta yalnız sıcaklık farklıdır; değiştirilen odur. (s. 86–87)",
+   "kavram": "Bağımsız ve Bağımlı Değişken"
+  },
+  {
+   "soru": "Temas yüzeyinin etkisi araştırılacak. İki bardakta hangisi aynı olmalı?",
+   "secenekler": [
+    "Yalnız şekerin toz ya da küp olması",
+    "Su miktarı, sıcaklık ve şeker miktarı",
+    "Hiçbiri aynı olmamalı"
+   ],
+   "dogru": 1,
+   "ipucu": "Yalnız araştırdığın şey farklı olmalı.",
+   "aciklama": "Temas yüzeyi dışındaki her şey aynı tutulur. (s. 86)",
+   "kavram": "Kontrol Edilen Değişken"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
