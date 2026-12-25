@@ -147,3 +147,4 @@ IZLE = {
         "Doğal Denge": {"bolum": 3, "kadar": 5, "vurgu": ["oklar"], "klip": [1, 6]},
     },
 }
+IZLE["sesHazir"] = True   # Kemal animasyonu onayladı (25 Aralık 2026)

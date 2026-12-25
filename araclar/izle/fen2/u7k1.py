@@ -119,3 +119,4 @@ IZLE = {
         "Besin Ağı": {"bolum": 3, "kadar": 5, "vurgu": ["z1", "z2", "z3", "z4"], "klip": [1, 5]},
     },
 }
+IZLE["sesHazir"] = True   # Kemal animasyonu onayladı (25 Aralık 2026)
