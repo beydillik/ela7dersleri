@@ -292,6 +292,9 @@ S6 = (
 
 IZLE = {
     "baslik": "Sanat, Günlük Hayat, Vakıflar ve Ahilik",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 2, "c": "Mehter Takımı {ordunun|loncaların} resmî müzik topluluğuydu."},
+            {"i": 5, "c": "Ahilik Ahi Evran'ın kurduğu meslek ve ahlak örgütüdür; yerini {loncalara|vakıflara} bıraktı."}],
     "bolumler": [
         {
             "baslik": "Sanat ve mimari",
@@ -313,6 +316,7 @@ IZLE = {
                  "kapa": ["katki"], "vurgu": ["sel"], "isaret": "sel"},
             ],
             "ozet": [1, 3, 4],
+            "ara": {"sonra": 3, "soru": "İnsanların su aldığı yapı hangisi? Dokun.", "hedef": "y-cesme", "dokun": ["y-cami", "y-kopru", "y-kerv", "y-cesme"]},
             "sor": {"soru": "Osmanlı sanatı hangi etkileri taşır?",
                     "secenekler": ["Yalnız Doğu etkilerini", "Hem Doğu hem Batı etkilerini"], "dogru": 1,
                     "ipucu": "Osmanlı sanatının özgün kimliğinden söz eden cümleleri hatırla."},
@@ -339,6 +343,7 @@ IZLE = {
                  "vurgu": ["mehter"], "isaret": "mehter"},
             ],
             "ozet": [0, 1, 4],
+            "ara": {"sonra": 3, "soru": "Tarihî olayların resmedildiği sanat hangisi? Dokun.", "hedef": "ss-min", "dokun": ["ss-cini", "ss-tez", "ss-min", "ss-hat"], "gizle": ["gunluk"]},
             "sor": {"soru": "Hat sanatı özellikle nerede kullanıldı?",
                     "secenekler": ["Kur'an-ı Kerim ve resmî belgelerin yazımında", "Kumaşların boyanmasında"], "dogru": 0,
                     "ipucu": "Güzel yazı yazma sanatından söz eden cümleyi hatırla."},
@@ -367,6 +372,7 @@ IZLE = {
                  "kapa": ["yay", "yk"], "vurgu": ["bedesten", "koy", "oba"], "isaret": "koy"},
             ],
             "ozet": [1, 4, 7],
+            "ara": {"sonra": 6, "soru": "Halkın çoğu nerede yaşıyordu? Dokun.", "hedef": "koy", "dokun": ["koy", "bedesten", "oba"]},
             "sor": {"soru": "Konargöçer topluluklar nasıl yaşardı?",
                     "secenekler": ["Bedestende ticaret yaparak", "Yaylak ve kışlak arasında gidip gelerek hayvancılıkla"], "dogru": 1,
                     "ipucu": "Konargöçer topluluklardan söz eden cümleyi hatırla."},
@@ -395,6 +401,7 @@ IZLE = {
                  "ac": ["med"], "vurgu": ["med"], "isaret": "med"},
             ],
             "ozet": [0, 5, 7],
+            "ara": {"sonra": 2, "soru": "Bağışlanan maldan kimler yararlandı? Dokun.", "hedef": "toplum", "dokun": ["bagis", "toplum"]},
             "sor": {"soru": "Vakıf sistemi sayesinde hizmetler nasıl sürdürüldü?",
                     "secenekler": ["Devlet hazinesine yük olmadan", "Halktan ek vergi alınarak"], "dogru": 0,
                     "ipucu": "Vakıf eserlerinin yüzyıllarca ayakta kalmasından söz eden cümleyi hatırla."},
@@ -421,6 +428,7 @@ IZLE = {
                  "kapa": ["kurallar", "baci"], "vurgu": ["evran", "atolye"], "isaret": "evran"},
             ],
             "ozet": [0, 2, 5],
+            "ara": {"sonra": 4, "soru": "Esnafın yetiştirildiği yer hangisi? Dokun.", "hedef": "atolye", "dokun": ["atolye", "evran", "baci"]},
             "sor": {"soru": "Bacıyan-ı Rum sayesinde ne sağlandı?",
                     "secenekler": ["Çocukların okula gitmesi", "Kadınların da meslek sahibi olması"], "dogru": 1,
                     "ipucu": "Anadolu Bacılarından söz eden cümleyi hatırla."},
@@ -449,6 +457,7 @@ IZLE = {
                  "kapa": ["yeter"], "vurgu": ["tas"], "isaret": "tas"},
             ],
             "ozet": [2, 3, 7],
+            "ara": {"sonra": 3, "soru": "Ticarete sonradan katılanlar hangileri? Dokun.", "hedef": "yeni", "dokun": ["ahi", "yeni", "lonca"]},
             "sor": {"soru": "Sadaka Taşı'ndan para alan ihtiyaç sahipleri ne kadar alırdı?",
                     "secenekler": ["Ertesi günün ekmek parasına yetecek kadar", "Taştaki paranın hepsini"], "dogru": 0,
                     "ipucu": "İhtiyacı olanların camiden en son çıktığını söyleyen cümleyi hatırla."},

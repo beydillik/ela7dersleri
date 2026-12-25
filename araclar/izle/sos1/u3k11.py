@@ -234,6 +234,9 @@ S6 = (
 
 IZLE = {
     "baslik": "Osmanlı'da Eğitim ve Hukuk",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 1, "c": "Enderun Mektebi saray içinde {yönetici|eczacı} yetiştirdi."},
+            {"i": 4, "c": "Osmanlı hukuku Şer'i ve Örfi Hukuk olarak ikiye ayrılır; adaleti {kadılar|yeniçeriler} yürüttü."}],
     "bolumler": [
         {
             "baslik": "Sıbyan mektebi",
@@ -257,6 +260,7 @@ IZLE = {
                  "kapa": ["uygula"], "vurgu": ["hoca"], "isaret": "hoca"},
             ],
             "ozet": [2, 3, 4],
+            "ara": {"sonra": 4, "soru": "Okula giden kız öğrenci hangisi? Dokun.", "hedef": "kiz", "dokun": ["kiz", "hoca", "sinif"], "gizle": ["kizk"]},
             "sor": {"soru": "Çocuklar sıbyan mektebinde yaklaşık ne kadar süre eğitim görürdü?",
                     "secenekler": ["Üç-dört yıl kadar", "On yıl kadar"], "dogru": 0,
                     "ipucu": "Çocukların okula başlama yaşından söz eden cümleyi hatırla."},
@@ -281,6 +285,7 @@ IZLE = {
                  "kapa": ["end-k"], "ac": ["l-sib"], "vurgu": ["b-sib", "b-end"], "isaret": "b-sib"},
             ],
             "ozet": [1, 2, 4],
+            "ara": {"sonra": 4, "soru": "Enderun Mektebi hangisi? Dokun.", "hedef": "b-end", "dokun": ["b-sib", "b-med", "b-end"]},
             "sor": {"soru": "Matematik, astronomi ve tıp gibi derslerin de okutulduğu okula dokun.",
                     "hedef": "b-med", "ad": "Medrese",
                     "ipucu": "Matematik ve astronomi gibi derslerden söz eden cümleyi hatırla."},
@@ -309,6 +314,7 @@ IZLE = {
                  "kapa": ["diger"], "vurgu": ["ilk", "rus", "ida", "dar"], "isaret": "dar"},
             ],
             "ozet": [1, 4, 6],
+            "ara": {"sonra": 5, "soru": "Bugünkü İstanbul Üniversitesi hangisiydi? Dokun.", "hedef": "dar", "dokun": ["ilk", "rus", "ida", "dar"], "gizle": ["dar-k"]},
             "sor": {"soru": "Kimsesiz çocuklara eğitim vermek için hangi okul açıldı?",
                     "secenekler": ["Sanayi-i Nefise Mektebi", "Darüşşafaka"], "dogru": 1,
                     "ipucu": "Öğretmen okullarıyla birlikte anılan okuldan söz eden cümleyi hatırla."},
@@ -335,6 +341,7 @@ IZLE = {
                  "kapa": ["okullar"], "vurgu": ["lonca"], "isaret": "lonca"},
             ],
             "ozet": [1, 4, 6],
+            "ara": {"sonra": 5, "soru": "İlaç hazırlayanlar hangi okulda yetişti? Dokun.", "hedef": "ms-ecz", "dokun": ["ms-tel", "ms-ecz", "ms-den"]},
             "sor": {"soru": "Hâkim yetiştirmek amacıyla hangi okul açıldı?",
                     "secenekler": ["Mekteb-i Hukuk-ı Şâhâne", "Telgraf Mektebi"], "dogru": 0,
                     "ipucu": "Hâkim yetiştirmek için açılan okuldan söz eden cümleyi hatırla."},
@@ -361,6 +368,7 @@ IZLE = {
                  "kapa": ["duzen", "kanun"], "vurgu": ["seri", "orfi"], "isaret": "seri"},
             ],
             "ozet": [1, 2, 3],
+            "ara": {"sonra": 3, "soru": "Davaya bakan görevli hangisi? Dokun.", "hedef": "kadi", "dokun": ["kadi", "taraf"]},
             "sor": {"soru": "Osmanlı mahkemelerinde Müslüman ve gayrimüslim tebaaya nasıl davranılması esas alındı?",
                     "secenekler": ["Yalnız Müslümanların davalarına bakılması", "İnançlarına göre adaletli davranılması"], "dogru": 1,
                     "ipucu": "Kadıların yürüttüğü mahkemelerden söz eden cümleyi hatırla."},
@@ -385,6 +393,7 @@ IZLE = {
                  "kapa": ["hak"], "vurgu": ["anayasa"], "isaret": "anayasa"},
             ],
             "ozet": [1, 3, 4],
+            "ara": {"sonra": 3, "soru": "Medeni kanun niteliğindeki ilk metin hangisi? Dokun.", "hedef": "mecelle", "dokun": ["mecelle", "acp"], "gizle": ["madde"]},
             "sor": {"soru": "Mecelle'deki “Berâet-i zimmet asıldır.” maddesi ne anlama gelir?",
                     "secenekler": ["Asıl olan suçsuzluktur", "Asıl olan cezalandırmaktır"], "dogru": 0,
                     "ipucu": "Mecelle'deki maddeden söz eden cümleyi hatırla."},

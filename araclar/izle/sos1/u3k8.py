@@ -149,6 +149,7 @@ S2 = (
     + lbl("e-fra", PE(2.5, 46.6)[0], PE(2.5, 46.6)[1] + 4, ["Fransa"], boy=11, renk="#fff")
     + kutu("rapor", 204, 30, 188, ["Avrupa'daki gelişmeler", "bilim · kültür · teknik", "→ rapor et"], renk="#ffd166", boy=10.5)
     + kutu("tani", 204, 30, 188, ["Osmanlı yöneticileri", "Batı'daki ilerlemeleri", "yakından tanıdı"], renk="#b8ffd6", boy=10.5)
+    + lbl("c-harita", 8, 294, ["Harita çok sadeleştirilmiştir."], boy=9, renk="#c9d3f2", kalin=False, gizli=False, anc="start")
     # İstanbul'da imar (başta görünür; haritanın üstünü örter)
     + "<g id='imar'><rect width='400' height='300' rx='22' fill='#24305a'/><rect y='226' width='400' height='74' fill='#3a6b3a'/>"
     + "<g id='kutup' class='iz-gizli'>" + kutuphane(56, 226, 1.3) + yazi(56, 244, "kütüphane", boy=10) + "</g>"
@@ -160,7 +161,6 @@ S2 = (
     + kutu("nev", 12, 34, 220, ["Muşkara yeniden imar edildi", "→ Nevşehir"], renk="#b8ffd6", boy=10.5)
     + "</g>"
     + bant("İMAR VE AVRUPA İLE İLİŞKİLER")
-    + lbl("c-harita", 8, 294, ["Harita çok sadeleştirilmiştir."], boy=9, renk="#c9d3f2", kalin=False, gizli=False, anc="start")
     + "</svg>"
 )
 
@@ -252,6 +252,9 @@ S6 = (
 
 IZLE = {
     "baslik": "Lale Devri ve Nizâm-ı Cedîd",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 2, "c": "1720 Tulumbacılar Ocağı, 1727 ilk Türk {matbaası|elçiliği}."},
+            {"i": 4, "c": "Nizâm-ı Cedîd Ordusu {Avrupa|Yeniçeri} usullerine göre eğitildi."}],
     "bolumler": [
         {
             "baslik": "Lale Devri",
@@ -273,6 +276,7 @@ IZLE = {
                  "kapa": ["imar", "y-ibr"], "vurgu": ["t-bar", "lale"], "isaret": "t-bar"},
             ],
             "ozet": [0, 2, 4],
+            "ara": {"sonra": 4, "soru": "Padişah III. Ahmed hangisi? Dokun.", "hedef": "ahmed", "dokun": ["ahmed", "ibrahim", "lale"], "gizle": ["y-ahmed", "y-ibr"]},
             "sor": {"soru": "Lale Devri'nde Batı örnek alınarak yapılan yenileşme çalışmalarını destekleyen sadrazam kimdi?",
                     "secenekler": ["Yirmisekiz Mehmed Çelebi", "Nevşehirli Damat İbrahim Paşa"], "dogru": 1,
                     "ipucu": "Dönemin sadrazamından söz eden cümleyi hatırla."},
@@ -299,6 +303,7 @@ IZLE = {
                  "kapa": ["elci-ok", "e-fra"], "vurgu": ["tani"], "isaret": "c-ist"},
             ],
             "ozet": [0, 2, 4],
+            "ara": {"sonra": 2, "soru": "III. Ahmed'in adını taşıyan yapı hangisi? Dokun.", "hedef": "cesme", "dokun": ["cesme", "kutup", "kosk", "bahce"]},
             "sor": {"soru": "Yirmisekiz Mehmed Çelebi'nin elçi olarak gönderildiği ülkeye dokun.",
                     "hedef": "r-fra", "ad": "Fransa",
                     "ipucu": "Elçinin hangi ülkeye gittiğinden söz eden cümleyi hatırla."},
@@ -325,6 +330,7 @@ IZLE = {
                  "kapa": ["asi", "y-kitap"], "vurgu": ["matbaa", "tulumba"], "isaret": "matbaa"},
             ],
             "ozet": [0, 3, 5],
+            "ara": {"sonra": 3, "soru": "Kitap basılan yer hangisiydi? Dokun.", "hedef": "matbaa", "dokun": ["matbaa", "kutup", "evler"], "es": {"kitaplar": "matbaa"}, "gizle": ["y-kitap"]},
             "sor": {"soru": "Matbaanın açılmasıyla ne kolaylaştı?",
                     "secenekler": ["Bilgiye erişim kolaylaştı", "Yangınlar daha çabuk söndürüldü"], "dogru": 0,
                     "ipucu": "Matbaanın sağladığı faydadan söz eden cümleyi hatırla."},
@@ -351,6 +357,7 @@ IZLE = {
                  "vurgu": ["nc", "selim"], "isaret": "nc"},
             ],
             "ozet": [0, 4, 5],
+            "ara": {"sonra": 5, "soru": "Padişah hangi alanları düzeltmek istedi? Birine dokun.", "hedef": "alan", "dokun": ["alan", "nc", "selim"]},
             "sor": {"soru": "III. Selim, devletin geleceğini nasıl güvenceye alabileceğine inanıyordu?",
                     "secenekler": ["Yalnız orduyu güçlendirerek", "Kapsamlı bir yenileşme hareketiyle"], "dogru": 1,
                     "ipucu": "Padişahın neye inandığından söz eden cümleyi hatırla."},
@@ -375,6 +382,7 @@ IZLE = {
                  "kapa": ["y-donanma", "tersane"], "vurgu": ["ordu"], "isaret": "ordu"},
             ],
             "ozet": [1, 2, 5],
+            "ara": {"sonra": 3, "soru": "Modern silahlarla donatılan askerler hangileri? Dokun.", "hedef": "ordu", "dokun": ["ordu", "yenic"], "gizle": ["silah"]},
             "sor": {"soru": "Donanmayı güçlendirmek için neler yapıldı?",
                     "secenekler": ["Tersaneler yenilendi, yeni gemiler yapıldı", "Donanma Yeniçeri Ocağı'na bağlandı"], "dogru": 0,
                     "ipucu": "Donanmadan söz eden cümleyi hatırla."},
@@ -399,6 +407,7 @@ IZLE = {
                  "kapa": ["e-tercume", "e-izle"], "vurgu": ["t-egitim", "t-hazine", "t-fab", "t-elci"], "isaret": "selim2"},
             ],
             "ozet": [0, 2, 4],
+            "ara": {"sonra": 3, "soru": "Yeniliklerin parası nereden sağlandı? Dokun.", "hedef": "t-hazine", "dokun": ["t-egitim", "t-hazine", "t-fab"]},
             "sor": {"soru": "Azatlı ve Beykoz'daki fabrikalar hangi amaçla kuruldu?",
                     "secenekler": ["Subay yetiştirmek için", "Yerli üretimi artırmak için"], "dogru": 1,
                     "ipucu": "Kumaş ve kâğıt fabrikalarından söz eden cümleyi hatırla."},

@@ -42,7 +42,7 @@ _memluk = [(36.2, 36.6), (37.0, 36.95), (38.0, 36.9), (38.8, 36.0), (38.6, 34.5)
 _kanuni = [(15.5, 45.2), (17, 46.5), (19.5, 47.8), (22.5, 48.0), (26.5, 47.5), (28.5, 46.8), (30.5, 46.5), (29.7, 45.2), (28.8, 44.5), (28.6, 43.8),
            (28.0, 43.2), (27.8, 42.6), (28.1, 41.6), (29.1, 41.2), (31.4, 41.3), (33.8, 42.0), (35.9, 41.7), (36.5, 41.5), (36.5, 24.0), (25, 24.0),
            (25, 31.6), (22, 36.5), (19.4, 40.4), (19.0, 42.1), (18.1, 42.65), (16.4, 43.5)]
-_osm_bat = [(19.4, 40.4), (19.0, 42.1), (18.1, 42.65), (17.5, 44.5), (19.5, 44.8), (22.5, 44.5), (26.5, 44.2)] + _osm[1:] + [(22.0, 40.4)]
+_osm_bat = [(19.4, 40.4), (19.0, 42.1), (18.1, 42.65), (17.5, 44.5), (19.5, 44.8), (22.5, 44.5), (26.5, 44.2)] + _osm[1:] + [(24.5, 39.0), (24.0, 37.0), (22.0, 36.2), (20.5, 38.5)]   # Yunanistan ve Mora Fatih alanında (u3k1 haritasıyla aynı; 25 Aralık 2026)
 ATLANTIK = [(-10.5, 49.5), (-4.5, 48.5), (-1.2, 46.2), (-1.8, 43.4), (-8.9, 43.3), (-9.3, 38.7), (-8.9, 37.0), (-6.0, 36.2), (-5.6, 36.0),
             (-6.0, 35.8), (-9.5, 30.0), (-10.5, 24.0)]
 
@@ -320,6 +320,9 @@ S6 = (
 
 IZLE = {
     "baslik": "Mısır Seferi ve Preveze",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 0, "c": "Yavuz Sultan Selim 1514'te Çaldıran'da {Safevileri|Memlükleri} yendi."},
+            {"i": 4, "c": "Barbaros 1538'de Preveze'de Haçlı donanmasını {hilal|kare} düzeniyle yendi."}],
     "bolumler": [
         {
             "baslik": "Yavuz ve Memlükler",
@@ -345,6 +348,7 @@ IZLE = {
                  "kapa": ["e-catisma", "baharat", "ok-guney"], "vurgu": ["m-cal"], "isaret": "m-cal"},
             ],
             "ozet": [2, 4, 6],
+            "ara": {"sonra": 3, "soru": "Yavuz önce hangi devletin üzerine gitti? Dokun.", "hedef": "r-safevi", "dokun": ["r-osm", "r-safevi", "r-memluk"], "es": {"m-cal": "r-safevi"}, "gizle": ["ok-guney"]},
             "sor": {"soru": "Memlüklerin yönettiği topraklara dokun.",
                     "hedef": "r-memluk", "ad": "Memlük Devleti",
                     "ipucu": "Memlükler Mısır'ı, Suriye'yi ve Hicaz'ı yönetiyordu; Kahire onlardaydı. Hatırla."},
@@ -371,6 +375,7 @@ IZLE = {
                  "kapa": ["e-misir"], "vurgu": ["m-merci", "m-rida"], "isaret": "m-merci"},
             ],
             "ozet": [3, 4, 6],
+            "ara": {"sonra": 3, "soru": "Dulkadiroğulları Beyliği neresiydi? Dokun.", "hedef": "dulkadir", "dokun": ["dulkadir", "r-osm", "r-memluk"], "es": {"m-turna": "dulkadir"}},
             "sor": {"soru": "Dulkadiroğulları, Osmanlı'ya katılan nasıl bir beylik oldu?",
                     "secenekler": ["İlk Anadolu beyliği", "Son Anadolu beyliği"], "dogru": 1,
                     "ipucu": "Turnadağ Savaşı'ndan söz eden cümleyi hatırla."},
@@ -395,6 +400,7 @@ IZLE = {
                  "kapa": ["e-vergi", "bahar"], "vurgu": ["r-yeni"], "isaret": "kalkan"},
             ],
             "ozet": [0, 2, 4],
+            "ara": {"sonra": 2, "soru": "Osmanlı'ya yeni katılan topraklar hangisi? Dokun.", "hedef": "r-yeni", "dokun": ["r-yeni", "r-osm", "r-safevi"]},
             "sor": {"soru": "Mısır Seferi'nden sonra Osmanlı hâkimiyetinin güçlendiği denize dokun.",
                     "hedef": "d-ak", "ad": "Akdeniz",
                     "ipucu": "Mısır'ın ve Suriye'nin kıyıları hangi denize bakıyor? Hatırla."},
@@ -419,6 +425,7 @@ IZLE = {
                  "kapa": ["etki", "saygin"], "vurgu": ["e-mekke", "e-medine", "topkapi"], "isaret": "topkapi"},
             ],
             "ozet": [0, 2, 5],
+            "ara": {"sonra": 4, "soru": "Kutsal emanetler hangi şehre getirildi? Dokun.", "hedef": "c-ist", "dokun": ["c-ist", "c-kahire"], "gizle": ["emanet", "iz-emanet"]},
             "sor": {"soru": "Osmanlı padişahlarının halife unvanını taşıması neyi artırdı?",
                     "secenekler": ["İslam dünyasındaki etkisini", "Avrupa'daki topraklarını"], "dogru": 0,
                     "ipucu": "Pusula halife unvanından hemen sonra neyin arttığını söyledi. Hatırla."},
@@ -447,6 +454,7 @@ IZLE = {
                  "kapa": ["birlesme", "e-hacli"], "vurgu": ["p-barbaros"], "isaret": "barbaros"},
             ],
             "ozet": [2, 4, 7],
+            "ara": {"sonra": 3, "soru": "Güçlendirilen donanma hangisi? Dokun.", "hedef": "donanma", "dokun": ["donanma", "r-osm", "r-kanuni"], "es": {"r-misir": "r-osm"}},
             "sor": {"soru": "Osmanlı denizlerde üstün olmayı neden önemli buluyordu?",
                     "secenekler": ["Kutsal emanetleri İstanbul'a getirmek için", "Fetihler kalıcı olsun, ticaret yolları güvende olsun diye"], "dogru": 1,
                     "ipucu": "Pusula denizde üstünlük için iki amaç söyledi. O amaçları hatırla."},
@@ -475,6 +483,7 @@ IZLE = {
                  "kapa": ["e-eko"], "ac": ["e-gun"], "vurgu": ["e-gun"], "isaret": "e-gun"},
             ],
             "ozet": [1, 3, 6],
+            "ara": {"sonra": 3, "soru": "Barbaros'un donanması hangisi? Dokun.", "hedef": "osm-hilal", "dokun": ["osm-hilal", "hacli"], "gizle": ["atis"]},
             "sor": {"soru": "Deniz ticaret yollarının güvence altına alınması neye katkı sağladı?",
                     "secenekler": ["Osmanlı ekonomisine", "Mekke ve Medine'nin Osmanlı'ya katılmasına"], "dogru": 0,
                     "ipucu": "Son adımlardan birinde Pusula ticaret yollarının neye katkı sağladığını söyledi. Hatırla."},

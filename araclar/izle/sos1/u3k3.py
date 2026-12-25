@@ -250,7 +250,8 @@ S4 = (
     + "".join(f"<path d='M{146 - d},{138 + d * .2} L{132 - d},200 L{120 - d},{260 + d * .1}' stroke='#5b4a2a' stroke-width='2.6' fill='none'/>" for d in (0, 5, 10))
     + "".join(f"<rect x='{x - 4}' y='{y - 4}' width='8' height='8' fill='#bfae86' stroke='#1b2340' stroke-width='.8'/>" for x, y in ((142, 156), (136, 184), (130, 214), (124, 242))) + "</g>"
     + lbl("e-sur", 70, 150, ["üç katmanlı", "surlar onarıldı"], boy=10.5, renk="#fff")
-    + "<path id='hendek' class='iz-gizli' d='M128,140 L114,200 L102,262' stroke='#5aa9e6' stroke-width='3' fill='none' stroke-dasharray='6 3'/>"
+    + "<g id='hendek' class='iz-gizli'><path d='M128,140 L114,200 L102,262' stroke='#5aa9e6' stroke-width='3' fill='none' stroke-dasharray='6 3'/>"
+    "<path d='M124,140 L110,200 L98,262' stroke='#fff' stroke-opacity='0' stroke-width='14' fill='none'/></g>"
     + lbl("e-hendek", 64, 214, ["hendekler", "temizlendi"], boy=10.5, renk="#bfe3ff")
     + "<path id='y-hacli' d='M60,292 L176,262' fill='none' stroke='none'/>"
     + "<g id='hacli' class='iz-gizli' transform='translate(60 292)'>" + kadirga(.75, "#f4f6fb") + "</g>"
@@ -305,7 +306,7 @@ _DU = ["≈1000 yıllık Doğu Roma yıkıldı", "İslam dünyasında saygınlı
 
 def kart(id_, x, y, w, s, renk):
     return (f"<g id='{id_}' class='iz-gizli'><rect x='{x}' y='{y}' width='{w}' height='30' rx='8' fill='{renk}' fill-opacity='.22' stroke='{renk}'/>"
-            f"<text x='{x + 8}' y='{y + 19}' fill='#fff' font-size='10.5' font-weight='700'>{s}</text></g>")
+            f"<text x='{x + 8}' y='{y + 19}' fill='#fff' font-size='{9 if len(s) > 34 else 10.5}' font-weight='700'>{s}</text></g>")
 
 
 S6 = (
@@ -325,6 +326,9 @@ S6 = (
 
 IZLE = {
     "baslik": "İstanbul'un fethi",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 3, "c": "Doğu Roma surları onardı, Haliç'e {zincir|köprü} çekti."},
+            {"i": 4, "c": "Gemiler {karadan|denizden} Haliç'e indirildi; 53 günlük kuşatmayla şehir 29 Mayıs 1453'te fethedildi."}],
     "bolumler": [
         {
             "baslik": "II. Mehmed",
@@ -348,6 +352,7 @@ IZLE = {
                  "kapa": ["e-merak", "e-kultur"], "vurgu": ["e-1451", "ist"], "isaret": "e-1451"},
             ],
             "ozet": [0, 3, 5],
+            "ara": {"sonra": 4, "soru": "Sahn-ı Seman Medreseleri hangisi? Dokun.", "hedef": "sahn", "dokun": ["sahn", "merak", "diller"]},
             "sor": {"soru": "II. Mehmed'in Arapça, Farsça, Yunanca ve İtalyanca öğrenmesi neyi gösterir?",
                     "secenekler": ["Farklı kültürleri tanımak istediğini", "Denizciliğe ilgi duyduğunu"], "dogru": 0,
                     "ipucu": "Pusula dilleri anlatırken II. Mehmed'in neyi tanımaya çalıştığını söyledi. Hatırla."},
@@ -372,6 +377,7 @@ IZLE = {
                  "kapa": ["hadis", "e-dini", "e-avr"], "vurgu": ["c-ist"], "isaret": "c-ist"},
             ],
             "ozet": [1, 2, 5],
+            "ara": {"sonra": 4, "soru": "Kışkırtılan Türk beylikleri hangileri? Birine dokun.", "hedef": "bey1", "dokun": ["bey1", "roma", "osm-a"], "es": {"bey2": "bey1", "osm-b": "osm-a"}},
             "sor": {"soru": "Hazreti Muhammed'in İstanbul'un fethedileceğini müjdelemesi fethin hangi nedenidir?",
                     "secenekler": ["Ekonomik neden", "Dinî neden"], "dogru": 1,
                     "ipucu": "Pusula hadisin fetih için nasıl bir dayanak olduğunu söyledi. Hatırla."},
@@ -400,6 +406,7 @@ IZLE = {
                  "kapa": ["e-kusatma", "e-sahi", "y-anadolu", "y-avrupa"], "vurgu": ["ordu", "filo"], "isaret": "filo"},
             ],
             "ozet": [3, 6, 7],
+            "ara": {"sonra": 6, "soru": "Urban'a döktürülen silah hangisi? Dokun.", "hedef": "o-top", "dokun": ["o-top", "kusatma", "ordu"]},
             "sor": {"soru": "Daha önce Yıldırım Bayezid'in yaptırdığı hisara dokun.",
                     "hedef": "h-anadolu", "ad": "Anadolu Hisarı",
                     "ipucu": "Rumeli Hisarı sonradan, eski hisarın karşısına yapıldı. Eski hisarın adını hatırla."},
@@ -427,6 +434,7 @@ IZLE = {
                  "kapa": ["e-grej", "hacli"], "vurgu": ["sur3", "zincir"], "isaret": "zincir"},
             ],
             "ozet": [1, 3, 6],
+            "ara": {"sonra": 4, "soru": "Surların çevresindeki hendek hangisi? Dokun.", "hedef": "hendek", "dokun": ["hendek", "sur3", "asker"]},
             "sor": {"soru": "Doğu Roma Avrupa'dan askerî yardım isteyince ne oldu?",
                     "secenekler": ["Büyük bir Haçlı ordusu geldi", "Şehre az sayıda Haçlı askeri geldi"], "dogru": 1,
                     "ipucu": "Pusula Avrupa'dan gelen yardımın büyük mü küçük mü olduğunu söyledi. Hatırla."},
@@ -455,6 +463,7 @@ IZLE = {
                  "kapa": ["e-29", "rota", "ates"], "ac": ["fetih", "e-53"], "vurgu": ["fetih"], "isaret": "e-53"},
             ],
             "ozet": [2, 4, 5],
+            "ara": {"sonra": 5, "soru": "Gemiler nereye indirildi? Dokun.", "hedef": "halic", "dokun": ["halic", "galata", "sehir"], "es": {"filo-k": "halic"}, "gizle": ["gece"]},
             "sor": {"soru": "Gemiler karadan yürütülürken önünden geçtikleri surlara dokun.",
                     "hedef": "galata", "ad": "Galata surları",
                     "ipucu": "Pusula gemilerin hangi surların önünden geçtiğini adıyla söyledi. Hatırla."},
@@ -477,6 +486,7 @@ IZLE = {
                  "kapa": ["c0", "c1", "c2", "c3", "e-balkan", "d0", "d1", "d2", "d3", "d4"], "ac": ["ozet"], "vurgu": ["ozet"], "isaret": "ozet"},
             ],
             "ozet": [1, 4, 6],
+            "ara": {"sonra": 4, "soru": "Ticaretle ilgili sonuç hangisi? Dokun.", "hedef": "c3", "dokun": ["c0", "c1", "c2", "c3"]},
             "sor": {"soru": "Büyük topların surları yıkabilmesi Avrupa'da neyi zayıflattı?",
                     "secenekler": ["Feodal sistemi", "Rönesans'ı"], "dogru": 0,
                     "ipucu": "Pusula topların surları yıkabilmesinin Avrupa'daki bir düzeni zayıflattığını söyledi. O düzenin adını hatırla."},

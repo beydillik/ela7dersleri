@@ -274,6 +274,9 @@ S6 = (
 
 IZLE = {
     "baslik": "Rönesans, Reform ve Aydınlanma",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 1, "c": "Matbaa kitapları {çoğalttı|azalttı}; bilgiye ulaşmak kolaylaştı."},
+            {"i": 5, "c": "Osmanlı askerî ve teknik {ıslahatlar|keşifler} yaptı ama bunlar kalıcı olamadı."}],
     "bolumler": [
         {
             "baslik": "Rönesans",
@@ -297,6 +300,7 @@ IZLE = {
                  "kapa": ["bilgin"], "vurgu": ["r-ita"], "isaret": "e-ita"},
             ],
             "ozet": [1, 3, 5],
+            "ara": {"sonra": 3, "soru": "Rönesans İtalya'dan nereye yayıldı? Birine dokun.", "hedef": "r-fra", "dokun": ["r-fra", "r-ita"], "es": {"r-alm": "r-fra", "r-ing": "r-fra"}, "gizle": ["yayil", "o1", "o2", "o3"]},
             "sor": {"soru": "İstanbul'un fethi Rönesans'a nasıl katkı sağladı?",
                     "secenekler": ["Avrupalılara yeni ticaret yolları açıldı", "Doğu Roma'dan kaçan bilim insanları eserler getirdi"], "dogru": 1,
                     "ipucu": "İstanbul'un fethinden söz eden cümleyi hatırla."},
@@ -325,6 +329,7 @@ IZLE = {
                  "kapa": ["sanat", "zemin"], "vurgu": ["hum", "deney"], "isaret": "hum"},
             ],
             "ozet": [3, 4, 7],
+            "ara": {"sonra": 4, "soru": "Ünlü sanatçılar hangi kartta? Dokun.", "hedef": "sanat", "dokun": ["sanat", "bilim", "deney", "hum"]},
             "sor": {"soru": "Rönesans hangi gelişmelere zemin hazırladı?",
                     "secenekler": ["İstanbul'un fethine ve coğrafi keşiflere", "Reform hareketlerine ve Aydınlanma Çağı'na"], "dogru": 1,
                     "ipucu": "Rönesans'ın sonuçlarını sayarken söylenen son cümleyi hatırla."},
@@ -353,6 +358,7 @@ IZLE = {
                  "kapa": ["e-yoksul"], "vurgu": ["kilise"], "isaret": "kilise"},
             ],
             "ozet": [0, 5, 6],
+            "ara": {"sonra": 5, "soru": "Kişinin dinden çıkarılmasını gösteren hangisi? Dokun.", "hedef": "aforoz", "dokun": ["aforoz", "enterdi", "endul"]},
             "sor": {"soru": "Bir bölge halkının dinî haklardan mahrum bırakılmasını gösteren resme dokun.",
                     "hedef": "enterdi", "ad": "Enterdi",
                     "ipucu": "Bu uygulama tek bir kişiyi değil, bir yerde yaşayan herkesi etkiliyordu. Hatırla."},
@@ -381,6 +387,7 @@ IZLE = {
                  "kapa": ["s3", "r-fra", "r-ing", "yayil"], "vurgu": ["e-wit", "bildiri"], "isaret": "e-wit"},
             ],
             "ozet": [2, 4, 6],
+            "ara": {"sonra": 4, "soru": "Martin Luther hangi ülkedeydi? Dokun.", "hedef": "r-alm", "dokun": ["r-alm", "r-fra", "r-ing"], "gizle": ["yayil", "o1", "o2", "o3"]},
             "sor": {"soru": "Luther'in düşünceleri özellikle hangi ülkelerde etkili oldu?",
                     "secenekler": ["İspanya ve Portekiz'de", "Fransa ve İngiltere'de"], "dogru": 1,
                     "ipucu": "Luther'in düşüncelerinin etkili olduğu ülkeler haritada renklenmişti. Hatırla."},
@@ -407,6 +414,7 @@ IZLE = {
                  "kapa": ["sanayi", "e-alan"], "vurgu": ["yol3"], "isaret": "yol3"},
             ],
             "ozet": [1, 2, 5],
+            "ara": {"sonra": 4, "soru": "Döneme yön veren düşünürler hangileri? Dokun.", "hedef": "kisiler", "dokun": ["kisiler", "yol3"]},
             "sor": {"soru": "Akılcı ve deneysel düşüncenin teknik araçlara uygulanması hangi gelişmenin temellerinden biri oldu?",
                     "secenekler": ["Sanayi İnkılabı'nın", "Reform hareketlerinin"], "dogru": 0,
                     "ipucu": "Aydınlanma'nın sonuçlarını sayan cümleleri hatırla."},
@@ -435,6 +443,7 @@ IZLE = {
                  "kapa": ["hacli", "ilerle"], "vurgu": ["islahat"], "isaret": "islahat"},
             ],
             "ozet": [1, 3, 6],
+            "ara": {"sonra": 4, "soru": "Osmanlı'yı doğrudan etkilemeyen hangisiydi? Dokun.", "hedef": "k-ref", "dokun": ["k-ron", "k-ref", "k-ayd"], "gizle": ["baris", "hacli", "takip"]},
             "sor": {"soru": "Avrupa'daki mezhep savaşları Osmanlı Devleti'ni nasıl etkiledi?",
                     "secenekler": ["Yeni bir Haçlı birliğinin kurulmasını bir süre engelledi", "Osmanlı topraklarında da mezhep savaşları başlattı"], "dogru": 0,
                     "ipucu": "Mezhep savaşlarından söz eden cümleyi hatırla."},

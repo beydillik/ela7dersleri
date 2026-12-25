@@ -157,7 +157,8 @@ S4 = (
     + urun(-9, -20, "#c99a06") + urun(0, -24, "#e03131") + urun(9, -20, "#e9c23b", "kare") + "</g>"
     + "<g id='atlas' class='iz-gizli'>" + "".join(f"<circle cx='{PW(lo, la)[0]:.1f}' cy='{PW(lo, la)[1]:.1f}' r='4' fill='#b8ffd6' stroke='#1b2340' stroke-width='1'/>"
                                                  for lo, la in ((-9.1, 38.7), (-6, 36.5), (-1.5, 47), (4.5, 52), (-3, 50.5))) + "</g>"
-    + "<g id='akd-sonuk' class='iz-gizli'><circle cx='" + f"{PW(18, 35)[0]:.1f}' cy='{PW(18, 35)[1]:.1f}'" + " r='14' fill='#1b2340' fill-opacity='.55'/></g>"
+    + "<g id='akd-sonuk' class='iz-gizli'><circle cx='" + f"{PW(18, 35)[0]:.1f}' cy='{PW(18, 35)[1]:.1f}'" + " r='14' fill='#1b2340' fill-opacity='.55'/>"
+    + f"<ellipse cx='{PW(18, 36)[0]:.1f}' cy='{PW(18, 36)[1]:.1f}' rx='{(PW(35, 36)[0] - PW(1, 36)[0]) / 2:.1f}' ry='11' fill='#fff' fill-opacity='0'/></g>"
     + "</g>"
     + bant("AVRUPA İÇİN SONUÇLAR")
     + lbl("e-amerika", 90, 132, ["Amerika kıtası"], boy=11, renk="#ffd166")
@@ -213,7 +214,7 @@ S6 = (
     + "<g id='denizsonuk' class='iz-gizli'>" + f"<path d='{yol_d(PE, KARADENIZ)}' fill='#1b2340' fill-opacity='.5'/><path d='{yol_d(PE, AKDENIZ)}' fill='#1b2340' fill-opacity='.45'/></g>"
     + "</g>"
     + bant("OSMANLI İÇİN SONUÇLAR")
-    + kutu("olumsuz", 8, 34, 140, ["Osmanlı ekonomisi", "olumsuz etkilendi"], renk="#ff9f9f", boy=10.5)
+    + kutu("olumsuz", 8, 34, 122, ["Osmanlı ekonomisi", "olumsuz etkilendi"], renk="#ff9f9f", boy=10.5)
     + lbl("e-yeniyol", 300, 276, ["yeni deniz yolu (gösteriyoruz)"], boy=10, renk="#b8ffd6")
     + lbl("e-onem", 306, 92, ["İpek ve Baharat Yolları", "önemini kaybetti"], boy=10.5, renk="#ff9f9f")
     + lbl("e-ticaret", 104, 200, ["Karadeniz ve Akdeniz ticareti azaldı", "liman şehirleri önemini yitirdi"], boy=10.5, renk="#fff")
@@ -229,6 +230,9 @@ S6 = (
 
 IZLE = {
     "baslik": "Coğrafi Keşifler ve Sömürgecilik",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 3, "c": "Macellan ve Del Cano'nun yolculuğu Dünya'nın {yuvarlak|düz} olduğunu kanıtladı."},
+            {"i": 4, "c": "Avrupa {zenginleşti|yoksullaştı}; yerli halklar ve kültürleri büyük zarar gördü."}],
     "bolumler": [
         {
             "baslik": "Yeni yollar arayışı",
@@ -254,6 +258,7 @@ IZLE = {
                  "kapa": ["kral", "e-merak", "urunler", "e-urun"], "vurgu": ["yeniyol", "r-osm"], "isaret": "yeniyol"},
             ],
             "ozet": [2, 3, 6],
+            "ara": {"sonra": 4, "soru": "Osmanlı'nın kontrol ettiği yollardan birine dokun.", "hedef": "ipek", "dokun": ["ipek", "yeniyol"], "es": {"baharat": "ipek"}},
             "sor": {"soru": "Avrupalı krallar deniz seyahatlerine neden destek verdi?",
                     "secenekler": ["Daha çok zenginleşmek istedikleri için", "Osmanlı ile ticareti artırmak istedikleri için"], "dogru": 0,
                     "ipucu": "Krallardan söz eden cümleyi hatırla."},
@@ -303,6 +308,7 @@ IZLE = {
                  "ac": ["e-kolomb"], "vurgu": ["ada", "yuvarlak"], "isaret": "yuvarlak"},
             ],
             "ozet": [1, 2, 6],
+            "ara": {"sonra": 3, "soru": "Kolomb'un ayak bastığı adalar neresi? Dokun.", "hedef": "ada", "dokun": ["ada", "c-isp", "g-mac"]},
             "sor": {"soru": "Macellan öldürülünce seferi kim tamamladı?",
                     "secenekler": ["Amerigo Vespucci", "Del Cano"], "dogru": 1,
                     "ipucu": "Seferi tamamlayan, Macellan'ın yardımcısıydı. Hatırla."},
@@ -327,6 +333,7 @@ IZLE = {
                  "kapa": ["kilise", "urun"], "vurgu": ["atlas"], "isaret": "e-atlas"},
             ],
             "ozet": [1, 2, 3],
+            "ara": {"sonra": 3, "soru": "Önemini kaybeden ticaret yolları nerede? Dokun.", "hedef": "akd-sonuk", "dokun": ["akd-sonuk", "atlas"], "gizle": ["urun"]},
             "sor": {"soru": "Patates, domates ve kakao Avrupa'ya hangi kıtadan getirildi? Kıtaya dokun.",
                     "hedef": "r-amerika", "ad": "Amerika",
                     "ipucu": "Bu ürünler, denizcilerin okyanusu aşarak ulaştığı yeni topraklardan geldi. Hatırla."},
@@ -351,6 +358,7 @@ IZLE = {
                  "kapa": ["e-goc", "goc"], "vurgu": ["nufus", "e-tehlike"], "isaret": "e-tehlike"},
             ],
             "ozet": [1, 4, 5],
+            "ara": {"sonra": 3, "soru": "Avrupa'dan gelen göçleri gösteren hangisi? Dokun.", "hedef": "goc", "dokun": ["goc", "salgin", "nufus"]},
             "sor": {"soru": "Avrupalılar ele geçirdikleri topraklarda neyi zorla yaymaya başladı?",
                     "secenekler": ["Hristiyanlığı, kendi dillerini ve kültürlerini", "Patates, domates ve mısır tarımını"], "dogru": 0,
                     "ipucu": "Bölümün ilk cümlesini hatırla."},
@@ -375,6 +383,7 @@ IZLE = {
                  "kapa": ["ayricalik", "e-yetmedi"], "vurgu": ["gelir", "sonuk"], "isaret": "gelir"},
             ],
             "ozet": [1, 2, 3],
+            "ara": {"sonra": 2, "soru": "Önemini kaybeden yollardan birine dokun.", "hedef": "ipek", "dokun": ["ipek", "okyanus"], "es": {"baharat": "ipek", "sonuk": "ipek"}},
             "sor": {"soru": "Osmanlı, Avrupalı devletlere ticari ayrıcalıkları neden verdi?",
                     "secenekler": ["Avrupalıların yeni kıtalara ulaşmasına yardım etmek için", "İpek ve Baharat Yollarını yeniden canlandırmak için"], "dogru": 1,
                     "ipucu": "Ayrıcalıklardan söz eden cümleyi hatırla."},

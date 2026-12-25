@@ -112,7 +112,7 @@ S2 = (
     "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='İşçi sınıfı ve ham madde'>" + _ZEMIN
     + "<g id='kent'><rect width='400' height='300' rx='22' fill='#24305a'/><rect y='196' width='400' height='104' fill='#3a4a3a'/>"
     + koy(70, 200, "c-koy") + yazi(70, 222, "kırsal alan", boy=10)
-    + fabrika(300, 196, 1.3) + sehirler(360, 196, .8) + yazi(306, 222, "şehir · fabrika", boy=10)
+    + "<g id='c-sehir'>" + fabrika(300, 196, 1.3) + sehirler(360, 196, .8) + "</g>" + yazi(306, 222, "şehir · fabrika", boy=10)
     + ok(gorunum(0, 400, 0, 300, 0, 400, 0, 300), "goc", [(110, 180), (180, 170), (240, 178)], renk="#ffd166", w=3)
     + "<g id='isci' class='iz-gizli'>" + "".join(kisi(x, 276, "#5c677d", .8, "kep") for x in (230, 256, 282, 308, 334))
     + yazi(282, 294, "işçi sınıfı", "#ffd166", 11) + "</g>"
@@ -241,6 +241,9 @@ S6 = (
 
 IZLE = {
     "baslik": "Sanayi İnkılabı ve Fransız İhtilali",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 2, "c": "Şehirlere göç arttı, {işçi|soylu} sınıfı ortaya çıktı."},
+            {"i": 3, "c": "Ham madde ve pazar ihtiyacı sömürgeciliği {hızlandırdı|yavaşlattı}."}],
     "bolumler": [
         {
             "baslik": "Sanayi İnkılabı",
@@ -262,6 +265,7 @@ IZLE = {
                  "kapa": ["kullanim", "watt"], "ac": ["ing", "atolye", "atolye-sonuk"], "vurgu": ["fabrika"], "isaret": "fabrika"},
             ],
             "ozet": [1, 2, 3],
+            "ara": {"sonra": 3, "soru": "Yerini fabrikaya bırakan yer hangisi? Dokun.", "hedef": "atolye", "dokun": ["atolye", "fabrika"], "es": {"atolye-sonuk": "atolye"}},
             "sor": {"soru": "Buharlı makineler daha sonra nerelerde de kullanılmaya başlandı?",
                     "secenekler": ["Tren, gemi ve dokuma tezgâhlarında", "Pusula ve haritacılıkta"], "dogru": 0,
                     "ipucu": "Buharlı makinelerin fabrika dışında kullanıldığı yerleri sayan cümleyi hatırla."},
@@ -286,6 +290,7 @@ IZLE = {
                  "kapa": ["e-kita"], "vurgu": ["somur"], "isaret": "somur"},
             ],
             "ozet": [1, 3, 5],
+            "ara": {"sonra": 2, "soru": "Göç nereden başladı? Dokun.", "hedef": "c-koy", "dokun": ["c-koy", "c-sehir"], "gizle": ["goc"]},
             "sor": {"soru": "Fabrikalarda çalışma koşulları ağır olunca ne yaşandı?",
                     "secenekler": ["Şehirlerden köylere göç başladı", "Sosyal sorunlar yaşandı"], "dogru": 1,
                     "ipucu": "Çalışma koşullarından söz eden cümleyi hatırla."},
@@ -310,6 +315,7 @@ IZLE = {
                  "kapa": ["issiz", "guc"], "vurgu": ["mal", "kapali"], "isaret": "mal"},
             ],
             "ozet": [1, 3, 5],
+            "ara": {"sonra": 3, "soru": "Ucuz mallar yüzünden kapanan yerler hangileri? Dokun.", "hedef": "carsi", "dokun": ["carsi", "seri", "mal"], "es": {"kapali": "carsi"}},
             "sor": {"soru": "Yerli üretim azalıp imalathaneler kapanınca Osmanlı'da ne arttı?",
                     "secenekler": ["İşsizlik", "Avrupa'ya yapılan satışlar"], "dogru": 0,
                     "ipucu": "Ucuz mallar gelince Osmanlı'da nelerin değiştiğini hatırla."},
@@ -334,6 +340,7 @@ IZLE = {
                  "kapa": ["yenivergi"], "vurgu": ["e-tarih", "bastille"], "isaret": "e-tarih"},
             ],
             "ozet": [2, 4, 5],
+            "ara": {"sonra": 3, "soru": "Uzun savaşlara para harcayan kimdi? Dokun.", "hedef": "kral", "dokun": ["kral", "ayricalik", "halk"], "es": {"savas": "kral"}},
             "sor": {"soru": "Kral On Altıncı Louis ekonomik krizi çözmek için ne yapmak istedi?",
                     "secenekler": ["Yeni bir savaş başlatmak", "Yeni vergiler koymak"], "dogru": 1,
                     "ipucu": "Kralın krizi çözmek için istediği şeyi hatırla."},
@@ -360,6 +367,7 @@ IZLE = {
                  "kapa": ["bagimsiz", "e-imp", "e-yeni"], "vurgu": ["bildirge", "r-fra"], "isaret": "bildirge"},
             ],
             "ozet": [1, 4, 6],
+            "ara": {"sonra": 4, "soru": "İnsanları eşit sayan belge hangisi? Dokun.", "hedef": "bildirge", "dokun": ["bildirge", "milli"]},
             "sor": {"soru": "Milliyetçilik akımı hangi devletlerde bağımsızlık hareketlerine yol açtı?",
                     "secenekler": ["Farklı milletlerin bir arada yaşadığı imparatorluklarda", "Tek bir milletten oluşan devletlerde"], "dogru": 0,
                     "ipucu": "Milliyetçiliğin yol açtığı sonucu anlatan cümleyi hatırla."},
@@ -388,6 +396,7 @@ IZLE = {
                  "kapa": ["amac", "e-zor"], "vurgu": ["f1", "f2", "f3"], "isaret": "f2"},
             ],
             "ozet": [1, 3, 6],
+            "ara": {"sonra": 3, "soru": "Milliyetçi isyanlar nerede çıktı? Dokun.", "hedef": "r-balkan", "dokun": ["r-balkan", "r-osm"], "gizle": ["isyan"]},
             "sor": {"soru": "Osmanlı, Tanzimat, Islahat ve Kanun-i Esasi gibi yenilikleri hangi amaçla yaptı?",
                     "secenekler": ["Yeni sömürgeler kazanmak için", "Devleti bir arada tutmak için"], "dogru": 1,
                     "ipucu": "Tanzimat Fermanı'ndan hemen önce söylenen cümleyi hatırla."},

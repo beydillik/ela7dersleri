@@ -217,7 +217,7 @@ S5 = (
     + "<rect x='14' y='34' width='372' height='200' rx='16' fill='#2c3866'/>"
     + lbl("t-der", 200, 22, ["DERVİŞ VE ABDALLAR"], boy=13, renk="#ffd166", gizli=False)
     + koy2(70, 110, "k0", "#c0563a") + koy2(330, 110, "k1", "#5aa9e6") + koy2(200, 96, "k2", "#b886d9")
-    + "".join(kisi2(x, 200, c, .55) for x, c in ((52, "#c0563a"), (76, "#e9a23b"), (318, "#5aa9e6"), (344, "#8fb85a")))
+    + "<g id='ahali'>" + "".join(kisi2(x, 200, c, .55) for x, c in ((52, "#c0563a"), (76, "#e9a23b"), (318, "#5aa9e6"), (344, "#8fb85a"))) + "</g>"
     + kisi2(200, 214, "#8b5a2b", .95, sapka="kulah", id_="p-dervis", tik=True)
     + kisi2(130, 214, "#4f7cff", .95, sapka="migfer", id_="p-asker", tik=True,
             ek="<path d='M14,-50 L14,2' stroke='#9aa4b8' stroke-width='2'/><path d='M11,-50 L14,-58 L17,-50 Z' fill='#9aa4b8'/>")
@@ -243,6 +243,9 @@ S5 = (
 
 IZLE = {
     "baslik": "Fetih, iskân ve istimalet",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 0, "c": "Fetih: Planlı fetihler devlet politikası oldu; Osmanlı {batıya|güneye}, Doğu Roma ve Balkanlara ilerledi."},
+            {"i": 4, "c": "İstimalet: Halka {adaletli|sert} ve anlayışlı davranarak gönlünü kazanmak."}],
     "bolumler": [
         {
             "baslik": "Fetih politikası",
@@ -266,6 +269,7 @@ IZLE = {
                  "kapa": ["e-eko", "tic"], "ac": ["e-plan"], "vurgu": ["e-plan"], "isaret": "e-plan"},
             ],
             "ozet": [2, 4, 5],
+            "ara": {"sonra": 4, "soru": "Osmanlı'yı destekleyen esnaf, yani Ahiler hangisi? Dokun.", "hedef": "ahi", "dokun": ["ahi", "turkmen"]},
             "sor": {"soru": "Türkmenlerin ve Ahilerin desteği Osmanlı'ya ne sağladı?",
                     "secenekler": ["Denizcilik faaliyetlerini başlattı", "Askerî gücünü artırdı ve düzeni sağladı"], "dogru": 1,
                     "ipucu": "Pusula çadırları ve esnaf tezgâhını gösterdikten sonra bu desteğin sonucunu söyledi. Hatırla."},
@@ -292,6 +296,7 @@ IZLE = {
                  "kapa": ["ok-goc1", "ok-goc2", "kervan", "amac", "yapilar", "e-yapi", "e-kolay", "e-tr"], "ac": ["e-kalici"], "vurgu": ["e-kalici"], "isaret": "e-kalici"},
             ],
             "ozet": [1, 2, 4],
+            "ara": {"sonra": 3, "soru": "Topluluklar nereden getirildi? Dokun.", "hedef": "r-anadolu", "dokun": ["r-anadolu", "r-balkan", "r-kirim"]},
             "sor": {"soru": "Türk-Müslüman topluluklar yerleştirilince Türkleşip İslamlaşan bölgeye dokun.",
                     "hedef": "r-balkan", "ad": "Balkanlar",
                     "ipucu": "Topluluklar bir yerden getirildi, başka bir yere yerleştirildi. Türkleşme yerleştirildikleri yerde oldu. Hatırla."},
@@ -314,6 +319,7 @@ IZLE = {
                  "kapa": ["baski"], "vurgu": ["s1", "s2", "s3", "s4"], "isaret": "s1"},
             ],
             "ozet": [1, 2, 3],
+            "ara": {"sonra": 2, "soru": "Mezhep çatışmasını gösteren işaretlerden birine dokun.", "hedef": "s1", "dokun": ["s1", "bos", "k0"], "es": {"s2": "s1", "s3": "s1", "s4": "s1", "k1": "k0", "k2": "k0", "k3": "k0"}},
             "sor": {"soru": "Güçlü bir merkezî otorite olmayınca Balkanlardaki halk nasıl yaşıyordu?",
                     "secenekler": ["Yerel yöneticilerin baskısı altında, zor şartlarda", "Huzur içinde ve rahat"], "dogru": 0,
                     "ipucu": "Köylerin yanında beliren kişileri ve kırmızı okları hatırla. Onlar halka ne yapıyordu?"},
@@ -340,6 +346,7 @@ IZLE = {
                  "kapa": ["e-saygi", "e-guven"], "vurgu": ["e-baris", "adalet"], "isaret": "e-baris"},
             ],
             "ozet": [1, 3, 4],
+            "ara": {"sonra": 5, "soru": "İmar çalışmalarını gösteren hangisi? Dokun.", "hedef": "imar", "dokun": ["imar", "koru", "adalet"]},
             "sor": {"soru": "İstimalet politikasında farklı din ve kültürlere nasıl davranıldı?",
                     "secenekler": ["Tek bir dine geçmeleri istendi", "Saygı gösterildi"], "dogru": 1,
                     "ipucu": "İstimalet halkla barışı amaçlıyordu. Pusula halkın inanç güvenliğinden söz ederken ne dedi?"},
@@ -363,6 +370,7 @@ IZLE = {
                  "kapa": ["guven"], "vurgu": ["iki"], "isaret": "iki"},
             ],
             "ozet": [1, 3, 5],
+            "ara": {"sonra": 2, "soru": "Dervişler kimlerin güvenini kazandı? Dokun.", "hedef": "ahali", "dokun": ["ahali", "p-asker", "p-dervis", "p-tuccar"], "es": {"k0": "ahali", "k1": "ahali", "k2": "ahali"}},
             "sor": {"soru": "Bölge halkına Türk kültürünü ve İslamiyet'i tanıtan kişiye dokun.",
                     "hedef": "p-dervis", "ad": "Derviş ve abdallar",
                     "ipucu": "Pusula, halkın güvenini kazanan kişileri anlatırken kimi gösteriyordu? Hatırla."},

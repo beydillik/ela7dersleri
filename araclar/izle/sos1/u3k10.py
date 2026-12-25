@@ -84,8 +84,8 @@ S1 = (
     + "<g id='dvr' class='iz-gizli'>" + kubbeli(160, 224, 120, 52, "#d8c99c", "#9aa4b8") + kubbeli(256, 224, 62, 40, "#e9dcb5", "#7fb3c2") + turbe(316, 224, 1.1)
     + "<path d='M108,196 L212,196' stroke='#7e6f48' stroke-width='1' stroke-dasharray='2 3'/>"
     + "</g>"
-    + "<g id='d-cami' class='iz-gizli'><rect x='98' y='160' width='124' height='70' rx='8' fill='none' stroke='#ffd166' stroke-width='2'/></g>"
-    + "<g id='d-sifa' class='iz-gizli'><rect x='220' y='170' width='74' height='60' rx='8' fill='none' stroke='#b8ffd6' stroke-width='2'/></g>"
+    + "<g id='d-cami' class='iz-gizli'><rect x='98' y='160' width='124' height='70' rx='8' fill='#fff' fill-opacity='0' stroke='#ffd166' stroke-width='2'/></g>"
+    + "<g id='d-sifa' class='iz-gizli'><rect x='220' y='170' width='74' height='60' rx='8' fill='#fff' fill-opacity='0' stroke='#b8ffd6' stroke-width='2'/></g>"
     + lbl("e-dvr", 200, 250, ["Divriği Ulu Camii ve Darüşşifası"], boy=11, renk="#fff")
     + lbl("e-dvr2", 200, 266, ["13. yüzyıl · Mengücek Beyliği"], boy=10, renk="#c9d3f2")
     + kutu("hizmet", 70, 34, 260, ["cami · darüşşifa · türbe", "ibadet · sağlık · sosyal yardım"], renk="#b8ffd6", boy=10.5)
@@ -261,6 +261,9 @@ S6 = (
 
 IZLE = {
     "baslik": "Osmanlı Kültürünün İzleri ve Devlet Yönetimi",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 3, "c": "Yönetim ikiye ayrıldı: merkez (başkent) ve {taşra|divan} (eyalet ve sancaklar)."},
+            {"i": 5, "c": "Veziriazam padişahtan sonra en yetkili kişiydi ve padişahın {mührünü|tacını} taşırdı."}],
     "bolumler": [
         {
             "baslik": "Selçuklu mirası ve külliyeler",
@@ -284,6 +287,7 @@ IZLE = {
                  "kapa": ["imaret-k"], "vurgu": ["s-cami"], "isaret": "s-cami"},
             ],
             "ozet": [0, 3, 6],
+            "ara": {"sonra": 2, "soru": "Hastaların tedavi edildiği bölüm hangisi? Dokun.", "hedef": "d-sifa", "dokun": ["d-sifa", "d-cami"]},
             "sor": {"soru": "Divriği Ulu Camii ve Darüşşifası hangi hizmetleri bir arada sunar?",
                     "secenekler": ["Ticaret ve askerlik", "İbadet, sağlık ve sosyal yardım"], "dogru": 1,
                     "ipucu": "Divriği'deki yapı topluluğunun hizmetlerinden söz eden cümleyi hatırla."},
@@ -308,6 +312,7 @@ IZLE = {
                  "kapa": ["golge", "i-yemek", "i-saz", "i-kelime", "i-carsi", "i-golge"], "vurgu": ["r-balkan", "r-afrika", "r-sam", "r-kibris"], "isaret": "r-sam"},
             ],
             "ozet": [1, 4, 5],
+            "ara": {"sonra": 3, "soru": "Yemek adlarımızı kullanan Balkan ülkeleri nerede? Dokun.", "hedef": "r-balkan", "dokun": ["r-balkan", "r-afrika", "r-sam"], "gizle": ["i-yemek", "i-saz", "i-kelime"]},
             "sor": {"soru": "Karagöz oyunlarının bugün de sahnelendiği yere dokun.",
                     "hedef": "r-kibris", "ad": "Kuzey Kıbrıs Türk Cumhuriyeti",
                     "ipucu": "Gölge oyunu geleneğinden söz eden cümleyi hatırla."},
@@ -336,6 +341,7 @@ IZLE = {
                  "vurgu": ["merkez", "tasra"], "isaret": "merkez"},
             ],
             "ozet": [1, 4, 6],
+            "ara": {"sonra": 4, "soru": "Yöneticilerin en son unvanı hangisi oldu? Dokun.", "hedef": "u4", "dokun": ["u0", "u1", "u3", "u4"]},
             "sor": {"soru": "Beyliğin ilk dönemlerinde bey hangi görevleri üstlenirdi?",
                     "secenekler": ["Hem devletin başıydı hem ordunun başkomutanı", "Yalnız orduya komuta ederdi"], "dogru": 0,
                     "ipucu": "Türk geleneklerine göre beyin görevinden söz eden cümleyi hatırla."},
@@ -362,6 +368,7 @@ IZLE = {
                  "vurgu": ["padisah", "yard"], "isaret": "padisah"},
             ],
             "ozet": [1, 3, 5],
+            "ara": {"sonra": 4, "soru": "Ülkeyi büyütmekle ilgili görev hangisi? Dokun.", "hedef": "g1", "dokun": ["g1", "g2", "g3"]},
             "sor": {"soru": "Padişahlar yetkilerini kullanırken neye uygun hareket ederdi?",
                     "secenekler": ["Yalnız kendi isteklerine", "Kanunlara, törelere, gelenek ve göreneklere"], "dogru": 1,
                     "ipucu": "Padişahın yetkilerini nasıl kullandığından söz eden cümleyi hatırla."},
@@ -388,6 +395,7 @@ IZLE = {
                  "kapa": ["kaldir", "nazir"], "vurgu": ["divan"], "isaret": "divan"},
             ],
             "ozet": [2, 3, 5],
+            "ara": {"sonra": 4, "soru": "Padişahlar toplantıyı nereden izledi? Dokun.", "hedef": "kule", "dokun": ["kule", "divan"]},
             "sor": {"soru": "Divan-ı Hümayun'da hangi konular görüşülüp karara bağlanırdı?",
                     "secenekler": ["İdari, askerî, mali konular ile şikâyet ve davalar", "Yalnız düğün ve bayram hazırlıkları"], "dogru": 0,
                     "ipucu": "Divan'da görüşülenlerden söz eden cümleyi hatırla."},
@@ -414,6 +422,7 @@ IZLE = {
                  "kapa": ["k-sey"], "isaret": None},
             ],
             "ozet": [0, 3, 6],
+            "ara": {"sonra": 3, "soru": "Büyük davalara bakan üye hangisiydi? Dokun.", "hedef": "p-kaz", "dokun": ["p-vzr", "p-kaz", "p-def"]},
             "sor": {"soru": "Veziriazamın verdiği görevleri yerine getiren Divan üyesine dokun.",
                     "hedef": "p-vez", "ad": "Vezirler",
                     "ipucu": "Veziriazamın verdiği görevlerden söz eden cümleyi hatırla."},

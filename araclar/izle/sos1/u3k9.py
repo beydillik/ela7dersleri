@@ -241,6 +241,9 @@ S6 = (
 
 IZLE = {
     "baslik": "II. Mahmud, Tanzimat, Sanayileşme ve Türk Modası",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 2, "c": "Divan kaldırıldı, {nazırlıklar|medreseler} kuruldu; 1831'de Takvim-i Vekayi çıktı."},
+            {"i": 3, "c": "3 Kasım 1839 Tanzimat Fermanı: padişah kendi yetkilerini {sınırladı|artırdı}."}],
     "bolumler": [
         {
             "baslik": "II. Mahmud ve Vaka-i Hayriye",
@@ -262,6 +265,7 @@ IZLE = {
                  "vurgu": ["vh"], "isaret": "vh"},
             ],
             "ozet": [0, 2, 4],
+            "ara": {"sonra": 3, "soru": "Sık sık isyan edenler kimlerdi? Dokun.", "hedef": "yenic", "dokun": ["yenic", "mahmud"], "gizle": ["isyan"]},
             "sor": {"soru": "Yeniçerilerin yerine kurulan Asâkir-i Mansûre-i Muhammediye nasıl bir orduydu?",
                     "secenekler": ["Yalnız denizde savaşan bir ordu", "Çağın koşullarına uygun, yeni ve düzenli bir ordu"], "dogru": 1,
                     "ipucu": "Yeniçerilerin yerine kurulan ordudan söz eden cümleyi hatırla."},
@@ -286,6 +290,7 @@ IZLE = {
                  "vurgu": ["nazir", "gazete"], "isaret": "gazete"},
             ],
             "ozet": [1, 3, 5],
+            "ara": {"sonra": 4, "soru": "Ülkede kaç kişi yaşadığını öğrenmek için ne yapıldı? Dokun.", "hedef": "nufus", "dokun": ["nufus", "posta", "nazir"]},
             "sor": {"soru": "Divan yerine nazırlıklar kurulunca devlet işleri nasıl yürütüldü?",
                     "secenekler": ["Bölümlere ayrıldı, daha düzenli yürütüldü", "Hepsi tek bir mecliste toplandı"], "dogru": 0,
                     "ipucu": "Nazırlıklar kurulduktan sonra devlet işlerinin nasıl yürüdüğünden söz eden cümleyi hatırla."},
@@ -310,6 +315,7 @@ IZLE = {
                  "kapa": ["fiyat", "e-fes"], "vurgu": ["o1", "o2", "o3"], "isaret": "o2"},
             ],
             "ozet": [0, 2, 4],
+            "ara": {"sonra": 3, "soru": "Devlet dairesinde çalışacaklar hangi okulda yetişti? Dokun.", "hedef": "o1", "dokun": ["o1", "o2", "o3", "o4"]},
             "sor": {"soru": "II. Mahmud Dönemi'nde devlet görevlileri için zorunlu olan kıyafeti giyen görevliye dokun.",
                     "hedef": "p-fes", "ad": "Fes, ceket ve pantolon giyen görevli",
                     "ipucu": "Devlet görevlilerinin kıyafetinden söz eden cümleyi hatırla."},
@@ -336,6 +342,7 @@ IZLE = {
                  "kapa": ["yeni"], "vurgu": ["ferman"], "isaret": "ferman"},
             ],
             "ozet": [1, 2, 4],
+            "ara": {"sonra": 4, "soru": "Yetkilerini sınırlayan padişah hangisi? Dokun.", "hedef": "abd", "dokun": ["abd", "mrp"], "gizle": ["sinir", "sinir-k"]},
             "sor": {"soru": "Devlet, halkına temel hak ve güvenceler sağlayarak neyi artırmak istedi?",
                     "secenekler": ["Halktan alınan vergileri", "Halkın devlete olan güvenini ve bağlılığını"], "dogru": 1,
                     "ipucu": "Temel hak ve güvencelerden söz eden cümleyi hatırla."},
@@ -362,6 +369,7 @@ IZLE = {
                  "vurgu": ["fab", "engel"], "isaret": "fab"},
             ],
             "ozet": [1, 3, 6],
+            "ara": {"sonra": 3, "soru": "Batı örnek alınarak kurulan hangisi? Dokun.", "hedef": "fab", "dokun": ["fab", "eski"], "es": {"kapali": "eski"}, "gizle": ["model"]},
             "sor": {"soru": "Osmanlı esnafı atölyelerini neden kapatmak zorunda kaldı?",
                     "secenekler": ["Ucuz Avrupa mallarıyla rekabet edemediği için", "Devlet atölyeleri yasakladığı için"], "dogru": 0,
                     "ipucu": "El tezgâhlarıyla çalışan esnaftan söz eden cümleyi hatırla."},
@@ -390,6 +398,7 @@ IZLE = {
                  "kapa": ["y-migfer"], "ac": ["tm"], "vurgu": ["tm"], "isaret": "tm"},
             ],
             "ozet": [1, 4, 6],
+            "ara": {"sonra": 4, "soru": "Türk tarzında süslenen saray odası hangisi? Dokun.", "hedef": "oda", "dokun": ["oda", "ressam", "kahve", "kiyafet"]},
             "sor": {"soru": "Belvedere Sarayı'nın kubbeleri neyden esinlenerek yapıldı?",
                     "secenekler": ["Kale kulelerinden", "Türk askerlerinin miğferlerinden"], "dogru": 1,
                     "ipucu": "Sarayın kubbelerinden söz eden cümleyi hatırla."},

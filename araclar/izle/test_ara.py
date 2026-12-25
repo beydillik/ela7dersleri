@@ -3,7 +3,7 @@ Kullanım: python3 araclar/izle/test_ara.py <kod> <konu> [--resim /tmp/ara]
 Denetler: soru doğru adımdan sonra gelir, animasyon durur, etiketler gizlenir; gerçek fare tıklaması (ince ögede yakını sayılır), boş yere dokunmak saymaz;
 doğru / yanlış akış, animasyon kaldığı adımdan sürer, etiketler geri gelir; "bölümü baştan"da yeniden sorulmaz; 10 sn sonra robot bir kez seslenir;
 puana yazılmaz; hap boşlukları; Devam'da bir kez hatırlatma; ayar kapalıyken ve Detaylı'da hiç yok; kayıtlar; konsol hatası yok."""
-import json, os, sys
+import json, os, re, sys
 from playwright.sync_api import sync_playwright
 KOD, KONU = sys.argv[1], sys.argv[2]
 RES = sys.argv[sys.argv.index("--resim") + 1] if "--resim" in sys.argv else None
@@ -19,7 +19,10 @@ OLAY = """() => new Promise(r => { const q = indexedDB.open('ela7kayit'); q.onsu
 # hedefin gerçekten çizilen bir noktası (ekran koordinatı); kay: o noktadan bu kadar piksel yanı
 NOKTA = """([id, kay]) => { const g = document.querySelector('.iz-sahne svg #' + id), ps = [g, ...g.querySelectorAll('path, circle, rect, ellipse, polygon, line')].filter(x => x.getPointAtLength);
   for (const p of ps) for (let f = .5, k = 0; k < 9; k++, f = (f + .11) % 1) { const n = p.getPointAtLength(p.getTotalLength() * f), m = p.getScreenCTM(), x = n.x * m.a + n.y * m.c + m.e + kay, y = n.x * m.b + n.y * m.d + m.f, e = document.elementFromPoint(x, y);
-    if (e && e.closest('.iz-sahne svg') && (kay || e.closest('#' + id))) return [x, y]; } return null; }"""
+    if (e && e.closest('.iz-sahne svg') && (kay || e.closest('#' + id) || (e.closest('[data-ara]') && e.closest('[data-ara]').getAttribute('data-ara') === id))) return [x, y]; } return null; }"""
+# robotun söylediği ile verideki yazıyı karşılaştırırken Romen rakamı sesli hâline çevrilir ("III. Ahmed" → "Üçüncü Ahmed"; defter.js mathSay ile aynı)
+_ROMA = dict(zip("I II III IV V VI VII VIII IX X XI XII".split(), ["Birinci", "İkinci", "Üçüncü", "Dördüncü", "Beşinci", "Altıncı", "Yedinci", "Sekizinci", "Dokuzuncu", "Onuncu", "On Birinci", "On İkinci"]))
+def sesad(s): return re.sub(r"(^|[\s(\"“])(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.(?=\s+[A-ZÇĞİÖŞÜ])", lambda m: m.group(1) + _ROMA[m.group(2)], s)
 # sahnede çevresinde (30 px) dokunulacak öge olmayan bir nokta
 BOS = """() => { const r = document.querySelector('.iz-sahne').getBoundingClientRect(), v = (x, y) => { const e = document.elementFromPoint(x, y); return e && e.closest('[data-ara]'); };
   for (let y = r.top + 40; y < r.bottom - 40; y += 24) for (let x = r.left + 40; x < r.right - 40; x += 24) { let bos = !v(x, y); for (let k = 0; bos && k < 16; k++) for (const d of [10, 20, 30]) if (v(x + d * Math.cos(k * Math.PI / 8), y + d * Math.sin(k * Math.PI / 8))) bos = false; if (bos) return [x, y]; } return null; }"""
@@ -37,10 +40,10 @@ with sync_playwright() as pw:
     for n, (i, bl) in enumerate(B):
         a = bl["ara"]; sira = i - sum(1 for f in FILM if f < i)
         git(p, sira); p.evaluate("window.__soz = []"); p.wait_for_selector("svg.iz-ara-dokun", timeout=60000); p.wait_for_timeout(700)
-        soz = p.evaluate("window.__soz"); ok(f"Bölüm {i + 1}: soru {a['sonra'] + 1}. adımdan hemen sonra", soz[-1] == a["soru"] and bl["adimlar"][a["sonra"]]["s"][:25] in soz[-2], str(soz[-2:]))
+        soz = p.evaluate("window.__soz"); ok(f"Bölüm {i + 1}: soru {a['sonra'] + 1}. adımdan hemen sonra", soz[-1] == sesad(a["soru"]) and sesad(bl["adimlar"][a["sonra"]]["s"])[:25] in soz[-2], str(soz[-2:]))
         ok("  Etiketler gizli, düğmeler gizli, soru animasyonla aynı ekranda", p.evaluate("[...document.querySelectorAll(\".iz-sahne svg [id^='e-'], .iz-sahne svg [id^='l-']\")].every(e => +getComputedStyle(e).opacity < .05) && getComputedStyle(document.querySelector('.iz-kontrol')).display === 'none' && document.querySelector('.iz-ara').getBoundingClientRect().bottom <= innerHeight"))
         if RES: p.screenshot(path=f"{RES}-{i + 1}-soru.png")
-        p.mouse.click(*p.evaluate(BOS)); p.wait_for_timeout(100)
+        bos = p.evaluate(BOS); p.mouse.click(*bos) if bos else None; p.wait_for_timeout(100)
         ok("  Boş yere dokunmak saymadı", p.locator("svg.iz-ara-dokun").count() == 1)
         yanlis = n == 1; hed = next(x for x in a["dokun"] if x != a["hedef"]) if yanlis else a["hedef"]
         for x in a["dokun"]: ok(f"  '{x}' fareyle dokunulabilir", p.evaluate(NOKTA, [x, 0]) is not None)
@@ -50,10 +53,10 @@ with sync_playwright() as pw:
         ok(f"  {'Yanlış' if yanlis else 'Doğru'} dokunuş: geri bildirim, doğru yer parlıyor", ("Burası değil" if yanlis else "Evet, burası") in p.inner_text(".iz-ara") and p.evaluate("id => document.querySelector('.iz-sahne svg #' + id).classList.contains('iz-vurgu')", a["hedef"]))
         if RES: p.wait_for_timeout(150); p.screenshot(path=f"{RES}-{i + 1}-cevap.png")
         p.wait_for_function("() => document.querySelector('.iz-ara').hidden", timeout=8000); p.wait_for_timeout(150); soz = p.evaluate("window.__soz")
-        ok("  Animasyon sıradaki adımdan sürdü, etiketler geri geldi", bl["adimlar"][a["sonra"] + 1]["s"][:25] in soz[1] and p.evaluate("document.querySelector('.iz-kontrol').hidden === false && !document.querySelector('.iz-ara-acik, [data-ara]')"), str(soz))
+        ok("  Animasyon sıradaki adımdan sürdü, etiketler geri geldi", sesad(bl["adimlar"][a["sonra"] + 1]["s"])[:25] in soz[1] and p.evaluate("document.querySelector('.iz-kontrol').hidden === false && !document.querySelector('.iz-ara-acik, [data-ara]')"), str(soz))
         p.wait_for_selector(".iz-soru:not([hidden])", timeout=60000); ok("  Bölüm sonu sorusu yerinde", bl["sor"]["soru"].split(".")[0] in p.inner_text(".iz-soru"))
         if n == 0:
-            p.click("[data-iz=bastan]"); p.wait_for_selector(".iz-soru:not([hidden])", timeout=60000); ok("  'Bölümü baştan' izlenince ara soru yeniden gelmedi", p.evaluate("t => window.__soz.filter(x => x === t).length", a["soru"]) == 0)
+            p.click("[data-iz=bastan]"); p.wait_for_selector(".iz-soru:not([hidden])", timeout=60000); ok("  'Bölümü baştan' izlenince ara soru yeniden gelmedi", p.evaluate("t => window.__soz.filter(x => x === t).length", sesad(a["soru"])) == 0)
     st = ls(p, f"hk:{KONU}"); ok("Ara soru puana yazılmadı", not st["s"], str(st))
     # robot bir kez seslenir
     git(p, B[0][0]); p.wait_for_selector("svg.iz-ara-dokun", timeout=60000); p.evaluate("window.__soz = []"); p.wait_for_timeout(23000)
@@ -62,7 +65,7 @@ with sync_playwright() as pw:
     # soru açıkken menüden başka bölüme geçilir: eski sorunun 10 sn'lik seslenişi yeni bölümü kesmez (25 Aralık 2026 düzeltmesi)
     if len(B) > 1:
         yer = lambda i: i - sum(1 for f in FILM if f < i); git(p, yer(B[0][0])); p.wait_for_selector("svg.iz-ara-dokun", timeout=60000); p.wait_for_timeout(9000); git(p, yer(B[1][0])); p.evaluate("window.__soz = []"); p.wait_for_timeout(1800)
-        ok("Soru açıkken başka bölüme geçince eski soru seslenmedi", not any(B[0][1]["ara"]["soru"] in x for x in p.evaluate("window.__soz"))); p.wait_for_selector("svg.iz-ara-dokun", timeout=60000); ok("  Yeni bölüm takılmadan kendi sorusuna geldi", B[1][1]["ara"]["soru"] in p.inner_text(".iz-ara"))
+        ok("Soru açıkken başka bölüme geçince eski soru seslenmedi", not any(sesad(B[0][1]["ara"]["soru"]) in x for x in p.evaluate("window.__soz"))); p.wait_for_selector("svg.iz-ara-dokun", timeout=60000); ok("  Yeni bölüm takılmadan kendi sorusuna geldi", B[1][1]["ara"]["soru"] in p.inner_text(".iz-ara"))
     # hap
     H = V.get("hap", []); son = p.locator("[data-hkgit]").count(); hs = next(k for k in range(son) if "Hap bilgi" in p.locator("[data-hkgit]").nth(k).inner_text())
     if H:
@@ -75,7 +78,7 @@ with sync_playwright() as pw:
             if k == 0:
                 p.wait_for_timeout(10500); ok("  10 sn seçmeyince robot seslendi", sum("Seni bekliyorum" in x for x in p.evaluate("window.__soz")) == 1)
                 p.click("#hkBox [data-hk-ileri]"); p.wait_for_timeout(100); ok("  Devam bir kez hatırlattı, geçmedi", p.locator(".hap-liste").count() == 1)
-            p.click(f"[data-hap-bos='{h['i']}'] [data-hs='{S[0] if k == 0 else S[1]}']"); p.wait_for_timeout(60)
+            p.click(f"[data-hap-bos='{h['i']}'] [data-hs=\"{S[0] if k == 0 else S[1]}\"]"); p.wait_for_timeout(60)
             ok(f"  {'Doğru' if k == 0 else 'Yanlış'} seçim: cümle doğru kelimeyle tamam", p.locator(".hap-liste > li").nth(h["i"]).inner_text().replace("\n", " ").strip().endswith(tam) and p.locator(".hap-kelime.gosterildi").count() == (0 if k == 0 else 1), p.locator(".hap-liste > li").nth(h["i"]).inner_text())
         p.wait_for_function("!document.querySelector('.hap-liste .bekliyor, .hap-liste .okunuyor, .hap-bos')", timeout=20000); ok("Hap sonuna kadar okundu", hs in ls(p, f"hk:{KONU}")["b"])
         if RES: p.screenshot(path=f"{RES}-hap-son.png")
@@ -84,10 +87,10 @@ with sync_playwright() as pw:
     ok("Kayıtlar: ara-soru ve hap-bosluk", [o["sonuc"] for o in ar] == [0 if n == 1 else 1 for n in range(len(B))] + [1] and ar[-1]["cagri"] and not ar[0]["cagri"] and ar[-1]["sureSn"] > 20 and [o["sonuc"] for o in hb] == [1, 0][:len(H)], str([(o["sonuc"], o["sureSn"], o["cagri"]) for o in ar]))
     ok("Konsol hatası yok", not p.hata, str(p.hata[:3]))
     # ayar kapalı
-    p = sayfa(b, {"gorunum": "hizli", "araSoru": False}); p.goto(f"http://localhost:8765/{KOD}/#{KONU}/hizli"); git(p, B[0][0]); p.wait_for_selector(".iz-soru:not([hidden])", timeout=60000); ok("Ayar kapalı: ara soru yok", B[0][1]["ara"]["soru"] not in p.evaluate("window.__soz"))
+    p = sayfa(b, {"gorunum": "hizli", "araSoru": False}); p.goto(f"http://localhost:8765/{KOD}/#{KONU}/hizli"); git(p, B[0][0]); p.wait_for_selector(".iz-soru:not([hidden])", timeout=60000); ok("Ayar kapalı: ara soru yok", sesad(B[0][1]["ara"]["soru"]) not in p.evaluate("window.__soz"))
     if H: git(p, hs); ok("Ayar kapalı: hap boşluksuz", p.locator(".hap-bos").count() == 0)
     # Detaylı
-    p = sayfa(b, {"gorunum": "detayli"}); p.goto(f"http://localhost:8765/{KOD}/#{KONU}"); p.click("[data-tab=ogren]"); p.click(".iz-baslat"); p.wait_for_selector(".iz-soru:not([hidden])", timeout=60000); ok("Detaylı: ara soru yok", B[0][1]["ara"]["soru"] not in p.evaluate("window.__soz"))
+    p = sayfa(b, {"gorunum": "detayli"}); p.goto(f"http://localhost:8765/{KOD}/#{KONU}"); p.click("[data-tab=ogren]"); p.click(".iz-baslat"); p.wait_for_selector(".iz-soru:not([hidden])", timeout=60000); ok("Detaylı: ara soru yok", sesad(B[0][1]["ara"]["soru"]) not in p.evaluate("window.__soz"))
     # tablet ve telefon: soru ekranda
     for ad, w, h in (("tablet", 1180, 820), ("telefon", 390, 844)):
         p = sayfa(b, {"gorunum": "hizli"}, w, h); p.goto(f"http://localhost:8765/{KOD}/#{KONU}/hizli"); p.wait_for_selector(".iz-sahne"); p.locator("[data-hkgit]").nth(B[0][0]).dispatch_event("click")

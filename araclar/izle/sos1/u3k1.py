@@ -390,6 +390,9 @@ S5 = (
 
 IZLE = {
     "baslik": "Osmanlı'nın kuruluşu ve büyümesi",
+    # ⚡ Hızlı'nın hap bilgisinde boşluklu cümleler (süslü parantezin ilk kelimesi doğru; açılınca akildaKalsin[i] ile birebir)
+    "hap": [{"i": 1, "c": "Osmanlı Beyliği, Osman Bey Dönemi'nde {Söğüt|Bursa} ve çevresinde kuruldu."},
+            {"i": 3, "c": "Yavuz {Mısır'ı|İstanbul'u} aldı; Kanuni Dönemi'nde devlet üç kıtaya yayıldı."}],
     "bolumler": [
         {
             "baslik": "Malazgirt ve Türk beylikleri",
@@ -411,6 +414,7 @@ IZLE = {
                  "kapa": ["e-yer"], "vurgu": ["malaz", "beylik"], "isaret": "malaz"},
             ],
             "ozet": [1, 3, 5],
+            "ara": {"sonra": 4, "soru": "Osmanlı Beyliği hangisiydi? Dokun.", "hedef": "osm", "dokun": ["osm", "roma", "beylik"]},
             "sor": {"soru": "Bir beyliğin gelişmesini ve güçlenmesini doğrudan etkileyen önemli unsurlardan biri hangisidir?",
                     "secenekler": ["Beyliğin adı", "Kurulduğu yer"], "dogru": 1,
                     "ipucu": "Pusula, Osmanlı'yı haritada gösterdikten sonra neyin önemli olduğunu söyledi? Hatırla."},
@@ -439,6 +443,7 @@ IZLE = {
                  "vurgu": ["sogut", "bursa"], "isaret": "bursa"},
             ],
             "ozet": [0, 2, 5],
+            "ara": {"sonra": 4, "soru": "Osmanlı'ya katılan Karesioğulları Beyliği neresi? Dokun.", "hedef": "a-karesi", "dokun": ["a-karesi", "a-osman", "a-orhan"]},
             "sor": {"soru": "İznik ve İzmit alınınca Osmanlı toprakları hangi denize kadar genişledi? O denize dokun.",
                     "hedef": "d-mar", "ad": "Marmara Denizi",
                     "ipucu": "Pusula İznik ve İzmit'ten hemen sonra bir denizin adını söyledi. Hatırla."},
@@ -463,6 +468,7 @@ IZLE = {
                  "kapa": ["e-rumeli", "e-avrupa", "e-anadolu", "e-birlik", "e-ceyiz", "e-satin"], "vurgu": ["bursa", "edirne"], "isaret": "edirne"},
             ],
             "ozet": [1, 2, 3],
+            "ara": {"sonra": 3, "soru": "Çeyiz yoluyla kazanılan topraklar hangisi? Dokun.", "hedef": "a-ceyiz", "dokun": ["a-ceyiz", "a-satin", "a-balkan"], "es": {"ceyiz": "a-ceyiz", "satin": "a-satin"}},
             "sor": {"soru": "Edirne'nin başkent olmasıyla Osmanlı'nın hangi bölgedeki hâkimiyeti güçlendi?",
                     "secenekler": ["Rumeli'deki", "Doğu Anadolu'daki"], "dogru": 0,
                     "ipucu": "Pusula, Edirne başkent olduktan hemen sonra hangi bölgenin adını söyledi? Hatırla."},
@@ -492,6 +498,7 @@ IZLE = {
                  "ac": ["e-uc"], "vurgu": ["e-uc"], "isaret": "e-uc"},
             ],
             "ozet": [0, 3, 6],
+            "ara": {"sonra": 4, "soru": "Yavuz Dönemi'nde katılan topraklar hangisi? Dokun.", "hedef": "a-yavuz", "dokun": ["a-yavuz", "a-fatih"], "es": {"misir": "a-yavuz"}, "gizle": ["tic"]},
             "sor": {"soru": "Yavuz Dönemi'nde Mısır'ın fethiyle kutsal toprakların yanında neyin denetimi de sağlandı?",
                     "secenekler": ["Avrupa'daki kalelerin", "Önemli ticaret yollarının"], "dogru": 1,
                     "ipucu": "Pusula Mısır'dan sonra kutsal toprakların yanında bir şey daha saydı. Neydi?"},
@@ -520,6 +527,7 @@ IZLE = {
                  "kapa": ["l-huk", "e-gorev"], "sinif": {"huk": "-iz-iyi"}, "vurgu": ["e-duzen"], "isaret": "e-duzen"},
             ],
             "ozet": [0, 2, 5, 7],
+            "ara": {"sonra": 5, "soru": "Hükümdara yardımcı olan görevliler hangileri? Dokun.", "hedef": "gorev", "dokun": ["gorev", "huk", "dunya"]},
             "sor": {"soru": "Osmanlı'da ülke yönetiminde önemli bir yetkiye sahip olan kimdi?",
                     "secenekler": ["Devletin başındaki hükümdar", "Her bölgenin kendi halkı"], "dogru": 0,
                     "ipucu": "Pusula 'Peki Osmanlı nasıl yönetiliyordu?' dedikten sonra kimden söz etti? Hatırla."},
