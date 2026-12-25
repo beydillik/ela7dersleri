@@ -1,0 +1,292 @@
+{
+ "id": "u5k5",
+ "unite": "5. Ünite: Maddenin Doğasına Yolculuk",
+ "baslik": "Element Sembolleri",
+ "sayfalar": "s. 63–65",
+ "giris": "Hidrojen, sodyum, demir… Dünyada her dil elementlere başka ad verebilir. Bu konuda bütün dünyanın kullandığı ortak kısaltmaları, yani element sembollerini öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Ortak Semboller",
+   "renk": "#1864ab",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='60' cy='56' r='38' fill='#2b6cb0'/><path d='M22,56 H98 M60,18 V94 M60,18 Q28,56 60,94 M60,18 Q92,56 60,94' fill='none' stroke='#9ccbff' stroke-width='2'/><rect x='40.0' y='34.0' width='40' height='44' rx='7' fill='#f5f6fa' stroke='#ffd166' stroke-width='3'/><text x='60' y='64.64' text-anchor='middle' fill='#1b2340' font-size='24' font-family='sans-serif' font-weight='700'>O</text></svg>",
+   "aciklama": "Element adlarının kısaltmalarına sembol denir; semboller bütün dünyada aynıdır.",
+   "ek": "Böylece uluslararası çalışmalarda karışıklık olmaz. Element adları eski dillerden, bilim insanlarından, gezegenlerden ya da ülkelerden gelebilir.",
+   "akilda": "Bütün dünyada aynı kısaltma",
+   "soru": {
+    "soru": "Element sembolleri neden bütün dünyada aynıdır?",
+    "secenekler": [
+     "Karışıklığı önlemek için",
+     "Elementleri renklendirmek için",
+     "Adları uzatmak için"
+    ],
+    "dogru": 0,
+    "ipucu": "Bilgi kartında “böylece” sözünden sonrasını oku.",
+    "aciklama": "Ortak semboller, uluslararası çalışmalarda karışıklığı önler ve elementlerin her yerde tanınmasını sağlar. (s. 64)"
+   }
+  },
+  {
+   "ad": "Sembol Yazma Kuralı",
+   "renk": "#c2552d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60' y='66' text-anchor='middle' fill='#fff' font-size='50' font-family='sans-serif' font-weight='700'><tspan fill='#ffd166'>H</tspan><tspan fill='#9ccbff'>e</tspan></text><text x='34' y='94' text-anchor='middle' fill='#ffd166' font-size='12' font-family='sans-serif' font-weight='700'>büyük</text><text x='86' y='94' text-anchor='middle' fill='#9ccbff' font-size='12' font-family='sans-serif' font-weight='700'>küçük</text></svg>",
+   "aciklama": "Sembolün ilk harfi her zaman büyük, varsa ikinci harfi küçük yazılır.",
+   "ek": "Semboller genellikle Latince addan gelir. Hidrojen ve helyum aynı harfle başladığı için hidrojen H, helyum He ile gösterilir.",
+   "akilda": "Önce büyük, sonra küçük harf",
+   "soru": {
+    "soru": "Helyumun sembolü hangisinde doğru yazılmıştır?",
+    "secenekler": [
+     "HE",
+     "hE",
+     "He"
+    ],
+    "dogru": 2,
+    "ipucu": "Hangi harf büyük, hangisi küçük olmalı?",
+    "aciklama": "Sembollerde ilk harf büyük, varsa ikinci harf küçük yazılır. Helyumun sembolü He'dir. (s. 64)"
+   }
+  },
+  {
+   "ad": "Tek Harfli Semboller",
+   "renk": "#2f7d5b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='21.0' y='14.0' width='34' height='40' rx='7' fill='#f5f6fa' stroke='#57d68d' stroke-width='3'/><text x='38' y='40.12' text-anchor='middle' fill='#1b2340' font-size='17' font-family='sans-serif' font-weight='700'>H</text><rect x='65.0' y='14.0' width='34' height='40' rx='7' fill='#f5f6fa' stroke='#57d68d' stroke-width='3'/><text x='82' y='40.12' text-anchor='middle' fill='#1b2340' font-size='17' font-family='sans-serif' font-weight='700'>C</text><rect x='21.0' y='64.0' width='34' height='40' rx='7' fill='#f5f6fa' stroke='#57d68d' stroke-width='3'/><text x='38' y='90.12' text-anchor='middle' fill='#1b2340' font-size='17' font-family='sans-serif' font-weight='700'>N</text><rect x='65.0' y='64.0' width='34' height='40' rx='7' fill='#f5f6fa' stroke='#57d68d' stroke-width='3'/><text x='82' y='90.12' text-anchor='middle' fill='#1b2340' font-size='17' font-family='sans-serif' font-weight='700'>O</text></svg>",
+   "aciklama": "Bazı elementlerin sembolü tek harftir: hidrojen H, karbon C, azot N, oksijen O.",
+   "ek": "Bor B, flor F, fosfor P ve kükürt S de tek harfle gösterilir.",
+   "akilda": "Hidrojen, karbon, azot, oksijen",
+   "soru": {
+    "soru": "Azotun sembolü hangisidir?",
+    "secenekler": [
+     "A",
+     "N",
+     "Az"
+    ],
+    "dogru": 1,
+    "ipucu": "Türkçe adının ilk harfi seni yanıltmasın.",
+    "aciklama": "Azotun sembolü N'dir. (s. 63)"
+   }
+  },
+  {
+   "ad": "İki Harfli Semboller",
+   "renk": "#6741d9",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='19.0' y='14.0' width='38' height='40' rx='7' fill='#f5f6fa' stroke='#b197fc' stroke-width='3'/><text x='38' y='40.12' text-anchor='middle' fill='#1b2340' font-size='17' font-family='sans-serif' font-weight='700'>He</text><rect x='63.0' y='14.0' width='38' height='40' rx='7' fill='#f5f6fa' stroke='#b197fc' stroke-width='3'/><text x='82' y='40.12' text-anchor='middle' fill='#1b2340' font-size='17' font-family='sans-serif' font-weight='700'>Na</text><rect x='19.0' y='64.0' width='38' height='40' rx='7' fill='#f5f6fa' stroke='#b197fc' stroke-width='3'/><text x='38' y='90.12' text-anchor='middle' fill='#1b2340' font-size='17' font-family='sans-serif' font-weight='700'>Mg</text><rect x='63.0' y='64.0' width='38' height='40' rx='7' fill='#f5f6fa' stroke='#b197fc' stroke-width='3'/><text x='82' y='90.12' text-anchor='middle' fill='#1b2340' font-size='17' font-family='sans-serif' font-weight='700'>Cl</text></svg>",
+   "aciklama": "Bazı elementlerin sembolü iki harftir: helyum He, sodyum Na, magnezyum Mg, klor Cl.",
+   "ek": "Lityum Li, berilyum Be, neon Ne, alüminyum Al, silisyum Si ve argon Ar de iki harfle gösterilir.",
+   "akilda": "Helyum, sodyum, magnezyum, klor",
+   "soru": {
+    "soru": "Sodyumun sembolü hangisidir?",
+    "secenekler": [
+     "Na",
+     "So",
+     "S"
+    ],
+    "dogru": 0,
+    "ipucu": "Sembol, Türkçe adına benzemiyor.",
+    "aciklama": "Sodyumun sembolü Na'dır. (s. 63)"
+   }
+  },
+  {
+   "ad": "Demir, Bakır, Çinko, Gümüş",
+   "renk": "#5f6b7a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='19.0' y='14.0' width='38' height='40' rx='7' fill='#f5f6fa' stroke='#8a97b1' stroke-width='3'/><text x='38' y='40.12' text-anchor='middle' fill='#1b2340' font-size='17' font-family='sans-serif' font-weight='700'>Fe</text><rect x='63.0' y='14.0' width='38' height='40' rx='7' fill='#f5f6fa' stroke='#d98a4b' stroke-width='3'/><text x='82' y='40.12' text-anchor='middle' fill='#1b2340' font-size='17' font-family='sans-serif' font-weight='700'>Cu</text><rect x='19.0' y='64.0' width='38' height='40' rx='7' fill='#f5f6fa' stroke='#7fb3c8' stroke-width='3'/><text x='38' y='90.12' text-anchor='middle' fill='#1b2340' font-size='17' font-family='sans-serif' font-weight='700'>Zn</text><rect x='63.0' y='64.0' width='38' height='40' rx='7' fill='#f5f6fa' stroke='#d5dbe8' stroke-width='3'/><text x='82' y='90.12' text-anchor='middle' fill='#1b2340' font-size='17' font-family='sans-serif' font-weight='700'>Ag</text></svg>",
+   "aciklama": "Demirin sembolü Fe, bakırın Cu, çinkonun Zn, gümüşün Ag'dir.",
+   "ek": "Bu semboller Türkçe adlarla aynı harfle başlamaz. Kartlarla tekrar etmek işini kolaylaştırır.",
+   "akilda": "Fe, Cu, Zn, Ag",
+   "soru": {
+    "soru": "Bakırın sembolü hangisidir?",
+    "secenekler": [
+     "Ba",
+     "Fe",
+     "Cu"
+    ],
+    "dogru": 2,
+    "ipucu": "Bakırın sembolü Türkçe adının ilk harfiyle başlamaz.",
+    "aciklama": "Bakırın sembolü Cu'dur. (s. 64)"
+   }
+  },
+  {
+   "ad": "Altın, Cıva, Kurşun, Platin, İyot",
+   "renk": "#a67c00",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='10.5' y='17.0' width='29' height='38' rx='7' fill='#f5f6fa' stroke='#f2c14e' stroke-width='3'/><text x='25' y='41.4' text-anchor='middle' fill='#1b2340' font-size='15' font-family='sans-serif' font-weight='700'>Au</text><rect x='45.5' y='17.0' width='29' height='38' rx='7' fill='#f5f6fa' stroke='#aab3c5' stroke-width='3'/><text x='60' y='41.4' text-anchor='middle' fill='#1b2340' font-size='15' font-family='sans-serif' font-weight='700'>Hg</text><rect x='80.5' y='17.0' width='29' height='38' rx='7' fill='#f5f6fa' stroke='#7b8aa8' stroke-width='3'/><text x='95' y='41.4' text-anchor='middle' fill='#1b2340' font-size='15' font-family='sans-serif' font-weight='700'>Pb</text><rect x='27.5' y='65.0' width='29' height='38' rx='7' fill='#f5f6fa' stroke='#d5dbe8' stroke-width='3'/><text x='42' y='89.4' text-anchor='middle' fill='#1b2340' font-size='15' font-family='sans-serif' font-weight='700'>Pt</text><rect x='63.5' y='65.0' width='29' height='38' rx='7' fill='#f5f6fa' stroke='#9b6cd6' stroke-width='3'/><text x='78' y='89.4' text-anchor='middle' fill='#1b2340' font-size='15' font-family='sans-serif' font-weight='700'>I</text></svg>",
+   "aciklama": "Altının sembolü Au, cıvanın Hg, kurşunun Pb, platinin Pt, iyodun I'dır.",
+   "ek": "Kurşun ile platini karıştırma: Kurşun Pb, platin Pt.",
+   "akilda": "Au, Hg, Pb, Pt, I",
+   "soru": {
+    "soru": "Cıvanın sembolü hangisidir?",
+    "secenekler": [
+     "Cı",
+     "Hg",
+     "C"
+    ],
+    "dogru": 1,
+    "ipucu": "Cıvanın sembolü iki harflidir ve Türkçe adına benzemez.",
+    "aciklama": "Cıvanın sembolü Hg'dir. (s. 64)"
+   }
+  }
+ ],
+ "gruplar": [
+  {
+   "soru": "Elementin sembolü kaç harfli?",
+   "kutular": [
+    {
+     "etiket": "Tek harfli",
+     "uyeler": [
+      "Hidrojen",
+      "Karbon",
+      "Azot",
+      "Oksijen"
+     ]
+    },
+    {
+     "etiket": "İki harfli",
+     "uyeler": [
+      "Helyum",
+      "Sodyum",
+      "Klor",
+      "Demir"
+     ]
+    }
+   ]
+  }
+ ],
+ "akildaKalsin": [
+  "Element sembolleri bütün dünyada aynıdır.",
+  "Sembolün ilk harfi büyük, varsa ikinci harfi küçüktür.",
+  "Hidrojen H, karbon C, azot N, oksijen O.",
+  "Helyum He, sodyum Na, magnezyum Mg, klor Cl.",
+  "Demir Fe, bakır Cu, çinko Zn, gümüş Ag.",
+  "Altın Au, cıva Hg, kurşun Pb, platin Pt, iyot I."
+ ],
+ "sorular": [
+  {
+   "soru": "Mg hangi elementin sembolüdür?",
+   "secenekler": [
+    "Cıva",
+    "Magnezyum",
+    "Alüminyum"
+   ],
+   "dogru": 1,
+   "ipucu": "Sembolün ilk harfi, elementin Türkçe adıyla aynı harf.",
+   "aciklama": "Mg, magnezyumun sembolüdür. (s. 63)",
+   "kavram": "İki Harfli Semboller"
+  },
+  {
+   "soru": "İki harfli bir sembol nasıl yazılır?",
+   "secenekler": [
+    "İki harfi de büyük",
+    "İki harfi de küçük",
+    "İlk harfi büyük, ikinci harfi küçük"
+   ],
+   "dogru": 2,
+   "ipucu": "He sembolünü gözünün önüne getir.",
+   "aciklama": "Sembollerde daima ilk harf büyük, varsa ikinci harf küçük yazılır. (s. 64)",
+   "kavram": "Sembol Yazma Kuralı"
+  },
+  {
+   "soru": "Helyumun sembolüne neden ikinci bir harf eklenmiştir?",
+   "secenekler": [
+    "Hidrojenle aynı harfle başladığı için",
+    "Hidrojenden daha ağır olduğu için",
+    "Türkçe adı daha uzun olduğu için"
+   ],
+   "dogru": 0,
+   "ipucu": "H harfi hangi elemente verilmişti?",
+   "aciklama": "Helyum, hidrojenle aynı harfle başladığı için sembolü He olmuştur. (s. 64)",
+   "kavram": "Sembol Yazma Kuralı"
+  },
+  {
+   "soru": "Hangi eşleştirme doğrudur?",
+   "secenekler": [
+    "Altın – Ag",
+    "Demir – Fe",
+    "Gümüş – Au"
+   ],
+   "dogru": 1,
+   "ipucu": "Altın ile gümüşün sembolleri yer değiştirmiş olabilir mi?",
+   "aciklama": "Demir Fe, altın Au, gümüş Ag ile gösterilir. (s. 64)",
+   "kavram": "Demir, Bakır, Çinko, Gümüş"
+  },
+  {
+   "soru": "Kükürt ve fosforun sembolleri hangisidir?",
+   "secenekler": [
+    "K ve F",
+    "Kü ve Fo",
+    "S ve P"
+   ],
+   "dogru": 2,
+   "ipucu": "İkisi de tek harfli ve Türkçe adlarıyla aynı harfle başlamıyor.",
+   "aciklama": "Kükürt S, fosfor P ile gösterilir. (s. 63)",
+   "kavram": "Tek Harfli Semboller"
+  },
+  {
+   "soru": "Kurşunun sembolü hangisidir?",
+   "secenekler": [
+    "Pb",
+    "Pt",
+    "Ku"
+   ],
+   "dogru": 0,
+   "ipucu": "Platinin sembolüyle karıştırma.",
+   "aciklama": "Kurşunun sembolü Pb, platinin sembolü Pt'dir. (s. 64)",
+   "kavram": "Altın, Cıva, Kurşun, Platin, İyot"
+  },
+  {
+   "soru": "Bir kitap Türkiye'de, biri Japonya'da basılmış. Oksijenin sembolü nasıl yazılmıştır?",
+   "secenekler": [
+    "İkisinde de O",
+    "Türkiye'de Ok, Japonya'da O",
+    "İkisinde farklı harflerle"
+   ],
+   "dogru": 0,
+   "ipucu": "Semboller ülkeden ülkeye değişir mi?",
+   "aciklama": "Element sembolleri tüm dünyada geçerlidir. (s. 64)",
+   "kavram": "Ortak Semboller"
+  },
+  {
+   "soru": "Hangi elementin sembolü tek harflidir?",
+   "secenekler": [
+    "Neon",
+    "Argon",
+    "Flor"
+   ],
+   "dogru": 2,
+   "ipucu": "Ne, Ar ve F sembollerini adlarıyla eşleştir.",
+   "aciklama": "Flor F, neon Ne, argon Ar ile gösterilir. (s. 63)",
+   "kavram": "Tek Harfli Semboller"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Sembol Yazma Kuralı": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kurala uygun yazılan etiket hangisi? Dokun.",
+     "cumle": "Mert üç etiket yazdı: {MG} · {+Mg} · {mG}",
+     "yanlis": "İlk harf büyük, ikinci harf küçük olmalı."
+    }
+   },
+   "Tek Harfli Semboller": {
+    "ara": {
+     "yer": "a",
+     "soru": "Karbonun kartı hangisi? Dokun.",
+     "cumle": "Defne masaya üç kart dizdi: {N} · {O} · {+C}"
+    }
+   },
+   "Demir, Bakır, Çinko, Gümüş": {
+    "ara": {
+     "yer": "a",
+     "soru": "Gümüş yüzüğün kutusunda hangi sembol yazmalı? Dokun.",
+     "cumle": "Kuyumcudaki üç kutu: {Fe} · {+Ag} · {Zn}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Sembolün ilk harfi {büyük|küçük}, varsa ikinci harfi küçüktür."
+   },
+   {
+    "i": 4,
+    "c": "Demir {Fe|De}, bakır Cu, çinko Zn, gümüş Ag."
+   }
+  ]
+ }
+}
