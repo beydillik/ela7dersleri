@@ -1,0 +1,254 @@
+{
+ "id": "u5k2",
+ "unite": "5. Ünite: Maddenin Doğasına Yolculuk",
+ "baslik": "Geçmişten Günümüze Atom",
+ "sayfalar": "s. 50–55",
+ "giris": "İnsanlar çok eski zamanlardan beri maddenin neyden oluştuğunu merak etti. Bu konuda atom fikrinin Democritus'tan bugüne nasıl değiştiğini göreceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Democritus ve Dalton",
+   "renk": "#8a6d3b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14' y='18' width='92' height='26' rx='5' fill='#f0e2bd'/><text x='60' y='36' text-anchor='middle' fill='#5b4320' font-size='16' font-family='sans-serif' font-weight='700'>atomos</text><g transform='translate(60 82)'><g transform='scale(.78)'><circle r='38' fill='#8e9bd8'/><circle r='38' fill='#1b2340' opacity='.12' cx='4' cy='5'/><ellipse cx='-13' cy='-15' rx='11' ry='7' fill='#fff' opacity='.55' transform='rotate(-35 -13 -15)'/></g></g></svg>",
+   "aciklama": "Atom kavramını ilk kez Democritus kullandı; “atomos” bölünemeyen demektir.",
+   "ek": "Dalton 1805 yılında atomu içi dolu, parçalanamayan berk (sert) bir küreye benzetti. Dalton'a göre her maddenin kendine özgü bir atomu vardır.",
+   "akilda": "İlk fikir ve dolu küre",
+   "soru": {
+    "soru": "Atom kavramını ilk kez kim kullanmıştır?",
+    "secenekler": [
+     "Bohr",
+     "Democritus",
+     "Rutherford"
+    ],
+    "dogru": 1,
+    "ipucu": "“Atomos” sözünü kimin söylediğini hatırla.",
+    "aciklama": "Atom kavramını ilk kez Democritus kullanmıştır. (s. 55)"
+   }
+  },
+  {
+   "ad": "Thomson Atom Modeli",
+   "renk": "#c2552d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 54)'><g transform='scale(1.15)'><circle r='38' fill='#f0a27e' stroke='#d9764c' stroke-width='2'/><g transform='translate(-30 2)'><path d='M-3.5,0 H3.5 M0,-3.5 V3.5' stroke='#a8401a' stroke-width='1.8' stroke-linecap='round'/></g><g transform='translate(-9 -26)'><path d='M-3.5,0 H3.5 M0,-3.5 V3.5' stroke='#a8401a' stroke-width='1.8' stroke-linecap='round'/></g><g transform='translate(17 -21)'><path d='M-3.5,0 H3.5 M0,-3.5 V3.5' stroke='#a8401a' stroke-width='1.8' stroke-linecap='round'/></g><g transform='translate(8 -11)'><path d='M-3.5,0 H3.5 M0,-3.5 V3.5' stroke='#a8401a' stroke-width='1.8' stroke-linecap='round'/></g><g transform='translate(30 7)'><path d='M-3.5,0 H3.5 M0,-3.5 V3.5' stroke='#a8401a' stroke-width='1.8' stroke-linecap='round'/></g><g transform='translate(3 10)'><path d='M-3.5,0 H3.5 M0,-3.5 V3.5' stroke='#a8401a' stroke-width='1.8' stroke-linecap='round'/></g><g transform='translate(-13 27)'><path d='M-3.5,0 H3.5 M0,-3.5 V3.5' stroke='#a8401a' stroke-width='1.8' stroke-linecap='round'/></g><g transform='translate(-20 -14)'><circle r='5.5' fill='#5aa9ff' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.9' cy='-2.2' r='1.1' fill='#fff' opacity='.55'/><path d='M-2.8,0 H2.8' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g><g transform='translate(4 -25)'><circle r='5.5' fill='#5aa9ff' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.9' cy='-2.2' r='1.1' fill='#fff' opacity='.55'/><path d='M-2.8,0 H2.8' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g><g transform='translate(22 -8)'><circle r='5.5' fill='#5aa9ff' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.9' cy='-2.2' r='1.1' fill='#fff' opacity='.55'/><path d='M-2.8,0 H2.8' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g><g transform='translate(-6 0)'><circle r='5.5' fill='#5aa9ff' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.9' cy='-2.2' r='1.1' fill='#fff' opacity='.55'/><path d='M-2.8,0 H2.8' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g><g transform='translate(15 17)'><circle r='5.5' fill='#5aa9ff' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.9' cy='-2.2' r='1.1' fill='#fff' opacity='.55'/><path d='M-2.8,0 H2.8' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g><g transform='translate(-22 14)'><circle r='5.5' fill='#5aa9ff' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.9' cy='-2.2' r='1.1' fill='#fff' opacity='.55'/><path d='M-2.8,0 H2.8' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g><g transform='translate(-2 26)'><circle r='5.5' fill='#5aa9ff' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.9' cy='-2.2' r='1.1' fill='#fff' opacity='.55'/><path d='M-2.8,0 H2.8' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g></g></g><text x='60' y='113' text-anchor='middle' fill='#fff' font-size='11' font-family='sans-serif' font-weight='700'>üzümlü kek</text></svg>",
+   "aciklama": "Thomson, atomun yapısındaki elektronları keşfetti ve atomu üzümlü keke benzetti.",
+   "ek": "1897 yılındaki bu modelde kek pozitif, üzümler negatif yükleri temsil eder. Yükler kürenin her yerine eşit dağılmıştır.",
+   "akilda": "Üzümlü kek benzetmesi",
+   "soru": {
+    "soru": "Üzümlü kek benzetmesinde kek neyi temsil eder?",
+    "secenekler": [
+     "Pozitif yükleri",
+     "Negatif yükleri",
+     "Çekirdeği"
+    ],
+    "dogru": 0,
+    "ipucu": "Bilgi kartında kek ve üzümler ayrı ayrı anlatılıyor.",
+    "aciklama": "Thomson'a göre kek pozitif, üzümler negatif yükleri temsil eder. (s. 55)"
+   }
+  },
+  {
+   "ad": "Rutherford Atom Modeli",
+   "renk": "#4263eb",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 54)'><g transform='scale(1.15)'><circle r='41' fill='#fff' fill-opacity='0'/><ellipse rx='40' ry='14' fill='none' stroke='#9fb0e0' stroke-width='1.4' transform='rotate(0)'/><ellipse rx='40' ry='14' fill='none' stroke='#9fb0e0' stroke-width='1.4' transform='rotate(60)'/><ellipse rx='40' ry='14' fill='none' stroke='#9fb0e0' stroke-width='1.4' transform='rotate(120)'/><g transform='translate(0 -4.6)'><circle r='4.6' fill='#aab3c5' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.6' cy='-1.8' r='0.9' fill='#fff' opacity='.55'/></g><g transform='translate(-4.6 0)'><circle r='4.6' fill='#ff7a4d' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.6' cy='-1.8' r='0.9' fill='#fff' opacity='.55'/><path d='M-2.3,0 H2.3 M0,-2.3 V2.3' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g><g transform='translate(4.6 0)'><circle r='4.6' fill='#ff7a4d' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.6' cy='-1.8' r='0.9' fill='#fff' opacity='.55'/><path d='M-2.3,0 H2.3 M0,-2.3 V2.3' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g><g transform='translate(0 4.6)'><circle r='4.6' fill='#ff7a4d' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.6' cy='-1.8' r='0.9' fill='#fff' opacity='.55'/><path d='M-2.3,0 H2.3 M0,-2.3 V2.3' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g><g transform='translate(35.1 6.7)'><g transform='translate(0 0)'><circle r='5' fill='#5aa9ff' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.8' cy='-2.0' r='1.0' fill='#fff' opacity='.55'/><path d='M-2.5,0 H2.5' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g></g><g transform='translate(-23.4 -26.1)'><g transform='translate(0 0)'><circle r='5' fill='#5aa9ff' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.8' cy='-2.0' r='1.0' fill='#fff' opacity='.55'/><path d='M-2.5,0 H2.5' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g></g><g transform='translate(17.7 -4.0)'><g transform='translate(0 0)'><circle r='5' fill='#5aa9ff' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.8' cy='-2.0' r='1.0' fill='#fff' opacity='.55'/><path d='M-2.5,0 H2.5' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g></g></g></g></svg>",
+   "aciklama": "Rutherford, atom çekirdeğini keşfetti ve atomun çekirdek ile yörüngelerden oluştuğunu söyledi.",
+   "ek": "1912 yılındaki bu modele göre merkez ile yörüngeler arasında çok büyük boşluklar vardır. Model, Güneş sistemine benzetilir.",
+   "akilda": "Güneş sistemi benzetmesi",
+   "soru": {
+    "soru": "Rutherford atomun hangi kısmını keşfetmiştir?",
+    "secenekler": [
+     "Elektron bulutunu",
+     "Üzümlerini",
+     "Çekirdeğini"
+    ],
+    "dogru": 2,
+    "ipucu": "Bilgi kartının ilk cümlesine bak.",
+    "aciklama": "Atom çekirdeğini ve çekirdekle ilgili pek çok özelliği keşfeden ilk bilim insanı Rutherford'dur. (s. 55)"
+   }
+  },
+  {
+   "ad": "Bohr Atom Modeli",
+   "renk": "#6741d9",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 54)'><g transform='scale(1.15)'><circle r='41' fill='#fff' fill-opacity='0'/><circle r='21' fill='none' stroke='#9fb0e0' stroke-width='1.6'/><circle r='38' fill='none' stroke='#9fb0e0' stroke-width='1.6'/><g transform='translate(0 -4.6)'><circle r='4.6' fill='#aab3c5' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.6' cy='-1.8' r='0.9' fill='#fff' opacity='.55'/></g><g transform='translate(-4.6 0)'><circle r='4.6' fill='#ff7a4d' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.6' cy='-1.8' r='0.9' fill='#fff' opacity='.55'/><path d='M-2.3,0 H2.3 M0,-2.3 V2.3' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g><g transform='translate(4.6 0)'><circle r='4.6' fill='#ff7a4d' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.6' cy='-1.8' r='0.9' fill='#fff' opacity='.55'/><path d='M-2.3,0 H2.3 M0,-2.3 V2.3' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g><g transform='translate(0 4.6)'><circle r='4.6' fill='#ff7a4d' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.6' cy='-1.8' r='0.9' fill='#fff' opacity='.55'/><path d='M-2.3,0 H2.3 M0,-2.3 V2.3' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g><g transform='translate(19.7 7.2)'><circle r='4.5' fill='#5aa9ff' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.6' cy='-1.8' r='0.9' fill='#fff' opacity='.55'/><path d='M-2.2,0 H2.2' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g><g transform='translate(-19.7 -7.2)'><circle r='4.5' fill='#5aa9ff' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.6' cy='-1.8' r='0.9' fill='#fff' opacity='.55'/><path d='M-2.2,0 H2.2' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g><g transform='translate(-19.0 32.9)'><circle r='4.5' fill='#5aa9ff' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.6' cy='-1.8' r='0.9' fill='#fff' opacity='.55'/><path d='M-2.2,0 H2.2' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g></g></g></svg>",
+   "aciklama": "Bohr'a göre elektronlar, çekirdeğin etrafındaki katmanlarda belirli bir düzenle dolanır.",
+   "ek": "1913 yılındaki bu modelde her katmanda bulunabilecek elektron sayısı bellidir.",
+   "akilda": "Katmanlarda düzenli dolanma",
+   "soru": {
+    "soru": "Bohr'a göre elektronlar nerede dolanır?",
+    "secenekler": [
+     "Çekirdeğin içinde",
+     "Katmanlarda",
+     "Kürenin her yerinde"
+    ],
+    "dogru": 1,
+    "ipucu": "Bilgi kartında “düzenle dolanır” sözünden öncesini oku.",
+    "aciklama": "Bohr atom modeline göre elektronlar, çekirdeğin etrafındaki katmanlarda belirli bir düzenle dolanır. (s. 55)"
+   }
+  },
+  {
+   "ad": "Modern Atom Teorisi",
+   "renk": "#1864ab",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 54)'><g transform='scale(1.15)'><circle r='40' fill='#5aa9ff' opacity='.16'/><circle r='28' fill='#5aa9ff' opacity='.2'/><circle cx='-15.9' cy='-15.5' r='1.5' fill='#5aa9ff' opacity='0.58'/><circle cx='6.5' cy='-2.5' r='1.5' fill='#5aa9ff' opacity='0.83'/><circle cx='-1.6' cy='-24.9' r='1.5' fill='#5aa9ff' opacity='0.53'/><circle cx='-21.5' cy='4.7' r='1.5' fill='#5aa9ff' opacity='0.58'/><circle cx='10.8' cy='-4.0' r='1.5' fill='#5aa9ff' opacity='0.76'/><circle cx='5.6' cy='4.8' r='1.5' fill='#5aa9ff' opacity='0.83'/><circle cx='-22.8' cy='4.5' r='1.5' fill='#5aa9ff' opacity='0.56'/><circle cx='-30.6' cy='-15.4' r='1.5' fill='#5aa9ff' opacity='0.38'/><circle cx='24.4' cy='2.0' r='1.5' fill='#5aa9ff' opacity='0.54'/><circle cx='26.1' cy='-15.1' r='1.5' fill='#5aa9ff' opacity='0.45'/><circle cx='3.1' cy='-31.5' r='1.5' fill='#5aa9ff' opacity='0.42'/><circle cx='23.5' cy='28.0' r='1.5' fill='#5aa9ff' opacity='0.34'/><circle cx='-17.3' cy='-15.7' r='1.5' fill='#5aa9ff' opacity='0.56'/><circle cx='16.2' cy='-16.9' r='1.5' fill='#5aa9ff' opacity='0.56'/><circle cx='7.2' cy='27.6' r='1.5' fill='#5aa9ff' opacity='0.47'/><circle cx='27.8' cy='-28.7' r='1.5' fill='#5aa9ff' opacity='0.28'/><circle cx='-8.3' cy='32.8' r='1.5' fill='#5aa9ff' opacity='0.39'/><circle cx='-8.9' cy='-18.3' r='1.5' fill='#5aa9ff' opacity='0.61'/><circle cx='10.0' cy='34.4' r='1.5' fill='#5aa9ff' opacity='0.35'/><circle cx='17.6' cy='-3.8' r='1.5' fill='#5aa9ff' opacity='0.65'/><circle cx='16.0' cy='-12.6' r='1.5' fill='#5aa9ff' opacity='0.61'/><circle cx='15.7' cy='26.9' r='1.5' fill='#5aa9ff' opacity='0.43'/><circle cx='18.3' cy='23.8' r='1.5' fill='#5aa9ff' opacity='0.45'/><circle cx='-20.8' cy='-15.7' r='1.5' fill='#5aa9ff' opacity='0.52'/><circle cx='19.4' cy='0.4' r='1.5' fill='#5aa9ff' opacity='0.63'/><circle cx='-5.8' cy='14.6' r='1.5' fill='#5aa9ff' opacity='0.69'/><circle cx='6.4' cy='-13.8' r='1.5' fill='#5aa9ff' opacity='0.70'/><circle cx='-23.8' cy='2.8' r='1.5' fill='#5aa9ff' opacity='0.55'/><circle cx='-11.2' cy='-38.4' r='1.5' fill='#5aa9ff' opacity='0.28'/><circle cx='31.2' cy='4.5' r='1.5' fill='#5aa9ff' opacity='0.42'/><circle cx='-0.0' cy='-24.0' r='1.5' fill='#5aa9ff' opacity='0.55'/><circle cx='5.1' cy='-21.0' r='1.5' fill='#5aa9ff' opacity='0.59'/><circle cx='-14.6' cy='16.3' r='1.5' fill='#5aa9ff' opacity='0.58'/><circle cx='21.5' cy='6.5' r='1.5' fill='#5aa9ff' opacity='0.58'/><circle cx='12.1' cy='26.1' r='1.5' fill='#5aa9ff' opacity='0.47'/><circle cx='0.8' cy='-21.3' r='1.5' fill='#5aa9ff' opacity='0.59'/><circle cx='27.8' cy='-13.1' r='1.5' fill='#5aa9ff' opacity='0.44'/><circle cx='-12.3' cy='15.9' r='1.5' fill='#5aa9ff' opacity='0.62'/><circle cx='-23.4' cy='-3.7' r='1.5' fill='#5aa9ff' opacity='0.56'/><circle cx='-0.2' cy='-18.8' r='1.5' fill='#5aa9ff' opacity='0.64'/><circle cx='7.2' cy='-23.5' r='1.5' fill='#5aa9ff' opacity='0.54'/><circle cx='19.9' cy='-7.0' r='1.5' fill='#5aa9ff' opacity='0.60'/><circle cx='13.7' cy='8.8' r='1.5' fill='#5aa9ff' opacity='0.68'/><circle cx='29.1' cy='-16.4' r='1.5' fill='#5aa9ff' opacity='0.39'/><circle cx='-17.7' cy='27.9' r='1.5' fill='#5aa9ff' opacity='0.40'/><circle cx='-6.8' cy='16.5' r='1.5' fill='#5aa9ff' opacity='0.65'/><circle cx='-10.0' cy='22.5' r='1.5' fill='#5aa9ff' opacity='0.54'/><circle cx='15.6' cy='21.1' r='1.5' fill='#5aa9ff' opacity='0.51'/><circle cx='-10.6' cy='-26.3' r='1.5' fill='#5aa9ff' opacity='0.48'/><circle cx='21.8' cy='6.9' r='1.5' fill='#5aa9ff' opacity='0.57'/><circle cx='14.0' cy='-1.2' r='1.5' fill='#5aa9ff' opacity='0.72'/><circle cx='1.7' cy='21.0' r='1.5' fill='#5aa9ff' opacity='0.60'/><circle cx='-22.9' cy='-15.4' r='1.5' fill='#5aa9ff' opacity='0.49'/><circle cx='-12.5' cy='6.7' r='1.5' fill='#5aa9ff' opacity='0.71'/><circle cx='23.5' cy='8.6' r='1.5' fill='#5aa9ff' opacity='0.53'/><circle cx='-21.8' cy='0.9' r='1.5' fill='#5aa9ff' opacity='0.59'/><circle cx='17.4' cy='-28.0' r='1.5' fill='#5aa9ff' opacity='0.40'/><circle cx='32.0' cy='-10.4' r='1.5' fill='#5aa9ff' opacity='0.39'/><circle cx='-16.4' cy='-17.5' r='1.5' fill='#5aa9ff' opacity='0.55'/><circle cx='-17.3' cy='7.5' r='1.5' fill='#5aa9ff' opacity='0.64'/><circle cx='16.1' cy='21.9' r='1.5' fill='#5aa9ff' opacity='0.50'/><circle cx='-16.1' cy='4.9' r='1.5' fill='#5aa9ff' opacity='0.67'/><circle cx='37.7' cy='-0.2' r='1.5' fill='#5aa9ff' opacity='0.32'/><circle cx='-3.2' cy='1.0' r='1.5' fill='#5aa9ff' opacity='0.89'/><circle cx='-21.6' cy='1.6' r='1.5' fill='#5aa9ff' opacity='0.59'/><circle cx='-3.3' cy='12.4' r='1.5' fill='#5aa9ff' opacity='0.74'/><circle cx='-23.3' cy='16.1' r='1.5' fill='#5aa9ff' opacity='0.48'/><circle cx='29.9' cy='-2.2' r='1.5' fill='#5aa9ff' opacity='0.45'/><circle cx='15.1' cy='-3.9' r='1.5' fill='#5aa9ff' opacity='0.69'/><circle cx='-8.1' cy='13.1' r='1.5' fill='#5aa9ff' opacity='0.69'/><circle cx='17.6' cy='11.1' r='1.5' fill='#5aa9ff' opacity='0.60'/><circle cx='25.9' cy='-28.5' r='1.5' fill='#5aa9ff' opacity='0.31'/><circle cx='-17.1' cy='20.3' r='1.5' fill='#5aa9ff' opacity='0.51'/><circle cx='-2.7' cy='-7.4' r='1.5' fill='#5aa9ff' opacity='0.82'/><circle cx='-12.1' cy='-20.2' r='1.5' fill='#5aa9ff' opacity='0.56'/><circle cx='-4.1' cy='-13.9' r='1.5' fill='#5aa9ff' opacity='0.71'/><circle cx='-1.5' cy='7.5' r='1.5' fill='#5aa9ff' opacity='0.82'/><circle cx='-8.9' cy='-22.7' r='1.5' fill='#5aa9ff' opacity='0.54'/><circle cx='-9.6' cy='33.9' r='1.5' fill='#5aa9ff' opacity='0.36'/><circle cx='-16.3' cy='-9.0' r='1.5' fill='#5aa9ff' opacity='0.64'/><circle cx='16.4' cy='1.2' r='1.5' fill='#5aa9ff' opacity='0.68'/><circle cx='-9.9' cy='-18.5' r='1.5' fill='#5aa9ff' opacity='0.60'/><circle cx='-27.5' cy='6.5' r='1.5' fill='#5aa9ff' opacity='0.48'/><circle cx='3.3' cy='-10.6' r='1.5' fill='#5aa9ff' opacity='0.76'/><circle cx='-8.0' cy='11.4' r='1.5' fill='#5aa9ff' opacity='0.72'/><circle cx='5.4' cy='-10.1' r='1.5' fill='#5aa9ff' opacity='0.76'/><circle cx='-19.4' cy='26.7' r='1.5' fill='#5aa9ff' opacity='0.40'/><circle cx='-3.0' cy='-7.3' r='1.5' fill='#5aa9ff' opacity='0.82'/><circle cx='33.1' cy='-5.0' r='1.5' fill='#5aa9ff' opacity='0.39'/><circle cx='-19.7' cy='-3.7' r='1.5' fill='#5aa9ff' opacity='0.62'/><circle cx='17.1' cy='29.4' r='1.5' fill='#5aa9ff' opacity='0.38'/><circle cx='-4.8' cy='0.7' r='1.5' fill='#5aa9ff' opacity='0.87'/><circle cx='-7.3' cy='-18.9' r='1.5' fill='#5aa9ff' opacity='0.61'/><circle cx='4.1' cy='7.7' r='1.5' fill='#5aa9ff' opacity='0.81'/><circle cx='2.2' cy='-11.2' r='1.5' fill='#5aa9ff' opacity='0.76'/><circle cx='-14.5' cy='7.9' r='1.5' fill='#5aa9ff' opacity='0.67'/><circle cx='-17.8' cy='-17.5' r='1.5' fill='#5aa9ff' opacity='0.53'/><circle cx='-1.9' cy='-10.2' r='1.5' fill='#5aa9ff' opacity='0.78'/><circle cx='27.8' cy='4.9' r='1.5' fill='#5aa9ff' opacity='0.48'/><circle cx='-18.3' cy='-25.3' r='1.5' fill='#5aa9ff' opacity='0.43'/><circle cx='3.5' cy='17.7' r='1.5' fill='#5aa9ff' opacity='0.65'/><circle cx='10.9' cy='2.9' r='1.5' fill='#5aa9ff' opacity='0.76'/><circle cx='-23.1' cy='4.2' r='1.5' fill='#5aa9ff' opacity='0.56'/><circle cx='17.4' cy='19.3' r='1.5' fill='#5aa9ff' opacity='0.52'/><circle cx='-10.5' cy='23.2' r='1.5' fill='#5aa9ff' opacity='0.53'/><circle cx='27.7' cy='6.3' r='1.5' fill='#5aa9ff' opacity='0.48'/><circle cx='-13.6' cy='3.0' r='1.5' fill='#5aa9ff' opacity='0.72'/><circle cx='-26.5' cy='-16.9' r='1.5' fill='#5aa9ff' opacity='0.43'/><circle cx='1.8' cy='23.2' r='1.5' fill='#5aa9ff' opacity='0.56'/><circle cx='-18.9' cy='12.8' r='1.5' fill='#5aa9ff' opacity='0.57'/><circle cx='-3.4' cy='18.9' r='1.5' fill='#5aa9ff' opacity='0.63'/><circle cx='12.4' cy='-22.1' r='1.5' fill='#5aa9ff' opacity='0.53'/><circle cx='-24.6' cy='25.0' r='1.5' fill='#5aa9ff' opacity='0.37'/><circle cx='21.3' cy='14.5' r='1.5' fill='#5aa9ff' opacity='0.52'/><circle cx='-16.0' cy='-4.7' r='1.5' fill='#5aa9ff' opacity='0.67'/><circle cx='31.9' cy='-8.6' r='1.5' fill='#5aa9ff' opacity='0.40'/><circle cx='3.6' cy='-7.8' r='1.5' fill='#5aa9ff' opacity='0.81'/><circle cx='-19.4' cy='-24.2' r='1.5' fill='#5aa9ff' opacity='0.43'/><circle cx='-20.9' cy='22.4' r='1.5' fill='#5aa9ff' opacity='0.44'/><circle cx='-29.9' cy='-12.7' r='1.5' fill='#5aa9ff' opacity='0.41'/><circle cx='33.8' cy='-9.3' r='1.5' fill='#5aa9ff' opacity='0.37'/><circle cx='-12.2' cy='16.5' r='1.5' fill='#5aa9ff' opacity='0.61'/><circle cx='21.4' cy='-16.9' r='1.5' fill='#5aa9ff' opacity='0.49'/><circle cx='-21.1' cy='-9.3' r='1.5' fill='#5aa9ff' opacity='0.57'/><circle cx='-23.3' cy='-20.6' r='1.5' fill='#5aa9ff' opacity='0.43'/><circle cx='25.4' cy='-20.7' r='1.5' fill='#5aa9ff' opacity='0.40'/><circle cx='-12.2' cy='12.1' r='1.5' fill='#5aa9ff' opacity='0.66'/><circle cx='-6.6' cy='24.8' r='1.5' fill='#5aa9ff' opacity='0.52'/><circle cx='6.2' cy='-1.1' r='1.5' fill='#5aa9ff' opacity='0.84'/><circle cx='33.2' cy='-20.0' r='1.5' fill='#5aa9ff' opacity='0.30'/><circle cx='-17.7' cy='-12.1' r='1.5' fill='#5aa9ff' opacity='0.59'/><circle cx='-40.0' cy='0.9' r='1.5' fill='#5aa9ff' opacity='0.28'/><circle cx='-10.4' cy='6.1' r='1.5' fill='#5aa9ff' opacity='0.75'/><circle cx='-39.9' cy='2.1' r='1.5' fill='#5aa9ff' opacity='0.28'/><circle cx='-4.2' cy='18.0' r='1.5' fill='#5aa9ff' opacity='0.64'/><circle cx='-17.1' cy='-16.4' r='1.5' fill='#5aa9ff' opacity='0.56'/><circle cx='-17.6' cy='6.5' r='1.5' fill='#5aa9ff' opacity='0.64'/><circle cx='17.7' cy='-33.8' r='1.5' fill='#5aa9ff' opacity='0.31'/><circle cx='15.9' cy='1.3' r='1.5' fill='#5aa9ff' opacity='0.68'/><circle cx='19.8' cy='-8.5' r='1.5' fill='#5aa9ff' opacity='0.59'/><circle cx='4.6' cy='-22.7' r='1.5' fill='#5aa9ff' opacity='0.56'/><circle cx='17.0' cy='24.9' r='1.5' fill='#5aa9ff' opacity='0.45'/><circle cx='19.6' cy='-1.4' r='1.5' fill='#5aa9ff' opacity='0.62'/><circle cx='-34.4' cy='5.5' r='1.5' fill='#5aa9ff' opacity='0.37'/><circle cx='-6.9' cy='-8.8' r='1.5' fill='#5aa9ff' opacity='0.76'/><circle cx='10.3' cy='9.5' r='1.5' fill='#5aa9ff' opacity='0.72'/><circle cx='1.3' cy='-19.5' r='1.5' fill='#5aa9ff' opacity='0.62'/><circle cx='-17.3' cy='28.8' r='1.5' fill='#5aa9ff' opacity='0.39'/><circle cx='-3.8' cy='12.6' r='1.5' fill='#5aa9ff' opacity='0.73'/><circle cx='-13.6' cy='16.2' r='1.5' fill='#5aa9ff' opacity='0.60'/><circle cx='-0.7' cy='-20.9' r='1.5' fill='#5aa9ff' opacity='0.60'/><circle cx='-0.3' cy='21.7' r='1.5' fill='#5aa9ff' opacity='0.59'/><circle cx='-37.8' cy='10.8' r='1.5' fill='#5aa9ff' opacity='0.29'/><circle cx='-13.0' cy='-3.8' r='1.5' fill='#5aa9ff' opacity='0.72'/><circle cx='24.6' cy='2.3' r='1.5' fill='#5aa9ff' opacity='0.54'/><circle cx='-12.1' cy='-6.2' r='1.5' fill='#5aa9ff' opacity='0.72'/><circle cx='-4.2' cy='-15.5' r='1.5' fill='#5aa9ff' opacity='0.68'/><circle cx='13.1' cy='-8.1' r='1.5' fill='#5aa9ff' opacity='0.69'/><circle cx='-7.0' cy='6.1' r='1.5' fill='#5aa9ff' opacity='0.79'/><circle cx='11.2' cy='32.1' r='1.5' fill='#5aa9ff' opacity='0.38'/><circle cx='-7.1' cy='23.6' r='1.5' fill='#5aa9ff' opacity='0.54'/><circle cx='10.4' cy='-17.2' r='1.5' fill='#5aa9ff' opacity='0.62'/><circle cx='-5.5' cy='-15.3' r='1.5' fill='#5aa9ff' opacity='0.68'/><circle cx='5.0' cy='-25.5' r='1.5' fill='#5aa9ff' opacity='0.52'/><circle cx='24.9' cy='-15.7' r='1.5' fill='#5aa9ff' opacity='0.46'/><circle cx='-29.6' cy='-9.4' r='1.5' fill='#5aa9ff' opacity='0.43'/><circle cx='-20.5' cy='0.3' r='1.5' fill='#5aa9ff' opacity='0.61'/><circle cx='-23.6' cy='-14.1' r='1.5' fill='#5aa9ff' opacity='0.49'/><circle cx='11.0' cy='-26.8' r='1.5' fill='#5aa9ff' opacity='0.47'/><circle cx='10.9' cy='-23.3' r='1.5' fill='#5aa9ff' opacity='0.52'/><g transform='translate(0 -4.6)'><circle r='4.6' fill='#aab3c5' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.6' cy='-1.8' r='0.9' fill='#fff' opacity='.55'/></g><g transform='translate(-4.6 0)'><circle r='4.6' fill='#ff7a4d' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.6' cy='-1.8' r='0.9' fill='#fff' opacity='.55'/><path d='M-2.3,0 H2.3 M0,-2.3 V2.3' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g><g transform='translate(4.6 0)'><circle r='4.6' fill='#ff7a4d' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.6' cy='-1.8' r='0.9' fill='#fff' opacity='.55'/><path d='M-2.3,0 H2.3 M0,-2.3 V2.3' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g><g transform='translate(0 4.6)'><circle r='4.6' fill='#ff7a4d' stroke='#1b2340' stroke-width='0.6'/><circle cx='-1.6' cy='-1.8' r='0.9' fill='#fff' opacity='.55'/><path d='M-2.3,0 H2.3 M0,-2.3 V2.3' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></g></g></g><text x='60' y='113' text-anchor='middle' fill='#9ccbff' font-size='11' font-family='sans-serif' font-weight='700'>elektron bulutu</text></svg>",
+   "aciklama": "Elektronlar, bulunma olasılıklarının yüksek olduğu bölgelerde yer alır; bu bölgelere elektron bulutu denir.",
+   "ek": "1930 yılındaki bu teori, günümüzde gerçeğe en yakın model olarak kabul edilir.",
+   "akilda": "Bugün geçerli olan model",
+   "soru": {
+    "soru": "Elektronların bulunma olasılığının yüksek olduğu bölgeye ne denir?",
+    "secenekler": [
+     "Elektron bulutu",
+     "Üzümlü kek",
+     "Atomos"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın resmindeki yazıya bak.",
+    "aciklama": "Modern atom teorisinde bu bölgelere elektron bulutu denir. (s. 55)"
+   }
+  },
+  {
+   "ad": "Hipotez ve Teori",
+   "renk": "#2f7d5b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12' y='20' width='96' height='30' rx='9' fill='#ffd166'/><text x='60' y='40' text-anchor='middle' fill='#1b2340' font-size='14' font-family='sans-serif' font-weight='700'>Hipotez</text><path d='M60,54 L60,68 M64.3,60.1 L60,68 L55.7,60.1' fill='none' stroke='#ffd166' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><rect x='12' y='72' width='96' height='30' rx='9' fill='#57d68d'/><text x='60' y='92' text-anchor='middle' fill='#1b2340' font-size='14' font-family='sans-serif' font-weight='700'>Teori</text></svg>",
+   "aciklama": "Bilimsel bir probleme önerilen geçici çözüme hipotez denir; deney ve gözlemlerle doğrulanan hipotez teoriye dönüşür.",
+   "ek": "Bilimsel bilgi kesin ve değişmez değildir. Yeni bilgiler eklendikçe değişebilir ve gelişebilir.",
+   "akilda": "Geçici çözümden kanıtlı açıklamaya",
+   "soru": {
+    "soru": "Bilimsel bir probleme önerilen geçici çözüme ne denir?",
+    "secenekler": [
+     "Teori",
+     "Gözlem",
+     "Hipotez"
+    ],
+    "dogru": 2,
+    "ipucu": "Bilgi kartında “geçici” sözünü bul.",
+    "aciklama": "Bilimsel bir probleme geçici çözüm önerileri bulmaya hipotez denir. (s. 53)"
+   }
+  }
+ ],
+ "gruplar": [
+  {
+   "soru": "Bu fikirde atomun çekirdeğinden söz edilir mi?",
+   "kutular": [
+    {
+     "etiket": "Çekirdek var",
+     "uyeler": [
+      "Rutherford Atom Modeli",
+      "Bohr Atom Modeli",
+      "Modern Atom Teorisi"
+     ]
+    },
+    {
+     "etiket": "Çekirdek yok",
+     "uyeler": [
+      "Democritus ve Dalton",
+      "Thomson Atom Modeli"
+     ]
+    }
+   ]
+  }
+ ],
+ "akildaKalsin": [
+  "Atom kavramını ilk kez Democritus kullandı.",
+  "Dalton atomu içi dolu bir küreye benzetti.",
+  "Thomson elektronları, Rutherford çekirdeği keşfetti.",
+  "Bohr'a göre elektronlar katmanlarda dolanır.",
+  "Modern atom teorisinde elektron bulutu vardır.",
+  "Bilimsel bilgi değişebilir, yeni bilgilerle gelişir."
+ ],
+ "sorular": [
+  {
+   "soru": "Atom modellerinin geçmişten günümüze sırası hangisidir?",
+   "secenekler": [
+    "Thomson, Dalton, Bohr, Rutherford",
+    "Dalton, Thomson, Rutherford, Bohr",
+    "Bohr, Rutherford, Thomson, Dalton"
+   ],
+   "dogru": 1,
+   "ipucu": "En eski model, içi dolu küreydi.",
+   "aciklama": "Dalton 1805, Thomson 1897, Rutherford 1912, Bohr 1913. (s. 55)",
+   "kavram": "Bohr Atom Modeli"
+  },
+  {
+   "soru": "“Atomos” sözünün anlamı nedir?",
+   "secenekler": [
+    "Bölünemeyen",
+    "Görünmeyen",
+    "Hareket eden"
+   ],
+   "dogru": 0,
+   "ipucu": "Democritus bu adı maddenin en küçük parçasına vermişti.",
+   "aciklama": "“Atomos”, Yunancada bölünemeyen anlamına gelir. (s. 55)",
+   "kavram": "Democritus ve Dalton"
+  },
+  {
+   "soru": "Atomu parçalanamayan berk bir küreye benzeten kimdir?",
+   "secenekler": [
+    "Thomson",
+    "Rutherford",
+    "Dalton"
+   ],
+   "dogru": 2,
+   "ipucu": "Bu, beş modelin en eskisidir.",
+   "aciklama": "Dalton, atomların içi dolu, parçalanamayan berk kürelere benzediğini öne sürmüştür. (s. 55)",
+   "kavram": "Democritus ve Dalton"
+  },
+  {
+   "soru": "Atomun yapısındaki elektronları keşfeden bilim insanı kimdir?",
+   "secenekler": [
+    "Dalton",
+    "Thomson",
+    "Bohr"
+   ],
+   "dogru": 1,
+   "ipucu": "Kek benzetmesindeki üzümleri düşün.",
+   "aciklama": "Thomson, atomun yapısındaki elektronları keşfetmiştir. (s. 55)",
+   "kavram": "Thomson Atom Modeli"
+  },
+  {
+   "soru": "Merkez ile yörüngeler arasında büyük boşluklar olduğunu kim söylemiştir?",
+   "secenekler": [
+    "Rutherford",
+    "Thomson",
+    "Democritus"
+   ],
+   "dogru": 0,
+   "ipucu": "Güneş ile gezegenlerin arasını düşün.",
+   "aciklama": "Rutherford, merkez ile yörüngeler arasında çok büyük boşluklar olduğunu öne sürmüştür. (s. 55)",
+   "kavram": "Rutherford Atom Modeli"
+  },
+  {
+   "soru": "Bohr atom modeli için hangisi doğrudur?",
+   "secenekler": [
+    "Atomun içi tamamen doludur",
+    "Elektronlar çekirdeğin içindedir",
+    "Her katmanda bulunabilecek elektron sayısı bellidir"
+   ],
+   "dogru": 2,
+   "ipucu": "Bohr'un katmanlar için söylediklerini hatırla.",
+   "aciklama": "Bohr'a göre her katmanda bulunabilecek elektron sayısı bellidir. (s. 55)",
+   "kavram": "Bohr Atom Modeli"
+  },
+  {
+   "soru": "Modern atom teorisi elektronların yeri için ne söyler?",
+   "secenekler": [
+    "Çekirdeğin tam ortasında dururlar",
+    "Bulunma olasılıklarının yüksek olduğu bölgelerdedirler",
+    "Kürenin içine üzüm gibi dağılmışlardır"
+   ],
+   "dogru": 1,
+   "ipucu": "Bulut benzetmesini düşün.",
+   "aciklama": "Bu teoriye göre elektronlar, bulunma olasılıklarının yüksek olduğu bölgelerde yer alır. (s. 55)",
+   "kavram": "Modern Atom Teorisi"
+  },
+  {
+   "soru": "Atom modellerinin zamanla değişmesi neyi gösterir?",
+   "secenekler": [
+    "Bilimsel bilginin değişebildiğini",
+    "Eski modellerin hiç işe yaramadığını",
+    "Atomların zamanla değiştiğini"
+   ],
+   "dogru": 0,
+   "ipucu": "Yeni araştırmalar yapıldıkça bilgilere ne olur?",
+   "aciklama": "Bilimsel bilgi kesin ve değişmez değildir; değişebilir ve gelişebilir. (s. 53)",
+   "kavram": "Hipotez ve Teori"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
