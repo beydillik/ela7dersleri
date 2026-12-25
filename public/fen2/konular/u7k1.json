@@ -1,0 +1,273 @@
+{
+ "id": "u7k1",
+ "unite": "7. Ünite: Sürdürülebilir Yaşam ve Enerji",
+ "baslik": "Besin Zinciri ve Besin Ağı",
+ "sayfalar": "s. 132–138",
+ "giris": "Tırtıl yaprağı, serçe tırtılı yer. Peki yaprak ne yer? Bu konuda canlıların birbirine besinle nasıl bağlandığını öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Besin Zinciri",
+   "renk": "#c99a06",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(25 60) scale(0.62 0.62)'><path d='M-28 14 Q-26 -22 26 -22 Q30 18 -14 20 Q-20 20 -28 14Z' fill='#57c46a'/><path d='M-30 22 Q-8 8 20 -16 M-12 9 L-12 -6 M-2 2 L0 -12 M-6 5 L8 10 M6 -4 L18 0' stroke='#2f8a45' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><path d='M44 60 L46.8 60.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round' fill='none'/><path d='M54 60 L45.0 65.6 L45.0 54.4 Z' fill='#ffd166'/><g transform='translate(72 62) scale(0.42 0.42)'><circle cx='24' cy='6' r='9' fill='#7cc04b'/><path d='M24 14 V19' stroke='#4c8a2f' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='13' cy='1' r='9' fill='#a5dc6e'/><path d='M13 9 V14' stroke='#4c8a2f' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='1' cy='-1' r='9' fill='#7cc04b'/><path d='M1 7 V12' stroke='#4c8a2f' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='-10' cy='2' r='9' fill='#a5dc6e'/><path d='M-10 10 V15' stroke='#4c8a2f' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='-21' cy='2' r='11' fill='#7cc04b'/><path d='M-26 -8 Q-28 -16 -33 -17 M-18 -9 Q-17 -17 -12 -19' stroke='#4c8a2f' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='-25' cy='0' r='2.2' fill='#141a30'/><circle cx='-25.7' cy='-0.7' r='0.8' fill='#fff'/><path d='M-28 7 Q-24 10 -20 7' stroke='#1b2340' stroke-width='1.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><path d='M88 60 L90.0 60.0' stroke='#ffd166' stroke-width='2.5' stroke-linecap='round' fill='none'/><path d='M96 60 L88.5 64.7 L88.5 55.4 Z' fill='#ffd166'/><g transform='translate(107 58) scale(0.36 0.36)'><path d='M-2 18 V26 M6 18 V26' stroke='#e09a3a' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M14 0 L34 -8 L32 2 L16 10Z' fill='#6b4a30'/><ellipse cx='2' cy='4' rx='19' ry='15' fill='#a9744a'/><ellipse cx='-5' cy='9' rx='12' ry='9.5' fill='#ead7bd'/><circle cx='-14' cy='-9' r='11' fill='#a9744a'/><path d='M-24 -11 L-34 -6 L-23 -4Z' fill='#4a3a30'/><circle cx='-17' cy='-11' r='2.2' fill='#141a30'/><circle cx='-17.7' cy='-11.7' r='0.8' fill='#fff'/><path d='M-2 -2 Q14 -6 20 6 Q8 14 -2 8Z' fill='#6b4a30'/><path d='M-22 -16 Q-14 -24 -4 -14 Q-12 -14 -22 -16Z' fill='#7a4c2c'/></g><text x='60' y='100' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>kim kimi yer?</text></svg>",
+   "aciklama": "Madde ve enerjinin, canlıdan canlıya besinle aktarılmasını gösteren sıradır.",
+   "ek": "Okla gösterilir. Okun ucu, yiyen canlıya bakar.",
+   "akilda": "Yaprak → tırtıl → serçe",
+   "soru": {
+    "soru": "Besin zincirinde canlıdan canlıya ne aktarılır?",
+    "secenekler": [
+     "Yalnız su",
+     "Madde ve enerji",
+     "Ses ve ışık"
+    ],
+    "dogru": 1,
+    "ipucu": "Canlılar neden beslenir, düşün.",
+    "aciklama": "Besin zincirinde madde ve enerji, besinle aktarılır. (s. 133)"
+   }
+  },
+  {
+   "ad": "Üretici",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(28 28) scale(0.6 0.6)'><path d='M0 -25 V-33' stroke='#ffd166' stroke-width='4' stroke-linecap='round' transform='rotate(0)'/><path d='M0 -25 V-33' stroke='#ffd166' stroke-width='4' stroke-linecap='round' transform='rotate(45)'/><path d='M0 -25 V-33' stroke='#ffd166' stroke-width='4' stroke-linecap='round' transform='rotate(90)'/><path d='M0 -25 V-33' stroke='#ffd166' stroke-width='4' stroke-linecap='round' transform='rotate(135)'/><path d='M0 -25 V-33' stroke='#ffd166' stroke-width='4' stroke-linecap='round' transform='rotate(180)'/><path d='M0 -25 V-33' stroke='#ffd166' stroke-width='4' stroke-linecap='round' transform='rotate(225)'/><path d='M0 -25 V-33' stroke='#ffd166' stroke-width='4' stroke-linecap='round' transform='rotate(270)'/><path d='M0 -25 V-33' stroke='#ffd166' stroke-width='4' stroke-linecap='round' transform='rotate(315)'/><circle r='19' fill='#ffd166'/><circle r='14' fill='#ffe08a'/></g><g transform='translate(68 74) scale(1.3 1.3)'><path d='M-20 24 Q-24 2 -28 -8 Q-14 2 -12 24Z M-10 24 Q-12 -6 -18 -22 Q0 -6 0 24Z M-2 24 Q0 -12 6 -28 Q12 -8 8 24Z M8 24 Q12 0 24 -14 Q22 6 18 24Z' fill='#57c46a'/><path d='M-14 24 Q-12 8 -6 0 Q-4 12 -4 24Z M4 24 Q8 8 14 2 Q14 14 12 24Z' fill='#8ee08f'/><ellipse cx='0' cy='24' rx='26' ry='3.5' fill='#3a7d46'/></g></svg>",
+   "aciklama": "Güneşin ışık enerjisini kullanarak kendi besinini üreten canlıdır.",
+   "ek": "Bitkiler, bazı algler ve bazı bakteriler üreticidir. Zincirin ilk basamağında yer alır.",
+   "akilda": "Kendi besinini yapar",
+   "soru": {
+    "soru": "Hangisi üreticidir?",
+    "secenekler": [
+     "Mantar",
+     "Çekirge",
+     "Yonca"
+    ],
+    "dogru": 2,
+    "ipucu": "Hangisi güneş ışığıyla besin yapabilir?",
+    "aciklama": "Yonca bir bitkidir; bitkiler kendi besinini üretir. (s. 133)"
+   }
+  },
+  {
+   "ad": "Birincil Tüketici",
+   "renk": "#3a86c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(28 66) scale(0.75 0.75)'><path d='M-20 24 Q-24 2 -28 -8 Q-14 2 -12 24Z M-10 24 Q-12 -6 -18 -22 Q0 -6 0 24Z M-2 24 Q0 -12 6 -28 Q12 -8 8 24Z M8 24 Q12 0 24 -14 Q22 6 18 24Z' fill='#57c46a'/><path d='M-14 24 Q-12 8 -6 0 Q-4 12 -4 24Z M4 24 Q8 8 14 2 Q14 14 12 24Z' fill='#8ee08f'/><ellipse cx='0' cy='24' rx='26' ry='3.5' fill='#3a7d46'/></g><path d='M48 60 L53.6 60.0' stroke='#ffd166' stroke-width='3.5' stroke-linecap='round' fill='none'/><path d='M62 60 L51.5 66.5 L51.5 53.5 Z' fill='#ffd166'/><g transform='translate(88 60) scale(0.85 0.85)'><path d='M6 6 L18 -16 L28 18 M-2 8 L-8 20 M-10 7 L-18 19' stroke='#4d8f2c' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M-26 -2 Q-24 -10 -14 -9 L26 0 Q28 5 22 7 L-14 10 Q-26 10 -26 -2Z' fill='#86c94a'/><path d='M-10 -8 Q10 -12 30 0 L-6 3Z' fill='#a9e06e'/><path d='M-24 -7 Q-26 -20 -14 -25 M-21 -8 Q-20 -18 -6 -21' stroke='#4d8f2c' stroke-width='1.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='-20' cy='-2' r='2.2' fill='#141a30'/><circle cx='-20.7' cy='-2.7' r='0.8' fill='#fff'/><path d='M0 6 L16 -12' stroke='#6cae37' stroke-width='4.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g></svg>",
+   "aciklama": "Doğrudan üreticiyle beslenen canlıdır.",
+   "ek": "Yalnız bitki yiyen hayvanlara otçul denir. Çekirge, kuzu ve inek otçuldur.",
+   "akilda": "Bitkiyle beslenir",
+   "soru": {
+    "soru": "Hangisi birincil tüketicidir?",
+    "secenekler": [
+     "Yonca yiyen kuzu",
+     "Çekirge yiyen kuş",
+     "Kuş yiyen tilki"
+    ],
+    "dogru": 0,
+    "ipucu": "Hangisi doğrudan bitkiyle besleniyor?",
+    "aciklama": "Kuzu, üretici olan yoncayı yediği için birincil tüketicidir. (s. 134)"
+   }
+  },
+  {
+   "ad": "İkincil Tüketici",
+   "renk": "#d6517d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(30 64) scale(0.75 0.75)'><path d='M6 6 L18 -16 L28 18 M-2 8 L-8 20 M-10 7 L-18 19' stroke='#4d8f2c' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M-26 -2 Q-24 -10 -14 -9 L26 0 Q28 5 22 7 L-14 10 Q-26 10 -26 -2Z' fill='#86c94a'/><path d='M-10 -8 Q10 -12 30 0 L-6 3Z' fill='#a9e06e'/><path d='M-24 -7 Q-26 -20 -14 -25 M-21 -8 Q-20 -18 -6 -21' stroke='#4d8f2c' stroke-width='1.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='-20' cy='-2' r='2.2' fill='#141a30'/><circle cx='-20.7' cy='-2.7' r='0.8' fill='#fff'/><path d='M0 6 L16 -12' stroke='#6cae37' stroke-width='4.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><path d='M54 60 L57.6 60.0' stroke='#ffd166' stroke-width='3.5' stroke-linecap='round' fill='none'/><path d='M66 60 L55.5 66.5 L55.5 53.5 Z' fill='#ffd166'/><g transform='translate(90 60) scale(0.8 0.8)'><path d='M-2 18 V26 M6 18 V26' stroke='#e09a3a' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M14 0 L34 -8 L32 2 L16 10Z' fill='#2f6fb4'/><ellipse cx='2' cy='4' rx='19' ry='15' fill='#4f9be0'/><ellipse cx='-5' cy='9' rx='12' ry='9.5' fill='#ffd9b0'/><circle cx='-14' cy='-9' r='11' fill='#4f9be0'/><path d='M-24 -11 L-34 -6 L-23 -4Z' fill='#f2a93b'/><circle cx='-17' cy='-11' r='2.2' fill='#141a30'/><circle cx='-17.7' cy='-11.7' r='0.8' fill='#fff'/><path d='M-2 -2 Q14 -6 20 6 Q8 14 -2 8Z' fill='#2f6fb4'/></g></svg>",
+   "aciklama": "Birincil tüketiciyle beslenen canlıdır.",
+   "ek": "Onu yiyen canlı da üçüncül tüketici olur. Örnek: Ot, çekirge, kuş, tilki zincirinde kuş ikincil, tilki üçüncüldür.",
+   "akilda": "Otçulu yer",
+   "soru": {
+    "soru": "Tırtıl yaprağı, serçe tırtılı yiyor. Serçe bu zincirde nedir?",
+    "secenekler": [
+     "Üretici",
+     "İkincil tüketici",
+     "Birincil tüketici"
+    ],
+    "dogru": 1,
+    "ipucu": "Yaprağı yiyen kaçıncıydı? Sonra sayarak devam et.",
+    "aciklama": "Tırtıl birincil, onu yiyen serçe ikincil tüketicidir. (s. 132, 134)"
+   }
+  },
+  {
+   "ad": "Ayrıştırıcı",
+   "renk": "#8e5bd0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(44 56) scale(1.15 1.15)'><path d='M-6 24 Q-4 10 -7 2 H7 Q4 10 7 24Z' fill='#f3e4cd'/><path d='M-24 4 Q-22 -20 0 -20 Q22 -20 24 4 Q0 10 -24 4Z' fill='#d9583f'/><circle cx='-11' cy='-6' r='4' fill='#fff'/><circle cx='3' cy='-12' r='3.4' fill='#fff'/><circle cx='13' cy='-2' r='3.6' fill='#fff'/><circle cx='-1' cy='0' r='2.4' fill='#fff'/><path d='M14 24 Q15 17 13 13 H21 Q19 17 20 24Z' fill='#f3e4cd'/><path d='M7 14 Q9 5 17 5 Q25 5 27 14Z' fill='#e98a5a'/></g><g transform='translate(88 72) scale(0.85 0.85)'><g transform='translate(-10 -9) rotate(20)'><rect x='-10' y='-5' width='20' height='10' rx='5' fill='#7be0a8'/><path d='M10 0 q4 -4 7 0 q3 4 6 0 M-5 -5 v-4 M0 -5 v-4 M5 -5 v-4 M-5 5 v4 M0 5 v4 M5 5 v4' stroke='#7be0a8' stroke-width='1.3' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='-4' r='1.6' fill='#fff' opacity='.8'/></g><g transform='translate(8 4) rotate(-30)'><rect x='-10' y='-5' width='20' height='10' rx='5' fill='#8cc4ff'/><path d='M10 0 q4 -4 7 0 q3 4 6 0 M-5 -5 v-4 M0 -5 v-4 M5 -5 v-4 M-5 5 v4 M0 5 v4 M5 5 v4' stroke='#8cc4ff' stroke-width='1.3' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='-4' r='1.6' fill='#fff' opacity='.8'/></g><g transform='translate(-12 14) rotate(5)'><rect x='-10' y='-5' width='20' height='10' rx='5' fill='#c48bff'/><path d='M10 0 q4 -4 7 0 q3 4 6 0 M-5 -5 v-4 M0 -5 v-4 M5 -5 v-4 M-5 5 v4 M0 5 v4 M5 5 v4' stroke='#c48bff' stroke-width='1.3' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='-4' r='1.6' fill='#fff' opacity='.8'/></g></g></svg>",
+   "aciklama": "Ölü canlıları ve atıkları çürüterek maddelerin doğaya dönmesini sağlar.",
+   "ek": "Bazı mantar ve bakteriler ayrıştırıcıdır. Zincirin her basamağında bulunabilir. Çürükçül de denir.",
+   "akilda": "Çürütüp doğaya döndürür",
+   "soru": {
+    "soru": "Hangi canlılar ayrıştırıcı olabilir?",
+    "secenekler": [
+     "Ot ve yonca",
+     "Şahin ve tilki",
+     "Mantar ve bakteriler"
+    ],
+    "dogru": 2,
+    "ipucu": "Yere düşen yaprakları kim çürütüyordu?",
+    "aciklama": "Bazı mantar ve bakteriler ayrıştırıcıdır. (s. 133–134)"
+   }
+  },
+  {
+   "ad": "Hepçil",
+   "renk": "#c2552d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 48) scale(1.1 1.1)'><path d='M-17 28 Q-17 8 0 8 Q17 8 17 28Z' fill='#7d6bff'/><circle cx='0' cy='-6' r='15' fill='#f3c9a5'/><path d='M-17 0 Q-20 -25 0 -25 Q20 -25 17 0 Q14 -12 4 -14 Q-8 -14 -14 -6Z' fill='#5a3825'/><ellipse cx='-18' cy='2' rx='4.5' ry='10' fill='#5a3825'/><ellipse cx='18' cy='2' rx='4.5' ry='10' fill='#5a3825'/><circle cx='-5' cy='-5' r='1.9' fill='#141a30'/><circle cx='5' cy='-5' r='1.9' fill='#141a30'/><path d='M-5 1 Q0 6 5 1' stroke='#a5522f' stroke-width='1.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(24 92) scale(0.5 0.5)'><ellipse cx='0' cy='4' rx='25' ry='21' fill='#e5484d'/><ellipse cx='-9' cy='-4' rx='6' ry='4' fill='#ff8a8a' transform='rotate(-25 -9 -4)'/><path d='M0 -14 L-14 -18 L-6 -11 L-10 -3 L0 -9 L10 -3 L6 -11 L14 -18Z' fill='#46a758'/><path d='M0 -14 Q0 -22 5 -25' stroke='#46a758' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(96 92) scale(0.55 0.55)'><path d='M-4 14 V26 M4 16 V26 M14 16 V26 M20 14 V26' stroke='#4a4f5c' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='-4' cy='-2' r='9' fill='#f5f1e8'/><circle cx='6' cy='-7' r='9' fill='#f5f1e8'/><circle cx='17' cy='-5' r='9' fill='#f5f1e8'/><circle cx='24' cy='3' r='9' fill='#f5f1e8'/><circle cx='18' cy='11' r='9' fill='#f5f1e8'/><circle cx='7' cy='12' r='9' fill='#f5f1e8'/><circle cx='-4' cy='9' r='9' fill='#f5f1e8'/><circle cx='8' cy='2' r='9' fill='#f5f1e8'/><ellipse cx='-17' cy='-4' rx='9' ry='11' fill='#5c5560' transform='rotate(14 -17 -4)'/><ellipse cx='-8' cy='-11' rx='7' ry='3.5' fill='#5c5560' transform='rotate(-20 -8 -11)'/><circle cx='-14' cy='-14' r='6' fill='#f5f1e8'/><circle cx='-20' cy='-5' r='2.8' fill='#fff'/><circle cx='-20.6' cy='-5' r='1.5' fill='#141a30'/></g></svg>",
+   "aciklama": "Hem bitkiyle hem etle beslenen canlıdır.",
+   "ek": "Yalnız etle beslenene etçil denir. İnsan hepçildir: Domates yiyince birincil, kuzu eti yiyince ikincil tüketici olur.",
+   "akilda": "İkisini de yer",
+   "soru": {
+    "soru": "İnsan ne zaman birincil tüketici olur?",
+    "secenekler": [
+     "Domates yediğinde",
+     "Kuzu eti yediğinde",
+     "Ayran içtiğinde"
+    ],
+    "dogru": 0,
+    "ipucu": "Hangisi doğrudan bitkiden geliyor?",
+    "aciklama": "Domates bir üreticidir; onu yiyen birincil tüketicidir. (s. 134)"
+   }
+  },
+  {
+   "ad": "Besin Ağı",
+   "renk": "#1f8a8a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M60 98 L36 62 M60 98 L84 62 M36 62 L30 26 M36 62 L88 26 M84 62 L88 26' stroke='#ffd166' stroke-width='2.5'/><circle cx='60' cy='98' r='14' fill='#2a3a70' stroke='#7d9bff'/><g transform='translate(60 98) scale(0.38 0.38)'><path d='M-20 24 Q-24 2 -28 -8 Q-14 2 -12 24Z M-10 24 Q-12 -6 -18 -22 Q0 -6 0 24Z M-2 24 Q0 -12 6 -28 Q12 -8 8 24Z M8 24 Q12 0 24 -14 Q22 6 18 24Z' fill='#57c46a'/><path d='M-14 24 Q-12 8 -6 0 Q-4 12 -4 24Z M4 24 Q8 8 14 2 Q14 14 12 24Z' fill='#8ee08f'/><ellipse cx='0' cy='24' rx='26' ry='3.5' fill='#3a7d46'/></g><circle cx='36' cy='62' r='14' fill='#2a3a70' stroke='#7d9bff'/><g transform='translate(36 62) scale(0.38 0.38)'><path d='M20 10 Q34 14 33 0' stroke='#e3a9a9' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/><ellipse cx='4' cy='7' rx='19' ry='11.5' fill='#9aa3b5'/><path d='M-8 -2 Q-26 0 -30 10 Q-18 18 -4 14Z' fill='#aab3c5'/><circle cx='-6' cy='-6' r='8' fill='#aab3c5'/><circle cx='-6' cy='-6' r='4.6' fill='#f0b7b7'/><circle cx='-30' cy='9' r='2.2' fill='#e58a8a'/><circle cx='-19' cy='6' r='1.9' fill='#141a30'/><circle cx='-19.6' cy='5.4' r='0.7' fill='#fff'/><path d='M-6 18 V21 M12 17 V21' stroke='#e3a9a9' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><circle cx='84' cy='62' r='14' fill='#2a3a70' stroke='#7d9bff'/><g transform='translate(84 62) scale(0.38 0.38)'><circle cx='23' cy='10' r='6' fill='#fff'/><ellipse cx='8' cy='9' rx='17' ry='13' fill='#b9a28c'/><ellipse cx='-7' cy='-21' rx='4' ry='12' fill='#b9a28c' transform='rotate(-8 -7 -21)'/><ellipse cx='0' cy='-20' rx='4' ry='12' fill='#cdb8a4' transform='rotate(12 0 -20)'/><ellipse cx='-7' cy='-20' rx='1.8' ry='8' fill='#f3b6b6' transform='rotate(-8 -7 -20)'/><circle cx='-10' cy='-3' r='11' fill='#c7b19b'/><circle cx='-14' cy='-5' r='2.2' fill='#141a30'/><circle cx='-14.7' cy='-5.7' r='0.8' fill='#fff'/><circle cx='-21' cy='-1' r='1.8' fill='#e58a8a'/><ellipse cx='12' cy='20' rx='11' ry='4.5' fill='#c7b19b'/><ellipse cx='-5' cy='20' rx='7' ry='3.5' fill='#c7b19b'/></g><circle cx='30' cy='24' r='14' fill='#2a3a70' stroke='#7d9bff'/><g transform='translate(30 24) scale(0.38 0.38)'><path d='M30 16 Q18 26 12 12 Q6 -4 -2 10 Q-10 24 -14 4 L-14 -8' stroke='#5fae57' stroke-width='9' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M30 16 Q18 26 12 12 Q6 -4 -2 10 Q-10 24 -14 4' stroke='#d6e67a' stroke-width='1.8' fill='none' stroke-dasharray='4 5' stroke-linecap='round' stroke-linejoin='round'/><ellipse cx='-19' cy='-13' rx='12' ry='8.5' fill='#6dc064'/><circle cx='-22' cy='-15' r='2.2' fill='#141a30'/><circle cx='-22.7' cy='-15.7' r='0.8' fill='#fff'/><path d='M-31 -11 L-37 -10 M-37 -10 l-3 -3 M-37 -10 l-3 2' stroke='#ff6b6b' stroke-width='1.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><circle cx='88' cy='24' r='14' fill='#2a3a70' stroke='#7d9bff'/><g transform='translate(88 24) scale(0.38 0.38)'><path d='M16 6 Q38 8 34 -16 Q24 -10 18 -4Z' fill='#e8762c'/><path d='M34 -16 Q37 -6 32 -1 Q28 -8 34 -16Z' fill='#fff'/><ellipse cx='6' cy='8' rx='18' ry='11' fill='#e8762c'/><path d='M-6 14 V25 M2 17 V25 M12 17 V25 M19 14 V25' stroke='#5b3420' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M-26 -22 L-20 -10 L-30 -4 L-36 4 Q-22 14 -10 6 L-2 -4 L-4 -22 L-13 -13Z' fill='#f08a3e'/><path d='M-36 4 Q-24 14 -10 6 Q-18 2 -24 1Z' fill='#fff'/><circle cx='-35' cy='4' r='2.6' fill='#141a30'/><circle cx='-20' cy='-4' r='2.2' fill='#141a30'/><circle cx='-20.7' cy='-4.7' r='0.8' fill='#fff'/></g></svg>",
+   "aciklama": "Birden çok besin zincirinin bir arada olduğu yapıdır.",
+   "ek": "Bir canlı birden çok canlıyla beslenebilir. Aynı canlı, birçok canlıya besin de olabilir.",
+   "akilda": "Birbirine geçmiş zincirler",
+   "soru": {
+    "soru": "Besin ağı nasıl oluşur?",
+    "secenekler": [
+     "Birden çok besin zinciri birleşince",
+     "Bir zincirdeki canlılar azalınca",
+     "Bütün canlılar aynı besini yiyince"
+    ],
+    "dogru": 0,
+    "ipucu": "Çayırda kaç zincir gördük?",
+    "aciklama": "Birden çok besin zincirinden oluşan yapıya besin ağı denir. (s. 137)"
+   }
+  }
+ ],
+ "gruplar": [
+  {
+   "soru": "Canlı mı, canlıların kurduğu bağ mı?",
+   "kutular": [
+    {
+     "etiket": "Zincirdeki canlı",
+     "uyeler": [
+      "Üretici",
+      "Birincil Tüketici",
+      "İkincil Tüketici",
+      "Ayrıştırıcı"
+     ]
+    },
+    {
+     "etiket": "Canlıların kurduğu bağ",
+     "uyeler": [
+      "Besin Zinciri",
+      "Besin Ağı"
+     ]
+    }
+   ]
+  }
+ ],
+ "akildaKalsin": [
+  "Üreticiler, güneş ışığıyla kendi besinini üretir.",
+  "Besin zincirinde okun ucu, yiyen canlıyı gösterir.",
+  "Üreticiyi yiyen birincil, onu yiyen ikincil tüketicidir.",
+  "Ayrıştırıcılar, ölü canlıları ve atıkları çürütür; her basamakta bulunabilir.",
+  "Birçok besin zinciri birleşince besin ağı oluşur."
+ ],
+ "sorular": [
+  {
+   "soru": "Hangi besin zinciri doğru sıralanmıştır?",
+   "secenekler": [
+    "Tavşan → havuç → tilki",
+    "Tilki → tavşan → havuç",
+    "Havuç → tavşan → tilki"
+   ],
+   "dogru": 2,
+   "ipucu": "Zincir kiminle başlar? Sonra kim kimi yer?",
+   "aciklama": "Zincir üreticiyle başlar: Havucu tavşan, tavşanı tilki yer. (s. 133)",
+   "kavram": "Besin Zinciri"
+  },
+  {
+   "soru": "Bir zincirde ok, sinekten kurbağaya doğru çizilmiş. Bu ok ne anlatır?",
+   "secenekler": [
+    "Kurbağa sineği yer.",
+    "Sinek kurbağayı yer.",
+    "İkisi aynı besini yer."
+   ],
+   "dogru": 0,
+   "ipucu": "Okun ucunda hangi canlı var?",
+   "aciklama": "Ok, besin olan canlıdan onu yiyen canlıya doğrudur. (s. 134)",
+   "kavram": "Besin Zinciri"
+  },
+  {
+   "soru": "Buğday, fare, yılan, kartal zincirinde üçüncül tüketici hangisidir?",
+   "secenekler": [
+    "Fare",
+    "Kartal",
+    "Yılan"
+   ],
+   "dogru": 1,
+   "ipucu": "Önce üreticiyi bul, sonra yiyenleri sırayla say.",
+   "aciklama": "Fare birincil, yılan ikincil, kartal üçüncül tüketicidir. (s. 134)",
+   "kavram": "İkincil Tüketici"
+  },
+  {
+   "soru": "Ormanda ayrıştırıcılar olmasaydı ne olurdu?",
+   "secenekler": [
+    "Bitkiler güneş ışığı alamazdı.",
+    "Bütün hayvanlar otçul olurdu.",
+    "Ölü yapraklar ve atıklar birikirdi."
+   ],
+   "dogru": 2,
+   "ipucu": "Ayrıştırıcılar ormanda hangi işi yapıyor?",
+   "aciklama": "Ayrıştırıcılar atıkları ve ölü canlıları çürütür; olmasalar bunlar birikirdi. (s. 133’teki bilgiyle)",
+   "kavram": "Ayrıştırıcı"
+  },
+  {
+   "soru": "Sabah peynir, öğlen salata yedin. Hangisinde birincil tüketici oldun?",
+   "secenekler": [
+    "Salatada",
+    "Peynirde",
+    "İkisinde de"
+   ],
+   "dogru": 0,
+   "ipucu": "Peynir neyden yapılır? Salata neyden?",
+   "aciklama": "Salata bitkiden gelir. Peynir, otla beslenen hayvanın sütünden yapılır. (s. 134’teki bilgiyle)",
+   "kavram": "Hepçil"
+  },
+  {
+   "soru": "Yalnız bitkiyle beslenen bir hayvan için hangisi doğrudur?",
+   "secenekler": [
+    "Etçildir, ikincil tüketicidir.",
+    "Otçuldur, birincil tüketicidir.",
+    "Hepçildir, üreticidir."
+   ],
+   "dogru": 1,
+   "ipucu": "Bitki zincirde üreticidir. Onu yiyen kaçıncı olur?",
+   "aciklama": "Otçul canlılar doğrudan üreticiyle beslenir; birincil tüketicidir. (s. 134)",
+   "kavram": "Birincil Tüketici"
+  },
+  {
+   "soru": "Gölde sazan hem su yosunu hem böcek larvası yiyor. Bu neyi gösterir?",
+   "secenekler": [
+    "Sazanın üretici olduğunu",
+    "Gölde tek bir zincir olduğunu",
+    "Bir canlının birçok zincirde yer alabildiğini"
+   ],
+   "dogru": 2,
+   "ipucu": "Sazanı kaç ayrı zincire yazabilirsin?",
+   "aciklama": "Bir canlı birden çok canlıyla beslenebilir ve birçok zincirde yer alabilir. (s. 137)",
+   "kavram": "Besin Ağı"
+  },
+  {
+   "soru": "Karanlık bir odada bırakılan bitki neden zamanla zayıflar?",
+   "secenekler": [
+    "Işık olmadan besin üretemez.",
+    "Kökleri artık su alamaz.",
+    "Karanlıkta hava bulamaz."
+   ],
+   "dogru": 0,
+   "ipucu": "Bitki besin yaparken hangi enerjiyi kullanıyordu?",
+   "aciklama": "Bitkiler besinini ışık enerjisiyle üretir. (s. 133’teki bilgiyle)",
+   "kavram": "Üretici"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
