@@ -1,0 +1,272 @@
+{
+ "id": "u6k3",
+ "unite": "6. Ünite: Elektriklenme",
+ "baslik": "Elektriklenme Çeşitleri ve Elektroskop",
+ "sayfalar": "s. 116–121",
+ "giris": "Bir cisim üç yolla elektriklenir: sürtünme, dokunma ve etki. Bu konuda üçünü de izleyeceğiz. Yüklü cisimlerin birbirini ne zaman ittiğini, ne zaman çektiğini ve elektroskobun ne işe yaradığını öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Sürtünme ile Elektriklenme",
+   "renk": "#8a5a3c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M18,62 q5.25,7 10.5,0 q5.25,-7 10.5,0 q5.25,7 10.5,0 q5.25,-7 10.5,0 q5.25,7 10.5,0 q5.25,-7 10.5,0 q5.25,7 10.5,0 q5.25,-7 10.5,0 V96 q-5.25,-7 -10.5,0 q-5.25,7 -10.5,0 q-5.25,-7 -10.5,0 q-5.25,7 -10.5,0 q-5.25,-7 -10.5,0 q-5.25,7 -10.5,0 q-5.25,-7 -10.5,0 q-5.25,7 -10.5,0 Z' fill='#8a5a3c' stroke='#d9a679' stroke-width='2.5' stroke-linejoin='round'/><path d='M30,80 l6,7 l6,-7' fill='none' stroke='#d9a679' stroke-width='2' opacity='.7'/><path d='M52,80 l6,7 l6,-7' fill='none' stroke='#d9a679' stroke-width='2' opacity='.7'/><path d='M74,80 l6,7 l6,-7' fill='none' stroke='#d9a679' stroke-width='2' opacity='.7'/><g transform='translate(60 48) scale(1) rotate(-6)'><rect x='-44' y='-10' width='88' height='20' rx='10' fill='#6b5bb0' stroke='#a99be8' stroke-width='2.5'/><path d='M-34 -4 H34' stroke='#fff' stroke-width='2.5' opacity='.35' stroke-linecap='round'/></g><path d='M36,26 H84' stroke='#57d68d' stroke-width='4' stroke-linecap='round'/><path d='M28,26 L40,19 V33 Z M92,26 L80,19 V33 Z' fill='#57d68d'/></svg>",
+   "aciklama": "İki nötr cisim birbirine sürtülür. Elektronlar birinden ötekine geçer.",
+   "ek": "Yüne sürtülen plastik çubuk negatif, yün pozitif yüklenir. Temaslı elektriklenmedir.",
+   "akilda": "Sürtülen, zıt yüklenir",
+   "soru": {
+    "soru": "Yün kumaşa sürtülen plastik çubuk nasıl yüklenir?",
+    "secenekler": [
+     "Negatif",
+     "Pozitif",
+     "Nötr kalır"
+    ],
+    "dogru": 0,
+    "ipucu": "Elektronlar çubuğa mı geldi, çubuktan mı gitti?",
+    "aciklama": "Yünden çubuğa elektron geçer; çubuk negatif yüklenir. (s. 116)"
+   }
+  },
+  {
+   "ad": "Zıt Yükler",
+   "renk": "#7d5bd0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='28' cy='62' r='18' fill='#46548c' stroke='#8fa0d8' stroke-width='2.5'/><ellipse cx='20.8' cy='50.8' rx='4.3' ry='2.0' fill='#fff' opacity='.35' transform='rotate(-30 20.8 50.8)'/><circle cx='92' cy='62' r='18' fill='#46548c' stroke='#8fa0d8' stroke-width='2.5'/><ellipse cx='84.8' cy='50.8' rx='4.3' ry='2.0' fill='#fff' opacity='.35' transform='rotate(-30 84.8 50.8)'/><circle cx='28' cy='62' r='10' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M22.8 62 H33.2 M28 56.8 V67.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/><circle cx='92' cy='62' r='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M86.8 62 H97.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/><g transform='translate(0 0) scale(1)'><path d='M28,32 L42.0,32.0' stroke='#57d68d' stroke-width='4' stroke-linecap='round'/><path d='M54,32 L42.0,41.0 L42.0,23.0 Z' fill='#57d68d'/><path d='M92,32 L78.0,32.0' stroke='#57d68d' stroke-width='4' stroke-linecap='round'/><path d='M66,32 L78.0,23.0 L78.0,41.0 Z' fill='#57d68d'/></g></svg>",
+   "aciklama": "Biri pozitif, öteki negatif yüklü iki cisim birbirini çeker.",
+   "ek": "Negatif plastik çubuk ile pozitif cam çubuk gibi.",
+   "akilda": "Zıtlar çeker",
+   "soru": {
+    "soru": "Pozitif bir küre ile negatif bir küre yaklaştırılınca ne olur?",
+    "secenekler": [
+     "Birbirini iter.",
+     "Birbirini etkilemez.",
+     "Birbirini çeker."
+    ],
+    "dogru": 2,
+    "ipucu": "Plastik ve cam çubuğu yaklaştırdığımız anı hatırla.",
+    "aciklama": "Zıt elektrik yüküne sahip cisimler birbirine çekme kuvveti uygular. (s. 117)"
+   }
+  },
+  {
+   "ad": "Dokunma ile Elektriklenme",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='38' cy='60' r='26' fill='#46548c' stroke='#8fa0d8' stroke-width='2.5'/><ellipse cx='27.6' cy='43.9' rx='6.2' ry='2.9' fill='#fff' opacity='.35' transform='rotate(-30 27.6 43.9)'/><rect x='63' y='50' width='48' height='20' rx='10' fill='#5a6484' stroke='#b9c4e6' stroke-width='2.5'/><path d='M73 56 H101' stroke='#fff' stroke-width='2.5' opacity='.35' stroke-linecap='round'/><circle cx='28' cy='50' r='7' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M24.4 50 H31.6 M28 46.4 V53.6' stroke='#fff' stroke-width='1.7' stroke-linecap='round'/><circle cx='48' cy='50' r='7' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M44.4 50 H51.6 M48 46.4 V53.6' stroke='#fff' stroke-width='1.7' stroke-linecap='round'/><circle cx='38' cy='74' r='7' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M34.4 74 H41.6 M38 70.4 V77.6' stroke='#fff' stroke-width='1.7' stroke-linecap='round'/><circle cx='76' cy='60' r='7' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M72.4 60 H79.6 M76 56.4 V63.6' stroke='#fff' stroke-width='1.7' stroke-linecap='round'/><circle cx='98' cy='60' r='7' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M94.4 60 H101.6 M98 56.4 V63.6' stroke='#fff' stroke-width='1.7' stroke-linecap='round'/></svg>",
+   "aciklama": "Yüklü bir cisim nötr bir cisme dokunur. Yük, ikisi arasında paylaşılır.",
+   "ek": "İkisi de aynı cins yükle yüklenir. Temaslı elektriklenmedir.",
+   "akilda": "Dokunan, aynı yüklenir",
+   "soru": {
+    "soru": "Dokunma ile elektriklenmede iki cismin son yükü nasıl olur?",
+    "secenekler": [
+     "Zıt cins",
+     "Aynı cins",
+     "İkisi de nötr"
+    ],
+    "dogru": 1,
+    "ipucu": "Kürenin ve çubuğun son hâlini hatırla.",
+    "aciklama": "Yük paylaşılır; iki cisim de aynı elektrik yükü ile yüklenir. (s. 118)"
+   }
+  },
+  {
+   "ad": "Aynı Yükler",
+   "renk": "#b3363b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='34' cy='62' r='18' fill='#46548c' stroke='#8fa0d8' stroke-width='2.5'/><ellipse cx='26.8' cy='50.8' rx='4.3' ry='2.0' fill='#fff' opacity='.35' transform='rotate(-30 26.8 50.8)'/><circle cx='86' cy='62' r='18' fill='#46548c' stroke='#8fa0d8' stroke-width='2.5'/><ellipse cx='78.8' cy='50.8' rx='4.3' ry='2.0' fill='#fff' opacity='.35' transform='rotate(-30 78.8 50.8)'/><circle cx='34' cy='62' r='10' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M28.8 62 H39.2 M34 56.8 V67.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/><circle cx='86' cy='62' r='10' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M80.8 62 H91.2 M86 56.8 V67.2' stroke='#fff' stroke-width='2.4' stroke-linecap='round'/><path d='M52,32 L34.0,32.0' stroke='#57d68d' stroke-width='4' stroke-linecap='round'/><path d='M22,32 L34.0,23.0 L34.0,41.0 Z' fill='#57d68d'/><path d='M70,32 L88.0,32.0' stroke='#57d68d' stroke-width='4' stroke-linecap='round'/><path d='M100,32 L88.0,41.0 L88.0,23.0 Z' fill='#57d68d'/></svg>",
+   "aciklama": "İkisi de pozitif ya da ikisi de negatif olan cisimler birbirini iter.",
+   "ek": "Yan yana asılırlarsa birbirlerinden uzaklaşırlar.",
+   "akilda": "Aynılar iter",
+   "soru": {
+    "soru": "Hangi ikili birbirini iter?",
+    "secenekler": [
+     "Pozitif ile negatif",
+     "Nötr ile nötr",
+     "Negatif ile negatif"
+    ],
+    "dogru": 2,
+    "ipucu": "Ayrılan iki topun yüklerini hatırla.",
+    "aciklama": "Aynı elektrik yüküne sahip cisimler birbirine itme kuvveti uygular. (s. 118)"
+   }
+  },
+  {
+   "ad": "Etki ile Elektriklenme",
+   "renk": "#2a8f8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='8' y='50' width='38' height='20' rx='10' fill='#3f7f8c' stroke='#bff0f5' stroke-width='2.5'/><path d='M18 56 H36' stroke='#fff' stroke-width='2.5' opacity='.35' stroke-linecap='round'/><circle cx='20' cy='60' r='6' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M16.9 60 H23.1 M20 56.9 V63.1' stroke='#fff' stroke-width='1.6' stroke-linecap='round'/><circle cx='34' cy='60' r='6' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M30.9 60 H37.1 M34 56.9 V63.1' stroke='#fff' stroke-width='1.6' stroke-linecap='round'/><path d='M53,34 V86' stroke='#ffd166' stroke-width='2' stroke-dasharray='4 4'/><circle cx='86' cy='60' r='27' fill='#46548c' stroke='#8fa0d8' stroke-width='2.5'/><ellipse cx='75.2' cy='43.3' rx='6.5' ry='3.0' fill='#fff' opacity='.35' transform='rotate(-30 75.2 43.3)'/><circle cx='68' cy='50' r='7' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M64.4 50 H71.6' stroke='#fff' stroke-width='1.7' stroke-linecap='round'/><circle cx='68' cy='70' r='7' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M64.4 70 H71.6' stroke='#fff' stroke-width='1.7' stroke-linecap='round'/><circle cx='102' cy='50' r='7' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M98.4 50 H105.6 M102 46.4 V53.6' stroke='#fff' stroke-width='1.7' stroke-linecap='round'/><circle cx='102' cy='70' r='7' fill='#ff7a4d' stroke='#1b2340' stroke-width='1'/><path d='M98.4 70 H105.6 M102 66.4 V73.6' stroke='#fff' stroke-width='1.7' stroke-linecap='round'/></svg>",
+   "aciklama": "Yüklü bir cisim, nötr bir cisme dokunmadan yaklaşır. Nötr cismin içindeki elektronlar yer değiştirir.",
+   "ek": "Bir taraf negatif, öteki taraf pozitif olur. Temassız elektriklenmedir.",
+   "akilda": "Dokunmadan olur",
+   "soru": {
+    "soru": "Etki ile elektriklenmenin ötekilerden farkı nedir?",
+    "secenekler": [
+     "Cisimlerin birbirine dokunmaması",
+     "Cisimlerin birbirine sürtünmesi",
+     "Protonların yer değiştirmesi"
+    ],
+    "dogru": 0,
+    "ipucu": "Çubuk ile küre arasındaki boşluğu hatırla.",
+    "aciklama": "Etki ile elektriklenmede temas gerekmez. (s. 113, 119)"
+   }
+  },
+  {
+   "ad": "Yüklü ve Nötr Cisim",
+   "renk": "#c2571a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 44) scale(1) rotate(-8)'><rect x='-44' y='-9' width='88' height='18' rx='9' fill='#d9a03a' stroke='#ffe0a0' stroke-width='2.5'/><path d='M-35 -3 H35' stroke='#fff' stroke-width='2.5' opacity='.35' stroke-linecap='round'/></g><circle cx='30' cy='48' r='6' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M26.9 48 H33.1' stroke='#fff' stroke-width='1.6' stroke-linecap='round'/><circle cx='50' cy='45' r='6' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M46.9 45 H53.1' stroke='#fff' stroke-width='1.6' stroke-linecap='round'/><circle cx='70' cy='42' r='6' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M66.9 42 H73.1' stroke='#fff' stroke-width='1.6' stroke-linecap='round'/><circle cx='90' cy='39' r='6' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M86.9 39 H93.1' stroke='#fff' stroke-width='1.6' stroke-linecap='round'/><path d='M26,72 l9,-7 l8,5 l-5,7 Z' fill='#fff'/><path d='M46,66 l9,-7 l8,5 l-5,7 Z' fill='#fff'/><path d='M66,70 l9,-7 l8,5 l-5,7 Z' fill='#fff'/><path d='M82,60 l9,-7 l8,5 l-5,7 Z' fill='#fff'/><path d='M36,98 l9,-7 l8,5 l-5,7 Z' fill='#fff'/><path d='M74,100 l9,-7 l8,5 l-5,7 Z' fill='#fff'/><path d='M22,102 L22.0,94.0' stroke='#57d68d' stroke-width='3.5' stroke-linecap='round'/><path d='M22,82 L31.0,94.0 L13.0,94.0 Z' fill='#57d68d'/><path d='M100,102 L100.0,92.0' stroke='#57d68d' stroke-width='3.5' stroke-linecap='round'/><path d='M100,80 L109.0,92.0 L91.0,92.0 Z' fill='#57d68d'/></svg>",
+   "aciklama": "Yüklü bir cisim, nötr bir cismi çeker.",
+   "ek": "İki nötr cisim ise birbirini ne iter ne çeker.",
+   "akilda": "Yüklü, nötrü çeker",
+   "soru": {
+    "soru": "Yüklü bir kalem, nötr kâğıt parçalarına yaklaşınca ne olur?",
+    "secenekler": [
+     "Kâğıtları iter.",
+     "Kâğıtları çeker.",
+     "Hiçbir şey olmaz."
+    ],
+    "dogru": 1,
+    "ipucu": "Kâğıt parçalarının hareketini gözünde canlandır.",
+    "aciklama": "Yüklü cisim ile nötr cisim arasında çekme kuvveti oluşur. (s. 118)"
+   }
+  },
+  {
+   "ad": "Elektroskop",
+   "renk": "#c99a06",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M46,44 H74 V52 Q96,60 96,82 Q96,106 78,106 H42 Q24,106 24,82 Q24,60 46,52 Z' fill='#dfe6ff' fill-opacity='.12' stroke='#dfe6ff' stroke-width='2.5'/><circle cx='60' cy='22' r='10' fill='#f2c14e'/><path d='M60,30 V68' stroke='#c9a04a' stroke-width='4'/><path d='M60,66 L42,96 M60,66 L78,96' stroke='#f2c14e' stroke-width='5' stroke-linecap='round'/><circle cx='46' cy='89' r='5.5' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M43.1 89 H48.9' stroke='#fff' stroke-width='1.6' stroke-linecap='round'/><circle cx='74' cy='89' r='5.5' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M71.1 89 H76.9' stroke='#fff' stroke-width='1.6' stroke-linecap='round'/></svg>",
+   "aciklama": "Bir cismin yüklü olup olmadığını gösteren alettir.",
+   "ek": "Yüklü ise hangi cins yükle yüklü olduğunu da anlamamıza yarar.",
+   "akilda": "Yükü gösterir",
+   "soru": {
+    "soru": "Elektroskop ne işe yarar?",
+    "secenekler": [
+     "Cismin yüklü olup olmadığını gösterir.",
+     "Cismin sıcaklığını ölçer.",
+     "Cismin kütlesini ölçer."
+    ],
+    "dogru": 0,
+    "ipucu": "Animasyondaki yapraklar neyi haber veriyordu?",
+    "aciklama": "Elektroskop, bir cismin yüklü olup olmadığını ve yükünün cinsini anlamaya yarar. (s. 119)"
+   }
+  }
+ ],
+ "gruplar": [
+  {
+   "soru": "Cisimler birbirine dokunur mu?",
+   "kutular": [
+    {
+     "etiket": "Dokunur (temaslı)",
+     "uyeler": [
+      "Sürtünme ile Elektriklenme",
+      "Dokunma ile Elektriklenme"
+     ]
+    },
+    {
+     "etiket": "Dokunmaz (temassız)",
+     "uyeler": [
+      "Etki ile Elektriklenme"
+     ]
+    }
+   ]
+  }
+ ],
+ "akildaKalsin": [
+  "Sürtünme ile elektriklenmede cisimler zıt yükle yüklenir.",
+  "Dokunma ile elektriklenmede iki cisim de aynı cins yükle yüklenir.",
+  "Etki ile elektriklenmede cisimler birbirine dokunmaz.",
+  "Zıt yükler birbirini çeker, aynı yükler birbirini iter.",
+  "Yüklü cisim nötr cismi çeker, iki nötr cisim birbirini etkilemez.",
+  "Elektroskop, cismin yüklü olup olmadığını ve yükünün cinsini gösterir."
+ ],
+ "sorular": [
+  {
+   "soru": "Cam çubuk ipek kumaşa sürtüldü. Bazı elektronlar nereden nereye geçti?",
+   "secenekler": [
+    "İpekten cama",
+    "Camdan ipeğe",
+    "Hiçbir yere"
+   ],
+   "dogru": 1,
+   "ipucu": "Cam çubuk sonunda hangi yükle yüklenmişti?",
+   "aciklama": "Camdaki bazı elektronlar ipeğe geçer; cam pozitif, ipek negatif yüklenir. (s. 117)",
+   "kavram": "Sürtünme ile Elektriklenme"
+  },
+  {
+   "soru": "Elif balonu saçına sürttü. Balon negatif yüklendi. Elif’in saçı nasıl yüklendi?",
+   "secenekler": [
+    "Pozitif",
+    "Negatif",
+    "Nötr kaldı"
+   ],
+   "dogru": 0,
+   "ipucu": "Balona gelen elektronlar nereden çıktı?",
+   "aciklama": "Saç elektron kaybettiği için pozitif yüklenir; sürtülen cisimler zıt yüklenir. (s. 117’deki bilgiyle)",
+   "kavram": "Sürtünme ile Elektriklenme"
+  },
+  {
+   "soru": "Pozitif yüklü K küresi, nötr L küresine dokunup ayrıldı. Küreler yeniden yaklaştırılırsa ne olur?",
+   "secenekler": [
+    "Birbirini çeker.",
+    "Birbirini etkilemez.",
+    "Birbirini iter."
+   ],
+   "dogru": 2,
+   "ipucu": "Önce dokunmadan sonra L’nin yükünü bul.",
+   "aciklama": "Dokununca ikisi de pozitif olur; aynı yükler birbirini iter. (s. 118)",
+   "kavram": "Aynı Yükler"
+  },
+  {
+   "soru": "İplere asılı iki top şekildeki gibi birbirinden uzaklaştı. K topu negatif yüklü. L topunun yükü nedir?",
+   "secenekler": [
+    "Pozitif",
+    "Negatif",
+    "Nötr"
+   ],
+   "dogru": 1,
+   "ipucu": "Toplar birbirine yaklaşmış mı, uzaklaşmış mı?",
+   "aciklama": "Toplar birbirini ittiğine göre yükleri aynıdır: L de negatiftir. (s. 118)",
+   "kavram": "Aynı Yükler",
+   "svg": "<svg viewBox='0 0 300 160' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='İplere asılı K ve L topları birbirinden uzaklaşmış' style='max-width:380px;width:100%'><rect width='300' height='160' rx='16' fill='#1b2340'/><rect x='90' y='14' width='120' height='9' rx='4' fill='#8a6a4a'/><path d='M135,23 L92,100 M165,23 L208,100' stroke='#dfe6ff' stroke-width='2.5'/><circle cx='86' cy='112' r='22' fill='#46548c' stroke='#8fa0d8' stroke-width='2.5'/><ellipse cx='77.2' cy='98.4' rx='5.3' ry='2.4' fill='#fff' opacity='.35' transform='rotate(-30 77.2 98.4)'/><circle cx='214' cy='112' r='22' fill='#46548c' stroke='#8fa0d8' stroke-width='2.5'/><ellipse cx='205.2' cy='98.4' rx='5.3' ry='2.4' fill='#fff' opacity='.35' transform='rotate(-30 205.2 98.4)'/><circle cx='86' cy='112' r='11' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><path d='M80.3 112 H91.7' stroke='#fff' stroke-width='2.6' stroke-linecap='round'/><text x='214' y='119' font-size='20' font-weight='700' fill='#fff' text-anchor='middle' font-family='sans-serif'>?</text><text x='46' y='118' font-size='17' font-weight='700' fill='#fff' text-anchor='middle' font-family='sans-serif'>K</text><text x='254' y='118' font-size='17' font-weight='700' fill='#fff' text-anchor='middle' font-family='sans-serif'>L</text></svg>"
+  },
+  {
+   "soru": "Yüklü bir balon, musluktan akan suya dokunmadan yaklaştırıldı. Su, balona doğru büküldü. Su hangi yolla elektriklendi?",
+   "secenekler": [
+    "Dokunma ile",
+    "Sürtünme ile",
+    "Etki ile"
+   ],
+   "dogru": 2,
+   "ipucu": "Balon ile su birbirine değdi mi?",
+   "aciklama": "Balon suya dokunmadan onu etkiledi: etki ile elektriklenme. (s. 119’daki bilgiyle)",
+   "kavram": "Etki ile Elektriklenme"
+  },
+  {
+   "soru": "P cismi pozitif yüklü ve R cismini çekiyor. R cismi hangisi olamaz?",
+   "secenekler": [
+    "Pozitif yüklü",
+    "Negatif yüklü",
+    "Nötr"
+   ],
+   "dogru": 0,
+   "ipucu": "Her seçeneği P ile yan yana düşün. Hangisinde çekme olmaz?",
+   "aciklama": "Pozitif cisim, zıt yüklü ve nötr cisimleri çeker; pozitif cismi iter. (s. 117–118)",
+   "kavram": "Yüklü ve Nötr Cisim"
+  },
+  {
+   "soru": "Bir cisim nötr bir elektroskobun topuzuna dokunduruldu. Yapraklar hiç açılmadı. Bu cisim nasıldır?",
+   "secenekler": [
+    "Pozitif yüklü",
+    "Nötr",
+    "Negatif yüklü"
+   ],
+   "dogru": 1,
+   "ipucu": "Yaprakların açılması için onlara ne gelmeli?",
+   "aciklama": "Yapraklar açılmadığına göre cisimden elektroskoba yük geçmemiştir: cisim nötrdür. (Elektroskobun görevi: s. 119; yapraklar animasyondan.)",
+   "kavram": "Elektroskop"
+  },
+  {
+   "soru": "Hangisi temaslı elektriklenmedir?",
+   "secenekler": [
+    "Yüklü kalemin masadaki kâğıtları kendine çekmesi",
+    "Yüklü balonun akan suyu bükmesi",
+    "Saçın plastik tarakla taranması"
+   ],
+   "dogru": 2,
+   "ipucu": "Önce “temaslı” kelimesinin anlamını düşün.",
+   "aciklama": "Tararken tarak saça sürtünür; sürtünme ile elektriklenme temaslıdır. (s. 113, 121)",
+   "kavram": "Sürtünme ile Elektriklenme"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
