@@ -1,0 +1,253 @@
+{
+ "id": "u5k6",
+ "unite": "5. Ünite: Maddenin Doğasına Yolculuk",
+ "baslik": "Periyodik Tablo",
+ "sayfalar": "s. 66–74",
+ "giris": "Kitaplar kütüphanede raflara, elementler ise periyodik tabloya dizilir. Bu konuda tablonun nasıl okunduğunu, elektronların katmanlara nasıl yerleştiğini ve atomların nasıl iyon olduğunu öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Periyodik Tablo",
+   "renk": "#d9601f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='34' width='10' height='12' rx='2' fill='#ff7a4d'/><rect x='95.2' y='34' width='10' height='12' rx='2' fill='#ffd166'/><rect x='14.0' y='48' width='10' height='12' rx='2' fill='#ff7a4d'/><rect x='25.6' y='48' width='10' height='12' rx='2' fill='#ff7a4d'/><rect x='37.2' y='48' width='10' height='12' rx='2' fill='#7d9bff'/><rect x='48.8' y='48' width='10' height='12' rx='2' fill='#7d9bff'/><rect x='60.4' y='48' width='10' height='12' rx='2' fill='#7d9bff'/><rect x='72.0' y='48' width='10' height='12' rx='2' fill='#7d9bff'/><rect x='83.6' y='48' width='10' height='12' rx='2' fill='#ffd166'/><rect x='95.2' y='48' width='10' height='12' rx='2' fill='#ffd166'/><rect x='14.0' y='62' width='10' height='12' rx='2' fill='#ff7a4d'/><rect x='25.6' y='62' width='10' height='12' rx='2' fill='#ff7a4d'/><rect x='37.2' y='62' width='10' height='12' rx='2' fill='#7d9bff'/><rect x='48.8' y='62' width='10' height='12' rx='2' fill='#7d9bff'/><rect x='60.4' y='62' width='10' height='12' rx='2' fill='#7d9bff'/><rect x='72.0' y='62' width='10' height='12' rx='2' fill='#7d9bff'/><rect x='83.6' y='62' width='10' height='12' rx='2' fill='#ffd166'/><rect x='95.2' y='62' width='10' height='12' rx='2' fill='#ffd166'/><rect x='14.0' y='76' width='10' height='12' rx='2' fill='#ff7a4d'/><rect x='25.6' y='76' width='10' height='12' rx='2' fill='#ff7a4d'/><rect x='37.2' y='76' width='10' height='12' rx='2' fill='#7d9bff'/><rect x='48.8' y='76' width='10' height='12' rx='2' fill='#7d9bff'/><rect x='60.4' y='76' width='10' height='12' rx='2' fill='#7d9bff'/><rect x='72.0' y='76' width='10' height='12' rx='2' fill='#7d9bff'/><rect x='83.6' y='76' width='10' height='12' rx='2' fill='#ffd166'/><rect x='95.2' y='76' width='10' height='12' rx='2' fill='#ffd166'/><text x='60' y='108' text-anchor='middle' font-family='sans-serif' font-size='11' fill='#ffd166' font-weight='700'>118 element</text></svg>",
+   "aciklama": "Bilinen bütün elementlerin belirli özelliklerine göre sınıflandırıldığı tabloya periyodik tablo denir.",
+   "ek": "Elementler tabloya artan proton sayısına göre dizilir. Proton sayısı, elementin atom numarasıdır.",
+   "akilda": "Elementlerin düzenli rafı",
+   "soru": {
+    "soru": "Elementler tabloda neye göre dizilir?",
+    "secenekler": [
+     "Bulunma tarihlerine göre",
+     "Proton sayılarına göre",
+     "Renklerine göre"
+    ],
+    "dogru": 1,
+    "ipucu": "Bilgi kartında “dizilir” kelimesinin önüne bak.",
+    "aciklama": "Elementler artan atom numarasına, yani proton sayısına göre dizilir. (s. 67)"
+   }
+  },
+  {
+   "ad": "Elektron Dizilimi",
+   "renk": "#2f7fd6",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='60' cy='58' r='20' fill='none' stroke='#7f8fc0' stroke-width='1.5' stroke-dasharray='3 3'/><circle cx='60' cy='58' r='40' fill='none' stroke='#7f8fc0' stroke-width='1.5' stroke-dasharray='3 3'/><circle cx='60' cy='58' r='10' fill='#ff7a4d' stroke='#0e1530' stroke-width='1.2'/><text x='60' y='61.6' text-anchor='middle' font-family='sans-serif' font-size='10' fill='#fff' font-weight='700'>4+</text><circle cx='40' cy='58' r='5' fill='#5aa9ff'/><path d='M37.4 58 H42.6' stroke='#fff' stroke-width='1.6'/><circle cx='80' cy='58' r='5' fill='#5aa9ff'/><path d='M77.4 58 H82.6' stroke='#fff' stroke-width='1.6'/><circle cx='60' cy='18' r='5' fill='#5aa9ff'/><path d='M57.4 18 H62.6' stroke='#fff' stroke-width='1.6'/><circle cx='60' cy='98' r='5' fill='#5aa9ff'/><path d='M57.4 98 H62.6' stroke='#fff' stroke-width='1.6'/><text x='60' y='115' text-anchor='middle' font-family='sans-serif' font-size='11' fill='#ffd166' font-weight='700'>2 · 2</text></svg>",
+   "aciklama": "Elektronlar, çekirdeğin çevresindeki katmanlara içten dışa doğru yerleşir.",
+   "ek": "İlk katmanda en fazla 2 elektron bulunur. Sonraki iki katmanda en fazla 8 elektron bulunur.",
+   "akilda": "2, 8, 8 kuralı",
+   "soru": {
+    "soru": "İlk katmanda en fazla kaç elektron bulunur?",
+    "secenekler": [
+     "2",
+     "8",
+     "18"
+    ],
+    "dogru": 0,
+    "ipucu": "Bilgi kartının ikinci cümlesine bak.",
+    "aciklama": "Atomların ilk katmanında en fazla 2 elektron yer alır. (s. 67)"
+   }
+  },
+  {
+   "ad": "Kararlı Atom",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='60' cy='56' r='20' fill='none' stroke='#7f8fc0' stroke-width='1.5' stroke-dasharray='3 3'/><circle cx='60' cy='56' r='38' fill='none' stroke='#7f8fc0' stroke-width='1.5' stroke-dasharray='3 3'/><circle cx='60' cy='56' r='10' fill='#ff7a4d' stroke='#0e1530' stroke-width='1.2'/><text x='60' y='58.88' text-anchor='middle' font-family='sans-serif' font-size='8' fill='#fff' font-weight='700'>10+</text><circle cx='40' cy='56' r='5' fill='#5aa9ff'/><path d='M37.4 56 H42.6' stroke='#fff' stroke-width='1.6'/><circle cx='80' cy='56' r='5' fill='#5aa9ff'/><path d='M77.4 56 H82.6' stroke='#fff' stroke-width='1.6'/><circle cx='95.1' cy='70.4' r='5' fill='#5aa9ff'/><path d='M92.5 70.4 H97.69999999999999' stroke='#fff' stroke-width='1.6'/><circle cx='74.6' cy='91.1' r='5' fill='#5aa9ff'/><path d='M72.0 91.1 H77.19999999999999' stroke='#fff' stroke-width='1.6'/><circle cx='45.6' cy='91.1' r='5' fill='#5aa9ff'/><path d='M43.0 91.1 H48.2' stroke='#fff' stroke-width='1.6'/><circle cx='24.9' cy='70.6' r='5' fill='#5aa9ff'/><path d='M22.299999999999997 70.6 H27.5' stroke='#fff' stroke-width='1.6'/><circle cx='24.9' cy='41.6' r='5' fill='#5aa9ff'/><path d='M22.299999999999997 41.6 H27.5' stroke='#fff' stroke-width='1.6'/><circle cx='45.4' cy='20.9' r='5' fill='#5aa9ff'/><path d='M42.8 20.9 H48.0' stroke='#fff' stroke-width='1.6'/><circle cx='74.4' cy='20.9' r='5' fill='#5aa9ff'/><path d='M71.80000000000001 20.9 H77.0' stroke='#fff' stroke-width='1.6'/><circle cx='95.1' cy='41.4' r='5' fill='#5aa9ff'/><path d='M92.5 41.4 H97.69999999999999' stroke='#fff' stroke-width='1.6'/><text x='60' y='113' text-anchor='middle' font-family='sans-serif' font-size='10' fill='#7be0a8' font-weight='700'>son katman dolu</text></svg>",
+   "aciklama": "Son katmanı, bulundurabileceği en fazla sayıda elektronla dolu olan atoma kararlı atom denir.",
+   "ek": "Son katmanını 2 elektrona tamamlayan atom dublet, 8 elektrona tamamlayan atom oktet kuralına uyar.",
+   "akilda": "Dış katman dolu",
+   "soru": {
+    "soru": "Kararlı atomun hangi özelliği vardır?",
+    "secenekler": [
+     "Hiç elektronu yoktur",
+     "Nötronu yoktur",
+     "Son katmanı doludur"
+    ],
+    "dogru": 2,
+    "ipucu": "Bilgi kartında “dolu” kelimesini bul.",
+    "aciklama": "Son katmanı en fazla sayıda elektronla dolu olan atom kararlıdır. (s. 69)"
+   }
+  },
+  {
+   "ad": "İyon",
+   "renk": "#c2410c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='38' cy='52' r='22' fill='none' stroke='#7f8fc0' stroke-width='1.5' stroke-dasharray='3 3'/><circle cx='38' cy='52' r='9' fill='#ff7a4d' stroke='#0e1530' stroke-width='1.2'/><text x='38' y='55.24' text-anchor='middle' font-family='sans-serif' font-size='9' fill='#fff' font-weight='700'>3+</text><circle cx='16' cy='52' r='5' fill='#5aa9ff'/><path d='M13.4 52 H18.6' stroke='#fff' stroke-width='1.6'/><circle cx='60' cy='52' r='5' fill='#5aa9ff'/><path d='M57.4 52 H62.6' stroke='#fff' stroke-width='1.6'/><path d='M66 40 Q80 26 92 34' stroke='#ffd166' stroke-width='2.5' fill='none'/><path d='M88 26 L95 36 L83 37 Z' fill='#ffd166'/><circle cx='101' cy='42' r='5' fill='#5aa9ff'/><path d='M98.4 42 H103.6' stroke='#fff' stroke-width='1.6'/><text x='38' y='98' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#ff7a4d' font-weight='700'>+1 yüklü</text></svg>",
+   "aciklama": "Bir atomun elektron almış ya da vermiş hâline iyon denir.",
+   "ek": "Elektron veren atom artı yüklü, elektron alan atom eksi yüklü iyon olur. Proton sayısı değişmez.",
+   "akilda": "Elektron aldı ya da verdi",
+   "soru": {
+    "soru": "Atom iyon olurken hangi taneciğin sayısı değişir?",
+    "secenekler": [
+     "Proton",
+     "Elektron",
+     "Nötron"
+    ],
+    "dogru": 1,
+    "ipucu": "Bilgi kartında alınan ya da verilen taneciği bul.",
+    "aciklama": "İyon oluşurken yalnız elektron sayısı değişir. (s. 71)"
+   }
+  },
+  {
+   "ad": "Periyot",
+   "renk": "#7a4fd0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='16' y='26' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='27' y='26' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='38' y='26' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='49' y='26' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='60' y='26' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='71' y='26' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='82' y='26' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='93' y='26' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='16' y='43' width='9.5' height='14' rx='2' fill='#ffd166'/><rect x='27' y='43' width='9.5' height='14' rx='2' fill='#ffd166'/><rect x='38' y='43' width='9.5' height='14' rx='2' fill='#ffd166'/><rect x='49' y='43' width='9.5' height='14' rx='2' fill='#ffd166'/><rect x='60' y='43' width='9.5' height='14' rx='2' fill='#ffd166'/><rect x='71' y='43' width='9.5' height='14' rx='2' fill='#ffd166'/><rect x='82' y='43' width='9.5' height='14' rx='2' fill='#ffd166'/><rect x='93' y='43' width='9.5' height='14' rx='2' fill='#ffd166'/><rect x='16' y='60' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='27' y='60' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='38' y='60' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='49' y='60' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='60' y='60' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='71' y='60' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='82' y='60' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='93' y='60' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='16' y='77' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='27' y='77' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='38' y='77' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='49' y='77' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='60' y='77' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='71' y='77' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='82' y='77' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='93' y='77' width='9.5' height='14' rx='2' fill='#3a4a80'/><path d='M16 102 H98 M92 97 L99 102 L92 107' stroke='#ffd166' stroke-width='2.5' fill='none' stroke-linecap='round'/></svg>",
+   "aciklama": "Periyodik tablodaki yatay satırlara periyot denir. Tabloda 7 periyot vardır.",
+   "ek": "Elementin katman sayısı, periyot numarasını verir.",
+   "akilda": "Yatay satır",
+   "soru": {
+    "soru": "Elementin periyot numarasını ne belirler?",
+    "secenekler": [
+     "Katman sayısı",
+     "Nötron sayısı",
+     "Kütlesi"
+    ],
+    "dogru": 0,
+    "ipucu": "Bilgi kartının son cümlesine bak.",
+    "aciklama": "Katman sayısı periyot numarasını verir. (s. 74)"
+   }
+  },
+  {
+   "ad": "Grup",
+   "renk": "#0f8f8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='24' y='18' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='35' y='18' width='9.5' height='14' rx='2' fill='#ffd166'/><rect x='46' y='18' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='57' y='18' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='68' y='18' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='79' y='18' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='90' y='18' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='24' y='35' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='35' y='35' width='9.5' height='14' rx='2' fill='#ffd166'/><rect x='46' y='35' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='57' y='35' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='68' y='35' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='79' y='35' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='90' y='35' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='24' y='52' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='35' y='52' width='9.5' height='14' rx='2' fill='#ffd166'/><rect x='46' y='52' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='57' y='52' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='68' y='52' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='79' y='52' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='90' y='52' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='24' y='69' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='35' y='69' width='9.5' height='14' rx='2' fill='#ffd166'/><rect x='46' y='69' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='57' y='69' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='68' y='69' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='79' y='69' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='90' y='69' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='24' y='86' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='35' y='86' width='9.5' height='14' rx='2' fill='#ffd166'/><rect x='46' y='86' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='57' y='86' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='68' y='86' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='79' y='86' width='9.5' height='14' rx='2' fill='#3a4a80'/><rect x='90' y='86' width='9.5' height='14' rx='2' fill='#3a4a80'/><path d='M110 20 V98 M105 92 L110 99 L115 92' stroke='#ffd166' stroke-width='2.5' fill='none' stroke-linecap='round'/></svg>",
+   "aciklama": "Periyodik tablodaki dikey sütunlara grup denir. Tabloda 18 grup vardır: 8 tanesi A, 10 tanesi B grubudur.",
+   "ek": "A grubunda numarayı son katmandaki elektron sayısı verir. Helyum istisnadır: son katmanı dolu olduğu için son gruptadır.",
+   "akilda": "Dikey sütun",
+   "soru": {
+    "soru": "Hangi element yeri bakımından istisnadır?",
+    "secenekler": [
+     "Sodyum",
+     "Lityum",
+     "Helyum"
+    ],
+    "dogru": 2,
+    "ipucu": "Bilgi kartının son cümlesine bak.",
+    "aciklama": "Helyumun son katmanında 2 elektron vardır ama son grupta yer alır. (s. 74)"
+   }
+  }
+ ],
+ "gruplar": [
+  {
+   "soru": "Hangisi hangi gruba girer?",
+   "kutular": [
+    {
+     "etiket": "Tablodaki yer",
+     "uyeler": [
+      "Periyot",
+      "Grup"
+     ]
+    },
+    {
+     "etiket": "Atomun hâli",
+     "uyeler": [
+      "Kararlı Atom",
+      "İyon"
+     ]
+    }
+   ]
+  }
+ ],
+ "akildaKalsin": [
+  "Periyodik tabloda elementler artan proton sayısına göre dizilir.",
+  "Yatay satırlar periyot, dikey sütunlar gruptur.",
+  "İlk katmanda en fazla 2, sonraki iki katmanda en fazla 8 elektron bulunur.",
+  "Elektron veren atom, artı yüklü iyon olur.",
+  "Katman sayısı periyot, son katmandaki elektron sayısı grup numarasını verir.",
+  "Helyum istisnadır: 2 elektronu vardır ama son gruptadır."
+ ],
+ "sorular": [
+  {
+   "soru": "Bir elementin 12 protonu var. Periyodik tabloda ondan hemen sonraki elementin kaç protonu vardır?",
+   "secenekler": [
+    "11",
+    "13",
+    "20"
+   ],
+   "dogru": 1,
+   "ipucu": "Tablodaki sıralama birer birer artar.",
+   "aciklama": "Elementler artan proton sayısına göre dizilir; 12'den sonra 13 gelir. (s. 67)",
+   "kavram": "Periyodik Tablo"
+  },
+  {
+   "soru": "Oksijenin 8 elektronu vardır. Elektronları katmanlara nasıl dizilir?",
+   "secenekler": [
+    "2 · 6",
+    "8",
+    "4 · 4"
+   ],
+   "dogru": 0,
+   "ipucu": "Önce ilk katmanı doldur, kalanı ikinci katmana yaz.",
+   "aciklama": "İlk katmana en fazla 2 elektron sığar, kalan 6 elektron ikinci katmana yerleşir. (s. 67)",
+   "kavram": "Elektron Dizilimi"
+  },
+  {
+   "soru": "Son katmanında 8 elektron bulunan bir atom için hangisi doğrudur?",
+   "secenekler": [
+    "Kararsızdır",
+    "Dublet kuralına uyar",
+    "Oktet kuralına uyar"
+   ],
+   "dogru": 2,
+   "ipucu": "2 elektronlu ve 8 elektronlu kuralın adlarını hatırla.",
+   "aciklama": "Son katmanını 8 elektrona tamamlayan atom oktet kuralına uyar. (s. 69)",
+   "kavram": "Kararlı Atom"
+  },
+  {
+   "soru": "Klor atomu 1 elektron alırsa hangi yükü taşır?",
+   "secenekler": [
+    "+1",
+    "−1",
+    "0"
+   ],
+   "dogru": 1,
+   "ipucu": "Elektronun yükünü düşün: bir tane fazlası olursa ne olur?",
+   "aciklama": "Elektron alan atom eksi yüklü iyon olur; klor −1 yüklüdür. (s. 70)",
+   "kavram": "İyon"
+  },
+  {
+   "soru": "12 protonu ve 10 elektronu olan taneciğin yükü nedir?",
+   "secenekler": [
+    "+2",
+    "−2",
+    "+22"
+   ],
+   "dogru": 0,
+   "ipucu": "Artılarla eksileri karşılaştır: hangisi kaç fazla?",
+   "aciklama": "12 artı, 10 eksi yük vardır; 2 artı yük fazladır. (s. 71)",
+   "kavram": "İyon"
+  },
+  {
+   "soru": "Bir elementin elektron dizilimi 2 · 8 · 3. Bu element hangi periyottadır?",
+   "secenekler": [
+    "2. periyot",
+    "8. periyot",
+    "3. periyot"
+   ],
+   "dogru": 2,
+   "ipucu": "Kaç katman olduğunu say.",
+   "aciklama": "3 katmanı vardır; katman sayısı periyot numarasını verir. (s. 74)",
+   "kavram": "Periyot"
+  },
+  {
+   "soru": "Elektron dizilimi 2 · 5 olan element hangi gruptadır?",
+   "secenekler": [
+    "2A",
+    "5A",
+    "7A"
+   ],
+   "dogru": 1,
+   "ipucu": "Yalnız son katmana bak.",
+   "aciklama": "Son katmandaki elektron sayısı grup numarasını verir: 5A. (s. 74)",
+   "kavram": "Grup"
+  },
+  {
+   "soru": "Lityum ile sodyumun son katmanlarında 1'er elektron vardır. Bu iki element için hangisi doğrudur?",
+   "secenekler": [
+    "Aynı gruptadırlar",
+    "Aynı periyottadırlar",
+    "Proton sayıları eşittir"
+   ],
+   "dogru": 0,
+   "ipucu": "Son katmandaki elektron sayısının neyi verdiğini hatırla.",
+   "aciklama": "Son katmandaki elektron sayıları aynı olduğu için ikisi de 1A grubundadır. (s. 74)",
+   "kavram": "Grup"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
