@@ -1,0 +1,253 @@
+{
+ "id": "u5k3",
+ "unite": "5. Ünite: Maddenin Doğasına Yolculuk",
+ "baslik": "Molekül",
+ "sayfalar": "s. 55–57",
+ "giris": "Atomlar her zaman tek başına durmaz. Bir araya gelip gruplar da oluşturur. Bu konuda molekülü tanıyacak, molekül modellerindeki atomları sayacağız.",
+ "kavramlar": [
+  {
+   "ad": "Tek Başına Atomlar",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 38)'><circle r='14.4' fill='#38bfae' stroke='#101630' stroke-width='1.3'/><circle cx='-5.0' cy='-5.5' r='3.2' fill='#fff' opacity='.5'/></g><g transform='translate(84 56)'><circle r='14.4' fill='#38bfae' stroke='#101630' stroke-width='1.3'/><circle cx='-5.0' cy='-5.5' r='3.2' fill='#fff' opacity='.5'/></g><g transform='translate(44 88)'><circle r='14.4' fill='#38bfae' stroke='#101630' stroke-width='1.3'/><circle cx='-5.0' cy='-5.5' r='3.2' fill='#fff' opacity='.5'/></g></svg>",
+   "aciklama": "Atomlar doğada tek başlarına bulunabilir.",
+   "ek": "Atomlar bir araya gelip gruplar hâlinde de bulunabilir.",
+   "akilda": "Hiçbirine bağlı değil",
+   "soru": {
+    "soru": "Atomlar doğada nasıl bulunabilir?",
+    "secenekler": [
+     "Yalnız tek başına",
+     "Tek başına ya da gruplar hâlinde",
+     "Yalnız gruplar hâlinde"
+    ],
+    "dogru": 1,
+    "ipucu": "Bilgi kartında iki yoldan söz ediliyor.",
+    "aciklama": "Atomlar doğada tek başlarına ya da gruplar hâlinde bulunabilir. (s. 56)"
+   }
+  },
+  {
+   "ad": "Molekül",
+   "renk": "#d9480f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 58)'><g transform='translate(-28.5 19.0)'><circle r='19.0' fill='#f5f6fa' stroke='#101630' stroke-width='1.3'/><circle cx='-6.6' cy='-7.2' r='4.2' fill='#fff' opacity='.95'/></g><g transform='translate(28.5 19.0)'><circle r='19.0' fill='#f5f6fa' stroke='#101630' stroke-width='1.3'/><circle cx='-6.6' cy='-7.2' r='4.2' fill='#fff' opacity='.95'/></g><g transform='translate(0 -7.6)'><circle r='28.5' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-10.0' cy='-10.8' r='6.3' fill='#fff' opacity='.5'/></g></g></svg>",
+   "aciklama": "Atomların belirli oranlarda bir araya gelerek oluşturduğu atom gruplarına molekül denir.",
+   "ek": "Moleküldeki atomlar aynı cins de olabilir, farklı cins de.",
+   "akilda": "Birleşmiş atom grubu",
+   "soru": {
+    "soru": "Atomların bir araya gelerek oluşturduğu gruba ne denir?",
+    "secenekler": [
+     "Molekül",
+     "Çekirdek",
+     "Katman"
+    ],
+    "dogru": 0,
+    "ipucu": "Bilgi kartının ilk cümlesine bak.",
+    "aciklama": "Aynı veya farklı cins atomların belirli oranlarda bir araya gelerek oluşturduğu gruplara molekül denir. (s. 56)"
+   }
+  },
+  {
+   "ad": "Aynı Cins Atomlu Molekül",
+   "renk": "#c92a3a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 42)'><g transform='translate(-16.200000000000003 0)'><circle r='20.2' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-7.1' cy='-7.7' r='4.5' fill='#fff' opacity='.5'/></g><g transform='translate(16.200000000000003 0)'><circle r='20.2' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-7.1' cy='-7.7' r='4.5' fill='#fff' opacity='.5'/></g></g><g transform='translate(60 88)'><g transform='translate(-10.8 0)'><circle r='13.5' fill='#f5f6fa' stroke='#101630' stroke-width='1.3'/><circle cx='-4.7' cy='-5.1' r='3.0' fill='#fff' opacity='.95'/></g><g transform='translate(10.8 0)'><circle r='13.5' fill='#f5f6fa' stroke='#101630' stroke-width='1.3'/><circle cx='-4.7' cy='-5.1' r='3.0' fill='#fff' opacity='.95'/></g></g></svg>",
+   "aciklama": "Aynı cins atomlar bir araya gelip molekül oluşturabilir.",
+   "ek": "Oksijen molekülünde iki oksijen atomu, hidrojen molekülünde iki hidrojen atomu vardır.",
+   "akilda": "Hepsi birbirinin aynısı",
+   "soru": {
+    "soru": "Oksijen molekülü hangi atomlardan oluşur?",
+    "secenekler": [
+     "Bir oksijen ve bir hidrojen atomundan",
+     "İki hidrojen atomundan",
+     "İki oksijen atomundan"
+    ],
+    "dogru": 2,
+    "ipucu": "Karttaki iki kırmızı topu düşün.",
+    "aciklama": "Oksijen molekülünde iki oksijen atomu vardır. Moleküller aynı cins atomlardan oluşabilir. (s. 56)"
+   }
+  },
+  {
+   "ad": "Farklı Cins Atomlu Molekül",
+   "renk": "#5c677d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 38)'><g transform='translate(-17.25 11.5)'><circle r='11.5' fill='#f5f6fa' stroke='#101630' stroke-width='1.3'/><circle cx='-4.0' cy='-4.4' r='2.5' fill='#fff' opacity='.95'/></g><g transform='translate(17.25 11.5)'><circle r='11.5' fill='#f5f6fa' stroke='#101630' stroke-width='1.3'/><circle cx='-4.0' cy='-4.4' r='2.5' fill='#fff' opacity='.95'/></g><g transform='translate(0 -4.6)'><circle r='17.2' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-6.0' cy='-6.6' r='3.8' fill='#fff' opacity='.5'/></g></g><g transform='translate(60 88)'><g transform='translate(-26.45 0)'><circle r='17.2' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-6.0' cy='-6.6' r='3.8' fill='#fff' opacity='.5'/></g><g transform='translate(26.45 0)'><circle r='17.2' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-6.0' cy='-6.6' r='3.8' fill='#fff' opacity='.5'/></g><g transform='translate(0 0)'><circle r='14.9' fill='#555d70' stroke='#c3cad9' stroke-width='1.3'/><circle cx='-5.2' cy='-5.7' r='3.3' fill='#fff' opacity='.5'/></g></g></svg>",
+   "aciklama": "Farklı cins atomlar bir araya gelip molekül oluşturabilir.",
+   "ek": "Su molekülünde hidrojen ve oksijen, karbon dioksit molekülünde karbon ve oksijen atomları vardır.",
+   "akilda": "Değişik atomlar birlikte",
+   "soru": {
+    "soru": "Su molekülü neden farklı cins atomlu bir moleküldür?",
+    "secenekler": [
+     "Çok küçük olduğu için",
+     "Hidrojen ve oksijen atomlarından oluştuğu için",
+     "Üç atomu olduğu için"
+    ],
+    "dogru": 1,
+    "ipucu": "Atomların sayısına değil, cinsine bak.",
+    "aciklama": "Su molekülünde hidrojen ve oksijen atomları vardır; bunlar farklı cins atomlardır. (s. 56)"
+   }
+  },
+  {
+   "ad": "Atom Sayısı ve Çeşidi",
+   "renk": "#6741d9",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 46)'><g transform='translate(-31.05 0)'><circle r='20.2' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-7.1' cy='-7.7' r='4.5' fill='#fff' opacity='.5'/></g><g transform='translate(31.05 0)'><circle r='20.2' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-7.1' cy='-7.7' r='4.5' fill='#fff' opacity='.5'/></g><g transform='translate(0 0)'><circle r='17.6' fill='#555d70' stroke='#c3cad9' stroke-width='1.3'/><circle cx='-6.1' cy='-6.7' r='3.9' fill='#fff' opacity='.5'/></g></g><text x='60' y='88' text-anchor='middle' fill='#ffd166' font-size='13' font-family='sans-serif' font-weight='700'>3 atom</text><text x='60' y='106' text-anchor='middle' fill='#ffd166' font-size='13' font-family='sans-serif' font-weight='700'>2 cins</text></svg>",
+   "aciklama": "Moleküldeki atomların sayısı ve çeşidi maddenin cinsine göre değişir.",
+   "ek": "Karbon dioksit molekülünde üç atom vardır ama atomlar iki cinstir: karbon ve oksijen.",
+   "akilda": "Kaç tane, kaç cins?",
+   "soru": {
+    "soru": "Karbon dioksit molekülünde kaç cins atom vardır?",
+    "secenekler": [
+     "Üç",
+     "Bir",
+     "İki"
+    ],
+    "dogru": 2,
+    "ipucu": "Topları değil, renkleri say.",
+    "aciklama": "Karbon dioksitte karbon ve oksijen olmak üzere iki cins atom vardır. Atomların çeşidi maddeye göre değişir. (s. 56)"
+   }
+  },
+  {
+   "ad": "Molekül Modeli",
+   "renk": "#2f7d5b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 60)'><path d='M-30,20 L0,-12 L30,20' fill='none' stroke='#e9c98f' stroke-width='6' stroke-linecap='round'/><g transform='translate(-32 22)'><circle r='15.0' fill='#f5f6fa' stroke='#101630' stroke-width='1.3'/><circle cx='-5.2' cy='-5.7' r='3.3' fill='#fff' opacity='.95'/></g><g transform='translate(32 22)'><circle r='15.0' fill='#f5f6fa' stroke='#101630' stroke-width='1.3'/><circle cx='-5.2' cy='-5.7' r='3.3' fill='#fff' opacity='.95'/></g><g transform='translate(0 -14)'><circle r='21.0' fill='#e5484d' stroke='#101630' stroke-width='1.3'/><circle cx='-7.3' cy='-8.0' r='4.6' fill='#fff' opacity='.5'/></g></g></svg>",
+   "aciklama": "Molekül modelinde aynı cins atomlar aynı renk ve büyüklükte, farklı cins atomlar farklı renk ve büyüklükte yapılır.",
+   "ek": "Model yapmak için renkli oyun hamuru, strafor ya da pinpon topu kullanılabilir.",
+   "akilda": "Renkli toplarla gösterim",
+   "soru": {
+    "soru": "Molekül modelinde farklı cins atomlar nasıl gösterilir?",
+    "secenekler": [
+     "Farklı renk ve büyüklükte",
+     "Aynı renk ve büyüklükte",
+     "Yan yana çizgilerle"
+    ],
+    "dogru": 0,
+    "ipucu": "Bilgi kartının sonunu bir daha oku.",
+    "aciklama": "Farklı cins atomlar için farklı renk ve büyüklükte malzeme kullanılır. (s. 56)"
+   }
+  }
+ ],
+ "gruplar": [
+  {
+   "soru": "Molekül hangi atomlardan oluşur?",
+   "kutular": [
+    {
+     "etiket": "Aynı cins atomlardan",
+     "uyeler": [
+      "Oksijen molekülü",
+      "Hidrojen molekülü"
+     ]
+    },
+    {
+     "etiket": "Farklı cins atomlardan",
+     "uyeler": [
+      "Su molekülü",
+      "Karbon dioksit molekülü"
+     ]
+    }
+   ]
+  }
+ ],
+ "akildaKalsin": [
+  "Atomlar doğada tek başına ya da gruplar hâlinde bulunabilir.",
+  "Atomların belirli oranlarda bir araya gelerek oluşturduğu gruba molekül denir.",
+  "Aynı cins atomlar molekül oluşturabilir: oksijen molekülü gibi.",
+  "Farklı cins atomlar molekül oluşturabilir: su molekülü gibi.",
+  "Molekülün atom sayısı ve çeşidi maddeye göre değişir.",
+  "Modelde farklı cins atomlar farklı renkle gösterilir."
+ ],
+ "sorular": [
+  {
+   "soru": "Molekül için hangisi doğrudur?",
+   "secenekler": [
+    "Yalnız farklı cins atomlardan oluşur",
+    "Tek bir atomdan oluşur",
+    "Aynı ya da farklı cins atomlardan oluşabilir"
+   ],
+   "dogru": 2,
+   "ipucu": "Oksijen ve su moleküllerini karşılaştır.",
+   "aciklama": "Molekül, aynı veya farklı cins atomların bir araya gelmesiyle oluşur. (s. 56)",
+   "kavram": "Molekül"
+  },
+  {
+   "soru": "Bir modelde birbirine bağlı iki kırmızı top var. Bu model neyi gösterir?",
+   "secenekler": [
+    "Aynı cins atomlu bir molekülü",
+    "Farklı cins atomlu bir molekülü",
+    "Tek başına duran bir atomu"
+   ],
+   "dogru": 0,
+   "ipucu": "Topların bağlı olup olmadığına ve rengine bak.",
+   "aciklama": "Toplar bağlı olduğu için moleküldür; aynı renk olduğu için atomlar aynı cinstir. (s. 56)",
+   "kavram": "Aynı Cins Atomlu Molekül"
+  },
+  {
+   "soru": "Bir modelde bir koyu gri ve iki kırmızı top birbirine bağlı. Bu molekülde kaç atom vardır?",
+   "secenekler": [
+    "İki",
+    "Üç",
+    "Bir"
+   ],
+   "dogru": 1,
+   "ipucu": "Soru cins sayısını değil, atom sayısını istiyor.",
+   "aciklama": "Her top bir atomu gösterir: 1 + 2 = 3 atom. Moleküldeki atom sayısı maddeye göre değişir. (s. 56)",
+   "kavram": "Atom Sayısı ve Çeşidi"
+  },
+  {
+   "soru": "Hangi molekülde üç atom ama iki cins atom vardır?",
+   "secenekler": [
+    "Oksijen molekülü",
+    "Hidrojen molekülü",
+    "Su molekülü"
+   ],
+   "dogru": 2,
+   "ipucu": "Önce üç atomu olan molekülü bul.",
+   "aciklama": "Su molekülünde iki hidrojen ve bir oksijen atomu vardır: üç atom, iki cins. (s. 56)",
+   "kavram": "Farklı Cins Atomlu Molekül"
+  },
+  {
+   "soru": "Oyun hamuruyla oksijen molekülü yapan Elif iki topu nasıl yapmalıdır?",
+   "secenekler": [
+    "Aynı renk ve büyüklükte",
+    "Biri kırmızı, biri beyaz",
+    "Aynı renkte, biri çok büyük"
+   ],
+   "dogru": 0,
+   "ipucu": "Oksijen molekülündeki iki atom aynı cins mi?",
+   "aciklama": "Aynı cins atomlar için aynı renk ve büyüklükte malzeme kullanılır. (s. 56)",
+   "kavram": "Molekül Modeli"
+  },
+  {
+   "soru": "Bir maddeden başka bir maddeye geçince molekülde ne değişebilir?",
+   "secenekler": [
+    "Hiçbir şey değişmez",
+    "Atomların sayısı ve çeşidi",
+    "Yalnız molekülün adı"
+   ],
+   "dogru": 1,
+   "ipucu": "Su ile karbon dioksit modellerini karşılaştır.",
+   "aciklama": "Moleküldeki atomların sayısı ve çeşidi maddenin cinsine göre farklılık gösterir. (s. 56)",
+   "kavram": "Atom Sayısı ve Çeşidi"
+  },
+  {
+   "soru": "Hangi model tek başına bulunan bir atomu gösterir?",
+   "secenekler": [
+    "Birbirine bağlı iki mavi top",
+    "Birbirine bağlı üç top",
+    "Hiçbir topa bağlı olmayan bir top"
+   ],
+   "dogru": 2,
+   "ipucu": "“Tek başına” sözünü düşün.",
+   "aciklama": "Atomlar doğada tek başlarına da bulunabilir; böyle bir atom başka atoma bağlı değildir. (s. 56)",
+   "kavram": "Tek Başına Atomlar"
+  },
+  {
+   "soru": "Hidrojen molekülünü su molekülünden ayıran özellik hangisidir?",
+   "secenekler": [
+    "Bir araya gelmiş atomlardan oluşması",
+    "Bütün atomlarının aynı cins olması",
+    "Yapısında hidrojen atomu olması"
+   ],
+   "dogru": 1,
+   "ipucu": "İki molekülde ortak olan özellikleri ele.",
+   "aciklama": "Hidrojen molekülündeki atomlar aynı cinstir; su molekülünde ise iki cins atom vardır. (s. 56)",
+   "kavram": "Aynı Cins Atomlu Molekül"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
