@@ -161,3 +161,5 @@ IZLE = {
         "Grup": {"bolum": 3, "kadar": 3, "vurgu": ["b-g1"], "klip": [2, 6]},
     },
 }
+
+IZLE["sesHazir"] = True   # Kemal onayladı (25 Aralık 2026)

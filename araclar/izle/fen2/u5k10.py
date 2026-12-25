@@ -162,3 +162,5 @@ IZLE = {
         "Damıtma": {"bolum": 3, "kadar": 4, "vurgu": ["l-alk", "l-sog"], "klip": [1, 5]},
     },
 }
+
+IZLE["sesHazir"] = True   # Kemal onayladı (25 Aralık 2026)

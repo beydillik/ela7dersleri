@@ -150,3 +150,5 @@ IZLE = {
         "Elektrik İleten Çözelti": {"bolum": 3, "kadar": 6, "vurgu": ["d-tuz"], "klip": [4, 6]},
     },
 }
+
+IZLE["sesHazir"] = True   # Kemal onayladı (25 Aralık 2026)

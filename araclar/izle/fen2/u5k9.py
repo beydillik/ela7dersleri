@@ -154,3 +154,5 @@ IZLE = {
         "Kontrol Edilen Değişken": {"bolum": 3, "kadar": 3, "vurgu": ["r-su", "r-sek"], "klip": [2, 5]},
     },
 }
+
+IZLE["sesHazir"] = True   # Kemal onayladı (25 Aralık 2026)
