@@ -88,7 +88,19 @@
   [data-theme="gece"] .collage, [data-theme="tahta"] .collage { filter: brightness(1.4) saturate(1.1); }
 
   .term { margin-top: 30px; }
-  .term h2 { font: 800 28px/1.1 var(--display); margin: 0 0 14px; }
+  .term + .term { margin-top: 22px; }
+  .term h2 { margin: 0; }
+  .dbas {
+    width: 100%; min-height: 60px; display: flex; align-items: center; gap: 14px; padding: 10px 20px; cursor: pointer; text-align: left;
+    font: 800 28px/1.1 var(--display); color: var(--ink); background: var(--card); border: 2px solid var(--line); border-radius: 16px; box-shadow: var(--shadow);
+  }
+  .dbas:hover { border-color: var(--pencil); }
+  .dbas:focus-visible { outline: 3px solid var(--pencil); outline-offset: 3px; }
+  .dbas small { margin-left: auto; font: 800 15px/1 var(--body); color: var(--muted); }
+  .dbas .ok { flex: none; width: 12px; height: 12px; margin: 0 4px; border: solid var(--pencil); border-width: 0 4px 4px 0; transform: rotate(-45deg); }
+  .dbas[aria-expanded="true"] .ok { transform: translateY(-3px) rotate(45deg); }
+  .term .books { margin-top: 18px; }
+  .books[hidden] { display: none; }
 
   /* ---------- Ders defterleri ---------- */
   .books { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(330px, 100%), 1fr)); gap: 22px; align-items: start; }
@@ -107,7 +119,6 @@
   }
   .cover svg.dd { position: absolute; right: 8px; top: 8px; width: 150px; height: 104px; color: var(--title); opacity: var(--doodle); pointer-events: none; }
   .cover h3 { position: relative; font: 800 32px/1.02 var(--display); margin: 0; color: var(--title); max-width: 60%; }
-  .cover h3 .dnm { display: block; font: 700 15px/1.3 var(--body, inherit); opacity: .75; }
   .cover h3 a { color: inherit; text-decoration: none; }
   .cover h3 a::after { content: "›"; display: inline-block; margin-left: .15em; transition: transform .2s; }
   .cover h3 a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; }
@@ -228,9 +239,14 @@
 </header>
 
 <main class="wrap">
+  <!-- Dönemler açılır kapanır; içindeki dersler DERSLER listesindeki "donem" alanından gelir -->
   <section class="term" aria-labelledby="d1">
-    <h2 id="d1">1. Dönem</h2>
-    <div class="books" id="books"></div>
+    <h2><button type="button" class="dbas" id="d1" aria-controls="books1" data-d="1"><span class="ok" aria-hidden="true"></span>1. Dönem<small></small></button></h2>
+    <div class="books" id="books1"></div>
+  </section>
+  <section class="term" aria-labelledby="d2">
+    <h2><button type="button" class="dbas" id="d2" aria-controls="books2" data-d="2"><span class="ok" aria-hidden="true"></span>2. Dönem<small></small></button></h2>
+    <div class="books" id="books2"></div>
   </section>
 </main>
 
@@ -280,19 +296,19 @@
     { kod: "tr1",  ders: "Türkçe",          bot: "Hece",   renk: "#c99a06" },
     { kod: "mat1", ders: "Matematik",       bot: "Pisi",   renk: "#1f9e8f" },
     { kod: "fen1", ders: "Fen Bilimleri",   bot: "Kuark",  renk: "#ff7a33" },
-    { kod: "fen2", ders: "Fen Bilimleri",   donem: "2. Dönem", bot: "Kuark",  renk: "#ff7a33" },
     { kod: "ing1", ders: "İngilizce (MEB)", bot: "Polly",  renk: "#1d6fa3" },
     { kod: "own1", ders: "İngilizce (Own It)", bot: "Hoot", renk: "#6c4bd8" },
     { kod: "sos1", ders: "Sosyal Bilgiler", bot: "Pusula", renk: "#2f8f5f" },
     { kod: "din1", ders: "Din Kültürü ve Ahlak Bilgisi", bot: "Lekle", renk: "#1a7f86" },
-    { kod: "bil1", ders: "Teknoloji ve Tasarım", bot: "Fikri", renk: "#9b3fa6" }
+    { kod: "bil1", ders: "Teknoloji ve Tasarım", bot: "Fikri", renk: "#9b3fa6" },
+    // 2. dönem dersleri (donem: 2) — sıra yukarıdakiyle aynı olsun
+    { kod: "fen2", ders: "Fen Bilimleri",   donem: 2, bot: "Kuark",  renk: "#ff7a33" }
   ];
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const box = document.getElementById("books");
 
   const robot = (x, svg) => `<div class="robot"><span class="m" aria-hidden="true">${svg || esc(x.bot[0])}</span>
     <span>Dersin yardımcı robotu: <b>${esc(x.bot)}</b></span></div>`;
-  const kapak = (x, count, link) => `<div class="cover">${cizim(x.ders)}<h3>${link ? `<a href="${x.kod}/">${esc(x.ders)}</a>` : esc(x.ders)}${x.donem ? ` <small class="dnm">${esc(x.donem)}</small>` : ""}</h3>${count ? `<br><span class="count">${count}</span>` : ""}</div>`;
+  const kapak = (x, count, link) => `<div class="cover">${cizim(x.ders)}<h3>${link ? `<a href="${x.kod}/">${esc(x.ders)}</a>` : esc(x.ders)}</h3>${count ? `<br><span class="count">${count}</span>` : ""}</div>`;
 
   // İngilizce: Günün Tekrarı bağlantısı; sayaç bu cihazdaki aralıklı tekrar kaydından (ela7:<kod>:srs) okunur.
   function gunluk(x) {
@@ -324,10 +340,34 @@
       <ul class="units">${units}</ul>${d.dil === "en" ? gunluk(x) : ""}${robot(x, d.bot && d.bot.svg)}</article>`;
   }
 
-  box.innerHTML = DERSLER.map(x => kart(x)).join("");
+  const ciz = list => [1, 2].forEach(n => {
+    document.getElementById("books" + n).innerHTML = DERSLER.map((x, i) => (x.donem || 1) === n ? kart(x, list ? list[i] : undefined) : "").join("");
+  });
+  ciz();
   Promise.all(DERSLER.map(x => x.kod
     ? fetch(`${x.kod}/ders.json`, { cache: "no-cache" }).then(r => r.ok ? r.json() : null).catch(() => null)
-    : null)).then(list => { box.innerHTML = DERSLER.map((x, i) => kart(x, list[i])).join(""); });
+    : null)).then(ciz);
+
+  // ---------- Dönemler: açılır kapanır ----------
+  // İçinde bulunulan dönem açık gelir (şubat–ağustos: 2. dönem). Elle açıp kapama bu cihazda hatırlanır; dönem değişince sıfırlanır.
+  const ay = new Date().getMonth() + 1, simdi = ay >= 2 && ay <= 8 ? 2 : 1;
+  let acik = { 1: simdi === 1, 2: simdi === 2 };
+  try {
+    const k = JSON.parse(localStorage.getItem("anasayfa-donem"));
+    if (k && k.simdi === simdi) acik = { 1: !!k.acik[1], 2: !!k.acik[2] };
+  } catch (e) {}
+  document.querySelectorAll(".dbas").forEach(b => {
+    const n = +b.dataset.d, uygula = () => {
+      b.setAttribute("aria-expanded", acik[n]);
+      document.getElementById("books" + n).hidden = !acik[n];
+    };
+    b.querySelector("small").textContent = DERSLER.filter(x => (x.donem || 1) === n).length + " ders";
+    b.onclick = () => {
+      acik[n] = !acik[n]; uygula();
+      try { localStorage.setItem("anasayfa-donem", JSON.stringify({ simdi, acik })); } catch (e) {}
+    };
+    uygula();
+  });
 })();
 </script>
 </body>
