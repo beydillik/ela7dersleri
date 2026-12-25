@@ -122,3 +122,4 @@ IZLE = {
         "Şimşek ve Yıldırım": {"bolum": 3, "kadar": 4, "vurgu": ["yildirim"], "klip": [1, 4]},
     },
 }
+IZLE["sesHazir"] = True   # Kemal animasyonu onayladı (25 Aralık 2026)

@@ -139,3 +139,4 @@ IZLE = {
         "Elektroskop": {"bolum": 3, "kadar": 4, "vurgu": ["yapraklar"], "klip": [0, 5]},
     },
 }
+IZLE["sesHazir"] = True   # Kemal animasyonu onayladı (25 Aralık 2026)
