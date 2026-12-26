@@ -1,0 +1,271 @@
+{
+ "id": "u5k2",
+ "unite": "5. Tema: Okuma Kültürü",
+ "baslik": "Zarflar 1: Durum ve Zaman",
+ "sayfalar": "s. 73",
+ "giris": "“Can koştu.” Peki nasıl koştu, ne zaman koştu? Bu sorulara cevap veren kelimelere zarf denir. Bu konuda durum ve zaman zarflarını öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Zarf Nedir?",
+   "renk": "#c0453f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='9.0' y='27' width='50' height='26' rx='5' fill='#b8661a'/><text x='34' y='45' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>hızlı</text><rect x='61.0' y='27' width='50' height='26' rx='5' fill='#2f7a5a'/><text x='86' y='45' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>koştu</text><path d='M34,58 Q60,86 84,60' stroke='#ffd166' stroke-width='5' fill='none'/><path d='M76,70 L88,55 L91,73 Z' fill='#ffd166'/><text x='60' y='108' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>fiili anlatır</text></svg>",
+   "aciklama": "Zarf, çoğunlukla fiili anlatan kelimedir. İşin nasıl ya da ne zaman yapıldığını söyler.",
+   "ek": "“Hızlı koştu” sözünde “hızlı” zarftır. (kitap dışı tanım)",
+   "akilda": "İşi anlatan kelime",
+   "soru": {
+    "soru": "“Bebek mışıl mışıl uyudu.” Zarf hangisidir?",
+    "secenekler": [
+     "Bebek",
+     "Uyudu",
+     "Mışıl mışıl"
+    ],
+    "dogru": 2,
+    "ipucu": "Uyuma işini anlatan sözü ara.",
+    "aciklama": "“Mışıl mışıl”, uyuma işini anlatır. (s. 73; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Durum Zarfı",
+   "renk": "#2f7fb8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(58 70) scale(1.4)'><circle cx='-20' cy='-13' r='13' fill='none' stroke='#fff' stroke-width='3.5'/><circle cx='22' cy='-13' r='13' fill='none' stroke='#fff' stroke-width='3.5'/><path d='M-20,-13 L-6,-32 H14 L2,-13 H-20 M-6,-32 L2,-13 M22,-13 L13,-38 h8 M-12,-36 h12' stroke='#ffd166' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><text x='60' y='106' text-anchor='middle' fill='#ffd166' font-size='18' font-weight='700'>nasıl?</text></svg>",
+   "aciklama": "Durum zarfı, işin nasıl yapıldığını söyler. Fiile “nasıl?” diye sorarız.",
+   "ek": "“Mehmet okula bisikletle geliyor.” Nasıl geliyor? Bisikletle.",
+   "akilda": "Yapılış biçimi",
+   "soru": {
+    "soru": "“Dedem masalı yavaşça anlattı.” Durum zarfı hangisidir?",
+    "secenekler": [
+     "Yavaşça",
+     "Masalı",
+     "Dedem"
+    ],
+    "dogru": 0,
+    "ipucu": "Fiile “nasıl?” diye sor.",
+    "aciklama": "Nasıl anlattı? Yavaşça. (s. 73; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Durum Zarfının Kalıpları",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='17' width='92' height='26' rx='5' fill='#3b6fc4'/><text x='60' y='35' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>bisiklet-le</text><rect x='14.0' y='49' width='92' height='26' rx='5' fill='#b8661a'/><text x='60' y='67' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>sessiz-ce</text><rect x='14.0' y='81' width='92' height='26' rx='5' fill='#2f7a5a'/><text x='60' y='99' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>bak-arak</text></svg>",
+   "aciklama": "Durum zarfı farklı biçimlerde gelebilir: bisikletle, sessizce, bakarak.",
+   "ek": "“Öğretmenimiz bize bakarak seslendi.” Nasıl seslendi? Bize bakarak.",
+   "akilda": "-le, -ce, -arak",
+   "soru": {
+    "soru": "“Kardeşim (  ) kapıyı açtı.” Boşluğa hangi durum zarfı gelir?",
+    "secenekler": [
+     "dün",
+     "gülerek",
+     "akşamüstü"
+    ],
+    "dogru": 1,
+    "ipucu": "Hangisi “nasıl?” sorusuna cevap veriyor?",
+    "aciklama": "“Gülerek”, işin nasıl yapıldığını söyler; öbürleri zaman bildirir. (s. 73; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Zaman Zarfı",
+   "renk": "#7a5ce0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 50) scale(1.15)'><circle r='30' fill='#fff' stroke='#1b2340' stroke-width='3'/><circle cx='0.0' cy='-24.0' r='1.8' fill='#1b2340'/><circle cx='12.0' cy='-20.8' r='1.8' fill='#1b2340'/><circle cx='20.8' cy='-12.0' r='1.8' fill='#1b2340'/><circle cx='24.0' cy='-0.0' r='1.8' fill='#1b2340'/><circle cx='20.8' cy='12.0' r='1.8' fill='#1b2340'/><circle cx='12.0' cy='20.8' r='1.8' fill='#1b2340'/><circle cx='0.0' cy='24.0' r='1.8' fill='#1b2340'/><circle cx='-12.0' cy='20.8' r='1.8' fill='#1b2340'/><circle cx='-20.8' cy='12.0' r='1.8' fill='#1b2340'/><circle cx='-24.0' cy='0.0' r='1.8' fill='#1b2340'/><circle cx='-20.8' cy='-12.0' r='1.8' fill='#1b2340'/><circle cx='-12.0' cy='-20.8' r='1.8' fill='#1b2340'/><path d='M0,0 L-13.0,7.5' stroke='#c0392b' stroke-width='4.5' stroke-linecap='round'/><path d='M0,0 L0.0,-21.0' stroke='#1b2340' stroke-width='3.5' stroke-linecap='round'/></g><text x='60' y='108' text-anchor='middle' fill='#ffd166' font-size='16' font-weight='700'>8.00’de</text></svg>",
+   "aciklama": "Zaman zarfı, işin ne zaman yapıldığını söyler. Fiile “ne zaman?” diye sorarız.",
+   "ek": "“Saat 8.00’de yola çıkıyor.” Ne zaman çıkıyor? Saat 8.00’de.",
+   "akilda": "İşin vakti",
+   "soru": {
+    "soru": "“Teyzem yarın Bursa'ya gidecek.” Zaman zarfı hangisidir?",
+    "secenekler": [
+     "Bursa'ya",
+     "Teyzem",
+     "Yarın"
+    ],
+    "dogru": 2,
+    "ipucu": "Fiile “ne zaman?” diye sor.",
+    "aciklama": "Ne zaman gidecek? Yarın. (s. 73; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Kelime Grubu Olan Zarf",
+   "renk": "#d9822b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M12,34 V26 H108 V34' stroke='#ffd166' stroke-width='4' fill='none'/><rect x='8.0' y='43' width='104' height='26' rx='5' fill='#b8661a'/><text x='60' y='61' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>sınıfa girince</text><text x='60' y='96' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>tek bir zarf</text></svg>",
+   "aciklama": "Zarf bazen birden çok kelimeden oluşur. O zaman hepsini birlikte alırız.",
+   "ek": "“Arkadaşım sınıfa girince ona bir sürpriz yaptık.” Zarf, “arkadaşım sınıfa girince” sözüdür.",
+   "akilda": "Bazen uzun olur",
+   "soru": {
+    "soru": "“Yağmur dinince bahçeye çıktık.” Zaman zarfının tamamı hangisidir?",
+    "secenekler": [
+     "Yağmur dinince",
+     "Dinince",
+     "Bahçeye"
+    ],
+    "dogru": 0,
+    "ipucu": "“Ne zaman?” sorusunun eksiksiz cevabını ara.",
+    "aciklama": "Ne zaman çıktık? Yağmur dinince. (s. 73; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Zarf mı, Sıfat mı?",
+   "renk": "#c2487f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='8.0' y='21' width='48' height='26' rx='5' fill='#b8661a'/><text x='32' y='39' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>güzel</text><rect x='64.0' y='21' width='48' height='26' rx='5' fill='#3b6fc4'/><text x='88' y='39' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>kitap</text><rect x='8.0' y='69' width='48' height='26' rx='5' fill='#b8661a'/><text x='32' y='87' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>güzel</text><rect x='64.0' y='69' width='48' height='26' rx='5' fill='#2f7a5a'/><text x='88' y='87' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>okudu</text><text x='60' y='58' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>sıfat</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>zarf</text></svg>",
+   "aciklama": "Kelime bir adı anlatıyorsa sıfattır, bir işi anlatıyorsa zarftır.",
+   "ek": "“Güzel kitap” sözünde sıfat, “güzel okudu” sözünde zarftır. (kitap dışı kural)",
+   "akilda": "Neyi anlattığına bak",
+   "soru": {
+    "soru": "Hangisinde “doğru” kelimesi zarftır?",
+    "secenekler": [
+     "Doğru cevabı buldu.",
+     "Doğru konuştu.",
+     "Doğru yolu seçti."
+    ],
+    "dogru": 1,
+    "ipucu": "Her cümlede “doğru” neyi anlatıyor, bak.",
+    "aciklama": "“Doğru konuştu” sözünde konuşma işini anlatır. (s. 73; örnek bizim)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Zarf, çoğunlukla fiili anlatır.",
+  "Durum zarfı, nasıl sorusuna cevap verir.",
+  "Zaman zarfı, ne zaman sorusuna cevap verir.",
+  "Zarf birden çok kelimeden oluşabilir.",
+  "Sıfat adı, zarf ise işi anlatır."
+ ],
+ "sorular": [
+  {
+   "soru": "“On bir yaşından beri bağlama çalıyormuş.” Zaman zarfı hangisidir?",
+   "secenekler": [
+    "Bağlama çalıyormuş",
+    "On bir yaşından beri",
+    "Bağlama"
+   ],
+   "dogru": 1,
+   "ipucu": "Bağlamaya ne zaman başlamış, düşün.",
+   "aciklama": "İşin başladığı zamanı “on bir yaşından beri” söyler. (s. 73)",
+   "kavram": "Zaman Zarfı"
+  },
+  {
+   "soru": "Hangi cümlede durum zarfı vardır?",
+   "secenekler": [
+    "Sabahleyin uyandı.",
+    "Akşam film izledik.",
+    "Koşarak eve geldi."
+   ],
+   "dogru": 2,
+   "ipucu": "Her cümlenin fiiline “nasıl?” diye sor.",
+   "aciklama": "Nasıl geldi? Koşarak. Öbür cümlelerde zaman zarfı var. (s. 73; örnek bizim)",
+   "kavram": "Durum Zarfı"
+  },
+  {
+   "metinBaslik": "Kış Akşamı",
+   "metin": [
+    "Her akşam sobanın yanında toplanırız.",
+    "Ayşe Nine eski bir hikâye seçer.",
+    "Hikâyeyi fısıldayarak anlatır.",
+    "Biz de kestane yeriz."
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Anlatma işinin geçtiği cümleyi ara.",
+   "serit": "Anlatmanın nasıl yapıldığı",
+   "soru": "Ayşe Nine hikâyeyi nasıl anlatıyor?",
+   "secenekler": [
+    "Fısıldayarak",
+    "Her akşam",
+    "Sobanın yanında"
+   ],
+   "dogru": 0,
+   "ipucu": "Anlatma işinin nasıl yapıldığını ara.",
+   "aciklama": "Nasıl anlatıyor? Fısıldayarak. (s. 73; metin bizim)",
+   "kavram": "Durum Zarfının Kalıpları",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? İşin yapılış biçimini istiyor.",
+     "Anahtar kelime: nasıl.",
+     "Kanıt: Hikâyenin anlatıldığı cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu, “nasıl?” sorusunun cevabı mı?"
+    ]
+   }
+  },
+  {
+   "soru": "“Yaz tatili boyunca yeni çıkan dergileri takip etti.” Takip etme işinin zamanını hangisi söyler?",
+   "secenekler": [
+    "Yeni çıkan dergileri",
+    "Boyunca",
+    "Yaz tatili boyunca"
+   ],
+   "dogru": 2,
+   "ipucu": "“Ne zaman?” sorusunun eksiksiz cevabını ara.",
+   "aciklama": "Ne zaman takip etti? Yaz tatili boyunca. (s. 73)",
+   "kavram": "Kelime Grubu Olan Zarf"
+  },
+  {
+   "soru": "“Sıcak çorbayı içti.” “Sıcak” kelimesi neden zarf değildir?",
+   "secenekler": [
+    "Çorbayı anlattığı için",
+    "Cümlenin başında olduğu için",
+    "Kısa bir kelime olduğu için"
+   ],
+   "dogru": 0,
+   "ipucu": "“Sıcak” kelimesi işi mi anlatıyor, başka bir şeyi mi?",
+   "aciklama": "“Sıcak”, çorba adını anlatır; bu yüzden sıfattır. (s. 73; örnek bizim)",
+   "kavram": "Zarf mı, Sıfat mı?"
+  },
+  {
+   "metinBaslik": "Kütüphane Yolu",
+   "metin": [
+    "Arda ile Selin okumayı çok sever.",
+    "Cumartesi sabahı kütüphaneye giderler.",
+    "Yolu otobüsle geçerler.",
+    "İçeride sessizce okurlar."
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Gitme işinin geçtiği cümleyi ara.",
+   "serit": "Gitme işinin zamanı",
+   "soru": "Kütüphaneye ne zaman gidiyorlar?",
+   "secenekler": [
+    "Otobüsle",
+    "Cumartesi sabahı",
+    "Sessizce"
+   ],
+   "dogru": 1,
+   "ipucu": "Gitme işine “ne zaman?” diye sor.",
+   "aciklama": "Zaman zarfı “cumartesi sabahı” sözüdür. (s. 73; metin bizim)",
+   "kavram": "Zaman Zarfı",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Gitme işinin zamanını istiyor.",
+     "Anahtar kelime: ne zaman.",
+     "Kanıt: Kütüphaneye gidilen cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu, zamanı mı söylüyor?"
+    ]
+   }
+  },
+  {
+   "soru": "“Annem sabah aceleyle çıktı.” “Aceleyle” hangi zarftır?",
+   "secenekler": [
+    "Zaman zarfı",
+    "Zarf değildir",
+    "Durum zarfı"
+   ],
+   "dogru": 2,
+   "ipucu": "Fiile iki soruyu da sor: Nasıl? Ne zaman?",
+   "aciklama": "Nasıl çıktı? Aceleyle. “Sabah” ise zaman zarfıdır. (s. 73; örnek bizim)",
+   "kavram": "Durum Zarfı"
+  },
+  {
+   "soru": "“Kedi usulca yaklaştı.” “Usulca” kelimesini çıkarırsak ne kaybolur?",
+   "secenekler": [
+    "Yaklaşmanın nasıl olduğu",
+    "Yaklaşan hayvan",
+    "Yapılan iş"
+   ],
+   "dogru": 0,
+   "ipucu": "“Usulca” cümleye ne katıyor, düşün.",
+   "aciklama": "“Usulca” zarfı, yaklaşma işinin nasıl olduğunu söyler. (s. 73; örnek bizim)",
+   "kavram": "Zarf Nedir?"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

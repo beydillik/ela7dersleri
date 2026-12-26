@@ -1,0 +1,325 @@
+{
+ "id": "u5k1",
+ "unite": "5. Tema: Okuma Kültürü",
+ "baslik": "Önemli Bilgi, Bölümler ve Özet",
+ "sayfalar": "s. 68–72, 84, 94–95",
+ "giris": "İlber Ortaylı, Mustafa Kemal'in okuma sevgisini anlatıyor. Metin iki bölümden oluşuyor. Bu konuda önemli bilgiyi seçmeyi, bölümler arasındaki bağı bulmayı ve özet çıkarmayı öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Metindeki Zor Kelimeler",
+   "renk": "#c0453f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 66) scale(2)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#e0565b' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><text x='60' y='90' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>mürşit</text><text x='60' y='108' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>kıraathane</text></svg>",
+   "aciklama": "Mürşit, doğru yolu gösteren kişidir. Müfredat, okulda okutulan konuların programıdır.",
+   "ek": "Kıraathane, eskiden gazetelerin toplu hâlde okunduğu kahvehanedir. (anlamlar kitap dışı: TDK)",
+   "akilda": "Bilmediğin sözü araştır",
+   "soru": {
+    "soru": "Mürşit ne demektir?",
+    "secenekler": [
+     "Yol gösteren",
+     "Kitap satan",
+     "Haber yazan"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "“En hakiki mürşit ilimdir!” sözü, en doğru yol göstericinin bilim olduğunu anlatır. (s. 69)"
+   }
+  },
+  {
+   "ad": "Önemli Bilgiyi Seçmek",
+   "renk": "#2f7fb8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='22' y='14' width='76' height='78' rx='5' fill='#fff'/><path d='M32,28 H88 M32,64 H88 M32,76 H88' stroke='#8a93ad' stroke-width='4' stroke-linecap='round'/><path d='M32,40 H88 M32,52 H74' stroke='#ffb703' stroke-width='9' stroke-linecap='round'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>altını çiz</text></svg>",
+   "aciklama": "Bir bilgiyi çıkarınca konu anlaşılmıyorsa o bilgi önemlidir. Çıkarınca konu değişmiyorsa detaydır.",
+   "ek": "Mustafa Kemal'in çok okuması önemli bilgidir. Dil kursunun Selanik'te olması ise detaydır.",
+   "akilda": "Çıkar ve dene",
+   "soru": {
+    "soru": "Konumuz, bir kütüphanenin faydaları. Hangisi önemli bilgidir?",
+    "secenekler": [
+     "Kütüphanenin duvarları mavidir.",
+     "Kütüphane herkese ücretsiz kitap verir.",
+     "Kütüphanenin önünde bir bank vardır."
+    ],
+    "dogru": 1,
+    "ipucu": "Her şık için sor: Bunu çıkarsam konu eksik kalır mı?",
+    "aciklama": "Ücretsiz kitap vermek, faydayı anlatır; öbürleri detaydır. (s. 71, 84; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Birinci Bölüm: Okuma Tutkusu",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 86) scale(1.1)'><g transform='translate(-2 0) scale(1)'><rect x='-24' y='-12' width='48' height='12' rx='2.5' fill='#e0565b' stroke='#1b2340'/><path d='M-20,-4 H20' stroke='#fff' stroke-width='1.6'/></g><g transform='translate(3 -13) scale(1)'><rect x='-24' y='-12' width='48' height='12' rx='2.5' fill='#4f7cff' stroke='#1b2340'/><path d='M-20,-4 H20' stroke='#fff' stroke-width='1.6'/></g><g transform='translate(-2 -26) scale(1)'><rect x='-24' y='-12' width='48' height='12' rx='2.5' fill='#2f9e6e' stroke='#1b2340'/><path d='M-20,-4 H20' stroke='#fff' stroke-width='1.6'/></g><g transform='translate(3 -39) scale(1)'><rect x='-24' y='-12' width='48' height='12' rx='2.5' fill='#ffb03a' stroke='#1b2340'/><path d='M-20,-4 H20' stroke='#fff' stroke-width='1.6'/></g><g transform='translate(-2 -52) scale(1)'><rect x='-24' y='-12' width='48' height='12' rx='2.5' fill='#7a5ce0' stroke='#1b2340'/><path d='M-20,-4 H20' stroke='#fff' stroke-width='1.6'/></g></g><text x='60' y='108' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>savaşta bile</text></svg>",
+   "aciklama": "Birinci bölüm, Mustafa Kemal'in okuma ve öğrenme sevgisini anlatır.",
+   "ek": "Yabancı dil öğrendi, kitaplarına notlar yazdı. Siperde bile kitap bulundurdu.",
+   "akilda": "Öğrenmekten vazgeçmedi",
+   "soru": {
+    "soru": "Mustafa Kemal, savaş günlerinde kitaplarıyla ilgili ne yaptı?",
+    "secenekler": [
+     "Kitaplarını okula bağışladı.",
+     "Kitap okumaya ara verdi.",
+     "Siperlerde bile kitap bulundurdu."
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Çanakkale'de, Sakarya'da, siperlerde birkaç kitap bulundururdu. (s. 69)"
+   }
+  },
+  {
+   "ad": "İkinci Bölüm: Kitaplar Çoğalıyor",
+   "renk": "#7a5ce0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='22' y='54' width='76' height='28' rx='4' fill='#8a93ad' stroke='#fff' stroke-width='2'/><rect x='34' y='28' width='52' height='14' rx='3' fill='#c98f4a' stroke='#fff'/><path d='M60,12 V28' stroke='#fff' stroke-width='6'/><rect x='38' y='46' width='44' height='9' rx='5' fill='#fff'/><text x='60' y='108' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>taş baskı</text></svg>",
+   "aciklama": "İkinci bölüm, 19. yüzyıl Osmanlı'sında kitap ve okuma hayatını anlatır.",
+   "ek": "Taş baskı sayesinde kitaplar daha ucuza ve kısa sürede basıldı. Kitaplar daha çok kişiye ulaştı.",
+   "akilda": "Ucuz ve çabuk",
+   "soru": {
+    "soru": "Okuma bilmeyenler kıraathanede haberleri nasıl öğrenirdi?",
+    "secenekler": [
+     "Dinleyerek",
+     "Resimlere bakarak",
+     "Mektup yazarak"
+    ],
+    "dogru": 0,
+    "ipucu": "Kıraathanede gazetelerin nasıl okunduğunu düşün.",
+    "aciklama": "Gazeteler topluca okunurdu; okuma bilmeyenler dinleyerek öğrenirdi. (s. 69)"
+   }
+  },
+  {
+   "ad": "Yazarın Amacı",
+   "renk": "#d9822b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='10' y='26' width='42' height='40' rx='5' fill='#8fd0ff'/><rect x='68' y='26' width='42' height='40' rx='5' fill='#ffd166'/><text x='31' y='51' text-anchor='middle' fill='#1b2340' font-size='14' font-weight='700'>kişi</text><text x='89' y='51' text-anchor='middle' fill='#1b2340' font-size='11.5' font-weight='700'>dönem</text><path d='M52,46 H68' stroke='#fff' stroke-width='6'/><text x='60' y='94' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>bağı bul</text></svg>",
+   "aciklama": "İki bölümü birbirine bağlayan konu, okumaktır. Birincisi bir kişiyi, ikincisi o kişinin yetiştiği dönemi anlatır.",
+   "ek": "Böylece Mustafa Kemal'in nasıl bir okuma ortamında yetiştiğini daha iyi anlarız.",
+   "akilda": "Kişi ve dönemi",
+   "soru": {
+    "soru": "İki bölümün ortak konusu nedir?",
+    "secenekler": [
+     "Savaşlar",
+     "Okuma ve kitap",
+     "Yabancı ülkeler"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "İki bölümde de okuma ve kitap anlatılır. (s. 68–69, 71)"
+   }
+  },
+  {
+   "ad": "Girişteki İpucu",
+   "renk": "#c2487f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='24' y='12' width='72' height='24' rx='5' fill='#ffd166'/><rect x='24' y='42' width='72' height='24' rx='5' fill='#fff'/><rect x='24' y='72' width='72' height='24' rx='5' fill='#fff'/><text x='60' y='29' text-anchor='middle' fill='#1b2340' font-size='13' font-weight='700'>giriş</text><path d='M104,24 q12,30 0,60' stroke='#8ff0c0' stroke-width='4' fill='none'/><text x='60' y='113' text-anchor='middle' fill='#fff' font-size='12' font-weight='700'>haber verir</text></svg>",
+   "aciklama": "Giriş bölümü, metnin devamında ne geleceğini haber verebilir.",
+   "ek": "“Size hayatımın hikâyesini anlatacağım.” cümlesini okuyunca bir hayat hikâyesi bekleriz.",
+   "akilda": "İlk paragraf ipucu verir",
+   "soru": {
+    "soru": "“Bu yazıda kâğıdın nasıl yapıldığını göreceğiz.” Metnin devamında ne bekleriz?",
+    "secenekler": [
+     "Bir kâğıt fabrikasının adresini",
+     "Kâğıt fiyatlarının listesini",
+     "Kâğıt yapımının aşamalarını"
+    ],
+    "dogru": 2,
+    "ipucu": "Cümledeki “nasıl yapıldığını” sözüne bak.",
+    "aciklama": "Giriş, gelişmede yapım aşamalarının anlatılacağını haber verir. (s. 84; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Özet Çıkarmak",
+   "renk": "#1f9e8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='10' y='18' width='40' height='66' rx='5' fill='#fff'/><path d='M16,28 H44 M16,38 H44 M16,48 H44 M16,58 H44 M16,68 H44' stroke='#8a93ad' stroke-width='3' stroke-linecap='round'/><path d='M54,50 L66.0,50.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M72,50 L62.3,55.3 L62.3,44.7 Z' fill='#ffd166'/><rect x='76' y='34' width='34' height='32' rx='5' fill='#ffd166'/><path d='M82,45 H104 M82,55 H104' stroke='#1b2340' stroke-width='3' stroke-linecap='round'/><text x='60' y='106' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kısa ve öz</text></svg>",
+   "aciklama": "Özet için önemli bilgileri seçeriz. Onları metindeki sıraya uygun olarak kendi cümlelerimizle yazarız.",
+   "ek": "Detayları ve kendi yorumumuzu özete koymayız.",
+   "akilda": "Seç, sırala, yaz",
+   "soru": {
+    "soru": "Özet yazarken hangisini yapmayız?",
+    "secenekler": [
+     "Önemli bilgileri seçmek",
+     "Bütün detayları yazmak",
+     "Metnin sırasına uymak"
+    ],
+    "dogru": 1,
+    "ipucu": "Özetin uzun mu, kısa mı olduğunu düşün.",
+    "aciklama": "Özet önemli bilgilerle yazılır, detaylar dışarıda kalır. (s. 84, 94)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Önemli bilgi çıkarılırsa metnin konusu anlaşılmaz.",
+  "Birinci bölüm Mustafa Kemal'in okuma sevgisini anlatır.",
+  "19. yüzyılda taş baskı sayesinde kitaplar ucuzladı.",
+  "İki bölümü okuma ve kitap konusu birbirine bağlar.",
+  "Özet, kendi cümlelerimizle yazılır."
+ ],
+ "sorular": [
+  {
+   "soru": "Mustafa Kemal, Fransızcasını geliştirmek için ne yaptı?",
+   "secenekler": [
+    "Paris'te okula yazıldı.",
+    "Yaz tatilinde dil kursuna gitti.",
+    "Evine bir öğretmen çağırdı."
+   ],
+   "dogru": 1,
+   "ipucu": "Okul eğitimiyle yetinmediğini hatırla.",
+   "aciklama": "Harbiye'deyken yaz tatilinde Selanik'teki dil kursuna gitti. (s. 68)",
+   "kavram": "Birinci Bölüm: Okuma Tutkusu"
+  },
+  {
+   "soru": "Yabancı dil bilmek, görüşmelerde ona ne kazandırdı?",
+   "secenekler": [
+    "Kitap parası",
+    "Uzun tatiller",
+    "Zaman ve güven"
+   ],
+   "dogru": 2,
+   "ipucu": "Araya tercüman girmeyince ne değişir, düşün.",
+   "aciklama": "Tercümansız görüşmek zamandan kazandırıyor, güveni güçlendiriyordu. (s. 68)",
+   "kavram": "Birinci Bölüm: Okuma Tutkusu"
+  },
+  {
+   "metinBaslik": "Gezici Kütüphane",
+   "metin": [
+    "Gezici kütüphane, kitapları köylere taşıyor.",
+    "Görevli, köy meydanına kırmızı bir çadır kuruyor.",
+    "Çocuklar buradan kitap ödünç alıyor.",
+    "Bir ay sonra kitapları geri veriyorlar."
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Yalnız görünüşle ilgili bir sözün geçtiği cümleyi ara.",
+   "serit": "Çıkarılınca konuyu bozmayan bilgi",
+   "soru": "Bu metin için hangisi yalnızca detaydır?",
+   "secenekler": [
+    "Çadırın kırmızı olması",
+    "Kitapların köylere taşınması",
+    "Çocukların kitap ödünç alması"
+   ],
+   "dogru": 0,
+   "ipucu": "Her şık için sor: Bunu çıkarsam konu değişir mi?",
+   "aciklama": "Çadırın rengi çıkarılsa da gezici kütüphane anlaşılır. (s. 84; metin bizim)",
+   "kavram": "Önemli Bilgiyi Seçmek",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Konuyu değiştirmeyen küçük bilgiyi istiyor.",
+     "Anahtar kelime: yalnızca detay.",
+     "Kanıt: Görünüşü anlatan cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bunu silsem gezici kütüphane yine anlaşılır mı?"
+    ]
+   }
+  },
+  {
+   "soru": "Taş baskı yönteminin sonucu nedir?",
+   "secenekler": [
+    "Kitaplar yalnız saraya gitti.",
+    "Kitap okuyabilenler arttı.",
+    "Kitaplar elle yazılmaya başladı."
+   ],
+   "dogru": 1,
+   "ipucu": "Bir ürün ucuzlarsa kaç kişi alabilir, düşün.",
+   "aciklama": "Kitaplar ucuza ve kısa sürede basılınca geniş kitlelere ulaştı. (s. 69)",
+   "kavram": "İkinci Bölüm: Kitaplar Çoğalıyor"
+  },
+  {
+   "soru": "Yazar, bir kişiyi anlatırken neden o dönemi de anlatır?",
+   "secenekler": [
+    "Kişiyi daha iyi tanıyalım diye",
+    "Metin daha uzun olsun diye",
+    "Konu değişsin diye"
+   ],
+   "dogru": 0,
+   "ipucu": "İnsanın yetiştiği çevre onu etkiler mi, düşün.",
+   "aciklama": "Dönemin okuma ortamı, Mustafa Kemal'in bilgiye verdiği önemi anlamamıza yardım eder. (s. 69, 71)",
+   "kavram": "Yazarın Amacı"
+  },
+  {
+   "soru": "Bir metin şöyle başlıyor: “Arılar üç görev yapar.” Gelişme bölümünde ne okuruz?",
+   "secenekler": [
+    "Yazarın çocukluğunu",
+    "Bal tariflerini",
+    "Arıların görevlerini"
+   ],
+   "dogru": 2,
+   "ipucu": "Girişteki cümlenin neyi haber verdiğine bak.",
+   "aciklama": "Giriş, üç görevin anlatılacağını haber verir. (s. 84; örnek bizim)",
+   "kavram": "Girişteki İpucu"
+  },
+  {
+   "metinBaslik": "Deniz'in Defteri",
+   "metin": [
+    "Deniz, okuduğu her kitabı defterine not eder.",
+    "Defterinin kapağı mavidir.",
+    "Kitabın adını, kahramanını ve sevdiği cümleyi yazar.",
+    "Bu notlar sayesinde okuduklarını unutmaz."
+   ],
+   "kanit": [
+    0,
+    3
+   ],
+   "kanitIpucu": "Metnin ne hakkında olduğunu söyleyen cümleyi ara.",
+   "serit": "Metnin bütününü anlatan cümle",
+   "soru": "Bu metnin en iyi özeti hangisidir?",
+   "secenekler": [
+    "Deniz çok kitap okur ve kitapları sever.",
+    "Deniz, okuduklarını not eder ve unutmaz.",
+    "Deniz'in mavi bir defteri vardır."
+   ],
+   "dogru": 1,
+   "ipucu": "Özet, metnin bütününü anlatmalı.",
+   "aciklama": "Not tutmak ve bu sayede unutmamak metnin önemli bilgileridir. (s. 84; metin bizim)",
+   "kavram": "Özet Çıkarmak",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Metnin bütününü anlatan cümleyi istiyor.",
+     "Anahtar kelime: en iyi özet.",
+     "Kanıt: Deniz'in ne yaptığını ya da bunun faydasını söyleyen cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu, metnin tamamını mı anlatıyor?"
+    ]
+   }
+  },
+  {
+   "soru": "Bazı okulların kütüphaneleri neden bilgi merkezi oldu?",
+   "secenekler": [
+    "Yalnız öğretmenlere açıktı.",
+    "Gece de çalışıyordu.",
+    "Mahalle halkına da açıktı."
+   ],
+   "dogru": 2,
+   "ipucu": "Oraya kimlerin girebildiğini düşün.",
+   "aciklama": "Kütüphaneler velilere ve mahalle halkına da açıktı. (s. 69)",
+   "kavram": "İkinci Bölüm: Kitaplar Çoğalıyor"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Önemli Bilgiyi Seçmek": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi parça yalnızca küçük bir detay? Dokun.",
+     "cumle": "{Kütüphane} {herkese} hizmet {verir,} {+iki penceresi vardır.}"
+    }
+   },
+   "İkinci Bölüm: Kitaplar Çoğalıyor": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kitapların hızlı basılmasını sağlayan yöntem hangisi? Dokun.",
+     "cumle": "{19. yüzyılda} {+taş baskı} ile {kitaplar} {çabuk hazırlandı.}"
+    }
+   },
+   "Yazarın Amacı": {
+    "ara": {
+     "yer": "e",
+     "soru": "Yazar ikinci kısımda neyi anlatıyor? Dokun.",
+     "cumle": "{Bilgi kutusu} {+dönemin okuma ortamını} {gösterir.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "19. yüzyılda taş baskı sayesinde kitaplar {ucuzladı|pahalandı}."
+   },
+   {
+    "i": 4,
+    "c": "Özet, {kendi cümlelerimizle|yazarın cümleleriyle} yazılır."
+   }
+  ]
+ }
+}

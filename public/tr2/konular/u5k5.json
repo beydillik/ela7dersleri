@@ -1,0 +1,291 @@
+{
+ "id": "u5k5",
+ "unite": "5. Tema: Okuma Kültürü",
+ "baslik": "Kitap ile E-Kitap: Anlatıcı ve Bakış Açısı",
+ "sayfalar": "s. 79–85, 88",
+ "giris": "Bu metinde konuşan bir insan değil, bir kitap! Kitap bize hayatını anlatıyor, sonra bir e-kitapla tartışıyor. Bu konuda anlatıcıyı ve bakış açısını bulmayı öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Konuşan Kitap",
+   "renk": "#c0453f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(58 92) scale(1.05)'><path d='M-26,-34 L-40,-22 M26,-34 L40,-46 M-11,-4 V8 M11,-4 V8' stroke='#1b2340' stroke-width='4.5' stroke-linecap='round'/><rect x='-27' y='-70' width='54' height='68' rx='4' fill='#c0563a' stroke='#1b2340' stroke-width='1.6'/><path d='M27,-66 h6 v62 h-6' fill='#fff7e0' stroke='#1b2340' stroke-width='1.2'/><path d='M-20,-70 V-2' stroke='#7c2f1c' stroke-width='2.5'/><g transform='translate(3 -42) scale(1)'><circle cx='-9' cy='0' r='3' fill='#1b2340'/><circle cx='9' cy='0' r='3' fill='#1b2340'/><path d='M-8,9 Q0,16 8,9' stroke='#1b2340' stroke-width='2.6' fill='none' stroke-linecap='round'/></g></g><text x='60' y='114' text-anchor='middle' fill='#ffd166' font-size='14' font-weight='700'>karakter</text></svg>",
+   "aciklama": "Yazar, kitabı bir karaktere dönüştürmüştür. Hikâyeyi kitap anlatır.",
+   "ek": "“Benim Adım Kitap ve size hayatımın hikâyesini anlatacağım.”",
+   "akilda": "Anlatan bir insan değil",
+   "soru": {
+    "soru": "“Kitap” metnini bize kim anlatıyor?",
+    "secenekler": [
+     "Bir öğretmen",
+     "Bir kütüphaneci",
+     "Kitabın kendisi"
+    ],
+    "dogru": 2,
+    "ipucu": "Metnin ilk cümlesini hatırla.",
+    "aciklama": "Metin “Benim Adım Kitap” diye başlar. (s. 79)"
+   }
+  },
+  {
+   "ad": "Birinci Kişi Ağzı",
+   "renk": "#2f7fb8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='25.0' y='19' width='70' height='26' rx='5' fill='#b8661a'/><text x='60' y='37' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>ben</text><rect x='10.0' y='55' width='100' height='26' rx='5' fill='#b8661a'/><text x='60' y='73' text-anchor='middle' fill='#fff' font-size='15' font-weight='700'>beni, bana</text><text x='60' y='104' text-anchor='middle' fill='#ffd166' font-size='12.5' font-weight='700'>kendini anlatır</text></svg>",
+   "aciklama": "Anlatan, “ben, beni, benim” diyorsa birinci kişi ağzından anlatıyordur.",
+   "ek": "Olayı dışarıdan biri anlatırsa “o, onu, onun” der. (kitap dışı tanım)",
+   "akilda": "Ben diyen anlatıcı",
+   "soru": {
+    "soru": "Hangi cümle birinci kişi ağzındandır?",
+    "secenekler": [
+     "Beni rafa koydular.",
+     "Onu rafa koydular.",
+     "Kitap rafta duruyor."
+    ],
+    "dogru": 0,
+    "ipucu": "Anlatan kendinden söz ediyor mu, bak.",
+    "aciklama": "“Beni” sözü, anlatanın kendisini gösterir. (s. 83; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Rulodan Ekrana",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 72) scale(0.62)'><rect x='-34' y='-52' width='68' height='46' fill='#f3dfb0' stroke='#1b2340' stroke-width='1.3'/><path d='M-24,-42 H24 M-24,-33 H24 M-24,-24 H24 M-24,-15 H12' stroke='#a9743f' stroke-width='3'/><rect x='-44' y='-58' width='13' height='58' rx='6' fill='#d9b978' stroke='#1b2340' stroke-width='1.3'/><rect x='31' y='-58' width='13' height='58' rx='6' fill='#d9b978' stroke='#1b2340' stroke-width='1.3'/></g><path d='M62,50 L72.0,50.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M78,50 L68.3,55.3 L68.3,44.7 Z' fill='#ffd166'/><g transform='translate(97 72) scale(0.68)'><rect x='-27' y='-72' width='54' height='72' rx='7' fill='#2d3550' stroke='#9fb0d8' stroke-width='2'/><rect x='-21' y='-65' width='42' height='54' rx='2' fill='#cfe9ff'/><circle cy='-5' r='2.6' fill='#9fb0d8'/><path d='M-15,-56 H15 M-15,-47 H15 M-15,-38 H9 M-15,-29 H15 M-15,-20 H5' stroke='#5c6aa0' stroke-width='3'/></g><text x='60' y='98' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>yuvarla,</text><text x='60' y='113' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kaydır</text></svg>",
+   "aciklama": "Eskiden papirüs rulolar açılarak okunurdu. Bugün ekranda yazıyı aşağı yukarı kaydırıyoruz.",
+   "ek": "Kitap, bu iki okuma biçimini birbirine benzetiyor.",
+   "akilda": "Aç ya da kaydır",
+   "soru": {
+    "soru": "Rulo hâlindeki metinler nasıl okunurdu?",
+    "secenekler": [
+     "Yaprakları çevrilerek",
+     "Işığa tutularak",
+     "Bir elle tutup öbür elle açarak"
+    ],
+    "dogru": 2,
+    "ipucu": "Rulo bir perde gibi sarılır, onu düşün.",
+    "aciklama": "Rulo bir elle tutulur, öbür elle açılırdı. (s. 80)"
+   }
+  },
+  {
+   "ad": "E-Kitabın Kanıtları",
+   "renk": "#7a5ce0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 82) scale(1)'><rect x='-4' y='-16' width='8' height='16' fill='#8a5a2e'/><path d='M0,-58 L18,-30 H9 L22,-12 H-22 L-9,-30 H-18 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1.2'/></g><g transform='translate(84 82) scale(0.85)'><rect x='-27' y='-72' width='54' height='72' rx='7' fill='#2d3550' stroke='#9fb0d8' stroke-width='2'/><rect x='-21' y='-65' width='42' height='54' rx='2' fill='#cfe9ff'/><circle cy='-5' r='2.6' fill='#9fb0d8'/><g transform='translate(0 -44) scale(1)'><circle cx='-9' cy='0' r='3' fill='#1b2340'/><circle cx='9' cy='0' r='3' fill='#1b2340'/><path d='M-8,9 Q0,16 8,9' stroke='#1b2340' stroke-width='2.6' fill='none' stroke-linecap='round'/></g></g><text x='60' y='108' text-anchor='middle' fill='#8ff0c0' font-size='13' font-weight='700'>ormanı korur</text></svg>",
+   "aciklama": "E-kitaplar kâğıttan tasarruf ettiklerini, böylece ormanları koruduklarını söyler.",
+   "ek": "Bazı fiziksel engelleri olan okurlar için de ekranı kaydırmak daha kolaydır.",
+   "akilda": "Kâğıt harcamaz",
+   "soru": {
+    "soru": "E-kitap, bazı engelli okurlara nasıl yardım eder?",
+    "secenekler": [
+     "Ekranı kaydırmak daha kolaydır.",
+     "Ekranı hiç kapanmaz.",
+     "Kitabı onlara hediye eder."
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ikinci bölümünü hatırla.",
+    "aciklama": "Bazı okurlar için sayfa çevirmek yerine ekranı kaydırmak daha kolaydır. (s. 81)"
+   }
+  },
+  {
+   "ad": "Basılı Kitabın Kanıtları",
+   "renk": "#d9822b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(42 78) scale(1.7)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#c0563a' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(84 62) scale(1)'><path d='M-12,0 q-7,-9 0,-18 q7,-9 0,-18 M4,0 q-7,-9 0,-18 q7,-9 0,-18 M20,0 q-7,-9 0,-18 q7,-9 0,-18' stroke='#ffd166' stroke-width='3.5' fill='none' stroke-linecap='round'/></g><text x='60' y='106' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>mis gibi kokar</text></svg>",
+   "aciklama": "Basılı kitabın pili bitmez. Güzel kokar ve yüzyıllardır vardır.",
+   "ek": "E-kitaba şöyle der: “Pilin bitince kararıp gideceksin sonuçta.”",
+   "akilda": "Pil istemez",
+   "soru": {
+    "soru": "Basılı kitap, kendini överken neyi söylüyor?",
+    "secenekler": [
+     "Çok ucuz olduğunu",
+     "Güzel koktuğunu",
+     "Çok ışıklı olduğunu"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk iki cümlesini hatırla.",
+    "aciklama": "“Hem senden daha güzel kokuyorum.” der. (s. 81)"
+   }
+  },
+  {
+   "ad": "Tarafsız Bakış",
+   "renk": "#c2487f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(62 92) scale(1.15)'><path d='M-12,-46 L-46,0 H26 L10,-42 Z' fill='#ffe58a' fill-opacity='.35'/><path d='M0,-2 L18,-34 L2,-58' stroke='#c9d3f2' stroke-width='4.5' fill='none' stroke-linejoin='round'/><ellipse cy='-2' rx='17' ry='5' fill='#7a5ce0' stroke='#1b2340'/><path d='M4,-68 L-20,-52 L-4,-36 L12,-56 Z' fill='#ffb03a' stroke='#1b2340' stroke-width='1.5'/></g><text x='60' y='112' text-anchor='middle' fill='#ffd166' font-size='12' font-weight='700'>ikisini de dinler</text></svg>",
+   "aciklama": "Tarafsız bakan kişi, iki tarafın kanıtlarını da dinler. Kimseyi baştan haklı saymaz.",
+   "ek": "Ders kitabımız buna masadaki lambayı örnek veriyor.",
+   "akilda": "Kimseyi tutmaz",
+   "soru": {
+    "soru": "Tarafsız biri, iki arkadaşı tartışırken ne yapar?",
+    "secenekler": [
+     "En sevdiği arkadaşını savunur.",
+     "İkisini de dinler.",
+     "Konuyu değiştirir."
+    ],
+    "dogru": 1,
+    "ipucu": "Masadaki lambanın ne yaptığını hatırla.",
+    "aciklama": "Tarafsız bakan, her iki tarafın kanıtlarını dinler. (s. 85; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Göz Değişince",
+   "renk": "#1f9e8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 64) scale(1.4)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#c0563a' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><ellipse cx='24' cy='22' rx='13' ry='8' fill='#fff'/><circle cx='24' cy='22' r='5' fill='#2f7a5a'/><ellipse cx='60' cy='22' rx='13' ry='8' fill='#fff'/><circle cx='60' cy='22' r='5' fill='#b8661a'/><ellipse cx='96' cy='22' rx='13' ry='8' fill='#fff'/><circle cx='96' cy='22' r='5' fill='#3b6fc4'/><text x='60' y='92' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>üç göz,</text><text x='60' y='108' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>üç sonuç</text></svg>",
+   "aciklama": "Aynı konuya başka biri bakınca varılan sonuç da değişebilir.",
+   "ek": "E-kitaba göre basılı kitabın yerini o alacak. Basılı kitap ise soyunun tükenmesine izin vermiyor.",
+   "akilda": "Kim bakıyor?",
+   "soru": {
+    "soru": "“Raflar boşalınca bütçemiz rahatladı.” Bu söz kimin bakışına uyar?",
+    "secenekler": [
+     "Kütüphane yöneticisinin",
+     "Kitap kokusunu seven okurun",
+     "Ağaç yetiştiren çiftçinin"
+    ],
+    "dogru": 0,
+    "ipucu": "Bütçeyi kim düşünür?",
+    "aciklama": "Bütçeyi kütüphane yöneticisi düşünür. (s. 88; örnek bizim)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Kitap, hikâyesini birinci kişi ağzından anlatır.",
+  "Rulo açmak, ekranda yazıyı kaydırmaya benzer.",
+  "E-kitap kâğıttan tasarruf eder.",
+  "Basılı kitabın pili bitmez.",
+  "Tarafsız bakan, iki tarafı da dinler.",
+  "Bakış açısı değişince varılan sonuç da değişebilir."
+ ],
+ "sorular": [
+  {
+   "metinBaslik": "Elif'in Dostu",
+   "metin": [
+    "Elif beni her sabah çantasından çıkarır.",
+    "Ucumu açar, defterine yazılar yazar.",
+    "Annesi ona yeni bir silgi aldı.",
+    "Akşam yine kutuma dönerim."
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Hangi varlığın ucu açılır, düşün.",
+   "serit": "Anlatanı tanıtan söz",
+   "soru": "Bu metinde anlatıcı kimdir?",
+   "secenekler": [
+    "Elif",
+    "Bir kalem",
+    "Elif'in annesi"
+   ],
+   "dogru": 1,
+   "ipucu": "“Beni” sözünün kimi gösterdiğini bul.",
+   "aciklama": "Ucu açılan ve yazı yazan varlık kalemdir. (s. 83; metin bizim)",
+   "kavram": "Konuşan Kitap",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Hikâyeyi anlatan varlığı istiyor.",
+     "Anahtar kelime: anlatıcı.",
+     "Kanıt: Anlatanın bir parçasından söz eden cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu varlık bunları söyleyebilir mi?"
+    ]
+   }
+  },
+  {
+   "soru": "Yazar, kitabı neden konuşturmuş olabilir?",
+   "secenekler": [
+    "Metni daha ilgi çekici yapmak için",
+    "Metni kısaltmak için",
+    "Bilgileri gizlemek için"
+   ],
+   "dogru": 0,
+   "ipucu": "Konuşan bir kitap okumak sana nasıl gelir, düşün.",
+   "aciklama": "Kitabın bir karakter olarak konuşması, metne ilgiyi artırabilir. (s. 83)",
+   "kavram": "Konuşan Kitap"
+  },
+  {
+   "soru": "“Bisiklet eskiydi. Zili çalmıyordu.” İkinci cümleyi bisiklet kendisi söyleseydi nasıl olurdu?",
+   "secenekler": [
+    "Onun zili çalmıyordu.",
+    "Senin zilin çalmıyordu.",
+    "Benim zilim çalmıyordu."
+   ],
+   "dogru": 2,
+   "ipucu": "Bisiklet kendinden söz ederken hangi sözü kullanır?",
+   "aciklama": "Birinci kişi “benim” der. (s. 83; örnek bizim)",
+   "kavram": "Birinci Kişi Ağzı"
+  },
+  {
+   "soru": "Kitap neden “dünya ne tuhaf bir yer” diyor?",
+   "secenekler": [
+    "Çok eski bir okuma biçimi geri döndüğü için",
+    "Kitaplar uçmaya başladığı için",
+    "Artık kimse okumadığı için"
+   ],
+   "dogru": 0,
+   "ipucu": "Ekranda yazıyı nasıl ilerletiyoruz, rulo nasıl okunurdu?",
+   "aciklama": "Yeni teknolojide, eski rulolardaki gibi yuvarlayarak okuyoruz. (s. 80)",
+   "kavram": "Rulodan Ekrana"
+  },
+  {
+   "soru": "“Binlerce kitabı küçük bir cihazda taşırım.” Bu kanıtı kim söyler?",
+   "secenekler": [
+    "Rulo",
+    "E-kitap",
+    "Basılı kitap"
+   ],
+   "dogru": 1,
+   "ipucu": "Tek başına çok kitap saklayabilen hangisi?",
+   "aciklama": "Binlerce kitabı bir cihazda taşımak e-kitabın üstünlüğüdür. (s. 81, 88; örnek bizim)",
+   "kavram": "E-Kitabın Kanıtları"
+  },
+  {
+   "soru": "Hangisi basılı kitabı savunan bir kanıttır?",
+   "secenekler": [
+    "Kâğıt yapmak için ağaç kesilir.",
+    "Rafta çok yer kaplar.",
+    "Elektrik kesilince de okunur."
+   ],
+   "dogru": 2,
+   "ipucu": "Hangi şık basılı kitabın iyi yönünü söylüyor?",
+   "aciklama": "Basılı kitap pil ya da elektrik istemez. (s. 81; örnek bizim)",
+   "kavram": "Basılı Kitabın Kanıtları"
+  },
+  {
+   "metinBaslik": "Sınıfta Tartışma",
+   "metin": [
+    "Kaan, e-kitabın daha iyi olduğunu söyledi.",
+    "Zeynep, basılı kitabı savundu.",
+    "Öğretmen iki görüşü de tahtaya yazdı.",
+    "Zil çalınca herkes dışarı çıktı."
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "İki görüşü birlikte ele alan cümleyi ara.",
+   "serit": "Kimseyi tutmayan kişi",
+   "soru": "Bu tartışmada kim tarafsız davranıyor?",
+   "secenekler": [
+    "Kaan",
+    "Zeynep",
+    "Öğretmen"
+   ],
+   "dogru": 2,
+   "ipucu": "İki öğrenciyi de dinleyen kişiyi ara.",
+   "aciklama": "Öğretmen iki görüşü de not ediyor, kimseyi tutmuyor. (s. 85; metin bizim)",
+   "kavram": "Tarafsız Bakış",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Kimseyi tutmayan kişiyi istiyor.",
+     "Anahtar kelime: tarafsız.",
+     "Kanıt: İki görüşün birlikte geçtiği cümleyi bul.",
+     "Şıkları ele: Her kişi için sor: Bir görüşü mü savunuyor?"
+    ]
+   }
+  },
+  {
+   "soru": "Yağmur yağıyor. Çiftçi seviniyor, piknik yapanlar üzülüyor. Neden?",
+   "secenekler": [
+    "Yağmur iki yerde farklı yağdığı için",
+    "Olaya farklı açılardan baktıkları için",
+    "Çiftçi yağmuru görmediği için"
+   ],
+   "dogru": 1,
+   "ipucu": "İkisi de aynı olayı mı yaşıyor, düşün.",
+   "aciklama": "Olay aynıdır; bakış açısı değişince sonuç da değişir. (s. 85; örnek bizim)",
+   "kavram": "Göz Değişince"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

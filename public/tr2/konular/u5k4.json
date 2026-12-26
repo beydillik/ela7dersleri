@@ -1,0 +1,324 @@
+{
+ "id": "u5k4",
+ "unite": "5. Tema: Okuma Kültürü",
+ "baslik": "Eleştirel Bakış ve Eleştiri Yazısı",
+ "sayfalar": "s. 74–78, 83, 86–87, 107, 110–112",
+ "giris": "Her duyduğumuza hemen inanır mıyız? Eleştirel bakan kişi önce sorgular, sonra karar verir. Bu konuda eleştiri yazısının dört adımını öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Eleştirel Bakış",
+   "renk": "#c0453f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(52 46) scale(1.9)'><circle r='15' fill='#cfe6ff' fill-opacity='.45' stroke='#ffd166' stroke-width='4.5'/><path d='M11,11 L23,23' stroke='#ffd166' stroke-width='7' stroke-linecap='round'/></g><text x='52' y='57' text-anchor='middle' fill='#ffd166' font-size='30' font-weight='800'>?</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='15' font-weight='700'>sorgula</text></svg>",
+   "aciklama": "Eleştirel bakan kişi, duyduğu bilgiyi hemen kabul etmez. Bildikleriyle karşılaştırır, sonra karar verir.",
+   "ek": "Eleştirmek yalnız kusur bulmak değildir. Olumlu yönleri de söyleriz.",
+   "akilda": "Hemen inanma, düşün",
+   "soru": {
+    "soru": "Eleştirel bakan biri, duyduğu bilgiyle önce ne yapar?",
+    "secenekler": [
+     "Hemen herkese anlatır.",
+     "Bildikleriyle karşılaştırır.",
+     "Hiç dinlemeden reddeder."
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Bilgi sorgulanır, ön bilgilerle karşılaştırılır, sonra karar verilir. (s. 75)"
+   }
+  },
+  {
+   "ad": "Konuyu Belirleme",
+   "renk": "#2f7fb8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='20.0' y='21' width='80' height='26' rx='5' fill='#7a5ce0'/><text x='60' y='39' text-anchor='middle' fill='#fff' font-size='16' font-weight='700'>1. adım</text><rect x='20' y='58' width='80' height='28' rx='5' fill='#fff'/><text x='60' y='77' text-anchor='middle' fill='#1b2340' font-size='12' font-weight='700'>hangi durum?</text><text x='60' y='108' text-anchor='middle' fill='#ffd166' font-size='16' font-weight='700'>konu</text></svg>",
+   "aciklama": "Birinci adımda sorgulayacağımız olayı ya da düşünceyi yazarız.",
+   "ek": "Kitaptaki örnekte sorgulanan düşünce, başarının tek yolunun durmadan çalışmak olduğudur.",
+   "akilda": "Neyi sorguluyorum?",
+   "soru": {
+    "soru": "Kitaptaki örnek yazı hangi düşünceyi sorguluyor?",
+    "secenekler": [
+     "Kitap okumak gereksizdir.",
+     "Oyun oynamak zararlıdır.",
+     "Başarı için hiç durmadan çalışmak gerekir."
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Yazar, durmadan çalışma düşüncesini sorguluyor. (s. 75)"
+   }
+  },
+  {
+   "ad": "Ölçütle Karşılaştırma",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14' y='44' width='92' height='24' rx='4' fill='#ffd166' stroke='#fff' stroke-width='2'/><path d='M26,44 v10 M38,44 v14 M50,44 v10 M62,44 v14 M74,44 v10 M86,44 v14' stroke='#1b2340' stroke-width='3'/><text x='60' y='28' text-anchor='middle' fill='#fff' font-size='15' font-weight='700'>2. adım</text><text x='60' y='94' text-anchor='middle' fill='#ffd166' font-size='15' font-weight='700'>ölçüte göre</text></svg>",
+   "aciklama": "İkinci adımda bir ölçüt seçeriz. Ölçüt, değerlendirirken kullandığımız kuraldır.",
+   "ek": "Kitaptaki örnekte ölçüt, araştırmaların sonuçlarıdır.",
+   "akilda": "Neye göre bakıyorum?",
+   "soru": {
+    "soru": "Bir filmi “Beni güldürdü mü?” diye inceliyorsun. Ölçütün nedir?",
+    "secenekler": [
+     "Filmin komikliği",
+     "Filmin süresi",
+     "Filmin oyuncuları"
+    ],
+    "dogru": 0,
+    "ipucu": "Kendine sorduğun soruya bak.",
+    "aciklama": "Ölçüt, incelerken kullandığımız kuraldır; burada filmin komik olup olmadığıdır. (s. 75; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Yargıya Ulaşma",
+   "renk": "#7a5ce0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='38' cy='54' r='18' fill='#2f9e6e' stroke='#fff' stroke-width='1.5'/><path d='M29.9,54 l6.3,7.2 l10.8,-13.5' stroke='#fff' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='84' cy='54' r='18' fill='#b8434e' stroke='#fff' stroke-width='2'/><path d='M77,47 l14,14 M91,47 l-14,14' stroke='#fff' stroke-width='4'/><text x='60' y='24' text-anchor='middle' fill='#fff' font-size='15' font-weight='700'>3. adım</text><text x='60' y='98' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>olumlu mu,</text><text x='60' y='113' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>olumsuz mu?</text></svg>",
+   "aciklama": "Üçüncü adımda olumlu ya da olumsuz bir karara varırız.",
+   "ek": "Örnekteki yargı şudur: Dinlenmeyi vakit kaybı saymak hatalıdır.",
+   "akilda": "Kararım ne?",
+   "soru": {
+    "soru": "Hangi cümle bir yargı bildirir?",
+    "secenekler": [
+     "Kitap 120 sayfadır.",
+     "Kitabın yazarı Bursa'da yaşar.",
+     "Kitabın sonu çok aceleye gelmiş."
+    ],
+    "dogru": 2,
+    "ipucu": "Hangi cümlede kişinin değerlendirmesi var?",
+    "aciklama": "“Aceleye gelmiş” bir değerlendirmedir; öbürleri yalnız bilgidir. (s. 75; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Gerekçeli Çözüm",
+   "renk": "#d9822b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1.5)'><path d='M-6,-10 Q-6,-16 -11,-21 Q-16,-38 0,-40 Q16,-38 11,-21 Q6,-16 6,-10 Z' fill='#ffd166' stroke='#fff'/><path d='M-5,-7 H5 M-4,-3 H4' stroke='#c9d3f2' stroke-width='3'/></g><text x='60' y='22' text-anchor='middle' fill='#fff' font-size='15' font-weight='700'>4. adım</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='15' font-weight='700'>çünkü …</text></svg>",
+   "aciklama": "Son adımda yargımızın sebebini yazarız. Yargı olumsuzsa bir çözüm de öneririz.",
+   "ek": "Örnekteki çözüm, çalışma ile dinlenme saatlerini dengelemektir.",
+   "akilda": "Sebep söyle, öner",
+   "soru": {
+    "soru": "Kitaptaki örnek yazı hangi çözümü öneriyor?",
+    "secenekler": [
+     "Çalışma ile dinlenmeyi dengelemeyi",
+     "Daha çok ders çalışmayı",
+     "Çalışmayı bütünüyle bırakmayı"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Yazar, çalışma ve dinlenme saatlerinin dengelenmesini öneriyor. (s. 75)"
+   }
+  },
+  {
+   "ad": "Olumlu ve Olumsuz Yön",
+   "renk": "#c2487f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 50) scale(1.2)'><g transform='translate(0 0) scale(1)'><path d='M0,-18 V16 M-10,17 H10 M-20,-13 H20' stroke='#e0a800' stroke-width='3' stroke-linecap='round' fill='none'/><circle cy='-18' r='3' fill='#e0a800'/><path d='M-20,-13 L-27,4 H-13 Z M20,-13 L13,4 H27 Z' fill='none' stroke='#e0a800' stroke-width='1.5'/><path d='M-28,4 a8,6 0 0 0 16,0 Z M12,4 a8,6 0 0 0 16,0 Z' fill='#e0a800'/></g></g><text x='60' y='94' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>iki yönü de</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='14' font-weight='700'>söyle</text></svg>",
+   "aciklama": "İyi bir eleştiri, eserin hem güzel hem eksik yönlerini söyler.",
+   "ek": "“Kahramanı çok sevdim. Ama kitap birden bitiyor.” Sebebini de ekleriz.",
+   "akilda": "Güzel ve eksik birlikte",
+   "soru": {
+    "soru": "Hangi cümle, kitabı tanımana en çok yardım eder?",
+    "secenekler": [
+     "Bu kitap berbat.",
+     "Resimleri canlı ama yazıları çok küçük, bu yüzden okurken zorlandım.",
+     "Bu kitabı ablam almış."
+    ],
+    "dogru": 1,
+    "ipucu": "Hangi cümleden kitap hakkında daha çok şey öğreniyorsun?",
+    "aciklama": "Bu cümlede olumlu yön, olumsuz yön ve sebep var. (s. 74; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Medyaya Dedektif Gözüyle",
+   "renk": "#1f9e8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='34' y='12' width='52' height='78' rx='8' fill='#2d3550' stroke='#fff' stroke-width='3'/><rect x='41' y='22' width='38' height='54' fill='#cfe9ff'/><g transform='translate(74 62) scale(1.3)'><circle r='15' fill='#cfe6ff' fill-opacity='.45' stroke='#ffd166' stroke-width='4.5'/><path d='M11,11 L23,23' stroke='#ffd166' stroke-width='7' stroke-linecap='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kim paylaştı?</text></svg>",
+   "aciklama": "Medyada gördüğümüz her şey doğru olmayabilir. Bilgiyi kimin paylaştığına bakarız.",
+   "ek": "Reklamların ve bazı programların amacı para kazanmaktır.",
+   "akilda": "Kaynağı kontrol et",
+   "soru": {
+    "soru": "İnternette şaşırtıcı bir haber gördün. İlk olarak ne yaparsın?",
+    "secenekler": [
+     "Arkadaşlarıma gönderirim.",
+     "Başlığına bakıp inanırım.",
+     "Kaynağına bakarım."
+    ],
+    "dogru": 2,
+    "ipucu": "Bir dedektif ne yapardı, düşün.",
+    "aciklama": "Bilgiyi kimin paylaştığına ve kaynağın güvenilirliğine bakılır. (s. 110, 112)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Eleştirel bakan kişi, bilgiyi olduğu gibi kabul etmez, sorgular.",
+  "Ölçüt, değerlendirirken kullandığımız kuraldır.",
+  "Yargımızı gerekçeyle destekleriz.",
+  "Olumsuz bir yargıya çözüm de ekleriz.",
+  "Medyadaki bilginin kaynağına bakarız."
+ ],
+ "sorular": [
+  {
+   "soru": "Eleştiri yazısının adımları hangi sırayla gelir?",
+   "secenekler": [
+    "Konu, çözüm, yargı, ölçüt",
+    "Çözüm, ölçüt, yargı, konu",
+    "Konu, ölçüt, yargı, çözüm"
+   ],
+   "dogru": 2,
+   "ipucu": "Karara varmadan önce neye bakman gerekir, düşün.",
+   "aciklama": "Konu belirlenir, ölçütle karşılaştırılır, yargıya varılır, çözüm yazılır. (s. 75)",
+   "kavram": "Konuyu Belirleme"
+  },
+  {
+   "soru": "“Bu etkinliği, herkesin katılıp katılmadığına bakarak değerlendirdim.” Bu cümle hangi adımdır?",
+   "secenekler": [
+    "Ölçütü belirleme",
+    "Çözüm önerme",
+    "Konuyu seçme"
+   ],
+   "dogru": 0,
+   "ipucu": "Yazar neye bakarak karar vermiş?",
+   "aciklama": "Herkesin katılması, değerlendirmenin ölçütüdür. (s. 75; örnek bizim)",
+   "kavram": "Ölçütle Karşılaştırma"
+  },
+  {
+   "metinBaslik": "Okuma Kulübümüz",
+   "metin": [
+    "Okuma kulübümüzde her ay bir kitap okuyoruz.",
+    "Kitabı hep aynı kişi seçiyor.",
+    "Bu durumu doğru bulmuyorum çünkü herkesin zevki farklı.",
+    "Kitabı birlikte seçmemizi öneriyorum."
+   ],
+   "kanit": [
+    3
+   ],
+   "kanitIpucu": "Yazarın ne yapılmasını istediğini söyleyen cümleyi ara.",
+   "serit": "Yazarın yapılmasını istediği iş",
+   "soru": "Yazarın önerdiği çözüm nedir?",
+   "secenekler": [
+    "Kulübü kapatmak",
+    "Kitabı birlikte seçmek",
+    "Kalın kitaplar okumak"
+   ],
+   "dogru": 1,
+   "ipucu": "“Öneriyorum” gibi bir söz ara.",
+   "aciklama": "Yazar, üyelerin kitabı birlikte seçmesini öneriyor. (s. 75; metin bizim)",
+   "kavram": "Gerekçeli Çözüm",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Yazarın çözümünü istiyor.",
+     "Anahtar kelime: önerdiği çözüm.",
+     "Kanıt: Öneri bildiren cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Yazar bunu istiyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "“Film güzel değildi.” Bu eleştiride ne eksiktir?",
+   "secenekler": [
+    "Yargı",
+    "Gerekçe",
+    "Nokta"
+   ],
+   "dogru": 1,
+   "ipucu": "Bunu duyunca hangi soruyu sorarsın?",
+   "aciklama": "Neden güzel olmadığı söylenmemiş; yargı gerekçesizdir. (s. 74–75; örnek bizim)",
+   "kavram": "Gerekçeli Çözüm"
+  },
+  {
+   "metinBaslik": "Sesli Kitap",
+   "metin": [
+    "Sesli kitap uygulamasını bir hafta kullandım.",
+    "Okuyan kişinin sesi çok güzel.",
+    "Ama sık sık reklam çıkıyor ve dikkatim dağılıyor.",
+    "Uygulamada yüzlerce kitap var."
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Yazarın beğenmediği şeyi söyleyen cümleyi ara.",
+   "serit": "Yazarın beğenmediği yön",
+   "soru": "Yazarın bu uygulama hakkındaki olumsuz görüşü nedir?",
+   "secenekler": [
+    "Sesinin güzel olması",
+    "Kitaplarının çok olması",
+    "Reklamının çok çıkması"
+   ],
+   "dogru": 2,
+   "ipucu": "“Ama” sözünden sonrasına bak.",
+   "aciklama": "Yazar sesi beğeniyor ama reklamların dikkatini dağıttığını söylüyor. (s. 78; metin bizim)",
+   "kavram": "Olumlu ve Olumsuz Yön",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Yazarın beğenmediği yönü istiyor.",
+     "Anahtar kelime: olumsuz görüş.",
+     "Kanıt: Zıtlık bildiren sözün geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Yazar bundan şikâyet ediyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "Bir oyun reklamı “Herkes bunu oynuyor!” diyor. Eleştirel düşünen biri ne sorar?",
+   "secenekler": [
+    "Bunu neden söylüyorlar?",
+    "Oyunu nereden alabilirim?",
+    "Oyunun adı kaç harfli?"
+   ],
+   "dogru": 0,
+   "ipucu": "Reklamı yapanın amacını düşün.",
+   "aciklama": "Reklamın amacı ürünü satmaktır; eleştirel kişi amacı sorgular. (s. 110; örnek bizim)",
+   "kavram": "Medyaya Dedektif Gözüyle"
+  },
+  {
+   "soru": "Hangi davranış eleştirel bakışa uymaz?",
+   "secenekler": [
+    "Farklı kaynaklara bakmak",
+    "Merak edip soru sormak",
+    "“Televizyonda çıktıysa doğrudur.” demek"
+   ],
+   "dogru": 2,
+   "ipucu": "Hangi şıkta sorgulama yok?",
+   "aciklama": "Medyada görülen her içerik doğru olmayabilir. (s. 75, 110)",
+   "kavram": "Eleştirel Bakış"
+  },
+  {
+   "soru": "Kitaptaki örnek yazıya göre hiç dinlenmeden çalışmak neye yol açar?",
+   "secenekler": [
+    "Daha hızlı başarıya",
+    "Dikkat dağınıklığına",
+    "Daha çok arkadaşa"
+   ],
+   "dogru": 1,
+   "ipucu": "Çok yorulunca dersi dinleyebiliyor musun, düşün.",
+   "aciklama": "Dinlenmeden çalışmak tükenmişliğe ve dikkat dağınıklığına yol açar. (s. 75)",
+   "kavram": "Yargıya Ulaşma"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Eleştirel Bakış": {
+    "ara": {
+     "yer": "e",
+     "soru": "Eleştirel davranış hangisi? Dokun.",
+     "cumle": "{Ali} {haberi hemen paylaştı,} {Efe ise} {+önce araştırdı.}"
+    }
+   },
+   "Ölçütle Karşılaştırma": {
+    "ara": {
+     "yer": "e",
+     "soru": "Bu değerlendirmede ölçüt nedir? Dokun.",
+     "cumle": "{Bu dergiyi} {+dilinin sadeliğine} göre {inceledim,} {beğendim.}"
+    }
+   },
+   "Gerekçeli Çözüm": {
+    "ara": {
+     "yer": "e",
+     "soru": "Önerilen çözüm hangisi? Dokun.",
+     "cumle": "{Uzun çalışınca} {yoruluyoruz,} {bu yüzden} {+düzenli mola vermeliyiz.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Eleştirel bakan kişi, bilgiyi olduğu gibi kabul etmez, {sorgular|ezberler}."
+   },
+   {
+    "i": 2,
+    "c": "Yargımızı {gerekçeyle|süslü sözlerle} destekleriz."
+   }
+  ]
+ }
+}
