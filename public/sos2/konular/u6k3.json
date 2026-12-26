@@ -1,0 +1,288 @@
+{
+ "id": "u6k3",
+ "unite": "6. Öğrenme Alanı: Teknoloji ve Sosyal Bilimler",
+ "baslik": "Sosyal Bilimler ve Çalışma Alanları",
+ "sayfalar": "s. 129–132",
+ "giris": "Kazı yapan, belge okuyan, toplumu gözleyen, yasaları inceleyen… Hepsi sosyal bilimlerle uğraşır. Bu konuda hangi bilimin neyi incelediğini öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Sosyal Bilimler",
+   "renk": "#1d6fa3",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 42) scale(1)'><circle r='24' fill='#4f9be0' stroke='#fff' stroke-width='2'/><g transform='translate(0 0) scale(0.8)'><path d='M-20,-14 q8,-10 18,-6 q4,6 -4,10 q2,10 -6,12 q-10,-4 -8,-16 Z M6,-4 q10,-6 16,2 q0,12 -10,18 q-8,-8 -6,-20 Z M-8,16 q8,-2 10,6 q-6,4 -10,-6 Z' fill='#6cc070'/></g></g><g transform='translate(18.0 104) scale(0.95)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(39.0 99) scale(0.95)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(60.0 104) scale(0.95)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(81.0 99) scale(0.95)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(102.0 104) scale(0.95)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></svg>",
+   "aciklama": "İnsanların toplum içinde nasıl yaşadığını ve birbirleriyle ilişkilerini inceler.",
+   "ek": "Toplum bilimleri de denir. Ekonomi de bir sosyal bilimdir; üretimi, dağıtımı ve tüketimi inceler.",
+   "akilda": "İnsan ve toplum",
+   "soru": {
+    "soru": "Sosyal bilimlere başka ne ad verilir?",
+    "secenekler": [
+     "Doğa bilimleri",
+     "Uzay bilimleri",
+     "Toplum bilimleri"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Sosyal bilimler, toplum bilimleri olarak da adlandırılır. (s. 129)"
+   }
+  },
+  {
+   "ad": "Tarih",
+   "renk": "#8a6d1f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(42 96) scale(1.6)'><rect x='-11' y='-30' width='22' height='30' fill='#f3dfb0' stroke='#1b2340'/><rect x='-14' y='-34' width='28' height='6' rx='3' fill='#c98f4a' stroke='#1b2340' stroke-width='.8'/><rect x='-14' y='-3' width='28' height='6' rx='3' fill='#c98f4a' stroke='#1b2340' stroke-width='.8'/><path d='M-6,-22 H6 M-6,-16 H6 M-6,-10 H2' stroke='#8a5a2e' stroke-width='1.8'/></g><g transform='translate(88 94) scale(1)'><rect x='-22' y='-40' width='44' height='40' rx='4' fill='#fff' stroke='#1b2340'/><path d='M-22,-36 q0,-4 4,-4 H18 q4,0 4,4 V-29 H-22 Z' fill='#e0565b'/><path d='M-11,-44 V-36 M11,-44 V-36' stroke='#1b2340' stroke-width='2.5' stroke-linecap='round'/><rect x='-17' y='-25' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-17' y='-17' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-17' y='-9' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-8' y='-25' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-8' y='-17' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-8' y='-9' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='1' y='-25' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='1' y='-17' width='6' height='5' rx='1' fill='#ffd166'/><rect x='1' y='-9' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='10' y='-25' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='10' y='-17' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='10' y='-9' width='6' height='5' rx='1' fill='#c9d3f2'/></g></svg>",
+   "aciklama": "Geçmişte yaşanmış olayları belgelerle, yer ve zaman vererek inceler.",
+   "ek": "Olayların neden ve sonuçlarını araştırır. Konusu, insanın geçmişidir.",
+   "akilda": "Geçmiş ve belge",
+   "soru": {
+    "soru": "Tarih, olayları neye dayanarak inceler?",
+    "secenekler": [
+     "Belgelere",
+     "Masallara",
+     "Tahminlere"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Tarih, geçmişteki olayları belgelerle inceler. (s. 131)"
+   }
+  },
+  {
+   "ad": "Arkeoloji",
+   "renk": "#a3543c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,78 H120 V98 Q120,120 98,120 H22 Q0,120 0,98 Z' fill='#8a5a2e'/><g transform='translate(44 102) scale(1.35)'><path d='M-7,-44 H7 L6,-36 Q18,-28 15,-14 Q12,-2 6,0 H-6 Q-12,-2 -15,-14 Q-18,-28 -6,-36 Z' fill='#c9703f' stroke='#1b2340' stroke-width='1.3'/><path d='M-15,-22 l5,-5 l5,5 l5,-5 l5,5 l5,-5 l5,5' stroke='#f3d39b' stroke-width='2.2' fill='none'/><path d='M4,-43 L8,-36 L3,-31' stroke='#1b2340' stroke-width='1.2' fill='none'/></g><g transform='translate(84 78) scale(1.2)'><g transform='rotate(38)'><path d='M0,0 L-9,-22 H9 Z' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.2'/><path d='M0,-22 V-28' stroke='#9aa4b8' stroke-width='3'/><rect x='-3.5' y='-44' width='7' height='17' rx='3' fill='#a9743f' stroke='#1b2340'/></g></g></svg>",
+   "aciklama": "Eski uygarlıklardan kalan eşyaları inceleyen kazı bilimidir.",
+   "ek": "Göbeklitepe ve Çatalhöyük kazıları, eski insanların günlük yaşamı hakkında bilgi verir.",
+   "akilda": "Kazı bilimi",
+   "soru": {
+    "soru": "Arkeologlar eski eşyalara nasıl ulaşır?",
+    "secenekler": [
+     "Anket yaparak",
+     "Kazı yaparak",
+     "Ölçü alarak"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Arkeoloji, geçmiş uygarlıkların kalıntılarını inceleyen kazı bilimidir. (s. 130)"
+   }
+  },
+  {
+   "ad": "Coğrafya",
+   "renk": "#2e7d4f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 84) scale(1.05)'><path d='M-46,0 L-18,-46 L0,-20 L14,-38 L46,0 Z' fill='#4a8a62' stroke='#1b2340' stroke-width='1.2'/><path d='M-26,-33 L-18,-46 L-9,-33 L-18,-29 Z' fill='#fff'/><path d='M-10,0 Q2,-10 -4,-18 Q-8,-24 0,-28' stroke='#5ec4ff' stroke-width='5' fill='none' stroke-linecap='round'/></g><g transform='translate(92 104) scale(0.6)'><rect x='-20' y='-28' width='40' height='28' fill='#f4ecd4' stroke='#1b2340'/><path d='M-25.0,-28 L0,-46 L25.0,-28 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-5' y='-16' width='10' height='16' fill='#6b4a2b'/><rect x='8' y='-22' width='8' height='8' fill='#7fb3e0' stroke='#1b2340' stroke-width='.6'/></g><g transform='translate(26 104) scale(0.6)'><path d='M-4,0 L-3,-26 H3 L4,0 Z' fill='#8a5a2e' stroke='#1b2340' stroke-width='.8'/><circle cx='-11' cy='-33' r='13' fill='#3f9b52'/><circle cx='11' cy='-33' r='13' fill='#3f9b52'/><circle cy='-45' r='15' fill='#4fb062'/><circle cx='-14' cy='-33' r='3.6' fill='#ff7b54' stroke='#1b2340' stroke-width='.6'/><circle cx='-4' cy='-44' r='3.6' fill='#ff7b54' stroke='#1b2340' stroke-width='.6'/><circle cx='8' cy='-48' r='3.6' fill='#ff7b54' stroke='#1b2340' stroke-width='.6'/><circle cx='13' cy='-32' r='3.6' fill='#ff7b54' stroke='#1b2340' stroke-width='.6'/><circle cx='1' cy='-30' r='3.6' fill='#ff7b54' stroke='#1b2340' stroke-width='.6'/></g></svg>",
+   "aciklama": "İnsan ile yeryüzü arasındaki ilişkiyi inceler.",
+   "ek": "Karadeniz'de fındık bahçelerinin dik yamaçlara basamak basamak kurulması buna örnektir.",
+   "akilda": "İnsan ve yeryüzü",
+   "soru": {
+    "soru": "Coğrafya, insan ile neyin ilişkisini inceler?",
+    "secenekler": [
+     "Yeryüzünün",
+     "Yasaların",
+     "Eski belgelerin"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Coğrafya, insan ile yeryüzü arasındaki ilişkiyi inceler. (s. 130)"
+   }
+  },
+  {
+   "ad": "Sosyoloji",
+   "renk": "#a8429a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(24.0 64) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(48.0 59) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(72.0 64) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(96.0 59) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(18.0 106) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(39.0 101) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(60.0 106) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(81.0 101) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(102.0 106) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></svg>",
+   "aciklama": "Toplumu, sosyal kurumları ve insanların birbirini nasıl etkilediğini inceler.",
+   "ek": "Toplumların zaman içinde nasıl değiştiğini de araştırır.",
+   "akilda": "Toplum ve değişim",
+   "soru": {
+    "soru": "Sosyoloji, toplumların zamanla neyini araştırır?",
+    "secenekler": [
+     "Rengini",
+     "Değişimini",
+     "Ağırlığını"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Sosyoloji, toplumların zaman içinde geçirdiği değişimleri de araştırır. (s. 131)"
+   }
+  },
+  {
+   "ad": "Hukuk",
+   "renk": "#b0761b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 50) scale(1.35)'><g transform='translate(0 0) scale(1)'><path d='M0,-18 V16 M-10,17 H10 M-20,-13 H20' stroke='#e0a800' stroke-width='3' stroke-linecap='round' fill='none'/><circle cy='-18' r='3' fill='#e0a800'/><path d='M-20,-13 L-27,4 H-13 Z M20,-13 L13,4 H27 Z' fill='none' stroke='#e0a800' stroke-width='1.5'/><path d='M-28,4 a8,6 0 0 0 16,0 Z M12,4 a8,6 0 0 0 16,0 Z' fill='#e0a800'/></g></g><g transform='translate(60 106) scale(1.35)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#a3343c' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g></svg>",
+   "aciklama": "İnsanların birbiriyle ve devletle ilişkilerini düzenleyen yazılı kurallardır.",
+   "ek": "Haklarımızı nasıl kullanacağımızı ve koruyacağımızı inceler. Yasalar ve mahkemeler hukukun parçasıdır.",
+   "akilda": "Haklar ve yazılı kurallar",
+   "soru": {
+    "soru": "Hukuk kuralları nasıldır?",
+    "secenekler": [
+     "Gizlidir",
+     "Kişiye özeldir",
+     "Yazılıdır"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Hukuk, yazılı kurallar bütünüdür. (s. 131)"
+   }
+  },
+  {
+   "ad": "Felsefe",
+   "renk": "#5a4a9c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(40 104) scale(1.5)'><g transform='translate(0 0) scale(1.0)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><circle cx='62' cy='52' r='4' fill='#fff'/><circle cx='70' cy='42' r='5.5' fill='#fff'/><circle cx='90' cy='30' r='20' fill='#fff'/><g transform='translate(90 30) scale(1)'><text text-anchor='middle' y='10' fill='#5a4a9c' font-size='28' font-weight='800'>?</text></g></svg>",
+   "aciklama": "İnsan, hayat ve evren üzerine düşünmek, soru sormak ve sorgulamaktır.",
+   "ek": "Düşünce bilimi de denir. Sorunlara farklı açılardan bakmayı öğretir.",
+   "akilda": "Düşünce bilimi",
+   "soru": {
+    "soru": "Felsefeye başka ne ad verilir?",
+    "secenekler": [
+     "Kazı bilimi",
+     "Düşünce bilimi",
+     "Yer bilimi"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Felsefe, düşünce bilimi olarak da adlandırılır. (s. 131)"
+   }
+  }
+ ],
+ "biliyorMusun": [
+  "İlk sosyal bilimler lisesi, 2003 yılında İstanbul'da açıldı. (s. 132)"
+ ],
+ "akildaKalsin": [
+  "Sosyal bilimler, insanı ve toplumu inceler.",
+  "Tarih, geçmişi belgelerle inceler.",
+  "Arkeoloji, kazı bilimidir.",
+  "Coğrafya, insan ile yeryüzünün ilişkisini inceler.",
+  "Hukuk, haklarımızı ve yazılı kuralları inceler.",
+  "Sosyoloji toplumu, felsefe düşünceyi konu alır."
+ ],
+ "sorular": [
+  {
+   "soru": "Tarlada toprağın altından kırık bir kolye çıktı. Uzmanlar kolyenin hangi uygarlıktan kaldığını araştırıyor. Bu uzmanlar hangi alandandır?",
+   "secenekler": [
+    "Hukuk",
+    "Arkeoloji",
+    "Ekonomi"
+   ],
+   "dogru": 1,
+   "ipucu": "Kolye nereden çıktı, uzmanlar neyi araştırıyor?",
+   "aciklama": "Arkeoloji; alet, takı ve çömlek gibi kalıntıları inceler. (s. 130)",
+   "kavram": "Arkeoloji"
+  },
+  {
+   "soru": "Bir araştırmacı, arşivdeki eski mektupları okuyup bir savaşın nedenlerini yazıyor. Hangi alanda çalışıyor?",
+   "secenekler": [
+    "Tarih",
+    "Felsefe",
+    "Coğrafya"
+   ],
+   "dogru": 0,
+   "ipucu": "Araştırmacının elindeki kaynak ne, aradığı şey ne?",
+   "aciklama": "Tarih, geçmişi belgelerle ve neden-sonuç ilişkisiyle inceler. (s. 131)",
+   "kavram": "Tarih"
+  },
+  {
+   "soru": "Bir araştırmacı, sabah otobüste yolcuların birbirine nasıl davrandığını not ediyor. Hangi alanda çalışıyor?",
+   "secenekler": [
+    "Arkeoloji",
+    "Coğrafya",
+    "Sosyoloji"
+   ],
+   "dogru": 2,
+   "ipucu": "Not ettiği şey eşya mı, yer mi, insanlar arası ilişki mi?",
+   "aciklama": "Toplu taşımadaki insan davranışları sosyolojik incelemeye örnektir. (s. 131)",
+   "kavram": "Sosyoloji"
+  },
+  {
+   "soru": "Aldığın ayakkabı ilk gün yırtıldı, mağaza değiştirmiyor. Hakkını ararken hangi alanın kurallarından yararlanırsın?",
+   "secenekler": [
+    "Hukuk",
+    "Tarih",
+    "Felsefe"
+   ],
+   "dogru": 0,
+   "ipucu": "Tüketicinin hakkını ne güvence altına alır?",
+   "aciklama": "Tüketici şikâyetlerinin çözülmesi hukuka örnektir. (s. 131)",
+   "kavram": "Hukuk"
+  },
+  {
+   "soru": "Köye sulama kanalı yapılacak. Derenin yeri ve arazinin eğimi inceleniyor. En çok hangi alandan yararlanılır?",
+   "secenekler": [
+    "Felsefe",
+    "Coğrafya",
+    "Hukuk"
+   ],
+   "dogru": 1,
+   "ipucu": "İncelenen şeyler nerede bulunuyor?",
+   "aciklama": "Sulama kanalları, insanın çevreyle etkileşimine örnektir. (s. 130)",
+   "kavram": "Coğrafya"
+  },
+  {
+   "soru": "Zeytinyağının üretilip yurt dışına satılması hangi sosyal bilimin konusudur?",
+   "secenekler": [
+    "Arkeoloji",
+    "Sosyoloji",
+    "Ekonomi"
+   ],
+   "dogru": 2,
+   "ipucu": "Üretmek ve satmak hangi alanla ilgili?",
+   "aciklama": "Üretim, dağıtım, tüketim ve ihracat ekonominin konusudur. (s. 130)",
+   "kavram": "Sosyal Bilimler"
+  },
+  {
+   "soru": "Öğrenciler “Mutlu olmak ne demektir?” sorusunu tartışıyor. Tek bir doğru cevap yok, herkes düşünüyor. Bu çalışma hangi alana yakındır?",
+   "secenekler": [
+    "Felsefe",
+    "Ekonomi",
+    "Coğrafya"
+   ],
+   "dogru": 0,
+   "ipucu": "Bu soru hesapla mı, düşünmeyle mi cevaplanır?",
+   "aciklama": "Felsefe, düşünmek ve sorgulamakla ilgilidir. (s. 131)",
+   "kavram": "Felsefe"
+  },
+  {
+   "soru": "Hangisi sosyal bilimlerin konusu değildir?",
+   "secenekler": [
+    "İnsanların gelenekleri",
+    "Suyun kaç derecede kaynadığı",
+    "Ülkeler arası ticaret"
+   ],
+   "dogru": 1,
+   "ipucu": "Hangisinde insan ve toplum yok?",
+   "aciklama": "Sosyal bilimler, insanın toplumla kurduğu ilişkiler üzerinde durur. (s. 129)",
+   "kavram": "Sosyal Bilimler"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Arkeoloji": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim eski bir eşyayı gün yüzüne çıkarıyor? Dokun.",
+     "cumle": "{Bahçıvan, gülleri budadı.} {+Ekip, toprağı fırçayla açıp bir testi buldu.} {Ressam, bir testi resmi çizdi.}"
+    }
+   },
+   "Sosyoloji": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim insanların ilişkisini araştırıyor? Dokun.",
+     "cumle": "{Sarp, kayaların rengine bakıyor.} {Bora, yıldızları sayıyor.} {+Ceren, komşuların bayramda nasıl yardımlaştığını soruyor.}"
+    }
+   },
+   "Felsefe": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi soru seni uzun uzun düşündürür? Dokun.",
+     "cumle": "{+Dostluk nedir?} {Kalemim nerede?} {Yağmur dindi mi?}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Sosyal bilimler, {insanı|makineleri} ve toplumu inceler."
+   },
+   {
+    "i": 4,
+    "c": "Hukuk, {haklarımızı|rüyalarımızı} ve yazılı kuralları inceler."
+   }
+  ]
+ }
+}

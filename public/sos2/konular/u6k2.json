@@ -1,0 +1,289 @@
+{
+ "id": "u6k2",
+ "unite": "6. Öğrenme Alanı: Teknoloji ve Sosyal Bilimler",
+ "baslik": "Bilime Yön Verenler",
+ "sayfalar": "s. 114, 121",
+ "giris": "Telefonu, uçağı, denklemleri kimlere borçluyuz? Bu konuda icat yapanları ve Türk-İslam dünyasının bilim insanlarını tanıyacağız.",
+ "kavramlar": [
+  {
+   "ad": "Dünyayı Değiştiren İcatlar",
+   "renk": "#8a6d1f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(30 58) scale(0.85)'><path d='M-20,-50 Q0,-54 20,-50 Q24,-26 20,-2 Q0,2 -20,-2 Q-24,-26 -20,-50 Z' fill='#d6a06a' stroke='#1b2340' stroke-width='1.3'/><path d='M-15,-42 l5,-3 v6 Z M-10,-42 h5' fill='#7a4a22' stroke='#7a4a22' stroke-width='1.2'/><path d='M-2,-42 l5,-3 v6 Z M3,-42 h5' fill='#7a4a22' stroke='#7a4a22' stroke-width='1.2'/><path d='M-15,-32 l5,-3 v6 Z M-10,-32 h5' fill='#7a4a22' stroke='#7a4a22' stroke-width='1.2'/><path d='M-2,-32 l5,-3 v6 Z M3,-32 h5' fill='#7a4a22' stroke='#7a4a22' stroke-width='1.2'/><path d='M-15,-22 l5,-3 v6 Z M-10,-22 h5' fill='#7a4a22' stroke='#7a4a22' stroke-width='1.2'/><path d='M-2,-22 l5,-3 v6 Z M3,-22 h5' fill='#7a4a22' stroke='#7a4a22' stroke-width='1.2'/><path d='M-15,-12 l5,-3 v6 Z M-10,-12 h5' fill='#7a4a22' stroke='#7a4a22' stroke-width='1.2'/><path d='M-2,-12 l5,-3 v6 Z M3,-12 h5' fill='#7a4a22' stroke='#7a4a22' stroke-width='1.2'/><path d='M12,-44 l3,5 h-6 Z' fill='#7a4a22'/><path d='M12,-24 l3,5 h-6 Z' fill='#7a4a22'/></g><g transform='translate(88 58) scale(0.8)'><path d='M-24,0 V-56 H24 V0 M-24,-46 H24' stroke='#8a5a2e' stroke-width='6' fill='none' stroke-linejoin='round'/><path d='M0,-54 V-34' stroke='#9aa4b8' stroke-width='6'/><path d='M-6,-42 H22' stroke='#c9d3f2' stroke-width='3.5' stroke-linecap='round'/><rect x='-16' y='-35' width='32' height='8' fill='#5c677d' stroke='#1b2340'/><rect x='-14' y='-21' width='28' height='5' fill='#fff' stroke='#1b2340' stroke-width='.8'/><rect x='-22' y='-16' width='44' height='8' fill='#a9743f' stroke='#1b2340'/></g><g transform='translate(32 104) scale(1.05)'><path d='M-20,0 H20 L14,-20 H-14 Z' fill='#3d4660' stroke='#c9d3f2' stroke-width='1.3'/><circle cy='-10' r='7' fill='#e8eefc' stroke='#1b2340'/><circle cy='-10' r='2.4' fill='#1b2340'/><path d='M-6,-20 V-26 M6,-20 V-26' stroke='#c9d3f2' stroke-width='3'/><path d='M-24,-26 Q-24,-36 0,-36 Q24,-36 24,-26 H13 Q12,-30 0,-30 Q-12,-30 -13,-26 Z' fill='#5c677d' stroke='#c9d3f2' stroke-width='1.3'/></g><g transform='translate(86 92) scale(0.75)'><path d='M-34,-14 H34 M-34,10 H34' stroke='#f1ead8' stroke-width='6' stroke-linecap='round'/><path d='M-26,-14 V10 M-9,-14 V10 M9,-14 V10 M26,-14 V10 M-26,-14 L-9,10 M9,10 L26,-14' stroke='#c98f4a' stroke-width='1.8'/><rect x='-7' y='-4' width='14' height='9' rx='2' fill='#9aa4b8' stroke='#1b2340'/><path d='M-14,16 H14' stroke='#c98f4a' stroke-width='3' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Yazıyı Sümerler buldu. Matbaayı Johannes Gutenberg geliştirdi.",
+   "ek": "Telefonu Alexander Graham Bell, ilk motorlu uçağı Wright Kardeşler yaptı.",
+   "akilda": "Yazı, matbaa, telefon, uçak",
+   "soru": {
+    "soru": "İlk motorlu uçağı kimler yaptı?",
+    "secenekler": [
+     "Sümerler",
+     "Wright Kardeşler",
+     "Farabi"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "İlk motorlu uçağı Wright Kardeşler yaptı. (s. 114)"
+   }
+  },
+  {
+   "ad": "İbn-i Sina",
+   "renk": "#2e7d4f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 88) scale(1.35)'><g transform='translate(0 0) scale(2)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#2f9e6e' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><circle cx='2' cy='-26' r='9' fill='#fff'/><path d='M2,-32 V-20 M-4,-26 H8' stroke='#2f9e6e' stroke-width='4'/></g></svg>",
+   "aciklama": "Tıp alanındaki araştırmalarıyla tanınır. 10 ve 11. yüzyıllarda yaşadı.",
+   "ek": "Kanın besinleri taşıdığını açıkladı. Eserleri farklı ülkelerde yüzyıllarca ders kitabı oldu.",
+   "akilda": "Tıp",
+   "soru": {
+    "soru": "İbn-i Sina, kanın neyi taşıdığını açıkladı?",
+    "secenekler": [
+     "Besinleri",
+     "Sesleri",
+     "Işığı"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın üçüncü cümlesini hatırla.",
+    "aciklama": "İbn-i Sina, kanın besinleri taşıdığını açıklamıştır. (s. 121)"
+   }
+  },
+  {
+   "ad": "Cezerî",
+   "renk": "#a3543c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 96) scale(1.25)'><g transform='translate(0 -34)'><circle r='25' fill='none' stroke='#a9743f' stroke-width='5'/><g transform='rotate(0)'><path d='M0,0 V-24' stroke='#a9743f' stroke-width='3'/><path d='M-7,-26 H7 L5,-35 H-5 Z' fill='#d9a35c' stroke='#1b2340' stroke-width='.8'/></g><g transform='rotate(60)'><path d='M0,0 V-24' stroke='#a9743f' stroke-width='3'/><path d='M-7,-26 H7 L5,-35 H-5 Z' fill='#d9a35c' stroke='#1b2340' stroke-width='.8'/></g><g transform='rotate(120)'><path d='M0,0 V-24' stroke='#a9743f' stroke-width='3'/><path d='M-7,-26 H7 L5,-35 H-5 Z' fill='#d9a35c' stroke='#1b2340' stroke-width='.8'/></g><g transform='rotate(180)'><path d='M0,0 V-24' stroke='#a9743f' stroke-width='3'/><path d='M-7,-26 H7 L5,-35 H-5 Z' fill='#d9a35c' stroke='#1b2340' stroke-width='.8'/></g><g transform='rotate(240)'><path d='M0,0 V-24' stroke='#a9743f' stroke-width='3'/><path d='M-7,-26 H7 L5,-35 H-5 Z' fill='#d9a35c' stroke='#1b2340' stroke-width='.8'/></g><g transform='rotate(300)'><path d='M0,0 V-24' stroke='#a9743f' stroke-width='3'/><path d='M-7,-26 H7 L5,-35 H-5 Z' fill='#d9a35c' stroke='#1b2340' stroke-width='.8'/></g><circle r='5' fill='#ffd166' stroke='#1b2340'/></g><path d='M-40,-2 q7,-7 13,0 t13,0 t13,0 t13,0 t13,0 t13,0 V8 H-40 Z' fill='#5ec4ff'/></g></svg>",
+   "aciklama": "Mühendislik alanında öne çıktı. 12 ve 13. yüzyıllarda yaşadı.",
+   "ek": "Suyla çalışan makineler ve otomatik saatler tasarladı. Sibernetik biliminin öncülerindendir.",
+   "akilda": "Mühendislik, suyla çalışan makineler",
+   "soru": {
+    "soru": "Cezerî'nin makineleri neyle çalışıyordu?",
+    "secenekler": [
+     "Elektrikle",
+     "Benzinle",
+     "Suyla"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın üçüncü cümlesini hatırla.",
+    "aciklama": "Cezerî, suyla çalışan makineler tasarlamıştır. (s. 121)"
+   }
+  },
+  {
+   "ad": "Harezmi",
+   "renk": "#1d6fa3",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 86) scale(1.3)'><rect x='-34' y='-46' width='68' height='46' rx='4' fill='#24604a' stroke='#a9743f' stroke-width='4'/><text x='0' y='-17' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>x + 3 = 7</text></g></svg>",
+   "aciklama": "Matematikte cebirin gelişmesine katkı sağladı. 8 ve 9. yüzyıllarda yaşadı.",
+   "ek": "Cebir, bilinmeyen sayıyı bulmaya yarar. Matematikteki denklemler cebirin konusudur.",
+   "akilda": "Matematik, cebir",
+   "soru": {
+    "soru": "Harezmi hangi alanın gelişmesine katkı sağladı?",
+    "secenekler": [
+     "Tıp",
+     "Cebir",
+     "Coğrafya"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Harezmi, matematikte cebirin gelişimine katkı sunmuştur. (s. 121)"
+   }
+  },
+  {
+   "ad": "Farabi",
+   "renk": "#a8429a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(38 102) scale(1.45)'><g transform='translate(0 0) scale(1.0)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#8a6bb8' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(82 64) scale(1.05)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#fff' stroke='#1b2340' stroke-width='1.2'/><g transform='translate(0 -21) scale(1)'><text text-anchor='middle' y='8' fill='#a8429a' font-size='24' font-weight='800'>?</text></g></g></svg>",
+   "aciklama": "Felsefe ve mantık alanında çalıştı. 9 ve 10. yüzyıllarda yaşadı.",
+   "ek": "Mantık, doğru düşünmenin yollarını arar.",
+   "akilda": "Felsefe ve mantık",
+   "soru": {
+    "soru": "Mantık neyin yollarını arar?",
+    "secenekler": [
+     "Hızlı koşmanın",
+     "Güzel yazmanın",
+     "Doğru düşünmenin"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Mantık, doğru düşünmenin yollarını arar. Farabi bu alanda çalıştı. (s. 121)"
+   }
+  },
+  {
+   "ad": "Biruni",
+   "renk": "#2e6f8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='22' cy='24' r='2' fill='#fff3b0'/><circle cx='92' cy='20' r='2.5' fill='#fff3b0'/><circle cx='104' cy='50' r='1.8' fill='#fff3b0'/><circle cx='16' cy='58' r='1.6' fill='#fff3b0'/><g transform='translate(44 66) scale(1)'><circle r='27' fill='#4f9be0' stroke='#fff' stroke-width='2'/><g transform='translate(0 0) scale(0.9)'><path d='M-20,-14 q8,-10 18,-6 q4,6 -4,10 q2,10 -6,12 q-10,-4 -8,-16 Z M6,-4 q10,-6 16,2 q0,12 -10,18 q-8,-8 -6,-20 Z M-8,16 q8,-2 10,6 q-6,4 -10,-6 Z' fill='#6cc070'/></g></g><g transform='translate(88 104) scale(1.05)'><path d='M-22,-34 L-8,-39 L8,-34 L22,-39 V-5 L8,0 L-8,-5 L-22,0 Z' fill='#cdeccf' stroke='#1b2340' stroke-width='1.2'/><path d='M-8,-39 V-5 M8,-34 V0' stroke='#7fae86'/><path d='M-16,-8 L-3,-18 L6,-12' stroke='#4f7cff' stroke-width='2.6' stroke-dasharray='4 3' fill='none'/><path d='M12,-14 Q4,-22 7,-28 Q12,-34 17,-28 Q20,-22 12,-14 Z' fill='#e0565b' stroke='#1b2340' stroke-width='.8'/></g></svg>",
+   "aciklama": "Astronomi ve coğrafya alanında çalıştı. 10 ve 11. yüzyıllarda yaşadı.",
+   "ek": "Astronomi gök cisimlerini, coğrafya insanla yeryüzünün ilişkisini inceler.",
+   "akilda": "Astronomi ve coğrafya",
+   "soru": {
+    "soru": "Astronomi neyi inceler?",
+    "secenekler": [
+     "Gök cisimlerini",
+     "Eski paraları",
+     "Kemikleri"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Astronomi, gök cisimlerini inceler. Biruni bu alanda çalıştı. (s. 121)"
+   }
+  },
+  {
+   "ad": "Ali Kuşçu",
+   "renk": "#5a4a9c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='24' cy='22' r='2.4' fill='#fff3b0'/><circle cx='60' cy='16' r='1.8' fill='#fff3b0'/><circle cx='100' cy='30' r='2.6' fill='#fff3b0'/><circle cx='84' cy='44' r='1.6' fill='#fff3b0'/><path d='M96,62 a14,14 0 1 0 8,18 a11,11 0 0 1 -8,-18 Z' fill='#ffe58a'/><g transform='translate(46 104) scale(1.25)'><circle cy='-26' r='25' fill='#e0a800' stroke='#1b2340' stroke-width='1.6'/><circle cy='-26' r='18' fill='#ffe9a8' stroke='#1b2340' stroke-width='1'/><path d='M-18,-26 H18 M0,-44 V-8 M-13,-18 Q0,-40 13,-18' stroke='#8a6d1f' stroke-width='1.4' fill='none'/><path d='M-14,-38 L14,-14' stroke='#a3343c' stroke-width='3.5' stroke-linecap='round'/><circle cy='-26' r='3' fill='#1b2340'/><circle cy='-55' r='4' fill='none' stroke='#e0a800' stroke-width='2.6'/></g></svg>",
+   "aciklama": "Astronomi ve matematik alanında çalıştı. 15. yüzyılda yaşadı.",
+   "ek": "Bu bilim insanlarının birikimi, modern bilimin gelişmesine katkı sağladı.",
+   "akilda": "Astronomi ve matematik",
+   "soru": {
+    "soru": "Ali Kuşçu hangi yüzyılda yaşadı?",
+    "secenekler": [
+     "8. yüzyılda",
+     "15. yüzyılda",
+     "20. yüzyılda"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Ali Kuşçu 15. yüzyılda yaşamıştır. (s. 121)"
+   }
+  }
+ ],
+ "biliyorMusun": [
+  "İbn-i Sina, hastalıkların gözle görülmeyen canlılardan kaynaklanabileceğini savundu. Bu düşünce, mikrop kavramına zemin hazırladı. (s. 121)"
+ ],
+ "akildaKalsin": [
+  "Yazıyı Sümerler buldu, matbaayı Gutenberg geliştirdi.",
+  "İbn-i Sina, tıp alanında çalıştı.",
+  "Cezerî, suyla çalışan makineler tasarladı.",
+  "Harezmi, cebirin gelişmesine katkı sağladı.",
+  "Farabi, felsefe ve mantık alanında çalıştı.",
+  "Biruni ve Ali Kuşçu, astronomi alanında çalıştı."
+ ],
+ "sorular": [
+  {
+   "soru": "Bir sergide su dolunca kendiliğinden çalan eski bir saatin modeli var. Sergi hangi bilim insanını tanıtıyor olabilir?",
+   "secenekler": [
+    "İbn-i Sina",
+    "Cezerî",
+    "Farabi"
+   ],
+   "dogru": 1,
+   "ipucu": "Bu saati yapmak hangi mesleğin işidir?",
+   "aciklama": "Cezerî, otomatik saatler ve mekanik sistemler tasarlamıştır. (s. 121)",
+   "kavram": "Cezerî"
+  },
+  {
+   "soru": "Yağmur, x + 5 = 12 denklemini çözüyor. Kullandığı alana hangi bilim insanı katkı sağladı?",
+   "secenekler": [
+    "Harezmi",
+    "Cezerî",
+    "İbn-i Sina"
+   ],
+   "dogru": 0,
+   "ipucu": "Denklem çözmek matematiğin hangi dalıdır?",
+   "aciklama": "Cebirin gelişimine Harezmi katkı sunmuştur. (s. 121)",
+   "kavram": "Harezmi"
+  },
+  {
+   "soru": "Doktor, şeker hastalığından şüphelendi ve idrar tahlili istedi. Bu incelemenin önemini yüzyıllar önce kim vurguladı?",
+   "secenekler": [
+    "Ali Kuşçu",
+    "Harezmi",
+    "İbn-i Sina"
+   ],
+   "dogru": 2,
+   "ipucu": "Bu bilgi hangi alanla ilgili?",
+   "aciklama": "İbn-i Sina, şeker hastalığının teşhisinde idrar incelemesinin önemini vurgulamıştır. (s. 121)",
+   "kavram": "İbn-i Sina"
+  },
+  {
+   "soru": "Eskiden kitaplar elle yazılırdı, bu yüzden azdı. Kitapların hızla çoğalmasını hangi icat sağladı?",
+   "secenekler": [
+    "Telefon",
+    "Matbaa",
+    "Uçak"
+   ],
+   "dogru": 1,
+   "ipucu": "Aynı sayfadan yüzlerce kopya çıkarmak için ne gerekir?",
+   "aciklama": "Matbaayı Johannes Gutenberg geliştirmiştir. (s. 114)",
+   "kavram": "Dünyayı Değiştiren İcatlar"
+  },
+  {
+   "soru": "Aslı, başka şehirdeki dedesinin sesini anında duyuyor. Bu kolaylığın yolunu kim açtı?",
+   "secenekler": [
+    "Alexander Graham Bell",
+    "Johannes Gutenberg",
+    "Wright Kardeşler"
+   ],
+   "dogru": 0,
+   "ipucu": "Sesi uzağa taşıyan icat hangisi?",
+   "aciklama": "Telefon, Alexander Graham Bell'in icadıdır. (s. 114)",
+   "kavram": "Dünyayı Değiştiren İcatlar"
+  },
+  {
+   "soru": "Hangi eşleştirme yanlıştır?",
+   "secenekler": [
+    "Harezmi – cebir",
+    "Cezerî – mühendislik",
+    "Ali Kuşçu – tıp"
+   ],
+   "dogru": 2,
+   "ipucu": "Her birinin çalıştığı alanı tek tek düşün.",
+   "aciklama": "Ali Kuşçu astronomi ve matematik alanında çalışmıştır. (s. 121)",
+   "kavram": "Ali Kuşçu"
+  },
+  {
+   "soru": "Sınıfta “Doğru düşünmek nasıl olur?” konulu bir sunum hazırlanacak. Hangi bilim insanı bu sunuma uygundur?",
+   "secenekler": [
+    "Farabi",
+    "Ali Kuşçu",
+    "Cezerî"
+   ],
+   "dogru": 0,
+   "ipucu": "Sunumun konusu hangi alana giriyor?",
+   "aciklama": "Farabi, felsefe ve mantık alanında çalışmıştır. (s. 121)",
+   "kavram": "Farabi"
+  },
+  {
+   "soru": "Hem yıldızları hem yeryüzünü araştıran bir bilim insanını tanıtacaksın. Kimi seçersin?",
+   "secenekler": [
+    "Cezerî",
+    "Biruni",
+    "Farabi"
+   ],
+   "dogru": 1,
+   "ipucu": "İki alanın adı ne? İkisinde de çalışan kim?",
+   "aciklama": "Biruni, astronomi ve coğrafyada katkı sunmuştur. (s. 121)",
+   "kavram": "Biruni"
+  }
+ ],
+ "kaynakNotu": "Kitap s. 114'te icatlar ile adlar öğrenciye eşleştirilir. Yazı–Sümerler, matbaa–Gutenberg, telefon–Bell, uçak–Wright Kardeşler eşleşmesi TÜBİTAK Bilim Çocuk ile doğrulandı: https://bilimcocuk.tubitak.gov.tr/wp-content/uploads/sites/157/2025/09/2cc0d59f-9a03-468a-8f65-c5593eaa5d45.pdf · Cebir, mantık ve astronominin tek cümlelik tanımları kitapta yok; sadeleştirilmiş genel bilgidir.",
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "İbn-i Sina": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi cümle tıpla ilgili? Dokun.",
+     "cumle": "{+Hemşire, yaralı dizi temizleyip sardı.} {Kaptan, haritada limanı aradı.} {Aşçı, çorbaya tuz ekledi.}"
+    }
+   },
+   "Cezerî": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim kendi kendine çalışan bir düzenek kurdu? Dokun.",
+     "cumle": "{Nil, çiçekleri her sabah kovayla suluyor.} {+Umut, saati gelince kendiliğinden açılan bir fıskiye yaptı.} {Ege, bahçe hortumunu rafa astı.}"
+    }
+   },
+   "Biruni": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi cümle gökyüzüyle ilgili? Dokun.",
+     "cumle": "{Derya, köyünün yollarını çizdi.} {Kerem, dişlerini fırçaladı.} {+İpek, her gece Ay'ın biçimini not etti.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Yazıyı {Sümerler|Wright Kardeşler} buldu, matbaayı Gutenberg geliştirdi."
+   },
+   {
+    "i": 1,
+    "c": "İbn-i Sina, {tıp|mühendislik} alanında çalıştı."
+   }
+  ]
+ }
+}

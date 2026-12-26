@@ -1,0 +1,254 @@
+{
+ "id": "u6k4",
+ "unite": "6. Öğrenme Alanı: Teknoloji ve Sosyal Bilimler",
+ "baslik": "Problem Çözme ve Bilimsel Etik",
+ "sayfalar": "s. 136–140",
+ "giris": "Mahallende çöpler birikse ne yapardın? Bu konuda Serap'la birlikte bir problemi adım adım çözecek, araştırma yaparken dürüst olmayı öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Toplumsal Sorun",
+   "renk": "#a3543c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(18.0 60) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(39.0 55) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(60.0 60) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(81.0 55) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(102.0 60) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(38 108) scale(0.9)'><circle cx='-7' cy='-36' r='7' fill='#5c677d' stroke='#1b2340'/><circle cx='6' cy='-37' r='8' fill='#7a8699' stroke='#1b2340'/><rect x='-3' y='-47' width='8' height='9' fill='#e8d39a' stroke='#1b2340' stroke-width='.7'/><path d='M-15,-32 H15 L11,0 H-11 Z' fill='#2e86b5' stroke='#1b2340' stroke-width='1.3'/><path d='M-6,-26 L-5,-6 M6,-26 L5,-6 M0,-26 V-6' stroke='#1f5d80' stroke-width='2'/></g><g transform='translate(82 108) scale(1)'><path d='M-14,0 Q-20,-14 -6,-20 L-9,-26 H3 L1,-20 Q14,-14 10,0 Z' fill='#4a5468' stroke='#1b2340' stroke-width='1.2'/><rect x='12' y='-9' width='8' height='9' fill='#e0565b' stroke='#1b2340' stroke-width='.8'/><path d='M22,0 l4,-8 l7,3 l-2,5 Z' fill='#e8d39a' stroke='#1b2340' stroke-width='.8'/></g></svg>",
+   "aciklama": "Toplumun büyük bir kısmını etkileyen ve yaşamı zorlaştıran problemdir.",
+   "ek": "Çevre kirliliği, işsizlik ve trafik sorunları toplumsal sorunlardır.",
+   "akilda": "Çok kişiyi etkileyen problem",
+   "soru": {
+    "soru": "Toplumsal sorun, insanların yaşamını nasıl etkiler?",
+    "secenekler": [
+     "Kolaylaştırır",
+     "Hiç etkilemez",
+     "Zorlaştırır"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Toplumsal sorunlar, insanların yaşamını zorlaştırır. (s. 137)"
+   }
+  },
+  {
+   "ad": "Problemi Tanıma",
+   "renk": "#1d6fa3",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(46 48) scale(1)'><text text-anchor='middle' y='16' fill='#fff' font-size='46' font-weight='800'>?</text></g><g transform='translate(70 72) scale(1.5)'><circle r='15' fill='#cfe6ff' fill-opacity='.45' stroke='#ffd166' stroke-width='4.5'/><path d='M11,11 L23,23' stroke='#ffd166' stroke-width='7' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Problemin neden ortaya çıktığını ve kimleri etkilediğini sormaktır.",
+   "ek": "Bu ilk adım çok önemlidir. Yanlış tanınan problem, yanlış çözüme götürür.",
+   "akilda": "Neden? Kimler?",
+   "soru": {
+    "soru": "Problem yanlış tanınırsa ne olur?",
+    "secenekler": [
+     "Çözüm de yanlış olur",
+     "Çözüm hızlanır",
+     "Problem kendiliğinden biter"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Yanlış tanımlanan bir problem, yanlış çözümlere yol açar. (s. 137)"
+   }
+  },
+  {
+   "ad": "Model Geliştirme",
+   "renk": "#8a6d1f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 104) scale(2)'><path d='M-22,-34 L-8,-39 L8,-34 L22,-39 V-5 L8,0 L-8,-5 L-22,0 Z' fill='#cdeccf' stroke='#1b2340' stroke-width='1.2'/><path d='M-8,-39 V-5 M8,-34 V0' stroke='#7fae86'/><path d='M-16,-8 L-3,-18 L6,-12' stroke='#4f7cff' stroke-width='2.6' stroke-dasharray='4 3' fill='none'/><path d='M12,-14 Q4,-22 7,-28 Q12,-34 17,-28 Q20,-22 12,-14 Z' fill='#e0565b' stroke='#1b2340' stroke-width='.8'/></g></svg>",
+   "aciklama": "Çözüm için bir yol haritası hazırlamaktır.",
+   "ek": "Şema, plan ya da strateji olabilir. Amaç, düzenli ilerlemektir.",
+   "akilda": "Yol haritası",
+   "soru": {
+    "soru": "Model geliştirmenin amacı nedir?",
+    "secenekler": [
+     "Rastgele ilerlemek",
+     "Düzenli ilerlemek",
+     "Süsleme yapmak"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Amaç rastgele değil, düzenli ve sistemli ilerlemektir. (s. 137)"
+   }
+  },
+  {
+   "ad": "Araştırma ve Analiz",
+   "renk": "#2e7d4f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(32 56) scale(1.6)'><path d='M-10,-13 H5 L10,-8 V13 H-10 Z' fill='#fff' stroke='#5c6aa0'/><path d='M-6,-6 H3 M-6,-1 H6 M-6,4 H6 M-6,9 H2' stroke='#7d8bb8' stroke-width='1.5'/></g><g transform='translate(38 66) scale(0.7)'><circle r='15' fill='#cfe6ff' fill-opacity='.45' stroke='#ffd166' stroke-width='4.5'/><path d='M11,11 L23,23' stroke='#ffd166' stroke-width='7' stroke-linecap='round'/></g><g transform='translate(80 100) scale(1.05)'><rect x='-26' y='-16' width='14' height='16' fill='#8fe0b0' stroke='#1b2340'/><rect x='-7' y='-30' width='14' height='30' fill='#5fc98a' stroke='#1b2340'/><rect x='12' y='-46' width='14' height='46' fill='#2f9e6e' stroke='#1b2340'/><path d='M-26,-34 L18.8,-59.1' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M24,-62 L18.2,-52.7 L13.0,-61.9 Z' fill='#ffd166'/></g></svg>",
+   "aciklama": "Önce güvenilir bilgi toplanır, sonra bu bilgiler düzenlenip yorumlanır.",
+   "ek": "Bilgi; anket, gözlem ve görüşmeyle toplanır. Veriler tablo ya da grafik hâline getirilir.",
+   "akilda": "Bilgi topla, düzenle",
+   "soru": {
+    "soru": "Hangisi bilgi toplama yoludur?",
+    "secenekler": [
+     "Tahmin",
+     "Söylenti",
+     "Anket"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Anket, gözlem ve görüşme gibi yöntemler kullanılabilir. (s. 137)"
+   }
+  },
+  {
+   "ad": "Çözüm ve Değerlendirme",
+   "renk": "#2e6f8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(40 92) scale(1.5)'><path d='M-6,-10 Q-6,-16 -11,-21 Q-16,-38 0,-40 Q16,-38 11,-21 Q6,-16 6,-10 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.2'/><rect x='-6' y='-10' width='12' height='9' rx='2' fill='#9aa4b8' stroke='#1b2340'/><path d='M-4,-23 L0,-17 L4,-23' stroke='#a97c00' stroke-width='1.6' fill='none'/></g><circle cx='86' cy='64' r='20' fill='#2f9e6e' stroke='#fff' stroke-width='1.5'/><path d='M77.0,64 l7.0,8.0 l12.0,-15.0' stroke='#fff' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+   "aciklama": "Çözümler karşılaştırılır, en uygun ve uygulanabilir olan seçilir.",
+   "ek": "Sonra işe yarayıp yaramadığına bakılır. Yetmezse süreç yeniden gözden geçirilir.",
+   "akilda": "Seç, uygula, kontrol et",
+   "soru": {
+    "soru": "Hangi çözüm seçilir?",
+    "secenekler": [
+     "En uygulanabilir olan",
+     "En pahalı olan",
+     "İlk akla gelen"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "En uygun ve uygulanabilir çözüm tercih edilir. (s. 137)"
+   }
+  },
+  {
+   "ad": "Bilimsel Etik",
+   "renk": "#a8429a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(42 102) scale(1.6)'><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#f4f6fb' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M0,-24 V-2 M-5,-24 L0,-15 L5,-24' stroke='#5c6aa0' stroke-width='1.3' fill='none'/><rect x='3' y='-13' width='5' height='5' fill='#9fb4d8'/></g><g transform='translate(88 64) scale(1.15)'><path d='M0,-20 L18,-13 V3 Q16,17 0,24 Q-16,17 -18,3 V-13 Z' fill='#2f9e6e' stroke='#fff' stroke-width='2.5'/><path d='M-8,2 l6,7 l11,-14' stroke='#fff' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g></svg>",
+   "aciklama": "Araştırma yaparken dürüst, tarafsız ve sorumlu davranmaktır.",
+   "ek": "Sonuçları değiştirmek ve veri uydurmak bilimsel etiğe aykırıdır.",
+   "akilda": "Dürüst, tarafsız, sorumlu",
+   "soru": {
+    "soru": "Hangisi bilimsel etiğe aykırıdır?",
+    "secenekler": [
+     "Tarafsız olmak",
+     "Veri uydurmak",
+     "Emeğe saygı duymak"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Araştırma sonuçlarını değiştirmek ve gerçek dışı veri eklemek etik ihlaldir. (s. 138)"
+   }
+  },
+  {
+   "ad": "Kaynakça ve İntihal",
+   "renk": "#5a4a9c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='24' y='18' width='56' height='78' rx='4' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M32,32 H72 M32,43 H72 M32,54 H72 M32,65 H72 M32,76 H72' stroke='#8a93ad' stroke-width='3' stroke-linecap='round'/><g transform='translate(86 104) scale(1.3)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#e0565b' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g></svg>",
+   "aciklama": "Kaynakça, yararlanılan kaynakların listesidir.",
+   "ek": "Başkasının bilgisini kaynak göstermeden kullanmak intihaldir. Dipnot ise sayfa altına ya da çalışmanın sonuna konulan açıklama ya da kaynak bilgisidir.",
+   "akilda": "Kaynağını mutlaka yaz",
+   "soru": {
+    "soru": "İntihal ne demektir?",
+    "secenekler": [
+     "Kaynakların listesi",
+     "Sayfa altındaki açıklama",
+     "Kaynak göstermeden bilgi kullanmak"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Faydalanılan kaynaklar belirtilmezse intihal oluşur. (s. 138)"
+   }
+  }
+ ],
+ "biliyorMusun": [
+  "Çözüm önerileri beş ölçüte göre değerlendirilir: ekonomiklik, güvenilirlik, verimlilik, yararlılık ve sürdürülebilirlik. (s. 140)"
+ ],
+ "akildaKalsin": [
+  "Toplumsal sorun, toplumun büyük kısmını etkiler.",
+  "Problem çözmenin ilk adımı, problemi tanımaktır.",
+  "Model, çözüme giden yol haritasıdır.",
+  "Araştırma tahmine değil, kanıta dayanır.",
+  "Son adım, çözümü değerlendirmektir.",
+  "Kaynak göstermeden kullanmak intihaldir."
+ ],
+ "sorular": [
+  {
+   "soru": "Okulun çeşmesinden su akmıyor. Öğrenciler problemi çözmeye nereden başlamalı?",
+   "secenekler": [
+    "Suyun neden akmadığını sormaktan",
+    "Hemen yeni çeşme almaktan",
+    "Çeşmeyi süslemekten"
+   ],
+   "dogru": 0,
+   "ipucu": "Çözüme geçmeden önce ne yapmak gerekir?",
+   "aciklama": "İlk aşamada problemin neden ortaya çıktığı sorulur. (s. 137)",
+   "kavram": "Problemi Tanıma"
+  },
+  {
+   "soru": "Ekip, hangi gün kiminle görüşeceğini bir şemaya yazdı. Henüz kimseyle görüşmedi. Hangi adımdalar?",
+   "secenekler": [
+    "Değerlendirme",
+    "Model geliştirme",
+    "Çözüm üretme"
+   ],
+   "dogru": 1,
+   "ipucu": "Ekip iş mi yaptı, yoksa işin sırasını mı belirledi?",
+   "aciklama": "Model geliştirmede izlenecek adımlar planlanır; şema bir modeldir. (s. 137)",
+   "kavram": "Model Geliştirme"
+  },
+  {
+   "soru": "Kantinde çok plastik atık çıkıyor. Öğrenciler çözüm için neye güvenmeli?",
+   "secenekler": [
+    "Duydukları söylentilere",
+    "Tek kişinin isteğine",
+    "Topladıkları verilere"
+   ],
+   "dogru": 2,
+   "ipucu": "Hangisi kanıt sayılır?",
+   "aciklama": "Araştırmanın amacı, kanıta dayalı bilgi edinmektir. (s. 137)",
+   "kavram": "Araştırma ve Analiz"
+  },
+  {
+   "soru": "Mahalleye yeni yaya geçidi yapıldı. Ekip şimdi kazaların azalıp azalmadığına bakıyor. Hangi adımdalar?",
+   "secenekler": [
+    "Değerlendirme",
+    "Model geliştirme",
+    "Problemi tanıma"
+   ],
+   "dogru": 0,
+   "ipucu": "Çözüm uygulandı mı, uygulanmadı mı?",
+   "aciklama": "Değerlendirmede çözümün etkili olup olmadığı kontrol edilir. (s. 137)",
+   "kavram": "Çözüm ve Değerlendirme"
+  },
+  {
+   "soru": "Arda, yaptığı anketin sonucunu beğenmedi ve sayıları değiştirdi. Arda neye uymadı?",
+   "secenekler": [
+    "Trafik kurallarına",
+    "Bilimsel etiğe",
+    "Oyun kurallarına"
+   ],
+   "dogru": 1,
+   "ipucu": "Araştırmacının sayılara karşı görevi nedir?",
+   "aciklama": "Araştırma sonuçlarını değiştirmek bilimsel etik ihlalidir. (s. 138)",
+   "kavram": "Bilimsel Etik"
+  },
+  {
+   "soru": "Elif, genel ağda bulduğu yazıyı ödevine kendi yazısı gibi koydu. Yazarın adını da yazmadı. Bu davranışın adı nedir?",
+   "secenekler": [
+    "Dipnot",
+    "Görüşme",
+    "İntihal"
+   ],
+   "dogru": 2,
+   "ipucu": "Elif kimin emeğini kullandı?",
+   "aciklama": "Kaynağın belirtilmemesi, bilgi hırsızlığı olan intihaldir. (s. 138)",
+   "kavram": "Kaynakça ve İntihal"
+  },
+  {
+   "soru": "Bir şehirde hava çok kirlendi. Bu neden toplumsal bir sorundur?",
+   "secenekler": [
+    "Şehirdeki çok sayıda insanı etkilediği için",
+    "Bir kişi yüzünden çıktığı için",
+    "Hemen geçeceği için"
+   ],
+   "dogru": 0,
+   "ipucu": "Kirli havayı kimler soluyor?",
+   "aciklama": "Toplumsal sorunlar toplumun büyük kısmını etkiler. (s. 137)",
+   "kavram": "Toplumsal Sorun"
+  },
+  {
+   "soru": "Ödevinde bir kitaptan cümle kullandın. Dürüst davranmak için ne yapmalısın?",
+   "secenekler": [
+    "Bunu herkesten saklamalısın",
+    "Kitabı kaynak olarak yazmalısın",
+    "Yazarın adını silmelisin"
+   ],
+   "dogru": 1,
+   "ipucu": "Okuyan kişi cümlenin kime ait olduğunu nasıl anlar?",
+   "aciklama": "Kullanılan bilgilerin kaynakları mutlaka belirtilir. (s. 138)",
+   "kavram": "Kaynakça ve İntihal"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

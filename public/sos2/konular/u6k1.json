@@ -1,0 +1,254 @@
+{
+ "id": "u6k1",
+ "unite": "6. Öğrenme Alanı: Teknoloji ve Sosyal Bilimler",
+ "baslik": "Bilim, Teknoloji ve Gelecek",
+ "sayfalar": "s. 118–124",
+ "giris": "Gözle görülemeyecek kadar küçük robotlar, kendi kendine yanan sokak lambaları… Bu konuda bilim ve teknolojinin hayatımızı nasıl değiştirdiğini göreceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Bilim",
+   "renk": "#1d6fa3",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(44 100) scale(1.35)'><path d='M0,-30 L-14,0 M0,-30 L14,0 M0,-30 V0' stroke='#8a5a2e' stroke-width='3.5' stroke-linecap='round'/><g transform='translate(0 -32) rotate(-32)'><rect x='-24' y='-6' width='40' height='12' rx='2' fill='#4f7cff' stroke='#1b2340' stroke-width='1.2'/><rect x='16' y='-8' width='14' height='16' rx='2' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.2'/><rect x='-31' y='-4' width='8' height='8' fill='#ffd166' stroke='#1b2340'/></g></g><g transform='translate(92 102) scale(0.95)'><path d='M-6,-40 H6 V-26 L18,-4 Q19,0 14,0 H-14 Q-19,0 -18,-4 L-6,-26 Z' fill='#e8f3ff' fill-opacity='.75' stroke='#1b2340' stroke-width='1.4'/><path d='M-11,-16 H11 L17,-4 Q18,-1 14,-1 H-14 Q-18,-1 -17,-4 Z' fill='#6fe0b0'/><rect x='-8' y='-43' width='16' height='5' rx='2' fill='#c9d3f2' stroke='#1b2340'/><circle cx='-3' cy='-8' r='2.5' fill='#fff' fill-opacity='.8'/><circle cx='5' cy='-11' r='1.8' fill='#fff' fill-opacity='.8'/></g></svg>",
+   "aciklama": "Evreni, doğayı ve olayları deney, gözlem ve araştırmayla inceler.",
+   "ek": "Bilim yeni bilgiler üretir. İnsanlar çevrelerini anlamak için bilimden yararlanır.",
+   "akilda": "Deney, gözlem, araştırma",
+   "soru": {
+    "soru": "Bilim olayları nasıl inceler?",
+    "secenekler": [
+     "Deney ve gözlemle",
+     "Ezberleyerek",
+     "Söylentilerle"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Bilim; deney, gözlem ve araştırma yöntemleriyle inceler. (s. 118)"
+   }
+  },
+  {
+   "ad": "Teknoloji",
+   "renk": "#8a6d1f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(44 100) scale(1.05)'><rect x='-34' y='-40' width='46' height='40' rx='4' fill='#7d9bff' stroke='#1b2340' stroke-width='1.3'/><path d='M-28,-40 L-34,-58 H4 L-2,-40 Z' fill='#c9d3f2' stroke='#1b2340'/><path d='M12,-26 H26 V-16' stroke='#5c677d' stroke-width='6' fill='none'/><rect x='-26' y='-32' width='20' height='12' fill='#cfe6ff' stroke='#1b2340' stroke-width='.8'/><g transform='translate(-4 -10) scale(1)'><rect x='-1.2' y='-7.9' width='2.4' height='3.0' fill='#ffd166' stroke='#1b2340' stroke-width='.8' transform='rotate(0)'/><rect x='-1.2' y='-7.9' width='2.4' height='3.0' fill='#ffd166' stroke='#1b2340' stroke-width='.8' transform='rotate(45)'/><rect x='-1.2' y='-7.9' width='2.4' height='3.0' fill='#ffd166' stroke='#1b2340' stroke-width='.8' transform='rotate(90)'/><rect x='-1.2' y='-7.9' width='2.4' height='3.0' fill='#ffd166' stroke='#1b2340' stroke-width='.8' transform='rotate(135)'/><rect x='-1.2' y='-7.9' width='2.4' height='3.0' fill='#ffd166' stroke='#1b2340' stroke-width='.8' transform='rotate(180)'/><rect x='-1.2' y='-7.9' width='2.4' height='3.0' fill='#ffd166' stroke='#1b2340' stroke-width='.8' transform='rotate(225)'/><rect x='-1.2' y='-7.9' width='2.4' height='3.0' fill='#ffd166' stroke='#1b2340' stroke-width='.8' transform='rotate(270)'/><rect x='-1.2' y='-7.9' width='2.4' height='3.0' fill='#ffd166' stroke='#1b2340' stroke-width='.8' transform='rotate(315)'/><circle r='6' fill='#ffd166' stroke='#1b2340' stroke-width='1.2'/><circle r='2.4' fill='#1b2340'/></g><rect x='10' y='-3' width='32' height='4' fill='#5c677d'/></g><g transform='translate(94 100) scale(1.15)'><rect x='-13' y='-46' width='26' height='46' rx='4' fill='#24305a' stroke='#c9d3f2' stroke-width='2'/><rect x='-10' y='-40' width='20' height='32' fill='#9fd8ff'/><circle cy='-4' r='1.8' fill='#c9d3f2'/></g></svg>",
+   "aciklama": "İhtiyaçları daha kolay karşılamak için araç, makine ve yöntem geliştirmektir.",
+   "ek": "Teknoloji, bilimin bilgisini günlük hayata uygular. İkisi birbirini tamamlar.",
+   "akilda": "Bilgiyi araca dönüştürür",
+   "soru": {
+    "soru": "Teknoloji, bilimin bilgisini nereye uygular?",
+    "secenekler": [
+     "Yalnız müzelere",
+     "Günlük hayata",
+     "Yalnız kitaplara"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Bilim yeni bilgiler üretir, teknoloji bunları günlük hayata uygular. (s. 118)"
+   }
+  },
+  {
+   "ad": "İletişim ve Ulaşım",
+   "renk": "#2e6f8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 36) scale(1.05)'><g transform='rotate(-25)'><rect x='-9' y='-12' width='18' height='24' rx='2' fill='#ffd98a' stroke='#1b2340' stroke-width='1.2'/><path d='M-34,-8 H-12 V8 H-34 Z M12,-8 H34 V8 H12 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1.2'/><path d='M-27,-8 V8 M-19,-8 V8 M19,-8 V8 M27,-8 V8 M-12,0 H-9 M9,0 H12' stroke='#1b2340'/><path d='M-6,12 Q0,20 6,12' fill='#eef1f8' stroke='#1b2340'/></g></g><g transform='translate(60 86) scale(0.95)'><path d='M-46,-4 L-52,-22 H-40 L-28,-6 Z' fill='#e0565b' stroke='#1b2340'/><path d='M-48,-4 Q-20,-12 10,-12 H30 Q44,-10 44,0 Q44,8 30,9 H4 Q-24,8 -48,2 Z' fill='#e8eefc' stroke='#1b2340' stroke-width='1.3'/><path d='M-4,-12 Q2,-24 14,-23 L20,-12 Z' fill='#9fd8ff' stroke='#1b2340'/><path d='M-18,1 H22 L14,8 H-12 Z' fill='#e0565b' stroke='#1b2340'/><path d='M12,9 L8,18 M20,9 L24,18' stroke='#1b2340' stroke-width='2'/><circle cx='16' cy='20' r='5' fill='#2d2d3a'/><circle cx='46' cy='0' r='3.5' fill='#ffd166' stroke='#1b2340'/><path d='M47,-17 V17' stroke='#c9d3f2' stroke-width='3.5' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Uydular ve genel ağ sayesinde dünyanın her yeriyle hızla haberleşiriz.",
+   "ek": "Uçak ve hızlı tren yolculuğu kolaylaştırır. Kültürler birbirini daha çok etkiler.",
+   "akilda": "Haberleşme ve yolculuk hızlandı",
+   "soru": {
+    "soru": "Uçak ve hızlı tren neyi kolaylaştırır?",
+    "secenekler": [
+     "Yemek pişirmeyi",
+     "Ders çalışmayı",
+     "Yolculuğu"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Modern ulaşım araçları yolculuğu daha kolay ve konforlu yapar. (s. 118)"
+   }
+  },
+  {
+   "ad": "Nanobot",
+   "renk": "#a3543c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 56) scale(2.1)'><path d='M-9,-6 L-17,-12 M-10,2 L-19,3 M-7,8 L-13,15 M9,-6 L17,-12 M10,2 L19,3 M7,8 L13,15' stroke='#3d4660' stroke-width='2.4' stroke-linecap='round'/><circle r='11' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.3'/><circle cx='-4' cy='-3' r='2.2' fill='#1b2340'/><circle cx='4' cy='-3' r='2.2' fill='#1b2340'/><g transform='translate(0 5)'><rect x='-6' y='-2.6' width='12' height='5.2' rx='2.6' fill='#fff' stroke='#1b2340' stroke-width='.7'/><path d='M0,-2.6 H3.4 a2.6,2.6 0 0 1 0,5.2 H0 Z' fill='#e0565b'/></g></g><g transform='translate(60 102) scale(0.9)'><g transform='translate(0 0) scale(1)'><rect x='-20' y='-9' width='40' height='18' rx='9' fill='#fff' stroke='#1b2340' stroke-width='1.4'/><path d='M0,-9 H11 a9,9 0 0 1 0,18 H0 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1.4'/></g></g></svg>",
+   "aciklama": "Gözle görülemeyecek kadar küçük robotlardır.",
+   "ek": "Vücutta zor ulaşılan yerlere ilaç taşımaları amaçlanıyor.",
+   "akilda": "Minicik robot",
+   "soru": {
+    "soru": "Nanobotların neyi taşıması amaçlanıyor?",
+    "secenekler": [
+     "Suyu",
+     "İlacı",
+     "Kitabı"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Bu robotların vücudun çeşitli bölgelerine ilaç taşıması amaçlanıyor. (s. 119)"
+   }
+  },
+  {
+   "ad": "Yapay Zekâ",
+   "renk": "#a8429a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(42 98) scale(1)'><rect x='-30' y='-50' width='60' height='40' rx='4' fill='#24305a' stroke='#c9d3f2' stroke-width='3'/><path d='M-8,-9 L-11,0 H11 L8,-9 Z' fill='#9aa4b8' stroke='#1b2340' stroke-width='.8'/><text x='0' y='-24' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>A → B</text></g><g transform='translate(92 98) scale(1.1)'><rect x='-14' y='-26' width='28' height='22' rx='5' fill='#7d9bff' stroke='#1b2340' stroke-width='1.2'/><rect x='-11' y='-46' width='22' height='17' rx='5' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.2'/><circle cx='-4.5' cy='-38' r='2.4' fill='#1b2340'/><circle cx='4.5' cy='-38' r='2.4' fill='#1b2340'/><path d='M0,-46 V-53' stroke='#1b2340' stroke-width='2'/><circle cy='-54' r='3' fill='#ffd166'/><path d='M-14,-20 L-22,-12 M14,-20 L22,-12 M-7,-4 V0 M7,-4 V0' stroke='#1b2340' stroke-width='3.5' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Bilgisayarların ve robotların, akıllı varlıkların yapabildiği görevleri yapmasıdır.",
+   "ek": "Çok sayıda veriyi hızla kullanır. Dil çevirir, yol bulur, sağlık hizmetlerine yardım eder.",
+   "akilda": "Veriyle iş gören makine",
+   "soru": {
+    "soru": "Yapay zekâ neyi hızla kullanır?",
+    "secenekler": [
+     "Verileri",
+     "Kâğıtları",
+     "Boyaları"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Yapay zekâ, daha fazla veriyi kullanarak görevleri çok hızlı yapar. (s. 119)"
+   }
+  },
+  {
+   "ad": "Nesnelerin İnterneti",
+   "renk": "#5a4a9c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 42) scale(0.95)'><path d='M-28,12 Q-42,10 -38,-3 Q-36,-14 -23,-12 Q-17,-28 1,-24 Q15,-26 20,-12 Q38,-14 38,1 Q38,12 26,12 Z' fill='#e8eefc' stroke='#5c6aa0' stroke-width='1.5'/></g><path d='M34,56 V68 M60,56 V68 M86,56 V68' stroke='#ffd166' stroke-width='3' stroke-dasharray='4 3'/><g transform='translate(30 108) scale(0.8)'><rect x='-13' y='-46' width='26' height='46' rx='4' fill='#24305a' stroke='#c9d3f2' stroke-width='2'/><rect x='-10' y='-40' width='20' height='32' fill='#9fd8ff'/><circle cy='-4' r='1.8' fill='#c9d3f2'/></g><g transform='translate(60 108) scale(0.8)'><rect x='-8' y='-46' width='16' height='46' rx='4' fill='#e08a3a' stroke='#1b2340'/><rect x='-13' y='-35' width='26' height='24' rx='6' fill='#24305a' stroke='#c9d3f2' stroke-width='2'/><path d='M0,-29 V-23 H5' stroke='#8fe0b0' stroke-width='2.4' fill='none' stroke-linecap='round'/></g><g transform='translate(91 108) scale(0.8)'><path d='M-18,0 V-46 H18 V-30 H-4 V-8 H18 V0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1.3'/><path d='M2,-30 V-25 H12 V-30' fill='#3d4660'/><path d='M1,-20 H13 L11,-9 H3 Z' fill='#fff' stroke='#1b2340' stroke-width='.9'/><circle cx='-11' cy='-38' r='2.8' fill='#ffd166'/></g></svg>",
+   "aciklama": "Genel ağa bağlı cihazların birbiriyle bilgi alışverişi yaptığı sistemdir.",
+   "ek": "Telefon, saat, araba, hatta kahve makinesi bile bu ağa bağlanabilir.",
+   "akilda": "Birbiriyle konuşan cihazlar",
+   "soru": {
+    "soru": "Bu sistemde cihazlar birbiriyle ne yapar?",
+    "secenekler": [
+     "Yarış",
+     "Bilgi alışverişi",
+     "Para alışverişi"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Cihazların genel ağa bağlı olması bilgi alışverişi yapmalarını sağlar. (s. 120)"
+   }
+  },
+  {
+   "ad": "Akıllı Kent",
+   "renk": "#2e7d4f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 104) scale(0.8)'><rect x='-32' y='-62' width='64' height='62' fill='#f4f6fb' stroke='#1b2340' stroke-width='1.2'/><rect x='-26' y='-36' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.6'/><rect x='-26' y='-20' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.6'/><rect x='15' y='-36' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.6'/><rect x='15' y='-20' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.6'/><circle cy='-46' r='10' fill='#2f9e6e'/><path d='M0,-52 V-40 M-6,-46 H6' stroke='#fff' stroke-width='4'/><rect x='-7' y='-18' width='14' height='18' fill='#6b4a2b'/></g><g transform='translate(66 104) scale(0.85)'><path d='M16,-80 H28 L52,0 H-8 Z' fill='#ffe58a' fill-opacity='.45'/><ellipse cx='22' cy='-79' rx='8' ry='3.5' fill='#fff3b0'/></g><g transform='translate(66 104) scale(0.85)'><path d='M0,0 V-78 Q0,-88 10,-88 H18' stroke='#5c677d' stroke-width='5' fill='none'/><rect x='-6' y='-5' width='12' height='5' fill='#3d4660'/><path d='M12,-88 H32 L28,-80 H16 Z' fill='#c9d3f2' stroke='#1b2340'/></g><g transform='translate(104 104) scale(0.85)'><path d='M0,0 V-46' stroke='#5c677d' stroke-width='5'/><rect x='-11' y='-86' width='22' height='44' rx='5' fill='#24305a' stroke='#c9d3f2' stroke-width='1.6'/><circle cy='-77' r='5' fill='#e0565b'/><circle cy='-64' r='5' fill='#ffd166'/><circle cy='-51' r='5' fill='#57d68d'/></g></svg>",
+   "aciklama": "Ev, yol, otopark ve hastane gibi yerlerinde teknolojiden yararlanan kenttir.",
+   "ek": "Gereksiz enerji tüketimi azalır, ulaşım düzenli olur, yaşam kolaylaşır.",
+   "akilda": "Teknolojiyle düzenlenen şehir",
+   "soru": {
+    "soru": "Akıllı kentte ne azalır?",
+    "secenekler": [
+     "Yeşil alan",
+     "Güvenlik",
+     "Gereksiz enerji tüketimi"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Zaman tasarrufu sağlanır, gereksiz enerji tüketimi azalır. (s. 120)"
+   }
+  }
+ ],
+ "biliyorMusun": [
+  "Türkiye'nin insansız uçağı ANKA 3'ün kuyruğu yoktur. Bu sayede radarlar onu zor fark eder, uçak da yakıtı daha verimli kullanır. (s. 119)"
+ ],
+ "akildaKalsin": [
+  "Bilim, yeni bilgiler üretir.",
+  "Teknoloji, bilgiyi günlük hayata uygular.",
+  "Nanobotlar çok küçük robotlardır.",
+  "Yapay zekâ, çok veriyi hızla kullanır.",
+  "Birbirine bağlı cihazlar nesnelerin internetini oluşturur.",
+  "Akıllı kent, enerjiyi verimli kullanır."
+ ],
+ "sorular": [
+  {
+   "soru": "Bir ekip, deney yaparak bir malzemenin ısıyı geçirmediğini buldu. Bu çalışma hangisine örnektir?",
+   "secenekler": [
+    "Bilim",
+    "Ulaşım",
+    "Akıllı kent"
+   ],
+   "dogru": 0,
+   "ipucu": "Ekip bir araç mı yaptı, yoksa yeni bir bilgi mi buldu?",
+   "aciklama": "Bilim, deney ve gözlemle yeni bilgiler ortaya koyar. (s. 118)",
+   "kavram": "Bilim"
+  },
+  {
+   "soru": "Hangisi teknolojinin ürünüdür?",
+   "secenekler": [
+    "Yağmur bulutu",
+    "Çamaşır makinesi",
+    "Deniz dalgası"
+   ],
+   "dogru": 1,
+   "ipucu": "Hangisi doğada kendiliğinden bulunmaz?",
+   "aciklama": "Teknoloji, bilimsel bilgiden yararlanıp yaşamı kolaylaştıran ürünler ortaya koyar. (s. 118)",
+   "kavram": "Teknoloji"
+  },
+  {
+   "soru": "Kolundaki saat adımlarını sayıyor, sayıyı kendiliğinden telefonuna gönderiyor. Bu hangisine örnektir?",
+   "secenekler": [
+    "Nanobota",
+    "Hızlı trene",
+    "Nesnelerin internetine"
+   ],
+   "dogru": 2,
+   "ipucu": "Burada kim kiminle haberleşiyor?",
+   "aciklama": "Birbirine bağlı cihazların oluşturduğu sisteme nesnelerin interneti denir. (s. 120)",
+   "kavram": "Nesnelerin İnterneti"
+  },
+  {
+   "soru": "Şehrin girişindeki tabelada hangi otoparkta kaç boş yer olduğu yazıyor. Bu sistem nerenin özelliğidir?",
+   "secenekler": [
+    "Akıllı kentin",
+    "Eski çağ kentinin",
+    "Uzay aracının"
+   ],
+   "dogru": 0,
+   "ipucu": "Otopark bilgisini tabelaya kim gönderiyor olabilir?",
+   "aciklama": "Akıllı kentte otopark gibi yapılarda teknolojiden yararlanılır. (s. 120)",
+   "kavram": "Akıllı Kent"
+  },
+  {
+   "soru": "Doktorların doğrudan ulaşması riskli bir bölge var. Gelecekte bu bölgeye tedaviyi hangisi götürebilir?",
+   "secenekler": [
+    "Hızlı tren",
+    "Nanobot",
+    "Akıllı saat"
+   ],
+   "dogru": 1,
+   "ipucu": "Hangisi vücudun içinde hareket edebilecek boyda?",
+   "aciklama": "Nanobotların zor ulaşılan yerlere ilaç taşıması amaçlanıyor. (s. 119)",
+   "kavram": "Nanobot"
+  },
+  {
+   "soru": "Turist, telefonuna kendi dilinde konuştu. Telefon söylediklerini hemen Türkçeye çevirdi. Bunu ne sağladı?",
+   "secenekler": [
+    "Teleskop",
+    "Sokak lambası",
+    "Yapay zekâ"
+   ],
+   "dogru": 2,
+   "ipucu": "Bu işi eskiden kim yapardı?",
+   "aciklama": "Dil çevirileri yapay zekânın kullanım alanlarındandır. (s. 119)",
+   "kavram": "Yapay Zekâ"
+  },
+  {
+   "soru": "Dağ köyüne uydu bağlantısı geldi. Köylüler artık neyi daha kolay yapar?",
+   "secenekler": [
+    "Uzaktaki yakınlarıyla görüşmeyi",
+    "Dağa tırmanmayı",
+    "Tarlayı sürmeyi"
+   ],
+   "dogru": 0,
+   "ipucu": "Uydu gökyüzünden neyi iletir?",
+   "aciklama": "Uydular, dünyanın farklı bölgeleriyle hızlı bağlantı sağlar. (s. 118)",
+   "kavram": "İletişim ve Ulaşım"
+  },
+  {
+   "soru": "Deniz, bitkilerin neden pencereye doğru eğildiğini merak etti. Bilim insanı gibi davranmak için ne yapmalı?",
+   "secenekler": [
+    "İlk aklına geleni doğru saymalı",
+    "Bir bitkiyi pencereye, birini uzağa koyup izlemeli",
+    "Merakından vazgeçmeli"
+   ],
+   "dogru": 1,
+   "ipucu": "Cevaptan nasıl emin olabilir?",
+   "aciklama": "Bilim; deney, gözlem ve araştırmaya dayanır. (s. 118)",
+   "kavram": "Bilim"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
