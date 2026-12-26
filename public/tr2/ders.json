@@ -1,0 +1,436 @@
+{
+ "kod": "tr2",
+ "ders": "Türkçe",
+ "sinif": "7. Sınıf",
+ "donem": "2. Dönem",
+ "animasyon": true,
+ "gorunum": "hizli",
+ "okuPilot": true,
+ "olumsuzVurgu": true,
+ "tema": {
+  "ad": "tr",
+  "desen": "harf",
+  "font": "Andika:wght@400;700"
+ },
+ "bot": {
+  "ad": "Hece",
+  "dugme": "Hece'ye sor",
+  "svg": "<svg viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Hece'><circle cx='32' cy='32' r='32' fill='#c99a06'/><ellipse cx='20' cy='19' rx='9' ry='12' fill='#eaf6ff' opacity='.9' transform='rotate(-25 20 19)'/><ellipse cx='44' cy='19' rx='9' ry='12' fill='#eaf6ff' opacity='.9' transform='rotate(25 44 19)'/><ellipse cx='32' cy='38' rx='17' ry='15' fill='#ffd23f'/><path d='M17 34 h30 M16 41 h32 M19 48 h26' stroke='#3a2a12' stroke-width='4' stroke-linecap='round'/><circle cx='32' cy='24' r='11' fill='#ffd23f'/><path d='M27 14 q-3 -6 -7 -7 M37 14 q3 -6 7 -7' stroke='#3a2a12' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='20' cy='7' r='2.2' fill='#3a2a12'/><circle cx='44' cy='7' r='2.2' fill='#3a2a12'/><circle cx='28' cy='23' r='2.4' fill='#3a2a12'/><circle cx='36' cy='23' r='2.4' fill='#3a2a12'/><circle cx='28.7' cy='22.3' r='.8' fill='#fff'/><circle cx='36.7' cy='22.3' r='.8' fill='#fff'/><path d='M28.5 28 q3.5 2.6 7 0' stroke='#3a2a12' stroke-width='1.8' fill='none' stroke-linecap='round'/><rect x='21' y='50' width='22' height='9' rx='4.5' fill='#3a2a12'/><text x='32' y='57.4' text-anchor='middle' font-family='Baloo 2, sans-serif' font-weight='800' font-size='8' fill='#ffd23f'>he-ce</text></svg>",
+  "karsilama": "Vız vız! Ben Hece, Türkçe robotuyum. Şu an \"{konu}\" konusundayız. Hangi kelimede ya da soruda takıldın?",
+  "oneriler": [
+   "Bu konuyu bana kısaca anlat",
+   "Bir örnekle açıklar mısın?",
+   "Bana kısa bir paragraf sorusu sor",
+   "Bu soruyu adım adım çözelim"
+  ],
+  "ekTalimat": "Bu bir Türkçe dersi; öğrenci uzun paragraflarda ve dolaylı anlatılan sorularda zorlanıyor. Kitaptaki terim ve kurallara sadık kal; açıklarken kısa, kendi yazdığın örnek cümleler kullan. Kitaptaki okuma metinlerini ve şiirleri bütün olarak yazma; gerekirse bir iki cümle alıntıla. Paragraf ve anlam sorularında cevabı hemen verme; her zaman aynı 4 adımı sırayla sor: 1) Soru ne istiyor? (soru kökünü oku, 'değildir, çıkarılamaz' gibi olumsuz kökleri fark et) 2) Anahtar kelime ne? 3) Kanıt nerede? (metinde cevabı destekleyen cümle) 4) Şıkları ele (metinde yazan / metinden çıkarılabilen / metinde olmayan). Öğrencinin cevabını bu adımlara göre yönlendir; en fazla 4 kısa, numaralı adım yaz. Kelime anlamı sorularında önce cümlenin bağlamına baktır, sonra tahmin ettir. Yanlış cevapta nedenini nazikçe, kısaca göster ve tekrar denemesini iste."
+ },
+ "uniteler": [
+  {
+   "ad": "4. Tema: Türk Sanatı",
+   "no": 4,
+   "konular": [
+    {
+     "id": "u4k1",
+     "baslik": "Metnin Ana Fikri ve İçindeki Problem",
+     "sayfalar": "s. 12–17",
+     "kaynakSayfalar": [
+      [
+       12,
+       17
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u4k2",
+     "baslik": "Sınıflandırma ve Karşılaştırma",
+     "sayfalar": "s. 18–21, 24–27, 40, 61",
+     "kaynakSayfalar": [
+      [
+       18,
+       21
+      ],
+      [
+       24,
+       27
+      ],
+      [
+       40,
+       40
+      ],
+      [
+       61,
+       61
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u4k3",
+     "baslik": "Tartışma Paragrafı",
+     "sayfalar": "s. 32–36",
+     "kaynakSayfalar": [
+      [
+       32,
+       36
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u4k4",
+     "baslik": "Noktalama: Cümlenin İçindeki İşaretler",
+     "sayfalar": "s. 44",
+     "kaynakSayfalar": [
+      [
+       44,
+       44
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u4k5",
+     "baslik": "Zıtlık Bildiren Sözler",
+     "sayfalar": "s. 44–45",
+     "kaynakSayfalar": [
+      [
+       44,
+       45
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u4k6",
+     "baslik": "Süleymaniye: Şiirde Duygu ve Söz Sanatı",
+     "sayfalar": "s. 47–51",
+     "kaynakSayfalar": [
+      [
+       47,
+       51
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u4k7",
+     "baslik": "Problem-Çözüm Metin Yapısı",
+     "sayfalar": "s. 52–56",
+     "kaynakSayfalar": [
+      [
+       52,
+       56
+      ]
+     ],
+     "hazir": false
+    }
+   ]
+  },
+  {
+   "ad": "5. Tema: Okuma Kültürü",
+   "no": 5,
+   "konular": [
+    {
+     "id": "u5k1",
+     "baslik": "Önemli Bilgi, Bölümler ve Özet",
+     "sayfalar": "s. 68–72, 84, 94–95",
+     "kaynakSayfalar": [
+      [
+       68,
+       72
+      ],
+      [
+       84,
+       84
+      ],
+      [
+       94,
+       95
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k2",
+     "baslik": "Zarflar 1: Durum ve Zaman",
+     "sayfalar": "s. 73",
+     "kaynakSayfalar": [
+      [
+       73,
+       73
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k3",
+     "baslik": "Zarflar 2: Miktar, Yer-Yön ve Soru",
+     "sayfalar": "s. 73",
+     "kaynakSayfalar": [
+      [
+       73,
+       73
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k4",
+     "baslik": "Eleştirel Bakış ve Eleştiri Yazısı",
+     "sayfalar": "s. 74–78, 83, 86–87, 107, 110–112",
+     "kaynakSayfalar": [
+      [
+       74,
+       78
+      ],
+      [
+       83,
+       83
+      ],
+      [
+       86,
+       87
+      ],
+      [
+       107,
+       107
+      ],
+      [
+       110,
+       112
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k5",
+     "baslik": "Kitap ile E-Kitap: Anlatıcı ve Bakış Açısı",
+     "sayfalar": "s. 79–85, 88",
+     "kaynakSayfalar": [
+      [
+       79,
+       85
+      ],
+      [
+       88,
+       88
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k6",
+     "baslik": "Metin ve Tablodan Sonuç Çıkarma",
+     "sayfalar": "s. 96–97",
+     "kaynakSayfalar": [
+      [
+       96,
+       97
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k7",
+     "baslik": "Sayıların Yazımı",
+     "sayfalar": "s. 98",
+     "kaynakSayfalar": [
+      [
+       98,
+       98
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k8",
+     "baslik": "Kitaplarla Kurulan Dostluk: Şiirin Biçimi",
+     "sayfalar": "s. 100–103",
+     "kaynakSayfalar": [
+      [
+       100,
+       103
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k9",
+     "baslik": "İstek Bildiren Sözler",
+     "sayfalar": "s. 104",
+     "kaynakSayfalar": [
+      [
+       104,
+       104
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k10",
+     "baslik": "Tırnak, Yay Ayraç ve Köşeli Ayraç",
+     "sayfalar": "s. 105–106",
+     "kaynakSayfalar": [
+      [
+       105,
+       106
+      ]
+     ],
+     "hazir": false
+    }
+   ]
+  },
+  {
+   "ad": "6. Tema: Hak ve Sorumluluklar",
+   "no": 6,
+   "konular": [
+    {
+     "id": "u6k1",
+     "baslik": "Kutadgu Bilig: Simgeler ve Benzetmeler",
+     "sayfalar": "s. 118–123",
+     "kaynakSayfalar": [
+      [
+       118,
+       123
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u6k2",
+     "baslik": "İkilemelerin Cümleye Kattığı Anlam",
+     "sayfalar": "s. 126, 163",
+     "kaynakSayfalar": [
+      [
+       126,
+       126
+      ],
+      [
+       163,
+       163
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u6k3",
+     "baslik": "Sınırlama Bildiren Sözler",
+     "sayfalar": "s. 127",
+     "kaynakSayfalar": [
+      [
+       127,
+       127
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u6k4",
+     "baslik": "Siyah İnci: Hikâye Unsurları ve Niyet",
+     "sayfalar": "s. 130–134, 144",
+     "kaynakSayfalar": [
+      [
+       130,
+       134
+      ],
+      [
+       144,
+       144
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u6k5",
+     "baslik": "Hak, Sorumluluk, Eşitlik ve Adalet",
+     "sayfalar": "s. 135, 138, 141, 152",
+     "kaynakSayfalar": [
+      [
+       135,
+       135
+      ],
+      [
+       138,
+       138
+      ],
+      [
+       141,
+       141
+      ],
+      [
+       152,
+       152
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u6k6",
+     "baslik": "Afişi ve Çoklu Ortamı Okumak",
+     "sayfalar": "s. 28–29, 136, 153, 156, 161–162",
+     "kaynakSayfalar": [
+      [
+       28,
+       29
+      ],
+      [
+       136,
+       136
+      ],
+      [
+       153,
+       153
+      ],
+      [
+       156,
+       156
+      ],
+      [
+       161,
+       162
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u6k7",
+     "baslik": "Üç Soru: Olay Örgüsü ve Mesaj",
+     "sayfalar": "s. 148–151, 154",
+     "kaynakSayfalar": [
+      [
+       148,
+       151
+      ],
+      [
+       154,
+       154
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u6k8",
+     "baslik": "Noktalama Turu",
+     "sayfalar": "s. 44, 105, 157",
+     "kaynakSayfalar": [
+      [
+       44,
+       44
+      ],
+      [
+       105,
+       105
+      ],
+      [
+       157,
+       157
+      ]
+     ],
+     "hazir": false
+    }
+   ]
+  }
+ ]
+}

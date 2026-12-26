@@ -1,0 +1,326 @@
+{
+ "id": "u4k1",
+ "unite": "4. Tema: Türk Sanatı",
+ "baslik": "Metnin Ana Fikri ve İçindeki Problem",
+ "sayfalar": "s. 12–17",
+ "giris": "Anadolu'da kilim bir yazı gibi okunurmuş. Bu konuda kilim metninin ana fikrini bulacağız. Sonra metindeki problemi ve çözüm yollarını düşüneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Kilimin Dili",
+   "renk": "#c0453f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(42 86) scale(1)'><path d='M-20,-62 v-5 M-20,0 v5' stroke='#f3dfb0' stroke-width='2'/><path d='M-12,-62 v-5 M-12,0 v5' stroke='#f3dfb0' stroke-width='2'/><path d='M-4,-62 v-5 M-4,0 v5' stroke='#f3dfb0' stroke-width='2'/><path d='M4,-62 v-5 M4,0 v5' stroke='#f3dfb0' stroke-width='2'/><path d='M12,-62 v-5 M12,0 v5' stroke='#f3dfb0' stroke-width='2'/><path d='M20,-62 v-5 M20,0 v5' stroke='#f3dfb0' stroke-width='2'/><rect x='-24' y='-62' width='48' height='62' fill='#b8323a' stroke='#1b2340' stroke-width='1.3'/><path d='M-18,-62 V0 M18,-62 V0' stroke='#24406e' stroke-width='4'/><path d='M0,-55 L12,-46 L0,-37 L-12,-46 Z' fill='#ffd166'/><path d='M0,-50 L5,-46 L0,-42 L-5,-46 Z' fill='#f3dfb0'/><path d='M0,-40 L12,-31 L0,-22 L-12,-31 Z' fill='#2f9e6e'/><path d='M0,-35 L5,-31 L0,-27 L-5,-31 Z' fill='#f3dfb0'/><path d='M0,-25 L12,-16 L0,-7 L-12,-16 Z' fill='#ffd166'/><path d='M0,-20 L5,-16 L0,-12 L-5,-16 Z' fill='#f3dfb0'/></g><g transform='translate(88 56) scale(1)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#fff' stroke='#1b2340' stroke-width='1.2'/><text x='0' y='-15' text-anchor='middle' fill='#e0565b' font-size='17' font-weight='700'>♥</text></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>okunur</text></svg>",
+   "aciklama": "Anadolu kadını, duygularını kilime dokur. Kilimin dilini bilen, onu kitap gibi okur.",
+   "ek": "Bu yüzden kilim bazen bir mektup, bazen bir dilekçe olur.",
+   "akilda": "Duyguyu anlatan dokuma",
+   "soru": {
+    "soru": "Kilim neden mektuba benzetilir?",
+    "secenekler": [
+     "Zarfa konup gönderildiği için",
+     "Dokuyanın duygusunu anlattığı için",
+     "Üzerine harfler yazıldığı için"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Kilim, dokuyanın duygusunu renk ve desenle anlatır. Dilinden anlayan onu okur. (s. 12, 14)"
+   }
+  },
+  {
+   "ad": "Renklerin Seçimi",
+   "renk": "#2f7fb8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='26' cy='46' r='13' fill='#2f9e6e' stroke='#fff' stroke-width='2'/><circle cx='60' cy='46' r='13' fill='#c0392b' stroke='#fff' stroke-width='2'/><circle cx='94' cy='46' r='13' fill='#e0b020' stroke='#fff' stroke-width='2'/><path d='M26,62 V86 M60,62 V86 M94,62 V86' stroke='#9fb0ff' stroke-width='3' stroke-dasharray='4 4'/><path d='M18,92 H102' stroke='#b8323a' stroke-width='10' stroke-linecap='round'/><text x='60' y='114' text-anchor='middle' fill='#ffd166' font-size='12' font-weight='700'>bitkiden kilime</text></svg>",
+   "aciklama": "Kilimde renkler ve desenler rastgele seçilmez. Her yörenin kendine özgü kilimi vardır.",
+   "ek": "Boyalar bitkilerden çıkarılır: yeşil naneden, siyah sumaktan, kırmızı kızılçam kabuğundan.",
+   "akilda": "Rastgele değildir",
+   "soru": {
+    "soru": "Kilimdeki yeşil boya hangi bitkiden çıkarılır?",
+    "secenekler": [
+     "Sumaktan",
+     "Kızılçam kabuğundan",
+     "Naneden"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Yeşil renk naneden elde edilir. (s. 14)"
+   }
+  },
+  {
+   "ad": "Küçük Sorulardan Ana Fikre",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12' y='18' width='28' height='26' rx='5' fill='#8fd0ff'/><text x='26' y='37' text-anchor='middle' fill='#1b2340' font-size='18' font-weight='700'>?</text><rect x='46' y='18' width='28' height='26' rx='5' fill='#ffd9a0'/><text x='60' y='37' text-anchor='middle' fill='#1b2340' font-size='18' font-weight='700'>?</text><rect x='80' y='18' width='28' height='26' rx='5' fill='#b6f0c8'/><text x='94' y='37' text-anchor='middle' fill='#1b2340' font-size='18' font-weight='700'>?</text><path d='M26,48 L45.6,65.9' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M50,70 L39.3,67.4 L46.4,59.6 Z' fill='#ffd166'/><path d='M60,48 L60.0,64.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M60,70 L54.7,60.3 L65.3,60.3 Z' fill='#ffd166'/><path d='M94,48 L74.4,65.9' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M70,70 L73.6,59.6 L80.7,67.4 Z' fill='#ffd166'/><rect x='22' y='74' width='76' height='30' rx='5' fill='#ffd166'/><text x='60' y='94' text-anchor='middle' fill='#1b2340' font-size='15' font-weight='700'>ana fikir</text></svg>",
+   "aciklama": "Ana fikri bulmak için metne küçük sorular sorarız. Cevapları birleştirince ana fikir ortaya çıkar.",
+   "ek": "Kilim metnine üç soru soralım: Kilim ne ifade eder? Renkleri nasıl seçilir? Ne için kullanılır?",
+   "akilda": "Cevapları birleştir",
+   "soru": {
+    "soru": "Metne sorduğumuz küçük soruların cevaplarını ne yaparız?",
+    "secenekler": [
+     "Birleştirip ana fikri buluruz",
+     "En kısasını seçeriz",
+     "Alfabe sırasına koyarız"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Cevaplar bir araya gelince metnin ana fikri belirlenir. (s. 16)"
+   }
+  },
+  {
+   "ad": "Ana Fikrin Kapsamı",
+   "renk": "#7a5ce0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='24' y='16' width='72' height='76' rx='5' fill='#fff'/><path d='M34,30 H86 M34,42 H86 M34,54 H86 M34,66 H86 M34,78 H86' stroke='#8a93ad' stroke-width='4' stroke-linecap='round'/><rect x='17' y='9' width='86' height='90' rx='10' fill='none' stroke='#ffd166' stroke-width='5'/><text x='60' y='114' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>metnin hepsi</text></svg>",
+   "aciklama": "Ana fikir, metnin bütününü kapsar. Yalnız bir bölümü anlatan cümle ana fikir olmaz.",
+   "ek": "“Siyah renk sumaktan çıkarılır.” doğru bir bilgidir. Ama metnin yalnız bir yerini anlatır. (kitap dışı strateji)",
+   "akilda": "Bütünü anlatır",
+   "soru": {
+    "soru": "“Kırmızı boya kızılçam kabuğundan çıkarılır.” Bu cümle neden ana fikir olmaz?",
+    "secenekler": [
+     "Bilgi yanlış olduğu için",
+     "Metnin yalnız bir yerini anlattığı için",
+     "İçinde renk adı geçtiği için"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Bu, doğru bir ayrıntıdır; metnin bütününü anlatmaz. (s. 14)"
+   }
+  },
+  {
+   "ad": "Metindeki Problem",
+   "renk": "#d9822b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(44 96) scale(1)'><g transform='translate(0 0) scale(1.7)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#7a5ce0' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><path d='M78,22 L104,66 H52 Z' fill='#ffd166' stroke='#1b2340' stroke-width='2' transform='translate(4 -4)'/><text x='82' y='56' text-anchor='middle' fill='#1b2340' font-size='30' font-weight='700'>!</text><text x='60' y='113' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>zor durum</text></svg>",
+   "aciklama": "Problem, metindeki bir kişiyi zor durumda bırakan olay ya da durumdur.",
+   "ek": "Kilim metninde kız, istemediği biriyle evlendirilecektir. Çünkü babası söz vermiştir.",
+   "akilda": "Kişiyi zorlayan olay",
+   "soru": {
+    "soru": "Kilimi dokuyan kızın problemi nedir?",
+    "secenekler": [
+     "Kilimi bitirememesi",
+     "Boya bulamaması",
+     "İstemediği biriyle evlendirilecek olması"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartta kilim metninden söz eden cümleyi hatırla.",
+    "aciklama": "Baba söz vermiştir ama kızın gönlü başkasındadır. (s. 13)"
+   }
+  },
+  {
+   "ad": "Neden Problem?",
+   "renk": "#c2487f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14' y='24' width='92' height='26' rx='5' fill='#fff'/><text x='60' y='42' text-anchor='middle' fill='#1b2340' font-size='11.5' font-weight='700'>Bu, problemdir</text><path d='M60,52 L60.0,62.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M60,68 L54.7,58.3 L65.3,58.3 Z' fill='#ffd166'/><rect x='14' y='70' width='92' height='26' rx='5' fill='#ffd166'/><text x='60' y='88' text-anchor='middle' fill='#1b2340' font-size='15' font-weight='700'>çünkü …</text></svg>",
+   "aciklama": "Problemi bulunca nedenini de söyleriz: “Bu, problemdir çünkü …”",
+   "ek": "Kilim metni için şöyle deriz: Bu, problemdir çünkü kızın gönlü başkasındadır.",
+   "akilda": "Çünkü ile açıkla",
+   "soru": {
+    "soru": "Hangisi problemin nedenini açıklıyor?",
+    "secenekler": [
+     "Bu, problemdir çünkü susuz kalan bitkiler kurur.",
+     "Bu, problemdir ve dün ortaya çıktı.",
+     "Problemi hep birlikte konuştuk."
+    ],
+    "dogru": 0,
+    "ipucu": "Kartta tırnak içindeki cümle kalıbını hatırla.",
+    "aciklama": "“Çünkü” sözünden sonra problemin nedeni gelir. (s. 17)"
+   }
+  },
+  {
+   "ad": "Olası Çözümler",
+   "renk": "#1f9e8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='24' cy='46' r='16' fill='#c9d3f2' stroke='#fff' stroke-width='2'/><text x='24' y='52' text-anchor='middle' fill='#1b2340' font-size='17' font-weight='700'>1</text><circle cx='60' cy='46' r='16' fill='#ffd166' stroke='#fff' stroke-width='2'/><text x='60' y='52' text-anchor='middle' fill='#1b2340' font-size='17' font-weight='700'>2</text><circle cx='96' cy='46' r='16' fill='#c9d3f2' stroke='#fff' stroke-width='2'/><text x='96' y='52' text-anchor='middle' fill='#1b2340' font-size='17' font-weight='700'>3</text><circle cx='60' cy='84' r='13' fill='#2f9e6e' stroke='#fff' stroke-width='1.5'/><path d='M54.1,84 l4.5,5.2 l7.8,-9.8' stroke='#fff' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><text x='60' y='114' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>yapılabilen</text></svg>",
+   "aciklama": "Bir problem için birden çok çözüm düşünürüz. Sonra en uygulanabilir olanı seçeriz.",
+   "ek": "Uygulanabilir, gerçekten yapılabilir demektir. Yörük beyi, babaya at ve deve vererek kızı sevdiğiyle evlendirmesini ister.",
+   "akilda": "Yapılabileni seç",
+   "soru": {
+    "soru": "Bir problem için üç çözüm düşündük. Hangisini seçeriz?",
+    "secenekler": [
+     "En uzun anlatılanı",
+     "En uygulanabilir olanı",
+     "Aklımıza ilk geleni"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Çözümler tartışılır, en uygulanabilir olan belirlenir. (s. 17)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Kilim, dokuyanın duygusunu anlatan bir dildir.",
+  "Kilimde renkler ve desenler rastgele seçilmez.",
+  "Küçük soruların cevapları birleşince ana fikir ortaya çıkar.",
+  "Ana fikir, metnin bütününü kapsar.",
+  "Problem, metindeki kişiyi zor durumda bırakan olaydır.",
+  "Çözüm yollarından en uygulanabilir olanı seçilir."
+ ],
+ "sorular": [
+  {
+   "soru": "Yörük beyi, kızı hiç görmeden onun derdini nasıl anladı?",
+   "secenekler": [
+    "Kilimin renk ve desenlerinden",
+    "Kızın yazdığı mektuptan",
+    "Komşuların anlattıklarından"
+   ],
+   "dogru": 0,
+   "ipucu": "Anadolu kadınının duygularını nasıl anlattığını hatırla.",
+   "aciklama": "Bey, çadırın önündeki kilime bakıp kızın gönlünün başkasında olduğunu anlar. (s. 13–14)",
+   "kavram": "Kilimin Dili"
+  },
+  {
+   "soru": "Farklı yörelerden iki kilim birbirine benzemiyor. Bunun sebebi nedir?",
+   "secenekler": [
+    "Birinin yeni, birinin eski olması",
+    "Dokuyanların rastgele renk seçmesi",
+    "Her yörenin kendine özgü kilimi olması"
+   ],
+   "dogru": 2,
+   "ipucu": "Renklerin seçiminden söz eden kartı hatırla.",
+   "aciklama": "Renkler ve desenler geleneğe göre seçilir; her yörenin kendine özgü bir kilimi vardır. (s. 12)",
+   "kavram": "Renklerin Seçimi"
+  },
+  {
+   "soru": "Hangi cümle kilim metninin ana fikri olabilir?",
+   "secenekler": [
+    "Kilim, çadırda yere serilen bir dokumadır.",
+    "Kilim, Anadolu insanının duygularını ve kültürünü anlatır.",
+    "Boyalıkta boya bitkileri yetiştirilir."
+   ],
+   "dogru": 1,
+   "ipucu": "Her cümle için sor: Metnin bütününü mü, bir yerini mi anlatıyor?",
+   "aciklama": "Kilimin anlamı, renklerin seçimi ve kullanımı bu cümlede birleşir. (s. 12–14, 16)",
+   "kavram": "Küçük Sorulardan Ana Fikre"
+  },
+  {
+   "metinBaslik": "Dedemin Yaprağı",
+   "metin": [
+    "Dedem kırk yıldır bakır kap yapar.",
+    "Her kabın kenarına küçük bir yaprak işler.",
+    "Geçen yıl dükkânına yeni bir kapı taktırdı.",
+    "Bence her usta, yaptığı işte kendinden bir iz bırakır."
+   ],
+   "kanit": [
+    3
+   ],
+   "kanitIpucu": "Yazarın kendi düşüncesini söylediği cümleyi ara.",
+   "serit": "Yazarın asıl düşüncesi",
+   "soru": "Bu metnin ana fikri nedir?",
+   "secenekler": [
+    "Usta, eserinde kendinden iz bırakır.",
+    "Bakır kap yapmak uzun sürer.",
+    "Dükkânların kapısı yenilenmelidir."
+   ],
+   "dogru": 0,
+   "ipucu": "Bir ayrıntıyı değil, bütün metni anlatan şıkkı ara.",
+   "aciklama": "Yazar asıl düşüncesini son cümlede söyler. Yaprak süsü bu düşüncenin örneğidir. (s. 16; metin bizim)",
+   "kavram": "Ana Fikrin Kapsamı",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Metnin asıl düşüncesini istiyor.",
+     "Anahtar kelime: ana fikir.",
+     "Kanıt: Yazar hangi cümlede kendi düşüncesini söylüyor?",
+     "Şıkları ele: Yalnız bir ayrıntıyı anlatanları çıkar."
+    ]
+   }
+  },
+  {
+   "metinBaslik": "Sergiden Önce",
+   "metin": [
+    "Ece, okul sergisi için kilden bir vazo yaptı.",
+    "Vazoyu pencerenin önüne koydu.",
+    "Sergiye bir gün kala vazonun çatladığını gördü.",
+    "O sırada arkadaşları salonu süslüyordu."
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Ece'yi üzen olayı anlatan cümleyi ara.",
+   "serit": "Ece'yi zorlayan olay",
+   "soru": "Ece'nin problemi nedir?",
+   "secenekler": [
+    "Sergi salonunun süslenmemiş olması",
+    "Vazoya koyacak çiçek bulamaması",
+    "Vazosunun sergiden önce bozulması"
+   ],
+   "dogru": 2,
+   "ipucu": "Ece'yi zor durumda bırakan olayı düşün.",
+   "aciklama": "Sergiye bir gün kala vazo çatlar; Ece'yi zorlayan olay budur. (s. 17; metin bizim)",
+   "kavram": "Metindeki Problem",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Ece'nin problemini istiyor.",
+     "Anahtar kelime: problem.",
+     "Kanıt: Hangi cümlede Ece'nin işi zorlaşıyor?",
+     "Şıkları ele: Metinde söylenmeyeni ve Ece'yi zorlamayanı çıkar."
+    ]
+   }
+  },
+  {
+   "soru": "Köyün tek çeşmesi kurudu. “Bu, problemdir çünkü …” cümlesi nasıl tamamlanır?",
+   "secenekler": [
+    "köylüler su bulamaz.",
+    "çeşme taştan yapılmıştır.",
+    "köy dağın eteğindedir."
+   ],
+   "dogru": 0,
+   "ipucu": "Çeşmenin kuruması kimi, nasıl zorlar, düşün.",
+   "aciklama": "“Çünkü” sözünden sonra problemin insanları nasıl zorladığı yazılır. (s. 17)",
+   "kavram": "Neden Problem?"
+  },
+  {
+   "soru": "Tiyatro oyununa iki gün kala bir oyuncu hastalandı. En uygulanabilir çözüm hangisi?",
+   "secenekler": [
+    "Yeni bir tiyatro binası yapmak",
+    "Rolü ezbere bilen arkadaşını oynatmak",
+    "İki günde yeni bir oyun yazmak"
+   ],
+   "dogru": 1,
+   "ipucu": "“Uygulanabilir” sözünün anlamını hatırla.",
+   "aciklama": "İki günde gerçekten yapılabilecek olan çözüm seçilir. (s. 17)",
+   "kavram": "Olası Çözümler"
+  },
+  {
+   "soru": "Hangi cümlede bir problem anlatılıyor?",
+   "secenekler": [
+    "Ninem tezgâhın başına oturdu.",
+    "Boyalar gölgede kurutuldu.",
+    "Kilim bitmeden ip tükendi."
+   ],
+   "dogru": 2,
+   "ipucu": "Birini zor durumda bırakan olayı ara.",
+   "aciklama": "İp tükenince kilim yarım kalır; bu, dokuyanı zor durumda bırakır. (s. 17)",
+   "kavram": "Metindeki Problem"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Ana Fikrin Kapsamı": {
+    "ek": "“Siyah renk sumaktan çıkarılır.” doğru bir bilgidir. Ama metnin yalnız bir yerini anlatır.",
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi cümle ana fikir olabilir? Dokun.",
+     "cumle": "{Ustanın önlüğü mavidir.} {+El sanatları geçmişimizi bugüne taşır.} {Tezgâh pencerenin yanındadır.}"
+    }
+   },
+   "Metindeki Problem": {
+    "ara": {
+     "yer": "e",
+     "soru": "Can'ı zor durumda bırakan olay hangisi? Dokun.",
+     "cumle": "{Can sergiye erken geldi.} {+Resminin üstüne su döküldü.} {Duvarda on resim asılıydı.}"
+    }
+   },
+   "Neden Problem?": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi parça nedeni söylüyor? Dokun.",
+     "cumle": "{Boyanın bitmesi} {problemdir} {+çünkü tablo yarım kalır.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 3,
+    "c": "Ana fikir, metnin {bütününü|yalnız ilk cümlesini} kapsar."
+   },
+   {
+    "i": 4,
+    "c": "Problem, metindeki kişiyi {zor durumda bırakan|sevindiren} olaydır."
+   }
+  ]
+ }
+}
