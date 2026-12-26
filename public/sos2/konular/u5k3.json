@@ -1,0 +1,288 @@
+{
+ "id": "u5k3",
+ "unite": "5. Öğrenme Alanı: Hayatımızdaki Ekonomi",
+ "baslik": "Günümüzün Millî Hamleleri",
+ "sayfalar": "s. 83–91",
+ "giris": "Bugün de ülkemiz bilim ve teknolojide yerli üretim yapıyor. Bu konuda gökyüzünden denize, uzaydan yollara uzanan günümüz hamlelerini tanıyacağız.",
+ "kavramlar": [
+  {
+   "ad": "AR-GE ve Yenilikçilik",
+   "renk": "#8a6d1f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(40 48) scale(1.35)'><circle r='15' fill='#cfe6ff' fill-opacity='.45' stroke='#ffd166' stroke-width='4.5'/><path d='M11,11 L23,23' stroke='#ffd166' stroke-width='7' stroke-linecap='round'/></g><g transform='translate(82 76) scale(1.3)'><path d='M-6,-10 Q-6,-16 -11,-21 Q-16,-38 0,-40 Q16,-38 11,-21 Q6,-16 6,-10 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.2'/><rect x='-6' y='-10' width='12' height='9' rx='2' fill='#9aa4b8' stroke='#1b2340'/><path d='M-4,-23 L0,-17 L4,-23' stroke='#a97c00' stroke-width='1.6' fill='none'/></g><g transform='translate(44 94) scale(1)'><rect x='-2.4' y='-15.8' width='4.8' height='6.0' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(0)'/><rect x='-2.4' y='-15.8' width='4.8' height='6.0' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(45)'/><rect x='-2.4' y='-15.8' width='4.8' height='6.0' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(90)'/><rect x='-2.4' y='-15.8' width='4.8' height='6.0' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(135)'/><rect x='-2.4' y='-15.8' width='4.8' height='6.0' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(180)'/><rect x='-2.4' y='-15.8' width='4.8' height='6.0' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(225)'/><rect x='-2.4' y='-15.8' width='4.8' height='6.0' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(270)'/><rect x='-2.4' y='-15.8' width='4.8' height='6.0' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(315)'/><circle r='12' fill='#9fb4d8' stroke='#1b2340' stroke-width='1.2'/><circle r='4.8' fill='#1b2340'/></g></svg>",
+   "aciklama": "AR-GE, araştırma ve geliştirme demektir. Bilgiyi artırmak ve yeni uygulamalar tasarlamak için yapılır.",
+   "ek": "Yenilikçilik ise yeni fikirleri değer üreten sonuçlara dönüştürmektir. KOSGEB ve TÜBİTAK bu çalışmaları destekler.",
+   "akilda": "Araştır, geliştir",
+   "soru": {
+    "soru": "AR-GE ne demektir?",
+    "secenekler": [
+     "Arama ve gezme",
+     "Araştırma ve geliştirme",
+     "Artırma ve genişletme"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "AR-GE, Araştırma Geliştirme sözlerinin kısaltmasıdır. (s. 83)"
+   }
+  },
+  {
+   "ad": "İHA, SİHA ve KAAN",
+   "renk": "#1d6fa3",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(44 38) scale(0.68)'><path d='M-6,-14 L-52,-6 V0 L-6,2 Z M6,-14 L52,-6 V0 L6,2 Z' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.2'/><path d='M-4,18 L-18,30 H18 L4,18 Z' fill='#c9d3f2' stroke='#1b2340'/><path d='M0,-30 Q8,-26 7,-10 L4,26 H-4 L-7,-10 Q-8,-26 0,-30 Z' fill='#eef1f8' stroke='#1b2340' stroke-width='1.2'/><circle cy='-20' r='3.4' fill='#3d4660'/></g><g transform='translate(76 86) scale(0.85)'><path d='M0,-34 Q5,-20 6,-10 L36,12 V18 L8,14 L7,22 L16,30 H-16 L-7,22 L-8,14 L-36,18 V12 L-6,-10 Q-5,-20 0,-34 Z' fill='#8d99b8' stroke='#1b2340' stroke-width='1.3'/><path d='M0,-24 Q4,-16 3,-8 H-3 Q-4,-16 0,-24 Z' fill='#ffd166' stroke='#1b2340' stroke-width='.7'/></g></svg>",
+   "aciklama": "İHA, içinde pilot olmayan ve uzaktan yönetilen hava aracıdır. Silahlı olanına SİHA denir.",
+   "ek": "KAAN ise yerli savaş uçağımızdır, 2024'te ilk kez uçtu. Bunlar savunmada dışa bağımlılığı azaltır.",
+   "akilda": "Gökyüzünde yerli üretim",
+   "soru": {
+    "soru": "İHA'yı öteki uçaklardan ayıran özellik nedir?",
+    "secenekler": [
+     "İçinde pilot olmaması",
+     "Suda yüzmesi",
+     "Yolcu taşıması"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "İHA, pilotu bulunmayan ve uzaktan yönetilebilen hava aracıdır. (s. 84)"
+   }
+  },
+  {
+   "ad": "MİLGEM ve TCG Anadolu",
+   "renk": "#2e6f8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(62 28) scale(0.4)'><path d='M-6,-14 L-52,-6 V0 L-6,2 Z M6,-14 L52,-6 V0 L6,2 Z' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.2'/><path d='M-4,18 L-18,30 H18 L4,18 Z' fill='#c9d3f2' stroke='#1b2340'/><path d='M0,-30 Q8,-26 7,-10 L4,26 H-4 L-7,-10 Q-8,-26 0,-30 Z' fill='#eef1f8' stroke='#1b2340' stroke-width='1.2'/><circle cy='-20' r='3.4' fill='#3d4660'/></g><g transform='translate(60 78) scale(0.92)'><path d='M-56,-14 H56 L46,2 H-44 Z' fill='#8d99b8' stroke='#1b2340' stroke-width='1.3'/><rect x='-58' y='-18' width='116' height='5' fill='#5c677d' stroke='#1b2340' stroke-width='.8'/><path d='M4,-18 V-32 H28 V-18 Z M10,-32 V-40 H20 V-32' fill='#c9d3f2' stroke='#1b2340'/></g><path d='M10,86 q6,-6 12,0 t12,0 q6,-6 12,0 t12,0 q6,-6 12,0 t12,0 q6,-6 12,0 t12,0 ' stroke='#9fd8ff' stroke-width='2.5' fill='none'/><path d='M4,98 q6,-6 12,0 t12,0 q6,-6 12,0 t12,0 q6,-6 12,0 t12,0 q6,-6 12,0 t12,0 ' stroke='#9fd8ff' stroke-width='2.5' fill='none'/></svg>",
+   "aciklama": "MİLGEM, millî savaş gemilerimizi üretme projesidir. TCG Anadolu ise en büyük askerî gemimizdir.",
+   "ek": "TCG Anadolu'nun güvertesinden SİHA'lar kalkıp inebilir. Bu gemi, barışta yardım görevlerine de katılabilir.",
+   "akilda": "Denizde yerli üretim",
+   "soru": {
+    "soru": "TCG Anadolu'nun güvertesinden hangi araçlar kalkabilir?",
+    "secenekler": [
+     "Trenler",
+     "Otomobiller",
+     "SİHA'lar"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ikinci bölümündeki ilk cümleyi hatırla.",
+    "aciklama": "TCG Anadolu'nun en dikkat çekici özelliği, SİHA'ların iniş kalkış yapabilmesidir. (s. 85)"
+   }
+  },
+  {
+   "ad": "Türkiye Uzay Ajansı",
+   "renk": "#5a4a9c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g fill='#fff'><circle cx='22' cy='26' r='1.6'/><circle cx='100' cy='60' r='1.6'/><circle cx='16' cy='70' r='1.4'/><circle cx='64' cy='18' r='1.4'/></g><g transform='translate(38 92) scale(1.05)'><path d='M-9,0 L-17,8 V-8 L-9,-18 Z M9,0 L17,8 V-8 L9,-18 Z' fill='#e0565b' stroke='#1b2340'/><path d='M0,-56 Q12,-42 9,0 H-9 Q-12,-42 0,-56 Z' fill='#f4f6fb' stroke='#1b2340' stroke-width='1.3'/><circle cy='-32' r='5' fill='#7fb3e0' stroke='#1b2340'/><path d='M-6,1 Q0,22 6,1 Z' fill='#ff9f43'/></g><g transform='translate(84 42) scale(0.8)'><g transform='rotate(-25)'><rect x='-9' y='-12' width='18' height='24' rx='2' fill='#ffd98a' stroke='#1b2340' stroke-width='1.2'/><path d='M-34,-8 H-12 V8 H-34 Z M12,-8 H34 V8 H12 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1.2'/><path d='M-27,-8 V8 M-19,-8 V8 M19,-8 V8 M27,-8 V8 M-12,0 H-9 M9,0 H12' stroke='#1b2340'/><path d='M-6,12 Q0,20 6,12' fill='#eef1f8' stroke='#1b2340'/></g></g><g transform='translate(92 92) scale(1)'><circle r='18' fill='#4f9be0' stroke='#fff' stroke-width='2'/><g transform='translate(0 0) scale(0.6)'><path d='M-20,-14 q8,-10 18,-6 q4,6 -4,10 q2,10 -6,12 q-10,-4 -8,-16 Z M6,-4 q10,-6 16,2 q0,12 -10,18 q-8,-8 -6,-20 Z M-8,16 q8,-2 10,6 q-6,4 -10,-6 Z' fill='#6cc070'/></g></g></svg>",
+   "aciklama": "2018'de uzay ve havacılık çalışmalarını yürütmek için kuruldu. Kısa adı TUA'dır.",
+   "ek": "Uydu ve fırlatma araçları tasarlar. Uzaya giden ilk Türk astronot Alper Gezeravcı'dır.",
+   "akilda": "TUA, uzay çalışmaları",
+   "soru": {
+    "soru": "Uzaya giden ilk Türk astronot kimdir?",
+    "secenekler": [
+     "Alper Gezeravcı",
+     "Aziz Sancar",
+     "Vecihi Hürkuş"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Türkiye'nin ilk insanlı uzay çalışmasında Alper Gezeravcı uzaya gitti. (s. 85)"
+   }
+  },
+  {
+   "ad": "Bilişim Vadisi",
+   "renk": "#2e7d4f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(28 100) scale(0.95)'><rect x='-20' y='-70' width='40' height='70' fill='#cfd9f3' stroke='#1b2340'/><rect x='-14' y='-64' width='10' height='9' fill='#ffd98a' stroke='#1b2340' stroke-width='.6'/><rect x='-14' y='-49' width='10' height='9' fill='#ffd98a' stroke='#1b2340' stroke-width='.6'/><rect x='-14' y='-34' width='10' height='9' fill='#ffd98a' stroke='#1b2340' stroke-width='.6'/><rect x='4' y='-64' width='10' height='9' fill='#ffd98a' stroke='#1b2340' stroke-width='.6'/><rect x='4' y='-49' width='10' height='9' fill='#ffd98a' stroke='#1b2340' stroke-width='.6'/><rect x='4' y='-34' width='10' height='9' fill='#ffd98a' stroke='#1b2340' stroke-width='.6'/><rect x='-5' y='-15' width='10' height='15' fill='#6b4a2b'/></g><g transform='translate(78 100) scale(1.1)'><rect x='-30' y='-50' width='60' height='40' rx='4' fill='#24305a' stroke='#c9d3f2' stroke-width='3'/><path d='M-8,-9 L-11,0 H11 L8,-9 Z' fill='#9aa4b8' stroke='#1b2340' stroke-width='.8'/><path d='M-18,-36 L-24,-30 L-18,-24 M18,-36 L24,-30 L18,-24 M4,-39 L-4,-21' stroke='#8fe0b0' stroke-width='3' fill='none' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Türkiye'nin en büyük teknoloji geliştirme üssüdür. 2019'da çalışmaya başladı.",
+   "ek": "Siber güvenlik, akıllı şehirler ve oyun teknolojileri burada geliştirilir. Girişimcilere destek verilir.",
+   "akilda": "En büyük teknoloji üssü",
+   "soru": {
+    "soru": "Bilişim Vadisi'nde hangisi geliştirilir?",
+    "secenekler": [
+     "Çay fidanı",
+     "Oyun teknolojileri",
+     "Ahşap oyuncak"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartta sayılan çalışma alanlarını hatırla.",
+    "aciklama": "Bilişim Vadisi oyun teknolojilerini de kapsar. (s. 86)"
+   }
+  },
+  {
+   "ad": "Yerli Otomobil ve Yerli Aşı",
+   "renk": "#a3543c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 66) scale(1.05)'><path d='M-42,-9 V-24 Q-40,-28 -34,-29 L-24,-42 H10 L24,-28 L38,-24 Q43,-22 43,-15 V-9 Z' fill='#4fb3a5' stroke='#1b2340' stroke-width='1.5'/><path d='M-26,-29 L-20,-38 H-6 V-29 Z M-2,-29 V-38 H8 L17,-29 Z' fill='#d9ecff' stroke='#1b2340' stroke-width='.8'/><path d='M4,-26 L-4,-16 H1 L-2,-9 L7,-19 H2 L6,-26 Z' fill='#ffd166'/><circle cx='-24' cy='-8' r='9' fill='#2d2d3a'/><circle cx='-24' cy='-8' r='4' fill='#e8eefc'/><circle cx='25' cy='-8' r='9' fill='#2d2d3a'/><circle cx='25' cy='-8' r='4' fill='#e8eefc'/></g><g transform='translate(60 110) scale(0.95)'><rect x='-9' y='-32' width='18' height='32' rx='3' fill='#d9ecff' stroke='#1b2340' stroke-width='1.2'/><rect x='-9' y='-19' width='18' height='12' fill='#5ec4ff'/><rect x='-7' y='-40' width='14' height='8' rx='2' fill='#2f9e6e' stroke='#1b2340' stroke-width='.8'/><path d='M0,-17 V-9 M-4,-13 H4' stroke='#fff' stroke-width='2.4'/></g></svg>",
+   "aciklama": "Yerli ve elektrikli otomobilin seri üretimine 2022'de geçildi. Fabrikası Bursa'nın Gemlik ilçesindedir.",
+   "ek": "TURKOVAC ise yerli COVID-19 aşısıdır. İhtiyacı olan ülkelere ücretsiz ulaştırıldı.",
+   "akilda": "Gemlik'te üretim, TURKOVAC",
+   "soru": {
+    "soru": "TURKOVAC nedir?",
+    "secenekler": [
+     "Yerli savaş gemisi",
+     "Uzay aracı",
+     "Yerli COVID-19 aşısı"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ikinci bölümünü hatırla.",
+    "aciklama": "Türk bilim insanları, salgına karşı TURKOVAC aşısını üretti. (s. 86)"
+   }
+  },
+  {
+   "ad": "TEKNOFEST",
+   "renk": "#c2562d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(38 82) scale(1)'><rect x='-14' y='-26' width='28' height='22' rx='5' fill='#7d9bff' stroke='#1b2340' stroke-width='1.2'/><rect x='-11' y='-46' width='22' height='17' rx='5' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.2'/><circle cx='-4.5' cy='-38' r='2.4' fill='#1b2340'/><circle cx='4.5' cy='-38' r='2.4' fill='#1b2340'/><path d='M0,-46 V-53' stroke='#1b2340' stroke-width='2'/><circle cy='-54' r='3' fill='#ffd166'/><path d='M-14,-20 L-22,-12 M14,-20 L22,-12 M-7,-4 V0 M7,-4 V0' stroke='#1b2340' stroke-width='3.5' stroke-linecap='round'/></g><g transform='translate(86 72) scale(0.85)'><path d='M-9,0 L-17,8 V-8 L-9,-18 Z M9,0 L17,8 V-8 L9,-18 Z' fill='#e0565b' stroke='#1b2340'/><path d='M0,-56 Q12,-42 9,0 H-9 Q-12,-42 0,-56 Z' fill='#f4f6fb' stroke='#1b2340' stroke-width='1.3'/><circle cy='-32' r='5' fill='#7fb3e0' stroke='#1b2340'/><path d='M-6,1 Q0,22 6,1 Z' fill='#ff9f43'/></g><g transform='translate(22.0 110) scale(0.72)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(41.0 105) scale(0.72)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(60.0 110) scale(0.72)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(79.0 105) scale(0.72)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(98.0 110) scale(0.72)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></svg>",
+   "aciklama": "Her yıl düzenlenen Havacılık, Uzay ve Teknoloji Festivali'dir.",
+   "ek": "Gençlerin bilime ilgisini artırmayı amaçlar. Öğrenciler robotik, yapay zekâ ve uzay gibi alanlarda yarışır.",
+   "akilda": "Gençlerin teknoloji festivali",
+   "soru": {
+    "soru": "TEKNOFEST'in amacı nedir?",
+    "secenekler": [
+     "Gençlerin bilime ilgisini artırmak",
+     "Eski eşya satmak",
+     "Uçak bileti dağıtmak"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Festivalin amacı, gençlerin bilim ve teknolojiye ilgisini artırmaktır. (s. 91)"
+   }
+  }
+ ],
+ "biliyorMusun": [
+  "TEKNOFEST 2025'te ortaokul öğrencileri \"Yapay Zekâ Destekli Plaka Tanıma Sistemi\" ile kendi kategorilerinde Türkiye birincisi oldu. (s. 91)"
+ ],
+ "akildaKalsin": [
+  "AR-GE, araştırma ve geliştirme demektir.",
+  "İHA'nın içinde pilot yoktur, uzaktan yönetilir.",
+  "TCG Anadolu, en büyük askerî gemimizdir.",
+  "Türkiye Uzay Ajansı 2018'de kuruldu.",
+  "Bilişim Vadisi en büyük teknoloji geliştirme üssümüzdür.",
+  "TEKNOFEST, gençleri bilim ve teknolojiye yönlendirir."
+ ],
+ "sorular": [
+  {
+   "soru": "Bir ekip, daha hafif bir bisiklet yapmak için iki yıldır deney yapıyor. Bu ekibin yaptığı işe ne denir?",
+   "secenekler": [
+    "Pazarlama",
+    "AR-GE",
+    "Depolama"
+   ],
+   "dogru": 1,
+   "ipucu": "Ekip hazır bir şeyi mi satıyor, yeni bir şey mi arıyor?",
+   "aciklama": "AR-GE, bilgiyi artırıp yeni uygulamalar tasarlamak için yürütülen çalışmalardır. (s. 83)",
+   "kavram": "AR-GE ve Yenilikçilik"
+  },
+  {
+   "soru": "Orman yangınını izleyen bir araç havada, onu yöneten kişi ise yerdeki bir odada. Bu araç hangisidir?",
+   "secenekler": [
+    "İHA",
+    "KAAN",
+    "TCG Anadolu"
+   ],
+   "dogru": 0,
+   "ipucu": "Aracı yöneten kişi nerede oturuyor?",
+   "aciklama": "İHA'lar pilotu bulunmayan, uzaktan kumandayla yönetilen araçlardır. (s. 84)",
+   "kavram": "İHA, SİHA ve KAAN"
+  },
+  {
+   "soru": "Denizaşırı bir ülkede deprem oldu. Bir gemimiz yardım malzemesiyle yola çıktı. Bu görev neyi gösterir?",
+   "secenekler": [
+    "Gemilerin yalnız savaşta kullanıldığını",
+    "Gemilerin turist gezdirdiğini",
+    "Askerî gemilerin barışta da işe yaradığını"
+   ],
+   "dogru": 2,
+   "ipucu": "Gemi savaşmaya mı gidiyor?",
+   "aciklama": "Bu tür gemiler barışta yardım ve destek faaliyetlerine katılacak şekilde tasarlanmıştır. (s. 85)",
+   "kavram": "MİLGEM ve TCG Anadolu"
+  },
+  {
+   "soru": "Nil, uydu tasarlayan bir ekipte çalışmak istiyor. Hangi kurum ona en uygundur?",
+   "secenekler": [
+    "KOSGEB",
+    "TUA",
+    "TURKOVAC"
+   ],
+   "dogru": 1,
+   "ipucu": "Uydular nerede dolaşır?",
+   "aciklama": "TUA; uydu sistemleri ve fırlatma araçları gibi teknolojilerin tasarımıyla görevlidir. (s. 85)",
+   "kavram": "Türkiye Uzay Ajansı"
+  },
+  {
+   "soru": "İki arkadaşın akıllı şehir uygulaması için bir fikri var ve destek arıyorlar. Nereye başvurmalılar?",
+   "secenekler": [
+    "Bilişim Vadisi",
+    "Devrim Arabası Müzesi",
+    "Sütlüce Fabrikası"
+   ],
+   "dogru": 0,
+   "ipucu": "Teknoloji girişimcilerine nerede destek verilir?",
+   "aciklama": "Bilişim Vadisi, akıllı şehirleri kapsar ve her türlü girişimciye destek sunar. (s. 86)",
+   "kavram": "Bilişim Vadisi"
+  },
+  {
+   "soru": "Salgında bir ülke aşı bulamadı. Kendi aşısını üreten ülke ise hem kendini korudu hem başkasına yardım etti. Bu neyin önemini gösterir?",
+   "secenekler": [
+    "Hızlı araba kullanmanın",
+    "Reklam yapmanın",
+    "Sağlıkta yerli üretimin"
+   ],
+   "dogru": 2,
+   "ipucu": "İki ülkenin farkı neydi?",
+   "aciklama": "Türk bilim insanları yerli imkânlarla bir aşı üretti ve ihtiyaç sahibi ülkelere ulaştırdı. (s. 86)",
+   "kavram": "Yerli Otomobil ve Yerli Aşı"
+  },
+  {
+   "soru": "Bir grup ortaokul öğrencisi, kendi yaptığı robotla yarışıp derece aldı. Bu yarışma hangi etkinlikte olabilir?",
+   "secenekler": [
+    "Türkiye İktisat Kongresi",
+    "TEKNOFEST",
+    "23 Nisan şenliği"
+   ],
+   "dogru": 1,
+   "ipucu": "Hangi etkinlikte teknoloji projeleri yarışır?",
+   "aciklama": "TEKNOFEST'te öğrenciler birçok teknoloji alanında yarışmalara katılır. (s. 91)",
+   "kavram": "TEKNOFEST"
+  },
+  {
+   "soru": "Bir ülke savaş uçağını kendisi tasarlayıp üretirse ne kazanır?",
+   "secenekler": [
+    "Kararlarını daha bağımsız alır",
+    "Başka ülkelere daha çok bağlanır",
+    "Mühendise ihtiyacı kalmaz"
+   ],
+   "dogru": 0,
+   "ipucu": "Uçağın parçası ya da onarımı gerektiğinde kime sorar?",
+   "aciklama": "KAAN'ın yurt içinde üretilmesi dışa bağımlılığı azaltır, daha bağımsız karar almayı sağlar. (s. 84)",
+   "kavram": "İHA, SİHA ve KAAN"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "AR-GE ve Yenilikçilik": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim araştırıp yeni bir ürün geliştiriyor? Dokun.",
+     "cumle": "{Hasan Bey dükkânının camını sildi.} {+Ekip, suda eriyen poşet için deney yapıyor.} {Müşteri iki poşet satın aldı.}"
+    }
+   },
+   "İHA, SİHA ve KAAN": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi araç uzaktan yönetiliyor? Dokun.",
+     "cumle": "{Kaptan, geminin içinde dümeni çevirdi.} {Sürücü, otobüsü durağa yanaştırdı.} {+Görevli, tarladaki aracı ekran başından uçurdu.}"
+    }
+   },
+   "TEKNOFEST": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim bir teknoloji projesi hazırlıyor? Dokun.",
+     "cumle": "{+Asya, engelden kaçan bir robot kodluyor.} {Doruk, bahçede ip atlıyor.} {Melis, dedesine mektup yazıyor.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "TCG Anadolu, en büyük {askerî|yolcu} gemimizdir."
+   },
+   {
+    "i": 4,
+    "c": "Bilişim Vadisi en büyük {teknoloji|tarım} geliştirme üssümüzdür."
+   }
+  ]
+ }
+}

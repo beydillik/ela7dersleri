@@ -1,0 +1,254 @@
+{
+ "id": "u5k5",
+ "unite": "5. Öğrenme Alanı: Hayatımızdaki Ekonomi",
+ "baslik": "Üretim, Dağıtım, Tüketim ve Tasarruf",
+ "sayfalar": "s. 94–100, 104–106",
+ "giris": "İçtiğin meyve suyu bardağına gelene kadar uzun bir yol gider. Bu konuda o yolu izleyecek, tasarrufun ülkeye neler kazandırdığını göreceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Yatırım",
+   "renk": "#8a6d1f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(30 46) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(48 38) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><path d='M56,52 L69.0,60.7' stroke='#ffd166' stroke-width='5' stroke-linecap='round'/><path d='M74,64 L63.0,63.0 L68.9,54.3 Z' fill='#ffd166'/><g transform='translate(66 104) scale(0.75)'><path d='M20,-40 L22,-78 H32 L34,-40 Z M38,-40 L40,-68 H48 L50,-40 Z' fill='#a5533d' stroke='#1b2340'/><g fill='#eef1f8' fill-opacity='.8'><circle cx='30' cy='-84' r='6'/><circle cx='38' cy='-90' r='8'/><circle cx='47' cy='-76' r='5'/></g><path d='M-50,0 V-38 L-32,-52 V-38 L-14,-52 V-38 L4,-52 V-38 H50 V0 Z' fill='#e9dcb5' stroke='#1b2340' stroke-width='1.2'/><path d='M-50,-38 L-32,-52 V-38 Z M-32,-38 L-14,-52 V-38 Z M-14,-38 L4,-52 V-38 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-42' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-24' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-6' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='20' y='-24' width='20' height='24' fill='#6b4a2b' stroke='#1b2340' stroke-width='.8'/></g></svg>",
+   "aciklama": "Daha çok üretmek ya da yeni bir iş kurmak için para ayırmaktır.",
+   "ek": "Yatırım arttıkça üretim, dağıtım ve tüketim güçlenir. Bu yatırımların kaynağı tasarruftur.",
+   "akilda": "Birikimi işe dönüştür",
+   "soru": {
+    "soru": "Yatırımların kaynağı nedir?",
+    "secenekler": [
+     "İsraf",
+     "Tasarruf",
+     "Reklam"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Yatırımın belirleyicisi olan tasarruf, ekonomik gelişmede büyük rol oynar. (s. 104)"
+   }
+  },
+  {
+   "ad": "Üretim",
+   "renk": "#c0563a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(46 98) scale(1.05)'><rect x='-34' y='-40' width='46' height='40' rx='4' fill='#7d9bff' stroke='#1b2340' stroke-width='1.3'/><path d='M-28,-40 L-34,-58 H4 L-2,-40 Z' fill='#c9d3f2' stroke='#1b2340'/><path d='M12,-26 H26 V-16' stroke='#5c677d' stroke-width='6' fill='none'/><rect x='-26' y='-32' width='20' height='12' fill='#cfe6ff' stroke='#1b2340' stroke-width='.8'/><g transform='translate(-4 -10) scale(1)'><rect x='-1.2' y='-7.9' width='2.4' height='3.0' fill='#ffd166' stroke='#1b2340' stroke-width='.8' transform='rotate(0)'/><rect x='-1.2' y='-7.9' width='2.4' height='3.0' fill='#ffd166' stroke='#1b2340' stroke-width='.8' transform='rotate(45)'/><rect x='-1.2' y='-7.9' width='2.4' height='3.0' fill='#ffd166' stroke='#1b2340' stroke-width='.8' transform='rotate(90)'/><rect x='-1.2' y='-7.9' width='2.4' height='3.0' fill='#ffd166' stroke='#1b2340' stroke-width='.8' transform='rotate(135)'/><rect x='-1.2' y='-7.9' width='2.4' height='3.0' fill='#ffd166' stroke='#1b2340' stroke-width='.8' transform='rotate(180)'/><rect x='-1.2' y='-7.9' width='2.4' height='3.0' fill='#ffd166' stroke='#1b2340' stroke-width='.8' transform='rotate(225)'/><rect x='-1.2' y='-7.9' width='2.4' height='3.0' fill='#ffd166' stroke='#1b2340' stroke-width='.8' transform='rotate(270)'/><rect x='-1.2' y='-7.9' width='2.4' height='3.0' fill='#ffd166' stroke='#1b2340' stroke-width='.8' transform='rotate(315)'/><circle r='6' fill='#ffd166' stroke='#1b2340' stroke-width='1.2'/><circle r='2.4' fill='#1b2340'/></g><rect x='10' y='-3' width='32' height='4' fill='#5c677d'/></g><g transform='translate(96 98) scale(1.05)'><path d='M-4,-34 H4 V-27 Q9,-23 9,-17 V-2 Q9,0 7,0 H-7 Q-9,0 -9,-2 V-17 Q-9,-23 -4,-27 Z' fill='#ff9f43' stroke='#1b2340' stroke-width='1.2'/><rect x='-5' y='-39' width='10' height='6' rx='1.5' fill='#2f9e6e' stroke='#1b2340' stroke-width='.8'/><rect x='-9' y='-17' width='18' height='9' fill='#fff7e0'/><circle cy='-12.5' r='3' fill='#e0565b'/></g></svg>",
+   "aciklama": "İnsanların ihtiyaçları için mal ve hizmet ortaya koymaktır.",
+   "ek": "Üretim artınca ülkenin geliri ve iş olanakları da artar. Fabrika ve tarla üretim yeridir.",
+   "akilda": "Mal ve hizmet ortaya koymak",
+   "soru": {
+    "soru": "Hangisi üretim yeridir?",
+    "secenekler": [
+     "Tarla",
+     "Müze",
+     "Otobüs durağı"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Fabrika, tarla ve enerji tesisi üretim merkezleridir. (s. 100)"
+   }
+  },
+  {
+   "ad": "Pazarlama",
+   "renk": "#a8429a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(42 102) scale(1.1)'><rect x='-26' y='-66' width='52' height='58' rx='3' fill='#fff7e0' stroke='#1b2340' stroke-width='1.4'/><path d='M0,-8 V0' stroke='#8a5a2e' stroke-width='5'/><g transform='translate(0 -14) scale(0.9)'><path d='M-4,-34 H4 V-27 Q9,-23 9,-17 V-2 Q9,0 7,0 H-7 Q-9,0 -9,-2 V-17 Q-9,-23 -4,-27 Z' fill='#ff9f43' stroke='#1b2340' stroke-width='1.2'/><rect x='-5' y='-39' width='10' height='6' rx='1.5' fill='#2f9e6e' stroke='#1b2340' stroke-width='.8'/><rect x='-9' y='-17' width='18' height='9' fill='#fff7e0'/><circle cy='-12.5' r='3' fill='#e0565b'/></g><path d='M-19,-58 H19' stroke='#e0565b' stroke-width='5' stroke-linecap='round'/><path d='M-20,-40 l5,3 M20,-40 l-5,3 M-20,-24 l5,-2 M20,-24 l-5,-2' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/></g><g transform='translate(88 64) scale(1)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.2'/><text x='0' y='-16' text-anchor='middle' fill='#1b2340' font-size='13' font-weight='700'>Yeni!</text></g></svg>",
+   "aciklama": "Ürünü tanıtmak ve satışına yön vermektir.",
+   "ek": "Afiş hazırlamak ve sosyal medyada paylaşım yapmak pazarlamadır.",
+   "akilda": "Ürünü tanıtmak",
+   "soru": {
+    "soru": "Pazarlamada ürün için ne yapılır?",
+    "secenekler": [
+     "Ürün saklanır",
+     "Ürün yasaklanır",
+     "Ürün tanıtılır"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Pazarlama, ürünün adını duyurur ve onu tanıtır. (s. 94)"
+   }
+  },
+  {
+   "ad": "Dağıtım",
+   "renk": "#1d6fa3",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(56 72) scale(1)'><rect x='-46' y='-48' width='60' height='40' rx='2' fill='#f4f6fb' stroke='#1b2340' stroke-width='1.3'/><g transform='translate(-28 -12) scale(0.75)'><path d='M-4,-34 H4 V-27 Q9,-23 9,-17 V-2 Q9,0 7,0 H-7 Q-9,0 -9,-2 V-17 Q-9,-23 -4,-27 Z' fill='#ff9f43' stroke='#1b2340' stroke-width='1.2'/><rect x='-5' y='-39' width='10' height='6' rx='1.5' fill='#2f9e6e' stroke='#1b2340' stroke-width='.8'/><rect x='-9' y='-17' width='18' height='9' fill='#fff7e0'/><circle cy='-12.5' r='3' fill='#e0565b'/></g><g transform='translate(-8 -12) scale(0.75)'><path d='M-4,-34 H4 V-27 Q9,-23 9,-17 V-2 Q9,0 7,0 H-7 Q-9,0 -9,-2 V-17 Q-9,-23 -4,-27 Z' fill='#ff9f43' stroke='#1b2340' stroke-width='1.2'/><rect x='-5' y='-39' width='10' height='6' rx='1.5' fill='#2f9e6e' stroke='#1b2340' stroke-width='.8'/><rect x='-9' y='-17' width='18' height='9' fill='#fff7e0'/><circle cy='-12.5' r='3' fill='#e0565b'/></g><path d='M14,-36 H30 L42,-22 V-8 H14 Z' fill='#3f8fd6' stroke='#1b2340' stroke-width='1.3'/><path d='M20,-31 H28 L36,-21 H20 Z' fill='#cfe6ff' stroke='#1b2340' stroke-width='.8'/><rect x='-46' y='-10' width='88' height='4' fill='#1b2340'/><circle cx='-28' cy='-7' r='7' fill='#2d2d3a'/><circle cx='-28' cy='-7' r='3' fill='#c9d3f2'/><circle cx='26' cy='-7' r='7' fill='#2d2d3a'/><circle cx='26' cy='-7' r='3' fill='#c9d3f2'/></g><g transform='translate(84 112) scale(0.5)'><rect x='-34' y='-42' width='68' height='42' fill='#fff3dc' stroke='#1b2340'/><rect x='-28' y='-26' width='34' height='20' fill='#a9d3f5' stroke='#1b2340' stroke-width='.8'/><rect x='12' y='-28' width='15' height='28' fill='#6b4a2b' stroke='#1b2340' stroke-width='.8'/><path d='M-38.0,-44 h15.2 v9 q-7.6,8 -15.2,0 Z' fill='#e0565b' stroke='#1b2340' stroke-width='.8'/><path d='M-22.8,-44 h15.2 v9 q-7.6,8 -15.2,0 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/><path d='M-7.6,-44 h15.2 v9 q-7.6,8 -15.2,0 Z' fill='#e0565b' stroke='#1b2340' stroke-width='.8'/><path d='M7.6,-44 h15.2 v9 q-7.6,8 -15.2,0 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/><path d='M22.8,-44 h15.2 v9 q-7.6,8 -15.2,0 Z' fill='#e0565b' stroke='#1b2340' stroke-width='.8'/><rect x='-38' y='-54' width='76' height='11' rx='2' fill='#1b2340'/><g fill='#ffd166'><circle cx='-20' cy='-14' r='4'/><circle cx='-11' cy='-14' r='4'/><circle cx='-2' cy='-14' r='4'/></g></g><path d='M8,76 H112' stroke='#7d8bb8' stroke-width='3'/></svg>",
+   "aciklama": "Üretilen malları tüketiciye ulaştırmaktır.",
+   "ek": "Ulaşım ve depolama gelişmişse ürün daha hızlı ve uygun maliyetle gelir.",
+   "akilda": "Malı ulaştırmak",
+   "soru": {
+    "soru": "Dağıtım, ürünleri kime ulaştırır?",
+    "secenekler": [
+     "Üreticiye",
+     "Tüketiciye",
+     "Öğretmene"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Dağıtım, üretilen malların tüketiciye ulaşmasını sağlar. (s. 100)"
+   }
+  },
+  {
+   "ad": "Tüketim",
+   "renk": "#2e7d4f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(42 102) scale(1)'><g transform='translate(0 0) scale(1.7)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(84 102) scale(1.5)'><path d='M-4,-34 H4 V-27 Q9,-23 9,-17 V-2 Q9,0 7,0 H-7 Q-9,0 -9,-2 V-17 Q-9,-23 -4,-27 Z' fill='#ff9f43' stroke='#1b2340' stroke-width='1.2'/><rect x='-5' y='-39' width='10' height='6' rx='1.5' fill='#2f9e6e' stroke='#1b2340' stroke-width='.8'/><rect x='-9' y='-17' width='18' height='9' fill='#fff7e0'/><circle cy='-12.5' r='3' fill='#e0565b'/></g></svg>",
+   "aciklama": "İhtiyaçlarımızı karşılamak için ürünleri kullanmaktır.",
+   "ek": "Tüketim artınca üretime olan istek de artar, yeni yatırımlar yapılır.",
+   "akilda": "Ürünü kullanmak",
+   "soru": {
+    "soru": "Tüketim artınca ne artar?",
+    "secenekler": [
+     "Üretime olan istek",
+     "Boş dükkânlar",
+     "İşsizlik"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Tüketim arttıkça üretime olan talep de artar. (s. 100)"
+   }
+  },
+  {
+   "ad": "Ekonomik Döngü",
+   "renk": "#2e6f8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(58 48) scale(0.46)'><path d='M20,-40 L22,-78 H32 L34,-40 Z M38,-40 L40,-68 H48 L50,-40 Z' fill='#a5533d' stroke='#1b2340'/><g fill='#eef1f8' fill-opacity='.8'><circle cx='30' cy='-84' r='6'/><circle cx='38' cy='-90' r='8'/><circle cx='47' cy='-76' r='5'/></g><path d='M-50,0 V-38 L-32,-52 V-38 L-14,-52 V-38 L4,-52 V-38 H50 V0 Z' fill='#e9dcb5' stroke='#1b2340' stroke-width='1.2'/><path d='M-50,-38 L-32,-52 V-38 Z M-32,-38 L-14,-52 V-38 Z M-14,-38 L4,-52 V-38 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-42' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-24' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-6' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='20' y='-24' width='20' height='24' fill='#6b4a2b' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(88 100) scale(0.5)'><rect x='-46' y='-48' width='60' height='40' rx='2' fill='#f4f6fb' stroke='#1b2340' stroke-width='1.3'/><path d='M14,-36 H30 L42,-22 V-8 H14 Z' fill='#3f8fd6' stroke='#1b2340' stroke-width='1.3'/><path d='M20,-31 H28 L36,-21 H20 Z' fill='#cfe6ff' stroke='#1b2340' stroke-width='.8'/><rect x='-46' y='-10' width='88' height='4' fill='#1b2340'/><circle cx='-28' cy='-7' r='7' fill='#2d2d3a'/><circle cx='-28' cy='-7' r='3' fill='#c9d3f2'/><circle cx='26' cy='-7' r='7' fill='#2d2d3a'/><circle cx='26' cy='-7' r='3' fill='#c9d3f2'/></g><g transform='translate(28 102) scale(0.7)'><path d='M-20,-22 H20 L15,0 H-15 Z' fill='#d9a35c' stroke='#1b2340' stroke-width='1.2'/><path d='M-16,-22 Q0,-48 16,-22' fill='none' stroke='#8a5a2e' stroke-width='3.5'/><path d='M-17,-14 H17 M-16,-7 H16 M-8,-22 L-6,0 M8,-22 L6,0' stroke='#8a5a2e' stroke-width='1.2'/><circle cx='-8' cy='-25' r='6' fill='#e0565b'/><circle cx='4' cy='-26' r='6' fill='#6cc070'/><path d='M12,-22 q2,-14 6,-16' stroke='#ffd166' stroke-width='6' fill='none' stroke-linecap='round'/></g><path d='M82,46 L90.9,60.9' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M94,66 L84.5,60.4 L93.6,55.0 Z' fill='#ffd166'/><path d='M62,96 L52.0,96.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M46,96 L55.7,90.7 L55.7,101.3 Z' fill='#ffd166'/><path d='M24,66 L31.3,51.4' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M34,46 L34.4,57.0 L25.0,52.3 Z' fill='#ffd166'/></svg>",
+   "aciklama": "Üretim, dağıtım ve tüketim birbirine zincir gibi bağlıdır.",
+   "ek": "Üçü dengeli yürürse ekonomi gelişir. Tüketim, üretimi yeniden destekler.",
+   "akilda": "Üç halkalı zincir",
+   "soru": {
+    "soru": "Döngünün üç halkası hangileridir?",
+    "secenekler": [
+     "Afiş, reklam, satış",
+     "Para, banka, kumbara",
+     "Üretim, dağıtım, tüketim"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Üretim, dağıtım ve tüketim bir zincirin halkaları gibi bağlıdır. (s. 100)"
+   }
+  },
+  {
+   "ad": "Tasarruf",
+   "renk": "#a3543c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(46 100) scale(1.05)'><path d='M-18,-8 V0 M14,-8 V0' stroke='#1b2340' stroke-width='9' stroke-linecap='round'/><path d='M-18,-8 V-1 M14,-8 V-1' stroke='#ff9fb2' stroke-width='6.5' stroke-linecap='round'/><ellipse cy='-22' rx='29' ry='19' fill='#ff9fb2' stroke='#1b2340' stroke-width='1.3'/><path d='M14,-38 L24,-45 L25,-32 Z' fill='#ff9fb2' stroke='#1b2340'/><ellipse cx='29' cy='-20' rx='6' ry='8' fill='#ffc2cd' stroke='#1b2340'/><circle cx='28' cy='-22' r='1.2' fill='#1b2340'/><circle cx='28' cy='-18' r='1.2' fill='#1b2340'/><circle cx='18' cy='-27' r='2' fill='#1b2340'/><path d='M-8,-38 H6' stroke='#1b2340' stroke-width='3' stroke-linecap='round'/><path d='M-29,-24 q-9,-2 -5,-9' stroke='#1b2340' stroke-width='2' fill='none'/></g><g transform='translate(44 40) scale(1)'><circle r='10' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='6.2' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(92 70) scale(0.85)'><path d='M-24,-34 H4 Q16,-34 16,-22 V-16 H6 V-21 Q6,-25 2,-25 H-24 Z' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.3'/><path d='M-10,-34 V-42 M-19,-43 H-1' stroke='#7d8bb8' stroke-width='5' stroke-linecap='round'/><path d='M11,-10 q-7,9 0,12 q7,-3 0,-12 Z' fill='#5ec4ff' stroke='#1b2340' stroke-width='.8'/></g></svg>",
+   "aciklama": "Para, su, enerji ve zaman gibi kaynakları verimli kullanmaktır.",
+   "ek": "Gereksiz tüketimi önler, kaynakları gelecekteki ihtiyaçlar için korur.",
+   "akilda": "Verimli kullan, geleceğe sakla",
+   "soru": {
+    "soru": "Tasarruf neyi önler?",
+    "secenekler": [
+     "Gereksiz tüketimi",
+     "Yeni iş bulmayı",
+     "Üretimi"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Tasarruf, gereksiz tüketimin önüne geçilmesidir. (s. 104)"
+   }
+  }
+ ],
+ "biliyorMusun": [
+  "Ülkemizin 2053 hedefleri arasında, vatandaşların daha çok tasarruf ettiği bir ülke olmak da var. (s. 104)"
+ ],
+ "akildaKalsin": [
+  "Üretim, ihtiyaçlar için mal ve hizmet ortaya koymaktır.",
+  "Dağıtım, malları tüketiciye ulaştırır.",
+  "Tüketim, ürünleri kullanmaktır.",
+  "Pazarlama, ürünü tanıtmaktır.",
+  "Tasarruf, kaynakları verimli kullanmaktır.",
+  "Tasarruf, yatırım için kaynak oluşturur."
+ ],
+ "sorular": [
+  {
+   "soru": "Köydeki domatesler bol ama yol kapalı, şehirdeki pazar boş. Hangi halka aksamıştır?",
+   "secenekler": [
+    "Üretim",
+    "Dağıtım",
+    "Tüketim"
+   ],
+   "dogru": 1,
+   "ipucu": "Domates var, almak isteyen de var. Arada ne eksik?",
+   "aciklama": "Ulaşım gelişmişse ürünler tüketiciye hızlı ulaşır. (s. 100)",
+   "kavram": "Dağıtım"
+  },
+  {
+   "soru": "Hangisi üretime örnektir?",
+   "secenekler": [
+    "Fırıncının ekmek pişirmesi",
+    "Kuryenin ekmek götürmesi",
+    "Ailenin ekmek yemesi"
+   ],
+   "dogru": 0,
+   "ipucu": "Hangi kişi ortaya yeni bir ürün çıkarıyor?",
+   "aciklama": "Üretim, ihtiyaçlar için mal ve hizmet ortaya konulmasıdır. (s. 100)",
+   "kavram": "Üretim"
+  },
+  {
+   "soru": "Yeni açılan pastane çok güzel kek yapıyor ama kimsenin haberi yok. Pastane önce neyi güçlendirmeli?",
+   "secenekler": [
+    "Depolamayı",
+    "Tüketimi",
+    "Pazarlamayı"
+   ],
+   "dogru": 2,
+   "ipucu": "Haberi olmayan insanlara nasıl ulaşılır?",
+   "aciklama": "Pazarlama, ürünün adını duyurur ve satışa yol açar. (s. 94–95)",
+   "kavram": "Pazarlama"
+  },
+  {
+   "soru": "İnsanlar daha çok bisiklet almaya başladı. Fabrika bundan sonra büyük olasılıkla ne yapar?",
+   "secenekler": [
+    "Daha çok bisiklet üretir",
+    "Fabrikayı kapatır",
+    "Bisikletleri depoda saklar"
+   ],
+   "dogru": 0,
+   "ipucu": "Bisikletler çabuk bitiyorsa ne gerekir?",
+   "aciklama": "Tüketim arttıkça üretim yeniden desteklenir. (s. 100)",
+   "kavram": "Ekonomik Döngü"
+  },
+  {
+   "soru": "Hangisi enerji tasarrufudur?",
+   "secenekler": [
+    "Boş odada ışığı açık bırakmak",
+    "Odadan çıkarken ışığı kapatmak",
+    "İzlemediğin televizyonu açık tutmak"
+   ],
+   "dogru": 1,
+   "ipucu": "Hangisinde elektrik boşa gitmiyor?",
+   "aciklama": "Tasarruf, enerji gibi kaynakları verimli kullanmaktır. (s. 104)",
+   "kavram": "Tasarruf"
+  },
+  {
+   "soru": "Bir çiftçi kazandığı parayla yeni bir traktör aldı. Artık daha çok tarla ekiyor. Çiftçi parasıyla ne yaptı?",
+   "secenekler": [
+    "İsraf",
+    "Pazarlama",
+    "Yatırım"
+   ],
+   "dogru": 2,
+   "ipucu": "Traktör çiftçinin işini nasıl etkiledi?",
+   "aciklama": "Yatırımlar arttıkça üretim güçlenir. (s. 104)",
+   "kavram": "Yatırım"
+  },
+  {
+   "soru": "Bir ülkede herkes bütün parasını hemen harcıyor. Yeni bir fabrika kurmak gerekince ne sorun çıkar?",
+   "secenekler": [
+    "Birikim bulunamaz",
+    "Alıcı bulunamaz",
+    "Reklam yapılamaz"
+   ],
+   "dogru": 0,
+   "ipucu": "Fabrikanın parası nereden gelecekti?",
+   "aciklama": "Yatırımın belirleyicisi tasarruftur. (s. 104)",
+   "kavram": "Tasarruf"
+  },
+  {
+   "soru": "Berk, marketten aldığı sütü kahvaltıda içti. Berk bu zincirde kimdir?",
+   "secenekler": [
+    "Üretici",
+    "Dağıtıcı",
+    "Tüketici"
+   ],
+   "dogru": 2,
+   "ipucu": "Berk sütü yaptı mı, taşıdı mı, kullandı mı?",
+   "aciklama": "Tüketim, ihtiyaçları karşılamak için ürünleri kullanmaktır. (s. 100)",
+   "kavram": "Tüketim"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

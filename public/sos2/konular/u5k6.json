@@ -1,0 +1,287 @@
+{
+ "id": "u5k6",
+ "unite": "5. Öğrenme Alanı: Hayatımızdaki Ekonomi",
+ "baslik": "Gelişmiş ve Gelişmekte Olan Ülkeler",
+ "sayfalar": "s. 101–103",
+ "giris": "Ülkelerin gelişmişlik düzeyi birbirinden farklıdır. Bu konuda gelişmiş ve gelişmekte olan ülkeleri karşılaştıracak, dört ülkeye yakından bakacağız.",
+ "kavramlar": [
+  {
+   "ad": "Gelişmiş Ülke",
+   "renk": "#2e7d4f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(28 104) scale(0.95)'><rect x='-20' y='-70' width='40' height='70' fill='#cfd9f3' stroke='#1b2340'/><rect x='-14' y='-64' width='10' height='9' fill='#ffd98a' stroke='#1b2340' stroke-width='.6'/><rect x='-14' y='-49' width='10' height='9' fill='#ffd98a' stroke='#1b2340' stroke-width='.6'/><rect x='-14' y='-34' width='10' height='9' fill='#ffd98a' stroke='#1b2340' stroke-width='.6'/><rect x='4' y='-64' width='10' height='9' fill='#ffd98a' stroke='#1b2340' stroke-width='.6'/><rect x='4' y='-49' width='10' height='9' fill='#ffd98a' stroke='#1b2340' stroke-width='.6'/><rect x='4' y='-34' width='10' height='9' fill='#ffd98a' stroke='#1b2340' stroke-width='.6'/><rect x='-5' y='-15' width='10' height='15' fill='#6b4a2b'/></g><g transform='translate(80 104) scale(0.6)'><path d='M20,-40 L22,-78 H32 L34,-40 Z M38,-40 L40,-68 H48 L50,-40 Z' fill='#a5533d' stroke='#1b2340'/><g fill='#eef1f8' fill-opacity='.8'><circle cx='30' cy='-84' r='6'/><circle cx='38' cy='-90' r='8'/><circle cx='47' cy='-76' r='5'/></g><path d='M-50,0 V-38 L-32,-52 V-38 L-14,-52 V-38 L4,-52 V-38 H50 V0 Z' fill='#e9dcb5' stroke='#1b2340' stroke-width='1.2'/><path d='M-50,-38 L-32,-52 V-38 Z M-32,-38 L-14,-52 V-38 Z M-14,-38 L4,-52 V-38 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-42' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-24' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-6' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='20' y='-24' width='20' height='24' fill='#6b4a2b' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(62 44) scale(0.5)'><rect x='-26' y='-16' width='14' height='16' fill='#8fe0b0' stroke='#1b2340'/><rect x='-7' y='-30' width='14' height='30' fill='#5fc98a' stroke='#1b2340'/><rect x='12' y='-46' width='14' height='46' fill='#2f9e6e' stroke='#1b2340'/><path d='M-26,-34 L18.8,-59.1' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M24,-62 L18.2,-52.7 L13.0,-61.9 Z' fill='#ffd166'/></g></svg>",
+   "aciklama": "Kişi başına düşen gelirin yüksek, yaşam koşullarının iyi olduğu ülkedir.",
+   "ek": "Üretim, dağıtım ve tüketim döngüsü düzenli ve hızlı işler. İnsanlar eğitim ve teknolojiye daha çok pay ayırır.",
+   "akilda": "Yüksek gelir, düzenli döngü",
+   "soru": {
+    "soru": "Gelişmiş ülkede kişi başına düşen gelir nasıldır?",
+    "secenekler": [
+     "Yüksek",
+     "Düşük",
+     "Hiç yok"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Gelişmiş ülkelerde kişi başına düşen gelir yüksektir. (s. 101)"
+   }
+  },
+  {
+   "ad": "Gelişmekte Olan Ülke",
+   "renk": "#c2562d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(30 98) scale(1.05)'><rect x='-20' y='-28' width='40' height='28' fill='#f4ecd4' stroke='#1b2340'/><path d='M-25.0,-28 L0,-46 L25.0,-28 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-5' y='-16' width='10' height='16' fill='#6b4a2b'/><rect x='8' y='-22' width='8' height='8' fill='#7fb3e0' stroke='#1b2340' stroke-width='.6'/></g><g transform='translate(84 98) scale(1)'><rect x='-22' y='-44' width='44' height='44' fill='#cfd9f3' stroke='#1b2340'/><path d='M-28,0 V-62 M28,0 V-62 M-28,-22 H28 M-28,-46 H28' stroke='#ffd166' stroke-width='3'/></g></svg>",
+   "aciklama": "Kişi başına düşen gelirin daha düşük olduğu, gelişme sürecini sürdüren ülkedir.",
+   "ek": "Üretim artsa da yollar ve dağıtım ağı bazen yetersiz kalabilir. Tüketimde gıda, barınma gibi temel ihtiyaçlar öndedir.",
+   "akilda": "Gelişme sürüyor",
+   "soru": {
+    "soru": "Gelişmekte olan ülkede tüketimde hangisi öndedir?",
+    "secenekler": [
+     "Uzay gezileri",
+     "Temel ihtiyaçlar",
+     "Lüks saatler"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Bu ülkelerde gıda, barınma, ulaşım gibi temel ihtiyaçlar ön plandadır. (s. 103)"
+   }
+  },
+  {
+   "ad": "Gayrisafi Yurt İçi Hasıla",
+   "renk": "#8a6d1f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 48) scale(0.6)'><path d='M-42,-9 V-19 L-36,-22 H-22 L-14,-35 H12 L22,-22 H36 Q42,-21 42,-15 V-9 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1.5'/><path d='M-17,-22 L-11,-31 H-3 V-22 Z M1,-22 V-31 H10 L16,-22 Z' fill='#a9d3f5' stroke='#1b2340' stroke-width='.8'/><path d='M-42,-14 H42' stroke='#c9d3f2' stroke-width='2'/><circle cx='39' cy='-17' r='2.6' fill='#ffd166'/><circle cx='-24' cy='-8' r='8' fill='#2d2d3a'/><circle cx='-24' cy='-8' r='4' fill='#e8eefc'/><circle cx='24' cy='-8' r='8' fill='#2d2d3a'/><circle cx='24' cy='-8' r='4' fill='#e8eefc'/></g><g transform='translate(86 50) scale(0.7)'><path d='M-20,-22 H20 L15,0 H-15 Z' fill='#d9a35c' stroke='#1b2340' stroke-width='1.2'/><path d='M-16,-22 Q0,-48 16,-22' fill='none' stroke='#8a5a2e' stroke-width='3.5'/><path d='M-17,-14 H17 M-16,-7 H16 M-8,-22 L-6,0 M8,-22 L6,0' stroke='#8a5a2e' stroke-width='1.2'/><circle cx='-8' cy='-25' r='6' fill='#e0565b'/><circle cx='4' cy='-26' r='6' fill='#6cc070'/><path d='M12,-22 q2,-14 6,-16' stroke='#ffd166' stroke-width='6' fill='none' stroke-linecap='round'/></g><g transform='translate(34 88) scale(0.6)'><rect x='-42' y='-36' width='84' height='36' fill='#ffe3b0' stroke='#1b2340'/><rect x='-14' y='-50' width='28' height='50' fill='#ffd08a' stroke='#1b2340'/><path d='M-18.0,-50 L0,-64 L18.0,-50 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-36' y='-27' width='10' height='11' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='26' y='-27' width='10' height='11' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-6' y='-15' width='12' height='15' fill='#6b4a2b'/><circle cy='-38' r='5' fill='#fff' stroke='#1b2340' stroke-width='.8'/><path d='M0,-41 V-38 H2.5' stroke='#1b2340' fill='none'/></g><g transform='translate(86 90) scale(1)'><g transform='translate(0 0) scale(1)'><circle r='11' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='6.8' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(0 -7) scale(1)'><circle r='11' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='6.8' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(0 -14) scale(1)'><circle r='11' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='6.8' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(0 -21) scale(1)'><circle r='11' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='6.8' fill='none' stroke='#a97c00' stroke-width='1.2'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>GSYH</text></svg>",
+   "aciklama": "Bir ülkede belirli bir dönemde üretilen bütün son mal ve hizmetlerin toplam değeridir. Kısaltması GSYH'dir.",
+   "ek": "Otomobil, buğday ve tekstil gibi ürünlerle eğitim ve sağlık hizmetleri de bu toplama girer.",
+   "akilda": "Üretilenlerin toplam değeri",
+   "soru": {
+    "soru": "GSYH neyin toplam değeridir?",
+    "secenekler": [
+     "Ülkedeki bütün binaların",
+     "Satılan eski eşyaların",
+     "Üretilen mal ve hizmetlerin"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "GSYH, bir dönemde üretilen tüm nihai mal ve hizmetlerin toplam değeridir. (s. 101)"
+   }
+  },
+  {
+   "ad": "Eğitim ve Teknoloji Yatırımı",
+   "renk": "#5a4a9c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 58) scale(0.75)'><rect x='-42' y='-36' width='84' height='36' fill='#ffe3b0' stroke='#1b2340'/><rect x='-14' y='-50' width='28' height='50' fill='#ffd08a' stroke='#1b2340'/><path d='M-18.0,-50 L0,-64 L18.0,-50 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-36' y='-27' width='10' height='11' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='26' y='-27' width='10' height='11' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-6' y='-15' width='12' height='15' fill='#6b4a2b'/><circle cy='-38' r='5' fill='#fff' stroke='#1b2340' stroke-width='.8'/><path d='M0,-41 V-38 H2.5' stroke='#1b2340' fill='none'/></g><g transform='translate(36 106) scale(0.75)'><rect x='-30' y='-50' width='60' height='40' rx='4' fill='#24305a' stroke='#c9d3f2' stroke-width='3'/><path d='M-8,-9 L-11,0 H11 L8,-9 Z' fill='#9aa4b8' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(86 106) scale(0.75)'><rect x='-14' y='-26' width='28' height='22' rx='5' fill='#7d9bff' stroke='#1b2340' stroke-width='1.2'/><rect x='-11' y='-46' width='22' height='17' rx='5' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.2'/><circle cx='-4.5' cy='-38' r='2.4' fill='#1b2340'/><circle cx='4.5' cy='-38' r='2.4' fill='#1b2340'/><path d='M0,-46 V-53' stroke='#1b2340' stroke-width='2'/><circle cy='-54' r='3' fill='#ffd166'/><path d='M-14,-20 L-22,-12 M14,-20 L22,-12 M-7,-4 V0 M7,-4 V0' stroke='#1b2340' stroke-width='3.5' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Bilime ve teknolojiye yatırım yapan ülkeler üretimini güçlendirir.",
+   "ek": "Üretim kolaylaşır, verim yükselir ve yaşam kalitesi artar.",
+   "akilda": "Bilime yatırım, güçlü üretim",
+   "soru": {
+    "soru": "Eğitime ve teknolojiye yatırım artınca ne olur?",
+    "secenekler": [
+     "Verim yükselir",
+     "Üretim zorlaşır",
+     "Kaynaklar boşa gider"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Bu yatırımlar arttıkça üretim kolaylaşır, verimlilik yükselir. (s. 101)"
+   }
+  },
+  {
+   "ad": "Türkiye'nin Güçlü Yönleri",
+   "renk": "#a3343c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 62) scale(0.62)'><path d='M20,-40 L22,-78 H32 L34,-40 Z M38,-40 L40,-68 H48 L50,-40 Z' fill='#a5533d' stroke='#1b2340'/><g fill='#eef1f8' fill-opacity='.8'><circle cx='30' cy='-84' r='6'/><circle cx='38' cy='-90' r='8'/><circle cx='47' cy='-76' r='5'/></g><path d='M-50,0 V-38 L-32,-52 V-38 L-14,-52 V-38 L4,-52 V-38 H50 V0 Z' fill='#e9dcb5' stroke='#1b2340' stroke-width='1.2'/><path d='M-50,-38 L-32,-52 V-38 Z M-32,-38 L-14,-52 V-38 Z M-14,-38 L4,-52 V-38 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-42' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-24' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-6' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='20' y='-24' width='20' height='24' fill='#6b4a2b' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(26 104) scale(0.95)'><g transform='translate(0 0) scale(1.0)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M-8,-34 Q-8,-43 0,-43 Q8,-43 8,-34 Z' fill='#ffd166' stroke='#1b2340' stroke-width='.9'/><path d='M-10,-34 H11' stroke='#1b2340' stroke-width='2'/></g><g transform='translate(49 104) scale(0.95)'><g transform='translate(0 0) scale(1.0)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M-8,-34 Q-8,-43 0,-43 Q8,-43 8,-34 Z' fill='#ffd166' stroke='#1b2340' stroke-width='.9'/><path d='M-10,-34 H11' stroke='#1b2340' stroke-width='2'/></g><g transform='translate(72 104) scale(0.95)'><g transform='translate(0 0) scale(1.0)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M-8,-34 Q-8,-43 0,-43 Q8,-43 8,-34 Z' fill='#ffd166' stroke='#1b2340' stroke-width='.9'/><path d='M-10,-34 H11' stroke='#1b2340' stroke-width='2'/></g><g transform='translate(95 104) scale(0.95)'><g transform='translate(0 0) scale(1.0)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M-8,-34 Q-8,-43 0,-43 Q8,-43 8,-34 Z' fill='#ffd166' stroke='#1b2340' stroke-width='.9'/><path d='M-10,-34 H11' stroke='#1b2340' stroke-width='2'/></g></svg>",
+   "aciklama": "Genç nüfusu, artan üretimi ve coğrafi konumu Türkiye'nin avantajlarıdır.",
+   "ek": "Nüfusun çoğu çalışma çağındadır. Otomotiv, tekstil, makine, gıda ve turizm öne çıkar.",
+   "akilda": "Genç nüfus, coğrafi konum",
+   "soru": {
+    "soru": "Türkiye'nin nüfusunun çoğu hangi yaş grubundadır?",
+    "secenekler": [
+     "Bebeklik çağında",
+     "Çalışma çağında",
+     "Yaşlılık çağında"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Nüfusun yaklaşık %68'i çalışma çağındadır (15–64 yaş). (s. 102)"
+   }
+  },
+  {
+   "ad": "Hindistan'ın Durumu",
+   "renk": "#b0761b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(20.0 58) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(40.0 53) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(60.0 58) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(80.0 53) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(100.0 58) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(20.0 84) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(40.0 79) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(60.0 84) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(80.0 79) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(100.0 84) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M12,100 H46 M74,100 H108' stroke='#c9d3f2' stroke-width='8'/><path d='M50,100 H70' stroke='#ffd166' stroke-width='4' stroke-dasharray='5 4'/></svg>",
+   "aciklama": "Genç nüfus oranı yüksektir ama kişi başına düşen gelir birçok ülkeye göre düşüktür.",
+   "ek": "Üretim son yıllarda hızla arttı. Dağıtım altyapısını geliştirme çalışmaları sürüyor.",
+   "akilda": "Genç nüfus, hızla artan üretim",
+   "soru": {
+    "soru": "Hindistan'da hangi alanı geliştirme çalışmaları sürüyor?",
+    "secenekler": [
+     "Buz pistlerini",
+     "Kaleleri",
+     "Dağıtım altyapısını"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Dağıtım altyapısının geliştirilmesine yönelik çalışmalar devam etmektedir. (s. 102)"
+   }
+  },
+  {
+   "ad": "Almanya ve Japonya",
+   "renk": "#1d6fa3",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(30 100) scale(1.35)'><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#8a6bb8' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M-7,-33 Q0,-42 7,-33 L7,-30 Q0,-35 -7,-30 Z' fill='#eef1f8'/><path d='M15,1 V-17 Q15,-22 10,-21' stroke='#a9743f' stroke-width='2.5' fill='none' stroke-linecap='round'/></g><g transform='translate(80 58) scale(0.72)'><path d='M-42,-9 V-24 Q-40,-28 -34,-29 L-24,-42 H10 L24,-28 L38,-24 Q43,-22 43,-15 V-9 Z' fill='#4fb3a5' stroke='#1b2340' stroke-width='1.5'/><path d='M-26,-29 L-20,-38 H-6 V-29 Z M-2,-29 V-38 H8 L17,-29 Z' fill='#d9ecff' stroke='#1b2340' stroke-width='.8'/><path d='M4,-26 L-4,-16 H1 L-2,-9 L7,-19 H2 L6,-26 Z' fill='#ffd166'/><circle cx='-24' cy='-8' r='9' fill='#2d2d3a'/><circle cx='-24' cy='-8' r='4' fill='#e8eefc'/><circle cx='25' cy='-8' r='9' fill='#2d2d3a'/><circle cx='25' cy='-8' r='4' fill='#e8eefc'/></g><g transform='translate(82 102) scale(0.75)'><rect x='-14' y='-26' width='28' height='22' rx='5' fill='#7d9bff' stroke='#1b2340' stroke-width='1.2'/><rect x='-11' y='-46' width='22' height='17' rx='5' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.2'/><circle cx='-4.5' cy='-38' r='2.4' fill='#1b2340'/><circle cx='4.5' cy='-38' r='2.4' fill='#1b2340'/><path d='M0,-46 V-53' stroke='#1b2340' stroke-width='2'/><circle cy='-54' r='3' fill='#ffd166'/><path d='M-14,-20 L-22,-12 M14,-20 L22,-12 M-7,-4 V0 M7,-4 V0' stroke='#1b2340' stroke-width='3.5' stroke-linecap='round'/></g></svg>",
+   "aciklama": "İkisinde de gelir ve teknoloji kullanımı yüksektir. Yaşlı nüfus oranı da yüksektir.",
+   "ek": "Güçlü ulaşım ağları sayesinde ürünler tüketiciye hızlı ulaşır. Japon kültüründe disiplin ve yenilikçilik öne çıkar.",
+   "akilda": "Yüksek gelir, yaşlı nüfus",
+   "soru": {
+    "soru": "Almanya ve Japonya'da hangi nüfusun oranı yüksektir?",
+    "secenekler": [
+     "Yaşlı nüfusun",
+     "Çocuk nüfusun",
+     "Köylü nüfusun"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk bölümündeki son cümleyi hatırla.",
+    "aciklama": "Almanya ve Japonya'da yaşlı nüfus oranı yüksektir. (s. 102–103)"
+   }
+  }
+ ],
+ "biliyorMusun": [
+  "Ülkelerin gelişmişlik düzeyini belirleyen tek etken ekonomi değildir. Sosyal ve kültürel gelişmişlik de önemlidir. (s. 101)"
+ ],
+ "akildaKalsin": [
+  "Gelişmiş ülkelerde kişi başına düşen gelir yüksektir.",
+  "Gelişmekte olan ülkelerde gelişme süreci devam eder.",
+  "GSYH, üretilen mal ve hizmetlerin toplam değeridir.",
+  "Türkiye'nin nüfusunun çoğu çalışma çağındadır.",
+  "Almanya ve Japonya'da yaşlı nüfus oranı yüksektir."
+ ],
+ "sorular": [
+  {
+   "soru": "Bir ülkede fabrikalar çok üretiyor ama yollar yetersiz. Ürünler dükkânlara haftalar sonra varıyor. Bu durum en çok hangi ülkelerde görülür?",
+   "secenekler": [
+    "Gelişmiş ülkelerde",
+    "Gelişmekte olan ülkelerde",
+    "Her iki grupta da aynı"
+   ],
+   "dogru": 1,
+   "ipucu": "Hangi grupta dağıtım ağı hâlâ kuruluyor?",
+   "aciklama": "Gelişmekte olan ülkelerde dağıtım ağı veya ulaşım altyapısı bazen yetersiz kalabilir. (s. 103)",
+   "kavram": "Gelişmekte Olan Ülke"
+  },
+  {
+   "soru": "Bir ülkede sabah verilen sipariş ertesi gün geliyor, hızlı trenler ve büyük limanlar var. Bu ülke için ne söylenebilir?",
+   "secenekler": [
+    "Döngüsü düzenli işliyor",
+    "Üretimi durmuş",
+    "Dağıtımı çok zayıf"
+   ],
+   "dogru": 0,
+   "ipucu": "Siparişin hızlı gelmesi neyi gösterir?",
+   "aciklama": "Gelişmiş ülkelerde üretilen mallar kısa sürede tüketiciye ulaşır. (s. 103)",
+   "kavram": "Gelişmiş Ülke"
+  },
+  {
+   "soru": "Bir ülkenin GSYH'si hesaplanacak. Hangisi bu toplama girer?",
+   "secenekler": [
+    "Dedemizden kalan saat",
+    "Dağdaki yabani çiçekler",
+    "Bu yıl üretilen buzdolapları"
+   ],
+   "dogru": 2,
+   "ipucu": "Hangisi bu dönemde üretildi?",
+   "aciklama": "GSYH, belirli bir dönemde üretilen mal ve hizmetlerin değeridir. (s. 101)",
+   "kavram": "Gayrisafi Yurt İçi Hasıla"
+  },
+  {
+   "soru": "Bir ülkenin geliri ve teknolojisi yüksek, ama çalışacak genç sayısı az. Bu özellikler hangi ülkeye uyar?",
+   "secenekler": [
+    "Hindistan",
+    "Japonya",
+    "Türkiye"
+   ],
+   "dogru": 1,
+   "ipucu": "Hangi ülkede yaşlıların oranı yüksekti?",
+   "aciklama": "Japonya'da gelir yüksek, çalışma çağındaki nüfus azdır. (s. 103)",
+   "kavram": "Almanya ve Japonya"
+  },
+  {
+   "soru": "Yabancı bir şirket, çalışacak genç insanı bol olan bir ülkede fabrika kurmak istiyor. Neden Türkiye'yi seçebilir?",
+   "secenekler": [
+    "Çalışma çağındaki nüfusu fazla olduğu için",
+    "Hiç fabrikası olmadığı için",
+    "Nüfusunun çoğu yaşlı olduğu için"
+   ],
+   "dogru": 0,
+   "ipucu": "Şirket en çok neyi arıyor?",
+   "aciklama": "Çalışma çağındaki nüfus, Türkiye'ye iş gücü avantajı sağlar. (s. 102)",
+   "kavram": "Türkiye'nin Güçlü Yönleri"
+  },
+  {
+   "soru": "A ülkesi parasını laboratuvarlara, B ülkesi havai fişeklere harcadı. Yıllar sonra hangisinin üretimi daha güçlü olur?",
+   "secenekler": [
+    "B ülkesinin",
+    "İkisi de aynı olur",
+    "A ülkesinin"
+   ],
+   "dogru": 2,
+   "ipucu": "Laboratuvardan neler çıkabilir?",
+   "aciklama": "Bilimsel araştırmaya yatırım yapan ülkeler üretimini güçlendirir. (s. 101)",
+   "kavram": "Eğitim ve Teknoloji Yatırımı"
+  },
+  {
+   "soru": "Hindistan'da genç nüfus oranı yüksek. Eğitim oranları da artıyor. Bu gelişme sürerse ne beklenir?",
+   "secenekler": [
+    "Üretimin güçlenmesi",
+    "Nüfusun yaşlanması",
+    "Yolların kapanması"
+   ],
+   "dogru": 0,
+   "ipucu": "Bilgili ve becerili gençler işini nasıl yapar?",
+   "aciklama": "Hindistan'da eğitim oranları artıyor (s. 102). Eğitime yatırım arttıkça verim yükselir (s. 101).",
+   "kavram": "Hindistan'ın Durumu"
+  },
+  {
+   "soru": "İki aile var. Birinin harcaması yalnız yemek ve kiraya yetiyor. Öteki kursa ve bilgisayara da para ayırıyor. İkinci aile hangi ülkelerdeki harcamaya benzer?",
+   "secenekler": [
+    "Gelişmekte olan ülkelerdeki",
+    "Gelişmiş ülkelerdeki",
+    "Üretimi olmayan ülkelerdeki"
+   ],
+   "dogru": 1,
+   "ipucu": "Temel ihtiyaçlardan sonra para artıyorsa gelir nasıldır?",
+   "aciklama": "Gelişmiş ülkelerde eğitim ve teknoloji gibi hizmetlere daha çok harcanır. (s. 103)",
+   "kavram": "Gelişmiş Ülke"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Gelişmekte Olan Ülke": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi harcama temel ihtiyaç içindir? Dokun.",
+     "cumle": "{Nehir, ikinci oyun konsolunu aldı.} {+Rıza Bey, kışlık un ve pirinç aldı.} {Sude, koleksiyonuna yeni pul ekledi.}"
+    }
+   },
+   "Gayrisafi Yurt İçi Hasıla": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim yeni bir mal üretiyor? Dokun.",
+     "cumle": "{Cem, eski bisikletini kuzenine verdi.} {Lale, sahilde deniz kabuğu topladı.} {+Marangoz, atölyesinde masa yapıyor.}"
+    }
+   },
+   "Eğitim ve Teknoloji Yatırımı": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim bilime para ayırıyor? Dokun.",
+     "cumle": "{+Müdür, okula yeni mikroskoplar aldı.} {Boyacı, okulun kapısını yeşile boyadı.} {Öğrenciler bahçede piknik yaptı.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Gelişmekte olan ülkelerde gelişme süreci {devam eder|durur}."
+   },
+   {
+    "i": 4,
+    "c": "Almanya ve Japonya'da {yaşlı|çocuk} nüfus oranı yüksektir."
+   }
+  ]
+ }
+}

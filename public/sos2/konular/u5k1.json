@@ -1,0 +1,287 @@
+{
+ "id": "u5k1",
+ "unite": "5. Öğrenme Alanı: Hayatımızdaki Ekonomi",
+ "baslik": "Millî Kalkınma ve Türkiye İktisat Kongresi",
+ "sayfalar": "s. 76, 82–83, 87",
+ "giris": "Savaştan çıkan Türkiye, ekonomide de bağımsız olmak istedi. Bu konuda millî kalkınma hamlelerini ve İzmir'de toplanan önemli bir kongreyi öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Millî Kalkınma Hamlesi",
+   "renk": "#2e7d4f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(50 96) scale(0.85)'><path d='M20,-40 L22,-78 H32 L34,-40 Z M38,-40 L40,-68 H48 L50,-40 Z' fill='#a5533d' stroke='#1b2340'/><g fill='#eef1f8' fill-opacity='.8'><circle cx='30' cy='-84' r='6'/><circle cx='38' cy='-90' r='8'/><circle cx='47' cy='-76' r='5'/></g><path d='M-50,0 V-38 L-32,-52 V-38 L-14,-52 V-38 L4,-52 V-38 H50 V0 Z' fill='#e9dcb5' stroke='#1b2340' stroke-width='1.2'/><path d='M-50,-38 L-32,-52 V-38 Z M-32,-38 L-14,-52 V-38 Z M-14,-38 L4,-52 V-38 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-42' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-24' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-6' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='20' y='-24' width='20' height='24' fill='#6b4a2b' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(102 92) scale(1)'><path d='M0,0 L-0.0,-40.0' stroke='#ffd166' stroke-width='7' stroke-linecap='round'/><path d='M0,-46 L5.3,-36.3 L-5.3,-36.3 Z' fill='#ffd166'/></g></svg>",
+   "aciklama": "Bir ülkenin bağımsızlığını güçlendirmek ve üretimini artırmak için yaptığı planlı girişimdir.",
+   "ek": "Osmanlı Devleti'nin son dönemlerinde başlayan yerli üretim çabalarının devamıdır. Millî Mücadele'den sonra daha planlı yürütüldü.",
+   "akilda": "Planlı girişim",
+   "soru": {
+    "soru": "Millî kalkınma hamlesiyle ülkede ne artırılmak istenir?",
+    "secenekler": [
+     "Üretim",
+     "İsraf",
+     "Dışarıdan alım"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Millî kalkınma hamleleri, üretim kapasitesini artırmak için de yapılır. (s. 76)"
+   }
+  },
+  {
+   "ad": "Ekonomik Bağımsızlık",
+   "renk": "#1d6fa3",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 42) scale(1.2)'><path d='M0,-20 L18,-13 V3 Q16,17 0,24 Q-16,17 -18,3 V-13 Z' fill='#2f9e6e' stroke='#fff' stroke-width='2.5'/><path d='M-8,2 l6,7 l11,-14' stroke='#fff' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(28 106) scale(0.62)'><path d='M-20,-22 H20 L15,0 H-15 Z' fill='#d9a35c' stroke='#1b2340' stroke-width='1.2'/><path d='M-16,-22 Q0,-48 16,-22' fill='none' stroke='#8a5a2e' stroke-width='3.5'/><path d='M-17,-14 H17 M-16,-7 H16 M-8,-22 L-6,0 M8,-22 L6,0' stroke='#8a5a2e' stroke-width='1.2'/><circle cx='-8' cy='-25' r='6' fill='#e0565b'/><circle cx='4' cy='-26' r='6' fill='#6cc070'/><path d='M12,-22 q2,-14 6,-16' stroke='#ffd166' stroke-width='6' fill='none' stroke-linecap='round'/></g><g transform='translate(60 94) scale(1)'><rect x='-2.2' y='-14.5' width='4.4' height='5.5' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(0)'/><rect x='-2.2' y='-14.5' width='4.4' height='5.5' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(45)'/><rect x='-2.2' y='-14.5' width='4.4' height='5.5' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(90)'/><rect x='-2.2' y='-14.5' width='4.4' height='5.5' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(135)'/><rect x='-2.2' y='-14.5' width='4.4' height='5.5' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(180)'/><rect x='-2.2' y='-14.5' width='4.4' height='5.5' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(225)'/><rect x='-2.2' y='-14.5' width='4.4' height='5.5' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(270)'/><rect x='-2.2' y='-14.5' width='4.4' height='5.5' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(315)'/><circle r='11' fill='#9fb4d8' stroke='#1b2340' stroke-width='1.2'/><circle r='4.4' fill='#1b2340'/></g><g transform='translate(94 108) scale(0.8)'><g transform='translate(0 0) scale(1)'><path d='M0,0 V-30' stroke='#1f5d37' stroke-width='3'/><path d='M0,0 Q9,-7 18,0 Q9,7 0,0 Z' fill='#6fcf6a' stroke='#1f5d37' transform='translate(0 -8) rotate(-25)'/><path d='M0,0 Q9,-7 18,0 Q9,7 0,0 Z' fill='#6fcf6a' stroke='#1f5d37' transform='translate(0 -8) rotate(205)'/><path d='M0,0 Q9,-7 18,0 Q9,7 0,0 Z' fill='#6fcf6a' stroke='#1f5d37' transform='translate(0 -17) rotate(-35)'/><path d='M0,0 Q9,-7 18,0 Q9,7 0,0 Z' fill='#6fcf6a' stroke='#1f5d37' transform='translate(0 -17) rotate(215)'/><path d='M0,0 Q9,-7 18,0 Q9,7 0,0 Z' fill='#6fcf6a' stroke='#1f5d37' transform='translate(0 -26) rotate(-45)'/><path d='M0,0 Q9,-7 18,0 Q9,7 0,0 Z' fill='#6fcf6a' stroke='#1f5d37' transform='translate(0 -26) rotate(225)'/><path d='M0,0 Q9,-7 18,0 Q9,7 0,0 Z' fill='#6fcf6a' stroke='#1f5d37' transform='translate(0 -30) rotate(-90)'/></g></g></svg>",
+   "aciklama": "Bir ülkenin ihtiyaç duyduğu ürünleri başka ülkelere bağımlı kalmadan karşılayabilmesidir.",
+   "ek": "Yeni kurulan devlet, siyasi bağımsızlığını ekonomik bağımsızlıkla desteklemek istedi.",
+   "akilda": "Dışa bağımlı olmamak",
+   "soru": {
+    "soru": "Yeni devlet, siyasi bağımsızlığını ne ile desteklemek istedi?",
+    "secenekler": [
+     "Yeni savaşlarla",
+     "Ekonomik bağımsızlıkla",
+     "Yabancı mallarla"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Siyasi bağımsızlığın ekonomik bağımsızlıkla desteklenmesi amaçlandı. (s. 76)"
+   }
+  },
+  {
+   "ad": "Türkiye İktisat Kongresi",
+   "renk": "#c0563a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 64) scale(0.72)'><rect x='-55' y='-40' width='110' height='40' fill='#e9dcb5' stroke='#1b2340'/><rect x='-59' y='-47' width='118' height='8' fill='#c0563a' stroke='#1b2340'/><rect x='-47' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-33' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-19' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-5' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='9' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='23' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='37' y='-39' width='6' height='39' fill='#fff' stroke='#1b2340' stroke-width='.7'/><rect x='-22' y='-60' width='44' height='13' fill='#e9dcb5' stroke='#1b2340'/><rect x='-60' y='-3' width='120' height='5' fill='#9aa4b8'/></g><g transform='translate(20.0 96) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(40.0 91) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(60.0 96) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(80.0 91) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(100.0 96) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><text x='60' y='113' text-anchor='middle' fill='#ffd166' font-size='12' font-weight='700'>1923 · İzmir</text></svg>",
+   "aciklama": "17 Şubat – 4 Mart 1923 tarihleri arasında İzmir'de toplandı. Kongreye Mustafa Kemal öncülük etti.",
+   "ek": "Amacı, yeni Türk devletinin ekonomi politikasını belirlemekti.",
+   "akilda": "1923, İzmir",
+   "soru": {
+    "soru": "Türkiye İktisat Kongresi hangi şehirde toplandı?",
+    "secenekler": [
+     "Ankara",
+     "Sivas",
+     "İzmir"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Kongre 17 Şubat – 4 Mart 1923 tarihleri arasında İzmir'de toplandı. (s. 76)"
+   }
+  },
+  {
+   "ad": "Misak-ı İktisadi",
+   "renk": "#8a6d1f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 60) scale(3.1)'><path d='M-10,-13 H5 L10,-8 V13 H-10 Z' fill='#f3dfb0' stroke='#5c6aa0'/><path d='M-6,-6 H3 M-6,-1 H6 M-6,4 H6 M-6,9 H2' stroke='#7d8bb8' stroke-width='1.5'/></g><g transform='translate(92 92) scale(1.3)'><circle cx='0' cy='0' r='9' fill='#2f9e6e' stroke='#fff' stroke-width='1.5'/><path d='M-4.0,0 l3.1,3.6 l5.4,-6.8' stroke='#fff' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g></svg>",
+   "aciklama": "Türkiye İktisat Kongresi'nde alınan kararlardır. \"Ekonomik ant\" demektir.",
+   "ek": "Dördüncü maddesine göre halk, kullandığını mümkün olduğunca kendi yetiştirir. Çok çalışır ve israftan kaçar.",
+   "akilda": "Ekonomik ant",
+   "soru": {
+    "soru": "Misak-ı İktisadi'nin dördüncü maddesine göre halk hangi davranıştan kaçar?",
+    "secenekler": [
+     "İsraf etmekten",
+     "Çalışmaktan",
+     "Üretmekten"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "4. madde: Halk vakitte, servette ve ithalatta israftan kaçar. (s. 76)"
+   }
+  },
+  {
+   "ad": "Millî Üretimin Önemi",
+   "renk": "#a3543c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 68) scale(0.68)'><path d='M20,-40 L22,-78 H32 L34,-40 Z M38,-40 L40,-68 H48 L50,-40 Z' fill='#a5533d' stroke='#1b2340'/><g fill='#eef1f8' fill-opacity='.8'><circle cx='30' cy='-84' r='6'/><circle cx='38' cy='-90' r='8'/><circle cx='47' cy='-76' r='5'/></g><path d='M-50,0 V-38 L-32,-52 V-38 L-14,-52 V-38 L4,-52 V-38 H50 V0 Z' fill='#e9dcb5' stroke='#1b2340' stroke-width='1.2'/><path d='M-50,-38 L-32,-52 V-38 Z M-32,-38 L-14,-52 V-38 Z M-14,-38 L4,-52 V-38 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-42' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-24' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-6' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='20' y='-24' width='20' height='24' fill='#6b4a2b' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(30 106) scale(0.8)'><g transform='translate(0 0) scale(1.0)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M-8,-34 Q-8,-43 0,-43 Q8,-43 8,-34 Z' fill='#ffd166' stroke='#1b2340' stroke-width='.9'/><path d='M-10,-34 H11' stroke='#1b2340' stroke-width='2'/></g><g transform='translate(60 106) scale(0.8)'><g transform='translate(0 0) scale(1.0)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M-8,-34 Q-8,-43 0,-43 Q8,-43 8,-34 Z' fill='#ffd166' stroke='#1b2340' stroke-width='.9'/><path d='M-10,-34 H11' stroke='#1b2340' stroke-width='2'/></g><g transform='translate(90 106) scale(0.8)'><g transform='translate(0 0) scale(1.0)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M-8,-34 Q-8,-43 0,-43 Q8,-43 8,-34 Z' fill='#ffd166' stroke='#1b2340' stroke-width='.9'/><path d='M-10,-34 H11' stroke='#1b2340' stroke-width='2'/></g></svg>",
+   "aciklama": "Kendi fabrikalarımızda üretince ülke ekonomisi güçlenir, yeni iş alanları oluşur.",
+   "ek": "Savunma, sağlık ve teknolojide dışa bağımlı olmak, kriz zamanlarında büyük sorun çıkarabilir.",
+   "akilda": "Güçlü ekonomi, yeni iş",
+   "soru": {
+    "soru": "Kendi fabrikalarımızda üretince ne oluşur?",
+    "secenekler": [
+     "Dışa bağımlılık",
+     "Yeni iş alanları",
+     "Ham madde sıkıntısı"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Kendi fabrikalarımızda üretim yaptığımızda yeni iş alanları oluşur. (s. 87)"
+   }
+  },
+  {
+   "ad": "Kalkınmanın Yavaşlaması",
+   "renk": "#5c677d",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(56 82) scale(0.85)'><path d='M20,-40 L22,-78 H32 L34,-40 Z M38,-40 L40,-68 H48 L50,-40 Z' fill='#a5533d' stroke='#1b2340'/><g fill='#eef1f8' fill-opacity='.8'><circle cx='30' cy='-84' r='6'/><circle cx='38' cy='-90' r='8'/><circle cx='47' cy='-76' r='5'/></g><path d='M-50,0 V-38 L-32,-52 V-38 L-14,-52 V-38 L4,-52 V-38 H50 V0 Z' fill='#aab3c5' stroke='#1b2340' stroke-width='1.2'/><path d='M-50,-38 L-32,-52 V-38 Z M-32,-38 L-14,-52 V-38 Z M-14,-38 L4,-52 V-38 Z' fill='#7d879c' stroke='#1b2340'/><rect x='-42' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-24' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-6' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='20' y='-24' width='20' height='24' fill='#6b4a2b' stroke='#1b2340' stroke-width='.8'/></g><path d='M20,96 L48,90 L70,104 L104,108' stroke='#ff8f8f' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+   "aciklama": "İkinci Dünya Savaşı yıllarında ham madde bulmak zorlaştı, üretim azaldı.",
+   "ek": "Savaştan sonra ucuz yabancı ürünler geldi, bazı yerli girişimler kapandı. Siyasetteki belirsizlik de planları aksattı.",
+   "akilda": "Savaş ve ucuz ithal ürün",
+   "soru": {
+    "soru": "Savaştan sonra bazı yerli girişimler neden kapandı?",
+    "secenekler": [
+     "Ülkede hiç işçi kalmadığı için",
+     "Fabrikalar yasaklandığı için",
+     "Ucuz yabancı ürünler geldiği için"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Ucuz ve hazır ithal ürünler, yerli üreticilerin rekabet gücünü azalttı. (s. 82)"
+   }
+  },
+  {
+   "ad": "Çalışkanlık ve Üretkenlik",
+   "renk": "#a8429a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(38 102) scale(1)'><g transform='translate(0 0) scale(1.5)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(72 102) scale(1.1)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#e0565b' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(86 72) scale(1.15)'><path d='M-6,-10 Q-6,-16 -11,-21 Q-16,-38 0,-40 Q16,-38 11,-21 Q6,-16 6,-10 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.2'/><rect x='-6' y='-10' width='12' height='9' rx='2' fill='#9aa4b8' stroke='#1b2340'/><path d='M-4,-23 L0,-17 L4,-23' stroke='#a97c00' stroke-width='1.6' fill='none'/></g></svg>",
+   "aciklama": "Bir milletin yükselmesinde temel değerlerdir.",
+   "ek": "Araştıran, merak eden ve yerli üretime katkı sağlayan insanlar ülkenin kalkınmasına destek olur.",
+   "akilda": "Emek ülkeyi yükseltir",
+   "soru": {
+    "soru": "Ülkenin kalkınmasına kimler destek olur?",
+    "secenekler": [
+     "Araştıran ve merak eden insanlar",
+     "Yalnız zengin insanlar",
+     "Hep hazır ürün bekleyenler"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Araştıran, merak eden ve yerli üretime katkı sağlayan bireyler kalkınmaya destek olur. (s. 83)"
+   }
+  }
+ ],
+ "biliyorMusun": [
+  "Bilim insanı Aziz Sancar şöyle der: \"Bizi birbirimizden ayıran emektir, ben çalışmaya inanıyorum.\" (s. 83)"
+ ],
+ "akildaKalsin": [
+  "Türkiye İktisat Kongresi 1923'te İzmir'de toplandı.",
+  "Kongrede alınan kararlara Misak-ı İktisadi denir.",
+  "Misak-ı İktisadi yerli üretimi artırmayı hedefledi.",
+  "Millî üretim, dışa bağımlılığı azaltır.",
+  "İkinci Dünya Savaşı yıllarında üretim azaldı."
+ ],
+ "sorular": [
+  {
+   "soru": "1923 tarihli bir gazetede \"Yeni devletin ekonomi yolu İzmir'de çiziliyor!\" yazıyor. Bu haber neyi anlatıyor?",
+   "secenekler": [
+    "Cumhuriyet'in ilanını",
+    "Türkiye İktisat Kongresi'ni",
+    "Meclisin açılmasını"
+   ],
+   "dogru": 1,
+   "ipucu": "Haberde konuşulan konu hangi alanla ilgili?",
+   "aciklama": "Kongre, yeni devletin ekonomi politikasını belirlemek için İzmir'de toplandı. (s. 76)",
+   "kavram": "Türkiye İktisat Kongresi"
+  },
+  {
+   "soru": "Bir köy, unu dışarıdan almak yerine kendi buğdayını ekip öğütmeye başladı. Bu davranış Misak-ı İktisadi'deki hangi söze uyar?",
+   "secenekler": [
+    "Kendi yetiştirir",
+    "Vakitte israftan kaçar",
+    "Gece gündüz çalışır"
+   ],
+   "dogru": 0,
+   "ipucu": "Köylü unu artık nereden buluyor?",
+   "aciklama": "4. maddeye göre halk, kullandığı eşyayı mümkün olduğunca kendi yetiştirir. (s. 76)",
+   "kavram": "Misak-ı İktisadi"
+  },
+  {
+   "soru": "Bir ülke bütün ilaçlarını tek bir komşusundan alıyor. Komşu, satışı birden durdurdu. Bu ülkenin asıl eksiği nedir?",
+   "secenekler": [
+    "Turizm",
+    "Siyasi parti",
+    "Ekonomik bağımsızlık"
+   ],
+   "dogru": 2,
+   "ipucu": "Ülke ilaçsız kalmamak için ne yapabilmeliydi?",
+   "aciklama": "İhtiyacımızı kendimiz üretmezsek başka ülkelere bağımlı oluruz. (s. 87)",
+   "kavram": "Ekonomik Bağımsızlık"
+  },
+  {
+   "soru": "Bir ilçede yerli kumaş fabrikası açıldı. İlçede ilk olarak hangi değişiklik beklenir?",
+   "secenekler": [
+    "İşsiz sayısının artması",
+    "İnsanların iş bulması",
+    "Kumaşın yalnız yurt dışından gelmesi"
+   ],
+   "dogru": 1,
+   "ipucu": "Fabrikada makineleri kim çalıştıracak?",
+   "aciklama": "Millî üretim yeni iş alanları oluşturur. (s. 87)",
+   "kavram": "Millî Üretimin Önemi"
+  },
+  {
+   "soru": "1942'de bir fabrika makinelerinin yarısını durdurdu. Bunun en olası nedeni hangisidir?",
+   "secenekler": [
+    "Ham madde bulunamaması",
+    "Çok fazla ürün satılması",
+    "Yeni mühendislerin gelmesi"
+   ],
+   "dogru": 0,
+   "ipucu": "1942'de dünyada ne oluyordu?",
+   "aciklama": "Savaş şartları ham madde teminini zorlaştırdı, fabrikalar tam kapasite çalışamadı. (s. 82)",
+   "kavram": "Kalkınmanın Yavaşlaması"
+  },
+  {
+   "soru": "Hangisi millî kalkınma hamlesine örnektir?",
+   "secenekler": [
+    "Bir ailenin tatile çıkması",
+    "Bir mağazanın yabancı ayakkabı satması",
+    "Devletin planla yerli fabrikalar kurması"
+   ],
+   "dogru": 2,
+   "ipucu": "Hangisi bütün ülkenin üretimini büyütür?",
+   "aciklama": "Millî kalkınma hamleleri, üretimi artıran planlı ve kapsamlı girişimlerdir. (s. 76)",
+   "kavram": "Millî Kalkınma Hamlesi"
+  },
+  {
+   "soru": "Ece, bozulan sulama düzeni için haftalarca araştırıp yeni bir yöntem geliştirdi. Ece en çok hangi değeri gösterdi?",
+   "secenekler": [
+    "Üretkenliği",
+    "Savurganlığı",
+    "Misafirperverliği"
+   ],
+   "dogru": 0,
+   "ipucu": "Ece'nin çalışması sonunda ortaya ne çıktı?",
+   "aciklama": "Yeni fikirler üretmek ülkenin güçlenmesi için önemlidir. (s. 83)",
+   "kavram": "Çalışkanlık ve Üretkenlik"
+  },
+  {
+   "soru": "Yerli bir fincan 10 lira, yabancı fincan 6 lira. Herkes ucuzunu alırsa yerli üretici ne yaşar?",
+   "secenekler": [
+    "Daha çok işçi alır",
+    "Rekabet etmekte zorlanır",
+    "Daha çok fincan satar"
+   ],
+   "dogru": 1,
+   "ipucu": "Yerli fincanlar rafta kalırsa ne olur?",
+   "aciklama": "Ucuz ithal ürünler, yerli üreticilerin rekabet gücünü azaltmıştır. (s. 82)",
+   "kavram": "Kalkınmanın Yavaşlaması"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Ekonomik Bağımsızlık": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim ihtiyacını kendisi karşılıyor? Dokun.",
+     "cumle": "{Mert, kalemini her gün arkadaşından istiyor.} {+Selin, yediği domatesi bahçesinde yetiştiriyor.} {Arda, topu olmadığı için komşusunu bekliyor.}"
+    }
+   },
+   "Misak-ı İktisadi": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi davranış israftır? Dokun.",
+     "cumle": "{Zehra eski kavanozu kalemlik yaptı.} {Kaan artan ekmekten köfte yaptı.} {+Tolga musluğu açık bırakıp oyuna daldı.}"
+    }
+   },
+   "Çalışkanlık ve Üretkenlik": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim yeni bir çözüm üretti? Dokun.",
+     "cumle": "{+Irmak, kuşlar için plastik şişeden suluk tasarladı.} {Onur, bozuk oyuncağı dolaba kaldırdı.} {Pelin, ödevini arkadaşından kopyaladı.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "Misak-ı İktisadi {yerli|yabancı} üretimi artırmayı hedefledi."
+   },
+   {
+    "i": 3,
+    "c": "Millî üretim, dışa bağımlılığı {azaltır|artırır}."
+   }
+  ]
+ }
+}

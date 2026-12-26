@@ -53,7 +53,7 @@ with sync_playwright() as pw:
     page.route("**/fonts.g*/**", lambda r: r.abort())
     page.route("**/ortak/bulut.js", lambda r: r.fulfill(body="", content_type="text/javascript"))
     page.route(f"**/{KOD}/ses/*", lambda r: r.fulfill(status=404, body=""))
-    page.add_init_script(SES)
+    page.add_init_script(SES + "try { if (!localStorage.getItem('ela7:ayar')) localStorage.setItem('ela7:ayar', JSON.stringify({gorunum: 'detayli'})) } catch (e) {}")   # 2. dönem dersleri Hızlı açılır (gorunum: hizli); bu test Detaylı'nın sekmesine bakar
     page.goto(f"http://localhost:8765/{KOD}/#{KONU}"); page.wait_for_selector("#panel")
     ok("Başlıkta 🎬 Animasyonlar düğmesi", page.is_visible(".head-actions a[href='#animasyon']"))
     ok("Konuda 🎬 Hızlı Tekrar sekmesi var, açılışta seçili değil", page.is_visible("[data-tab=hizli]") and page.get_attribute("[data-tab=hizli]", "aria-selected") != "true")

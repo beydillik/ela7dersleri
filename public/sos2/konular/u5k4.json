@@ -1,0 +1,287 @@
+{
+ "id": "u5k4",
+ "unite": "5. Öğrenme Alanı: Hayatımızdaki Ekonomi",
+ "baslik": "Ekonomik Gelişmişliğin Unsurları",
+ "sayfalar": "s. 97–99",
+ "giris": "Bir ülke yalnız çok para kazanınca gelişmiş sayılmaz. Bu konuda ekonomik gelişmişliği etkileyen üç unsuru öğreneceğiz: mali, kültürel ve demografik.",
+ "kavramlar": [
+  {
+   "ad": "Ekonomik Gelişme",
+   "renk": "#2e7d4f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(36 100) scale(0.95)'><rect x='-26' y='-16' width='14' height='16' fill='#8fe0b0' stroke='#1b2340'/><rect x='-7' y='-30' width='14' height='30' fill='#5fc98a' stroke='#1b2340'/><rect x='12' y='-46' width='14' height='46' fill='#2f9e6e' stroke='#1b2340'/><path d='M-26,-34 L18.8,-59.1' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M24,-62 L18.2,-52.7 L13.0,-61.9 Z' fill='#ffd166'/></g><g transform='translate(84 58) scale(0.62)'><rect x='-42' y='-36' width='84' height='36' fill='#ffe3b0' stroke='#1b2340'/><rect x='-14' y='-50' width='28' height='50' fill='#ffd08a' stroke='#1b2340'/><path d='M-18.0,-50 L0,-64 L18.0,-50 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-36' y='-27' width='10' height='11' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='26' y='-27' width='10' height='11' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-6' y='-15' width='12' height='15' fill='#6b4a2b'/><circle cy='-38' r='5' fill='#fff' stroke='#1b2340' stroke-width='.8'/><path d='M0,-41 V-38 H2.5' stroke='#1b2340' fill='none'/></g><g transform='translate(86 102) scale(0.72)'><path d='M-34,-8 V-36 Q-34,-40 -30,-40 H12 V-30 H20 L32,-19 V-8 Z' fill='#fff' stroke='#1b2340' stroke-width='1.3'/><path d='M15,-27 H19 L27,-19 H15 Z' fill='#cfe6ff' stroke='#1b2340' stroke-width='.8'/><path d='M-34,-13 H32' stroke='#e0565b' stroke-width='3'/><circle cx='-11' cy='-27' r='9' fill='#2f9e6e'/><path d='M-11,-33 V-21 M-17,-27 H-5' stroke='#fff' stroke-width='4'/><circle cx='-20' cy='-7' r='7' fill='#2d2d3a'/><circle cx='-20' cy='-7' r='3' fill='#c9d3f2'/><circle cx='20' cy='-7' r='7' fill='#2d2d3a'/><circle cx='20' cy='-7' r='3' fill='#c9d3f2'/></g></svg>",
+   "aciklama": "Gelirin artmasıyla birlikte eğitim, sağlık ve yaşam koşullarının da iyileşmesidir.",
+   "ek": "Yalnız gelirin artması yetmez. Eğitimli insan sayısı artmalı, iş bulmak da kolaylaşmalıdır.",
+   "akilda": "Gelir, eğitim, sağlık",
+   "soru": {
+    "soru": "Bir ülkenin geliri arttı. Gelişmiş sayılması için başka ne artmalı?",
+    "secenekler": [
+     "Eğitimli insan sayısı",
+     "Reklam sayısı",
+     "Boş fabrika sayısı"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Eğitimli insan sayısı artmalı, sağlık hizmetleri yaygınlaşmalı, iş imkânları çoğalmalıdır. (s. 97)"
+   }
+  },
+  {
+   "ad": "Ekonomi",
+   "renk": "#8a6d1f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(32 54) scale(0.5)'><path d='M20,-40 L22,-78 H32 L34,-40 Z M38,-40 L40,-68 H48 L50,-40 Z' fill='#a5533d' stroke='#1b2340'/><g fill='#eef1f8' fill-opacity='.8'><circle cx='30' cy='-84' r='6'/><circle cx='38' cy='-90' r='8'/><circle cx='47' cy='-76' r='5'/></g><path d='M-50,0 V-38 L-32,-52 V-38 L-14,-52 V-38 L4,-52 V-38 H50 V0 Z' fill='#e9dcb5' stroke='#1b2340' stroke-width='1.2'/><path d='M-50,-38 L-32,-52 V-38 Z M-32,-38 L-14,-52 V-38 Z M-14,-38 L4,-52 V-38 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-42' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-24' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-6' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='20' y='-24' width='20' height='24' fill='#6b4a2b' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(84 54) scale(0.55)'><rect x='-46' y='-48' width='60' height='40' rx='2' fill='#f4f6fb' stroke='#1b2340' stroke-width='1.3'/><path d='M14,-36 H30 L42,-22 V-8 H14 Z' fill='#3f8fd6' stroke='#1b2340' stroke-width='1.3'/><path d='M20,-31 H28 L36,-21 H20 Z' fill='#cfe6ff' stroke='#1b2340' stroke-width='.8'/><rect x='-46' y='-10' width='88' height='4' fill='#1b2340'/><circle cx='-28' cy='-7' r='7' fill='#2d2d3a'/><circle cx='-28' cy='-7' r='3' fill='#c9d3f2'/><circle cx='26' cy='-7' r='7' fill='#2d2d3a'/><circle cx='26' cy='-7' r='3' fill='#c9d3f2'/></g><g transform='translate(60 106) scale(0.95)'><path d='M-20,-22 H20 L15,0 H-15 Z' fill='#d9a35c' stroke='#1b2340' stroke-width='1.2'/><path d='M-16,-22 Q0,-48 16,-22' fill='none' stroke='#8a5a2e' stroke-width='3.5'/><path d='M-17,-14 H17 M-16,-7 H16 M-8,-22 L-6,0 M8,-22 L6,0' stroke='#8a5a2e' stroke-width='1.2'/><circle cx='-8' cy='-25' r='6' fill='#e0565b'/><circle cx='4' cy='-26' r='6' fill='#6cc070'/><path d='M12,-22 q2,-14 6,-16' stroke='#ffd166' stroke-width='6' fill='none' stroke-linecap='round'/></g><path d='M44,62 L49.8,67.8' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M54,72 L43.4,68.9 L50.9,61.4 Z' fill='#ffd166'/><path d='M80,62 L74.2,67.8' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M70,72 L73.1,61.4 L80.6,68.9 Z' fill='#ffd166'/></svg>",
+   "aciklama": "İnsanların ihtiyaçlarını karşılamak için sınırlı kaynakların nasıl kullanıldığını inceleyen bilim dalıdır.",
+   "ek": "Üretim, dağıtım ve tüketim ekonominin konusudur.",
+   "akilda": "Sınırlı kaynak, çok ihtiyaç",
+   "soru": {
+    "soru": "Ekonominin incelediği kaynaklar nasıldır?",
+    "secenekler": [
+     "Sonsuz",
+     "Sınırlı",
+     "Değersiz"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Ekonomi, sınırlı kaynakların nasıl kullanıldığını inceler. (s. 98)"
+   }
+  },
+  {
+   "ad": "Mali Unsurlar",
+   "renk": "#b0761b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 94) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(34 86) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(34 78) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(60 94) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(60 86) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(60 78) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(60 70) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(60 62) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(86 94) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(86 86) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(86 78) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(86 70) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(86 62) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(86 54) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(86 46) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g></svg>",
+   "aciklama": "Ülkenin ilerlemesi için gereken para, sermaye ve yatırımlardır.",
+   "ek": "Kaynakları planlı kullanmak ve verimli yatırım yapmak yeni iş alanları açar.",
+   "akilda": "Para, sermaye, yatırım",
+   "soru": {
+    "soru": "Hangisi mali unsurdur?",
+    "secenekler": [
+     "Gelenek",
+     "Yaş dağılımı",
+     "Sermaye"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Mali unsurlar para, sermaye ve yatırımları ifade eder. (s. 98)"
+   }
+  },
+  {
+   "ad": "Kültürel Unsurlar",
+   "renk": "#a8429a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 64) scale(0.68)'><rect x='-62' y='-6' width='124' height='6' fill='#c9bf9f' stroke='#1b2340' stroke-width='.8'/><rect x='-57' y='-12' width='114' height='6' fill='#d8cfae' stroke='#1b2340' stroke-width='.8'/><rect x='-50' y='-56' width='100' height='44' fill='#a89a78'/><rect x='-50' y='-56' width='8' height='44' fill='#f1ead8' stroke='#1b2340' stroke-width='.8'/><rect x='-32' y='-56' width='8' height='44' fill='#f1ead8' stroke='#1b2340' stroke-width='.8'/><rect x='-13' y='-56' width='8' height='44' fill='#f1ead8' stroke='#1b2340' stroke-width='.8'/><rect x='5' y='-56' width='8' height='44' fill='#f1ead8' stroke='#1b2340' stroke-width='.8'/><rect x='24' y='-56' width='8' height='44' fill='#f1ead8' stroke='#1b2340' stroke-width='.8'/><rect x='42' y='-56' width='8' height='44' fill='#f1ead8' stroke='#1b2340' stroke-width='.8'/><rect x='-55' y='-63' width='110' height='8' fill='#f1ead8' stroke='#1b2340'/><path d='M-57.0,-63 L0,-87 L57.0,-63 Z' fill='#f1ead8' stroke='#1b2340'/></g><g transform='translate(36 102) scale(1)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#4f7cff' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(84 104) scale(0.95)'><path d='M-6,-10 Q-6,-16 -11,-21 Q-16,-38 0,-40 Q16,-38 11,-21 Q6,-16 6,-10 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.2'/><rect x='-6' y='-10' width='12' height='9' rx='2' fill='#9aa4b8' stroke='#1b2340'/><path d='M-4,-23 L0,-17 L4,-23' stroke='#a97c00' stroke-width='1.6' fill='none'/></g></svg>",
+   "aciklama": "Bir toplumun düşünme biçimi, çalışma anlayışı, gelenekleri ve yaşam tarzıdır.",
+   "ek": "Yeniliklere açık ve çalışmaya önem veren toplumların ekonomisi daha hızlı gelişir.",
+   "akilda": "Düşünce, gelenek, çalışma anlayışı",
+   "soru": {
+    "soru": "Hangi toplumların ekonomisi daha hızlı gelişir?",
+    "secenekler": [
+     "Yeniliklere açık olanların",
+     "Teknolojiden kaçanların",
+     "Yeniliklere kapalı olanların"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Eğitimli, yeniliklere açık ve çalışmaya önem veren toplumlar daha hızlı gelişir. (s. 98)"
+   }
+  },
+  {
+   "ad": "Demografik Unsurlar",
+   "renk": "#c0563a",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(22 96) scale(1)'><g transform='translate(0 0) scale(0.9)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(46 96) scale(1.05)'><rect x='-15' y='-22' width='10' height='17' rx='3' fill='#e0565b' stroke='#1b2340' stroke-width='.8'/><g transform='translate(0 0) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(9 -4) scale(0.42)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#ffd166' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g></g><g transform='translate(72 96) scale(1.25)'><path d='M-9,-24 Q-11,-42 0,-41 Q11,-42 9,-24 Z' fill='#5a3a26' stroke='#1b2340' stroke-width='.8'/><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M-7,-32 Q-5,-40 0,-39 Q5,-40 7,-32 Q0,-37 -7,-32 Z' fill='#5a3a26'/></g><g transform='translate(98 96) scale(1.2)'><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#8a6bb8' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M-7,-33 Q0,-42 7,-33 L7,-30 Q0,-35 -7,-30 Z' fill='#eef1f8'/><path d='M15,1 V-17 Q15,-22 10,-21' stroke='#a9743f' stroke-width='2.5' fill='none' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Ülkenin nüfusu ile ilgili özelliklerdir: insan sayısı, yaş dağılımı ve nitelikler.",
+   "ek": "Nüfusu inceleyen bilime demografi denir. Genç ve eğitimli nüfus üretime katılınca ekonomi büyür.",
+   "akilda": "Nüfus ve yaş dağılımı",
+   "soru": {
+    "soru": "Demografi neyi inceler?",
+    "secenekler": [
+     "Parayı",
+     "Nüfusu",
+     "Gelenekleri"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci bölümündeki ilk cümleyi hatırla.",
+    "aciklama": "Demografi, nüfus bilimidir. (s. 99)"
+   }
+  },
+  {
+   "ad": "Kültür ile Ekonomi Bağı",
+   "renk": "#1d6fa3",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(28 68) scale(1.05)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#c86bd6' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(92 66) scale(1)'><g transform='translate(0 0) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(0 -8) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(0 -16) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g><g transform='translate(0 -24) scale(1)'><circle r='12' fill='#ffd166' stroke='#a97c00' stroke-width='1.6'/><circle r='7.4' fill='none' stroke='#a97c00' stroke-width='1.2'/></g></g><path d='M46,46 L68.0,46.0' stroke='#ffd166' stroke-width='5' stroke-linecap='round'/><path d='M74,46 L64.3,51.3 L64.3,40.7 Z' fill='#ffd166'/><path d='M74,70 L52.0,70.0' stroke='#8fe0b0' stroke-width='5' stroke-linecap='round'/><path d='M46,70 L55.7,64.7 L55.7,75.3 Z' fill='#8fe0b0'/><text x='60' y='100' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>karşılıklı</text></svg>",
+   "aciklama": "Kültür ile ekonomik gelişmişlik birbirini karşılıklı etkiler.",
+   "ek": "Ekonomisi güçlü ülkeler eğitim, sanat, spor ve bilime daha çok kaynak ayırır. Müzeler ve kütüphaneler çoğalır.",
+   "akilda": "İkisi birbirini etkiler",
+   "soru": {
+    "soru": "Ekonomi güçlenince hangisi çoğalır?",
+    "secenekler": [
+     "Kütüphaneler",
+     "İşsizler",
+     "Boş fabrikalar"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Ekonomisi güçlü ülkelerde kütüphanelerin, müzelerin ve okulların sayısı artar. (s. 98)"
+   }
+  },
+  {
+   "ad": "Nüfus Artışının Etkisi",
+   "renk": "#5a4a9c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(32 54) scale(0.5)'><path d='M20,-40 L22,-78 H32 L34,-40 Z M38,-40 L40,-68 H48 L50,-40 Z' fill='#a5533d' stroke='#1b2340'/><g fill='#eef1f8' fill-opacity='.8'><circle cx='30' cy='-84' r='6'/><circle cx='38' cy='-90' r='8'/><circle cx='47' cy='-76' r='5'/></g><path d='M-50,0 V-38 L-32,-52 V-38 L-14,-52 V-38 L4,-52 V-38 H50 V0 Z' fill='#e9dcb5' stroke='#1b2340' stroke-width='1.2'/><path d='M-50,-38 L-32,-52 V-38 Z M-32,-38 L-14,-52 V-38 Z M-14,-38 L4,-52 V-38 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-42' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-24' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-6' y='-28' width='11' height='10' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='20' y='-24' width='20' height='24' fill='#6b4a2b' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(15.0 100) scale(0.75)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(32.0 95) scale(0.75)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(49.0 100) scale(0.75)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M60,18 V104' stroke='#7d8bb8' stroke-width='2' stroke-dasharray='5 4'/><g transform='translate(75.0 72) scale(0.7)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(91.0 67) scale(0.7)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(107.0 72) scale(0.7)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(75.0 102) scale(0.7)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(91.0 97) scale(0.7)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(107.0 102) scale(0.7)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></svg>",
+   "aciklama": "Gelişmiş ülkede iş gücü azdır. Nüfus artışı bu açığı kapatıp üretimi artırabilir.",
+   "ek": "İş olanakları sınırlı ülkede ise hızlı nüfus artışı ekonomik zorluklara yol açabilir.",
+   "akilda": "Her ülkede etkisi farklı",
+   "soru": {
+    "soru": "İş olanakları sınırlı bir ülkede nüfus hızla artarsa ne olabilir?",
+    "secenekler": [
+     "İş gücü açığı büyür",
+     "Herkes hemen iş bulur",
+     "Ekonomik zorluklar çıkabilir"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "İş olanakları sınırlı ülkelerde hızlı nüfus artışı ekonomik zorluklara yol açabilir. (s. 99)"
+   }
+  }
+ ],
+ "biliyorMusun": [
+  "Bir ülkede nüfusun yalnız sayısı değil, niteliği ve ekonomiye katılımı da önemlidir. (s. 99)"
+ ],
+ "akildaKalsin": [
+  "Ekonomik gelişme için gelir artışı tek başına yetmez.",
+  "Mali unsurlar para, sermaye ve yatırımdır.",
+  "Kültürel unsurlar düşünme biçimi ve çalışma anlayışını kapsar.",
+  "Demografi, nüfusu inceleyen bilimdir.",
+  "Kültür ve ekonomi birbirini karşılıklı etkiler."
+ ],
+ "sorular": [
+  {
+   "soru": "Bir ülke petrol satıp çok para kazandı. Ama okul az, hastane yok. Bu ülke için ne söylenir?",
+   "secenekler": [
+    "Tam gelişmiş sayılır",
+    "Henüz tam gelişmemiştir",
+    "Hiç geliri yoktur"
+   ],
+   "dogru": 1,
+   "ipucu": "Parası var. Peki insanların yaşamında ne eksik?",
+   "aciklama": "Gelir artışının yanında eğitim ve sağlık da yaygınlaşmalıdır. (s. 97)",
+   "kavram": "Ekonomik Gelişme"
+  },
+  {
+   "soru": "Bir ülke bütçesini planladı ve parasıyla yeni limanlar yaptı. Burada öne çıkan unsur hangisidir?",
+   "secenekler": [
+    "Kültürel unsur",
+    "Demografik unsur",
+    "Mali unsur"
+   ],
+   "dogru": 2,
+   "ipucu": "Olayda en çok neyden söz ediliyor?",
+   "aciklama": "Bütçeyi planlı kullanmak ve yatırım yapmak mali unsurlarla ilgilidir. (s. 98)",
+   "kavram": "Mali Unsurlar"
+  },
+  {
+   "soru": "Bir ülkede yaşlı sayısı artıyor, çalışacak genç azalıyor. Bu bilgi hangi unsurla ilgilidir?",
+   "secenekler": [
+    "Demografik unsur",
+    "Mali unsur",
+    "Kültürel unsur"
+   ],
+   "dogru": 0,
+   "ipucu": "Yaş dağılımını hangi bilim inceler?",
+   "aciklama": "Nüfusun sayısı ve yaş dağılımı demografinin konusudur. (s. 99)",
+   "kavram": "Demografik Unsurlar"
+  },
+  {
+   "soru": "Bir kasabada ustalar bilgisini çıraklara aktarıyor, herkes işini özenle yapıyor. Bu, hangi unsura örnektir?",
+   "secenekler": [
+    "Mali unsur",
+    "Kültürel unsur",
+    "Demografik unsur"
+   ],
+   "dogru": 1,
+   "ipucu": "Anlatılan şey para mı, nüfus mu, yoksa alışkanlık mı?",
+   "aciklama": "Çalışma anlayışı ve gelenekler kültürün parçasıdır. (s. 98)",
+   "kavram": "Kültürel Unsurlar"
+  },
+  {
+   "soru": "Bir şehirde fabrikalar gelişti. Belediyenin geliri arttı ve iki müze açıldı. Bu olay neyi gösterir?",
+   "secenekler": [
+    "Ekonominin kültürü etkilediğini",
+    "Müzelerin fabrikaları kapattığını",
+    "Kültürün parayla ilgisi olmadığını"
+   ],
+   "dogru": 0,
+   "ipucu": "Önce ne oldu, sonra ne oldu?",
+   "aciklama": "Ekonomik gelişmişlik kültürel hayatı etkiler. (s. 98)",
+   "kavram": "Kültür ile Ekonomi Bağı"
+  },
+  {
+   "soru": "Gelişmiş bir ülkede makineler hazır ama çalışacak insan bulunamıyor. Nüfus artarsa ne olabilir?",
+   "secenekler": [
+    "Makineler bozulur",
+    "Teknoloji geriler",
+    "Üretim artabilir"
+   ],
+   "dogru": 2,
+   "ipucu": "Makinelerin başına artık kim geçebilir?",
+   "aciklama": "Nüfus artışı, gelişmiş ülkelerde iş gücü açığını kapatıp üretimi artırabilir. (s. 99)",
+   "kavram": "Nüfus Artışının Etkisi"
+  },
+  {
+   "soru": "Defne'nin 100 lirası var. Hem kitap hem top istiyor ama parası birine yetiyor. Bu durum ekonominin hangi konusuna benzer?",
+   "secenekler": [
+    "Sınırlı kaynağı kullanmaya",
+    "Nüfusu saymaya",
+    "Gelenekleri korumaya"
+   ],
+   "dogru": 0,
+   "ipucu": "Defne'nin parası her isteğine yetiyor mu?",
+   "aciklama": "Ekonomi, ihtiyaçlar için sınırlı kaynakların nasıl kullanıldığını inceler. (s. 98)",
+   "kavram": "Ekonomi"
+  },
+  {
+   "soru": "İki ülkenin nüfusu aynı. Birinde gençler eğitimli ve çalışıyor, ötekinde işsiz. Hangisinin ekonomisi daha kolay büyür?",
+   "secenekler": [
+    "İkisi de aynı büyür",
+    "Gençleri çalışanın",
+    "Gençleri işsiz olanın"
+   ],
+   "dogru": 1,
+   "ipucu": "Nüfusun yalnız sayısı mı önemli?",
+   "aciklama": "Genç ve eğitimli nüfus üretime katıldığında ekonomi büyür. (s. 99)",
+   "kavram": "Demografik Unsurlar"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Mali Unsurlar": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi cümle parayla ilgili? Dokun.",
+     "cumle": "{Köyde her bahar şenlik yapılır.} {+Belediye, bütçesinden köprü için pay ayırdı.} {Kasabada çocuk sayısı arttı.}"
+    }
+   },
+   "Kültürel Unsurlar": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi cümle bir geleneği anlatıyor? Dokun.",
+     "cumle": "{+Nine, torununa eski bir ninniyi öğretti.} {Banka, iş yerine kredi verdi.} {Mahalleye yüz kişi taşındı.}"
+    }
+   },
+   "Demografik Unsurlar": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi cümle nüfusla ilgili? Dokun.",
+     "cumle": "{Fabrika yeni makine aldı.} {Müzede resim sergisi açıldı.} {+Kasabanın yarısı altmış yaşın üstünde.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Ekonomik gelişme için gelir artışı tek başına {yetmez|yeter}."
+   },
+   {
+    "i": 4,
+    "c": "Kültür ve ekonomi birbirini karşılıklı {etkiler|engeller}."
+   }
+  ]
+ }
+}
