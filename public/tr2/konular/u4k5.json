@@ -1,0 +1,328 @@
+{
+ "id": "u4k5",
+ "unite": "4. Tema: Türk Sanatı",
+ "baslik": "Zıtlık Bildiren Sözler",
+ "sayfalar": "s. 44–45",
+ "giris": "“Hava soğuktu ama montunu giymedi.” Bazı sözler cümleyi ters yöne çevirir. Bu konuda oysaki, gelgelelim, rağmen, karşın, yalnız gibi sözlerin cümleye ne kattığını öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Zıtlık Nedir?",
+   "renk": "#c0453f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M16,44 L50.0,44.0' stroke='#8fd0ff' stroke-width='6' stroke-linecap='round'/><path d='M56,44 L46.3,49.3 L46.3,38.7 Z' fill='#8fd0ff'/><path d='M104,68 L70.0,68.0' stroke='#ff9f5a' stroke-width='6' stroke-linecap='round'/><path d='M64,68 L73.7,62.7 L73.7,73.3 Z' fill='#ff9f5a'/><text x='60' y='108' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>ters yönler</text></svg>",
+   "aciklama": "Cümlenin ikinci yarısı, beklediğimizin tersini söyler. Buna zıtlık denir.",
+   "ek": "Hava soğuktu ama Can montunu giymedi. Oysa giymesini beklerdik.",
+   "akilda": "Beklenenin tersi",
+   "soru": {
+    "soru": "Yağmur yağıyor. Beklediğimizin tersi hangisidir?",
+    "secenekler": [
+     "Ece şemsiyesini aldı.",
+     "Ece şemsiyesini almadan çıktı.",
+     "Ece yağmurluğunu giydi."
+    ],
+    "dogru": 1,
+    "ipucu": "Yağmurda ne yapılmasını beklersin, düşün.",
+    "aciklama": "Yağmurda şemsiye almak beklenir; almadan çıkmak bunun tersidir. (s. 44; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Oysaki ve Gelgelelim",
+   "renk": "#2f7fb8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M20,64 H64 Q84,64 84,44 Q84,26 64,26 H52' stroke='#ffd166' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M56,12 L38,26 L56,40 Z' fill='#ffd166'/><text x='60' y='94' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>oysaki</text><text x='60' y='112' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>gelgelelim</text></svg>",
+   "aciklama": "“Oysaki” ve “gelgelelim” iki cümleyi bağlar. İkinci cümle ters yöne döner.",
+   "ek": "Resmi çok güzeldi, gelgelelim kimse fark etmedi.",
+   "akilda": "Yön değiştirir",
+   "soru": {
+    "soru": "“Sergiyi haftalarca bekledik, gelgelelim …” Cümle nasıl tamamlanır?",
+    "secenekler": [
+     "sergi açılmadı.",
+     "sergiye sevinerek gittik.",
+     "sergi çok güzeldi."
+    ],
+    "dogru": 0,
+    "ipucu": "“Gelgelelim” sözünden sonra beklenen mi gelir, tersi mi?",
+    "aciklama": "“Gelgelelim” sözünden sonra beklenenin tersi gelir. (s. 44; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Rağmen ve Karşın",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='52' y='22' width='16' height='52' rx='3' fill='#c0563a' stroke='#fff' stroke-width='2'/><path d='M14,62 Q60,-22 102,54' stroke='#ffd166' stroke-width='6' fill='none' stroke-linecap='round'/><path d='M108,64 L94,56 L108,46 Z' fill='#ffd166'/><text x='60' y='94' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>rağmen</text><text x='60' y='112' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>karşın</text></svg>",
+   "aciklama": "“Rağmen” ve “karşın”, beklenen sonucun olmadığını anlatır. Bazen bir engel vardır ama iş yine de olur.",
+   "ek": "Yağmura rağmen oyun sürdü. “Karşın” da aynı anlama gelir.",
+   "akilda": "Engel durduramadı",
+   "soru": {
+    "soru": "“Hasta olmasına rağmen sahneye çıktı.” Bu cümledeki engel nedir?",
+    "secenekler": [
+     "Sahne",
+     "Hastalık",
+     "Oyun"
+    ],
+    "dogru": 1,
+    "ipucu": "“Rağmen” sözünden önce ne söyleniyor, bak.",
+    "aciklama": "Hastalık bir engeldir ama oyuncuyu durduramaz. (s. 44; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Her Ne Kadar",
+   "renk": "#7a5ce0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14' y='20' width='92' height='26' rx='5' fill='#8fd0ff'/><text x='60' y='38' text-anchor='middle' fill='#1b2340' font-size='13' font-weight='700'>her ne kadar</text><path d='M60,48 L60.0,58.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M60,64 L54.7,54.3 L65.3,54.3 Z' fill='#ffd166'/><rect x='14' y='66' width='92' height='26' rx='5' fill='#ffd166'/><text x='60' y='84' text-anchor='middle' fill='#1b2340' font-size='14' font-weight='700'>… olsa da</text><text x='60' y='110' text-anchor='middle' fill='#fff' font-size='12' font-weight='700'>birlikte gelir</text></svg>",
+   "aciklama": "“Her ne kadar” sözü, “olsa da” ya da “-sa da” ile birlikte kullanılır. Önce bir şeyi kabul eder, sonra tersini söyler.",
+   "ek": "Her ne kadar küçük olsa da bu kilim çok değerli.",
+   "akilda": "Kabul et, sonra çevir",
+   "soru": {
+    "soru": "“Her ne kadar yorgun (  ) provaya geldi.” Boşluğa ne gelir?",
+    "secenekler": [
+     "olduğu için",
+     "olunca",
+     "olsa da"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "“Her ne kadar” sözü “olsa da” ile tamamlanır. (s. 45; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Yalnız Sözü",
+   "renk": "#d9822b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60' y='48' text-anchor='middle' fill='#fff' font-size='22' font-weight='700'>yalnız</text><text x='60' y='70' text-anchor='middle' fill='#ffd166' font-size='20' font-weight='700'>=</text><text x='60' y='96' text-anchor='middle' fill='#ffd166' font-size='24' font-weight='700'>ama</text></svg>",
+   "aciklama": "“Yalnız” sözü bazen “ama” anlamına gelir.",
+   "ek": "Seninle gelirim yalnız erken dönerim. Burada “tek başına” demek değildir.",
+   "akilda": "Bazen ama demektir",
+   "soru": {
+    "soru": "“Kitabı al yalnız yarın geri getir.” Buradaki “yalnız” ne demektir?",
+    "secenekler": [
+     "Tek başına",
+     "Çünkü",
+     "Ama"
+    ],
+    "dogru": 2,
+    "ipucu": "Cümlede “yalnız” yerine her şıkkı koyup oku.",
+    "aciklama": "“Kitabı al ama yarın geri getir.” diyebiliriz. (s. 44; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Zıddına ve -ken",
+   "renk": "#c2487f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(36 78) scale(1)'><g transform='translate(0 0) scale(1.4)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#5aa9ff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(84 78) scale(1)'><g transform='translate(0 0) scale(1.4)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#ff9f5a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><path d='M60,18 V82' stroke='#ffd166' stroke-width='4' stroke-dasharray='6 5'/><text x='60' y='106' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>karşı karşıya</text></svg>",
+   "aciklama": "“Zıddına”, “tersine” demektir. “-ken” eki de iki zıt durumu yan yana getirebilir.",
+   "ek": "Ablasının zıddına çok konuşur. Ablası susarken o konuşur.",
+   "akilda": "İkisini karşılaştırır",
+   "soru": {
+    "soru": "“Mert, kardeşinin zıddına çok sakindir.” Kardeşi nasıldır?",
+    "secenekler": [
+     "Hareketli",
+     "Sakin",
+     "Uykulu"
+    ],
+    "dogru": 0,
+    "ipucu": "“Zıddına” sözünün anlamını hatırla.",
+    "aciklama": "“Zıddına” tersine demektir: Mert sakinse kardeşi hareketlidir. (s. 44; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Meğerse ve Dahası",
+   "renk": "#1f9e8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60' y='42' text-anchor='middle' fill='#8fd0ff' font-size='18' font-weight='700'>meğerse</text><text x='60' y='60' text-anchor='middle' fill='#fff' font-size='11.5' font-weight='700'>sonradan öğrendim</text><text x='60' y='90' text-anchor='middle' fill='#7be0a0' font-size='18' font-weight='700'>dahası</text><text x='60' y='108' text-anchor='middle' fill='#fff' font-size='11.5' font-weight='700'>bir şey daha var</text></svg>",
+   "aciklama": "“Meğerse”, sonradan öğrendiğimiz ve beklemediğimiz bir şeyi anlatır. “Dahası” ise zıtlık bildirmez, bilgi ekler.",
+   "ek": "Geç kaldık sandık, meğerse saat ileriymiş. Güzel çizer, dahası hızlı çizer. (kitap dışı)",
+   "akilda": "Biri şaşırtır, biri ekler",
+   "soru": {
+    "soru": "“Bu kilim çok güzel, dahası çok sağlam.” Burada “dahası” ne yapıyor?",
+    "secenekler": [
+     "Zıtlık kuruyor",
+     "Yeni bir bilgi ekliyor",
+     "Zamanı gösteriyor"
+    ],
+    "dogru": 1,
+    "ipucu": "Güzel ile sağlam birbirinin tersi mi, düşün.",
+    "aciklama": "İkinci bilgi birincinin tersi değil, ekidir. (s. 45; örnek bizim)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Zıtlık, beklediğimizin tersini söyler.",
+  "“Oysaki” ve “gelgelelim” ikinci cümleyi ters yöne çevirir.",
+  "“Rağmen” ve “karşın”, beklenen sonucun olmadığını anlatır.",
+  "“Her ne kadar” sözü “olsa da” ile birlikte kullanılır.",
+  "“Yalnız” sözü bazen “ama” demektir.",
+  "“Dahası” zıtlık bildirmez, bilgi ekler."
+ ],
+ "sorular": [
+  {
+   "soru": "Hangi cümlede zıtlık vardır?",
+   "secenekler": [
+    "Çok çalıştı, bu yüzden kazandı.",
+    "Çok çalıştı, üstelik arkadaşına yardım etti.",
+    "Çok çalıştı ama kazanamadı."
+   ],
+   "dogru": 2,
+   "ipucu": "Hangi cümlede beklediğin şey olmuyor?",
+   "aciklama": "Çok çalışanın kazanması beklenir; kazanamaması bunun tersidir. (s. 44; örnek bizim)",
+   "kavram": "Zıtlık Nedir?"
+  },
+  {
+   "soru": "“Kilim yüz yıllık olmasına (  ) renkleri hâlâ parlak.” Boşluğa hangisi gelir?",
+   "secenekler": [
+    "karşın",
+    "dahası",
+    "meğerse"
+   ],
+   "dogru": 0,
+   "ipucu": "Eskilik burada bir engel mi, düşün.",
+   "aciklama": "Eskilik, renklerin parlak kalmasını engellememiştir. (s. 45; örnek bizim)",
+   "kavram": "Rağmen ve Karşın"
+  },
+  {
+   "soru": "“Her ne kadar az konuşsa da çok iyi dinler.” Bu cümleden ne anlarız?",
+   "secenekler": [
+    "Az konuştuğu için dinlemez.",
+    "Az konuşur ama iyi dinler.",
+    "Çok konuşur ve iyi dinler."
+   ],
+   "dogru": 1,
+   "ipucu": "Cümlenin neyi kabul ettiğini ve sonra ne söylediğini ayır.",
+   "aciklama": "Önce az konuştuğu kabul edilir, sonra iyi bir yönü söylenir. (s. 45; örnek bizim)",
+   "kavram": "Her Ne Kadar"
+  },
+  {
+   "soru": "Hangi cümlede “yalnız” sözü “ama” anlamındadır?",
+   "secenekler": [
+    "Evde yalnız kaldı.",
+    "Sergiye yalnız iki kişi geldi.",
+    "Sergiye gelirim yalnız biraz gecikirim."
+   ],
+   "dogru": 2,
+   "ipucu": "Her cümlede “yalnız” yerine “ama” koyup oku.",
+   "aciklama": "“Sergiye gelirim ama biraz gecikirim.” denebilir; öbürlerinde denemez. (s. 44; örnek bizim)",
+   "kavram": "Yalnız Sözü"
+  },
+  {
+   "metinBaslik": "Oyun Günü",
+   "metin": [
+    "Tiyatro kulübü haftalarca prova yaptı.",
+    "Afişler okulun her yerine asıldı.",
+    "Gelgelelim oyun günü salona beş kişi geldi.",
+    "Kulüp, bu beş kişi için sahneye çıktı."
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Cümleyi ters yöne çeviren sözü ara.",
+   "serit": "Beklenmeyen olay",
+   "soru": "Bu metinde beklenenin tersi olan olay nedir?",
+   "secenekler": [
+    "Salona az kişi gelmesi",
+    "Afişlerin asılması",
+    "Provaların yapılması"
+   ],
+   "dogru": 0,
+   "ipucu": "Hazırlıklar bitince ne olmasını beklersin, düşün.",
+   "aciklama": "Bunca hazırlıktan sonra kalabalık beklenir; “gelgelelim” sözü tersini haber verir. (s. 44; metin bizim)",
+   "kavram": "Oysaki ve Gelgelelim",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Beklenenin tersi olan olayı istiyor.",
+     "Anahtar kelime: tersi, olay.",
+     "Kanıt: Cümleyi ters yöne çeviren sözü bul.",
+     "Şıkları ele: Her şık için sor: Bunu bekliyor muydun?"
+    ]
+   }
+  },
+  {
+   "metinBaslik": "Köyün Sepetçisi",
+   "metin": [
+    "Hasan Usta köyün tek sepetçisidir.",
+    "Ellerinin titremesine rağmen her gün tezgâha oturur.",
+    "Ördüğü sepetleri pazarda satar.",
+    "Torunu da boyaları hazırlar."
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Zıtlık bildiren sözü ara.",
+   "serit": "Ustanın yaptığı iş",
+   "soru": "Hasan Usta, bütün zorluğa karşın ne yapıyor?",
+   "secenekler": [
+    "Her gün çalışıyor",
+    "Tezgâhını satıyor",
+    "İşi torununa bırakıyor"
+   ],
+   "dogru": 0,
+   "ipucu": "Zorluğun söylendiği cümleyi sonuna kadar oku.",
+   "aciklama": "Ellerinin titremesi onu durdurmaz; her gün tezgâha oturur. (s. 44; metin bizim)",
+   "kavram": "Rağmen ve Karşın",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Ustanın yaptığı işi istiyor.",
+     "Anahtar kelime: ne yapıyor.",
+     "Kanıt: Zıtlık bildiren sözün geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin bunu söylüyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "Hangi cümlede “-ken” eki iki zıt durumu yan yana getiriyor?",
+   "secenekler": [
+    "Ben resim yaparken telefon çaldı.",
+    "Ablam kışı severken ben yazı severim.",
+    "Yolda yürürken şarkı söyledik."
+   ],
+   "dogru": 1,
+   "ipucu": "Her cümlede sor: “-ken” zamanı mı gösteriyor, karşılaştırma mı yapıyor?",
+   "aciklama": "Kış ile yaz zıttır; iki kişinin sevdiği şey karşı karşıya gelir. Öbürlerinde “-ken” zamanı gösterir. (s. 45; örnek bizim)",
+   "kavram": "Zıddına ve -ken"
+  },
+  {
+   "soru": "“Kapıyı kilitli sandık, meğerse açıkmış.” Kapı aslında nasıldı?",
+   "secenekler": [
+    "Açıktı",
+    "Kilitliydi",
+    "Kırıktı"
+   ],
+   "dogru": 0,
+   "ipucu": "“Meğerse” sözünden önce sanılan, sonra gerçek söylenir.",
+   "aciklama": "Kapının açık olduğu sonradan öğrenilmiştir. (s. 44; örnek bizim)",
+   "kavram": "Meğerse ve Dahası"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Meğerse ve Dahası": {
+    "ek": "Geç kaldık sandık, meğerse saat ileriymiş. Güzel çizer, dahası hızlı çizer."
+   },
+   "Oysaki ve Gelgelelim": {
+    "ara": {
+     "yer": "e",
+     "soru": "Cümle hangi sözden sonra ters yöne dönüyor? Dokun.",
+     "cumle": "Oyun çok {güzeldi} {+oysaki} {salon} bomboş {kalmıştı.}"
+    }
+   },
+   "Rağmen ve Karşın": {
+    "ara": {
+     "yer": "e",
+     "soru": "Ustayı durduramayan engel hangisi? Dokun.",
+     "cumle": "{+Elektrik kesintisine} rağmen {yaşlı usta} {kilimini} {bitirdi.}"
+    }
+   },
+   "Zıddına ve -ken": {
+    "ara": {
+     "yer": "e",
+     "soru": "Öbürlerinden farklı davranan kim? Dokun.",
+     "cumle": "{Bütün sınıf} otururken {+Derya} {pencerenin} {önünde} dans ediyordu."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Zıtlık, beklediğimizin {tersini|aynısını} söyler."
+   },
+   {
+    "i": 2,
+    "c": "“Rağmen” ve “karşın”, beklenen sonucun {olmadığını|olduğunu} anlatır."
+   }
+  ]
+ }
+}

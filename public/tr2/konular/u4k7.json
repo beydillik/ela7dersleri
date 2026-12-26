@@ -1,0 +1,291 @@
+{
+ "id": "u4k7",
+ "unite": "4. Tema: Türk Sanatı",
+ "baslik": "Problem-Çözüm Metin Yapısı",
+ "sayfalar": "s. 52–56",
+ "giris": "Bazı metinler bir sorunla başlar, çözümle biter. Bu konuda bu yapıyı tanıyacağız. Sonra Mimar Sinan'ın depreme ve neme karşı bulduğu çözümleri göreceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Problem-Çözüm Yapısı",
+   "renk": "#c0453f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='26' y='16' width='68' height='26' rx='5' fill='#ff9a9a'/><text x='60.0' y='33.5' text-anchor='middle' fill='#1b2340' font-size='12.5' font-weight='700'>problem</text><rect x='26' y='66' width='68' height='26' rx='5' fill='#7be0a0'/><text x='60.0' y='83.5' text-anchor='middle' fill='#1b2340' font-size='12.5' font-weight='700'>çözüm</text><path d='M60,43 L60.0,58.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M60,64 L54.7,54.3 L65.3,54.3 Z' fill='#ffd166'/><text x='60' y='110' text-anchor='middle' fill='#fff' font-size='12' font-weight='700'>önce, sonra</text></svg>",
+   "aciklama": "Metin önce bir sorunu ve sebeplerini, sonra çözüm yollarını anlatır.",
+   "ek": "Bir sorunun birden çok çözümü olabilir.",
+   "akilda": "Dert önce, çare sonra",
+   "soru": {
+    "soru": "Bu yapıdaki bir metinde sorun anlatıldıktan sonra ne gelir?",
+    "secenekler": [
+     "Çözüm yolları",
+     "Yazarın hayatı",
+     "Zor kelimeler listesi"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Önce sorun ve sebepleri, ardından çözüm yolları verilir. (s. 52)"
+   }
+  },
+  {
+   "ad": "Sorunu Haber Veren Sözler",
+   "renk": "#2f7fb8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M60,14 L104,86 H16 Z' fill='#ff9a9a' stroke='#fff' stroke-width='3'/><text x='60' y='76' text-anchor='middle' fill='#1b2340' font-size='42' font-weight='700'>!</text><text x='60' y='108' text-anchor='middle' fill='#ffd166' font-size='14' font-weight='700'>maalesef</text></svg>",
+   "aciklama": "“Engel, güçlük, zorluk, maalesef” gibi sözler bir problemi haber verir.",
+   "ek": "Maalesef bu oyaları bilen çok az kişi kaldı.",
+   "akilda": "Engel, güçlük, maalesef",
+   "soru": {
+    "soru": "Hangi söz bir problemin geldiğini haber verir?",
+    "secenekler": [
+     "Çare",
+     "Öneri",
+     "Engel"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartta sayılan sözleri hatırla.",
+    "aciklama": "“Engel” sorunu, “çare” ve “öneri” çözümü haber verir. (s. 52)"
+   }
+  },
+  {
+   "ad": "Çözümü Haber Veren Sözler",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1.8)'><path d='M-6,-10 Q-6,-16 -11,-21 Q-16,-38 0,-40 Q16,-38 11,-21 Q6,-16 6,-10 Z' fill='#ffd166' stroke='#fff'/><path d='M-5,-7 H5 M-4,-3 H4' stroke='#c9d3f2' stroke-width='3'/></g><text x='60' y='110' text-anchor='middle' fill='#7be0a0' font-size='13' font-weight='700'>çare, öneri</text></svg>",
+   "aciklama": "“Çare, öneri, düzeltme, olası bir çözüm” gibi sözlerin ardından çözüm gelir.",
+   "ek": "Çare, gençlere oya yapmayı öğretmektir.",
+   "akilda": "Çare, öneri, düzeltme",
+   "soru": {
+    "soru": "“Önerimiz, okulda bir oya kursu açmaktır.” Bu cümle ne anlatıyor?",
+    "secenekler": [
+     "Bir problemi",
+     "Bir çözümü",
+     "Bir sebebi"
+    ],
+    "dogru": 1,
+    "ipucu": "“Öneri” sözünün neyi haber verdiğini hatırla.",
+    "aciklama": "“Öneri” sözü çözümü ortaya koyar. (s. 52; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Sorunun Sebebi",
+   "renk": "#7a5ce0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='34' cy='50' r='19' fill='none' stroke='#ffd166' stroke-width='8'/><circle cx='86' cy='50' r='19' fill='none' stroke='#8fd0ff' stroke-width='8'/><path d='M46,50 H74' stroke='#fff' stroke-width='8' stroke-linecap='round'/><text x='60' y='102' text-anchor='middle' fill='#ffd166' font-size='16' font-weight='700'>çünkü</text></svg>",
+   "aciklama": "“Çünkü, bu nedenle, bundan dolayı” sözleri sorun ile sebebi arasında bağ kurar.",
+   "ek": "Kilimlerin rengi soldu çünkü hep güneşte kaldılar.",
+   "akilda": "Neden olduğunu söyler",
+   "soru": {
+    "soru": "“Kilimlerin rengi soldu çünkü hep güneşte kaldılar.” Sorunun sebebi nedir?",
+    "secenekler": [
+     "Kilimlerin güneşte kalması",
+     "Kilimlerin renginin solması",
+     "Kilimlerin yeni olması"
+    ],
+    "dogru": 0,
+    "ipucu": "“Çünkü” sözünden sonra ne geldiğine bak.",
+    "aciklama": "Solma sorundur; güneşte kalmak sebebidir. (s. 52; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Problem-Çözüm Şeması",
+   "renk": "#d9822b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='36' y='14' width='48' height='22' rx='5' fill='#ff9a9a'/><path d='M60,36 V50 M22,62 V50 H98 V62 M60,50 V62' stroke='#ffd166' stroke-width='3.5' fill='none'/><rect x='6' y='62' width='32' height='22' rx='5' fill='#7be0a0'/><rect x='44' y='62' width='32' height='22' rx='5' fill='#7be0a0'/><rect x='82' y='62' width='32' height='22' rx='5' fill='#7be0a0'/><text x='60' y='106' text-anchor='middle' fill='#fff' font-size='12' font-weight='700'>kutulara yaz</text></svg>",
+   "aciklama": "Şemada problem en üste, çözümler onun altına yazılır.",
+   "ek": "Böylece metindeki önemli bilgileri kolayca buluruz.",
+   "akilda": "Bilgiyi kutulara yerleştir",
+   "soru": {
+    "soru": "Şemada en üstteki kutuya ne yazılır?",
+    "secenekler": [
+     "Metnin son cümlesi",
+     "Çözüm",
+     "Problem"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Grafik düzenleyicide problem üstte, çözümler alttadır. (s. 52–53)"
+   }
+  },
+  {
+   "ad": "Depreme Karşı Çözüm",
+   "renk": "#c2487f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='8' y='62' width='104' height='26' fill='#6b7285' stroke='#fff' stroke-width='1.5'/><rect x='34' y='40' width='12' height='38' fill='#efe6cf'/><rect x='74' y='40' width='12' height='38' fill='#efe6cf'/><rect x='26' y='20' width='68' height='22' fill='#efe6cf' stroke='#1b2340'/><text x='60' y='107' text-anchor='middle' fill='#ffd166' font-size='12' font-weight='700'>kayaya kadar</text></svg>",
+   "aciklama": "Mimar Sinan temelleri derin kazdırdı. Taşların arasına yumuşak kurşun döktürdü.",
+   "ek": "Yük kayalara aktarıldı. Yapı, depremde bir yay gibi esnedi.",
+   "akilda": "Derin temel, yumuşak kurşun",
+   "soru": {
+    "soru": "Mimar Sinan temelleri neden derin kazdırdı?",
+    "secenekler": [
+     "Yapıyı süslemek için",
+     "Yükü kayalara aktarmak için",
+     "Nemli havayı atmak için"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci bölümünü hatırla.",
+    "aciklama": "Derin temel, yapının yükünü sağlam kayalara aktardı. (s. 54)"
+   }
+  },
+  {
+   "ad": "Neme Karşı Çözüm",
+   "renk": "#1f9e8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M10,68 H80 Q92,68 92,56 V26' stroke='#cfe0f5' stroke-width='16' fill='none'/><path d='M20,68 L54.0,68.0' stroke='#2a7fd0' stroke-width='4' stroke-linecap='round'/><path d='M60,68 L50.3,73.3 L50.3,62.7 Z' fill='#2a7fd0'/><path d='M92,54 L92.0,26.0' stroke='#2a7fd0' stroke-width='4' stroke-linecap='round'/><path d='M92,20 L97.3,29.7 L86.7,29.7 Z' fill='#2a7fd0'/><path d='M28,26 q10,14 0,19 q-10,-5 0,-19 M52,30 q10,14 0,19 q-10,-5 0,-19' fill='#4fb4f5'/><text x='60' y='106' text-anchor='middle' fill='#ffd166' font-size='16' font-weight='700'>dehliz</text></svg>",
+   "aciklama": "Yer altı suyu ve nem temelleri çürütüyordu. Sinan, yapıların altına dehliz yaptırdı.",
+   "ek": "Dehliz, nemli havayı dışarı atan gizli bir kanaldır.",
+   "akilda": "Gizli hava kanalı",
+   "soru": {
+    "soru": "Mimar Sinan dehlizleri nereye yaptırdı?",
+    "secenekler": [
+     "Yapıların altına",
+     "Kubbelerin içine",
+     "Minarelerin arasına"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Dehlizler yapıların altındaki gizli hava kanallarıdır. (s. 54)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Metin önce sorunu, sonra çözüm yollarını anlatır.",
+  "“Maalesef” ve “engel” gibi sözler sorunu haber verir.",
+  "“Çare” ve “öneri” gibi sözler çözümü haber verir.",
+  "Şemada problem üste, çözümler alta yazılır.",
+  "Derin temel ve yumuşak kurşun, depreme karşı çözümdü.",
+  "Dehliz, temelleri nemden korudu."
+ ],
+ "sorular": [
+  {
+   "soru": "Hangi başlık problem-çözüm yapısındaki bir metne uyar?",
+   "secenekler": [
+    "Dedemin Çocukluğu",
+    "Kuruyan Gölümüzü Nasıl Kurtarırız?",
+    "İstanbul'daki Müzeler"
+   ],
+   "dogru": 1,
+   "ipucu": "Hangi başlık hem bir sorun hem bir çare düşündürüyor?",
+   "aciklama": "Gölün kuruması sorundur; “nasıl kurtarırız” sorusu çözüm arar. (s. 52; örnek bizim)",
+   "kavram": "Problem-Çözüm Yapısı"
+  },
+  {
+   "metinBaslik": "Kuruyan Fidanlar",
+   "metin": [
+    "Okul bahçemizdeki fidanlar kuruyor.",
+    "Çünkü yazın onları sulayan kimse yok.",
+    "Her sınıf bir hafta nöbet tutarsa fidanlar kurtulur.",
+    "Müdürümüz de bu fikri beğendi."
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Sebebi haber veren sözü ara.",
+   "serit": "Kurumanın sebebi",
+   "soru": "Fidanların kurumasının sebebi nedir?",
+   "secenekler": [
+    "Toprağın taşlı olması",
+    "Müdürün fikri beğenmesi",
+    "Yazın sulanmamaları"
+   ],
+   "dogru": 2,
+   "ipucu": "Metinde “neden” sorusuna cevap veren yeri ara.",
+   "aciklama": "“Çünkü” sözünden sonra sebep gelir: Yazın onları sulayan yoktur. (s. 52; metin bizim)",
+   "kavram": "Sorunun Sebebi",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Sorunun sebebini istiyor.",
+     "Anahtar kelime: sebep.",
+     "Kanıt: Sebep bildiren sözün geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu, kurumayı açıklıyor mu?"
+    ]
+   }
+  },
+  {
+   "metinBaslik": "Kaybolan Kitaplar",
+   "metin": [
+    "Sınıf kitaplığımızdaki kitaplar eksiliyor.",
+    "Kimin hangi kitabı aldığı bilinmiyor.",
+    "Kitaplığa bir kayıt defteri koymayı öneriyoruz.",
+    "Defterin kapağını Elif boyadı."
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Çözümü haber veren sözü ara.",
+   "serit": "Yazarın önerdiği iş",
+   "soru": "Metindeki çözüm yolu nedir?",
+   "secenekler": [
+    "Kayıt defteri tutmak",
+    "Defterin kapağını boyamak",
+    "Yeni kitaplar almak"
+   ],
+   "dogru": 0,
+   "ipucu": "Yapılması istenen işi ara.",
+   "aciklama": "“Öneriyoruz” sözü çözümü haber verir. (s. 52; metin bizim)",
+   "kavram": "Çözümü Haber Veren Sözler",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Sorunun çözümünü istiyor.",
+     "Anahtar kelime: çözüm.",
+     "Kanıt: Bir öneri hangi cümlede yapılıyor?",
+     "Şıkları ele: Her şık için sor: Bu, kitapların kaybolmasını önler mi?"
+    ]
+   }
+  },
+  {
+   "soru": "“En büyük güçlük, …” diye başlayan cümle nasıl sürer?",
+   "secenekler": [
+    "herkesin kursa sevinerek gelmesidir.",
+    "ustaların çırak bulamamasıdır.",
+    "serginin ödül almasıdır."
+   ],
+   "dogru": 1,
+   "ipucu": "“Güçlük” sözünün neyi haber verdiğini hatırla.",
+   "aciklama": "“Güçlük” bir sorunu haber verir; çırak bulamamak bir sorundur. (s. 52; örnek bizim)",
+   "kavram": "Sorunu Haber Veren Sözler"
+  },
+  {
+   "soru": "Metinde bir problem ve iki çözüm var. Şemanı nasıl çizersin?",
+   "secenekler": [
+    "İki kutu üste, bir kutu alta",
+    "Üç kutu yan yana",
+    "Bir kutu üste, iki kutu alta"
+   ],
+   "dogru": 2,
+   "ipucu": "Problemin ve çözümlerin şemadaki yerini hatırla.",
+   "aciklama": "Problem üstte tek kutudur; her çözüm altta ayrı bir kutuya yazılır. (s. 52–53)",
+   "kavram": "Problem-Çözüm Şeması"
+  },
+  {
+   "soru": "Mimar Sinan, yapıya başlamadan önce zemini, rüzgârı ve iklimi incelerdi. Neden?",
+   "secenekler": [
+    "Çözümleri doğaya uygun olsun diye",
+    "İnşaat bir günde bitsin diye",
+    "Yapı uzaktan görünmesin diye"
+   ],
+   "dogru": 0,
+   "ipucu": "Çevreyi tanımak çözüm bulmaya nasıl yardım eder, düşün.",
+   "aciklama": "Sinan'a göre sağlam eser, doğayı doğru tanıyıp ona uygun çözüm üretmekle olur. (s. 54)",
+   "kavram": "Depreme Karşı Çözüm"
+  },
+  {
+   "soru": "Deprem ile nemin ortak yanı nedir?",
+   "secenekler": [
+    "İkisinin de kurşunla önlenmesi",
+    "İkisinin de yapılara zarar vermesi",
+    "İkisinin de bir anda olup bitmesi"
+   ],
+   "dogru": 1,
+   "ipucu": "Her şık için sor: Bu, ikisi için de doğru mu?",
+   "aciklama": "Deprem yapıyı sarsar, nem temeli yavaş yavaş çürütür; ikisi de zarar verir. (s. 54)",
+   "kavram": "Neme Karşı Çözüm"
+  },
+  {
+   "soru": "Bir metin şöyle bitiyor: “Her okulda bir çini atölyesi açılırsa bu sanat yaşar.” Bu cümle ne anlatıyor?",
+   "secenekler": [
+    "Sorunu",
+    "Sorunun sebebini",
+    "Çözüm yolunu"
+   ],
+   "dogru": 2,
+   "ipucu": "Bu cümle bir dert mi anlatıyor, yapılacak bir iş mi?",
+   "aciklama": "Atölye açmak, sanatı yaşatacak bir çözümdür. (s. 52; örnek bizim)",
+   "kavram": "Çözümü Haber Veren Sözler"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
