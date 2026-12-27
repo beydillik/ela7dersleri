@@ -1,6 +1,6 @@
-"""Matematik 2. dönem 8. tema (cebir) konu dosyaları (u8k1–u8k4; 27 Aralık 2026).
-Kullanım: python3 -I araclar/mat2/u8.py  → public/mat2/konular/u8k*.json; ardından kendiliğinden izle/uret.py (u8k2, u8k3) ve hizli/uret.py (u8k1, u8k4) çalışır.
-Konu JSON'unu elle düzenleme; burada düzelt. Kitap: s. 95–109. Kitaptaki sayılar kullanılınca sayfa yazılı, öteki örnekler bizimdir (cevap anahtarı PDF'te yok).
+"""Matematik 2. dönem 8. tema (cebir) konu dosyaları (u8k1–u8k8; 27–28 Aralık 2026).
+Kullanım: python3 -I araclar/mat2/u8.py  → public/mat2/konular/u8k*.json; ardından kendiliğinden izle/uret.py (u8k2, u8k3, u8k6, u8k7) ve hizli/uret.py (u8k1, u8k4, u8k5, u8k8) çalışır.
+Konu JSON'unu elle düzenleme; burada düzelt. Kitap: s. 95–130. Kitaptaki sayılar kullanılınca sayfa yazılı, öteki örnekler bizimdir (cevap anahtarı PDF'te yok).
 Yazım: harfli cevap tuş takımıyla yazılamaz, seçmeli olur; "m" harfi değişken yapılmaz ("3 m" metre okunur); s. 97'deki +3ab örneği hatalı, kullanılmaz. Sesli okuma: defter.js cebirSay."""
 import json, os, re, runpy, subprocess, sys
 K = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -154,6 +154,151 @@ KONU["u8k4"] = {"giris": "Geçen konuda parantezi açtık: 4(a + b) = 4a + 4b. �
   S("Hangisi 4a − 3b ifadesine denk değildir?", ["7a − 3a − 3b", "10a − 6a − 3b", "6a − 2a − 4b"], 2, "Her şıkkı en sade hâle getir.", "6a − 2a − 4b = 4a − 4b olur. (s. 107)", "Denk mi? Sayı Dene"),
   S("x = 1 için 3x + 2 ile 5x aynı sonucu veriyor: 5. Bu ikisi denk midir?", ["Evet, bir sayıda eşitlik yeter.", "Evet, çünkü 3 + 2 = 5.", "Hayır, x = 2 için farklı çıkar."], 2, "x yerine bir sayı daha yazıp karşılaştır.", "x = 2 için 3 · 2 + 2 = 8, 5 · 2 = 10. Denk değildir. (s. 107)", "Denk mi? Sayı Dene"),
  ]}
+# ================= u8k5–u8k8 (28 Aralık 2026; kitap s. 110–130) =================
+KS = lambda x, y, a, b, r=ACIK, s=22, w=None: kesr(x, y, a, b, r, s, w)
+KART.update({
+ "Denklem": kart(yz(60, 48, "3a = 18", ACIK, 26), f"<circle cx='41' cy='41' r='10.5' fill='none' stroke='{SARI}' stroke-width='3'/>", yz(60, 80, "harf var", SARI, 15), yz(60, 102, "eşittir var", SARI, 15)),
+ "Bilinmeyeni Seçme": kart(karo(16, 18, 34, "x", MAV, 26, 17), yz(84, 37, "hikâye", ACIK, 14), karo(16, 50, 34, "2x", TUR, 26, 17), yz(84, 69, "roman", ACIK, 14), karo(12, 82, 48, "2x−15", YES, 26, 14), yz(86, 101, "şiir", ACIK, 14)),
+ "Sözü İfadeye Çevirme": kart(yz(60, 38, "2 katından", ACIK, 16), yz(60, 58, "100 eksik", ACIK, 16), yz(60, 96, "2x − 100", SARI, 24)),
+ "Eşitliği Kurma": kart(f"<rect x='16' y='16' width='40' height='84' fill='none' stroke='{ACIK}' stroke-width='3'/>", karo(20, 58, 32, "a", MAV, 40, 18), yz(36, 44, "8", TUR, 16), f"<path d='M66,16 V100 M60,16 h12 M60,100 h12' stroke='{SARI}' stroke-width='3'/>", yz(92, 64, "28", SARI, 20)),
+ "Toplamdan Denklem": kart(karo(12, 22, 28, "a", MAV, 28, 15), karo(44, 22, 28, "a", MAV, 28, 15) + karo(74, 22, 32, "+3", TUR, 28, 15), yz(60, 78, "a + (a + 3)", ACIK, 18), yz(60, 104, "= toplam", SARI, 17)),
+ "İki Tarafta Bilinmeyen": kart(yz(60, 50, "5x = 2x + 6", ACIK, 18), f"<path d='M18,58 h22 M56,58 h20' stroke='{SARI}' stroke-width='4' stroke-linecap='round'/>", yz(60, 92, "iki yanda da x", SARI, 14)),
+ "Eşitliği Koru": kart(karo(12, 30, 38, "x+5", MAV, 28, 15), karo(70, 30, 38, "12", TUR, 28, 16), f"<path d='M8,60 H54 M66,60 H112 M31,64 H89 M60,64 V80' stroke='#c9d2ea' stroke-width='4' stroke-linecap='round'/>", yz(31, 100, "− 5", KIR, 17), yz(89, 100, "− 5", KIR, 17)),
+ "Bilinmeyeni Yalnız Bırak": kart(yz(60, 38, "x − 15 = 12", ACIK, 18), yz(60, 62, "↓", SOLUK, 18), yz(60, 94, "x = 27", SARI, 27)),
+ "Ters İşlem": kart(yz(30, 52, "+", YES, 34), yz(60, 48, "↔", ACIK, 22), yz(90, 52, "−", KIR, 34), yz(30, 102, "·", YES, 60), yz(60, 92, "↔", ACIK, 22), yz(90, 94, "÷", KIR, 32)),
+ "İki Adımda Çöz": kart(yz(60, 36, "4a + 3 = 15", ACIK, 18), yz(60, 66, "4a = 12", TUR, 20), yz(60, 98, "a = 3", SARI, 24)),
+ "Önce Sadeleştir": kart(yz(60, 32, "2(x + 1) + 3x", ACIK, 15), yz(60, 54, "↓", SOLUK, 17), yz(60, 78, "2x + 2 + 3x", TUR, 16), yz(60, 104, "5x + 2", SARI, 20)),
+ "Karşıya Geçirme": kart(yz(50, 60, "2x − 7 = 11", ACIK, 16), ok_(52, 44, 100, 46, -20), yz(60, 96, "2x = 11 + 7", SARI, 18)),
+ "Yerine Yaz, Kontrol Et": kart(yz(60, 34, "x = 9", SARI, 20), yz(60, 66, "2 · 9 − 7", ACIK, 20), yz(60, 98, "= 11 ✓", YES, 22)),
+ "Harfliler Bir Tarafa": kart(yz(60, 40, "7x = 4x + 9", ACIK, 17), karo(12, 62, 42, "3x", MAV, 32, 19), yz(62, 84, "=", ACIK, 20), karo(72, 62, 34, "9", TUR, 32, 19)),
+ "İşaret Değiştirerek Geçer": kart(yz(60, 62, "5x = 12 − x", ACIK, 16), ok_(100, 46, 38, 46, -28), yz(66, 26, "+x", SARI, 14), yz(60, 98, "5x + x = 12", SARI, 17)),
+ "Önce Parantezi Aç": kart(yz(60, 36, "4(a − 3)", ACIK, 20), yz(60, 60, "↓", SOLUK, 18), yz(60, 92, "4a − 12", SARI, 23)),
+ "Kesirli Denklem": kart(KS(40, 42, "x", "2"), yz(78, 51, "= 11", ACIK, 21), yz(60, 104, "x = 11 · 2", SARI, 19)),
+ "Hepsi Bölünüyorsa": kart(KS(44, 42, "k − 4", "2", ACIK, 19, 56), yz(94, 50, "= 7", ACIK, 19), yz(60, 102, "önce · 2", SARI, 19)),
+ "Paydaları Yok Et": kart(KS(26, 36, "x", "3", MAV, 20, 24), yz(46, 43, "+", ACIK, 18), KS(66, 36, "x", "5", YES, 20, 24), yz(97, 43, "· 15", KIR, 17), yz(60, 98, "5x + 3x", SARI, 22)),
+ "Problemi Adım Adım Çöz": kart(karo(14, 10, 92, "1. harf ver", MAV, 22, 13), karo(14, 36, 92, "2. denklemi kur", "#c3a6ff", 22, 11), karo(14, 62, 92, "3. çöz", TUR, 22, 13), karo(14, 88, 92, "4. kontrol et", YES, 22, 13)),
+ "Toplamı Bilinen İki Sayı": kart(karo(12, 34, 38, "x", MAV, 30, 17), karo(50, 34, 58, "72 − x", TUR, 30, 15), f"<path d='M12,78 v6 H108 v-6' stroke='{SARI}' stroke-width='3' fill='none'/>", yz(60, 106, "72", SARI, 20)),
+ "Adet Çarpı Değer": kart(karo(14, 20, 40, "4 kg", MAV, 28, 14), karo(66, 20, 40, "10 kg", TUR, 28, 13), yz(34, 72, "4 · a", MAV, 18), yz(86, 72, "10 · b", TUR, 18), yz(60, 102, "topla", SARI, 18)),
+ "Sonra Ne Oldu?": kart(karo(16, 24, 30, "b", MAV, 30, 18), ok_(48, 38, 72, 38, -10), karo(74, 24, 38, "b+10", TUR, 30, 13), yz(60, 88, "değişeni ekle", SARI, 14)),
+ "Soru Neyi İstiyor?": kart(yz(60, 40, "x = 5", ACIK, 24), yz(60, 72, "cevap x mi?", SARI, 16), yz(60, 98, "11 − x mi?", SARI, 16)),
+ "Kaç Değer Sağlar?": kart(yz(60, 34, "tek değer", YES, 16), yz(60, 66, "her değer", MAV, 16), yz(60, 98, "hiçbir değer", KIR, 16)),
+})
+SV.update({
+ "raf": gorsel("50 santimetre yüksekliğinde rafta üst üste iki k kutusu ve 10 santimetre boşluk", f"<rect x='80' y='16' width='90' height='150' fill='none' stroke='{ACIK}' stroke-width='4'/>", karo(95, 104, 60, "k", MAV, 60, 24), karo(95, 44, 60, "k", MAV, 60, 24), yazi(None, 125, 37, "10 cm", TUR, 16), f"<path d='M196,16 V166 M188,16 h16 M188,166 h16' stroke='{SARI}' stroke-width='3'/>", yazi(None, 240, 98, "50 cm", SARI, 21)),
+ "terazi": gorsel("Dengede terazi: solda dört kutu ve 1 kilogram, sağda iki kutu ve 11 kilogram", kefeler(112, 78, 222, 132), *[kutu(16 + i * 26, 88, "x", MAV, 24, 15) for i in range(4)], karo(121, 88, 20, "1", TUR, 24, 14), kutu(164, 88, "x", MAV, 24, 15), kutu(190, 88, "x", MAV, 24, 15), karo(222, 74, 50, "11", TUR, 38, 19)),
+ "ipler": gorsel("Kısa ip x santimetre, uzun ip kısa ipin üç katı, toplam 60 santimetre", f"<path d='M40,56 h54' stroke='{MAV}' stroke-width='10' stroke-linecap='round'/><path d='M40,108 h162' stroke='{TUR}' stroke-width='10' stroke-linecap='round'/>", yazi(None, 67, 38, "x", MAV, 22), yazi(None, 122, 92, "uzun ip", TUR, 19), yazi(None, 150, 156, "toplam 60 cm", SARI, 20)),
+ "paket": gorsel("4 kilogramlık ve 10 kilogramlık paketler, 30 paket, 180 kilogram", *[f"<rect x='{30 + i * 50}' y='54' width='42' height='38' rx='5' fill='{MAV}'/>" + yazi(None, 51 + i * 50, 79, "4 kg", KOYU, 15) for i in range(2)], *[f"<rect x='{146 + i * 66}' y='34' width='58' height='58' rx='5' fill='{TUR}'/>" + yazi(None, 175 + i * 66, 69, "10 kg", KOYU, 17) for i in range(2)], yazi(None, 150, 126, "30 paket", ACIK, 20), yazi(None, 150, 156, "toplam 180 kg", SARI, 20)),
+})
+KONU["u8k5"] = {"giris": "“3 katının 5 fazlası 20 ediyor.” Bu cümleyi matematikle yazabiliriz: 3n + 5 = 20. Problemleri böyle eşitliğe çevirmeyi öğreneceğiz. Çözmeyi sonraki konuya bırakıyoruz.",
+ "kavramlar": [
+  KV("Denklem", "İçinde en az bir bilinmeyen bulunan eşitliğe denklem denir.", "3a = 18 bir denklemdir. 2x − 10 denklem değildir, çünkü eşittir işareti yok. (s. 111)", "Harf ve eşittir",
+     S("Hangisi bir denklemdir?", ["2x − 9", "4y + 1 = 13", "15 = 20 − 5"], 1, "İki şeyi birden ara: bir harf ve bir işaret.", "4y + 1 = 13 hem harf hem eşittir içerir. (s. 111)")),
+  KV("Bilinmeyeni Seçme", "Problemde bilmediğimiz bir sayıya harf veririz. Ötekiler hangi sayıya göre anlatılıyorsa harfi ona vermek işi kolaylaştırır.", "Roman sayısı hikâye kitaplarının 2 katı, şiir kitapları romanlardan 15 eksik. Hikâye x olsun: roman 2x, şiir 2x − 15. (s. 114)", "Ötekiler ona göre",
+     S("Ayşe'nin parası Can'ın parasının 3 katı. Hangisine x demek daha kolay?", ["Ayşe'nin parasına", "İkisinin toplamına", "Can'ın parasına"], 2, "“3 katı” sözü kimin parasına göre söylenmiş?", "Can'ın parası x olursa Ayşe'nin parası 3x olur. (s. 114)")),
+  KV("Sözü İfadeye Çevirme", "“Fazlası” toplama, “eksiği” çıkarma, “katı” çarpma, “yarısı” bölmedir. Önce söylenen işlem önce yapılır. İlk işlem toplama ya da çıkarmaysa onu paranteze alırız.", "Büyük bardak, küçük bardağın 2 katından 100 mL az alıyor: 2x − 100. “5 fazlasının 3 katı” ise 3(n + 5) olur. (s. 113)", "Önce söylenen önce",
+     S("“a sayısının 4 katının 7 eksiği” nasıl yazılır?", ["4a − 7", "4(a − 7)", "7 − 4a"], 0, "Sayıya ilk ne yapılıyor? Baştan oku.", "Önce 4 katı: 4a. Sonra 7 eksiği: 4a − 7. (s. 113)")),
+  KV("Eşitliği Kurma", "Aynı büyüklüğü iki yolla yaz: bir kez harfli ifadeyle, bir kez sayıyla. Araya eşittir koy.", "Bir kutunun üstünde 8 cm boşluk kalıyor. Rafın yüksekliği 28 cm. Kutu a cm ise a + 8 = 28. (s. 110)", "İki yol, bir eşittir",
+     S("6 eş taş yan yana 90 cm ediyor. Bir taş t cm. Denklem hangisidir?", ["t + 6 = 90", "6t = 90", "t = 90 · 6"], 1, "6 taşın toplam boyunu t ile yaz.", "6 taşın boyu 6t, ölçüsü 90 cm: 6t = 90. (s. 110)")),
+  KV("Toplamdan Denklem", "Her parçayı ayrı yaz. Hepsini topla ve verilen toplama eşitle.", "Selin her gün bir önceki günden 100 metre fazla yürüyor: x, x + 100, x + 200. Üç günün toplamı 7650 metre. (s. 114)", "Yaz, topla, eşitle",
+     S("Ela ilk gün p sayfa, ikinci gün 10 sayfa fazla okudu. İki günde 90 sayfa okudu. Denklem hangisidir?", ["p + 10 = 90", "2p = 90 + 10", "p + (p + 10) = 90"], 2, "İki günün sayfalarını ayrı ayrı yaz, sonra topla.", "İlk gün p, ikinci gün p + 10. Toplam 90. (s. 114)"),
+     CZ("Mert'in kelimeleri", "Mert her gün bir önceki günden 3 kelime fazla öğrendi. Dört günde 54 kelime öğrendi. Denklemi kuralım.", [("İlk güne harf ver.", "a"), ("Öteki günleri yaz.", "a + 3, a + 6, a + 9"), ("Hepsini topla.", "a + (a + 3) + (a + 6) + (a + 9)"), ("Toplama eşitle.", "… = 54")], "a + (a + 3) + (a + 6) + (a + 9) = 54")),
+  KV("İki Tarafta Bilinmeyen", "Eşit olan iki büyüklük de harfle yazılabilir. O zaman eşitliğin iki tarafında da bilinmeyen olur.", "20 küçük bardak 20x, 12 büyük bardak 12(2x − 100) mL. Miktarlar eşit: 20x = 12(2x − 100). (s. 113)", "İki yanda da harf",
+     S("Elif'in 4k, Kaan'ın k + 9 bilyesi var. Sayılar eşit. Denklem hangisidir?", ["4k = k + 9", "4k + k = 9", "4k + 9 = k"], 0, "Bir tarafa Elif'i, öteki tarafa Kaan'ı yaz.", "İki sayı eşit: 4k = k + 9. (s. 113)")),
+ ],
+ "akildaKalsin": ["İçinde bilinmeyen bulunan eşitliğe denklem denir.", "Ötekiler hangi sayıya göre anlatılıyorsa harfi ona ver.", "Sözde önce söylenen işlem önce yapılır.", "Aynı büyüklüğü iki yolla yaz, araya eşittir koy.", "Parçaları topla, verilen toplama eşitle.", "Eşitliğin iki tarafında da bilinmeyen olabilir."],
+ "sorular": [
+  S("18 = 21 − 3 neden denklem değildir?", ["Bilinmeyen yok.", "Eşittir işareti yok.", "İşlemin sonucu yanlış."], 0, "Denklemde bulunması gereken iki şey neydi?", "Eşitlik doğru ama içinde harf yok. (s. 111)", "Denklem"),
+  S("Hangisi denklem değildir?", ["−k = 5", "a = 10", "5 + x"], 2, "Denklemde iki şey bulunmalı. Hangi şıkta biri eksik?", "5 + x bir cebirsel ifadedir, eşitlik değildir. (s. 111)", "Denklem"),
+  S("Deniz'in ablası ondan 4 yaş büyük. Dedesinin yaşı, Deniz'in yaşının 6 katı. Hangisine x dersek ötekileri kolayca yazarız?", ["Dedenin yaşına", "Deniz'in yaşına", "Ablanın yaşına"], 1, "İki cümlede de kimin yaşı geçiyor?", "Deniz x olursa abla x + 4, dede 6x olur. (s. 114)", "Bilinmeyeni Seçme"),
+  S("Tam bilet, öğrenci biletinin 3 katından 50 TL eksik. Öğrenci bileti b TL ise tam bilet kaç TL?", ["3b − 50", "3(b − 50)", "50 − 3b"], 0, "Öğrenci biletine ilk hangi işlem yapılıyor?", "3 katı 3b, 50 eksiği 3b − 50. (s. 113, 117)", "Sözü İfadeye Çevirme"),
+  S("Görseldeki rafta iki eş kutu üst üste duruyor. Hangi denklem doğru?", ["2k = 50 + 10", "k + 10 = 50", "2k + 10 = 50"], 2, "Aşağıdan yukarı say: kaç kutu, ne kadar boşluk?", "İki kutu 2k, boşluk 10, rafın tamamı 50 cm. (s. 111)", "Eşitliği Kurma", svg=SV["raf"]),
+  S("Sıcaklık gündüze göre 7 °C azaldı ve −5 °C oldu. Gündüz sıcaklığı g ise denklem hangisidir?", ["g + 7 = −5", "g − 7 = −5", "7 − g = −5"], 1, "g'den başla. Sıcaklığa ne oldu, sonunda kaç oldu?", "g'den 7 azaldı, −5 oldu: g − 7 = −5. (s. 114)", "Eşitliği Kurma"),
+  S("Deniz her gün bir önceki günden 5 sayfa fazla okudu. Üç günde 75 sayfa okudu. İlk gün z sayfa okuduysa denklem hangisidir?", ["z + (z + 5) + (z + 10) = 75", "z + (z + 5) + (z + 5) = 75", "z + 10 = 75"], 0, "Üçüncü gün, ilk günden kaç sayfa fazla okudu?", "Günler z, z + 5, z + 10. Toplam 75. (s. 114)", "Toplamdan Denklem"),
+  S("Bir kalemin boyu 7x + 6 cm. Uç uca üç eş silginin boyu 3x cm. Kalem, silgilerden 8 cm uzun. Denklem hangisidir?", ["7x + 6 + 8 = 3x", "7x + 6 = 3x − 8", "7x + 6 = 3x + 8"], 2, "Hangisi kısa? Eşit olmaları için kısa olana ne yaparsın?", "Silgilere 8 cm eklenince kaleme eşit olur: 7x + 6 = 3x + 8. (s. 114)", "İki Tarafta Bilinmeyen"),
+ ]}
+KONU["u8k6"] = {"giris": "Geçen konuda denklem kurduk. Şimdi bilinmeyenin kaç olduğunu bulacağız. Bir denklem, dengede duran halter gibidir. Dengeyi hiç bozmadan harfi yalnız bırakacağız.",
+ "kavramlar": [
+  KV("Eşitliği Koru", "Eşitliğin iki tarafına aynı sayıyı ekleyebilir, iki tarafından aynı sayıyı çıkarabilirsin. İki tarafı 0'dan farklı aynı sayıyla çarpabilir ya da aynı sayıya bölebilirsin.", "Buna eşitliğin korunumu ilkesi denir. Yalnız bir tarafı değiştirirsen eşitlik bozulur. (s. 117)", "İki tarafa aynısı",
+     S("x + 5 = 12 denkleminde yalnız sol taraftan 5 çıkarırsak ne olur?", ["Eşitlik bozulur.", "x = 12 bulunur, doğrudur.", "Hiçbir şey değişmez."], 0, "Halterin yalnız bir yanından disk çıkarsa ne olur?", "Sağdan da 5 çıkmalı: x = 7. (s. 117)")),
+  KV("Bilinmeyeni Yalnız Bırak", "Bilinmeyenin değerini bulmaya denklem çözme denir. Bunun için harfi eşitliğin bir tarafında tek başına bırakırız.", "x − 15 = 12 için iki tarafa 15 ekleriz: x = 27. 27, denklemi sağlayan değerdir. (s. 117)", "Harf tek kalsın",
+     N("a − 5 = 10 ise a kaçtır?", 15, "a'nın yanındaki eksi 5 gitsin istiyoruz.", "İki tarafa 5 ekle: a = 15. (s. 117, 119)", ["Hangi sayıyı eklersen −5 yok olur?", "Aynı sayıyı sağ tarafa da ekle."])),
+  KV("Ters İşlem", "Harfin yanındaki sayıyı yok etmek için ters işlemi yaparız. Toplama ile çıkarma, çarpma ile bölme birbirinin tersidir.", "4b = 12 için iki tarafı 4'e böleriz: b = 3. −k = 6 için iki tarafı −1 ile çarparız: k = −6. (s. 117, 119)", "+ ile −, · ile ÷",
+     S("7n = 42 denkleminde n'yi bulmak için ne yaparız?", ["İki taraftan 7 çıkarırız.", "İki tarafı 7 ile çarparız.", "İki tarafı 7'ye böleriz."], 2, "7n, 7 ile n arasında hangi işlem demekti?", "Çarpmanın tersi bölme: n = 6. (s. 117)")),
+  KV("İki Adımda Çöz", "Harfin yanında iki sayı varsa önce toplanan ya da çıkarılan sayıyı yok ederiz. Sonra harfin önündeki sayıya böleriz.", "4a + 3 = 15 için önce 3 çıkar: 4a = 12. Sonra 4'e böl: a = 3. (s. 117)", "Önce + −, sonra çarpan",
+     S("5y − 8 = 27 denkleminde hangisiyle başlamak daha kolaydır?", ["İki tarafı 8'e bölmekle", "İki tarafa 8 eklemekle", "İki taraftan 5 çıkarmakla"], 1, "5y terimi tek başına kalsın istiyoruz.", "8 ekleyince 5y = 35 kalır, sonra 5'e böleriz: y = 7. (s. 117)")),
+  KV("Önce Sadeleştir", "Çözmeye başlamadan iki tarafı da en sade hâle getiririz: parantezi açar, benzer terimleri birleştiririz.", "2(x + 1) + 3(x − 1) = 34 denkleminde sol taraf 5x − 1 olur. Sonra 5x = 35 ve x = 7. (s. 118)", "Sadeleştir, sonra çöz",
+     S("a + 3a + 5a = 27 denkleminin sade hâli hangisidir?", ["15a = 27", "8a = 27", "9a = 27"], 2, "Tek başına duran a, kaç tane a eder?", "1 + 3 + 5 = 9: 9a = 27. (s. 118, 121)"),
+     CZ("Sadeleştir ve çöz", "3(x − 1) + 2x = 17 denklemini çözelim.", [("Parantezi aç.", "3x − 3 + 2x = 17"), ("Benzerleri birleştir.", "5x − 3 = 17"), ("İki tarafa 3 ekle.", "5x = 20"), ("İki tarafı 5'e böl.", "x = 4")], "x = 4. Kontrol: 3 · 3 + 2 · 4 = 17.")),
+  KV("Karşıya Geçirme", "İki tarafa aynı işlemi yapmanın kısa yazılışıdır. Terim, eşitliğin öteki tarafına ters işlemle geçer.", "2x − 7 = 11 yerine 2x = 11 + 7 yazarız. Eksi 7, sağa artı 7 olarak geçti. (s. 120)", "Ters işlemle geçer",
+     S("6x + 4 = 40 denkleminde 4 sağa geçince ne olur?", ["6x = 40 + 4", "6x = 40 − 4", "6x = 40 ÷ 4"], 1, "Sol tarafta 4 toplanıyor. Bunun tersi ne?", "Artı 4, sağa eksi 4 olarak geçer. (s. 120)")),
+  KV("Yerine Yaz, Kontrol Et", "Bulduğun sayıyı harfin yerine yaz. İki taraf eşit çıkarsa doğru çözdün.", "2x − 7 = 11 için x = 9 bulduk. 2 · 9 − 7 = 11, doğru. (s. 119, 120)", "İki taraf eşit mi?",
+     N("x = 6 için 3x + 2 ifadesinin değeri kaçtır?", 20, "x'in yerine 6 yaz. Önce hangi işlem?", "3 · 6 + 2 = 20. (s. 119)", ["3x, 3 çarpı x demektir.", "Çarpımın üstüne 2 ekle."])),
+ ],
+ "akildaKalsin": ["Eşitliğin iki tarafına aynı işlemi yaparsan eşitlik bozulmaz.", "Harfi yalnız bırakmak için yanındaki işlemin tersini yap.", "Önce toplanan ya da çıkarılan sayıyı, sonra çarpanı yok et.", "Çözmeden önce iki tarafı da sadeleştir.", "Bulduğun sayıyı harfin yerine yaz, kontrol et.", "Terim, öteki tarafa ters işlemle geçer."],
+ "sorular": [
+  N("p + 9 = 4 ise p kaçtır?", -5, "Sonuç eksi de çıkabilir.", "İki taraftan 9 çıkar: 4 − 9 = −5. (s. 117, 119)", ["9'un yanındaki işlemin tersi ne?", "4'ten 9 çıkarınca sıfırın hangi tarafına geçersin?"], "Bilinmeyeni Yalnız Bırak"),
+  S("Ali, 3x = 24 denkleminde iki tarafı 3 ile çarptı. x neden yalnız kalmadı?", ["Yalnız bir tarafla işlem yaptı.", "Çarpmanın tersini kullanmadı.", "24 yerine 3 yazdı."], 1, "3x'te hangi işlem var? Ali hangi işlemi yaptı?", "Çarpmanın tersi bölme: x = 24 ÷ 3 = 8. (s. 117)", "Ters İşlem"),
+  N("Bir sayının 6 katının 10 fazlası 52 ediyor. Bu sayı kaçtır?", 7, "Önce denklemi yaz: 6 kat, sonra 10 fazla.", "6n + 10 = 52, 6n = 42, n = 7. (s. 117)", ["Sayıya n de, cümleyi soldan sağa yaz.", "Önce toplanan sayıyı yok et."], "İki Adımda Çöz"),
+  N("−t = 8 ise t kaçtır?", -8, "Soru t'yi soruyor, −t'yi değil.", "İki tarafı −1 ile çarp: t = −8. (s. 119)", ["−t, −1 çarpı t demektir.", "İki tarafın da işareti değişecek."], "Ters İşlem"),
+  S("2(x + 4) = 22 denkleminde parantez açılınca hangisi olur?", ["2x + 8 = 22", "2x + 4 = 22", "x + 8 = 22"], 0, "Dıştaki 2 içeride kaç terimle çarpılır?", "2 · x = 2x ve 2 · 4 = 8. (s. 118)", "Önce Sadeleştir"),
+  S("23 = 4x + 3 için hangisi doğru yazılmıştır?", ["23 + 3 = 4x", "23 − 3 = x", "23 − 3 = 4x"], 2, "Artı 3 bu kez sağda. Sola nasıl geçer?", "Artı 3, sola eksi 3 olarak geçer: 20 = 4x, x = 5. (s. 120)", "Karşıya Geçirme"),
+  S("Zeynep 4x − 5 = 7 için x = 3 buldu. Doğru mu?", ["Hayır, 4 · 3 − 5 = 2 eder.", "Evet, 4 · 3 − 5 = 7 eder.", "Hayır, x = 7 olmalı."], 1, "x yerine 3 yaz ve sol tarafı hesapla.", "12 − 5 = 7, iki taraf eşit. (s. 119, 120)", "Yerine Yaz, Kontrol Et"),
+  S("Dengedeki bir terazinin iki tarafını da 5'e böldük. Ne olur?", ["Sol taraf ağır gelir.", "Sağ taraf ağır gelir.", "Denge korunur."], 2, "İki tarafa yapılan işlem aynı mı?", "İki taraf aynı sayıya (0 hariç) bölünürse eşitlik korunur. (s. 117)", "Eşitliği Koru"),
+ ]}
+KONU["u8k7"] = {"giris": "Bazen x eşitliğin iki tarafında da olur: 3x + 2 = x + 10. Bazen de x'in altında bir payda bulunur. İkisinde de yaptığımız aynı: dengeyi koruyup x'i yalnız bırakmak.",
+ "kavramlar": [
+  KV("Harfliler Bir Tarafa", "İki tarafta da bilinmeyen varsa harfli terimleri bir tarafta, sayıları öteki tarafta toplarız. Hangi tarafı seçtiğin sonucu değiştirmez.", "4x + 6 = 10x denkleminde x'leri sağda toplayabiliriz: 6 = 10x − 4x, yani 6 = 6x ve x = 1. (s. 123)", "Harfliler bir yana",
+     S("9x = 5x + 8 denkleminde x'li terimler solda toplanınca hangisi olur?", ["14x = 8", "4x = 8", "4x = −8"], 1, "Sağ tarafta x kalmasın. İki taraftan ne çıkarırız?", "9x − 5x = 8, yani 4x = 8. (s. 123)")),
+  KV("İşaret Değiştirerek Geçer", "Toplanan ya da çıkarılan bir terim öteki tarafa geçince işareti değişir. Çünkü iki tarafa aynı işlemi yapıyoruz. Harfin önündeki çarpan böyle geçmez, ona böleriz.", "9 + 4x = 24 − x denkleminde −x sola +x, 9 sağa −9 olarak geçer: 4x + x = 24 − 9. (s. 123)", "Karşıda işaret değişir",
+     S("8 + 3x = 20 − x denkleminde −x sola nasıl geçer?", ["−x olarak", "+x olarak", "20x olarak"], 1, "Sağ tarafta x kalmasın diye iki tarafa ne ekleriz?", "+x olarak geçer: 3x + x = 20 − 8. (s. 123)")),
+  KV("Önce Parantezi Aç", "Parantez varsa önce dağıtırız. Sonra terimleri taraflara ayırırız.", "4(a − 3) = 3(a + 1) → 4a − 12 = 3a + 3 → a = 15. (s. 123)", "Aç, ayır, çöz",
+     S("3(x − 2) = x + 4 denkleminde ilk adım hangisidir?", ["3x − 6 = x + 4", "3x − 2 = x + 4", "x − 6 = x + 4"], 0, "Dıştaki 3 içeride kaç terimle çarpılır?", "3 · x = 3x ve 3 · 2 = 6. (s. 123)"),
+     CZ("Adım adım çöz", "2(y + 5) = 6y − 2 denklemini çözelim.", [("Parantezi aç.", "2y + 10 = 6y − 2"), ("Harflileri sağda, sayıları solda topla.", "10 + 2 = 6y − 2y"), ("Sadeleştir.", "12 = 4y"), ("4'e böl.", "y = 3")], "y = 3. Kontrol: 2 · 8 = 16 ve 6 · 3 − 2 = 16.")),
+  KV("Kesirli Denklem", "Payda, bölme demektir. Bölmenin tersi çarpmadır. Harfli kesir yalnız kalınca iki tarafı paydayla çarparız.", "[[x/2]] − 4 = 7 için önce 4 ekle: [[x/2]] = 11. Sonra 2 ile çarp: x = 22. (s. 124)", "Payda ile çarp",
+     N("[[x/5]] = 6 ise x kaçtır?", 30, "x, 5'e bölünmüş ve 6 çıkmış. Geri dön.", "İki tarafı 5 ile çarp: x = 30. (s. 124)", ["Kesir çizgisi hangi işlemi anlatır?", "O işlemin tersini 6'ya uygula."])),
+  KV("Hepsi Bölünüyorsa", "Kesir çizgisinin üstünde bir toplama ya da çıkarma varsa hepsi bölünüyor demektir. O zaman önce iki tarafı paydayla çarparız.", "[[(k − 4)/2]] = 7 → k − 4 = 14 → k = 18. (s. 124)", "Önce paydayla çarp",
+     S("[[(p + 1)/4]] = 3 denkleminde önce ne yaparız?", ["İki taraftan 1 çıkarırız.", "İki tarafı 4'e böleriz.", "İki tarafı 4 ile çarparız."], 2, "4'e bölünen yalnız p mi, yoksa p + 1'in hepsi mi?", "4 ile çarpınca p + 1 = 12, sonra p = 11. (s. 124)")),
+  KV("Paydaları Yok Et", "İki farklı payda varsa iki tarafı paydaların ortak katıyla çarparız. Böylece paydalar gider.", "[[x/3]] + [[x/5]] = 48 denklemini 15 ile çarp: 5x + 3x = 720. 8x = 720, x = 90. (s. 125)", "Ortak katla çarp",
+     N("[[x/2]] + [[x/5]] = 14 denkleminde paydaları yok eden en küçük çarpan kaçtır?", 10, "Hem 2'nin hem 5'in katı olan en küçük sayı kaç?", "2 ile 5'in en küçük ortak katı 10. (s. 125)", ["5'in katlarını sırayla say.", "Hangisi 2'ye de bölünüyor?"])),
+ ],
+ "akildaKalsin": ["Harfli terimleri bir tarafta, sayıları öteki tarafta topla.", "Öteki tarafa geçen terimin işareti değişir.", "Parantez varsa önce dağıt.", "Payda bölme demektir, tersi çarpmadır.", "Bir tarafın hepsi bölünüyorsa önce paydayla çarp.", "Farklı paydaları, ortak katla çarparak yok et."],
+ "sorular": [
+  N("Görseldeki terazi dengede. Bir kutu kaç kilogramdır?", 5, "İki kefeden de aynı sayıda kutu al.", "4x + 1 = 2x + 11, 2x = 10, x = 5. (s. 123)", ["İki kefeden de ikişer kutu al. Ne kaldı?", "Sonra iki kefeden 1 kilogram al."], "Harfliler Bir Tarafa", svg=SV["terazi"]),
+  S("Can 6x = 2x + 20 için “8x = 20” yazdı. Neyi yanlış yaptı?", ["20'yi sola geçirmeyi unuttu.", "6x'i ikiye bölmedi.", "2x'i geçirirken işaretini değiştirmedi."], 2, "Can 2x'i sola nasıl yazmış?", "6x − 2x = 20 olmalıydı: 4x = 20, x = 5. (s. 123)", "İşaret Değiştirerek Geçer"),
+  S("10 − 2a = a + 1 denkleminde a'lı terimler sağda toplanınca hangisi olur?", ["10 − 1 = a + 2a", "10 + 1 = a − 2a", "10 − 1 = a − 2a"], 0, "Hangi iki terim taraf değiştirdi?", "−2a sağa +2a, 1 sola −1 olarak geçer. 9 = 3a, a = 3. (s. 123)", "İşaret Değiştirerek Geçer"),
+  N("5(y − 1) = 3y + 9 ise y kaçtır?", 7, "Önce parantezden kurtul.", "5y − 5 = 3y + 9, 2y = 14, y = 7. (s. 123)", ["5'i içerideki iki terimle de çarp.", "y'leri solda, sayıları sağda topla."], "Önce Parantezi Aç"),
+  N("Bir sayının üçte birinin 2 fazlası 6 ediyor. Bu sayı kaçtır?", 12, "Denklemi yaz: önce üçte biri, sonra 2 fazlası.", "[[x/3]] + 2 = 6, [[x/3]] = 4, x = 12. (s. 124)", ["Önce hangi sayıyı yok edersin?", "Kalan kesri paydasıyla çarp."], "Kesirli Denklem"),
+  S("“Bir sayının 5 eksiğinin yarısı 8 ediyor.” Hangi denklem bu cümleyi anlatır?", ["[[n/2]] − 5 = 8", "[[(n − 5)/2]] = 8", "2(n − 5) = 8"], 1, "Yarısı alınan şey yalnız sayı mı?", "Önce 5 eksiliyor, sonra hepsinin yarısı alınıyor: [[(n − 5)/2]] = 8. (s. 124)", "Hepsi Bölünüyorsa"),
+  S("[[x/4]] + [[x/6]] = 10 denkleminde iki tarafı hangi sayıyla çarparsak iki payda da gider?", ["10", "4", "12"], 2, "Seçtiğin sayı 4'e de 6'ya da bölünmeli.", "12, hem 4'ün hem 6'nın katıdır: 3x + 2x = 120, x = 24. (s. 125)", "Paydaları Yok Et"),
+  S("[[x/3]] − 5 = 2 denkleminde hangi yol daha kolaydır?", ["Önce iki tarafa 5 eklemek", "Önce iki tarafa 2 eklemek", "Önce iki tarafı 5'e bölmek"], 0, "Kesir tek başına kalsın istiyoruz.", "5 ekleyince [[x/3]] = 7 kalır, x = 21. (s. 124)", "Kesirli Denklem"),
+ ]}
+KONU["u8k8"] = {"giris": "Denklem kurmayı ve çözmeyi biliyorsun. Şimdi ikisini birleştirip problem çözeceğiz. Her problemde aynı dört adımı kullanacağız.",
+ "kavramlar": [
+  KV("Problemi Adım Adım Çöz", "Dört adım var: Bilinmeyene harf ver. Denklemi kur. Çöz. Bulduğunu problemde dene.", "İki yelek için 2(x + 15) gram ip gitti, 30 gram arttı. Yumak 200 gramdı: 2(x + 15) + 30 = 200. (s. 121)", "Harf, denklem, çöz, dene",
+     S("Bir problemi denklemle çözerken ilk iş hangisidir?", ["İşlemi yapıp sonucu bulmak", "Bilinmeyene bir harf vermek", "Cevabı kontrol etmek"], 1, "Denklemi yazabilmek için önce neye ihtiyacın var?", "Önce bilinmeyene harf veririz, sonra denklemi kurarız. (s. 121)")),
+  KV("Toplamı Bilinen İki Sayı", "İki sayının toplamını biliyorsan birine x de. Öteki, toplamdan x çıkarılarak yazılır.", "Toplam 72 kilogram. Biri x kilogramsa öteki 72 − x kilogramdır. (s. 128)", "Biri x, öteki toplam − x",
+     S("30 kişilik sınıfta k kız var. Erkek sayısı hangisidir?", ["30 − k", "k − 30", "30 + k"], 0, "10 kız olsaydı erkek sayısını nasıl bulurdun?", "Toplamdan kızları çıkar: 30 − k. (s. 128)")),
+  KV("Adet Çarpı Değer", "Kaç tane olduğunu, bir tanesinin değeriyle çarp. Sonra çarpımları toplayıp verilen toplama eşitle.", "11 videonun a tanesi 8, kalanı 13 dakika. Toplam 118 dakika: 8a + 13(11 − a) = 118. (s. 127)", "Adet · değer",
+     S("Bir kutuda 4 kilogramlık a tane paket var. Paketlerin toplam kütlesi kaç kilogramdır?", ["a + 4", "a ÷ 4", "4a"], 2, "3 paket olsaydı kaç kilogram ederdi?", "Adet çarpı bir paketin kütlesi: 4a. (s. 128)"),
+     CZ("Otoparktaki tekerlekler", "Otomobil ve motosiklet toplam 20 araç, 64 tekerlek var. Kaç otomobil var?", [("Otomobile x de. Motosikleti yaz.", "20 − x"), ("Tekerlekleri yaz: 4'er ve 2'şer.", "4x + 2(20 − x) = 64"), ("Parantezi aç, sadeleştir.", "2x + 40 = 64"), ("Çöz.", "2x = 24, x = 12")], "12 otomobil, 8 motosiklet. Kontrol: 48 + 16 = 64.")),
+  KV("Sonra Ne Oldu?", "Problemde bir değişiklik olursa her ifadeyi yeniden yaz. Eklendiyse topla, verildiyse çıkar.", "Berk'in b, Arda'nın 2b + 5 kartı var. İkisi de 10 kart ekleyince b + 10 ve 2b + 15 olur. (s. 128)", "Değişeni işle",
+     S("Nil bugün y yaşında. 5 yıl sonra kaç yaşında olur?", ["5y", "y + 5", "y − 5"], 1, "Her yıl yaşına kaç eklenir?", "5 yılda 5 yaş eklenir: y + 5. (s. 128)")),
+  KV("Soru Neyi İstiyor?", "x'i bulunca durma. Soruyu bir daha oku: Senden x mi isteniyor, başka bir şey mi?", "Videolarda a = 5 çıktı, bu ders anlatım videosu. Soru ise soru çözüm videosunu istiyor: 11 − 5 = 6. (s. 127, 128)", "x cevap olmayabilir",
+     N("Kısa kenar x, uzun kenar x + 4 cm. x = 6 bulduk. Soru uzun kenarı istiyor. Uzun kenar kaç cm?", 10, "Uzun kenar hangi ifadeyle yazılmış?", "6 + 4 = 10 cm. (s. 127, 128)", ["Bulduğun x, hangi kenar?", "x + 4 ifadesinde x yerine 6 yaz."], birim="cm")),
+  KV("Kaç Değer Sağlar?", "Çoğu denklemi tek bir değer sağlar. Bazılarını her değer sağlar, bazılarını hiçbir değer sağlamaz.", "4x + 200 = 4x + 200 her x için doğrudur. 4x + 200 = 4x − 150 hiçbir x için doğru olmaz. (s. 129, 130)", "Tek, her, hiç",
+     S("x + 3 = x + 3 denklemini hangi değerler sağlar?", ["Yalnız 3", "Hiçbir değer", "Her değer"], 2, "x yerine birkaç farklı sayı dene.", "İki taraf birbirinin aynısı, her x için doğru. (s. 129, 130)")),
+ ],
+ "akildaKalsin": ["Harf ver, denklemi kur, çöz, sonra dene.", "Toplam belliyse biri x, öteki toplam − x olur.", "Adet ile bir tanesinin değerini çarp.", "Değişiklik olursa her ifadeyi yeniden yaz.", "x'i bulunca soruyu bir daha oku.", "Bir denklemi tek bir değer ya da her değer sağlayabilir. Bazı denklemleri hiçbir değer sağlamaz."],
+ "sorular": [
+  N("Görseldeki araçta 4 ve 10 kilogramlık paketler var. Kaç tane 4 kilogramlık paket var?", 20, "4 kilogramlıklara p de. 10 kilogramlıklar kaç tane olur?", "4p + 10(30 − p) = 180, 300 − 6p = 180, p = 20. (s. 128)", ["10 kilogramlık paket sayısı: 30 − p.", "Kütleleri topla: 4p + 10(30 − p) = 180."], "Adet Çarpı Değer", svg=SV["paket"]),
+  S("Görseldeki iki ipin toplam boyu 60 cm. Uzun ip, kısa ipin 3 katı. Kısa ip x cm ise hangi denklem doğru?", ["60 + x = 3x", "60 − x = 3x", "x − 60 = 3x"], 1, "Uzun ipi iki yolla yaz: toplamdan ve kattan.", "Uzun ip 60 − x ve aynı zamanda 3x. x = 15. (s. 128)", "Toplamı Bilinen İki Sayı", svg=SV["ipler"]),
+  S("Video süresi sosyal ağ süresinin 3 katı. Oyun süresi videodan 5 dakika az. Toplam 128 dakika. Sosyal ağa s dersek hangi denklem doğru?", ["s + 3s + (3s − 5) = 128", "s + 3s + (s − 5) = 128", "3s + (3s − 5) = 128"], 0, "Kaç ayrı süre var? Her birini s ile yaz.", "Sosyal ağ s, video 3s, oyun 3s − 5. 7s = 133, s = 19. (s. 121)", "Problemi Adım Adım Çöz"),
+  N("Ece'nin bir miktar parası var. 30 TL daha alınca parası ilk parasının 3 katı oldu. İlk parası kaç TL idi?", 15, "Para arttıktan sonrasını iki yolla yaz.", "e + 30 = 3e, 30 = 2e, e = 15. (s. 128)", ["İlk parasına e de. 30 TL alınca ne olur?", "Aynı para, ilk paranın 3 katı."], "Sonra Ne Oldu?", birim="TL"),
+  N("Kumbarada 5 TL'lik ve 10 TL'lik toplam 18 banknot var. 5 TL'liklerin sayısına x dedik ve x = 11 bulduk. Kaç tane 10 TL'lik var?", 7, "x neyin sayısıydı? Soru neyi soruyor?", "18 − 11 = 7. (s. 127, 128)", ["11, 5 TL'liklerin sayısı.", "Toplam 18 banknot var. Geriye kaç kalır?"], "Soru Neyi İstiyor?"),
+  N("200 gramlık yumaktan iki eş yelek örüldü, 30 gram ip arttı. Bir yelekte x + 15 gram ip var ve x = 70 bulundu. Bir yelekte kaç gram ip var?", 85, "Bir yelek hangi ifadeyle yazılmış?", "x + 15 = 70 + 15 = 85. Kontrol: 85 + 85 + 30 = 200. (s. 121)", ["x bulundu ama soru yeleği soruyor.", "x + 15 ifadesinde x yerine 70 yaz."], "Soru Neyi İstiyor?"),
+  S("2x + 5 = 2x + 9 denklemini hangi değerler sağlar?", ["x = 4", "Her değer", "Hiçbir değer"], 2, "İki taraftan 2x çıkar. Ne kaldı?", "5 = 9 kalır, bu hiç doğru olmaz. (s. 130)", "Kaç Değer Sağlar?"),
+  S("Yemeğin kişi başı ücreti x TL. Dört arkadaş bir lokantada 4(x + 100) − 200 TL, ötekinde 4x + 200 TL ödüyor. Bu iki tutar x'in hangi değerleri için eşittir?", ["Her değer için", "Yalnız 100 için", "Hiçbir değer için"], 0, "Parantezi aç ve ilk ifadeyi sadeleştir.", "4x + 400 − 200 = 4x + 200. İki ifade aynı. (s. 129)", "Kaç Değer Sağlar?"),
+ ]}
 BIN = lambda x: re.sub(r"(?<!\d)(\d{1,3}) (\d{3})(?!\d)", "\\1\u00a0\\2", x) if isinstance(x, str) else [BIN(y) for y in x] if isinstance(x, list) else {a: b if a == "svg" else BIN(b) for a, b in x.items()} if isinstance(x, dict) else x   # "24 000" satır sonunda bölünmesin, tek sayı okunsun
 
 D = json.load(open(f"{K}/public/mat2/ders.json", encoding="utf-8")); KB = {k["id"]: (u["ad"], k) for u in D["uniteler"] for k in u["konular"]}
@@ -166,5 +311,5 @@ for k, v in KONU.items():
     d_ = {"id": k, "unite": u, "baslik": m["baslik"], "sayfalar": m["sayfalar"], "giris": v["giris"], "kavramlar": kv, "akildaKalsin": v["akildaKalsin"], "sorular": v["sorular"], "isinma": False, "eskiKonu": False}; d_ = BIN(d_)
     open(f"{K}/public/mat2/konular/{k}.json", "w", encoding="utf-8").write(json.dumps(d_, ensure_ascii=False, indent=1) + "\n")
     s = [q["dogru"] for q in [x["soru"] for x in kv] + v["sorular"] if "dogru" in q]; print(k, "kavram", len(kv), "| Test", len(v["sorular"]), "| tuş takımı", sum("cevap" in q for q in v["sorular"]), "| doğru şık yeri", [s.count(i) for i in range(3)])
-for y, ks in (("izle", ["u8k2", "u8k3"]), ("hizli", ["u8k1", "u8k4"])):
+for y, ks in (("izle", ["u8k2", "u8k3", "u8k6", "u8k7"]), ("hizli", ["u8k1", "u8k4", "u8k5", "u8k8"])):
     if subprocess.run([sys.executable, "-I", f"{K}/araclar/{y}/uret.py", "mat2", *ks]).returncode: sys.exit(1)

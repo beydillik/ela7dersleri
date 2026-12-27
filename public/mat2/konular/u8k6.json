@@ -1,0 +1,279 @@
+{
+ "id": "u8k6",
+ "unite": "8. Tema: İşlemlerle Cebirsel Düşünme ve Değişimler",
+ "baslik": "Denklem Çözme: Eşitliği Koru",
+ "sayfalar": "s. 115–120",
+ "giris": "Geçen konuda denklem kurduk. Şimdi bilinmeyenin kaç olduğunu bulacağız. Bir denklem, dengede duran halter gibidir. Dengeyi hiç bozmadan harfi yalnız bırakacağız.",
+ "kavramlar": [
+  {
+   "ad": "Eşitliği Koru",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12.0' y='30.0' width='38.0' height='28' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='31.0' y='49.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>x+5</text><rect x='70.0' y='30.0' width='38.0' height='28' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='89.0' y='49.8' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#1b2340'>12</text><path d='M8,60 H54 M66,60 H112 M31,64 H89 M60,64 V80' stroke='#c9d2ea' stroke-width='4' stroke-linecap='round'/><text x='31.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#ff8f8f'>− 5</text><text x='89.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#ff8f8f'>− 5</text></svg>",
+   "aciklama": "Eşitliğin iki tarafına aynı sayıyı ekleyebilir, iki tarafından aynı sayıyı çıkarabilirsin. İki tarafı 0'dan farklı aynı sayıyla çarpabilir ya da aynı sayıya bölebilirsin.",
+   "ek": "Buna eşitliğin korunumu ilkesi denir. Yalnız bir tarafı değiştirirsen eşitlik bozulur. (s. 117)",
+   "akilda": "İki tarafa aynısı",
+   "soru": {
+    "soru": "x + 5 = 12 denkleminde yalnız sol taraftan 5 çıkarırsak ne olur?",
+    "secenekler": [
+     "Eşitlik bozulur.",
+     "x = 12 bulunur, doğrudur.",
+     "Hiçbir şey değişmez."
+    ],
+    "dogru": 0,
+    "ipucu": "Halterin yalnız bir yanından disk çıkarsa ne olur?",
+    "aciklama": "Sağdan da 5 çıkmalı: x = 7. (s. 117)"
+   }
+  },
+  {
+   "ad": "Bilinmeyeni Yalnız Bırak",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='38.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f5f6fa'>x − 15 = 12</text><text x='60.0' y='62.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#9aa3bf'>↓</text><text x='60.0' y='94.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='27' fill='#f2c14e'>x = 27</text></svg>",
+   "aciklama": "Bilinmeyenin değerini bulmaya denklem çözme denir. Bunun için harfi eşitliğin bir tarafında tek başına bırakırız.",
+   "ek": "x − 15 = 12 için iki tarafa 15 ekleriz: x = 27. 27, denklemi sağlayan değerdir. (s. 117)",
+   "akilda": "Harf tek kalsın",
+   "soru": {
+    "soru": "a − 5 = 10 ise a kaçtır?",
+    "cevap": "15",
+    "ipucu": "a'nın yanındaki eksi 5 gitsin istiyoruz.",
+    "aciklama": "İki tarafa 5 ekle: a = 15. (s. 117, 119)",
+    "yardim": {
+     "adimlar": [
+      "Hangi sayıyı eklersen −5 yok olur?",
+      "Aynı sayıyı sağ tarafa da ekle."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Ters İşlem",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='30.0' y='52.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='34' fill='#57d68d'>+</text><text x='60.0' y='48.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#f5f6fa'>↔</text><text x='90.0' y='52.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='34' fill='#ff8f8f'>−</text><text x='30.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='60' fill='#57d68d'>·</text><text x='60.0' y='92.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#f5f6fa'>↔</text><text x='90.0' y='94.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='32' fill='#ff8f8f'>÷</text></svg>",
+   "aciklama": "Harfin yanındaki sayıyı yok etmek için ters işlemi yaparız. Toplama ile çıkarma, çarpma ile bölme birbirinin tersidir.",
+   "ek": "4b = 12 için iki tarafı 4'e böleriz: b = 3. −k = 6 için iki tarafı −1 ile çarparız: k = −6. (s. 117, 119)",
+   "akilda": "+ ile −, · ile ÷",
+   "soru": {
+    "soru": "7n = 42 denkleminde n'yi bulmak için ne yaparız?",
+    "secenekler": [
+     "İki taraftan 7 çıkarırız.",
+     "İki tarafı 7 ile çarparız.",
+     "İki tarafı 7'ye böleriz."
+    ],
+    "dogru": 2,
+    "ipucu": "7n, 7 ile n arasında hangi işlem demekti?",
+    "aciklama": "Çarpmanın tersi bölme: n = 6. (s. 117)"
+   }
+  },
+  {
+   "ad": "İki Adımda Çöz",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='36.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f5f6fa'>4a + 3 = 15</text><text x='60.0' y='66.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#ffa94d'>4a = 12</text><text x='60.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#f2c14e'>a = 3</text></svg>",
+   "aciklama": "Harfin yanında iki sayı varsa önce toplanan ya da çıkarılan sayıyı yok ederiz. Sonra harfin önündeki sayıya böleriz.",
+   "ek": "4a + 3 = 15 için önce 3 çıkar: 4a = 12. Sonra 4'e böl: a = 3. (s. 117)",
+   "akilda": "Önce + −, sonra çarpan",
+   "soru": {
+    "soru": "5y − 8 = 27 denkleminde hangisiyle başlamak daha kolaydır?",
+    "secenekler": [
+     "İki tarafı 8'e bölmekle",
+     "İki tarafa 8 eklemekle",
+     "İki taraftan 5 çıkarmakla"
+    ],
+    "dogru": 1,
+    "ipucu": "5y terimi tek başına kalsın istiyoruz.",
+    "aciklama": "8 ekleyince 5y = 35 kalır, sonra 5'e böleriz: y = 7. (s. 117)"
+   }
+  },
+  {
+   "ad": "Önce Sadeleştir",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='32.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>2(x + 1) + 3x</text><text x='60.0' y='54.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#9aa3bf'>↓</text><text x='60.0' y='78.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#ffa94d'>2x + 2 + 3x</text><text x='60.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f2c14e'>5x + 2</text></svg>",
+   "aciklama": "Çözmeye başlamadan iki tarafı da en sade hâle getiririz: parantezi açar, benzer terimleri birleştiririz.",
+   "ek": "2(x + 1) + 3(x − 1) = 34 denkleminde sol taraf 5x − 1 olur. Sonra 5x = 35 ve x = 7. (s. 118)",
+   "akilda": "Sadeleştir, sonra çöz",
+   "cozum": {
+    "baslik": "Sadeleştir ve çöz",
+    "problem": "3(x − 1) + 2x = 17 denklemini çözelim.",
+    "adimlar": [
+     {
+      "metin": "Parantezi aç.",
+      "islem": "3x − 3 + 2x = 17"
+     },
+     {
+      "metin": "Benzerleri birleştir.",
+      "islem": "5x − 3 = 17"
+     },
+     {
+      "metin": "İki tarafa 3 ekle.",
+      "islem": "5x = 20"
+     },
+     {
+      "metin": "İki tarafı 5'e böl.",
+      "islem": "x = 4"
+     }
+    ],
+    "sonuc": "x = 4. Kontrol: 3 · 3 + 2 · 4 = 17."
+   },
+   "soru": {
+    "soru": "a + 3a + 5a = 27 denkleminin sade hâli hangisidir?",
+    "secenekler": [
+     "15a = 27",
+     "8a = 27",
+     "9a = 27"
+    ],
+    "dogru": 2,
+    "ipucu": "Tek başına duran a, kaç tane a eder?",
+    "aciklama": "1 + 3 + 5 = 9: 9a = 27. (s. 118, 121)"
+   }
+  },
+  {
+   "ad": "Karşıya Geçirme",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='50.0' y='60.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f5f6fa'>2x − 7 = 11</text><path d='M52.0,44.0 Q76.0,25.0 100.0,46.0' stroke='#f2c14e' stroke-width='2.8' fill='none' stroke-linecap='round'/><polygon points='100.0,46.0 93.2,44.5 97.6,39.4' fill='#f2c14e'/><text x='60.0' y='96.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f2c14e'>2x = 11 + 7</text></svg>",
+   "aciklama": "İki tarafa aynı işlemi yapmanın kısa yazılışıdır. Terim, eşitliğin öteki tarafına ters işlemle geçer.",
+   "ek": "2x − 7 = 11 yerine 2x = 11 + 7 yazarız. Eksi 7, sağa artı 7 olarak geçti. (s. 120)",
+   "akilda": "Ters işlemle geçer",
+   "soru": {
+    "soru": "6x + 4 = 40 denkleminde 4 sağa geçince ne olur?",
+    "secenekler": [
+     "6x = 40 + 4",
+     "6x = 40 − 4",
+     "6x = 40 ÷ 4"
+    ],
+    "dogru": 1,
+    "ipucu": "Sol tarafta 4 toplanıyor. Bunun tersi ne?",
+    "aciklama": "Artı 4, sağa eksi 4 olarak geçer. (s. 120)"
+   }
+  },
+  {
+   "ad": "Yerine Yaz, Kontrol Et",
+   "renk": "#b7791f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='34.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f2c14e'>x = 9</text><text x='60.0' y='66.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>2 · 9 − 7</text><text x='60.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#57d68d'>= 11 ✓</text></svg>",
+   "aciklama": "Bulduğun sayıyı harfin yerine yaz. İki taraf eşit çıkarsa doğru çözdün.",
+   "ek": "2x − 7 = 11 için x = 9 bulduk. 2 · 9 − 7 = 11, doğru. (s. 119, 120)",
+   "akilda": "İki taraf eşit mi?",
+   "soru": {
+    "soru": "x = 6 için 3x + 2 ifadesinin değeri kaçtır?",
+    "cevap": "20",
+    "ipucu": "x'in yerine 6 yaz. Önce hangi işlem?",
+    "aciklama": "3 · 6 + 2 = 20. (s. 119)",
+    "yardim": {
+     "adimlar": [
+      "3x, 3 çarpı x demektir.",
+      "Çarpımın üstüne 2 ekle."
+     ]
+    }
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Eşitliğin iki tarafına aynı işlemi yaparsan eşitlik bozulmaz.",
+  "Harfi yalnız bırakmak için yanındaki işlemin tersini yap.",
+  "Önce toplanan ya da çıkarılan sayıyı, sonra çarpanı yok et.",
+  "Çözmeden önce iki tarafı da sadeleştir.",
+  "Bulduğun sayıyı harfin yerine yaz, kontrol et.",
+  "Terim, öteki tarafa ters işlemle geçer."
+ ],
+ "sorular": [
+  {
+   "soru": "p + 9 = 4 ise p kaçtır?",
+   "cevap": "-5",
+   "ipucu": "Sonuç eksi de çıkabilir.",
+   "aciklama": "İki taraftan 9 çıkar: 4 − 9 = −5. (s. 117, 119)",
+   "kavram": "Bilinmeyeni Yalnız Bırak",
+   "yardim": {
+    "adimlar": [
+     "9'un yanındaki işlemin tersi ne?",
+     "4'ten 9 çıkarınca sıfırın hangi tarafına geçersin?"
+    ]
+   }
+  },
+  {
+   "soru": "Ali, 3x = 24 denkleminde iki tarafı 3 ile çarptı. x neden yalnız kalmadı?",
+   "secenekler": [
+    "Yalnız bir tarafla işlem yaptı.",
+    "Çarpmanın tersini kullanmadı.",
+    "24 yerine 3 yazdı."
+   ],
+   "dogru": 1,
+   "ipucu": "3x'te hangi işlem var? Ali hangi işlemi yaptı?",
+   "aciklama": "Çarpmanın tersi bölme: x = 24 ÷ 3 = 8. (s. 117)",
+   "kavram": "Ters İşlem"
+  },
+  {
+   "soru": "Bir sayının 6 katının 10 fazlası 52 ediyor. Bu sayı kaçtır?",
+   "cevap": "7",
+   "ipucu": "Önce denklemi yaz: 6 kat, sonra 10 fazla.",
+   "aciklama": "6n + 10 = 52, 6n = 42, n = 7. (s. 117)",
+   "kavram": "İki Adımda Çöz",
+   "yardim": {
+    "adimlar": [
+     "Sayıya n de, cümleyi soldan sağa yaz.",
+     "Önce toplanan sayıyı yok et."
+    ]
+   }
+  },
+  {
+   "soru": "−t = 8 ise t kaçtır?",
+   "cevap": "-8",
+   "ipucu": "Soru t'yi soruyor, −t'yi değil.",
+   "aciklama": "İki tarafı −1 ile çarp: t = −8. (s. 119)",
+   "kavram": "Ters İşlem",
+   "yardim": {
+    "adimlar": [
+     "−t, −1 çarpı t demektir.",
+     "İki tarafın da işareti değişecek."
+    ]
+   }
+  },
+  {
+   "soru": "2(x + 4) = 22 denkleminde parantez açılınca hangisi olur?",
+   "secenekler": [
+    "2x + 8 = 22",
+    "2x + 4 = 22",
+    "x + 8 = 22"
+   ],
+   "dogru": 0,
+   "ipucu": "Dıştaki 2 içeride kaç terimle çarpılır?",
+   "aciklama": "2 · x = 2x ve 2 · 4 = 8. (s. 118)",
+   "kavram": "Önce Sadeleştir"
+  },
+  {
+   "soru": "23 = 4x + 3 için hangisi doğru yazılmıştır?",
+   "secenekler": [
+    "23 + 3 = 4x",
+    "23 − 3 = x",
+    "23 − 3 = 4x"
+   ],
+   "dogru": 2,
+   "ipucu": "Artı 3 bu kez sağda. Sola nasıl geçer?",
+   "aciklama": "Artı 3, sola eksi 3 olarak geçer: 20 = 4x, x = 5. (s. 120)",
+   "kavram": "Karşıya Geçirme"
+  },
+  {
+   "soru": "Zeynep 4x − 5 = 7 için x = 3 buldu. Doğru mu?",
+   "secenekler": [
+    "Hayır, 4 · 3 − 5 = 2 eder.",
+    "Evet, 4 · 3 − 5 = 7 eder.",
+    "Hayır, x = 7 olmalı."
+   ],
+   "dogru": 1,
+   "ipucu": "x yerine 3 yaz ve sol tarafı hesapla.",
+   "aciklama": "12 − 5 = 7, iki taraf eşit. (s. 119, 120)",
+   "kavram": "Yerine Yaz, Kontrol Et"
+  },
+  {
+   "soru": "Dengedeki bir terazinin iki tarafını da 5'e böldük. Ne olur?",
+   "secenekler": [
+    "Sol taraf ağır gelir.",
+    "Sağ taraf ağır gelir.",
+    "Denge korunur."
+   ],
+   "dogru": 2,
+   "ipucu": "İki tarafa yapılan işlem aynı mı?",
+   "aciklama": "İki taraf aynı sayıya (0 hariç) bölünürse eşitlik korunur. (s. 117)",
+   "kavram": "Eşitliği Koru"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

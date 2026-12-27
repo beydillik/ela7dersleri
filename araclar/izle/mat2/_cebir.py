@@ -14,3 +14,20 @@ def parca(x, y, L, s=30):
     o = ""
     for t, c, w in L: o += yazi(None, round(x + w / 2, 1), y, t, c, s); x += w
     return o
+# ---------- denklem (u8k5–u8k8; 28 Aralık 2026) ----------
+def kesr(x, y, pay, payda, renk=ACIK, s=24, w=None):
+    """Alt alta kesir; çizgi (x, y) ortalı."""
+    w = w or max(len(pay), len(payda)) * s * .56 + 8
+    return yazi(None, x, round(y - s * .32, 1), pay, renk, s) + f"<path d='M{x - w / 2:.1f},{y} h{w:.1f}' stroke='{renk}' stroke-width='{max(2, s * .11):.1f}' stroke-linecap='round'/>" + yazi(None, x, round(y + s * .98, 1), payda, renk, s)
+def disk(x, y, t, renk=MAV, w=32, h=92, s=17):
+    """Yandan görünen halter diski; orta yüksekliği y (barın hizası)."""
+    return f"<rect x='{x}' y='{y - h / 2}' width='{w}' height='{h}' rx='8' fill='{renk}' stroke='{KOYU}' stroke-width='2'/>" + yazi(None, x + w / 2, y + s * .36, t, KOYU, s)
+def halter(y=88, x1=20, x2=356):
+    """Bar ve ortadaki sehpa (denge)."""
+    return f"<path d='M{x1},{y} H{x2}' stroke='#c9d2ea' stroke-width='7' stroke-linecap='round'/><path d='M188,{y + 4} L170,{y + 52} M188,{y + 4} L206,{y + 52}' stroke='#8fa0cc' stroke-width='6' stroke-linecap='round'/>"
+def kefeler(y=112, x1=100, x2=282, w=150):
+    """İki kefesi aynı hizada terazi; kefelerin üstü y."""
+    k = lambda x: f"<path d='M{x - w / 2},{y} H{x + w / 2} L{x + w / 2 - 18},{y + 14} H{x - w / 2 + 18} Z' fill='#8fa0cc'/>"
+    o = (x1 + x2) / 2
+    return k(x1) + k(x2) + f"<path d='M{x1},{y + 16} H{x2}' stroke='#c9d2ea' stroke-width='6' stroke-linecap='round'/><path d='M{o},{y + 16} V{y + 44} M{o - 26},{y + 46} H{o + 26}' stroke='#c9d2ea' stroke-width='7' stroke-linecap='round'/>"
+def kutu(x, y, t="x", renk=MAV, w=32, s=18): return karo(x, y, w, t, renk, w, s)

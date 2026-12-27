@@ -1,0 +1,298 @@
+{
+ "id": "u8k8",
+ "unite": "8. Tema: İşlemlerle Cebirsel Düşünme ve Değişimler",
+ "baslik": "Denklem Problemleri",
+ "sayfalar": "s. 121, 127–130",
+ "giris": "Denklem kurmayı ve çözmeyi biliyorsun. Şimdi ikisini birleştirip problem çözeceğiz. Her problemde aynı dört adımı kullanacağız.",
+ "kavramlar": [
+  {
+   "ad": "Problemi Adım Adım Çöz",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='10.0' width='92.0' height='22' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='60.0' y='25.7' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#1b2340'>1. harf ver</text><rect x='14.0' y='36.0' width='92.0' height='22' rx='6' fill='#c3a6ff' stroke='#1b2340' stroke-width='1.8'/><text x='60.0' y='51.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='11' fill='#1b2340'>2. denklemi kur</text><rect x='14.0' y='62.0' width='92.0' height='22' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='60.0' y='77.7' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#1b2340'>3. çöz</text><rect x='14.0' y='88.0' width='92.0' height='22' rx='6' fill='#57d68d' stroke='#1b2340' stroke-width='1.8'/><text x='60.0' y='103.7' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#1b2340'>4. kontrol et</text></svg>",
+   "aciklama": "Dört adım var: Bilinmeyene harf ver. Denklemi kur. Çöz. Bulduğunu problemde dene.",
+   "ek": "İki yelek için 2(x + 15) gram ip gitti, 30 gram arttı. Yumak 200 gramdı: 2(x + 15) + 30 = 200. (s. 121)",
+   "akilda": "Harf, denklem, çöz, dene",
+   "soru": {
+    "soru": "Bir problemi denklemle çözerken ilk iş hangisidir?",
+    "secenekler": [
+     "İşlemi yapıp sonucu bulmak",
+     "Bilinmeyene bir harf vermek",
+     "Cevabı kontrol etmek"
+    ],
+    "dogru": 1,
+    "ipucu": "Denklemi yazabilmek için önce neye ihtiyacın var?",
+    "aciklama": "Önce bilinmeyene harf veririz, sonra denklemi kurarız. (s. 121)"
+   }
+  },
+  {
+   "ad": "Toplamı Bilinen İki Sayı",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12.0' y='34.0' width='38.0' height='30' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='31.0' y='55.1' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#1b2340'>x</text><rect x='50.0' y='34.0' width='58.0' height='30' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='79.0' y='54.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>72 − x</text><path d='M12,78 v6 H108 v-6' stroke='#f2c14e' stroke-width='3' fill='none'/><text x='60.0' y='106.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f2c14e'>72</text></svg>",
+   "aciklama": "İki sayının toplamını biliyorsan birine x de. Öteki, toplamdan x çıkarılarak yazılır.",
+   "ek": "Toplam 72 kilogram. Biri x kilogramsa öteki 72 − x kilogramdır. (s. 128)",
+   "akilda": "Biri x, öteki toplam − x",
+   "soru": {
+    "soru": "30 kişilik sınıfta k kız var. Erkek sayısı hangisidir?",
+    "secenekler": [
+     "30 − k",
+     "k − 30",
+     "30 + k"
+    ],
+    "dogru": 0,
+    "ipucu": "10 kız olsaydı erkek sayısını nasıl bulurdun?",
+    "aciklama": "Toplamdan kızları çıkar: 30 − k. (s. 128)"
+   }
+  },
+  {
+   "ad": "Adet Çarpı Değer",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='20.0' width='40.0' height='28' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='34.0' y='39.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#1b2340'>4 kg</text><rect x='66.0' y='20.0' width='40.0' height='28' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='86.0' y='38.7' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#1b2340'>10 kg</text><text x='34.0' y='72.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#6fb3ff'>4 · a</text><text x='86.0' y='72.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#ffa94d'>10 · b</text><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f2c14e'>topla</text></svg>",
+   "aciklama": "Kaç tane olduğunu, bir tanesinin değeriyle çarp. Sonra çarpımları toplayıp verilen toplama eşitle.",
+   "ek": "11 videonun a tanesi 8, kalanı 13 dakika. Toplam 118 dakika: 8a + 13(11 − a) = 118. (s. 127)",
+   "akilda": "Adet · değer",
+   "cozum": {
+    "baslik": "Otoparktaki tekerlekler",
+    "problem": "Otomobil ve motosiklet toplam 20 araç, 64 tekerlek var. Kaç otomobil var?",
+    "adimlar": [
+     {
+      "metin": "Otomobile x de. Motosikleti yaz.",
+      "islem": "20 − x"
+     },
+     {
+      "metin": "Tekerlekleri yaz: 4'er ve 2'şer.",
+      "islem": "4x + 2(20 − x) = 64"
+     },
+     {
+      "metin": "Parantezi aç, sadeleştir.",
+      "islem": "2x + 40 = 64"
+     },
+     {
+      "metin": "Çöz.",
+      "islem": "2x = 24, x = 12"
+     }
+    ],
+    "sonuc": "12 otomobil, 8 motosiklet. Kontrol: 48 + 16 = 64."
+   },
+   "soru": {
+    "soru": "Bir kutuda 4 kilogramlık a tane paket var. Paketlerin toplam kütlesi kaç kilogramdır?",
+    "secenekler": [
+     "a + 4",
+     "a ÷ 4",
+     "4a"
+    ],
+    "dogru": 2,
+    "ipucu": "3 paket olsaydı kaç kilogram ederdi?",
+    "aciklama": "Adet çarpı bir paketin kütlesi: 4a. (s. 128)"
+   }
+  },
+  {
+   "ad": "Sonra Ne Oldu?",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='16.0' y='24.0' width='30.0' height='30' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='31.0' y='45.5' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#1b2340'>b</text><path d='M48.0,38.0 Q60.0,28.0 72.0,38.0' stroke='#f2c14e' stroke-width='2.8' fill='none' stroke-linecap='round'/><polygon points='72.0,38.0 65.1,36.6 69.4,31.5' fill='#f2c14e'/><rect x='74.0' y='24.0' width='38.0' height='30' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='93.0' y='43.7' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#1b2340'>b+10</text><text x='60.0' y='88.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f2c14e'>değişeni ekle</text></svg>",
+   "aciklama": "Problemde bir değişiklik olursa her ifadeyi yeniden yaz. Eklendiyse topla, verildiyse çıkar.",
+   "ek": "Berk'in b, Arda'nın 2b + 5 kartı var. İkisi de 10 kart ekleyince b + 10 ve 2b + 15 olur. (s. 128)",
+   "akilda": "Değişeni işle",
+   "soru": {
+    "soru": "Nil bugün y yaşında. 5 yıl sonra kaç yaşında olur?",
+    "secenekler": [
+     "5y",
+     "y + 5",
+     "y − 5"
+    ],
+    "dogru": 1,
+    "ipucu": "Her yıl yaşına kaç eklenir?",
+    "aciklama": "5 yılda 5 yaş eklenir: y + 5. (s. 128)"
+   }
+  },
+  {
+   "ad": "Soru Neyi İstiyor?",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='40.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#f5f6fa'>x = 5</text><text x='60.0' y='72.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f2c14e'>cevap x mi?</text><text x='60.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f2c14e'>11 − x mi?</text></svg>",
+   "aciklama": "x'i bulunca durma. Soruyu bir daha oku: Senden x mi isteniyor, başka bir şey mi?",
+   "ek": "Videolarda a = 5 çıktı, bu ders anlatım videosu. Soru ise soru çözüm videosunu istiyor: 11 − 5 = 6. (s. 127, 128)",
+   "akilda": "x cevap olmayabilir",
+   "soru": {
+    "soru": "Kısa kenar x, uzun kenar x + 4 cm. x = 6 bulduk. Soru uzun kenarı istiyor. Uzun kenar kaç cm?",
+    "cevap": "10",
+    "ipucu": "Uzun kenar hangi ifadeyle yazılmış?",
+    "aciklama": "6 + 4 = 10 cm. (s. 127, 128)",
+    "birim": "cm",
+    "yardim": {
+     "adimlar": [
+      "Bulduğun x, hangi kenar?",
+      "x + 4 ifadesinde x yerine 6 yaz."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Kaç Değer Sağlar?",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='34.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#57d68d'>tek değer</text><text x='60.0' y='66.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#6fb3ff'>her değer</text><text x='60.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#ff8f8f'>hiçbir değer</text></svg>",
+   "aciklama": "Çoğu denklemi tek bir değer sağlar. Bazılarını her değer sağlar, bazılarını hiçbir değer sağlamaz.",
+   "ek": "4x + 200 = 4x + 200 her x için doğrudur. 4x + 200 = 4x − 150 hiçbir x için doğru olmaz. (s. 129, 130)",
+   "akilda": "Tek, her, hiç",
+   "soru": {
+    "soru": "x + 3 = x + 3 denklemini hangi değerler sağlar?",
+    "secenekler": [
+     "Yalnız 3",
+     "Hiçbir değer",
+     "Her değer"
+    ],
+    "dogru": 2,
+    "ipucu": "x yerine birkaç farklı sayı dene.",
+    "aciklama": "İki taraf birbirinin aynısı, her x için doğru. (s. 129, 130)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Harf ver, denklemi kur, çöz, sonra dene.",
+  "Toplam belliyse biri x, öteki toplam − x olur.",
+  "Adet ile bir tanesinin değerini çarp.",
+  "Değişiklik olursa her ifadeyi yeniden yaz.",
+  "x'i bulunca soruyu bir daha oku.",
+  "Bir denklemi tek bir değer ya da her değer sağlayabilir. Bazı denklemleri hiçbir değer sağlamaz."
+ ],
+ "sorular": [
+  {
+   "soru": "Görseldeki araçta 4 ve 10 kilogramlık paketler var. Kaç tane 4 kilogramlık paket var?",
+   "cevap": "20",
+   "ipucu": "4 kilogramlıklara p de. 10 kilogramlıklar kaç tane olur?",
+   "aciklama": "4p + 10(30 − p) = 180, 300 − 6p = 180, p = 20. (s. 128)",
+   "kavram": "Adet Çarpı Değer",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='4 kilogramlık ve 10 kilogramlık paketler, 30 paket, 180 kilogram'><rect width='300' height='180' rx='16' fill='#1b2340'/><rect x='30' y='54' width='42' height='38' rx='5' fill='#6fb3ff'/><text x='51.0' y='79.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>4 kg</text><rect x='80' y='54' width='42' height='38' rx='5' fill='#6fb3ff'/><text x='101.0' y='79.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>4 kg</text><rect x='146' y='34' width='58' height='58' rx='5' fill='#ffa94d'/><text x='175.0' y='69.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#1b2340'>10 kg</text><rect x='212' y='34' width='58' height='58' rx='5' fill='#ffa94d'/><text x='241.0' y='69.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#1b2340'>10 kg</text><text x='150.0' y='126.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>30 paket</text><text x='150.0' y='156.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f2c14e'>toplam 180 kg</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "10 kilogramlık paket sayısı: 30 − p.",
+     "Kütleleri topla: 4p + 10(30 − p) = 180."
+    ]
+   }
+  },
+  {
+   "soru": "Görseldeki iki ipin toplam boyu 60 cm. Uzun ip, kısa ipin 3 katı. Kısa ip x cm ise hangi denklem doğru?",
+   "secenekler": [
+    "60 + x = 3x",
+    "60 − x = 3x",
+    "x − 60 = 3x"
+   ],
+   "dogru": 1,
+   "ipucu": "Uzun ipi iki yolla yaz: toplamdan ve kattan.",
+   "aciklama": "Uzun ip 60 − x ve aynı zamanda 3x. x = 15. (s. 128)",
+   "kavram": "Toplamı Bilinen İki Sayı",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Kısa ip x santimetre, uzun ip kısa ipin üç katı, toplam 60 santimetre'><rect width='300' height='180' rx='16' fill='#1b2340'/><path d='M40,56 h54' stroke='#6fb3ff' stroke-width='10' stroke-linecap='round'/><path d='M40,108 h162' stroke='#ffa94d' stroke-width='10' stroke-linecap='round'/><text x='67.0' y='38.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#6fb3ff'>x</text><text x='122.0' y='92.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#ffa94d'>uzun ip</text><text x='150.0' y='156.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f2c14e'>toplam 60 cm</text></svg>"
+  },
+  {
+   "soru": "Video süresi sosyal ağ süresinin 3 katı. Oyun süresi videodan 5 dakika az. Toplam 128 dakika. Sosyal ağa s dersek hangi denklem doğru?",
+   "secenekler": [
+    "s + 3s + (3s − 5) = 128",
+    "s + 3s + (s − 5) = 128",
+    "3s + (3s − 5) = 128"
+   ],
+   "dogru": 0,
+   "ipucu": "Kaç ayrı süre var? Her birini s ile yaz.",
+   "aciklama": "Sosyal ağ s, video 3s, oyun 3s − 5. 7s = 133, s = 19. (s. 121)",
+   "kavram": "Problemi Adım Adım Çöz"
+  },
+  {
+   "soru": "Ece'nin bir miktar parası var. 30 TL daha alınca parası ilk parasının 3 katı oldu. İlk parası kaç TL idi?",
+   "cevap": "15",
+   "ipucu": "Para arttıktan sonrasını iki yolla yaz.",
+   "aciklama": "e + 30 = 3e, 30 = 2e, e = 15. (s. 128)",
+   "kavram": "Sonra Ne Oldu?",
+   "birim": "TL",
+   "yardim": {
+    "adimlar": [
+     "İlk parasına e de. 30 TL alınca ne olur?",
+     "Aynı para, ilk paranın 3 katı."
+    ]
+   }
+  },
+  {
+   "soru": "Kumbarada 5 TL'lik ve 10 TL'lik toplam 18 banknot var. 5 TL'liklerin sayısına x dedik ve x = 11 bulduk. Kaç tane 10 TL'lik var?",
+   "cevap": "7",
+   "ipucu": "x neyin sayısıydı? Soru neyi soruyor?",
+   "aciklama": "18 − 11 = 7. (s. 127, 128)",
+   "kavram": "Soru Neyi İstiyor?",
+   "yardim": {
+    "adimlar": [
+     "11, 5 TL'liklerin sayısı.",
+     "Toplam 18 banknot var. Geriye kaç kalır?"
+    ]
+   }
+  },
+  {
+   "soru": "200 gramlık yumaktan iki eş yelek örüldü, 30 gram ip arttı. Bir yelekte x + 15 gram ip var ve x = 70 bulundu. Bir yelekte kaç gram ip var?",
+   "cevap": "85",
+   "ipucu": "Bir yelek hangi ifadeyle yazılmış?",
+   "aciklama": "x + 15 = 70 + 15 = 85. Kontrol: 85 + 85 + 30 = 200. (s. 121)",
+   "kavram": "Soru Neyi İstiyor?",
+   "yardim": {
+    "adimlar": [
+     "x bulundu ama soru yeleği soruyor.",
+     "x + 15 ifadesinde x yerine 70 yaz."
+    ]
+   }
+  },
+  {
+   "soru": "2x + 5 = 2x + 9 denklemini hangi değerler sağlar?",
+   "secenekler": [
+    "x = 4",
+    "Her değer",
+    "Hiçbir değer"
+   ],
+   "dogru": 2,
+   "ipucu": "İki taraftan 2x çıkar. Ne kaldı?",
+   "aciklama": "5 = 9 kalır, bu hiç doğru olmaz. (s. 130)",
+   "kavram": "Kaç Değer Sağlar?"
+  },
+  {
+   "soru": "Yemeğin kişi başı ücreti x TL. Dört arkadaş bir lokantada 4(x + 100) − 200 TL, ötekinde 4x + 200 TL ödüyor. Bu iki tutar x'in hangi değerleri için eşittir?",
+   "secenekler": [
+    "Her değer için",
+    "Yalnız 100 için",
+    "Hiçbir değer için"
+   ],
+   "dogru": 0,
+   "ipucu": "Parantezi aç ve ilk ifadeyi sadeleştir.",
+   "aciklama": "4x + 400 − 200 = 4x + 200. İki ifade aynı. (s. 129)",
+   "kavram": "Kaç Değer Sağlar?"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Toplamı Bilinen İki Sayı": {
+    "ara": {
+     "yer": "e",
+     "soru": "Biri t ise öteki nasıl yazılır? Dokun.",
+     "cumle": "Toplam 50 kalem: {t − 50} · {+50 − t} · {50 + t}"
+    }
+   },
+   "Sonra Ne Oldu?": {
+    "ara": {
+     "yer": "e",
+     "soru": "6 bilye verince elinde ne kalır? Dokun.",
+     "cumle": "Önce z bilye vardı: {z + 6} · {6z} · {+z − 6}"
+    }
+   },
+   "Kaç Değer Sağlar?": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangisini her değer sağlar? Dokun.",
+     "cumle": "Üç denklem: {+x + 1 = x + 1} · {x + 1 = 5} · {x = x + 2}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Toplam belliyse biri x, öteki {toplam − x|toplam + x} olur."
+   },
+   {
+    "i": 4,
+    "c": "x'i bulunca {soruyu|denklemi} bir daha oku."
+   }
+  ]
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "id": "u8k5",
+ "unite": "8. Tema: İşlemlerle Cebirsel Düşünme ve Değişimler",
+ "baslik": "Denklem Kurma",
+ "sayfalar": "s. 110–114",
+ "giris": "“3 katının 5 fazlası 20 ediyor.” Bu cümleyi matematikle yazabiliriz: 3n + 5 = 20. Problemleri böyle eşitliğe çevirmeyi öğreneceğiz. Çözmeyi sonraki konuya bırakıyoruz.",
+ "kavramlar": [
+  {
+   "ad": "Denklem",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='48.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='26' fill='#f5f6fa'>3a = 18</text><circle cx='41' cy='41' r='10.5' fill='none' stroke='#f2c14e' stroke-width='3'/><text x='60.0' y='80.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f2c14e'>harf var</text><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f2c14e'>eşittir var</text></svg>",
+   "aciklama": "İçinde en az bir bilinmeyen bulunan eşitliğe denklem denir.",
+   "ek": "3a = 18 bir denklemdir. 2x − 10 denklem değildir, çünkü eşittir işareti yok. (s. 111)",
+   "akilda": "Harf ve eşittir",
+   "soru": {
+    "soru": "Hangisi bir denklemdir?",
+    "secenekler": [
+     "2x − 9",
+     "4y + 1 = 13",
+     "15 = 20 − 5"
+    ],
+    "dogru": 1,
+    "ipucu": "İki şeyi birden ara: bir harf ve bir işaret.",
+    "aciklama": "4y + 1 = 13 hem harf hem eşittir içerir. (s. 111)"
+   }
+  },
+  {
+   "ad": "Bilinmeyeni Seçme",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='16.0' y='18.0' width='34.0' height='26' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='33.0' y='37.1' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#1b2340'>x</text><text x='84.0' y='37.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>hikâye</text><rect x='16.0' y='50.0' width='34.0' height='26' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='33.0' y='69.1' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#1b2340'>2x</text><text x='84.0' y='69.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>roman</text><rect x='12.0' y='82.0' width='48.0' height='26' rx='6' fill='#57d68d' stroke='#1b2340' stroke-width='1.8'/><text x='36.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#1b2340'>2x−15</text><text x='86.0' y='101.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>şiir</text></svg>",
+   "aciklama": "Problemde bilmediğimiz bir sayıya harf veririz. Ötekiler hangi sayıya göre anlatılıyorsa harfi ona vermek işi kolaylaştırır.",
+   "ek": "Roman sayısı hikâye kitaplarının 2 katı, şiir kitapları romanlardan 15 eksik. Hikâye x olsun: roman 2x, şiir 2x − 15. (s. 114)",
+   "akilda": "Ötekiler ona göre",
+   "soru": {
+    "soru": "Ayşe'nin parası Can'ın parasının 3 katı. Hangisine x demek daha kolay?",
+    "secenekler": [
+     "Ayşe'nin parasına",
+     "İkisinin toplamına",
+     "Can'ın parasına"
+    ],
+    "dogru": 2,
+    "ipucu": "“3 katı” sözü kimin parasına göre söylenmiş?",
+    "aciklama": "Can'ın parası x olursa Ayşe'nin parası 3x olur. (s. 114)"
+   }
+  },
+  {
+   "ad": "Sözü İfadeye Çevirme",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='38.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f5f6fa'>2 katından</text><text x='60.0' y='58.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f5f6fa'>100 eksik</text><text x='60.0' y='96.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#f2c14e'>2x − 100</text></svg>",
+   "aciklama": "“Fazlası” toplama, “eksiği” çıkarma, “katı” çarpma, “yarısı” bölmedir. Önce söylenen işlem önce yapılır. İlk işlem toplama ya da çıkarmaysa onu paranteze alırız.",
+   "ek": "Büyük bardak, küçük bardağın 2 katından 100 mL az alıyor: 2x − 100. “5 fazlasının 3 katı” ise 3(n + 5) olur. (s. 113)",
+   "akilda": "Önce söylenen önce",
+   "soru": {
+    "soru": "“a sayısının 4 katının 7 eksiği” nasıl yazılır?",
+    "secenekler": [
+     "4a − 7",
+     "4(a − 7)",
+     "7 − 4a"
+    ],
+    "dogru": 0,
+    "ipucu": "Sayıya ilk ne yapılıyor? Baştan oku.",
+    "aciklama": "Önce 4 katı: 4a. Sonra 7 eksiği: 4a − 7. (s. 113)"
+   }
+  },
+  {
+   "ad": "Eşitliği Kurma",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='16' y='16' width='40' height='84' fill='none' stroke='#f5f6fa' stroke-width='3'/><rect x='20.0' y='58.0' width='32.0' height='40' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='36.0' y='84.5' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#1b2340'>a</text><text x='36.0' y='44.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#ffa94d'>8</text><path d='M66,16 V100 M60,16 h12 M60,100 h12' stroke='#f2c14e' stroke-width='3'/><text x='92.0' y='64.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f2c14e'>28</text></svg>",
+   "aciklama": "Aynı büyüklüğü iki yolla yaz: bir kez harfli ifadeyle, bir kez sayıyla. Araya eşittir koy.",
+   "ek": "Bir kutunun üstünde 8 cm boşluk kalıyor. Rafın yüksekliği 28 cm. Kutu a cm ise a + 8 = 28. (s. 110)",
+   "akilda": "İki yol, bir eşittir",
+   "soru": {
+    "soru": "6 eş taş yan yana 90 cm ediyor. Bir taş t cm. Denklem hangisidir?",
+    "secenekler": [
+     "t + 6 = 90",
+     "6t = 90",
+     "t = 90 · 6"
+    ],
+    "dogru": 1,
+    "ipucu": "6 taşın toplam boyunu t ile yaz.",
+    "aciklama": "6 taşın boyu 6t, ölçüsü 90 cm: 6t = 90. (s. 110)"
+   }
+  },
+  {
+   "ad": "Toplamdan Denklem",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12.0' y='22.0' width='28.0' height='28' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='26.0' y='41.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>a</text><rect x='44.0' y='22.0' width='28.0' height='28' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='58.0' y='41.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>a</text><rect x='74.0' y='22.0' width='32.0' height='28' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='90.0' y='41.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>+3</text><text x='60.0' y='78.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f5f6fa'>a + (a + 3)</text><text x='60.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f2c14e'>= toplam</text></svg>",
+   "aciklama": "Her parçayı ayrı yaz. Hepsini topla ve verilen toplama eşitle.",
+   "ek": "Selin her gün bir önceki günden 100 metre fazla yürüyor: x, x + 100, x + 200. Üç günün toplamı 7650 metre. (s. 114)",
+   "akilda": "Yaz, topla, eşitle",
+   "cozum": {
+    "baslik": "Mert'in kelimeleri",
+    "problem": "Mert her gün bir önceki günden 3 kelime fazla öğrendi. Dört günde 54 kelime öğrendi. Denklemi kuralım.",
+    "adimlar": [
+     {
+      "metin": "İlk güne harf ver.",
+      "islem": "a"
+     },
+     {
+      "metin": "Öteki günleri yaz.",
+      "islem": "a + 3, a + 6, a + 9"
+     },
+     {
+      "metin": "Hepsini topla.",
+      "islem": "a + (a + 3) + (a + 6) + (a + 9)"
+     },
+     {
+      "metin": "Toplama eşitle.",
+      "islem": "… = 54"
+     }
+    ],
+    "sonuc": "a + (a + 3) + (a + 6) + (a + 9) = 54"
+   },
+   "soru": {
+    "soru": "Ela ilk gün p sayfa, ikinci gün 10 sayfa fazla okudu. İki günde 90 sayfa okudu. Denklem hangisidir?",
+    "secenekler": [
+     "p + 10 = 90",
+     "2p = 90 + 10",
+     "p + (p + 10) = 90"
+    ],
+    "dogru": 2,
+    "ipucu": "İki günün sayfalarını ayrı ayrı yaz, sonra topla.",
+    "aciklama": "İlk gün p, ikinci gün p + 10. Toplam 90. (s. 114)"
+   }
+  },
+  {
+   "ad": "İki Tarafta Bilinmeyen",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='50.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f5f6fa'>5x = 2x + 6</text><path d='M18,58 h22 M56,58 h20' stroke='#f2c14e' stroke-width='4' stroke-linecap='round'/><text x='60.0' y='92.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f2c14e'>iki yanda da x</text></svg>",
+   "aciklama": "Eşit olan iki büyüklük de harfle yazılabilir. O zaman eşitliğin iki tarafında da bilinmeyen olur.",
+   "ek": "20 küçük bardak 20x, 12 büyük bardak 12(2x − 100) mL. Miktarlar eşit: 20x = 12(2x − 100). (s. 113)",
+   "akilda": "İki yanda da harf",
+   "soru": {
+    "soru": "Elif'in 4k, Kaan'ın k + 9 bilyesi var. Sayılar eşit. Denklem hangisidir?",
+    "secenekler": [
+     "4k = k + 9",
+     "4k + k = 9",
+     "4k + 9 = k"
+    ],
+    "dogru": 0,
+    "ipucu": "Bir tarafa Elif'i, öteki tarafa Kaan'ı yaz.",
+    "aciklama": "İki sayı eşit: 4k = k + 9. (s. 113)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "İçinde bilinmeyen bulunan eşitliğe denklem denir.",
+  "Ötekiler hangi sayıya göre anlatılıyorsa harfi ona ver.",
+  "Sözde önce söylenen işlem önce yapılır.",
+  "Aynı büyüklüğü iki yolla yaz, araya eşittir koy.",
+  "Parçaları topla, verilen toplama eşitle.",
+  "Eşitliğin iki tarafında da bilinmeyen olabilir."
+ ],
+ "sorular": [
+  {
+   "soru": "18 = 21 − 3 neden denklem değildir?",
+   "secenekler": [
+    "Bilinmeyen yok.",
+    "Eşittir işareti yok.",
+    "İşlemin sonucu yanlış."
+   ],
+   "dogru": 0,
+   "ipucu": "Denklemde bulunması gereken iki şey neydi?",
+   "aciklama": "Eşitlik doğru ama içinde harf yok. (s. 111)",
+   "kavram": "Denklem"
+  },
+  {
+   "soru": "Hangisi denklem değildir?",
+   "secenekler": [
+    "−k = 5",
+    "a = 10",
+    "5 + x"
+   ],
+   "dogru": 2,
+   "ipucu": "Denklemde iki şey bulunmalı. Hangi şıkta biri eksik?",
+   "aciklama": "5 + x bir cebirsel ifadedir, eşitlik değildir. (s. 111)",
+   "kavram": "Denklem"
+  },
+  {
+   "soru": "Deniz'in ablası ondan 4 yaş büyük. Dedesinin yaşı, Deniz'in yaşının 6 katı. Hangisine x dersek ötekileri kolayca yazarız?",
+   "secenekler": [
+    "Dedenin yaşına",
+    "Deniz'in yaşına",
+    "Ablanın yaşına"
+   ],
+   "dogru": 1,
+   "ipucu": "İki cümlede de kimin yaşı geçiyor?",
+   "aciklama": "Deniz x olursa abla x + 4, dede 6x olur. (s. 114)",
+   "kavram": "Bilinmeyeni Seçme"
+  },
+  {
+   "soru": "Tam bilet, öğrenci biletinin 3 katından 50 TL eksik. Öğrenci bileti b TL ise tam bilet kaç TL?",
+   "secenekler": [
+    "3b − 50",
+    "3(b − 50)",
+    "50 − 3b"
+   ],
+   "dogru": 0,
+   "ipucu": "Öğrenci biletine ilk hangi işlem yapılıyor?",
+   "aciklama": "3 katı 3b, 50 eksiği 3b − 50. (s. 113, 117)",
+   "kavram": "Sözü İfadeye Çevirme"
+  },
+  {
+   "soru": "Görseldeki rafta iki eş kutu üst üste duruyor. Hangi denklem doğru?",
+   "secenekler": [
+    "2k = 50 + 10",
+    "k + 10 = 50",
+    "2k + 10 = 50"
+   ],
+   "dogru": 2,
+   "ipucu": "Aşağıdan yukarı say: kaç kutu, ne kadar boşluk?",
+   "aciklama": "İki kutu 2k, boşluk 10, rafın tamamı 50 cm. (s. 111)",
+   "kavram": "Eşitliği Kurma",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='50 santimetre yüksekliğinde rafta üst üste iki k kutusu ve 10 santimetre boşluk'><rect width='300' height='180' rx='16' fill='#1b2340'/><rect x='80' y='16' width='90' height='150' fill='none' stroke='#f5f6fa' stroke-width='4'/><rect x='95.0' y='104.0' width='60.0' height='60' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='125.0' y='142.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#1b2340'>k</text><rect x='95.0' y='44.0' width='60.0' height='60' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='125.0' y='82.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#1b2340'>k</text><text x='125.0' y='37.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#ffa94d'>10 cm</text><path d='M196,16 V166 M188,16 h16 M188,166 h16' stroke='#f2c14e' stroke-width='3'/><text x='240.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#f2c14e'>50 cm</text></svg>"
+  },
+  {
+   "soru": "Sıcaklık gündüze göre 7 °C azaldı ve −5 °C oldu. Gündüz sıcaklığı g ise denklem hangisidir?",
+   "secenekler": [
+    "g + 7 = −5",
+    "g − 7 = −5",
+    "7 − g = −5"
+   ],
+   "dogru": 1,
+   "ipucu": "g'den başla. Sıcaklığa ne oldu, sonunda kaç oldu?",
+   "aciklama": "g'den 7 azaldı, −5 oldu: g − 7 = −5. (s. 114)",
+   "kavram": "Eşitliği Kurma"
+  },
+  {
+   "soru": "Deniz her gün bir önceki günden 5 sayfa fazla okudu. Üç günde 75 sayfa okudu. İlk gün z sayfa okuduysa denklem hangisidir?",
+   "secenekler": [
+    "z + (z + 5) + (z + 10) = 75",
+    "z + (z + 5) + (z + 5) = 75",
+    "z + 10 = 75"
+   ],
+   "dogru": 0,
+   "ipucu": "Üçüncü gün, ilk günden kaç sayfa fazla okudu?",
+   "aciklama": "Günler z, z + 5, z + 10. Toplam 75. (s. 114)",
+   "kavram": "Toplamdan Denklem"
+  },
+  {
+   "soru": "Bir kalemin boyu 7x + 6 cm. Uç uca üç eş silginin boyu 3x cm. Kalem, silgilerden 8 cm uzun. Denklem hangisidir?",
+   "secenekler": [
+    "7x + 6 + 8 = 3x",
+    "7x + 6 = 3x − 8",
+    "7x + 6 = 3x + 8"
+   ],
+   "dogru": 2,
+   "ipucu": "Hangisi kısa? Eşit olmaları için kısa olana ne yaparsın?",
+   "aciklama": "Silgilere 8 cm eklenince kaleme eşit olur: 7x + 6 = 3x + 8. (s. 114)",
+   "kavram": "İki Tarafta Bilinmeyen"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Denklem": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi yazı bir denklem? Dokun.",
+     "cumle": "Üç yazı var: {7 − 2 = 5} · {+3y = 21} · {4a + 1}"
+    }
+   },
+   "Sözü İfadeye Çevirme": {
+    "ara": {
+     "yer": "e",
+     "soru": "Sayının 5 fazlasının 2 katı nasıl yazılır? Dokun.",
+     "cumle": "Sayı n olsun: {2n + 5} · {+2(n + 5)} · {n + 10}"
+    }
+   },
+   "Toplamdan Denklem": {
+    "ara": {
+     "yer": "e",
+     "soru": "İkinci günü gösteren parça hangisi? Dokun.",
+     "cumle": "İkinci gün 4 fazla: {k} + {+(k + 4)} = {30}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "İçinde bilinmeyen bulunan {eşitliğe|terime} denklem denir."
+   },
+   {
+    "i": 3,
+    "c": "Aynı büyüklüğü {iki|üç} yolla yaz, araya eşittir koy."
+   }
+  ]
+ }
+}

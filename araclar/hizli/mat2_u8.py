@@ -1,4 +1,4 @@
-"""⚡ Hızlı, animasyonsuz konu verisi: Matematik 2. dönem u8k1, u8k4 (27 Aralık 2026). Yaz: python3 -I araclar/hizli/uret.py mat2 u8k1 u8k4 (araclar/mat2/u8.py de çağırır)
+"""⚡ Hızlı, animasyonsuz konu verisi: Matematik 2. dönem u8k1, u8k4, u8k5, u8k8 (27–28 Aralık 2026). Yaz: python3 -I araclar/hizli/uret.py mat2 u8k1 u8k4 (araclar/mat2/u8.py de çağırır)
 Biçim: araclar/hizli/tr1.py. Örnekler bizimdir, kitaptan alınmadı."""
 KONU = {
  "u8k1": {
@@ -16,5 +16,21 @@ KONU = {
    "İşlem Önceliği": ("e", "Önce hangisini yaparız?", "9 − 2 · 3n işleminde: {9 − 2} · {+2 · 3n}"),
   },
   "hap": [(1, "Ortak çarpanı parantezin {dışına|içine} yaz."), (4, "Çarpma ve bölme, toplama ve çıkarmadan {önce|sonra} yapılır.")],
+ },
+ "u8k5": {
+  "ara": {
+   "Denklem": ("e", "Hangi yazı bir denklem?", "Üç yazı var: {7 − 2 = 5} · {+3y = 21} · {4a + 1}"),
+   "Sözü İfadeye Çevirme": ("e", "Sayının 5 fazlasının 2 katı nasıl yazılır?", "Sayı n olsun: {2n + 5} · {+2(n + 5)} · {n + 10}"),
+   "Toplamdan Denklem": ("e", "İkinci günü gösteren parça hangisi?", "İkinci gün 4 fazla: {k} + {+(k + 4)} = {30}"),
+  },
+  "hap": [(0, "İçinde bilinmeyen bulunan {eşitliğe|terime} denklem denir."), (3, "Aynı büyüklüğü {iki|üç} yolla yaz, araya eşittir koy.")],
+ },
+ "u8k8": {
+  "ara": {
+   "Toplamı Bilinen İki Sayı": ("e", "Biri t ise öteki nasıl yazılır?", "Toplam 50 kalem: {t − 50} · {+50 − t} · {50 + t}"),
+   "Sonra Ne Oldu?": ("e", "6 bilye verince elinde ne kalır?", "Önce z bilye vardı: {z + 6} · {6z} · {+z − 6}"),
+   "Kaç Değer Sağlar?": ("e", "Hangisini her değer sağlar?", "Üç denklem: {+x + 1 = x + 1} · {x + 1 = 5} · {x = x + 2}"),
+  },
+  "hap": [(1, "Toplam belliyse biri x, öteki {toplam − x|toplam + x} olur."), (4, "x'i bulunca {soruyu|denklemi} bir daha oku.")],
  },
 }

@@ -1,0 +1,261 @@
+{
+ "id": "u8k7",
+ "unite": "8. Tema: İşlemlerle Cebirsel Düşünme ve Değişimler",
+ "baslik": "İki Tarafta Bilinmeyen ve Kesirli Denklem",
+ "sayfalar": "s. 122–126",
+ "giris": "Bazen x eşitliğin iki tarafında da olur: 3x + 2 = x + 10. Bazen de x'in altında bir payda bulunur. İkisinde de yaptığımız aynı: dengeyi koruyup x'i yalnız bırakmak.",
+ "kavramlar": [
+  {
+   "ad": "Harfliler Bir Tarafa",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='40.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>7x = 4x + 9</text><rect x='12.0' y='62.0' width='42.0' height='32' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='33.0' y='84.8' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#1b2340'>3x</text><text x='62.0' y='84.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>=</text><rect x='72.0' y='62.0' width='34.0' height='32' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='89.0' y='84.8' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#1b2340'>9</text></svg>",
+   "aciklama": "İki tarafta da bilinmeyen varsa harfli terimleri bir tarafta, sayıları öteki tarafta toplarız. Hangi tarafı seçtiğin sonucu değiştirmez.",
+   "ek": "4x + 6 = 10x denkleminde x'leri sağda toplayabiliriz: 6 = 10x − 4x, yani 6 = 6x ve x = 1. (s. 123)",
+   "akilda": "Harfliler bir yana",
+   "soru": {
+    "soru": "9x = 5x + 8 denkleminde x'li terimler solda toplanınca hangisi olur?",
+    "secenekler": [
+     "14x = 8",
+     "4x = 8",
+     "4x = −8"
+    ],
+    "dogru": 1,
+    "ipucu": "Sağ tarafta x kalmasın. İki taraftan ne çıkarırız?",
+    "aciklama": "9x − 5x = 8, yani 4x = 8. (s. 123)"
+   }
+  },
+  {
+   "ad": "İşaret Değiştirerek Geçer",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='62.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f5f6fa'>5x = 12 − x</text><path d='M100.0,46.0 Q69.0,18.0 38.0,46.0' stroke='#f2c14e' stroke-width='2.8' fill='none' stroke-linecap='round'/><polygon points='38.0,46.0 40.3,39.4 44.8,44.4' fill='#f2c14e'/><text x='66.0' y='26.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f2c14e'>+x</text><text x='60.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f2c14e'>5x + x = 12</text></svg>",
+   "aciklama": "Toplanan ya da çıkarılan bir terim öteki tarafa geçince işareti değişir. Çünkü iki tarafa aynı işlemi yapıyoruz. Harfin önündeki çarpan böyle geçmez, ona böleriz.",
+   "ek": "9 + 4x = 24 − x denkleminde −x sola +x, 9 sağa −9 olarak geçer: 4x + x = 24 − 9. (s. 123)",
+   "akilda": "Karşıda işaret değişir",
+   "soru": {
+    "soru": "8 + 3x = 20 − x denkleminde −x sola nasıl geçer?",
+    "secenekler": [
+     "−x olarak",
+     "+x olarak",
+     "20x olarak"
+    ],
+    "dogru": 1,
+    "ipucu": "Sağ tarafta x kalmasın diye iki tarafa ne ekleriz?",
+    "aciklama": "+x olarak geçer: 3x + x = 20 − 8. (s. 123)"
+   }
+  },
+  {
+   "ad": "Önce Parantezi Aç",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='36.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>4(a − 3)</text><text x='60.0' y='60.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#9aa3bf'>↓</text><text x='60.0' y='92.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='23' fill='#f2c14e'>4a − 12</text></svg>",
+   "aciklama": "Parantez varsa önce dağıtırız. Sonra terimleri taraflara ayırırız.",
+   "ek": "4(a − 3) = 3(a + 1) → 4a − 12 = 3a + 3 → a = 15. (s. 123)",
+   "akilda": "Aç, ayır, çöz",
+   "cozum": {
+    "baslik": "Adım adım çöz",
+    "problem": "2(y + 5) = 6y − 2 denklemini çözelim.",
+    "adimlar": [
+     {
+      "metin": "Parantezi aç.",
+      "islem": "2y + 10 = 6y − 2"
+     },
+     {
+      "metin": "Harflileri sağda, sayıları solda topla.",
+      "islem": "10 + 2 = 6y − 2y"
+     },
+     {
+      "metin": "Sadeleştir.",
+      "islem": "12 = 4y"
+     },
+     {
+      "metin": "4'e böl.",
+      "islem": "y = 3"
+     }
+    ],
+    "sonuc": "y = 3. Kontrol: 2 · 8 = 16 ve 6 · 3 − 2 = 16."
+   },
+   "soru": {
+    "soru": "3(x − 2) = x + 4 denkleminde ilk adım hangisidir?",
+    "secenekler": [
+     "3x − 6 = x + 4",
+     "3x − 2 = x + 4",
+     "x − 6 = x + 4"
+    ],
+    "dogru": 0,
+    "ipucu": "Dıştaki 3 içeride kaç terimle çarpılır?",
+    "aciklama": "3 · x = 3x ve 3 · 2 = 6. (s. 123)"
+   }
+  },
+  {
+   "ad": "Kesirli Denklem",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='40.0' y='35.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#f5f6fa'>x</text><path d='M29.8,42 h20.3' stroke='#f5f6fa' stroke-width='2.4' stroke-linecap='round'/><text x='40.0' y='63.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#f5f6fa'>2</text><text x='78.0' y='51.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#f5f6fa'>= 11</text><text x='60.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f2c14e'>x = 11 · 2</text></svg>",
+   "aciklama": "Payda, bölme demektir. Bölmenin tersi çarpmadır. Harfli kesir yalnız kalınca iki tarafı paydayla çarparız.",
+   "ek": "[[x/2]] − 4 = 7 için önce 4 ekle: [[x/2]] = 11. Sonra 2 ile çarp: x = 22. (s. 124)",
+   "akilda": "Payda ile çarp",
+   "soru": {
+    "soru": "[[x/5]] = 6 ise x kaçtır?",
+    "cevap": "30",
+    "ipucu": "x, 5'e bölünmüş ve 6 çıkmış. Geri dön.",
+    "aciklama": "İki tarafı 5 ile çarp: x = 30. (s. 124)",
+    "yardim": {
+     "adimlar": [
+      "Kesir çizgisi hangi işlemi anlatır?",
+      "O işlemin tersini 6'ya uygula."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Hepsi Bölünüyorsa",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='44.0' y='35.9' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f5f6fa'>k − 4</text><path d='M16.0,42 h56.0' stroke='#f5f6fa' stroke-width='2.1' stroke-linecap='round'/><text x='44.0' y='60.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f5f6fa'>2</text><text x='94.0' y='50.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f5f6fa'>= 7</text><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f2c14e'>önce · 2</text></svg>",
+   "aciklama": "Kesir çizgisinin üstünde bir toplama ya da çıkarma varsa hepsi bölünüyor demektir. O zaman önce iki tarafı paydayla çarparız.",
+   "ek": "[[(k − 4)/2]] = 7 → k − 4 = 14 → k = 18. (s. 124)",
+   "akilda": "Önce paydayla çarp",
+   "soru": {
+    "soru": "[[(p + 1)/4]] = 3 denkleminde önce ne yaparız?",
+    "secenekler": [
+     "İki taraftan 1 çıkarırız.",
+     "İki tarafı 4'e böleriz.",
+     "İki tarafı 4 ile çarparız."
+    ],
+    "dogru": 2,
+    "ipucu": "4'e bölünen yalnız p mi, yoksa p + 1'in hepsi mi?",
+    "aciklama": "4 ile çarpınca p + 1 = 12, sonra p = 11. (s. 124)"
+   }
+  },
+  {
+   "ad": "Paydaları Yok Et",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='26.0' y='29.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#6fb3ff'>x</text><path d='M14.0,36 h24.0' stroke='#6fb3ff' stroke-width='2.2' stroke-linecap='round'/><text x='26.0' y='55.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#6fb3ff'>3</text><text x='46.0' y='43.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f5f6fa'>+</text><text x='66.0' y='29.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#57d68d'>x</text><path d='M54.0,36 h24.0' stroke='#57d68d' stroke-width='2.2' stroke-linecap='round'/><text x='66.0' y='55.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#57d68d'>5</text><text x='97.0' y='43.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#ff8f8f'>· 15</text><text x='60.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#f2c14e'>5x + 3x</text></svg>",
+   "aciklama": "İki farklı payda varsa iki tarafı paydaların ortak katıyla çarparız. Böylece paydalar gider.",
+   "ek": "[[x/3]] + [[x/5]] = 48 denklemini 15 ile çarp: 5x + 3x = 720. 8x = 720, x = 90. (s. 125)",
+   "akilda": "Ortak katla çarp",
+   "soru": {
+    "soru": "[[x/2]] + [[x/5]] = 14 denkleminde paydaları yok eden en küçük çarpan kaçtır?",
+    "cevap": "10",
+    "ipucu": "Hem 2'nin hem 5'in katı olan en küçük sayı kaç?",
+    "aciklama": "2 ile 5'in en küçük ortak katı 10. (s. 125)",
+    "yardim": {
+     "adimlar": [
+      "5'in katlarını sırayla say.",
+      "Hangisi 2'ye de bölünüyor?"
+     ]
+    }
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Harfli terimleri bir tarafta, sayıları öteki tarafta topla.",
+  "Öteki tarafa geçen terimin işareti değişir.",
+  "Parantez varsa önce dağıt.",
+  "Payda bölme demektir, tersi çarpmadır.",
+  "Bir tarafın hepsi bölünüyorsa önce paydayla çarp.",
+  "Farklı paydaları, ortak katla çarparak yok et."
+ ],
+ "sorular": [
+  {
+   "soru": "Görseldeki terazi dengede. Bir kutu kaç kilogramdır?",
+   "cevap": "5",
+   "ipucu": "İki kefeden de aynı sayıda kutu al.",
+   "aciklama": "4x + 1 = 2x + 11, 2x = 10, x = 5. (s. 123)",
+   "kavram": "Harfliler Bir Tarafa",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Dengede terazi: solda dört kutu ve 1 kilogram, sağda iki kutu ve 11 kilogram'><rect width='300' height='180' rx='16' fill='#1b2340'/><path d='M12.0,112 H144.0 L126.0,126 H30.0 Z' fill='#8fa0cc'/><path d='M156.0,112 H288.0 L270.0,126 H174.0 Z' fill='#8fa0cc'/><path d='M78,128 H222' stroke='#c9d2ea' stroke-width='6' stroke-linecap='round'/><path d='M150.0,128 V156 M124.0,158 H176.0' stroke='#c9d2ea' stroke-width='7' stroke-linecap='round'/><rect x='16.0' y='88.0' width='24.0' height='24' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='28.0' y='105.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>x</text><rect x='42.0' y='88.0' width='24.0' height='24' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='54.0' y='105.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>x</text><rect x='68.0' y='88.0' width='24.0' height='24' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='80.0' y='105.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>x</text><rect x='94.0' y='88.0' width='24.0' height='24' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='106.0' y='105.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>x</text><rect x='121.0' y='88.0' width='20.0' height='24' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='131.0' y='105.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#1b2340'>1</text><rect x='164.0' y='88.0' width='24.0' height='24' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='176.0' y='105.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>x</text><rect x='190.0' y='88.0' width='24.0' height='24' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='202.0' y='105.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>x</text><rect x='222.0' y='74.0' width='50.0' height='38' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='247.0' y='99.8' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#1b2340'>11</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "İki kefeden de ikişer kutu al. Ne kaldı?",
+     "Sonra iki kefeden 1 kilogram al."
+    ]
+   }
+  },
+  {
+   "soru": "Can 6x = 2x + 20 için “8x = 20” yazdı. Neyi yanlış yaptı?",
+   "secenekler": [
+    "20'yi sola geçirmeyi unuttu.",
+    "6x'i ikiye bölmedi.",
+    "2x'i geçirirken işaretini değiştirmedi."
+   ],
+   "dogru": 2,
+   "ipucu": "Can 2x'i sola nasıl yazmış?",
+   "aciklama": "6x − 2x = 20 olmalıydı: 4x = 20, x = 5. (s. 123)",
+   "kavram": "İşaret Değiştirerek Geçer"
+  },
+  {
+   "soru": "10 − 2a = a + 1 denkleminde a'lı terimler sağda toplanınca hangisi olur?",
+   "secenekler": [
+    "10 − 1 = a + 2a",
+    "10 + 1 = a − 2a",
+    "10 − 1 = a − 2a"
+   ],
+   "dogru": 0,
+   "ipucu": "Hangi iki terim taraf değiştirdi?",
+   "aciklama": "−2a sağa +2a, 1 sola −1 olarak geçer. 9 = 3a, a = 3. (s. 123)",
+   "kavram": "İşaret Değiştirerek Geçer"
+  },
+  {
+   "soru": "5(y − 1) = 3y + 9 ise y kaçtır?",
+   "cevap": "7",
+   "ipucu": "Önce parantezden kurtul.",
+   "aciklama": "5y − 5 = 3y + 9, 2y = 14, y = 7. (s. 123)",
+   "kavram": "Önce Parantezi Aç",
+   "yardim": {
+    "adimlar": [
+     "5'i içerideki iki terimle de çarp.",
+     "y'leri solda, sayıları sağda topla."
+    ]
+   }
+  },
+  {
+   "soru": "Bir sayının üçte birinin 2 fazlası 6 ediyor. Bu sayı kaçtır?",
+   "cevap": "12",
+   "ipucu": "Denklemi yaz: önce üçte biri, sonra 2 fazlası.",
+   "aciklama": "[[x/3]] + 2 = 6, [[x/3]] = 4, x = 12. (s. 124)",
+   "kavram": "Kesirli Denklem",
+   "yardim": {
+    "adimlar": [
+     "Önce hangi sayıyı yok edersin?",
+     "Kalan kesri paydasıyla çarp."
+    ]
+   }
+  },
+  {
+   "soru": "“Bir sayının 5 eksiğinin yarısı 8 ediyor.” Hangi denklem bu cümleyi anlatır?",
+   "secenekler": [
+    "[[n/2]] − 5 = 8",
+    "[[(n − 5)/2]] = 8",
+    "2(n − 5) = 8"
+   ],
+   "dogru": 1,
+   "ipucu": "Yarısı alınan şey yalnız sayı mı?",
+   "aciklama": "Önce 5 eksiliyor, sonra hepsinin yarısı alınıyor: [[(n − 5)/2]] = 8. (s. 124)",
+   "kavram": "Hepsi Bölünüyorsa"
+  },
+  {
+   "soru": "[[x/4]] + [[x/6]] = 10 denkleminde iki tarafı hangi sayıyla çarparsak iki payda da gider?",
+   "secenekler": [
+    "10",
+    "4",
+    "12"
+   ],
+   "dogru": 2,
+   "ipucu": "Seçtiğin sayı 4'e de 6'ya da bölünmeli.",
+   "aciklama": "12, hem 4'ün hem 6'nın katıdır: 3x + 2x = 120, x = 24. (s. 125)",
+   "kavram": "Paydaları Yok Et"
+  },
+  {
+   "soru": "[[x/3]] − 5 = 2 denkleminde hangi yol daha kolaydır?",
+   "secenekler": [
+    "Önce iki tarafa 5 eklemek",
+    "Önce iki tarafa 2 eklemek",
+    "Önce iki tarafı 5'e bölmek"
+   ],
+   "dogru": 0,
+   "ipucu": "Kesir tek başına kalsın istiyoruz.",
+   "aciklama": "5 ekleyince [[x/3]] = 7 kalır, x = 21. (s. 124)",
+   "kavram": "Kesirli Denklem"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

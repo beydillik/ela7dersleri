@@ -88,7 +88,7 @@ def denetle(kod, konu, V):
         if not m or not 2 <= len(m[2].split("|")) <= 3: h.append(f"hap {x.get('i')}: tek boşluk, 2–3 seçenek olmalı"); continue
         if not 0 <= x["i"] < len(kd["akildaKalsin"]) or m[1] + m[2].split("|")[0] + m[3] != kd["akildaKalsin"][x["i"]]: h.append(f"hap {x['i']}: akildaKalsin ile aynı değil")
     for ad_ in adlar:
-        if ad_ not in kk: h.append(f"kart karesi yok: {ad_}")
+        if ad_ not in kk and ad_ not in (V.get("karesiz") or []): h.append(f"kart karesi yok: {ad_}")   # karesiz: animasyonda karşılığı olmayan kavram kendi çizimiyle kalır
     for ad_, k in kk.items():
         yer = f"kart '{ad_}'"
         if ad_ not in adlar: h.append(f"{yer}: konuda böyle kavram yok"); continue

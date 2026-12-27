@@ -369,3 +369,11 @@ Ela'nın baştan çalışma sırası: önce tam sayı hattı u1k1 → u1k3 → u
 - **Teşhis:** `gizli` (gizli 1'i saymadı), `isaret`, `hepsi` (farklı harfi de kattı), `islem`, `carp`, `yarim`, `birles`, `hesap`. Kayıt gelince önce `gizli` ve `hepsi` sayısına bak.
 - **Motor:** `q.eksi` → birimli tuş takımında eksi tuşu açık kalır.
 - **Test:** `python3 araclar/beceri/test_beceri_harf.py [--resim klasör]`.
+
+## Matematik 2. dönem: "Sözden ifadeye" (u8k5) ve "Terazi" (u8k6) (27 Aralık 2026)
+- **Yer:** `mat2/ders.json` → `{id: "soz", once: "u8k5"}`, `{id: "terazi", once: "u8k6"}`; adres `mat2/#beceri-soz`, `mat2/#beceri-terazi`. Yeniden önerilen ilk dönem becerisi: `payda` (u8k7).
+- **Sözden ifadeye, seviyeler:** 1 Tek sözü çevir · 2 İki söz arka arkaya · 3 Hangisi önce? ve denklem (parantezli + denklem + iki söz). Üretici `szTurUret`. Teşhis: `ters` (5 − n yerine n − 5), `yon` (fazlası ile eksiği karıştı), `kat`, `islem`, `sira` (parantez).
+- **Terazi, seviyeler:** 1 Ters işlemi seç · 2 Tek adımda çöz · 3 İki adımda çöz (yarım çözüm, sonuç negatif olabilir). Üretici `trTurUret`. Teşhis: `ayni` (ters işlem yerine aynı işlem), `tek` (tek tarafa uyguladı), `islem`, `yarim`, `isaret`, `hesap`.
+- **Kayıt gelince** önce `sira` (Sözden ifadeye) ile `ayni` ve `tek` (Terazi) sayısına bak.
+- **Test:** `python3 araclar/beceri/test_beceri_denklem.py [--resim klasör]`.
+- **Yeniden değerlendirme (Blok 6 sonu):** 7–9. bloklar için yeni beceri önerilmedi; ilk dönemin `carpma` becerisi u8k10, `us` becerisi u9k1 önünde yeniden önerilir. Ela'nın 2. dönem kaydı henüz yok; kayıt gelince tekrar bakılır.
