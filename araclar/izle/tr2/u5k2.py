@@ -75,11 +75,11 @@ IZLE = {
          "sor": {"soru": "Temiz defter sözünde temiz kelimesinin görevi nedir?", "secenekler": ["Zarf", "Sıfat"], "dogru": 1, "ipucu": "Defter bir iş mi, bir varlık mı, düşün."}},
     ],
     "kartlar": {
-        "Zarf Nedir?": {"bolum": 0, "kadar": 3, "vurgu": ["k-hizli"], "klip": [1, 3]},
-        "Durum Zarfı": {"bolum": 1, "kadar": 2, "vurgu": ["a-bis"], "klip": [0, 2]},
-        "Durum Zarfının Kalıpları": {"bolum": 1, "kadar": 4, "vurgu": ["b-ses"], "klip": [3, 5]},
-        "Zaman Zarfı": {"bolum": 2, "kadar": 1, "vurgu": ["a-saat"], "klip": [0, 2]},
-        "Kelime Grubu Olan Zarf": {"bolum": 2, "kadar": 4, "vurgu": ["c-gir"], "klip": [3, 5]},
-        "Zarf mı, Sıfat mı?": {"bolum": 3, "kadar": 4, "vurgu": ["ok1", "ok2"], "klip": [1, 4]},
+        "Zarf Nedir?": {"bolum": 0, "kadar": 4, "vurgu": ["k-hizli"], "klip": [1, 3]},
+        "Durum Zarfı": {"bolum": 1, "kadar": 3, "vurgu": ["a-bis"], "klip": [0, 2]},
+        "Durum Zarfının Kalıpları": {"bolum": 1, "kadar": 5, "vurgu": ["b-ses"], "klip": [3, 5]},
+        "Zaman Zarfı": {"bolum": 2, "kadar": 2, "vurgu": ["a-saat"], "klip": [0, 2]},
+        "Kelime Grubu Olan Zarf": {"bolum": 2, "kadar": 5, "vurgu": ["c-gir"], "klip": [3, 5]},
+        "Zarf mı, Sıfat mı?": {"bolum": 3, "kadar": 5, "vurgu": ["ok1", "ok2"], "klip": [1, 4]},
     },
 }

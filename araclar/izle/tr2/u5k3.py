@@ -68,11 +68,11 @@ IZLE = {
          "sor": {"soru": "“Tramvayla rahatlıkla ulaşırsın.” Rahatlıkla kelimesi hangi zarftır?", "secenekler": ["Miktar zarfı", "Durum zarfı"], "dogru": 1, "ipucu": "Kutulardaki soruları fiile tek tek sor."}},
     ],
     "kartlar": {
-        "Miktar Zarfı": {"bolum": 0, "kadar": 2, "vurgu": ["l-az", "l-cok"], "klip": [0, 2]},
-        "Zarfı Güçlendiren Zarf": {"bolum": 0, "kadar": 4, "vurgu": ["k-cok"], "klip": [3, 5]},
-        "Yer-Yön Zarfı": {"bolum": 1, "kadar": 1, "vurgu": [], "klip": [0, 2]},
-        "Ek Alan Yön Kelimesi": {"bolum": 1, "kadar": 4, "vurgu": ["e-yuk"], "klip": [4, 5]},
-        "Soru Zarfı": {"bolum": 2, "kadar": 3, "vurgu": ["s-zaman", "s-nasil", "s-neden"], "klip": [0, 3]},
-        "Türü Bulma Yolu": {"bolum": 3, "kadar": 4, "vurgu": ["t-miktar"], "klip": [0, 4]},
+        "Miktar Zarfı": {"bolum": 0, "kadar": 3, "vurgu": ["l-az", "l-cok"], "klip": [0, 2]},
+        "Zarfı Güçlendiren Zarf": {"bolum": 0, "kadar": 5, "vurgu": ["k-cok"], "klip": [3, 5]},
+        "Yer-Yön Zarfı": {"bolum": 1, "kadar": 2, "vurgu": [], "klip": [0, 2]},
+        "Ek Alan Yön Kelimesi": {"bolum": 1, "kadar": 5, "vurgu": ["e-yuk"], "klip": [4, 5]},
+        "Soru Zarfı": {"bolum": 2, "kadar": 4, "vurgu": ["s-zaman", "s-nasil", "s-neden"], "klip": [0, 3]},
+        "Türü Bulma Yolu": {"bolum": 3, "kadar": 5, "vurgu": ["t-miktar"], "klip": [0, 4]},
     },
 }

@@ -1,0 +1,340 @@
+{
+ "id": "u6k2",
+ "unite": "6. Tema: Hak ve Sorumluluklar",
+ "baslik": "İkilemelerin Cümleye Kattığı Anlam",
+ "sayfalar": "s. 126, 163",
+ "giris": "“Uzun uzun anlattı.” ile “anlattı.” aynı şey mi? İkilemeler cümleye yeni bir anlam katar. Bu konuda her ikilemenin ne anlattığını öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Zar Zor",
+   "renk": "#c0453f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(42 88) scale(1)'><g transform='translate(0 0) scale(1.3)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><rect x='62' y='46' width='42' height='42' rx='4' fill='#c98f4a' stroke='#fff' stroke-width='2'/><path d='M26,34 q-6,-8 0,-14 M56,30 q6,-8 0,-14' stroke='#5ec4ff' stroke-width='3' fill='none' stroke-linecap='round'/><text x='60' y='108' text-anchor='middle' fill='#ffd166' font-size='15' font-weight='700'>güçlükle</text></svg>",
+   "aciklama": "“Zar zor”, bir işin güçlükle yapıldığını anlatır.",
+   "ek": "“Bazı insanlar ihtiyaçlarına zar zor ulaştığı için bu durumu düzeltmek hepimizin sorumluluğudur.” (kitap dışı açıklama)",
+   "akilda": "Çok zorlanarak",
+   "soru": {
+    "soru": "“Ağır kutuyu zar zor kaldırdı.” Bu cümleden ne anlarız?",
+    "secenekler": [
+     "Kutuyu kaldırırken zorlandığını",
+     "Kutuyu hiç kaldırmadığını",
+     "Kutuyu her gün kaldırdığını"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "“Zar zor”, güçlükle demektir. (s. 126; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Uzun Uzun ve Yavaş Yavaş",
+   "renk": "#2f7fb8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(36 46) scale(0.85)'><circle r='30' fill='#fff' stroke='#1b2340' stroke-width='3'/><circle cx='0.0' cy='-24.0' r='1.8' fill='#1b2340'/><circle cx='12.0' cy='-20.8' r='1.8' fill='#1b2340'/><circle cx='20.8' cy='-12.0' r='1.8' fill='#1b2340'/><circle cx='24.0' cy='-0.0' r='1.8' fill='#1b2340'/><circle cx='20.8' cy='12.0' r='1.8' fill='#1b2340'/><circle cx='12.0' cy='20.8' r='1.8' fill='#1b2340'/><circle cx='0.0' cy='24.0' r='1.8' fill='#1b2340'/><circle cx='-12.0' cy='20.8' r='1.8' fill='#1b2340'/><circle cx='-20.8' cy='12.0' r='1.8' fill='#1b2340'/><circle cx='-24.0' cy='0.0' r='1.8' fill='#1b2340'/><circle cx='-20.8' cy='-12.0' r='1.8' fill='#1b2340'/><circle cx='-12.0' cy='-20.8' r='1.8' fill='#1b2340'/><path d='M0,0 L13.0,7.5' stroke='#c0392b' stroke-width='4.5' stroke-linecap='round'/><path d='M0,0 L0.0,-21.0' stroke='#1b2340' stroke-width='3.5' stroke-linecap='round'/></g><path d='M66,64 h34' stroke='#8ff0c0' stroke-width='5' stroke-linecap='round' stroke-dasharray='2 9'/><ellipse cx='84' cy='46' rx='15' ry='10' fill='#2f9e6e' stroke='#fff'/><circle cx='102' cy='46' r='5' fill='#7be0a0'/><path d='M76,55 v7 M92,55 v7' stroke='#7be0a0' stroke-width='4'/><text x='60' y='94' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>ne kadar sürdü?</text><text x='60' y='111' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>hangi hızda?</text></svg>",
+   "aciklama": "“Uzun uzun”, işin çok zaman ayırarak yapıldığını anlatır. “Yavaş yavaş” ise işin ağır ağır, azar azar olduğunu anlatır.",
+   "ek": "Sözleşmeyi uzun uzun inceledik. Toplumlar çocukları yavaş yavaş anlamaya başlıyor. (kitap dışı açıklama)",
+   "akilda": "Süre başka, hız başka",
+   "soru": {
+    "soru": "“Karlar (  ) eridi.” Azar azar eridiğini anlatmak için hangisi gelir?",
+    "secenekler": [
+     "zar zor",
+     "yavaş yavaş",
+     "karış karış"
+    ],
+    "dogru": 1,
+    "ipucu": "İki ikilemeden hangisi azar azar olmayı anlatıyordu?",
+    "aciklama": "“Yavaş yavaş”, işin azar azar olduğunu anlatır. (s. 126; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Zaman Zaman ve Sık Sık",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='16' y='30' width='10' height='16' rx='2' fill='#5c6480'/><rect x='16' y='62' width='10' height='16' rx='2' fill='#ffd166'/><rect x='29' y='30' width='10' height='16' rx='2' fill='#ffd166'/><rect x='29' y='62' width='10' height='16' rx='2' fill='#ffd166'/><rect x='42' y='30' width='10' height='16' rx='2' fill='#5c6480'/><rect x='42' y='62' width='10' height='16' rx='2' fill='#ffd166'/><rect x='55' y='30' width='10' height='16' rx='2' fill='#5c6480'/><rect x='55' y='62' width='10' height='16' rx='2' fill='#5c6480'/><rect x='68' y='30' width='10' height='16' rx='2' fill='#5c6480'/><rect x='68' y='62' width='10' height='16' rx='2' fill='#ffd166'/><rect x='81' y='30' width='10' height='16' rx='2' fill='#ffd166'/><rect x='81' y='62' width='10' height='16' rx='2' fill='#ffd166'/><rect x='94' y='30' width='10' height='16' rx='2' fill='#5c6480'/><rect x='94' y='62' width='10' height='16' rx='2' fill='#ffd166'/><text x='60' y='24' text-anchor='middle' fill='#fff' font-size='12' font-weight='700'>zaman zaman</text><text x='60' y='58' text-anchor='middle' fill='#fff' font-size='12' font-weight='700'>sık sık</text><text x='60' y='106' text-anchor='middle' fill='#ffd166' font-size='15' font-weight='700'>kaç kez?</text></svg>",
+   "aciklama": "“Zaman zaman”, arada bir demektir. “Sık sık” ise bir işin çok kez yapıldığını anlatır.",
+   "ek": "Yöneticiler, çocukları dinlemek için zaman zaman toplantılar düzenliyor. (kitap dışı açıklama)",
+   "akilda": "Seyrek mi, çok mu?",
+   "soru": {
+    "soru": "Hangi cümlede yüzme işi en çok tekrarlanır?",
+    "secenekler": [
+     "Zaman zaman yüzer.",
+     "Yılda bir yüzer.",
+     "Sık sık yüzer."
+    ],
+    "dogru": 2,
+    "ipucu": "İki ikilemenin farkını hatırla.",
+    "aciklama": "“Sık sık”, bir işin çok kez yapıldığını anlatır. (s. 126, 163; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Karış Karış",
+   "renk": "#7a5ce0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='16' y='18' width='88' height='62' rx='6' fill='#2f9e6e' stroke='#fff' stroke-width='2'/><path d='M24,30 H96 V44 H24 V58 H96 V70 H30' stroke='#ffd166' stroke-width='4' fill='none' stroke-dasharray='7 5' stroke-linejoin='round'/><text x='60' y='106' text-anchor='middle' fill='#ffd166' font-size='15' font-weight='700'>her köşesini</text></svg>",
+   "aciklama": "“Karış karış”, bir yerin her köşesini anlatır.",
+   "ek": "Çocuk hakları için ülkemizi karış karış dolaşmalıyız. (kitap dışı açıklama)",
+   "akilda": "Hiç yer atlamadan",
+   "soru": {
+    "soru": "“Dedem ormanı karış karış bilir.” Ne anlarız?",
+    "secenekler": [
+     "Ormanın her yerini tanıdığını",
+     "Ormana hiç gitmediğini",
+     "Ormanın küçük olduğunu"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "“Karış karış”, her köşesiyle demektir. (s. 126; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Eninde Sonunda",
+   "renk": "#d9822b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M12,78 Q30,30 50,66 T86,50' stroke='#8fd0ff' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M94,74 V20 L112,29 L94,38' stroke='#fff' stroke-width='3' fill='#e0565b'/><text x='60' y='106' text-anchor='middle' fill='#ffd166' font-size='14' font-weight='700'>kesin olacak</text></svg>",
+   "aciklama": "“Eninde sonunda”, bir şeyin geç de olsa kesinlikle olacağını anlatır.",
+   "ek": "Çocuklar için verdiğimiz mücadele eninde sonunda başarıya ulaşacak. (kitap dışı açıklama)",
+   "akilda": "Geç de olsa mutlaka",
+   "soru": {
+    "soru": "“Eninde sonunda öğreneceksin.” diyen kişi ne düşünüyor?",
+    "secenekler": [
+     "Öğreneceğinden emindir",
+     "Öğrenemeyeceğini sanıyor",
+     "Çoktan öğrendiğini biliyor"
+    ],
+    "dogru": 0,
+    "ipucu": "Bu söz umut mu veriyor, şüphe mi bildiriyor?",
+    "aciklama": "“Eninde sonunda”, kesinlik bildirir. (s. 126; örnek bizim)"
+   }
+  },
+  {
+   "ad": "İleri Geri ve Aşağı Yukarı",
+   "renk": "#c2487f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M60,34 L98.0,34.0' stroke='#ffd166' stroke-width='5' stroke-linecap='round'/><path d='M104,34 L94.3,39.3 L94.3,28.7 Z' fill='#ffd166'/><path d='M60,34 L22.0,34.0' stroke='#ffd166' stroke-width='5' stroke-linecap='round'/><path d='M16,34 L25.7,28.7 L25.7,39.3 Z' fill='#ffd166'/><text x='60' y='66' text-anchor='middle' fill='#8ff0c0' font-size='22' font-weight='700'>≈ 100</text><text x='60' y='90' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>yön mü,</text><text x='60' y='107' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>yaklaşık mı?</text></svg>",
+   "aciklama": "“İleri geri”, bir ileri bir geri hareketi anlatır. “Aşağı yukarı” ise yaklaşık demektir.",
+   "ek": "Çizgiler üzerinde ileri geri hareket ediyordu. Aşağı yukarı yüz kişi geldi. (kitap dışı açıklama)",
+   "akilda": "Zıt kelimeler yan yana",
+   "soru": {
+    "soru": "“Yol aşağı yukarı iki saat sürer.” Bu cümlede anlatılan nedir?",
+    "secenekler": [
+     "Yolun inişli çıkışlı olduğu",
+     "Sürenin yaklaşık olduğu",
+     "Sürenin tam iki saat olduğu"
+    ],
+    "dogru": 1,
+    "ipucu": "İki ikilemenin anlamını sırayla hatırla.",
+    "aciklama": "“Aşağı yukarı” burada yaklaşık demektir. (s. 126; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Akın Akın ve Tıklım Tıklım",
+   "renk": "#1f9e8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(24 52) scale(1)'><g transform='translate(0 0) scale(0.72)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(46 48) scale(1)'><g transform='translate(0 0) scale(0.72)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(68 52) scale(1)'><g transform='translate(0 0) scale(0.72)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(92 48) scale(1)'><g transform='translate(0 0) scale(0.72)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#7a5ce0' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(34 84) scale(1)'><g transform='translate(0 0) scale(0.72)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#ffb03a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(58 82) scale(1)'><g transform='translate(0 0) scale(0.72)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#29a3a3' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(82 84) scale(1)'><g transform='translate(0 0) scale(0.72)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><text x='60' y='108' text-anchor='middle' fill='#ffd166' font-size='14' font-weight='700'>çok kalabalık</text></svg>",
+   "aciklama": "“Akın akın”, kalabalıkların art arda geldiğini anlatır. “Tıklım tıklım” ise bir yerin çok dolu olduğunu anlatır.",
+   "ek": "Çocuklar bayrama akın akın geldi. Salon tıklım tıklım doldu. (kitap dışı açıklama)",
+   "akilda": "Gelen çok, yer dolu",
+   "soru": {
+    "soru": "Otobüsün çok dolu olduğunu hangi cümle anlatır?",
+    "secenekler": [
+     "Otobüs yavaş yavaş ilerledi.",
+     "Otobüs zaman zaman gecikti.",
+     "Otobüs tıklım tıklımdı."
+    ],
+    "dogru": 2,
+    "ipucu": "Dolu bir yeri anlatan ikilemeyi hatırla.",
+    "aciklama": "“Tıklım tıklım”, bir yerin çok dolu olduğunu anlatır. (s. 163; örnek bizim)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "İkilemeler cümlenin anlamını güçlendirir.",
+  "“Zar zor”, güçlükle demektir.",
+  "“Zaman zaman”, arada bir demektir.",
+  "“Karış karış”, bir yerin her köşesini anlatır.",
+  "“Eninde sonunda”, kesinlik bildirir.",
+  "“Aşağı yukarı”, yaklaşık demektir."
+ ],
+ "sorular": [
+  {
+   "soru": "“Kedi, dikenli telin altından (  ) geçti.” Zorlandığını anlatmak için hangisi uygundur?",
+   "secenekler": [
+    "sık sık",
+    "zar zor",
+    "akın akın"
+   ],
+   "dogru": 1,
+   "ipucu": "Her ikilemeyi cümlede dene, anlamını düşün.",
+   "aciklama": "Zorlanarak yapılan işi “zar zor” anlatır. (s. 126; örnek bizim)",
+   "kavram": "Zar Zor"
+  },
+  {
+   "soru": "“Annem mektubu uzun uzun okudu.” cümlesinden “uzun uzun” çıkarsa ne kaybolur?",
+   "secenekler": [
+    "Mektubu kimin okuduğu",
+    "Ne okunduğu",
+    "Okumaya çok zaman ayırdığı"
+   ],
+   "dogru": 2,
+   "ipucu": "İkilemeyi çıkar, cümleyi yeniden oku.",
+   "aciklama": "“Uzun uzun”, işe ayrılan zamanı anlatır. (s. 126; örnek bizim)",
+   "kavram": "Uzun Uzun ve Yavaş Yavaş"
+  },
+  {
+   "metinBaslik": "Dedemin Oyuncakları",
+   "metin": [
+    "Dedem tahtadan oyuncak yapar.",
+    "Zaman zaman bize uğrar, yeni oyuncaklar getirir.",
+    "Geçen sefer küçük bir tren yapmıştı.",
+    "Trenin tekerlekleri gerçekten dönüyordu."
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Dedenin eve geldiğini anlatan cümleyi ara.",
+   "serit": "Dedenin gelişini anlatan ikileme",
+   "soru": "Metne göre hangisi doğrudur?",
+   "secenekler": [
+    "Dede bazı günler geliyor.",
+    "Dede çocuklarla aynı evde yaşıyor.",
+    "Dede artık hiç gelmiyor."
+   ],
+   "dogru": 0,
+   "ipucu": "Dedenin gelişini anlatan cümleyi ara.",
+   "aciklama": "“Zaman zaman uğrar” sözü, bazı günler geldiğini gösterir. (s. 126; metin bizim)",
+   "kavram": "Zaman Zaman ve Sık Sık",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Metne uyan cümleyi istiyor.",
+     "Anahtar kelime: metne göre.",
+     "Kanıt: Dedenin gelişini anlatan cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metindeki ikileme buna uyuyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "“Kaybolan köpeği bulmak için mahalleyi (  ) aradık.” Boşluğa hangisi en uygundur?",
+   "secenekler": [
+    "eninde sonunda",
+    "karış karış",
+    "tıklım tıklım"
+   ],
+   "dogru": 1,
+   "ipucu": "Arama işinin nasıl yapıldığını düşün.",
+   "aciklama": "Her köşeye bakıldığını “karış karış” anlatır. (s. 126; örnek bizim)",
+   "kavram": "Karış Karış"
+  },
+  {
+   "soru": "“Merak etme, kaybolan kalemin (  ) ortaya çıkar.” Boşluğa hangisi uygundur?",
+   "secenekler": [
+    "zar zor",
+    "karış karış",
+    "eninde sonunda"
+   ],
+   "dogru": 2,
+   "ipucu": "Konuşan kişi arkadaşına nasıl bir güven veriyor?",
+   "aciklama": "“Eninde sonunda”, geç de olsa mutlaka demektir. (s. 126; örnek bizim)",
+   "kavram": "Eninde Sonunda"
+  },
+  {
+   "soru": "Hangi cümlede “aşağı yukarı” yer ve yön anlatır?",
+   "secenekler": [
+    "Asansör aşağı yukarı gidip geliyor.",
+    "Aşağı yukarı on yaşındaydım.",
+    "Aşağı yukarı bir kilo elma aldık."
+   ],
+   "dogru": 0,
+   "ipucu": "Sözün yerine “yaklaşık” koyup dene.",
+   "aciklama": "Asansörün hareket yönü anlatılıyor; öbürleri yaklaşık anlamındadır. (s. 126; örnek bizim)",
+   "kavram": "İleri Geri ve Aşağı Yukarı"
+  },
+  {
+   "metinBaslik": "Okul Tiyatrosu",
+   "metin": [
+    "Aylarca çalıştık, oyunumuzu sonunda sergiledik.",
+    "Perde açılınca kalbim hızla çarptı.",
+    "Salon tıklım tıklımdı.",
+    "Oyun bitince herkes ayağa kalktı."
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Salon sözünün geçtiği cümleyi ara.",
+   "serit": "Salonu anlatan ikileme",
+   "soru": "Tiyatroya geç gelen bir seyirci neyle karşılaşırdı?",
+   "secenekler": [
+    "Boş sıralarla",
+    "Oturacak yer olmamasıyla",
+    "Kapalı kapıyla"
+   ],
+   "dogru": 1,
+   "ipucu": "Salondan söz eden cümleyi ara.",
+   "aciklama": "“Tıklım tıklım”, salonda boş yer kalmadığını anlatır. (s. 163; metin bizim)",
+   "kavram": "Akın Akın ve Tıklım Tıklım",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Geç gelenin salonda ne göreceğini istiyor.",
+     "Anahtar kelime: geç gelen.",
+     "Kanıt: Salonu anlatan cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Salonu anlatan ikileme buna uyuyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "“Bebek salıncakta (  ) sallanıyor.” Boşluğa hangisi uygundur?",
+   "secenekler": [
+    "eninde sonunda",
+    "ileri geri",
+    "tıklım tıklım"
+   ],
+   "dogru": 1,
+   "ipucu": "Salıncağın nasıl hareket ettiğini gözünde canlandır.",
+   "aciklama": "“İleri geri”, bir ileri bir geri hareketi anlatır. (s. 126; örnek bizim)",
+   "kavram": "İleri Geri ve Aşağı Yukarı"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Zar Zor": {
+    "ek": "“Bazı insanlar ihtiyaçlarına zar zor ulaştığı için bu durumu düzeltmek hepimizin sorumluluğudur.”",
+    "ara": {
+     "yer": "e",
+     "soru": "İşin güçlükle yapıldığını hangisi söylüyor? Dokun.",
+     "cumle": "{Çocuk} {büyük valizi} {+zar zor} {taşıdı.}"
+    }
+   },
+   "Uzun Uzun ve Yavaş Yavaş": {
+    "ek": "Sözleşmeyi uzun uzun inceledik. Toplumlar çocukları yavaş yavaş anlamaya başlıyor."
+   },
+   "Zaman Zaman ve Sık Sık": {
+    "ek": "Yöneticiler, çocukları dinlemek için zaman zaman toplantılar düzenliyor."
+   },
+   "Karış Karış": {
+    "ek": "Çocuk hakları için ülkemizi karış karış dolaşmalıyız.",
+    "ara": {
+     "yer": "e",
+     "soru": "Hiçbir yerin atlanmadığını hangisi anlatıyor? Dokun.",
+     "cumle": "{Çocuklar} {kumsalı} {+karış karış} {gezdi.}"
+    }
+   },
+   "Eninde Sonunda": {
+    "ek": "Çocuklar için verdiğimiz mücadele eninde sonunda başarıya ulaşacak."
+   },
+   "İleri Geri ve Aşağı Yukarı": {
+    "ek": "Çizgiler üzerinde ileri geri hareket ediyordu. Aşağı yukarı yüz kişi geldi."
+   },
+   "Akın Akın ve Tıklım Tıklım": {
+    "ek": "Çocuklar bayrama akın akın geldi. Salon tıklım tıklım doldu.",
+    "ara": {
+     "yer": "e",
+     "soru": "Kalabalığın art arda gelişini hangisi anlatıyor? Dokun.",
+     "cumle": "{Turistler} {müzeye} {+akın akın} {geldi.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "“Zaman zaman”, {arada bir|her gün} demektir."
+   },
+   {
+    "i": 5,
+    "c": "“Aşağı yukarı”, {yaklaşık|tam} demektir."
+   }
+  ]
+ }
+}

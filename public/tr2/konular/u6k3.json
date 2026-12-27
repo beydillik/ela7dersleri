@@ -1,0 +1,340 @@
+{
+ "id": "u6k3",
+ "unite": "6. Tema: Hak ve Sorumluluklar",
+ "baslik": "Sınırlama Bildiren Sözler",
+ "sayfalar": "s. 127",
+ "giris": "“Bana kalem ver.” ile “Bana yalnızca kalem ver.” aynı şeyi mi istiyor? Bazı sözler anlatılanı sınırlar. Bu konuda bu sözleri ve ekleri tanıyacağız.",
+ "kavramlar": [
+  {
+   "ad": "Sınırlama Nedir?",
+   "renk": "#c0453f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='28' cy='24' r='7' fill='#5c6480'/><circle cx='28' cy='46' r='7' fill='#5c6480'/><circle cx='28' cy='68' r='7' fill='#5c6480'/><circle cx='60' cy='24' r='7' fill='#5c6480'/><circle cx='60' cy='46' r='7' fill='#ffd166'/><circle cx='60' cy='68' r='7' fill='#5c6480'/><circle cx='92' cy='24' r='7' fill='#5c6480'/><circle cx='92' cy='46' r='7' fill='#5c6480'/><circle cx='92' cy='68' r='7' fill='#5c6480'/><circle cx='60' cy='46' r='14' fill='none' stroke='#ff8a5a' stroke-width='4'/><text x='60' y='106' text-anchor='middle' fill='#fff' font-size='12' font-weight='700'>bu, başkası değil</text></svg>",
+   "aciklama": "Bir sözün anlamını daraltmaya sınırlama denir. Söylediğimiz şeyin dışında kalanları ayırırız.",
+   "ek": "“Elma aldım.” derken başka şeyler de almış olabilirim. “Yalnızca elma aldım.” derken başka şey almadığımı söylerim. (kitap dışı tanım)",
+   "akilda": "Gerisi dışarıda kalır",
+   "soru": {
+    "soru": "“Yalnızca Ali geldi.” cümlesinden ne anlarız?",
+    "secenekler": [
+     "Ali'den başka kimse gelmedi.",
+     "Ali ile Can geldi.",
+     "Ali gelmedi."
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesindeki elma örneğini hatırla.",
+    "aciklama": "“Yalnızca”, Ali'nin dışındakileri ayırır. (s. 127; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Sadece, Yalnız, Yalnızca",
+   "renk": "#2f7fb8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='20.0' y='13' width='80' height='26' rx='5' fill='#3b6fc4'/><text x='60' y='31' text-anchor='middle' fill='#fff' font-size='15' font-weight='700'>sadece</text><rect x='20.0' y='43' width='80' height='26' rx='5' fill='#b8661a'/><text x='60' y='61' text-anchor='middle' fill='#fff' font-size='15' font-weight='700'>yalnız</text><rect x='14.0' y='73' width='92' height='26' rx='5' fill='#2f7a5a'/><text x='60' y='91' text-anchor='middle' fill='#fff' font-size='15' font-weight='700'>yalnızca</text><text x='60' y='113' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>aynı görev</text></svg>",
+   "aciklama": "Sınırlama bildirirken bu üç söz birbirinin yerine kullanılabilir. Hepsi “başkası değil” anlamı katar.",
+   "ek": "Adil kişi karar verirken yalnızca gerçeği dikkate alır. (kitap dışı açıklama)",
+   "akilda": "Üç söz, bir anlam",
+   "soru": {
+    "soru": "“Sadece su içerim.” ile aynı anlama gelen cümle hangisidir?",
+    "secenekler": [
+     "Hemen su içerim.",
+     "Bazen su içerim.",
+     "Yalnız su içerim."
+    ],
+    "dogru": 2,
+    "ipucu": "Kartta adı geçen üç sözü hatırla.",
+    "aciklama": "“Sadece” ile “yalnız” burada aynı görevi yapar. (s. 127; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Sırf",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 82) scale(1.3)'><rect x='-15' y='-22' width='10' height='17' rx='3' fill='#e0565b' stroke='#1b2340' stroke-width='.8'/><g transform='translate(0 0) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(9 -4) scale(0.42)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#ffd166' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g></g><path d='M56,60 L76.0,60.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M82,60 L72.3,65.3 L72.3,54.7 Z' fill='#ffd166'/><g transform='translate(98 60) scale(1)'><g transform='translate(0 0) scale(0.9)'><path d='M0,10 C-22,-6 -12,-22 0,-11 C12,-22 22,-6 0,10 Z' fill='#ff5c7a' stroke='#1b2340' stroke-width='1.3'/></g></g><text x='60' y='106' text-anchor='middle' fill='#ffd166' font-size='15' font-weight='700'>tek sebep</text></svg>",
+   "aciklama": "“Sırf” sözü de sınırlar. Çoğu zaman bir işin tek sebebini gösterir.",
+   "ek": "Sırf seni görmek için geldim. Başka bir sebep yok. (kitap dışı açıklama)",
+   "akilda": "Başka neden yok",
+   "soru": {
+    "soru": "“Sırf merak ettiği için kutuyu açtı.” Kutuyu neden açmış?",
+    "secenekler": [
+     "Merakından",
+     "Annesi istediği için",
+     "Kutu ağır olduğu için"
+    ],
+    "dogru": 0,
+    "ipucu": "“Sırf” sözünden hemen sonra gelen kısmı oku.",
+    "aciklama": "“Sırf”, tek sebebin merak olduğunu gösterir. (s. 127; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Ancak ve Fakat",
+   "renk": "#7a5ce0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 56) scale(1.1)'><circle cx='-20' cy='-13' r='13' fill='none' stroke='#fff' stroke-width='3.5'/><circle cx='22' cy='-13' r='13' fill='none' stroke='#fff' stroke-width='3.5'/><path d='M-20,-13 L-6,-32 H14 L2,-13 H-20 M-6,-32 L2,-13 M22,-13 L13,-38 h8 M-12,-36 h12' stroke='#ffd166' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><path d='M22,72 H98' stroke='#ff8a5a' stroke-width='5' stroke-dasharray='8 6'/><text x='60' y='94' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>izin var ama</text><text x='60' y='111' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>bir şartla</text></svg>",
+   "aciklama": "“Ancak”, “en fazla” ya da “yalnız” anlamına gelebilir. “Ancak” ve “fakat” bir işe şart da koyabilir.",
+   "ek": "Bu asansöre ancak dört kişi binebilir. Bisiklete binebilirsin fakat kaskını tak. (kitap dışı açıklama)",
+   "akilda": "Dur çizgisi koyar",
+   "soru": {
+    "soru": "“Çantaya ancak üç kitap sığar.” Dördüncü kitap ne olur?",
+    "secenekler": [
+     "Rahatça girer.",
+     "Sığmaz.",
+     "Kaybolur."
+    ],
+    "dogru": 1,
+    "ipucu": "“Ancak” sözü burada hangi anlama geliyor?",
+    "aciklama": "“Ancak” burada en fazla demektir: En çok üç kitap sığar. (s. 127; örnek bizim)"
+   }
+  },
+  {
+   "ad": "-a Kadar, -a Dek, -a Değin",
+   "renk": "#d9822b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M14,50 H92' stroke='#8fd0ff' stroke-width='6' stroke-linecap='round'/><path d='M96,26 V74' stroke='#ff8a5a' stroke-width='7' stroke-linecap='round'/><circle cx='18' cy='50' r='7' fill='#ffd166'/><text x='60' y='98' text-anchor='middle' fill='#fff' font-size='12' font-weight='700'>nerede, ne zaman</text><text x='60' y='113' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>bitiyor?</text></svg>",
+   "aciklama": "Bu üç yapı, bir işin nerede ya da ne zaman bittiğini gösterir. Anlamları aynıdır.",
+   "ek": "Aydoldu, konuşmanın sonuna kadar dikkatini kaybetmedi. (kitap dışı açıklama)",
+   "akilda": "Bitiş noktasını gösterir",
+   "soru": {
+    "soru": "“Akşama dek çalıştık.” Çalışma ne zaman bitmiş?",
+    "secenekler": [
+     "Sabahleyin",
+     "Öğleyin",
+     "Akşam"
+    ],
+    "dogru": 2,
+    "ipucu": "“Dek” sözünden önceki kelimeye bak.",
+    "aciklama": "“-a dek”, bitiş zamanını gösterir: akşam. (s. 127; örnek bizim)"
+   }
+  },
+  {
+   "ad": "-mak Üzere",
+   "renk": "#c2487f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(30 62) scale(1.2)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#4f7cff' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><path d='M52,50 L70.0,50.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M76,50 L66.3,55.3 L66.3,44.7 Z' fill='#ffd166'/><g transform='translate(96 76) scale(0.5)'><path d='M-26,-34 L-40,-22 M26,-34 L40,-46 M-11,-4 V8 M11,-4 V8' stroke='#1b2340' stroke-width='4.5' stroke-linecap='round'/><rect x='-27' y='-70' width='54' height='68' rx='4' fill='#2f9e6e' stroke='#1b2340' stroke-width='1.6'/><path d='M27,-66 h6 v62 h-6' fill='#fff7e0' stroke='#1b2340' stroke-width='1.2'/><path d='M-20,-70 V-2' stroke='#7c2f1c' stroke-width='2.5'/><g transform='translate(3 -42) scale(1)'><circle cx='-9' cy='0' r='3' fill='#1b2340'/><circle cx='9' cy='0' r='3' fill='#1b2340'/><path d='M-8,9 Q0,16 8,9' stroke='#1b2340' stroke-width='2.6' fill='none' stroke-linecap='round'/></g></g><text x='60' y='98' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>hangi amaçla?</text></svg>",
+   "aciklama": "“-mak üzere”, bir işin hangi amaçla yapıldığını gösterir.",
+   "ek": "Hükümdar, adaletin anlamını anlatmak üzere Aydoldu'yu huzuruna çağırdı. Bazen “şartıyla” demektir: Akşam getirmek üzere topu aldım. (kitap dışı açıklama)",
+   "akilda": "Ne için?",
+   "soru": {
+    "soru": "“Kitap almak üzere çıktı.” Bu kişi neden çıkmış?",
+    "secenekler": [
+     "Yürüyüş yapmak için",
+     "Kitap almak için",
+     "Arkadaşını görmek için"
+    ],
+    "dogru": 1,
+    "ipucu": "“Üzere” sözünden önceki kısmı oku.",
+    "aciklama": "“Almak üzere”, çıkma işinin amacını gösterir. (s. 127; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Artık, Bundan Sonra",
+   "renk": "#1f9e8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M10,52 H52' stroke='#5c6480' stroke-width='6' stroke-dasharray='6 7'/><path d='M62,52 L102.0,52.0' stroke='#8ff0c0' stroke-width='6' stroke-linecap='round'/><path d='M108,52 L98.3,57.3 L98.3,46.7 Z' fill='#8ff0c0'/><path d='M58,26 V78' stroke='#ffd166' stroke-width='6' stroke-linecap='round'/><text x='60' y='98' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>eski   |   yeni</text><text x='60' y='114' text-anchor='middle' fill='#ffd166' font-size='12' font-weight='700'>başlangıç</text></svg>",
+   "aciklama": "Bu sözler, yeni bir durumun başladığı zamanı gösterir. Eskisi biter, yenisi başlar.",
+   "ek": "Aydoldu artık doğruluk yolundan ayrılmamaya karar verdi. (kitap dışı açıklama)",
+   "akilda": "Eski bitti, yeni geldi",
+   "soru": {
+    "soru": "“Bundan sonra erken kalkacağım.” Bu kişi daha önce nasıldı?",
+    "secenekler": [
+     "Erken kalkıyordu.",
+     "Hiç uyumuyordu.",
+     "Erken kalkmıyordu."
+    ],
+    "dogru": 2,
+    "ipucu": "Bu söz bir değişikliği mi haber veriyor?",
+    "aciklama": "“Bundan sonra”, yeni bir alışkanlığın başladığını gösterir. (s. 127; örnek bizim)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Sınırlama, bir sözün anlamını daraltır.",
+  "“Sadece”, “yalnız” ve “yalnızca” aynı görevi yapar.",
+  "“Sırf” çoğu zaman tek sebebi gösterir.",
+  "“-a kadar”, bir işin bittiği yeri ya da zamanı gösterir.",
+  "“-mak üzere”, bir işin amacını gösterir.",
+  "“Artık”, yeni bir durumun başladığını gösterir."
+ ],
+ "sorular": [
+  {
+   "soru": "Hangi cümlede sınırlama vardır?",
+   "secenekler": [
+    "Bahçede çiçekler açtı.",
+    "Çiçekleri dün suladık.",
+    "Bahçede yalnız güller açtı."
+   ],
+   "dogru": 2,
+   "ipucu": "Hangi cümle bazı şeyleri dışarıda bırakıyor?",
+   "aciklama": "“Yalnız”, güllerden başka çiçek açmadığını anlatır. (s. 127; örnek bizim)",
+   "kavram": "Sadece, Yalnız, Yalnızca"
+  },
+  {
+   "soru": "“Doğru insan (  ) sözlerinde değil davranışlarında da dürüst olur.” Boşluğa hangisi gelir?",
+   "secenekler": [
+    "sadece",
+    "artık",
+    "fakat"
+   ],
+   "dogru": 0,
+   "ipucu": "Her sözü boşlukta dene, cümleyi baştan oku.",
+   "aciklama": "“Sadece sözlerinde değil”: dürüstlük yalnız sözle sınırlı kalmaz. (s. 127)",
+   "kavram": "Sadece, Yalnız, Yalnızca"
+  },
+  {
+   "metinBaslik": "Ödünç Kitap",
+   "metin": [
+    "Kütüphaneden bir gezi kitabı aldım.",
+    "Görevli “Kitap sende ancak on beş gün kalabilir.” dedi.",
+    "Kitabı her akşam okudum.",
+    "Süre dolmadan geri götürdüm."
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Görevlinin konuştuğu cümleyi ara.",
+   "serit": "Süreyi sınırlayan söz",
+   "soru": "Metindeki kütüphane kitabı ne kadar süre evde kalabilir?",
+   "secenekler": [
+    "En az on beş gün",
+    "En fazla on beş gün",
+    "İstediğimiz kadar"
+   ],
+   "dogru": 1,
+   "ipucu": "Görevlinin süreyi söylediği cümleyi ara.",
+   "aciklama": "“Ancak on beş gün”, en fazla on beş gün demektir. (s. 127; metin bizim)",
+   "kavram": "Ancak ve Fakat",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Kitabın en çok kaç gün kalacağını istiyor.",
+     "Anahtar kelime: ne kadar süre.",
+     "Kanıt: Süre bildiren cümleyi bul.",
+     "Şıkları ele: Her şık için sor: “Ancak” sözü bu süreye izin veriyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "“Köprüye kadar yürüdük.” ile aynı anlamdaki cümle hangisidir?",
+   "secenekler": [
+    "Köprüden sonra yürüdük.",
+    "Köprünün üstünde yürüdük.",
+    "Köprüye değin yürüdük."
+   ],
+   "dogru": 2,
+   "ipucu": "Bitiş noktasını gösteren üç yapıyı hatırla.",
+   "aciklama": "“-a kadar”, “-a dek” ve “-a değin” aynı anlamdadır. (s. 127; örnek bizim)",
+   "kavram": "-a Kadar, -a Dek, -a Değin"
+  },
+  {
+   "soru": "Hangi cümle, oynamanın tek nedenini söylüyor?",
+   "secenekler": [
+    "Sırf kardeşi gülsün diye oynadı.",
+    "Kardeşi gülsün, kendi de eğlensin diye oynadı.",
+    "Kardeşiyle akşama kadar oynadı."
+   ],
+   "dogru": 0,
+   "ipucu": "Her cümlede kaç neden var, say.",
+   "aciklama": "“Sırf kardeşi gülsün diye”: Başka sebep yok. (s. 127; örnek bizim)",
+   "kavram": "Sırf"
+  },
+  {
+   "metinBaslik": "Ece'nin Sabahları",
+   "metin": [
+    "Ece her sabah okula yürüyerek gider.",
+    "Eski yolunda çok araba vardı.",
+    "Artık parkın içinden yürüyor.",
+    "Yolda kuş seslerini dinliyor."
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Yeni durumu haber veren cümleyi ara.",
+   "serit": "Yeni durumu başlatan söz",
+   "soru": "Ece okula giderken neyi değiştirmiş?",
+   "secenekler": [
+    "Çantasını",
+    "Yürüdüğü yolu",
+    "Arkadaşlarını"
+   ],
+   "dogru": 1,
+   "ipucu": "Yeni bir durumun başladığını söyleyen cümleyi ara.",
+   "aciklama": "“Artık parkın içinden yürüyor.” cümlesi yeni yolu anlatır. (s. 127; metin bizim)",
+   "kavram": "Artık, Bundan Sonra",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Ece'nin değiştirdiği şeyi istiyor.",
+     "Anahtar kelime: değiştirmiş.",
+     "Kanıt: Yeni bir durumun başladığı cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metinde eskisi ve yenisi anlatılıyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "“Yarın ödemek (  ) borç para aldı.” Boşluğa hangisi gelir?",
+   "secenekler": [
+    "dek",
+    "üzere",
+    "sırf"
+   ],
+   "dogru": 1,
+   "ipucu": "Boşluktan önceki kelimenin ekine bak.",
+   "aciklama": "“Ödemek üzere” burada ödeme şartıyla demektir. (s. 127; örnek bizim)",
+   "kavram": "-mak Üzere"
+  },
+  {
+   "soru": "“Bilgisayarı kullanabilirsin fakat (  ).” Hangisi bu izne şart koyar?",
+   "secenekler": [
+    "ödevini önce bitir",
+    "ekranı biraz küçük",
+    "ablan evde yok"
+   ],
+   "dogru": 0,
+   "ipucu": "Her şıkkı boşluğa koyup oku: Hangisi olmazsa izin de olmaz?",
+   "aciklama": "“Ödevini önce bitir”, izni bir şarta bağlar. (s. 127; örnek bizim)",
+   "kavram": "Ancak ve Fakat"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Sınırlama Nedir?": {
+    "ek": "“Elma aldım.” derken başka şeyler de almış olabilirim. “Yalnızca elma aldım.” derken başka şey almadığımı söylerim.",
+    "ara": {
+     "yer": "e",
+     "soru": "Öbürlerini dışarıda bırakan söz hangisi? Dokun.",
+     "cumle": "{Sepete} {+yalnızca} {iki ekmek} {koydum.}"
+    }
+   },
+   "Sadece, Yalnız, Yalnızca": {
+    "ek": "Adil kişi karar verirken yalnızca gerçeği dikkate alır."
+   },
+   "Sırf": {
+    "ek": "Sırf seni görmek için geldim. Başka bir sebep yok."
+   },
+   "Ancak ve Fakat": {
+    "ek": "Bu asansöre ancak dört kişi binebilir. Bisiklete binebilirsin fakat kaskını tak."
+   },
+   "-a Kadar, -a Dek, -a Değin": {
+    "ek": "Aydoldu, konuşmanın sonuna kadar dikkatini kaybetmedi.",
+    "ara": {
+     "yer": "e",
+     "soru": "Yolun bittiği yer neresi? Dokun.",
+     "cumle": "{Çocuklar} {sabah} {+göle kadar} {yürüdü.}"
+    }
+   },
+   "-mak Üzere": {
+    "ek": "Hükümdar, adaletin anlamını anlatmak üzere Aydoldu'yu huzuruna çağırdı. Bazen “şartıyla” demektir: Akşam getirmek üzere topu aldım."
+   },
+   "Artık, Bundan Sonra": {
+    "ek": "Aydoldu artık doğruluk yolundan ayrılmamaya karar verdi.",
+    "ara": {
+     "yer": "e",
+     "soru": "Yeni bir durumu haber veren söz hangisi? Dokun.",
+     "cumle": "{Kardeşim} {+artık} {kendi yatağında} {uyuyor.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "“Sırf” çoğu zaman tek {sebebi|sonucu} gösterir."
+   },
+   {
+    "i": 4,
+    "c": "“-mak üzere”, bir işin {amacını|yerini} gösterir."
+   }
+  ]
+ }
+}
