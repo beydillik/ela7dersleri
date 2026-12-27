@@ -1,0 +1,234 @@
+{
+ "id": "u8k3",
+ "unite": "8. Tema: İşlemlerle Cebirsel Düşünme ve Değişimler",
+ "baslik": "Sayıyla Çarpma ve Dağılma",
+ "sayfalar": "s. 103–105",
+ "giris": "5 koli süt aldık, her kolide 2x litre süt var. Toplam kaç litre? Harfli ifadeleri sayıyla çarpmayı ve parantezi açmayı öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Katsayıyla Çarpma",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='48.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='26' fill='#f5f6fa'>2x · 5</text><text x='60.0' y='88.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='28' fill='#f2c14e'>= 10x</text></svg>",
+   "aciklama": "Bir terimi sayıyla çarparken katsayı ile sayıyı çarparız. Harfi aynen yazarız.",
+   "ek": "2x · 5 = 2 · 5 · x = 10x. (s. 103)",
+   "akilda": "Sayılar çarpılır, harf kalır",
+   "soru": {
+    "soru": "6y · 3 kaçtır?",
+    "secenekler": [
+     "9y",
+     "18",
+     "18y"
+    ],
+    "dogru": 2,
+    "ipucu": "3 tane 6y'yi yan yana düşün.",
+    "aciklama": "6 · 3 = 18, harf aynen kalır: 18y. (s. 103)"
+   }
+  },
+  {
+   "ad": "Dağılma Özelliği",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='58.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>a · (b + c)</text><path d='M20.0,40.0 Q38.0,22.0 56.0,40.0' stroke='#f2c14e' stroke-width='2.8' fill='none' stroke-linecap='round'/><polygon points='56.0,40.0 49.3,38.0 54.0,33.3' fill='#f2c14e'/><path d='M20.0,40.0 Q54.0,6.0 88.0,40.0' stroke='#f2c14e' stroke-width='2.8' fill='none' stroke-linecap='round'/><polygon points='88.0,40.0 81.3,38.0 86.0,33.3' fill='#f2c14e'/><text x='60.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f2c14e'>ab + ac</text></svg>",
+   "aciklama": "Parantezin dışındaki sayı, içerideki her terimle ayrı ayrı çarpılır. Sonra çarpımlar toplanır.",
+   "ek": "a · (b + c) = a · b + a · c. Buna göre 4(a + 3) = 4a + 12. (s. 105)",
+   "akilda": "Dıştaki herkese dağılır",
+   "soru": {
+    "soru": "3(x + 5) hangisine eşittir?",
+    "secenekler": [
+     "3x + 15",
+     "3x + 5",
+     "x + 15"
+    ],
+    "dogru": 0,
+    "ipucu": "3, içerideki kaç terimle çarpılır?",
+    "aciklama": "3 · x = 3x ve 3 · 5 = 15. (s. 105)"
+   }
+  },
+  {
+   "ad": "Çıkarmada Dağılma",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='48.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='23' fill='#f5f6fa'>7(k − 4)</text><text x='60.0' y='88.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='23' fill='#f2c14e'>7k − 28</text></svg>",
+   "aciklama": "Çarpma, çıkarma üzerine de dağılır. İçerideki eksi işareti yerinde kalır.",
+   "ek": "a · (b − c) = a · b − a · c. Buna göre 7(k − 4) = 7k − 28. (s. 105)",
+   "akilda": "Eksi yerinde kalır",
+   "soru": {
+    "soru": "2(p − 6) hangisine eşittir?",
+    "secenekler": [
+     "2p − 6",
+     "2p − 12",
+     "2p + 12"
+    ],
+    "dogru": 1,
+    "ipucu": "İçeride kaç terim var? Aradaki işaret ne?",
+    "aciklama": "2 · p = 2p, 2 · 6 = 12: 2p − 12. (s. 105)"
+   }
+  },
+  {
+   "ad": "İki Yol, Aynı Sonuç",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='24.0' width='92.0' height='28' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='60.0' y='42.3' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#1b2340'>(100 + 50) · n</text><rect x='14.0' y='62.0' width='92.0' height='28' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='60.0' y='80.7' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#1b2340'>100n + 50n</text><text x='60.0' y='109.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f2c14e'>= 150n</text></svg>",
+   "aciklama": "Bir durumu iki yolla yazabiliriz: önce toplayıp sonra çarparız ya da ayrı ayrı çarpıp toplarız. Sonuç aynı çıkar.",
+   "ek": "Bisiklet 100, kask 50 TL. n kişi (100 + 50) · n ya da 100n + 50n öder. İkisi de 150n TL. (s. 104)",
+   "akilda": "Yol farklı, sonuç aynı",
+   "soru": {
+    "soru": "Bir defter 20 TL, bir kalem 10 TL. k öğrencinin her birine bir defter ve bir kalem alınıyor. Toplam ücret ? · k TL. Soru işareti yerine kaç gelir?",
+    "cevap": "30",
+    "ipucu": "Bir öğrenci için ne kadar ödenir?",
+    "aciklama": "(20 + 10) · k = 30k ya da 20k + 10k = 30k. (s. 104)",
+    "yardim": {
+     "adimlar": [
+      "Önce bir öğrencinin defteri ve kalemini düşün.",
+      "Bu ücret k kez ödenecek."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Eksiyi Dağıtma",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='48.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#f5f6fa'>−(x − 1)</text><text x='60.0' y='88.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='25' fill='#f2c14e'>−x + 1</text></svg>",
+   "aciklama": "Parantezin önünde yalnız eksi varsa parantez −1 ile çarpılır. İçerideki her terimin işareti değişir.",
+   "ek": "2x − (x − 1) = 2x − x + 1 = x + 1. Çünkü −1 · (−1) = +1 olur. (s. 105)",
+   "akilda": "İçerideki işaretler değişir",
+   "cozum": {
+    "baslik": "Eksi sayıyı dağıt",
+    "problem": "−2(6 − x) işlemini yapalım.",
+    "adimlar": [
+     {
+      "metin": "−2 ile ilk terimi çarp.",
+      "islem": "−2 · 6 = −12"
+     },
+     {
+      "metin": "−2 ile ikinci terimi çarp.",
+      "islem": "−2 · (−x) = +2x"
+     },
+     {
+      "metin": "İkisini yan yana yaz.",
+      "islem": "−12 + 2x"
+     }
+    ],
+    "sonuc": "−2(6 − x) = −12 + 2x."
+   },
+   "soru": {
+    "soru": "−(a − 6) hangisine eşittir?",
+    "secenekler": [
+     "−a + 6",
+     "−a − 6",
+     "a − 6"
+    ],
+    "dogru": 0,
+    "ipucu": "Parantezin önündeki eksi hangi sayıyla çarpmak demekti?",
+    "aciklama": "−1 · a = −a ve −1 · (−6) = +6. (s. 105)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Bir terimi sayıyla çarparken katsayıyı çarp, harfi aynen yaz.",
+  "Dıştaki sayı, içerideki her terimle çarpılır.",
+  "Çıkarmada dağıtırken aradaki eksi yerinde kalır.",
+  "Önce toplayıp çarpmak ile ayrı ayrı çarpıp toplamak aynı sonucu verir.",
+  "Parantezin önünde eksi varsa içerideki her terimin işareti değişir."
+ ],
+ "sorular": [
+  {
+   "soru": "Görseldeki dikdörtgenin alanını gösteren ifade hangisidir?",
+   "secenekler": [
+    "6y + 2",
+    "8y",
+    "6y + 12"
+   ],
+   "dogru": 2,
+   "ipucu": "Mavi ve turuncu parçanın alanını ayrı ayrı bul.",
+   "aciklama": "6 · y = 6y ve 6 · 2 = 12: 6y + 12. (s. 105)",
+   "kavram": "Dağılma Özelliği",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Kısa kenarı 6, uzun kenarı y artı 2 olan dikdörtgen; y ve 2 olarak ikiye ayrılmış'><rect width='300' height='180' rx='16' fill='#1b2340'/><rect x='70' y='48' width='130' height='90' fill='#6fb3ff' stroke='#1b2340' stroke-width='2'/><rect x='200' y='48' width='50' height='90' fill='#ffa94d' stroke='#1b2340' stroke-width='2'/><text x='135.0' y='38.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#6fb3ff'>y</text><text x='225.0' y='38.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#ffa94d'>2</text><text x='48.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#f5f6fa'>6</text></svg>"
+  },
+  {
+   "soru": "Bir karenin bir kenarı 3x birim. Çevresi hangisidir?",
+   "secenekler": [
+    "12x",
+    "7x",
+    "12"
+   ],
+   "dogru": 0,
+   "ipucu": "Karenin kaç eş kenarı var?",
+   "aciklama": "4 · 3x = 12x birim. (s. 103)",
+   "kavram": "Katsayıyla Çarpma"
+  },
+  {
+   "soru": "Arda 5(n + 4) için “5n + 4” yazdı. Neyi unuttu?",
+   "secenekler": [
+    "5'i n ile çarpmayı",
+    "n ile 4'ü toplamayı",
+    "5'i 4 ile de çarpmayı"
+   ],
+   "dogru": 2,
+   "ipucu": "Dıştaki sayının içeride çarpmadığı bir terim var mı?",
+   "aciklama": "5, iki terimle de çarpılır: 5n + 20. (s. 105)",
+   "kavram": "Dağılma Özelliği"
+  },
+  {
+   "soru": "9(y − 3) = 9y − ? eşitliğinde soru işareti yerine kaç gelir?",
+   "cevap": "27",
+   "ipucu": "Dıştaki 9, içerideki 3'e de uğrar.",
+   "aciklama": "9 · 3 = 27: 9y − 27. (s. 105)",
+   "kavram": "Çıkarmada Dağılma",
+   "yardim": {
+    "adimlar": [
+     "9, y ile çarpıldı. Başka hangi sayıyla çarpılacak?",
+     "9 tane 3'ü düşün."
+    ]
+   }
+  },
+  {
+   "soru": "8x · [[1/2]] kaçtır?",
+   "secenekler": [
+    "16x",
+    "4x",
+    "4"
+   ],
+   "dogru": 1,
+   "ipucu": "8 tane x'in yarısını al.",
+   "aciklama": "8 · [[1/2]] = 4, harf aynen kalır: 4x. (s. 103)",
+   "kavram": "Katsayıyla Çarpma"
+  },
+  {
+   "soru": "Sinema bileti 90 TL, mısır 60 TL. Herkes bir bilet ve bir mısır alıyor. Kişi başı 20 TL indirim var. n kişinin ödeyeceği ücret hangisidir?",
+   "secenekler": [
+    "130n",
+    "150n − 20",
+    "170n"
+   ],
+   "dogru": 0,
+   "ipucu": "Önce bir kişinin indirimden sonra ne ödediğini bul.",
+   "aciklama": "(90 + 60 − 20) · n = 130n. Ayrı ayrı: 90n + 60n − 20n = 130n. (s. 104)",
+   "kavram": "İki Yol, Aynı Sonuç"
+  },
+  {
+   "soru": "5a − (2a − 3) işleminin sonucu hangisidir?",
+   "secenekler": [
+    "3a − 3",
+    "3a + 3",
+    "7a − 3"
+   ],
+   "dogru": 1,
+   "ipucu": "Parantez açılınca hangi işaretler değişir?",
+   "aciklama": "5a − 2a + 3 = 3a + 3. (s. 105)",
+   "kavram": "Eksiyi Dağıtma"
+  },
+  {
+   "soru": "−3(x + 2) hangisine eşittir?",
+   "secenekler": [
+    "−3x + 6",
+    "−3x + 2",
+    "−3x − 6"
+   ],
+   "dogru": 2,
+   "ipucu": "Eksi 3, artı 2 ile çarpılınca sonucun işareti ne olur?",
+   "aciklama": "−3 · x = −3x ve −3 · 2 = −6. (s. 105)",
+   "kavram": "Eksiyi Dağıtma"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

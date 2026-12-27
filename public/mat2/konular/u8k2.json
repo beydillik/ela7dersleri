@@ -1,0 +1,257 @@
+{
+ "id": "u8k2",
+ "unite": "8. Tema: İşlemlerle Cebirsel Düşünme ve Değişimler",
+ "baslik": "Cebirsel İfadelerde Toplama ve Çıkarma",
+ "sayfalar": "s. 98–102",
+ "giris": "Bir pakette x kilogram mama var. 4 paket ile 3 paket, 7 paket eder. Yani 4x + 3x = 7x. Harfli terimleri böyle toplayıp çıkaracağız.",
+ "kavramlar": [
+  {
+   "ad": "Benzerleri Topla, Çıkar",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='48.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#f5f6fa'>4x + 3x</text><text x='60.0' y='86.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='28' fill='#f2c14e'>= 7x</text></svg>",
+   "aciklama": "Benzer terimleri toplarken ya da çıkarırken katsayılarla işlem yaparız. Harfi aynen yazarız.",
+   "ek": "4 paket ve 3 paket mama: 4x + 3x = 7x. 20 paketten 14'ü verilince 20x − 14x = 6x kalır. (s. 98, 99)",
+   "akilda": "Sayılar toplanır, harf kalır",
+   "soru": {
+    "soru": "8y + 2y kaçtır?",
+    "secenekler": [
+     "10y",
+     "10",
+     "10y²"
+    ],
+    "dogru": 0,
+    "ipucu": "Paketleri sayınca üstündeki harfe ne olmuştu?",
+    "aciklama": "8 + 2 = 10, harf aynen kalır: 10y. (s. 99)"
+   }
+  },
+  {
+   "ad": "Farklı Harfler Birleşmez",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='20.0' y='28.0' width='36.0' height='34' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='38.0' y='51.5' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#1b2340'>4a</text><rect x='64.0' y='28.0' width='36.0' height='34' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='82.0' y='51.5' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#1b2340'>5b</text><text x='60.0' y='96.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f2c14e'>4a + 5b kalır</text></svg>",
+   "aciklama": "Benzer olmayan terimler tek terimde birleşmez. Onları yan yana, aynen yazarız.",
+   "ek": "3a + 5b + a işleminin sonucu 4a + 5b'dir. 4a ile 5b'yi birleştirip 9ab yazamayız. (s. 99)",
+   "akilda": "Farklı harf aynen kalır",
+   "soru": {
+    "soru": "6x + 2y ifadesi için hangisi doğrudur?",
+    "secenekler": [
+     "8xy olur.",
+     "8x olur.",
+     "Böyle kalır, daha kısa yazılamaz."
+    ],
+    "dogru": 2,
+    "ipucu": "x ile y benzer terim mi?",
+    "aciklama": "6x ile 2y benzer değildir, birleşmez. (s. 99)"
+   }
+  },
+  {
+   "ad": "En Sade Hâl",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='40.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f5f6fa'>7k − 2n − k</text><text x='60.0' y='62.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#9aa3bf'>↓</text><text x='60.0' y='92.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#f2c14e'>6k − 2n</text></svg>",
+   "aciklama": "Bir ifadede birleşecek benzer terim kalmadıysa ifade en sade hâldedir. Önce benzerleri bul, yan yana getir, sonra işlemi yap.",
+   "ek": "Tek başına duran a, 1a demektir. 9k − k − 4k = 4k eder. (s. 99)",
+   "akilda": "Bul, topla, sadeleş",
+   "cozum": {
+    "baslik": "Adım adım sadeleştir",
+    "problem": "7k − 2n − k ifadesini en sade hâle getirelim.",
+    "adimlar": [
+     {
+      "metin": "Benzer terimleri bul.",
+      "islem": "7k ile −k"
+     },
+     {
+      "metin": "Yan yana getir.",
+      "islem": "7k − k − 2n"
+     },
+     {
+      "metin": "Katsayılarla işlem yap.",
+      "islem": "7 − 1 = 6"
+     },
+     {
+      "metin": "Harfi yaz, ötekini ekle.",
+      "islem": "6k − 2n"
+     }
+    ],
+    "sonuc": "En sade hâli 6k − 2n."
+   },
+   "soru": {
+    "soru": "5a + 3 + 2a ifadesinin en sade hâli hangisidir?",
+    "secenekler": [
+     "10a",
+     "7a + 3",
+     "7a + 3a"
+    ],
+    "dogru": 1,
+    "ipucu": "Hangi iki terimde aynı harf var?",
+    "aciklama": "5a + 2a = 7a. Sabit terim 3 aynen kalır. (s. 99)"
+   }
+  },
+  {
+   "ad": "Toplamanın Özellikleri",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='38.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f5f6fa'>a + b = b + a</text><text x='60.0' y='68.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#6fb3ff'>a + 0 = a</text><text x='60.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f2c14e'>toplam aynı</text></svg>",
+   "aciklama": "Toplanan terimlerin yerini ya da gruplarını değiştirince toplam değişmez. Bir terime 0 ekleyince de terim aynı kalır.",
+   "ek": "a + b = b + a (değişme). (a + b) + c = a + (b + c) (birleşme). a + 0 = a (etkisiz eleman). (s. 102)",
+   "akilda": "Yer değişir, toplam değişmez",
+   "soru": {
+    "soru": "“3x + 5y = 5y + 3x” eşitliğinde ne değişti?",
+    "secenekler": [
+     "Toplam",
+     "Terimlerin yeri",
+     "Katsayılar"
+    ],
+    "dogru": 1,
+    "ipucu": "Eşitliğin iki yanındaki terimleri karşılaştır.",
+    "aciklama": "Terimler yer değiştirdi, toplam aynı kaldı: değişme özelliği. (s. 102)"
+   }
+  },
+  {
+   "ad": "Çıkarmak, Tersini Eklemek",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='48.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='23' fill='#f5f6fa'>a − (−b)</text><text x='60.0' y='86.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#f2c14e'>= a + b</text></svg>",
+   "aciklama": "Bir terimi çıkarmak, o terimin ters işaretlisini eklemek demektir.",
+   "ek": "a − b = a + (−b) ve a − (−b) = a + b. Eksi b'yi çıkarınca artı b gelir. (s. 100)",
+   "akilda": "Çıkarma: tersini ekle",
+   "soru": {
+    "soru": "6a − (−4a) kaçtır?",
+    "secenekler": [
+     "2a",
+     "−10a",
+     "10a"
+    ],
+    "dogru": 2,
+    "ipucu": "Çıkarılan terimin ters işaretlisi nedir?",
+    "aciklama": "6a − (−4a) = 6a + 4a = 10a. (s. 100)"
+   }
+  },
+  {
+   "ad": "Parantezi Çıkarma",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='48.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>5 − (x + 1)</text><text x='60.0' y='86.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#f2c14e'>5 − x − 1</text></svg>",
+   "aciklama": "Bir parantezi çıkarırken içindeki her terimi çıkarırız. Yani her terimin işareti değişir.",
+   "ek": "3x + 2 metre kumaşın x + 1 metresi kullanılırsa: (3x + 2) − (x + 1) = 3x + 2 − x − 1 = 2x + 1. (s. 100)",
+   "akilda": "İçerideki hepsi çıkar",
+   "soru": {
+    "soru": "(4a + 5) − (a + 2) işleminde parantezler nasıl açılır?",
+    "secenekler": [
+     "4a + 5 − a + 2",
+     "4a + 5 − a − 2",
+     "4a + 5 + a + 2"
+    ],
+    "dogru": 1,
+    "ipucu": "Çıkarılan parantezde kaç terim var?",
+    "aciklama": "a da 2 de çıkar: 4a + 5 − a − 2. (s. 100)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Benzer terimlerde katsayılarla işlem yap, harfi aynen yaz.",
+  "Benzer terimler birleşir, ötekiler aynen yazılır.",
+  "Tek başına duran a, 1a demektir.",
+  "Terimlerin yeri değişince toplam değişmez.",
+  "Bir terimi çıkarmak, onun ters işaretlisini eklemektir.",
+  "Parantez çıkarılırken içindeki her terimin işareti değişir."
+ ],
+ "sorular": [
+  {
+   "soru": "Manavda bir paket meyve x lira. Sabah 5 paket, öğleden sonra 9 paket satıldı. Toplam kaç lira kazanıldı?",
+   "secenekler": [
+    "14",
+    "45x",
+    "14x"
+   ],
+   "dogru": 2,
+   "ipucu": "Aynı harfli iki terimi birleştiriyorsun.",
+   "aciklama": "5x + 9x = 14x. (s. 99)",
+   "kavram": "Benzerleri Topla, Çıkar"
+  },
+  {
+   "soru": "3t − 7t kaçtır?",
+   "secenekler": [
+    "−4t",
+    "4t",
+    "−4"
+   ],
+   "dogru": 0,
+   "ipucu": "Önce harfsiz düşün: 3 − 7 kaç eder?",
+   "aciklama": "3 − 7 = −4, harf aynen kalır: −4t. (s. 99)",
+   "kavram": "Benzerleri Topla, Çıkar"
+  },
+  {
+   "soru": "Görseldeki üçgenin çevresini gösteren en sade ifade hangisidir?",
+   "secenekler": [
+    "7x",
+    "x² + 5",
+    "2x + 5"
+   ],
+   "dogru": 2,
+   "ipucu": "Üç kenarı topla. Hangileri benzer?",
+   "aciklama": "x + x + 5 = 2x + 5. (s. 97, 99)",
+   "kavram": "En Sade Hâl",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Kenarları x, x ve 5 olan üçgen'><rect width='300' height='180' rx='16' fill='#1b2340'/><polygon points='150,24 70,140 230,140' fill='#6fb3ff' fill-opacity='.25' stroke='#f5f6fa' stroke-width='4' stroke-linejoin='round'/><text x='92.0' y='84.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#6fb3ff'>x</text><text x='208.0' y='84.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#6fb3ff'>x</text><text x='150.0' y='168.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#ffa94d'>5</text></svg>"
+  },
+  {
+   "soru": "Selin 2a + 3b için “5ab” yazdı. Doğrusu hangisidir?",
+   "secenekler": [
+    "5a",
+    "2a + 3b",
+    "6ab"
+   ],
+   "dogru": 1,
+   "ipucu": "a ile b aynı harf mi?",
+   "aciklama": "a ile b benzer değildir. İfade zaten en sade hâlindedir. (s. 99)",
+   "kavram": "Farklı Harfler Birleşmez"
+  },
+  {
+   "soru": "10k − k − 3k ifadesi en sade hâle getirilince k'nin katsayısı kaç olur?",
+   "cevap": "6",
+   "ipucu": "Ortadaki k'nin katsayısı görünmüyor ama var.",
+   "aciklama": "10 − 1 − 3 = 6, yani 6k. (s. 99)",
+   "kavram": "En Sade Hâl",
+   "yardim": {
+    "adimlar": [
+     "Üç katsayıyı sırayla yaz.",
+     "Soldan sağa çıkar."
+    ]
+   }
+  },
+  {
+   "soru": "Bir sporcu ilk gün önce a, sonra b kalori aldı. Ertesi gün önce b, sonra a kalori aldı. Günlük toplamları karşılaştır. Hangisi doğru?",
+   "secenekler": [
+    "İki günün toplamı eşittir.",
+    "İlk günün toplamı daha fazladır.",
+    "İkinci günün toplamı daha fazladır."
+   ],
+   "dogru": 0,
+   "ipucu": "Terimlerin yeri değişince toplam değişir mi?",
+   "aciklama": "a + b = b + a: değişme özelliği. (s. 101, 102)",
+   "kavram": "Toplamanın Özellikleri"
+  },
+  {
+   "soru": "“4 − q” ile aynı olan hangisidir?",
+   "secenekler": [
+    "4 + q",
+    "4 + (−q)",
+    "q − 4"
+   ],
+   "dogru": 1,
+   "ipucu": "Çıkarmayı toplamaya çevir. Ne değişir?",
+   "aciklama": "q'yu çıkarmak, −q eklemektir: 4 + (−q). (s. 100, 108)",
+   "kavram": "Çıkarmak, Tersini Eklemek"
+  },
+  {
+   "soru": "Bir rafta 5x + 1 kitap vardı. 2x + 3 kitap ödünç verildi. Geriye kaç kitap kaldı?",
+   "secenekler": [
+    "3x − 2",
+    "3x + 4",
+    "7x + 4"
+   ],
+   "dogru": 0,
+   "ipucu": "Verilen kitapların iki terimi de raftan gider.",
+   "aciklama": "(5x + 1) − (2x + 3) = 5x + 1 − 2x − 3 = 3x − 2. (s. 100)",
+   "kavram": "Parantezi Çıkarma"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

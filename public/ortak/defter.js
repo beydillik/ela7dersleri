@@ -56,7 +56,13 @@
   const ORAN_BR = { "km/sa": "kilometre bölü saat", "L/sa": "litre bölü saat", "TL/kg": "lira bölü kilogram", "kelime/dakika": "kelime bölü dakika", "dakika/kelime": "dakika bölü kelime", "litre/saat": "litre bölü saat" };
   const oranSay = s => S.ders && S.ders.kod === "mat2" ? s.replace(/(^|[^A-Za-zÇĞİÖŞÜçğıöşü])(km\/sa|L\/sa|TL\/kg|kelime\/dakika|dakika\/kelime|litre\/saat)(?![a-zçğıöşü])/g, (m, o, b) => o + ORAN_BR[b])
     .replace(/(\d)\u00a0(\d{3})(?!\d)/g, "$1$2").replace(/%(\d)/g, "yüzde $1").replace(/([\da-z?]) : (?=[\da-z?])/g, "$1 bölü ").replace(/(^|[\s(“])(\d+)\/(\d+)(?=[\s).,'’”:]|$)/g, "$1$2 bölü $3") : s;
-  const mathSay = s => oranSay(noktaSay(String(s))).replace(/(^|[^\p{L}])Hz\.\s*/gu, "$1Hazreti ")
+  // Harfli ifade okunuşu (mat2 8. tema, 27 Aralık 2026): "3a" → "3 a", "a²" → "a kare", "a − b" → "a eksi b", "2(x + 3)" → "2 çarpı parantez içinde x artı 3"
+  const CS_BIRIM = /^(cm|dm|mm|km|br|kg|gr|sa|dk|dL|cL|mL)$/;
+  const cebirSay = s => S.ders && S.ders.kod === "mat2" ? s.replace(/\(\s*−\s*([\da-z²,]+)\)/g, "eksi $1")
+    .replace(/(\d*[a-z]?|\))\(([^()]*)\)/g, (m, o, ic) => /^[\da-z²\s+−·,÷?]+$/.test(ic) && /[+−·]/.test(ic) && !/[a-z]{2}/.test(ic) ? `${o}${o ? " çarpı " : ""}parantez içinde ${ic},` : m)
+    .replace(/(\d)([a-z])([a-z])?(?![a-zçğıöşü²³])/g, (m, a, b, c) => c && CS_BIRIM.test(b + c) ? m : `${a} ${b}${c ? " " + c : ""}`).replace(/(\d)([a-z])²/g, "$1 $2²").replace(/(^|[^a-zçğıöşü])([a-ln-z])²/g, "$1$2 kare")
+    .replace(/(^|[^\[])\s?−\s?(?=[^\s])/g, (m, o) => `${o === "(" || !o ? o : o + " "}eksi `).replace(/(^|\s)\+\s/g, "$1artı ").replace(/(^|[\s“])\+(?=[a-z](?![a-zçğıöşü]))/g, "$1artı ").replace(/ {2,}/g, " ") : s;
+  const mathSay = s => cebirSay(oranSay(noktaSay(String(s)))).replace(/(^|[^\p{L}])Hz\.\s*/gu, "$1Hazreti ")
     .replace(/\s*\((?:SB |WB )?s\.\s?\d[^)]*\)/g, "")   // sayfa notu sesli okunmaz (5 Aralık 2026)
     .replace(/(^|[\s("“])(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.(?=\s+[A-ZÇĞİÖŞÜ])/g, (m, o, r) => o + ROMA_SIRA[r])
     .replace(/(\d*),(\d*)\[\[d:(\d+)\]\]/g, (m, a, b, c) => `${a || "0"} virgül ${b ? b + " " : ""}devreden ${c}`).replace(/\[\[d:(\d+)\]\]/g, " devreden $1")
@@ -810,6 +816,19 @@
     { n: 3, b: "Katı biliyorsan çarp.", k: "3'ün 4 katı, dört tane 3 demektir. 4 fazlası ise 3 + 4'tür.", o: "3 · 4 = 12" },
     { n: 4, b: "İki sıra, aynı kat.", k: "Biri kaç katına çıkarsa öteki de o kadar katına çıkar. Ekleme yok, çarp.", o: "3 → 12 ise 5 → 20" }
   ];
+  // ---- 2. dönem 8. tema: "Harfli terimler" (mat2 u8k2'nin önünde, u8k2–u8k4'ü hazırlar; 27 Aralık 2026). Sözler u8k1 ve u8k2 kartlarıyla aynı
+  // (kitap s. 96–99): katsayı işaretiyle alınır · harf tek başınaysa gizli 1 · benzerlerde katsayılarla işlem · farklı harf birleşmez. Beklenen hata: gizli 1'i 0 saymak, eksiyi unutmak, farklı harfleri toplamak.
+  const BC_SEV_HARF = [
+    { no: 1, ad: "Harfin önündeki sayı", genel: "harf", satir: [1, 2], ornek: "−7y → −7, a → 1", aciklama: "Katsayı, harfin önündeki sayıdır. İşaretini de al. Önünde sayı yoksa orada gizli bir 1 vardır." },
+    { no: 2, ad: "Benzerleri birleştir", genel: "harf", satir: [2, 3], ornek: "3a + 4a = 7a", aciklama: "Aynı harfli terimlerde katsayılarla işlem yap, harfi aynen yaz. Tek başına duran a, 1a demektir." },
+    { no: 3, ad: "Karışık harfler", genel: "harf", satir: [3, 4], ornek: "3a + 2b + 4a = 7a + 2b", aciklama: "Önce aynı harfli terimleri bul ve birleştir. Farklı harfli terimler ve harfsiz sayılar aynen kalır." }
+  ];
+  const BC_KART_HARF = [
+    { n: 1, b: "Harfin önündeki sayı katsayıdır.", k: "İşaretiyle birlikte al.", o: "−7y → katsayı −7" },
+    { n: 2, b: "Sayı yoksa gizli 1 var.", k: "Tek başına a, 1a demektir. Yalnız eksi varsa katsayı −1'dir.", o: "a = 1a, −a = −1a" },
+    { n: 3, b: "Benzerlerde katsayılarla işlem yap.", k: "Harfi aynen yaz.", o: "3a + 4a = 7a" },
+    { n: 4, b: "Farklı harf birleşmez.", k: "Benzer olmayan terim aynen kalır.", o: "3a + 2b böyle kalır" }
+  ];
   const BC_TANIM = {
     toplama: { sev: BC_SEV_TOPLAMA, kart: BC_KART_TOPLAMA, kartAlt: "Toplama ve çıkarmada", baslik: "Tam Sayılarla Toplama ve Çıkarma", anlat: () => BC_ANLAT_TOPLAMA,
       giris: "Burada her gün biraz alıştırma yapacağız. Hep aynı kartı kullanıyoruz: önce kurala bak, sonra hesapla. Cevabını tuşlarla yaz. Bir tur 8 soru.",
@@ -895,6 +914,11 @@
         yon: "aşağı mı, yukarı mı (1. satır)", islem: "hacimde 1000 (2. satır)", virgul: "virgülü doğru yöne 3 kez kaydırmak (2. satır)", kac: "sıvıda basamakları saymak (3. satır)", ikibas: "hacimde basamakları saymak (2. satır)", cins: "hacim mi, sıvı mı (2. ve 3. satır)", hangisi: "köprünün eşleri (4. satır)" },
       giris: "Bir kamyon kum da küp şeker de hacimle ölçülür, ama birimleri farklı. Birimler basamak basamak dizilir: aşağı inince çarparız, yukarı çıkınca böleriz. Kart hep yanında. Bir tur 8 soru.",
       bitis: "Harika! Bütün seviyeleri geçtin. Aşağı çarp, yukarı böl; hacimde 1000, sıvıda 10; 1 dm³ = 1 L. Birim konuları seni bekliyor." },
+    harf: { sev: BC_SEV_HARF, kart: BC_KART_HARF, kartAlt: "Harfli terimlerde", baslik: "Harfli Terimler", anlat: () => BC_ANLAT_HARF,
+      hataAd: { isaret: "eksi işaretini de almak (1. satır)", gizli: "tek başına harfin katsayısı 1 (2. satır)", onde: "harfin önüne bakmak (1. ve 2. satır)", carp: "katsayıları çarpmamak, toplamak (3. satır)", islem: "artı mı, eksi mi: işaretlere bakmak (3. satır)", kat: "doğru katsayıları seçmek (2. ve 3. satır)",
+        hepsi: "yalnız aynı harfleri birleştirmek (4. satır)", benzer: "benzer terimleri bulmak (4. satır)", birles: "birleşir mi, birleşmez mi (3. ve 4. satır)", yarim: "bütün benzer terimleri katmak (3. satır)", hesap: "katsayılarla işlemi dikkatle yapmak" },
+      giris: "3a, −a, a… Harfli terimleri bir bakışta tanımayı öğreneceğiz. Önce harfin önündeki sayıyı bulacağız, sonra aynı harfleri birleştireceğiz. Kart hep yanında. Bir tur 8 soru.",
+      bitis: "Harika! Bütün seviyeleri geçtin. Gizli 1'i görüyor, yalnız aynı harfleri birleştiriyorsun. Toplama ve çıkarma konusu seni bekliyor." },
     kat: { sev: BC_SEV_KAT, kart: BC_KART_KAT, kartAlt: "İki sayıyı karşılaştırırken", baslik: "Kaç Katı?", anlat: () => BC_ANLAT_KAT,
       hataAd: { fark: "kaç katı sorusunda bölmek (2. satır)", kat: "kaç fazla sorusunda çıkarmak (1. satır)", topla: "iki sayıyı toplamamak (1. ve 2. satır)", carp: "çarpmak değil bölmek (2. satır)", fazlasi: "4 katı ile 4 fazlasını ayırmak (3. satır)",
         ekle: "aynı sayıyı eklemek değil çarpmak (4. satır)", yarim: "bulduğun katı alt sırada kullanmak (4. satır)", hesap: "çarpmayı ve bölmeyi dikkatle yapmak", soru: "soruyu okumak: fazla mı, katı mı (1. ve 2. satır)", islem: "katı bulmak için bölmek (2. satır)", bul: "katı biliyorsan çarpmak (3. satır)", sira: "üst sıranın katını bulmak (4. satır)" },
@@ -3178,6 +3202,96 @@
       { s: "Alt sıra da üç katına çıkar: sekiz çarpı üç, <mark>yirmi dört</mark> kalem.", satir: 4, g: hcG(ktTablo(2, 6, 8, 24, { ust: "paket", alt: "kalem", ok: 3 })) },
       { s: "Üste dört eklendi diye alta da dört <mark>ekleme</mark>. İki sıra, aynı kat.", satir: 4, g: bcBuyukYaz("ekleme yok, çarp") }]
   };
+  // ================= "Harfli terimler" (mat2 u8k2'nin önünde; 27 Aralık 2026) =================
+  // Terim [katsayı, harf]; harf "" ise sabit terim. hfT tek terim, hfIfade bütün ifade ("6k − k + 2k").
+  const hfN = v => v < 0 ? "−" + -v : String(v);
+  const hfT = (c, h) => !h ? hfN(c) : (c === 1 ? "" : c === -1 ? "−" : hfN(c)) + h;
+  const hfIfade = L => L.map(([c, h], i) => i ? ` ${c < 0 ? "−" : "+"} ${hfT(Math.abs(c), h)}` : hfT(c, h)).join("");
+  const hfKats = L => L.map(([c], i) => i ? ` ${c < 0 ? "−" : "+"} ${Math.abs(c)}` : hfN(c)).join("");   // "6 − 1 + 2"
+  const hfHarf = () => pick(["a", "b", "k", "n", "p", "t", "x", "y"]);
+  const HF_LI = { a: "a'lı", b: "b'li", k: "k'li", n: "n'li", p: "p'li", t: "t'li", x: "x'li", y: "y'li" };
+  const hfRenk = (h, ilk) => !h ? "#c9d2ea" : h === ilk ? ktMav : ktTur;   // ilk harf mavi, öteki harf turuncu
+  // Karolar: her terim |katsayı| tane karo (sabit terimde tek kutu); eksiler çerçeveli. Yalnız geri bildirimde ve anlatımda.
+  function hfKaro(L, o = {}) {
+    const n = L.reduce((s, [c, h]) => s + (h ? Math.abs(c) : 1), 0) + (L.length - 1) * .6, w = Math.min(34, 340 / n - 3); let x = 8, g = "";
+    L.forEach(([c, h], i) => { if (i) x += w * .6; const x0 = x;
+      for (let j = 0; j < (h ? Math.abs(c) : 1); j++, x += w + 3) g += `<rect x="${x.toFixed(1)}" y="12" width="${w.toFixed(1)}" height="36" rx="6" fill="${c < 0 ? "none" : hfRenk(h, L[0][1])}" stroke="${c < 0 ? "#ff8f8f" : "#1b2340"}" stroke-width="${c < 0 ? 2.5 : 1.5}"${c < 0 ? ' stroke-dasharray="5 4"' : ""}/>${ktYazi((x + w / 2).toFixed(1), 36, h || Math.abs(c), c < 0 ? "#ff8f8f" : "#1b2340", Math.min(18, w * .7))}`;
+      g += ktYazi(((x0 + x - 3) / 2).toFixed(1), 72, hfT(c, h), ktAk, 17); });
+    return `<svg viewBox="0 0 ${Math.max(200, x + 6).toFixed(0)} 82" role="img" aria-label="${o.ad || "Harfli terim karoları"}">${g}</svg>`;
+  }
+  const hfGizliSoz = h => `Tek başına duran ${h}, kaç tane ${h} eder?`;
+  function hfKatsayi(L, i) {   // L[i] teriminin katsayısı; tek terim ya da ifade içinde
+    const [c, h] = L[i], tek = L.length === 1, durum = c === 1 ? 2 : c === -1 ? 1 : 0, satir = durum ? 2 : 1, S_ = hfIfade(L);
+    const soru = tek ? `${S_} teriminin katsayısı kaç?` : `Bu ifadede ${HF_LI[h]} terimin katsayısı kaç?`;
+    return { k: `kat:${S_}:${h}`, tur: durum ? "gizli" : tek ? "tek" : "ifade", cevap: c, adimOlabilir: true, satirSon: satir,
+      html: `<div class="bc-islem">${S_}</div><p class="q-text">${soru}</p>`, ses: tek ? soru : `${S_}. ${soru}`,
+      adimlar: [{ ad: "onde", s: `<b>1. adım:</b> ${tek ? "" : `${HF_LI[h]} terimi bul: `}${h} harfinin hemen önünde ne var?`, satir, sec: shuffle([["Bir sayı", durum === 0 ? 1 : 0], ["Yalnız eksi", durum === 1 ? 1 : 0], ["Sayı da eksi de yok", durum === 2 ? 1 : 0]]),
+        ipucu: "Terimi işaretiyle birlikte al. Harfin önünde rakam görüyor musun?", sonra: durum === 0 ? "Sayıyı işaretiyle birlikte yaz." : durum === 1 ? "Eksinin yanında gizli bir sayı var." : "Orada gizli bir sayı var." }],
+      hata: v => v === -c ? { h: "isaret", satir: 1, m: "Sayı doğru ama işarete bak. Katsayıyı önündeki işaretle birlikte alırız." }
+        : durum && v === 0 ? { h: "gizli", satir: 2, m: `Katsayı 0 olsaydı terim yok olurdu. Burada kaç tane ${h} var?` }
+        : { h: "onde", satir, m: durum ? `Harfin önünde sayı görünmüyor. Kaç tane ${h} olduğunu düşün.` : `Yalnız ${h} harfinin önündeki sayıya bak.` },
+      son: () => ({ html: pdEs(hfT(c, h), `${hfN(c)} · ${h}`), ses: "" }) };
+  }
+  function hfBirlestir(L, kalan) {   // L: benzer terimler; kalan: araya giren benzer olmayan terim {t: [katsayı, harf], yer}
+    const h = L[0][1], r = L.reduce((s, x) => s + x[0], 0), T = [...L]; if (kalan) T.splice(kalan.yer, 0, kalan.t);
+    const S_ = hfIfade(T), K = hfKats(L), son = kalan ? ` ${kalan.t[0] < 0 ? "−" : "+"} ${hfT(Math.abs(kalan.t[0]), kalan.t[1])}` : "";
+    const gizli = L.some(x => Math.abs(x[0]) === 1), carp = L.reduce((s, x) => s * x[0], 1), ters = L[0][0] - (r - L[0][0]), sifir = L.reduce((s, x) => s + (Math.abs(x[0]) === 1 ? 0 : x[0]), 0), hepsi = kalan ? r + kalan.t[0] : null;
+    const satir = kalan ? 4 : gizli ? 2 : 3, yan = kalan ? null : gizli ? hfKats(L).replace(/(^|\s)(−?)1(?!\d)/g, "$10") : L.map(x => hfN(Math.abs(x[0]))).join(" · ");
+    const adim = kalan ? { ad: "benzer", s: "<b>1. adım:</b> Hangi terimler benzer?", satir: 4, sec: shuffle([[L.map(x => hfT(x[0], x[1])).join(" ile "), 1], [`${hfT(...L[0])} ile ${hfT(...kalan.t)}`, 0]]), ipucu: "Harfleri aynı olan iki terimi ara.", sonra: `Şimdi katsayılarla işlem yap: ${K}.` }
+      : { ad: "kat", s: "<b>1. adım:</b> Katsayılarla hangi işlemi yapacağız?", satir, sec: shuffle([[K, 1], [yan, 0]]), ipucu: gizli ? hfGizliSoz(h) : "Terimlerin arasındaki işarete bak.", sonra: `Şimdi hesapla: ${K}.` };
+    return { k: `bir:${S_}`, tur: kalan ? (kalan.t[1] ? "karisik" : "sabit") : L.length > 2 ? "uc" : gizli ? "bir1" : "iki", cevap: r, birim: h, eksi: true, adimOlabilir: true, satirSon: kalan ? 4 : 3,
+      html: `<div class="bc-islem">${S_} = <span class="bc-soru">?</span>${h}${son}</div><p class="q-text">Soru işaretinin yerine hangi sayı gelir?</p>`, ses: `${S_}. Sonuçta ${h} harfinin katsayısı kaç?`, adimlar: [adim],
+      hata: v => kalan && v === hepsi ? { h: "hepsi", satir: 4, m: `${hfT(...kalan.t)} benzer terim değil, onu katma. Yalnız ${HF_LI[h]} terimleri birleştir.` }
+        : gizli && v === sifir ? { h: "gizli", satir: 2, m: `Tek başına duran ${h} terimini unuttun. O kaç tane ${h} eder?` }
+        : v === -r ? { h: "isaret", satir: 3, m: "Sayı doğru ama işarete bak. Hangi taraf daha çok: artılar mı, eksiler mi?" }
+        : L.length === 2 && v === ters ? { h: "islem", satir: 3, m: "İşareti ters aldın. Terimlerin arasında artı mı var, eksi mi?" }
+        : v === carp || v === -carp ? { h: "carp", satir: 3, m: "Katsayıları çarptın. Benzer terimlerde katsayıları toplar ya da çıkarırız." }
+        : L.length > 2 && v === L[0][0] + L[1][0] ? { h: "yarim", satir: 3, m: `İyi başladın. Sondaki ${hfT(L[2][0], h)} terimini de işaretiyle birlikte kat.` }
+        : { h: "hesap", satir: 3, m: `Katsayıları sırayla yaz: ${K}. Dikkatle bir daha dene.` },
+      son: () => ({ html: hcG(hfKaro(kalan ? [...L, kalan.t] : L)) + pdEs(S_, hfT(r, h) + son), ses: "" }) };
+  }
+  function hfBirles(a, b, h1, h2) {   // birleşir mi? (seçmeli)
+    const ayni = h1 === h2, S_ = hfIfade([[a, h1], [b, h2]]), t = a + b, sec = ayni ? [[`${t}${h1}`, "b"], [`${t}${h1}²`, "u"], ["Birleşmez, böyle kalır", "k"]] : [[`${t}${h1}`, "b"], [`${t}${h1}${h2}`, "u"], ["Birleşmez, böyle kalır", "k"]];
+    return { k: `mi:${S_}`, tur: "birles", cevap: ayni ? "b" : "k", cevapYaz: ayni ? `${t}${h1}` : "birleşmez", cevapHTML: ayni ? `${t}${h1}` : S_, secim: sec, adimlar: [], satirSon: ayni ? 3 : 4,
+      html: `<div class="bc-islem">${S_}</div><p class="q-text">Bu iki terim birleşir mi? Sonucu seç.</p>`, ses: `${S_}. Bu iki terim birleşir mi?`,
+      hata: v => ayni ? (v === "k" ? { h: "birles", satir: 3, m: "Harfler aynı mı, farklı mı? Bir daha bak." } : { h: "birles", satir: 3, m: `Toplamada harfin üssü değişmez. ${a} tane ${h1} ile ${b} tane ${h1} kaç tane ${h1} eder?` })
+        : { h: "hepsi", satir: 4, m: `${h1} ile ${h2} farklı sayılar olabilir. Bu yüzden iki terim tek terimde toplanmaz.` },
+      son: () => ({ html: hcG(hfKaro([[a, h1], [b, h2]])), ses: "" }) };
+  }
+  function hfTurUret(no, k) {
+    const yasak = new Set(k.son), l = [], al = new Set();
+    const ekle = q => { if (al.has(q.k) || yasak.has(q.k)) return false; al.add(q.k); l.push(q); return true; };
+    const n = (f, m) => { let d = 0; const h = l.length + m; while (l.length < h && d++ < 300) { const q = f(); if (q) ekle(q); } };
+    const isr = () => Math.random() < .5 ? -1 : 1, iki = () => { const a = hfHarf(); let b; do b = hfHarf(); while (b === a); return [a, b]; };
+    const uygun = L => { const r = L.reduce((s, x) => s + x[0], 0); return Math.abs(r) > 1 && Math.abs(r) < 20; };   // sonuç 0, 1, −1 olmasın ("?a" yazımı karışır)
+    const ifade = c => { const [a, b] = iki(), L = [[isr() * bcRast(2, 9), a], [c, b]]; if (Math.random() < .5) L.push([isr() * bcRast(1, 9), ""]); return hfKatsayi(L, 1); };
+    const cift = () => { const h = hfHarf(), L = [[(Math.random() < .2 ? -1 : 1) * bcRast(2, 9), h], [isr() * bcRast(2, 9), h]]; return uygun(L) ? hfBirlestir(L) : null; };
+    const gizliCift = () => { const h = hfHarf(), L = Math.random() < .35 ? [[1, h], [bcRast(2, 9), h]] : [[bcRast(3, 9), h], [isr(), h]]; return uygun(L) ? hfBirlestir(L) : null; };
+    const uc = () => { const h = hfHarf(), L = [[bcRast(3, 9), h], [-bcRast(1, 3), h], [isr() * bcRast(1, 5), h]]; return uygun(L) ? hfBirlestir(L) : null; };
+    const karisik = sabit => { const [h, o] = iki(), L = [[bcRast(2, 9), h], [Math.random() < .4 ? isr() : isr() * bcRast(2, 6), h]], t = [isr() * bcRast(2, 9), sabit ? "" : o]; const r = L[0][0] + L[1][0]; return uygun(L) && r + t[0] !== -r ? hfBirlestir(L, { t, yer: 1 }) : null; };
+    if (no === 1) { n(() => hfKatsayi([[1, hfHarf()]], 0), 1); n(() => hfKatsayi([[-1, hfHarf()]], 0), 1); n(() => hfKatsayi([[-bcRast(2, 9), hfHarf()]], 0), 2); n(() => hfKatsayi([[bcRast(2, 9), hfHarf()]], 0), 1); n(() => ifade(isr()), 1); n(() => ifade(isr() * bcRast(2, 9)), 2); }
+    else if (no === 2) { n(cift, 4); n(gizliCift, 3); n(uc, 1); }
+    else { n(() => karisik(false), 3); n(() => karisik(true), 2); n(() => { const [a, b] = iki(); return hfBirles(bcRast(2, 9), bcRast(2, 9), a, b); }, 1); n(() => { const a = hfHarf(); return hfBirles(bcRast(2, 9), bcRast(2, 9), a, a); }, 1); n(uc, 1); }
+    for (let d = 0; l.length < BC_TUR && d < 300; d++) { const q = no === 1 ? ifade(isr() * bcRast(2, 9)) : no === 2 ? cift() : karisik(false); if (q && !al.has(q.k)) { al.add(q.k); l.push(q); } }
+    return shuffle(l);
+  }
+  const BC_ANLAT_HARF = {
+    1: () => [
+      { s: "Merhaba, ben Pisi! 5a demek, <mark>beş tane a</mark> demek. Harfin önündeki sayıya katsayı deriz.", satir: 1, g: hcG(hfKaro([[5, "a"]])) },
+      { s: "İşaret de katsayıya aittir. −7y teriminin katsayısı <mark>eksi yedi</mark>.", satir: 1, g: bcBuyukYaz("−7y → −7") },
+      { s: "Tek başına a gördün mü? Burada <mark>bir tane a</mark> var. Katsayısı 1, ama yazılmaz.", satir: 2, g: hcG(hfKaro([[1, "a"]])) },
+      { s: "Önünde yalnız eksi varsa gizli sayı yine 1'dir. Katsayı <mark>eksi bir</mark> olur.", satir: 2, g: bcBuyukYaz("−a → −1") }],
+    2: () => [
+      { s: "Üç tane a ile dört tane a'yı bir araya getirelim. <mark>Yedi tane a</mark> eder.", satir: 3, g: hcG(hfKaro([[3, "a"], [4, "a"]])) },
+      { s: "Yani <mark>katsayıları</mark> topladık, harfi aynen yazdık.", satir: 3, g: pdEs("3a + 4a", "7a") },
+      { s: "Şimdi dikkat: 6k − k. Tek başına k, <mark>1k</mark> demektir. Altıdan bir çıkar, 5k kalır.", satir: 2, g: pdEs("6k − 1k", "5k") },
+      { s: "Sonuç eksi de çıkabilir. 2x − 5x için 2 − 5'i hesapla: <mark>eksi 3x</mark>.", satir: 3, g: pdEs("2x − 5x", "−3x") }],
+    3: () => [
+      { s: "Bu ifadede iki farklı harf var. Önce <mark>aynı harfleri</mark> bul: 3a ile 4a.", satir: 4, g: hcG(hfKaro([[3, "a"], [2, "b"], [4, "a"]])) },
+      { s: "Yalnız onları birleştir: 7a. 2b benzer değil, <mark>aynen kalır</mark>.", satir: 4, g: pdEs("3a + 2b + 4a", "7a + 2b") },
+      { s: "Harfsiz sayı da harfli terimle <mark>birleşmez</mark>.", satir: 4, g: pdEs("5x + 3 + 2x", "7x + 3") },
+      { s: "Hiç benzer terim yoksa ifadeyi <mark>olduğu gibi</mark> bırakırız.", satir: 4, g: bcBuyukYaz("3a + 2b") }]
+  };
   function bcAnlat(root, si, sonra) {
     bcYer(si);
     const sv = BC_SEV[si], adimlar = BC_ANLAT[sv.no](); let i = 0, kosu = 0;
@@ -3276,7 +3390,7 @@
 
   function bcTur(root, si) {
     bcYer(si);
-    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = sv.tani ? bcTaniUret() : sv.kelime ? dtTaniUret() : sv.uzak ? uzTurUret(sv.no, k0) : sv.genel === "tablo" ? tbTurUret(sv.no, k0) : sv.genel === "carpma" ? cpTurUret(sv.no, k0) : sv.genel === "kesir" ? ksTurUret(sv.no, k0) : sv.genel === "karsi" ? kaTurUret(sv.no, k0) : sv.genel === "payda" ? pdTurUret(sv.no, k0) : sv.genel === "kural" || sv.genel === "kuralb" ? krTurUret(sv.no, k0, sv.genel) : sv.genel === "us" ? usTurUret(sv.no, k0) : sv.genel === "sira" ? srTurUret(sv.no, k0) : sv.genel === "gorunum" ? grTurUret(sv.no, k0) : sv.genel === "yuzey" ? yzTurUret(sv.no, k0) : sv.genel === "hacim" ? hcTurUret(sv.no, k0) : sv.genel === "basamak" ? brTurUret(sv.no, k0) : sv.genel === "kat" ? ktTurUret(sv.no, k0) : bcTurUret(sv.no, k0);
+    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = sv.tani ? bcTaniUret() : sv.kelime ? dtTaniUret() : sv.uzak ? uzTurUret(sv.no, k0) : sv.genel === "tablo" ? tbTurUret(sv.no, k0) : sv.genel === "carpma" ? cpTurUret(sv.no, k0) : sv.genel === "kesir" ? ksTurUret(sv.no, k0) : sv.genel === "karsi" ? kaTurUret(sv.no, k0) : sv.genel === "payda" ? pdTurUret(sv.no, k0) : sv.genel === "kural" || sv.genel === "kuralb" ? krTurUret(sv.no, k0, sv.genel) : sv.genel === "us" ? usTurUret(sv.no, k0) : sv.genel === "sira" ? srTurUret(sv.no, k0) : sv.genel === "gorunum" ? grTurUret(sv.no, k0) : sv.genel === "yuzey" ? yzTurUret(sv.no, k0) : sv.genel === "hacim" ? hcTurUret(sv.no, k0) : sv.genel === "basamak" ? brTurUret(sv.no, k0) : sv.genel === "kat" ? ktTurUret(sv.no, k0) : sv.genel === "harf" ? hfTurUret(sv.no, k0) : bcTurUret(sv.no, k0);
     const st = { i: 0, sonuc: [], t0: simdi() };
     KAYIT.olay("beceri-basla", { seviye: sv.no });
     const ciz = () => {
@@ -3570,7 +3684,7 @@
         ekran.classList.remove("yanlis"); yazCiz();
       };
       $$(".kp-k[data-k=',']", root).forEach(b => { if (KM && q.isaretli) { b.dataset.k = "isaret"; b.textContent = "−"; b.classList.add("kp-eksi"); b.setAttribute("aria-label", "Eksi işareti"); } else if (!q.virgul) b.remove(); });
-      if (q.birim) { const b = $(".kp-k[data-k='−']", root); if (b) b.style.visibility = "hidden"; }   // Birim basamakları: eksi cevap yok
+      if (q.birim && !q.eksi) { const b = $(".kp-k[data-k='−']", root); if (b) b.style.visibility = "hidden"; }   // Birim basamakları: eksi cevap yok
       if (SEC && q.secim) $$(".bc-son-opts .opt", root).forEach(b => b.onclick = () => {
         if (bitti || b.disabled) return;
         if (b.dataset.sv === String(q.cevap)) { b.classList.add("right"); return bitir(tries === 0 ? 1 : 2); }

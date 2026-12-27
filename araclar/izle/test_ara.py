@@ -25,6 +25,10 @@ NOKTA = """([id, kay]) => { const g = document.querySelector('.iz-sahne svg #' +
 # robotun söylediği ile verideki yazıyı karşılaştırırken Romen rakamı sesli hâline çevrilir ("III. Ahmed" → "Üçüncü Ahmed"; defter.js mathSay ile aynı)
 _ROMA = dict(zip("I II III IV V VI VII VIII IX X XI XII".split(), ["Birinci", "İkinci", "Üçüncü", "Dördüncü", "Beşinci", "Altıncı", "Yedinci", "Sekizinci", "Dokuzuncu", "Onuncu", "On Birinci", "On İkinci"]))
 def sesad(s): return re.sub(r"(^|[\s(\"“])(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.(?=\s+[A-ZÇĞİÖŞÜ])", lambda m: m.group(1) + _ROMA[m.group(2)], s)
+if KOD.startswith("mat"):   # Matematik'te robotun okuduğu yazı doğrudan motorun mathSay'inden alınır ("3a + b" → "3 a artı b"; 27 Aralık 2026)
+    _SRC = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../public/ortak/defter.js"), encoding="utf-8").read(); _MS = "\n  const mathSay = s => "; assert _SRC.count(_MS) == 1
+    _SRC = _SRC.replace(_MS, "\n  window.__ms = s => mathSay(s);" + _MS)
+    def sesad(s): return p.evaluate("s => window.__ms(s)", s).strip()
 # sahnede çevresinde (30 px) dokunulacak öge olmayan bir nokta
 BOS = """() => { const r = document.querySelector('.iz-sahne').getBoundingClientRect(), v = (x, y) => { const e = document.elementFromPoint(x, y); return e && e.closest('[data-ara]'); };
   for (let y = r.top + 40; y < r.bottom - 40; y += 24) for (let x = r.left + 40; x < r.right - 40; x += 24) { let bos = !v(x, y); for (let k = 0; bos && k < 16; k++) for (const d of [10, 20, 30]) if (v(x + d * Math.cos(k * Math.PI / 8), y + d * Math.sin(k * Math.PI / 8))) bos = false; if (bos) return [x, y]; } return null; }"""
@@ -33,6 +37,7 @@ def sayfa(b, ayar, w=1366, h=768):
     ctx = b.new_context(viewport={"width": w, "height": h}); p = ctx.new_page(); p.hata = []
     p.on("console", lambda m: p.hata.append(m.text) if m.type == "error" and "ERR_" not in m.text and "404" not in m.text else None); p.on("pageerror", lambda e: p.hata.append("PAGEERROR " + str(e)))
     p.route("**/fonts.g*/**", lambda r: r.abort()); p.route(f"**/{KOD}/ses/*", lambda r: r.fulfill(status=404, body="")); p.add_init_script(SES)
+    if KOD.startswith("mat"): p.route("**/ortak/defter.js", lambda r: r.fulfill(status=200, content_type="application/javascript", body=_SRC))
     p.add_init_script("try { if (!localStorage.getItem('ela7:ayar')) localStorage.setItem('ela7:ayar', '%s') } catch (e) {}" % json.dumps(ayar))
     return p
 def git(p, sira): p.wait_for_selector("[data-hkgit]"); p.locator("[data-hkgit]").nth(sira).click()

@@ -361,3 +361,11 @@ Ela'nın baştan çalışma sırası: önce tam sayı hattı u1k1 → u1k3 → u
 - **Yeniden önerilen beceri:** ilk dönemin `kesir` becerisi mat2'de u6k3'ün önünde (`giris` ve `bitis` sözü artık ders.json'daki beceri satırından değiştirilebilir; kaydı mat2'ye ayrı).
 - **Sesli okuma:** mat2'de "3 : 2" ve "3/2" → "3 bölü 2", "km/sa." → "kilometre bölü saat" (`oranSay`). Kesir belirten yerde `[[3/2]]` yaz.
 - **Test:** `python3 araclar/beceri/test_beceri_kat.py [--resim klasör]`.
+
+## Matematik 2. dönem: "Harfli terimler" (u8k2'nin önünde; 27 Aralık 2026)
+- **Yer:** `mat2/ders.json` → `{id: "harf", once: "u8k2"}`; adres `mat2/#beceri-harf`, kayıt `ela7:mat2:beceri-harf`. Yeniden önerilen ilk dönem becerileri: `toplama` (u8k2, Harfli terimler'den önce) ve `carpma` (u8k3), kendi giriş / bitiş sözleriyle.
+- **Kart** (u8k1, u8k2 sözleriyle): 1) Harfin önündeki sayı katsayıdır 2) Sayı yoksa gizli 1 3) Benzerlerde katsayılarla işlem 4) Farklı harf birleşmez.
+- **Seviyeler:** 1 Harfin önündeki sayı (3 tek + 3 gizli 1 / −1 + 2 ifade içinde) · 2 Benzerleri birleştir (4 iki terim + 3 gizli 1'li + 1 üç terim) · 3 Karışık harfler (3 iki harfli + 2 sabit terimli + 2 "birleşir mi?" + 1 üç terim). Üretici `hfTurUret`; sonuç katsayısı 0, 1, −1 olmaz.
+- **Teşhis:** `gizli` (gizli 1'i saymadı), `isaret`, `hepsi` (farklı harfi de kattı), `islem`, `carp`, `yarim`, `birles`, `hesap`. Kayıt gelince önce `gizli` ve `hepsi` sayısına bak.
+- **Motor:** `q.eksi` → birimli tuş takımında eksi tuşu açık kalır.
+- **Test:** `python3 araclar/beceri/test_beceri_harf.py [--resim klasör]`.

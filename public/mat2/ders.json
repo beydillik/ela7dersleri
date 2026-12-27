@@ -5,7 +5,7 @@
  "donem": "2. Dönem",
  "animasyon": true,
  "gorunum": "hizli",
- "beceriler": [{"id": "kat", "botKonu": "u6k1", "once": "u6k1", "ad": "Kaç katı?"}, {"id": "kesir", "botKonu": "u6k3", "once": "u6k3", "ad": "Kesir parçaları ve denk kesir (hatırlama)", "giris": "Bu beceriyi ilk dönem yapmıştık. Denk oran da denk kesir gibi çalışır: iki sayıyı da aynı sayıyla çarparız ya da böleriz. Hatırlamak istersen buradan başla. Bir tur 8 soru.", "bitis": "Harika! Genişletmeyi ve sadeleştirmeyi hatırladın. Denk oran konusu seni bekliyor."}],
+ "beceriler": [{"id": "kat", "botKonu": "u6k1", "once": "u6k1", "ad": "Kaç katı?"}, {"id": "kesir", "botKonu": "u6k3", "once": "u6k3", "ad": "Kesir parçaları ve denk kesir (hatırlama)", "giris": "Bu beceriyi ilk dönem yapmıştık. Denk oran da denk kesir gibi çalışır: iki sayıyı da aynı sayıyla çarparız ya da böleriz. Hatırlamak istersen buradan başla. Bir tur 8 soru.", "bitis": "Harika! Genişletmeyi ve sadeleştirmeyi hatırladın. Denk oran konusu seni bekliyor."}, {"id": "toplama", "botKonu": "u8k2", "once": "u8k2", "ad": "Tam sayılarla toplama ve çıkarma (hatırlama)", "giris": "Bu beceriyi ilk dönem yapmıştık. Harfli terimlerde katsayılar eksi de olabilir: 3t − 7t gibi. Hatırlamak istersen buradan başla. Bir tur 8 soru.", "bitis": "Harika! Artı ve eksi sayılarla toplamayı hatırladın. Harfli terimler seni bekliyor."}, {"id": "harf", "botKonu": "u8k2", "once": "u8k2", "ad": "Harfli terimler"}, {"id": "carpma", "botKonu": "u8k3", "once": "u8k3", "ad": "Çarpma ve bölmede işaret (hatırlama)", "giris": "Bu beceriyi ilk dönem yapmıştık. Parantez açarken eksi sayılarla çarpacağız: −2 · (−x) gibi. Hatırlamak istersen buradan başla. Bir tur 8 soru.", "bitis": "Harika! Çarpmada işaret kuralını hatırladın. Parantez açma konusu seni bekliyor."}],
  "tekrarYok": true,
  "ogrenSade": true,
  "isinma": false,
@@ -273,7 +273,7 @@
        97
       ]
      ],
-     "hazir": false
+     "hazir": true
     },
     {
      "id": "u8k2",
@@ -285,7 +285,7 @@
        102
       ]
      ],
-     "hazir": false
+     "hazir": true
     },
     {
      "id": "u8k3",
@@ -297,7 +297,7 @@
        105
       ]
      ],
-     "hazir": false
+     "hazir": true
     },
     {
      "id": "u8k4",
@@ -309,7 +309,7 @@
        109
       ]
      ],
-     "hazir": false
+     "hazir": true
     },
     {
      "id": "u8k5",

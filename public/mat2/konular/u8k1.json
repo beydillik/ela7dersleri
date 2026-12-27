@@ -1,0 +1,298 @@
+{
+ "id": "u8k1",
+ "unite": "8. Tema: İşlemlerle Cebirsel Düşünme ve Değişimler",
+ "baslik": "Cebirsel İfadenin Parçaları",
+ "sayfalar": "s. 95–97",
+ "giris": "2x + 3y − 5 gibi yazılara cebirsel ifade denir. İçinde sayılar ve harfler var. Bu konuda her parçanın adını öğreneceğiz. Sonraki konularda hep bu adları kullanacağız.",
+ "kavramlar": [
+  {
+   "ad": "Değişken",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='58.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#f5f6fa'>2x + 3y</text><circle cx='40' cy='51' r='12' fill='none' stroke='#f2c14e' stroke-width='3'/><circle cx='99' cy='52' r='12' fill='none' stroke='#f2c14e' stroke-width='3'/><text x='60.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f2c14e'>harfler</text></svg>",
+   "aciklama": "Bilinmeyen bir niceliği göstermek için kullandığımız harfe değişken denir.",
+   "ek": "2x + 3y − 5 ifadesinde iki değişken var: x ve y. (s. 96)",
+   "akilda": "Harf",
+   "soru": {
+    "soru": "4a + 7b − 1 ifadesinde kaç farklı değişken vardır?",
+    "cevap": "2",
+    "ipucu": "Yalnız harflere bak.",
+    "aciklama": "Değişkenler a ve b: 2 tane. (s. 96)",
+    "yardim": {
+     "adimlar": [
+      "İfadedeki harfleri parmağınla göster.",
+      "Aynı harfi iki kez sayma."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Terim",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='10.0' y='40.0' width='30.0' height='32' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='25.0' y='61.8' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#1b2340'>2a</text><rect x='45.0' y='40.0' width='30.0' height='32' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='60.0' y='61.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#1b2340'>+5b</text><rect x='80.0' y='40.0' width='30.0' height='32' rx='6' fill='#57d68d' stroke='#1b2340' stroke-width='1.8'/><text x='95.0' y='61.8' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#1b2340'>−7</text><text x='60.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f2c14e'>3 terim</text></svg>",
+   "aciklama": "Cebirsel ifadede + ya da − işaretiyle birbirinden ayrılan her parçaya terim denir. Terimi önündeki işaretle birlikte alırız.",
+   "ek": "−3ab + 2a − 5 ifadesinin üç terimi var: −3ab, 2a ve −5. (s. 96)",
+   "akilda": "İşaretiyle bir parça",
+   "soru": {
+    "soru": "6x − 4y + 9 ifadesinin terimleri hangileridir?",
+    "secenekler": [
+     "6x, 4y ve 9",
+     "x ve y",
+     "6x, −4y ve 9"
+    ],
+    "dogru": 2,
+    "ipucu": "İlk parça 6x. İkinci parça hangi işaretle başlıyor?",
+    "aciklama": "4y'nin önünde eksi var, terim −4y'dir. (s. 96)"
+   }
+  },
+  {
+   "ad": "Katsayı",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='45.0' y='64.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='40' fill='#f2c14e'>7</text><text x='71.0' y='64.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='40' fill='#f5f6fa'>k</text><text x='60.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>7 · k</text></svg>",
+   "aciklama": "Bir terimde harfle çarpım durumunda olan sayıya katsayı denir. İşareti de katsayıya aittir.",
+   "ek": "2a, 2 · a demektir: Katsayısı 2. −3ab teriminin katsayısı −3'tür. (s. 96)",
+   "akilda": "Harfin önündeki sayı",
+   "soru": {
+    "soru": "−8y teriminin katsayısı kaçtır?",
+    "secenekler": [
+     "−8",
+     "8",
+     "y"
+    ],
+    "dogru": 0,
+    "ipucu": "Bu terimi çarpma işlemi olarak yaz. y hangi sayıyla çarpılıyor?",
+    "aciklama": "−8y, −8 · y demektir. Katsayı −8. (s. 96)"
+   }
+  },
+  {
+   "ad": "Gizli 1",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='48.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='26' fill='#f5f6fa'>a = 1a</text><text x='60.0' y='86.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#ffa94d'>−a = −1a</text></svg>",
+   "aciklama": "Harfin önünde sayı yoksa katsayı 1'dir. Harfin önünde yalnız eksi varsa katsayı −1'dir.",
+   "ek": "−e + 6f − 10 ifadesinde −e'nin katsayısı −1, 6f'nin katsayısı 6'dır. (s. 96)",
+   "akilda": "a = 1a, −a = −1a",
+   "soru": {
+    "soru": "k teriminin katsayısı kaçtır?",
+    "cevap": "1",
+    "ipucu": "Bir tane k var. Bunu çarpma ile nasıl yazarsın?",
+    "aciklama": "k = 1 · k. Katsayı 1'dir. (s. 96)",
+    "yardim": {
+     "adimlar": [
+      "Burada kaç tane k var?",
+      "5k için katsayı 5. Tek k için ne olur?"
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Sabit Terim",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='48.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#f5f6fa'>180 + 30n</text><path d='M14,56 h38' stroke='#f2c14e' stroke-width='4' stroke-linecap='round'/><text x='60.0' y='92.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#f2c14e'>180 hiç değişmez</text></svg>",
+   "aciklama": "Harf içermeyen terime sabit terim denir. Harfin değeri değişse de o hep aynı kalır. Sabit terim de katsayılardan biri sayılır.",
+   "ek": "İnternet ücreti 180 + 30 · n TL. n, ek kullanılan GB. 180 TL hiç ek kullanmasan da ödenir. (s. 95, 96)",
+   "akilda": "Harfsiz terim",
+   "soru": {
+    "soru": "12 − 5x ifadesinin sabit terimi hangisidir?",
+    "secenekler": [
+     "−5",
+     "12",
+     "5x"
+    ],
+    "dogru": 1,
+    "ipucu": "Hangi parçada harf yok?",
+    "aciklama": "12'de harf yoktur. Sabit terim 12'dir. (s. 96)"
+   }
+  },
+  {
+   "ad": "Benzer Terim",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='16.0' y='24.0' width='40.0' height='32' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='36.0' y='46.5' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#1b2340'>3a</text><rect x='64.0' y='24.0' width='40.0' height='32' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='84.0' y='46.5' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#1b2340'>−5a</text><rect x='16.0' y='66.0' width='40.0' height='32' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='36.0' y='88.5' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#1b2340'>3b</text><rect x='64.0' y='66.0' width='40.0' height='32' rx='6' fill='#f783ac' stroke='#1b2340' stroke-width='1.8'/><text x='84.0' y='88.5' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#1b2340'>a²</text></svg>",
+   "aciklama": "Harfleri ve harflerinin üsleri aynı olan terimlere benzer terim denir. Katsayıları farklı olabilir.",
+   "ek": "3a ile −5a benzer terimdir. 7k ile 7k² benzer değildir, çünkü üsleri farklıdır. (s. 97)",
+   "akilda": "Aynı harf, aynı üs",
+   "cozum": {
+    "baslik": "Parçalara ayır",
+    "problem": "5a − 2b + a − 7 ifadesini inceleyelim.",
+    "adimlar": [
+     {
+      "metin": "Terimleri işaretleriyle yaz.",
+      "islem": "5a, −2b, a, −7"
+     },
+     {
+      "metin": "Katsayıları yaz.",
+      "islem": "5, −2, 1, −7"
+     },
+     {
+      "metin": "Benzer terimleri bul.",
+      "islem": "5a ile a"
+     },
+     {
+      "metin": "Harfsiz terimi bul.",
+      "islem": "−7"
+     }
+    ],
+    "sonuc": "4 terim var. 5a ile a benzer. Sabit terim −7."
+   },
+   "soru": {
+    "soru": "Hangisi 4x ile benzer terimdir?",
+    "secenekler": [
+     "4y",
+     "4x²",
+     "−9x"
+    ],
+    "dogru": 2,
+    "ipucu": "Sayılara değil, harflere ve üslere bak.",
+    "aciklama": "−9x'in harfi de üssü de 4x ile aynı. (s. 97)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Cebirsel ifadedeki harflere değişken denir.",
+  "+ ve − ile ayrılan her parçaya terim denir.",
+  "Harfin önündeki sayı, işaretiyle birlikte katsayıdır.",
+  "Harf tek başınaysa katsayısı 1'dir.",
+  "Harf içermeyen terime sabit terim denir.",
+  "Harfi ve üssü aynı olan terimler benzerdir."
+ ],
+ "sorular": [
+  {
+   "soru": "Görseldeki taksinin n kilometrelik ücreti 45 + 30n TL. İfadedeki 45 neyi gösterir?",
+   "secenekler": [
+    "Yol uzasa da değişmeyen ücreti",
+    "Her kilometrenin ücretini",
+    "Gidilen kilometreyi"
+   ],
+   "dogru": 0,
+   "ipucu": "Taksi hiç gitmese ne ödenir?",
+   "aciklama": "45, n değişse de aynı kalan sabit terimdir. (s. 95, 96)",
+   "kavram": "Sabit Terim",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Taksi tabelası: açılış 45 TL, her kilometre 30 TL'><rect width='300' height='180' rx='16' fill='#1b2340'/><rect x='46' y='24' width='208' height='124' rx='12' fill='#f2c14e'/><text x='150.0' y='54.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#1b2340'>TAKSİ</text><text x='150.0' y='92.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#1b2340'>Açılış: 45 TL</text><text x='150.0' y='126.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#1b2340'>1 km: 30 TL</text></svg>"
+  },
+  {
+   "soru": "Bir fidanın boyu t ay sonra 20 + 3t santimetre oluyor. Fidan her ay kaç santimetre uzuyor?",
+   "cevap": "3",
+   "ipucu": "t bir artınca hangi parça büyür?",
+   "aciklama": "Uzama t'nin katsayısı kadardır: 3 cm. (s. 95, 96)",
+   "kavram": "Katsayı",
+   "birim": "cm",
+   "yardim": {
+    "adimlar": [
+     "t yerine 0, sonra 1 yaz.",
+     "İki sonuç arasındaki farka bak."
+    ]
+   }
+  },
+  {
+   "soru": "−x + 6 ifadesinde x'li terimin katsayısı kaçtır?",
+   "secenekler": [
+    "1",
+    "−1",
+    "6"
+   ],
+   "dogru": 1,
+   "ipucu": "x'in önünde sayı görünmüyor ama bir işaret var.",
+   "aciklama": "−x = −1 · x. Katsayı −1'dir. (s. 96)",
+   "kavram": "Gizli 1"
+  },
+  {
+   "soru": "2a − 5b + 8c − 1 ifadesi kaç terimden oluşur?",
+   "cevap": "4",
+   "ipucu": "İşaretlerden bölerek say.",
+   "aciklama": "2a, −5b, 8c ve −1: 4 terim. (s. 96)",
+   "kavram": "Terim",
+   "yardim": {
+    "adimlar": [
+     "İlk parça 2a. Sonra hangi işaret geliyor?",
+     "Harfsiz parçayı da saydın mı?"
+    ]
+   }
+  },
+  {
+   "soru": "Görseldeki dört karttan üçü birbirine benzer terim. Benzer olmayan hangisidir?",
+   "secenekler": [
+    "−p",
+    "0,5p",
+    "6p²"
+   ],
+   "dogru": 2,
+   "ipucu": "Dört kartta da p var. Peki üsleri nasıl?",
+   "aciklama": "6p² teriminde p'nin üssü 2, ötekilerde 1'dir. (s. 97)",
+   "kavram": "Benzer Terim",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Dört kartta 6p, eksi p, 0,5p ve 6p kare yazıyor'><rect width='300' height='180' rx='16' fill='#1b2340'/><rect x='18.0' y='62.0' width='60.0' height='54' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='48.0' y='96.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#1b2340'>6p</text><rect x='86.0' y='62.0' width='60.0' height='54' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='116.0' y='96.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#1b2340'>−p</text><rect x='154.0' y='62.0' width='60.0' height='54' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='184.0' y='96.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#1b2340'>0,5p</text><rect x='222.0' y='62.0' width='60.0' height='54' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='252.0' y='96.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#1b2340'>6p²</text></svg>"
+  },
+  {
+   "soru": "Mert “7x ile 7y benzer terimdir, çünkü ikisinde de 7 var.” dedi. Neyi karıştırdı?",
+   "secenekler": [
+    "Benzerlik için katsayıya değil, harfe bakılır.",
+    "7 çift sayı değildir.",
+    "Benzer terimlerin katsayıları farklı olmalıdır."
+   ],
+   "dogru": 0,
+   "ipucu": "Benzer terimlerde neyin aynı olması gerekiyordu?",
+   "aciklama": "x ile y farklı harflerdir. Katsayının aynı olması yetmez. (s. 97)",
+   "kavram": "Benzer Terim"
+  },
+  {
+   "soru": "Görseldeki üçgenin çevresi x + x + 5. Bu ifadede kaç farklı değişken vardır?",
+   "cevap": "1",
+   "ipucu": "Farklı harfleri sayıyorsun, terimleri değil.",
+   "aciklama": "Yalnız x var: 1 değişken. (s. 97)",
+   "kavram": "Değişken",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Kenarları x, x ve 5 olan üçgen'><rect width='300' height='180' rx='16' fill='#1b2340'/><polygon points='150,24 70,140 230,140' fill='#6fb3ff' fill-opacity='.25' stroke='#f5f6fa' stroke-width='4' stroke-linejoin='round'/><text x='92.0' y='84.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#6fb3ff'>x</text><text x='208.0' y='84.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#6fb3ff'>x</text><text x='150.0' y='168.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#ffa94d'>5</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "Kenarlarda hangi harf yazıyor?",
+     "İki kenarda aynı harf mi var, farklı mı?"
+    ]
+   }
+  },
+  {
+   "soru": "Hangi ifadede sabit terim yoktur?",
+   "secenekler": [
+    "3x − 2",
+    "7 − y",
+    "5a + 4b"
+   ],
+   "dogru": 2,
+   "ipucu": "Her ifadede harfsiz bir parça ara.",
+   "aciklama": "5a + 4b ifadesinin iki terimi de harflidir. (s. 96)",
+   "kavram": "Sabit Terim"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Terim": {
+    "ara": {
+     "yer": "e",
+     "soru": "Bu ifadenin son terimi hangisi? Dokun.",
+     "cumle": "2p + 5k − 7 ifadesinde: {5k} · {+−7} · {7}"
+    }
+   },
+   "Gizli 1": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangisinin önünde gizli bir 1 var? Dokun.",
+     "cumle": "{3t} · {+t} · {8t}"
+    }
+   },
+   "Benzer Terim": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangisi 9n ile benzer terimdir? Dokun.",
+     "cumle": "{9p} · {n²} · {+−2n}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "+ ve − ile ayrılan her parçaya {terim|değişken} denir."
+   },
+   {
+    "i": 4,
+    "c": "Harf içermeyen terime {sabit terim|katsayı} denir."
+   }
+  ]
+ }
+}
