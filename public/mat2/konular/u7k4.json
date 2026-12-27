@@ -1,0 +1,218 @@
+{
+ "id": "u7k4",
+ "unite": "7. Tema: Veriden Olasılığa",
+ "baslik": "Ayrık ve Ayrık Olmayan Olaylar",
+ "sayfalar": "s. 85–87",
+ "giris": "İki olayın aynı anda gerçekleşmesi mümkün mü? Bunu anlamak için tek bir soru soracağız: Ortak çıktıları var mı?",
+ "kavramlar": [
+  {
+   "ad": "Çıktıları Yan Yana Yaz",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='32.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#6fb3ff'>1. olay</text><rect x='21' y='41' width='22' height='22' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><text x='32.0' y='56.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#1b2340'>1</text><rect x='49' y='41' width='22' height='22' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><text x='60.0' y='56.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#1b2340'>3</text><rect x='77' y='41' width='22' height='22' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><text x='88.0' y='56.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#1b2340'>5</text><text x='60.0' y='82.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#ffa94d'>2. olay</text><rect x='21' y='90' width='22' height='22' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><text x='32.0' y='105.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#1b2340'>2</text><rect x='49' y='90' width='22' height='22' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><text x='60.0' y='105.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#1b2340'>4</text><rect x='77' y='90' width='22' height='22' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><text x='88.0' y='105.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#1b2340'>6</text></svg>",
+   "aciklama": "İki olayı karşılaştırmak için önce her birinin çıktılarını yaz. Sonra iki listede aynı olan var mı diye bak.",
+   "ek": "Forma numaralarında çift olanlar 8, 10, 12 ve 14'tür. Tek olanlar 1, 5, 7, 9, 11, 15, 17 ve 19'dur. İki listede aynı sayı yok. (s. 85)",
+   "akilda": "Yaz ve karşılaştır",
+   "soru": {
+    "soru": "Sayı küpü atılıyor. “3'ün katı gelmesi” olayının çıktıları hangileridir?",
+    "secenekler": [
+     "3 ve 6",
+     "1 ve 3",
+     "3, 4, 5 ve 6"
+    ],
+    "dogru": 0,
+    "ipucu": "Küpün yüzlerinde üçer üçer say.",
+    "aciklama": "1'den 6'ya kadar 3'ün katları 3 ve 6'dır."
+   }
+  },
+  {
+   "ad": "Ayrık Olaylar",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='34' cy='52' r='21' fill='#6fb3ff' fill-opacity='.16' stroke='#6fb3ff' stroke-width='3.4'/><circle cx='86' cy='52' r='21' fill='#ffa94d' fill-opacity='.16' stroke='#ffa94d' stroke-width='3.4'/><text x='60.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f2c14e'>ortak yok</text></svg>",
+   "aciklama": "Bütün çıktıları farklı olan, yani ortak çıktısı olmayan olaylara ayrık olaylar denir. İkisi aynı anda gerçekleşemez.",
+   "ek": "16 katlı binada asal sayılı katlar 2, 3, 5, 7, 11 ve 13'tür. 4'ün katı olanlar 4, 8, 12 ve 16'dır. Ortak kat yok: ayrık. (s. 87)",
+   "akilda": "Ortak yoksa ayrık",
+   "soru": {
+    "soru": "Sayı küpünde hangi iki olay ayrıktır?",
+    "secenekler": [
+     "Çift sayı gelmesi ile 4 gelmesi",
+     "3'ten büyük gelmesi ile 5 gelmesi",
+     "Tek sayı gelmesi ile 2 gelmesi"
+    ],
+    "dogru": 2,
+    "ipucu": "Her şıkta iki olaya da uyan bir yüz ara.",
+    "aciklama": "2 tek sayı değildir. Ortak çıktı yoktur. (s. 85)"
+   }
+  },
+  {
+   "ad": "Ayrık Olmayan Olaylar",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='46' cy='52' r='28' fill='#6fb3ff' fill-opacity='.16' stroke='#6fb3ff' stroke-width='3.4'/><circle cx='76' cy='52' r='28' fill='#ffa94d' fill-opacity='.16' stroke='#ffa94d' stroke-width='3.4'/><circle cx='61' cy='52' r='8' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/><path d='M57.0,49.2 q2.4,-2.8 4.8,-1.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><text x='60.0' y='103.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f2c14e'>ortak var</text></svg>",
+   "aciklama": "En az bir ortak çıktısı olan olaylara ayrık olmayan olaylar denir. İkisi aynı anda gerçekleşebilir.",
+   "ek": "Aynı binada asal sayılı katlar ile tek sayılı katlar ayrık değildir. 3, 5, 7, 11 ve 13 ikisinde de var. (s. 87)",
+   "akilda": "Bir ortak bile yeter",
+   "soru": {
+    "soru": "1'den 10'a kadar sayılardan biri çekiliyor. Hangi sayı hem “çift” hem “3'ün katı” olayının çıktısıdır?",
+    "cevap": "6",
+    "ipucu": "3'ün katlarını yaz, içinden çift olanı seç.",
+    "aciklama": "3'ün katları 3, 6, 9. Çift olan yalnız 6. (s. 85)",
+    "yardim": {
+     "adimlar": [
+      "3'ün katları: 3, sonra?",
+      "Bunların hangisi ikiye tam bölünür?"
+     ]
+    }
+   }
+  },
+  {
+   "ad": "İki Halka",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='44' cy='54' r='32' fill='#6fb3ff' fill-opacity='.16' stroke='#6fb3ff' stroke-width='3.4'/><circle cx='76' cy='54' r='32' fill='#ffa94d' fill-opacity='.16' stroke='#ffa94d' stroke-width='3.4'/><text x='27.0' y='60.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>2</text><text x='60.0' y='60.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f2c14e'>6</text><text x='94.0' y='60.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>9</text><text x='60.0' y='107.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f2c14e'>6: ortak</text></svg>",
+   "aciklama": "Çıktıları iki halkaya yazabiliriz. Ortak çıktılar halkaların kesiştiği yere, hiçbirine uymayanlar dışarıya yazılır.",
+   "ek": "1'den 10'a kadar sayılarda iki olay: çift sayılar ve 5'ten büyük sayılar. 6, 8 ve 10 iki halkanın kesiştiği yere yazılır. Orası boş kalsaydı olaylar ayrık olurdu.",
+   "akilda": "Ortası ortak",
+   "soru": {
+    "soru": "Bir halka “tek sayılar”, öteki “20'den küçük sayılar”. 24 nereye yazılır?",
+    "secenekler": [
+     "İki halkanın kesiştiği yere",
+     "Halkaların dışına",
+     "Yalnız “tek sayılar” halkasına"
+    ],
+    "dogru": 1,
+    "ipucu": "24'ü önce birinci, sonra ikinci halkayla sına.",
+    "aciklama": "24 tek değil, 20'den küçük de değil. İki halkaya da girmez."
+   }
+  },
+  {
+   "ad": "Olay ve Tümleyeni",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='36.0' width='26.0' height='34' rx='4' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><rect x='44.0' y='36.0' width='62.0' height='34' rx='4' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><text x='27.0' y='59.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#1b2340'>A</text><text x='75.0' y='59.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#1b2340'>A değil</text><text x='60.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f2c14e'>hep ayrık</text></svg>",
+   "aciklama": "Bir olay ile tümleyeni her zaman ayrıktır. Birlikte örnek uzayın tamamını oluştururlar.",
+   "ek": "“Mangala seçilmesi” ile “mangala dışında bir oyun seçilmesi” aynı anda olamaz. (s. 86)",
+   "akilda": "Tümleyenler hep ayrık",
+   "soru": {
+    "soru": "“Sarı top gelmesi” ile “sarı top gelmemesi” için hangisi doğrudur?",
+    "secenekler": [
+     "Ortak çıktıları vardır.",
+     "Olasılıkları hep eşittir.",
+     "Ayrık olaylardır."
+    ],
+    "dogru": 2,
+    "ipucu": "Bir top hem sarı hem sarı dışı olabilir mi?",
+    "aciklama": "İkisi birbirinin tümleyenidir, ortak çıktıları yoktur. (s. 86)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "İki olayı karşılaştırmak için önce çıktılarını yaz.",
+  "Ortak çıktısı olmayan olaylara ayrık olaylar denir.",
+  "Bir ortak çıktı bile varsa olaylar ayrık değildir.",
+  "Ortak çıktılar iki halkanın kesiştiği yere yazılır.",
+  "Bir olay ile tümleyeni her zaman ayrıktır.",
+  "Ayrık iki olay aynı anda gerçekleşemez."
+ ],
+ "sorular": [
+  {
+   "soru": "Görseldeki A ve B olaylarının kaç ortak çıktısı var?",
+   "cevap": "2",
+   "ipucu": "Hangi sayılar iki halkanın da içinde?",
+   "aciklama": "12 ve 24 iki halkanın da içinde: 2 ortak çıktı. A ve B ayrık değildir. (s. 85)",
+   "kavram": "İki Halka",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='A halkasında 4, 8; B halkasında 9, 15; iki halkanın kesiştiği yerde 12 ve 24 var'><rect width='300' height='180' rx='16' fill='#1b2340'/><circle cx='116' cy='94' r='66' fill='#6fb3ff' fill-opacity='.16' stroke='#6fb3ff' stroke-width='3.4'/><circle cx='184' cy='94' r='66' fill='#ffa94d' fill-opacity='.16' stroke='#ffa94d' stroke-width='3.4'/><text x='80.0' y='30.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#6fb3ff'>A</text><text x='222.0' y='30.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#ffa94d'>B</text><text x='76.0' y='84.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>4</text><text x='82.0' y='124.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>8</text><text x='224.0' y='84.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>9</text><text x='216.0' y='124.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>15</text><text x='150.0' y='84.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>12</text><text x='150.0' y='122.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>24</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "A halkasındaki sayıları oku.",
+     "Bunların kaçı B halkasının da içinde?"
+    ]
+   }
+  },
+  {
+   "soru": "Furkan bir kurs seçecek. “Spor kursu seçmesi” ile “topla oynanan bir spor seçmesi” nasıl olaylardır?",
+   "secenekler": [
+    "Ayrıktır, ortak kurs yoktur.",
+    "Ayrık değildir, basketbol ikisinde de var.",
+    "Birbirinin tümleyenidir."
+   ],
+   "dogru": 1,
+   "ipucu": "Topla oynanan bir spor düşün. Öteki olaya da uyuyor mu?",
+   "aciklama": "Basketbol, voleybol, futbol ve tenis iki olaya da uyar. (s. 86)",
+   "kavram": "Ayrık Olmayan Olaylar"
+  },
+  {
+   "soru": "Kurslar: basketbol, yüzme, yağlı boya, kara kalem, İngilizce, Almanca, gitar, piyano. Biri seçilecek. Hangi iki olay ayrıktır?",
+   "secenekler": [
+    "Dil kursu seçmesi ile müzik kursu seçmesi",
+    "Spor kursu seçmesi ile yüzme seçmesi",
+    "Resim kursu seçmesi ile yağlı boya seçmesi"
+   ],
+   "dogru": 0,
+   "ipucu": "Her şıkta iki olaya da uyan bir kurs ara.",
+   "aciklama": "İngilizce ya da Almanca kursu, gitar ya da piyano kursu değildir. Ortak yok. (s. 86)",
+   "kavram": "Ayrık Olaylar"
+  },
+  {
+   "soru": "1'den 12'ye kadar bir sayı çekiliyor. Hangi sayı hem “çift” hem “5'in katı” olayının çıktısıdır?",
+   "cevap": "10",
+   "ipucu": "Kısa listeden başlamak daha kolay.",
+   "aciklama": "5'in katları 5 ve 10. Çift olan 10. (s. 85)",
+   "kavram": "Ayrık Olmayan Olaylar",
+   "yardim": {
+    "adimlar": [
+     "5'in 12'den küçük katlarını yaz.",
+     "Bunlardan hangisi çift?"
+    ]
+   }
+  },
+  {
+   "soru": "1'den 10'a kadar bir sayı çekiliyor. Deniz “Tek sayı ile asal sayı ayrıktır.” dedi. Hangi sayı yanıldığını gösterir?",
+   "secenekler": [
+    "2",
+    "9",
+    "3"
+   ],
+   "dogru": 2,
+   "ipucu": "Aradığın sayı iki olaya da uymalı.",
+   "aciklama": "3 hem tek hem asaldır. 2 tek değil, 9 asal değildir. (s. 87)",
+   "kavram": "Ayrık Olmayan Olaylar"
+  },
+  {
+   "soru": "Sayı küpünde hangi iki olay birbirinin tümleyenidir?",
+   "secenekler": [
+    "Tek sayı gelmesi ile çift sayı gelmesi",
+    "1 gelmesi ile 6 gelmesi",
+    "Çift sayı gelmesi ile 4'ten büyük gelmesi"
+   ],
+   "dogru": 0,
+   "ipucu": "İki olay birlikte altı yüzün hepsini tamamlamalı.",
+   "aciklama": "Tekler 1, 3, 5; çiftler 2, 4, 6. Ortak yok ve altı yüz tamamlanıyor. (s. 86)",
+   "kavram": "Olay ve Tümleyeni"
+  },
+  {
+   "soru": "“1 gelmesi” ile “2 gelmesi” ayrıktır ama birbirinin tümleyeni değildir. Neden?",
+   "secenekler": [
+    "Ortak çıktıları olduğu için",
+    "3, 4, 5 ve 6 açıkta kaldığı için",
+    "Olasılıkları eşit olduğu için"
+   ],
+   "dogru": 1,
+   "ipucu": "Bir olay ile tümleyeni birleşince ne oluşuyordu?",
+   "aciklama": "1 gelmesinin tümleyeni 2, 3, 4, 5 ve 6'dır. (s. 79, 86)",
+   "kavram": "Olay ve Tümleyeni"
+  },
+  {
+   "soru": "1'den 10'a kadar bir sayı çekiliyor. “Çift” ve “asal” olaylarının çıktılarını yan yana yaz. Kaç ortak sayı var?",
+   "cevap": "1",
+   "ipucu": "En küçük asal sayıyı unutma.",
+   "aciklama": "Çiftler 2, 4, 6, 8 ve 10'dur. Asallar 2, 3, 5 ve 7'dir. Ortak olan yalnız 2: 1 sayı. (s. 87)",
+   "kavram": "Çıktıları Yan Yana Yaz",
+   "yardim": {
+    "adimlar": [
+     "Yalnız 1'e ve kendisine bölünen sayıları ara. 1 asal değildir.",
+     "Bunların kaçı çift?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

@@ -1,0 +1,256 @@
+{
+ "id": "u7k1",
+ "unite": "7. Tema: Veriden Olasılığa",
+ "baslik": "Örnek Uzay ve Teorik Olasılık",
+ "sayfalar": "s. 75–78",
+ "giris": "Para atınca yazı mı gelir, tura mı? Kesin bilemeyiz ama ne kadar olası olduğunu sayarak bulabiliriz. Önce dört sözcük: deney, çıktı, örnek uzay ve olay.",
+ "kavramlar": [
+  {
+   "ad": "Deney ve Çıktı",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M20,58 q40,-60 80,0' stroke='#9aa3bf' stroke-width='3' stroke-dasharray='4 6' fill='none'/><rect x='43' y='33' width='34' height='34' rx='4.8' fill='#f5f6fa' stroke='#1b2340' stroke-width='1.6'/><circle cx='51.5' cy='41.5' r='2.9' fill='#1b2340'/><circle cx='68.5' cy='41.5' r='2.9' fill='#1b2340'/><circle cx='60.0' cy='50.0' r='2.9' fill='#1b2340'/><circle cx='51.5' cy='58.5' r='2.9' fill='#1b2340'/><circle cx='68.5' cy='58.5' r='2.9' fill='#1b2340'/><text x='60.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>bir çıktı: 5</text></svg>",
+   "aciklama": "Sonucunu önceden bilmediğimiz bir denemeyi yapıp sonucu gözlemlemek deneydir. Deneyde elde edilebilecek her sonuca çıktı denir.",
+   "ek": "Sayı küpünü atıp üst yüze bakmak bir deneydir. 1, 2, 3, 4, 5 ve 6 bu deneyin çıktılarıdır. (s. 75)",
+   "akilda": "Yapılan deney, gelen çıktı",
+   "soru": {
+    "soru": "Torbada kırmızı ve mavi toplar var, birini çekiyoruz. Hangisi bu deneyin bir çıktısıdır?",
+    "secenekler": [
+     "Torbayı karıştırmak",
+     "Mavi top gelmesi",
+     "Topu torbaya atmak"
+    ],
+    "dogru": 1,
+    "ipucu": "Bilgi kartında küp atılınca neler gelebiliyordu? Burada ne gelebilir?",
+    "aciklama": "Çekince gelebilecek sonuçlardan biri mavi toptur. (s. 75)"
+   }
+  },
+  {
+   "ad": "Örnek Uzay",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14' y='18' width='92' height='62' rx='10' fill='none' stroke='#f2c14e' stroke-width='3'/><rect x='24' y='26' width='20' height='20' rx='2.8' fill='#f5f6fa' stroke='#1b2340' stroke-width='1.6'/><circle cx='34.0' cy='36.0' r='1.7' fill='#1b2340'/><rect x='50' y='26' width='20' height='20' rx='2.8' fill='#f5f6fa' stroke='#1b2340' stroke-width='1.6'/><circle cx='55.0' cy='31.0' r='1.7' fill='#1b2340'/><circle cx='65.0' cy='41.0' r='1.7' fill='#1b2340'/><rect x='76' y='26' width='20' height='20' rx='2.8' fill='#f5f6fa' stroke='#1b2340' stroke-width='1.6'/><circle cx='81.0' cy='31.0' r='1.7' fill='#1b2340'/><circle cx='86.0' cy='36.0' r='1.7' fill='#1b2340'/><circle cx='91.0' cy='41.0' r='1.7' fill='#1b2340'/><rect x='24' y='52' width='20' height='20' rx='2.8' fill='#f5f6fa' stroke='#1b2340' stroke-width='1.6'/><circle cx='29.0' cy='57.0' r='1.7' fill='#1b2340'/><circle cx='39.0' cy='57.0' r='1.7' fill='#1b2340'/><circle cx='29.0' cy='67.0' r='1.7' fill='#1b2340'/><circle cx='39.0' cy='67.0' r='1.7' fill='#1b2340'/><rect x='50' y='52' width='20' height='20' rx='2.8' fill='#f5f6fa' stroke='#1b2340' stroke-width='1.6'/><circle cx='55.0' cy='57.0' r='1.7' fill='#1b2340'/><circle cx='65.0' cy='57.0' r='1.7' fill='#1b2340'/><circle cx='60.0' cy='62.0' r='1.7' fill='#1b2340'/><circle cx='55.0' cy='67.0' r='1.7' fill='#1b2340'/><circle cx='65.0' cy='67.0' r='1.7' fill='#1b2340'/><rect x='76' y='52' width='20' height='20' rx='2.8' fill='#f5f6fa' stroke='#1b2340' stroke-width='1.6'/><circle cx='81.0' cy='57.0' r='1.7' fill='#1b2340'/><circle cx='91.0' cy='57.0' r='1.7' fill='#1b2340'/><circle cx='81.0' cy='62.0' r='1.7' fill='#1b2340'/><circle cx='91.0' cy='62.0' r='1.7' fill='#1b2340'/><circle cx='81.0' cy='67.0' r='1.7' fill='#1b2340'/><circle cx='91.0' cy='67.0' r='1.7' fill='#1b2340'/><text x='60.0' y='103.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f2c14e'>hepsi</text></svg>",
+   "aciklama": "Bir deneyin sonucunda elde edilebilecek çıktıların tamamına örnek uzay denir.",
+   "ek": "Madenî para atma deneyinin örnek uzayı yazı ve turadır. İki çıktısı vardır. (s. 76)",
+   "akilda": "Bütün çıktılar",
+   "soru": {
+    "soru": "K, A ve R yazılı üç karttan biri çekilecek. Örnek uzay hangisidir?",
+    "secenekler": [
+     "Yalnız K",
+     "K, A, R",
+     "KAR sözcüğü"
+    ],
+    "dogru": 1,
+    "ipucu": "Çekilen kartta neler yazabilir? Hepsini düşün.",
+    "aciklama": "Çıktıların tamamı K, A ve R'dir. (s. 76)"
+   }
+  },
+  {
+   "ad": "Olay",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='24' y='24' width='20' height='20' rx='2.8' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><circle cx='34.0' cy='34.0' r='1.7' fill='#1b2340'/><rect x='50' y='24' width='20' height='20' rx='2.8' fill='#7c86ad' stroke='#1b2340' stroke-width='1.6'/><circle cx='55.0' cy='29.0' r='1.7' fill='#1b2340'/><circle cx='65.0' cy='39.0' r='1.7' fill='#1b2340'/><rect x='76' y='24' width='20' height='20' rx='2.8' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><circle cx='81.0' cy='29.0' r='1.7' fill='#1b2340'/><circle cx='86.0' cy='34.0' r='1.7' fill='#1b2340'/><circle cx='91.0' cy='39.0' r='1.7' fill='#1b2340'/><rect x='24' y='54' width='20' height='20' rx='2.8' fill='#7c86ad' stroke='#1b2340' stroke-width='1.6'/><circle cx='29.0' cy='59.0' r='1.7' fill='#1b2340'/><circle cx='39.0' cy='59.0' r='1.7' fill='#1b2340'/><circle cx='29.0' cy='69.0' r='1.7' fill='#1b2340'/><circle cx='39.0' cy='69.0' r='1.7' fill='#1b2340'/><rect x='50' y='54' width='20' height='20' rx='2.8' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><circle cx='55.0' cy='59.0' r='1.7' fill='#1b2340'/><circle cx='65.0' cy='59.0' r='1.7' fill='#1b2340'/><circle cx='60.0' cy='64.0' r='1.7' fill='#1b2340'/><circle cx='55.0' cy='69.0' r='1.7' fill='#1b2340'/><circle cx='65.0' cy='69.0' r='1.7' fill='#1b2340'/><rect x='76' y='54' width='20' height='20' rx='2.8' fill='#7c86ad' stroke='#1b2340' stroke-width='1.6'/><circle cx='81.0' cy='59.0' r='1.7' fill='#1b2340'/><circle cx='91.0' cy='59.0' r='1.7' fill='#1b2340'/><circle cx='81.0' cy='64.0' r='1.7' fill='#1b2340'/><circle cx='91.0' cy='64.0' r='1.7' fill='#1b2340'/><circle cx='81.0' cy='69.0' r='1.7' fill='#1b2340'/><circle cx='91.0' cy='69.0' r='1.7' fill='#1b2340'/><text x='60.0' y='103.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#6fb3ff'>tek sayı</text></svg>",
+   "aciklama": "Örnek uzaydan, bizim ilgilendiğimiz çıktılara olay denir. Bir olayın bir ya da daha çok çıktısı olabilir.",
+   "ek": "Sayı küpünde “3'ten küçük sayı gelmesi” bir olaydır. Çıktıları 1 ve 2'dir. (s. 75)",
+   "akilda": "İstediğimiz çıktılar",
+   "soru": {
+    "soru": "Sayı küpü atılıyor. “4'ten büyük sayı gelmesi” olayının kaç çıktısı vardır?",
+    "cevap": "2",
+    "ipucu": "Küpün yüzlerini tek tek düşün.",
+    "aciklama": "4'ten büyük olanlar 5 ve 6: 2 çıktı. (s. 75)",
+    "yardim": {
+     "adimlar": [
+      "Küpte hangi sayılar var?",
+      "4'ün kendisi 4'ten büyük mü?"
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Deneme Arttıkça",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M34,50 L34.0,30.0 A20,20 0 0 1 53.8,47.5 Z' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M34,50 L53.8,47.5 A20,20 0 1 1 34.0,30.0 Z' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><path d='M86,50 L86.0,30.0 A20,20 0 0 1 86.0,70.0 Z' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M86,50 L86.0,70.0 A20,20 0 0 1 86.0,30.0 Z' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><text x='34.0' y='90.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>30</text><text x='86.0' y='90.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>10 000</text><text x='60.0' y='109.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#9aa3bf'>atış</text></svg>",
+   "aciklama": "Az denemede sonuç şaşırtabilir. Deneme sayısı arttıkça gelen yüzde, beklenen olasılığa yaklaşır.",
+   "ek": "Para 30 kez atılınca %77 yazı gelmiş. 1000 atışta %52, 10 000 atışta %50 olmuş. (s. 77, 78)",
+   "akilda": "Çok dene, yaklaş",
+   "soru": {
+    "soru": "Parayı 10 kez attık, %80 yazı geldi. Binlerce kez atarsak yazı yüzdesi hangisine yaklaşır?",
+    "secenekler": [
+     "%50",
+     "%80",
+     "%100"
+    ],
+    "dogru": 0,
+    "ipucu": "Paranın kaç eş yüzü var?",
+    "aciklama": "İki eş yüz var. Çok denemede yazı %50'ye yaklaşır. (s. 78)"
+   }
+  },
+  {
+   "ad": "Teorik Olasılık",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='46.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f2c14e'>istenen</text><path d='M20,60 h80' stroke='#f5f6fa' stroke-width='3.4' stroke-linecap='round'/><text x='60.0' y='84.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f5f6fa'>bütün</text></svg>",
+   "aciklama": "Olasılık, istenen çıktı sayısının bütün çıktı sayısına oranıdır. Çıktıların hepsinin gelme şansı aynıysa hiç deney yapmadan hesaplarız.",
+   "ek": "BİLGE harfleri 5 eş kartta. E çekme olasılığı [[1/5]], sessiz harf çekme olasılığı [[3/5]]'tür. (s. 78)",
+   "akilda": "İstenen bölü bütün",
+   "cozum": {
+    "baslik": "Say ve oranla",
+    "problem": "Kutuda 2 kırmızı, 3 beyaz, 5 siyah düğme var. Bakmadan bir düğme çekiyoruz. Beyaz gelme olasılığı kaçtır?",
+    "adimlar": [
+     {
+      "metin": "Bütün çıktıları say.",
+      "islem": "2 + 3 + 5 = 10"
+     },
+     {
+      "metin": "İstenen çıktıları say.",
+      "islem": "3 beyaz"
+     },
+     {
+      "metin": "Üste isteneni, alta bütünü yaz.",
+      "islem": "[[3/10]]"
+     }
+    ],
+    "sonuc": "Beyaz gelme olasılığı [[3/10]]'tür."
+   },
+   "soru": {
+    "soru": "Çark 7 eş bölmeli, 2 bölmesi sarı. İbrenin sarıda durma olasılığı kaçtır?",
+    "secenekler": [
+     "[[2/5]]",
+     "[[7/2]]",
+     "[[2/7]]"
+    ],
+    "dogru": 2,
+    "ipucu": "Çarkta toplam kaç bölme var?",
+    "aciklama": "İstenen 2, bütün 7 bölme: [[2/7]]. (s. 78)"
+   }
+  },
+  {
+   "ad": "Üç Gösterim",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='28.0' y='50.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#f5f6fa'>3</text><path d='M15.0,56 h26' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='28.0' y='75.8' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#f5f6fa'>5</text><text x='78.0' y='42.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#6fb3ff'>0,6</text><text x='78.0' y='76.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#ffa94d'>%60</text><text x='60.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f2c14e'>aynı olasılık</text></svg>",
+   "aciklama": "Aynı olasılığı kesirle, ondalık sayıyla ya da yüzdeyle yazabiliriz. Paydayı 100 yapınca yüzdeyi okuruz.",
+   "ek": "Paranın yazı gelme olasılığı [[1/2]], 0,50 ya da %50'dir. Üçü de aynıdır. (s. 78)",
+   "akilda": "Kesir, ondalık, yüzde",
+   "soru": {
+    "soru": "Bir olayın olasılığı [[1/5]]. Bu yüzde kaçtır?",
+    "cevap": "20",
+    "ipucu": "5'i kaçla çarparsan 100 olur?",
+    "aciklama": "1 · 20 = 20 ve 5 · 20 = 100: %20. (s. 78)",
+    "yardim": {
+     "adimlar": [
+      "Yüzde yazarken paydada hangi sayı olur?",
+      "Payda kaç katına çıktı? Pay da öyle büyür."
+     ]
+    }
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Deneyde elde edilebilecek her sonuca çıktı denir.",
+  "Bütün çıktıların tamamına örnek uzay denir.",
+  "İlgilendiğimiz çıktılara olay denir.",
+  "Deneme arttıkça gelen yüzde beklenen olasılığa yaklaşır.",
+  "Olasılık, istenen çıktı sayısının bütün çıktı sayısına oranıdır.",
+  "Olasılığı kesir, ondalık ya da yüzde ile yazabiliriz."
+ ],
+ "sorular": [
+  {
+   "soru": "Görseldeki torbadan bakmadan bir top çekiliyor. Mavi gelme olasılığı yüzde kaçtır?",
+   "cevap": "40",
+   "ipucu": "Yüzde, kaç üzerinden söylenir?",
+   "aciklama": "10 topun 4'ü mavi. [[4/10]] = [[40/100]] = %40. (s. 78)",
+   "kavram": "Üç Gösterim",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Torbada 4 mavi, 6 sarı top'><rect width='300' height='180' rx='16' fill='#1b2340'/><path d='M118.0,16 C50.8,67.1 62.0,162 150.0,162 C238.0,162 249.2,67.1 182.0,16 Z' fill='#8a6d3b' fill-opacity='.45' stroke='#d9b36c' stroke-width='3'/><path d='M108.4,16 H191.6' stroke='#d9b36c' stroke-width='7' stroke-linecap='round'/><circle cx='118' cy='58' r='13' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M111.5,53.5 q3.9,-4.5 7.8,-2.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='150' cy='50' r='13' fill='#ffe066' stroke='#1b2340' stroke-width='1.6'/><path d='M143.5,45.5 q3.9,-4.5 7.8,-2.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='184' cy='60' r='13' fill='#ffe066' stroke='#1b2340' stroke-width='1.6'/><path d='M177.5,55.5 q3.9,-4.5 7.8,-2.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='98' cy='92' r='13' fill='#ffe066' stroke='#1b2340' stroke-width='1.6'/><path d='M91.5,87.5 q3.9,-4.5 7.8,-2.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='132' cy='88' r='13' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M125.5,83.5 q3.9,-4.5 7.8,-2.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='166' cy='92' r='13' fill='#ffe066' stroke='#1b2340' stroke-width='1.6'/><path d='M159.5,87.5 q3.9,-4.5 7.8,-2.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='200' cy='96' r='13' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M193.5,91.5 q3.9,-4.5 7.8,-2.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='112' cy='126' r='13' fill='#ffe066' stroke='#1b2340' stroke-width='1.6'/><path d='M105.5,121.5 q3.9,-4.5 7.8,-2.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='148' cy='130' r='13' fill='#ffe066' stroke='#1b2340' stroke-width='1.6'/><path d='M141.5,125.5 q3.9,-4.5 7.8,-2.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='184' cy='126' r='13' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M177.5,121.5 q3.9,-4.5 7.8,-2.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/></svg>",
+   "yardim": {
+    "adimlar": [
+     "Torbada toplam kaç top var, kaçı mavi?",
+     "Payda 100 olsaydı pay kaç olurdu?"
+    ]
+   }
+  },
+  {
+   "soru": "Haftanın günlerinden biri rastgele seçiliyor. “Hafta sonu olması” olayının çıktıları hangileridir?",
+   "secenekler": [
+    "Cumartesi ve pazar",
+    "Pazartesi ve cumartesi",
+    "Yedi günün hepsi"
+   ],
+   "dogru": 0,
+   "ipucu": "Olay, örnek uzayın tamamı mı, bir bölümü mü?",
+   "aciklama": "İlgilendiğimiz çıktılar cumartesi ve pazardır. (s. 75, 84)",
+   "kavram": "Olay"
+  },
+  {
+   "soru": "Para 30 kez atıldı. Atışların %77'si yazı geldi. Ece “Demek ki yazının olasılığı daha büyük.” dedi. Hangisi doğrudur?",
+   "secenekler": [
+    "Ece haklı, yazı hep daha çok gelir.",
+    "Az deneme yapıldı. İki yüzün olasılığı eşit.",
+    "Bundan sonra yalnız tura gelir."
+   ],
+   "dogru": 1,
+   "ipucu": "Atış sayısı 10 000 olunca ne olmuştu?",
+   "aciklama": "Az denemede fark büyük olabilir. Eş yüzlü parada iki olasılık da %50'dir. (s. 77, 78)",
+   "kavram": "Deneme Arttıkça"
+  },
+  {
+   "soru": "A, B, AB ve 0 grupları, kan grubu AB olan hastaya kan verebilir. Kan verecek kişinin grubu için örnek uzay hangisidir?",
+   "secenekler": [
+    "Yalnız AB",
+    "A ve B",
+    "A, B, AB, 0"
+   ],
+   "dogru": 2,
+   "ipucu": "Hastanın grubu değil, verecek kişinin grubu soruluyor.",
+   "aciklama": "Kan verebilecek bütün gruplar örnek uzayı oluşturur. (s. 76)",
+   "kavram": "Örnek Uzay"
+  },
+  {
+   "soru": "Sınıfta 12 kız, 18 erkek var. Rastgele seçilen öğrencinin kız olma olasılığı kaçtır?",
+   "secenekler": [
+    "[[12/18]]",
+    "[[18/30]]",
+    "[[12/30]]"
+   ],
+   "dogru": 2,
+   "ipucu": "Paydaya sınıfın hangi sayısı yazılır?",
+   "aciklama": "Bütün sınıf 12 + 18 = 30 kişi. Olasılık [[12/30]]. (s. 78)",
+   "kavram": "Teorik Olasılık"
+  },
+  {
+   "soru": "Hangisi deney değil, bir çıktıdır?",
+   "secenekler": [
+    "Sayı küpünü atıp üst yüze bakmak",
+    "Küpün üst yüzüne 5 gelmesi",
+    "Torbadan bir kart çekip okumak"
+   ],
+   "dogru": 1,
+   "ipucu": "Hangisi yapılan iş değil, gelen sonuçtur?",
+   "aciklama": "5 gelmesi, atış sonunda gelen sonuçlardan biridir. (s. 75)",
+   "kavram": "Deney ve Çıktı"
+  },
+  {
+   "soru": "Kutuda 3 yeşil, 2 sarı, 5 mor kalem var. Rastgele bir kalem çekiliyor. Mor gelme olasılığını ondalık gösterimle yaz.",
+   "cevap": "0,5",
+   "ipucu": "Paydası 10 olan bir kesir bulacaksın.",
+   "aciklama": "[[5/10]] = 0,5. (s. 78)",
+   "kavram": "Üç Gösterim",
+   "yardim": {
+    "adimlar": [
+     "Kutuda toplam kaç kalem var?",
+     "Mor kalemlerin sayısı paya mı, paydaya mı yazılır?"
+    ]
+   }
+  },
+  {
+   "soru": "Sayı küpünü üç kez attık, üçünde de 6 geldi. Dördüncü atışta 6 gelme olasılığı kaçtır?",
+   "secenekler": [
+    "[[1/6]]",
+    "[[1/2]]",
+    "0"
+   ],
+   "dogru": 0,
+   "ipucu": "Küp, önceki atışları bilir mi?",
+   "aciklama": "Küpün yine 6 eş yüzü var. Önceki atışlar olasılığı değiştirmez: [[1/6]]. (s. 78)",
+   "kavram": "Teorik Olasılık"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

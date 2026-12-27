@@ -1,0 +1,292 @@
+{
+ "id": "u7k2",
+ "unite": "7. Tema: Veriden Olasılığa",
+ "baslik": "Tümleyen Olay",
+ "sayfalar": "s. 79–81",
+ "giris": "“Yağmur yağar” ve “yağmur yağmaz”. İkisinden biri mutlaka olur. Bir olayın olmama durumunun da bir adı var: tümleyen olay.",
+ "kavramlar": [
+  {
+   "ad": "Tümleyen Olay",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='29' y='28' width='28' height='28' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><text x='43.0' y='47.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>2</text><rect x='63' y='28' width='28' height='28' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><text x='77.0' y='47.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>8</text><rect x='12' y='68' width='28' height='28' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><text x='26.0' y='87.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>9</text><rect x='46' y='68' width='28' height='28' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><text x='60.0' y='87.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>11</text><rect x='80' y='68' width='28' height='28' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><text x='94.0' y='87.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>15</text></svg>",
+   "aciklama": "Örnek uzayda bir olayın çıktıları dışında kalan bütün çıktılara o olayın tümleyeni denir.",
+   "ek": "Kartlarda 2, 8, 9, 11 ve 15 var. Çift sayı çekme olayının çıktıları 2 ve 8'dir. Tümleyeninin çıktıları 9, 11 ve 15'tir. (s. 79)",
+   "akilda": "Dışında kalanların hepsi",
+   "soru": {
+    "soru": "Sayı küpünde “6 gelmesi” olayının tümleyeni hangisidir?",
+    "secenekler": [
+     "1 gelmesi",
+     "1, 2, 3, 4 ya da 5 gelmesi",
+     "Çift sayı gelmesi"
+    ],
+    "dogru": 1,
+    "ipucu": "Olayın çıktısını kaldır. Geriye neler kaldı?",
+    "aciklama": "6'nın dışında kalanların hepsi tümleyendir. (s. 79)"
+   }
+  },
+  {
+   "ad": "Birlikte Örnek Uzay",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M60,56 L60.0,16.0 A40,40 0 1 1 27.6,79.5 Z' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><path d='M60,56 L27.6,79.5 A40,40 0 0 1 60.0,16.0 Z' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><text x='74.0' y='74.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#1b2340'>olmaz</text><text x='43.0' y='48.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#1b2340'>olur</text><text x='60.0' y='114.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f2c14e'>hepsi</text></svg>",
+   "aciklama": "Bir olayın çıktıları ile tümleyeninin çıktılarını birleştirirsek örnek uzayın tamamını elde ederiz.",
+   "ek": "Türk alfabesinde 29 harf var. 8 sesli harfi ayırırsak geriye 21 sessiz harf kalır. 8 + 21 = 29. (s. 79)",
+   "akilda": "Olay + tümleyen = hepsi",
+   "soru": {
+    "soru": "Örnek uzayda 12 çıktı var. Bir olayın 5 çıktısı varsa tümleyeninin kaç çıktısı vardır?",
+    "cevap": "7",
+    "ipucu": "5 çıktıyı ayırınca geriye ne kalır?",
+    "aciklama": "12 − 5 = 7 çıktı. (s. 79)",
+    "yardim": {
+     "adimlar": [
+      "Olay ile tümleyeni birlikte kaç çıktı?",
+      "5'in üstüne kaç eklersen 12 olur?"
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Toplam 1",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='32.0' width='92.0' height='24' rx='2' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><path d='M23.2,32 v24' stroke='#1b2340' stroke-width='2'/><path d='M32.4,32 v24' stroke='#1b2340' stroke-width='2'/><path d='M41.6,32 v24' stroke='#1b2340' stroke-width='2'/><path d='M50.8,32 v24' stroke='#1b2340' stroke-width='2'/><path d='M60.0,32 v24' stroke='#1b2340' stroke-width='2'/><path d='M69.2,32 v24' stroke='#1b2340' stroke-width='2'/><path d='M78.4,32 v24' stroke='#1b2340' stroke-width='2'/><path d='M87.6,32 v24' stroke='#1b2340' stroke-width='2'/><path d='M96.8,32 v24' stroke='#1b2340' stroke-width='2'/><rect x='14.0' y='32.0' width='64.4' height='24' rx='2' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M23.2,32 v24' stroke='#1b2340' stroke-width='2'/><path d='M32.4,32 v24' stroke='#1b2340' stroke-width='2'/><path d='M41.6,32 v24' stroke='#1b2340' stroke-width='2'/><path d='M50.8,32 v24' stroke='#1b2340' stroke-width='2'/><path d='M60.0,32 v24' stroke='#1b2340' stroke-width='2'/><path d='M69.2,32 v24' stroke='#1b2340' stroke-width='2'/><text x='60.0' y='82.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>0,7 + 0,3</text><text x='60.0' y='105.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f2c14e'>= 1</text></svg>",
+   "aciklama": "Bir olayın olasılığı ile tümleyeninin olasılığının toplamı 1'dir.",
+   "ek": "Çekmecede 7 siyah, 3 gri çift çorap var. Siyah olma [[7/10]], siyah olmama [[3/10]]. Toplamı [[10/10]], yani 1. (s. 80)",
+   "akilda": "Olur + olmaz = 1",
+   "soru": {
+    "soru": "Bir maçı kazanma olasılığı ile kazanmama olasılığının toplamı kaçtır?",
+    "secenekler": [
+     "2",
+     "0,5",
+     "1"
+    ],
+    "dogru": 2,
+    "ipucu": "Bilgi kartındaki çorapların iki olasılığını topla.",
+    "aciklama": "Bir olay ile tümleyeninin olasılıkları toplamı 1'dir. (s. 80)"
+   }
+  },
+  {
+   "ad": "Tümleyenin Olasılığı",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='28.0' y='62.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#f5f6fa'>1 −</text><text x='66.0' y='49.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#6fb3ff'>2</text><path d='M54.0,55 h24' stroke='#6fb3ff' stroke-width='3' stroke-linecap='round'/><text x='66.0' y='73.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#6fb3ff'>5</text><text x='94.0' y='62.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f2c14e'>= ?</text><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#f5f6fa'>bütünden çıkar</text></svg>",
+   "aciklama": "Tümleyenin olasılığını bulmak için olayın olasılığını 1'den çıkarırız.",
+   "ek": "Çift sayılı kart çekme olasılığı [[2/5]] ise çift olmama olasılığı 1 − [[2/5]] = [[3/5]]'tür. (s. 79)",
+   "akilda": "1'den çıkar",
+   "cozum": {
+    "baslik": "Olmama olasılığı",
+    "problem": "20 biletten 6'sı ödüllü. Rastgele bir bilet çekiyoruz. Ödülsüz bilet gelme olasılığı kaçtır?",
+    "adimlar": [
+     {
+      "metin": "Ödüllü çekme olasılığını yaz.",
+      "islem": "[[6/20]]"
+     },
+     {
+      "metin": "1'i, paydası 20 olan kesir olarak yaz.",
+      "islem": "1 = [[20/20]]"
+     },
+     {
+      "metin": "Çıkar.",
+      "islem": "[[20/20]] − [[6/20]] = [[14/20]]"
+     }
+    ],
+    "sonuc": "Ödülsüz gelme olasılığı [[14/20]]'tür. Sayarak da bulursun: 14 ödülsüz bilet var."
+   },
+   "soru": {
+    "soru": "Bir olayın olasılığı [[3/8]]. Tümleyeninin olasılığı kaçtır?",
+    "secenekler": [
+     "[[5/8]]",
+     "[[3/5]]",
+     "[[8/3]]"
+    ],
+    "dogru": 0,
+    "ipucu": "1'i, paydası 8 olan bir kesir gibi düşün.",
+    "aciklama": "[[8/8]] − [[3/8]] = [[5/8]]. (s. 80)"
+   }
+  },
+  {
+   "ad": "Yüzdeyle ve Ondalıkla",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='46.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f5f6fa'>%100 − %40</text><text x='60.0' y='68.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#ffa94d'>= %60</text><text x='60.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>1 − 0,4 = 0,6</text></svg>",
+   "aciklama": "Olasılık yüzdeyle verildiyse %100'den, ondalıkla verildiyse 1'den çıkarırız.",
+   "ek": "Olma olasılığı 0,7 ise olmama olasılığı 0,3'tür. Yüzdeyle: %70 ve %30. (s. 81)",
+   "akilda": "%100'den ya da 1'den çıkar",
+   "soru": {
+    "soru": "Yağmur yağma olasılığı %35. Yağmama olasılığı yüzde kaçtır?",
+    "cevap": "65",
+    "ipucu": "İki olasılık birlikte yüzde kaç eder?",
+    "aciklama": "%100 − %35 = %65. (s. 80)",
+    "yardim": {
+     "adimlar": [
+      "Yağar ya da yağmaz: ikisi birlikte bütün.",
+      "35'in üstüne kaç eklersen 100 olur?"
+     ]
+    }
+   }
+  },
+  {
+   "ad": "En Az 0, En Çok 1",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M22,58 H92' stroke='#f5f6fa' stroke-width='3'/><path d='M22.0,51 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><path d='M92.0,51 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='22.0' y='44.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f5f6fa'>0</text><text x='92.0' y='44.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f5f6fa'>1</text><text x='24.0' y='84.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#ff8f8f'>olmaz</text><text x='86.0' y='84.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#57d68d'>kesin olur</text></svg>",
+   "aciklama": "Hiç olmayacak bir olayın olasılığı 0, kesin olacak bir olayın olasılığı 1'dir. Öteki olasılıklar 0 ile 1 arasındadır.",
+   "ek": "Sayı küpünde 7 gelme olasılığı 0'dır. 7'den küçük gelme olasılığı 1'dir. Hiçbir olasılık 1'den büyük olamaz. (s. 81)",
+   "akilda": "0 ile 1 arası",
+   "soru": {
+    "soru": "Hangisi bir olayın olasılığı olamaz?",
+    "secenekler": [
+     "0,4",
+     "%90",
+     "[[7/5]]"
+    ],
+    "dogru": 2,
+    "ipucu": "Her birini 1 ile karşılaştır.",
+    "aciklama": "[[7/5]] 1'den büyüktür. Olasılık 1'den büyük olamaz. (s. 81)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Bir olayın dışında kalan bütün çıktılara tümleyen denir.",
+  "Olay ile tümleyeni birlikte örnek uzayı oluşturur.",
+  "Olay ile tümleyeninin olasılıkları toplamı 1'dir.",
+  "Tümleyenin olasılığı için olayın olasılığını 1'den çıkar.",
+  "Yüzdeyle çalışırken %100'den çıkar.",
+  "Olasılık 0'dan küçük, 1'den büyük olamaz."
+ ],
+ "sorular": [
+  {
+   "soru": "Görseldeki kartlardan biri çekiliyor. “Tek sayı çekme” olayının tümleyeninin kaç çıktısı vardır?",
+   "cevap": "3",
+   "ipucu": "Önce olayın kendi çıktılarını ayır.",
+   "aciklama": "Tek sayılar 3 ve 7. Tümleyenin çıktıları 4, 10 ve 12: 3 çıktı. (s. 79)",
+   "kavram": "Tümleyen Olay",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Üzerinde 3, 4, 7, 10 ve 12 yazan beş kart'><rect width='300' height='180' rx='16' fill='#1b2340'/><rect x='24' y='68' width='44' height='44' rx='6' fill='#f3e6c8' stroke='#1b2340' stroke-width='1.6'/><text x='46.0' y='98.8' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#1b2340'>3</text><rect x='76' y='68' width='44' height='44' rx='6' fill='#f3e6c8' stroke='#1b2340' stroke-width='1.6'/><text x='98.0' y='98.8' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#1b2340'>4</text><rect x='128' y='68' width='44' height='44' rx='6' fill='#f3e6c8' stroke='#1b2340' stroke-width='1.6'/><text x='150.0' y='98.8' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#1b2340'>7</text><rect x='180' y='68' width='44' height='44' rx='6' fill='#f3e6c8' stroke='#1b2340' stroke-width='1.6'/><text x='202.0' y='98.8' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#1b2340'>10</text><rect x='232' y='68' width='44' height='44' rx='6' fill='#f3e6c8' stroke='#1b2340' stroke-width='1.6'/><text x='254.0' y='98.8' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#1b2340'>12</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "Tek sayı yazan kartları parmağınla kapat.",
+     "Açıkta kaç kart kaldı?"
+    ]
+   }
+  },
+  {
+   "soru": "Çekilişte 1 bilgisayar, 4 tablet, 5 telefon var. Bir hediye kazanan kişiye tablet dışında bir hediye çıkma olasılığı yüzde kaçtır?",
+   "cevap": "60",
+   "ipucu": "Tablet çıkma olasılığı işine yarayabilir.",
+   "aciklama": "Tablet %40. %100 − %40 = %60. (s. 81)",
+   "kavram": "Yüzdeyle ve Ondalıkla",
+   "yardim": {
+    "adimlar": [
+     "Toplam kaç hediye var, kaçı tablet?",
+     "Tabletin yüzdesini bul. Bütün hediyeler yüzde kaç eder?"
+    ]
+   }
+  },
+  {
+   "soru": "29 harften biri çekiliyor. Sesli harf çekme olasılığı [[8/29]]. Sesli olmama olasılığı kaçtır?",
+   "secenekler": [
+    "[[8/21]]",
+    "[[21/29]]",
+    "[[29/21]]"
+   ],
+   "dogru": 1,
+   "ipucu": "Payda değişir mi, değişmez mi?",
+   "aciklama": "[[29/29]] − [[8/29]] = [[21/29]]. (s. 79)",
+   "kavram": "Tümleyenin Olasılığı"
+  },
+  {
+   "soru": "Bir tohumun filizlenme olasılığı 0,85. Filizlenmeme olasılığı kaçtır?",
+   "cevap": "0,15",
+   "ipucu": "İki olasılığın toplamını düşün.",
+   "aciklama": "1 − 0,85 = 0,15. (s. 81)",
+   "kavram": "Yüzdeyle ve Ondalıkla",
+   "yardim": {
+    "adimlar": [
+     "1'i 1,00 gibi yaz.",
+     "Hangi sayı 0,85 ile birlikte 1,00 eder?"
+    ]
+   }
+  },
+  {
+   "soru": "Bir olay ve tümleyeni için hangisi her zaman doğrudur?",
+   "secenekler": [
+    "Olasılıkları birbirine eşittir.",
+    "Olasılıkları toplamı %100'dür.",
+    "Olasılıkları toplamı 2'dir."
+   ],
+   "dogru": 1,
+   "ipucu": "Siyah ve gri çoraplarla her şıkkı dene.",
+   "aciklama": "1 ile %100 aynıdır. [[7/10]] ve [[3/10]] eşit değildir ama toplamları 1'dir. (s. 80, 81)",
+   "kavram": "Toplam 1"
+  },
+  {
+   "soru": "Çekmecede yalnız siyah ve gri çorap var. “Siyah olmaması” ile aynı olan olay hangisidir?",
+   "secenekler": [
+    "Gri olması",
+    "Gri olmaması",
+    "Siyah olması"
+   ],
+   "dogru": 0,
+   "ipucu": "Çorap siyah değilse ne renk olabilir?",
+   "aciklama": "İki renk var. Siyah değilse gridir. (s. 80)",
+   "kavram": "Tümleyen Olay"
+  },
+  {
+   "soru": "Bir uygulama “Kar yağma olasılığı %120.” yazdı. Neden yanlış?",
+   "secenekler": [
+    "Kar için yüzde kullanılmaz.",
+    "Olasılık %50'den büyük olamaz.",
+    "Olasılık %100'den büyük olamaz."
+   ],
+   "dogru": 2,
+   "ipucu": "Kesin olacak bir olay yüzde kaçla gösterilir?",
+   "aciklama": "En büyük olasılık 1, yani %100'dür. (s. 81)",
+   "kavram": "En Az 0, En Çok 1"
+  },
+  {
+   "soru": "24 kişilik sınıfta 6 öğrenci gözlüklü. “Gözlüksüz öğrenci seçme” olayının kaç çıktısı vardır?",
+   "cevap": "18",
+   "ipucu": "Gözlüklü ve gözlüksüz öğrenciler birlikte kaç kişi?",
+   "aciklama": "24 − 6 = 18 çıktı. (s. 79)",
+   "kavram": "Birlikte Örnek Uzay",
+   "yardim": {
+    "adimlar": [
+     "Bütün sınıf örnek uzaydır.",
+     "Gözlüklüleri ayırınca kaç kişi kalır?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Tümleyen Olay": {
+    "ara": {
+     "yer": "e",
+     "soru": "Vişne çekmenin tümleyenine dokun, hangisi? Dokun.",
+     "cumle": "Kâsede üç şeker var. {Vişne çekmek} · {+Limon ya da nane çekmek} · {Yalnız nane çekmek}"
+    }
+   },
+   "Toplam 1": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi ikili tümleyen olabilir? Dokun.",
+     "cumle": "{0,2 ile 0,6} · {+0,4 ile 0,6} · {0,5 ile 0,6}"
+    }
+   },
+   "Yüzdeyle ve Ondalıkla": {
+    "ara": {
+     "yer": "e",
+     "soru": "Otobüse yetişememe olasılığı hangisi? Dokun.",
+     "cumle": "Yetişme olasılığı %80. Yetişememe olasılığı: {%80} · {+%20} · {%120}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "Olay ile tümleyeninin olasılıkları toplamı {1'dir|2'dir}."
+   },
+   {
+    "i": 5,
+    "c": "Olasılık 0'dan küçük, {1'den|100'den} büyük olamaz."
+   }
+  ]
+ }
+}

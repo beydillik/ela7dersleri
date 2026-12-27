@@ -1,0 +1,274 @@
+{
+ "id": "u7k3",
+ "unite": "7. Tema: Veriden Olasılığa",
+ "baslik": "Eşit Olasılıklı Olaylar",
+ "sayfalar": "s. 82–84",
+ "giris": "Bir torbadan kırmızı mı çıkar, mavi mi? Bazen ikisinin şansı aynıdır. Şansların eşit olup olmadığını anlamak için çıktıları sayacağız.",
+ "kavramlar": [
+  {
+   "ad": "Eşit Olasılıklı Olaylar",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='28' cy='40' r='9' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M23.5,36.9 q2.7,-3.1 5.4,-1.8' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='50' cy='40' r='9' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M45.5,36.9 q2.7,-3.1 5.4,-1.8' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='72' cy='40' r='9' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M67.5,36.9 q2.7,-3.1 5.4,-1.8' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='94' cy='40' r='9' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M89.5,36.9 q2.7,-3.1 5.4,-1.8' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='28' cy='66' r='9' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><path d='M23.5,62.9 q2.7,-3.1 5.4,-1.8' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='50' cy='66' r='9' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><path d='M45.5,62.9 q2.7,-3.1 5.4,-1.8' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='72' cy='66' r='9' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><path d='M67.5,62.9 q2.7,-3.1 5.4,-1.8' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='94' cy='66' r='9' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><path d='M89.5,62.9 q2.7,-3.1 5.4,-1.8' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f2c14e'>4 = 4</text></svg>",
+   "aciklama": "Aynı örnek uzayda eşit sayıda çıktısı olan olaylara eşit olasılıklı olaylar denir.",
+   "ek": "Pakette 25'er fındık, üzüm, nohut ve leblebi var. Bakmadan bir tane alırsak dördünün de çıkma olasılığı aynıdır. (s. 82)",
+   "akilda": "Çıktı sayısı eşitse şans eşit",
+   "soru": {
+    "soru": "Sepette 5 elma, 5 armut, 2 muz var. Rastgele bir meyve alınca hangi iki olay eşit olasılıklıdır?",
+    "secenekler": [
+     "Elma ile armut gelmesi",
+     "Elma ile muz gelmesi",
+     "Armut ile muz gelmesi"
+    ],
+    "dogru": 0,
+    "ipucu": "Her meyveden kaç tane olduğunu karşılaştır.",
+    "aciklama": "Elma da armut da 5 tane. (s. 82, 84)"
+   }
+  },
+  {
+   "ad": "Çıktı Sayısı Farklıysa",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='22' cy='40' r='8' fill='#f783ac' stroke='#1b2340' stroke-width='1.6'/><path d='M18.0,37.2 q2.4,-2.8 4.8,-1.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='41' cy='40' r='8' fill='#f783ac' stroke='#1b2340' stroke-width='1.6'/><path d='M37.0,37.2 q2.4,-2.8 4.8,-1.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='60' cy='40' r='8' fill='#f783ac' stroke='#1b2340' stroke-width='1.6'/><path d='M56.0,37.2 q2.4,-2.8 4.8,-1.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='79' cy='40' r='8' fill='#f783ac' stroke='#1b2340' stroke-width='1.6'/><path d='M75.0,37.2 q2.4,-2.8 4.8,-1.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='98' cy='40' r='8' fill='#f783ac' stroke='#1b2340' stroke-width='1.6'/><path d='M94.0,37.2 q2.4,-2.8 4.8,-1.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='22' cy='64' r='8' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/><path d='M18.0,61.2 q2.4,-2.8 4.8,-1.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='41' cy='64' r='8' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/><path d='M37.0,61.2 q2.4,-2.8 4.8,-1.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>5 > 2</text></svg>",
+   "aciklama": "Çıktı sayıları farklıysa olaylar eşit olasılıklı değildir. Çıktısı çok olan olay daha olasıdır.",
+   "ek": "Makinede 80 pembe, 20 turuncu sakız varsa pembe gelmesi daha olasıdır. (s. 83)",
+   "akilda": "Çok olan daha olası",
+   "soru": {
+    "soru": "Kutuda 6 basketbol, 4 voleybol topu var. Rastgele bir top alınıyor. Hangisi doğrudur?",
+    "secenekler": [
+     "İkisi eşit olasılıklıdır.",
+     "Voleybol topu daha olasıdır.",
+     "Basketbol topu daha olasıdır."
+    ],
+    "dogru": 2,
+    "ipucu": "Hangi toptan daha çok var?",
+    "aciklama": "6, 4'ten büyüktür. Basketbol topu gelmesi daha olasıdır. (s. 84)"
+   }
+  },
+  {
+   "ad": "Her Zaman %50 Değil",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M60,50 L60.0,16.0 A34,34 0 0 1 94.0,50.0 Z' fill='#ff8f8f' stroke='#1b2340' stroke-width='1.6'/><path d='M60,50 L94.0,50.0 A34,34 0 0 1 60.0,84.0 Z' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/><path d='M60,50 L60.0,84.0 A34,34 0 0 1 26.0,50.0 Z' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M60,50 L26.0,50.0 A34,34 0 0 1 60.0,16.0 Z' fill='#57d68d' stroke='#1b2340' stroke-width='1.6'/><text x='60.0' y='107.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>her biri %25</text></svg>",
+   "aciklama": "Eşit olasılık, olasılığın %50 olması demek değildir. Olasılık, örnek uzayda kaç çıktı olduğuna da bağlıdır.",
+   "ek": "Torbada 5'er kırmızı, sarı, siyah ve mavi top var. Her rengin olasılığı [[5/20]], yani %25'tir. (s. 83)",
+   "akilda": "Eşit ama %50 olmayabilir",
+   "soru": {
+    "soru": "Kutuda biri mavi olan 5 farklı renk boncuk var. Her renkten 3 tane var. Rastgele alınan boncuğun mavi olma olasılığı yüzde kaçtır?",
+    "cevap": "20",
+    "ipucu": "Beş rengin şansı aynı mı? Bütün bu renklere nasıl paylaşılır?",
+    "aciklama": "[[3/15]] = [[1/5]] = %20. (s. 83)",
+    "yardim": {
+     "adimlar": [
+      "Kutuda toplam kaç boncuk var?",
+      "Bunların kaçı mavi? Kesri yazıp sadeleştir."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Önce Çıktıları Listele",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='32.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#6fb3ff'>çift</text><rect x='21' y='43' width='22' height='22' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><text x='32.0' y='58.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#1b2340'>2</text><rect x='49' y='43' width='22' height='22' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><text x='60.0' y='58.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#1b2340'>4</text><rect x='77' y='43' width='22' height='22' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><text x='88.0' y='58.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#1b2340'>6</text><text x='60.0' y='84.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#ffa94d'>3'ten büyük</text><rect x='21' y='91' width='22' height='22' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><text x='32.0' y='106.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#1b2340'>4</text><rect x='49' y='91' width='22' height='22' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><text x='60.0' y='106.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#1b2340'>5</text><rect x='77' y='91' width='22' height='22' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><text x='88.0' y='106.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#1b2340'>6</text></svg>",
+   "aciklama": "Olay sözle anlatıldıysa önce çıktılarını yaz. Sonra kaç tane olduklarını karşılaştır.",
+   "ek": "Sayı küpünde çift sayılar 2, 4 ve 6'dır. 3'ten büyük sayılar 4, 5 ve 6'dır. İkisinin de 3 çıktısı var: eşit olasılıklı. (s. 75, 82)",
+   "akilda": "Yaz, say, karşılaştır",
+   "cozum": {
+    "baslik": "Yaz, say, karşılaştır",
+    "problem": "1'den 10'a kadar kartlarda “5'ten küçük” ile “6'dan büyük” gelmesi eşit olasılıklı mı?",
+    "adimlar": [
+     {
+      "metin": "Birincinin çıktılarını yaz.",
+      "islem": "1, 2, 3, 4 → 4 çıktı"
+     },
+     {
+      "metin": "İkincinin çıktılarını yaz.",
+      "islem": "7, 8, 9, 10 → 4 çıktı"
+     },
+     {
+      "metin": "Karşılaştır.",
+      "islem": "4 = 4"
+     }
+    ],
+    "sonuc": "İki olay eşit olasılıklıdır."
+   },
+   "soru": {
+    "soru": "1'den 10'a kadar sayılardan biri çekiliyor. “3'ün katı gelmesi” olayının kaç çıktısı vardır?",
+    "cevap": "3",
+    "ipucu": "Üçer üçer say, 10'u geçme.",
+    "aciklama": "3, 6 ve 9: 3 çıktı.",
+    "yardim": {
+     "adimlar": [
+      "İlk sayı 3. Sonra hangisi gelir?",
+      "10'dan küçük kaç tane yazdın?"
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Sayıları Eşitle",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='22' cy='40' r='8' fill='#ff8f8f' stroke='#1b2340' stroke-width='1.6'/><path d='M18.0,37.2 q2.4,-2.8 4.8,-1.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='41' cy='40' r='8' fill='#ff8f8f' stroke='#1b2340' stroke-width='1.6'/><path d='M37.0,37.2 q2.4,-2.8 4.8,-1.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='60' cy='40' r='8' fill='#ff8f8f' stroke='#1b2340' stroke-width='1.6'/><path d='M56.0,37.2 q2.4,-2.8 4.8,-1.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='79' cy='40' r='8' fill='#ff8f8f' stroke='#1b2340' stroke-width='1.6'/><path d='M75.0,37.2 q2.4,-2.8 4.8,-1.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='98' cy='40' r='8' fill='#ff8f8f' stroke='#1b2340' stroke-width='1.6'/><path d='M94.0,37.2 q2.4,-2.8 4.8,-1.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='22' cy='66' r='8' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M18.0,63.2 q2.4,-2.8 4.8,-1.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='41' cy='66' r='8' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M37.0,63.2 q2.4,-2.8 4.8,-1.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><circle cx='60' cy='66' r='8' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M56.0,63.2 q2.4,-2.8 4.8,-1.6' stroke='#fff' stroke-opacity='.7' stroke-width='2' fill='none' stroke-linecap='round'/><path d='M71,32 l16,16 M87,32 l-16,16 M90,32 l16,16 M106,32 l-16,16' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f2c14e'>3 ve 3</text></svg>",
+   "aciklama": "Olayların eşit olasılıklı olması için çıktı sayılarını eşitleriz. En az çıkarma için hepsini en az olana indiririz.",
+   "ek": "5 kırmızı, 3 mavi top var. 2 kırmızıyı çıkarırsak ikisi de 3 tane olur ve olasılıkları eşitlenir.",
+   "akilda": "En aza eşitle",
+   "soru": {
+    "soru": "Torbada 7 yeşil, 4 sarı top var. Olasılıkların eşit olması için en az kaç yeşil top çıkarılmalı?",
+    "cevap": "3",
+    "ipucu": "Yeşiller kaç tane kalırsa sarılarla eşit olur?",
+    "aciklama": "7 − 3 = 4. İki renkten de 4 top kalır. (s. 82)",
+    "birim": "top",
+    "yardim": {
+     "adimlar": [
+      "Sarılar 4 tane.",
+      "7'den kaç eksilirse aynı sayı olur?"
+     ]
+    }
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Çıktı sayıları eşit olan olaylar eşit olasılıklıdır.",
+  "Çıktısı çok olan olay daha olasıdır.",
+  "Eşit olasılık her zaman %50 demek değildir.",
+  "Olay sözle verildiyse önce çıktılarını yaz.",
+  "Olasılığın paydasına bütün çıktı sayısı yazılır.",
+  "Şansları eşitlemek için çıktı sayılarını eşitle."
+ ],
+ "sorular": [
+  {
+   "soru": "Görseldeki çark çevriliyor, bölmeler eş. Hangi iki sonuç eşit olasılıklıdır?",
+   "secenekler": [
+    "10 ile 30",
+    "10 ile 20",
+    "20 ile 30"
+   ],
+   "dogru": 1,
+   "ipucu": "Her sayı çarkta kaç bölmede yazıyor?",
+   "aciklama": "10 üç bölmede, 20 üç bölmede, 30 iki bölmede yazıyor. (s. 84)",
+   "kavram": "Eşit Olasılıklı Olaylar",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='8 eş bölmeli çark: üç bölmede 10, üç bölmede 20, iki bölmede 30 yazıyor'><rect width='300' height='180' rx='16' fill='#1b2340'/><path d='M150,94 L150.0,20.0 A74,74 0 0 1 202.3,41.7 Z' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M150,94 L202.3,41.7 A74,74 0 0 1 224.0,94.0 Z' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><path d='M150,94 L224.0,94.0 A74,74 0 0 1 202.3,146.3 Z' fill='#57d68d' stroke='#1b2340' stroke-width='1.6'/><path d='M150,94 L202.3,146.3 A74,74 0 0 1 150.0,168.0 Z' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M150,94 L150.0,168.0 A74,74 0 0 1 97.7,146.3 Z' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><path d='M150,94 L97.7,146.3 A74,74 0 0 1 76.0,94.0 Z' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M150,94 L76.0,94.0 A74,74 0 0 1 97.7,41.7 Z' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><path d='M150,94 L97.7,41.7 A74,74 0 0 1 150.0,20.0 Z' fill='#57d68d' stroke='#1b2340' stroke-width='1.6'/><text x='168.4' y='54.7' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#1b2340'>10</text><text x='194.3' y='80.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#1b2340'>20</text><text x='194.3' y='117.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#1b2340'>30</text><text x='168.4' y='143.3' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#1b2340'>10</text><text x='131.6' y='143.3' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#1b2340'>20</text><text x='105.7' y='117.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#1b2340'>10</text><text x='105.7' y='80.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#1b2340'>20</text><text x='131.6' y='54.7' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#1b2340'>30</text><polygon points='150,30 142,10 158,10' fill='#ff8f8f'/></svg>"
+  },
+  {
+   "soru": "Haftanın günlerinden biri rastgele seçiliyor. Hafta içi ile hafta sonu için hangisi doğrudur?",
+   "secenekler": [
+    "Olasılıkları eşittir.",
+    "Hafta sonu daha olasıdır.",
+    "Hafta içi daha olasıdır."
+   ],
+   "dogru": 2,
+   "ipucu": "Bir haftada kaç gün hafta içi, kaç gün hafta sonu?",
+   "aciklama": "Hafta içi 5 gün, hafta sonu 2 gün: [[5/7]] ve [[2/7]]. (s. 84)",
+   "kavram": "Çıktı Sayısı Farklıysa"
+  },
+  {
+   "soru": "Makinede 50 kırmızı, 50 sarı, 80 pembe, 20 turuncu sakız var. Kırmızı gelme olasılığı yüzde kaçtır?",
+   "cevap": "25",
+   "ipucu": "Kırmızı ile sarı eşit. Peki makinede yalnız onlar mı var?",
+   "aciklama": "Toplam 200 sakız. [[50/200]] = [[25/100]] = %25. (s. 83)",
+   "kavram": "Her Zaman %50 Değil",
+   "yardim": {
+    "adimlar": [
+     "Bütün sakızları topla.",
+     "Pay ve paydayı aynı sayıya böl, payda 100 olsun."
+    ]
+   }
+  },
+  {
+   "soru": "1'den 20'ye kadar numaralı dolaplardan biri seçiliyor. “Tek sayı olması” ile hangisi eşit olasılıklıdır?",
+   "secenekler": [
+    "Çift sayı olması",
+    "Asal sayı olması",
+    "13'ten büyük olması"
+   ],
+   "dogru": 0,
+   "ipucu": "Her olay için kaç dolap var, say.",
+   "aciklama": "Tek 10, çift 10 dolap. Asal 8, 13'ten büyük 7 dolap var. (s. 84)",
+   "kavram": "Önce Çıktıları Listele"
+  },
+  {
+   "soru": "Sepette 5 armut, 4 elma, 3 portakal var. Üçünün olasılığı eşit olsun diye toplam en az kaç meyve çıkarılmalı?",
+   "cevap": "3",
+   "ipucu": "Hangi meyve en az? Ötekileri ona göre düşün.",
+   "aciklama": "2 armut ve 1 elma çıkar: 2 + 1 = 3. Her meyveden 3 tane kalır. (s. 82)",
+   "kavram": "Sayıları Eşitle",
+   "birim": "meyve",
+   "yardim": {
+    "adimlar": [
+     "Her meyveden kaç tane kalmalı?",
+     "Kaç armut ve kaç elma fazla?"
+    ]
+   }
+  },
+  {
+   "soru": "Torbada 4 kırmızı, 4 mavi, 3 sarı top var. Can “Kırmızı ile mavi eşit, ikisi de %50.” dedi. Neyi unuttu?",
+   "secenekler": [
+    "Kırmızı ile mavinin sayısını",
+    "Sarı topları da saymayı",
+    "Topların rengini"
+   ],
+   "dogru": 1,
+   "ipucu": "Olasılığın paydasına ne yazılır?",
+   "aciklama": "Toplam 11 top var. Kırmızı da mavi de [[4/11]]. Eşitler ama %50 değiller. (s. 83)",
+   "kavram": "Her Zaman %50 Değil"
+  },
+  {
+   "soru": "Kutuda 9 çikolatalı, 9 vanilyalı kurabiye vardı. 2 çikolatalı yendi. Şimdi rastgele bir tane alınırsa hangisi doğrudur?",
+   "secenekler": [
+    "Olasılıklar hâlâ eşittir.",
+    "Çikolatalı daha olasıdır.",
+    "Vanilyalı daha olasıdır."
+   ],
+   "dogru": 2,
+   "ipucu": "Şimdi her birinden kaç tane kaldı?",
+   "aciklama": "7 çikolatalı, 9 vanilyalı kaldı. (s. 82)",
+   "kavram": "Çıktı Sayısı Farklıysa"
+  },
+  {
+   "soru": "Sayı küpü atılıyor. Hangi iki olay eşit olasılıklıdır?",
+   "secenekler": [
+    "Tek sayı ile 4'ten büyük sayı gelmesi",
+    "3'ten küçük ile 4'ten büyük sayı gelmesi",
+    "6 gelmesi ile çift sayı gelmesi"
+   ],
+   "dogru": 1,
+   "ipucu": "Her olayın çıktılarını yaz ve say.",
+   "aciklama": "3'ten küçük olanlar 1 ve 2'dir. 4'ten büyük olanlar 5 ve 6'dır. İkisinin de 2 çıktısı var. (s. 75, 82)",
+   "kavram": "Önce Çıktıları Listele"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Eşit Olasılıklı Olaylar": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi iki rengin şansı aynı? Dokun.",
+     "cumle": "4 mor, 4 bej, 9 gri düğme: {+Mor ile bej} · {Mor ile gri} · {Bej ile gri}"
+    }
+   },
+   "Çıktı Sayısı Farklıysa": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangisinin gelmesi daha olası? Dokun.",
+     "cumle": "Kavanozda {3 fıstık} ve {+11 badem} var."
+    }
+   },
+   "Her Zaman %50 Değil": {
+    "ara": {
+     "yer": "e",
+     "soru": "Paydaya hangi sayı yazılır? Dokun.",
+     "cumle": "Kutuda {2 kırmızı}, {2 yeşil}, {2 mor} kalem var; hepsi {+6 kalem}."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Çıktısı {çok|az} olan olay daha olasıdır."
+   },
+   {
+    "i": 4,
+    "c": "Olasılığın paydasına {bütün|istenen} çıktı sayısı yazılır."
+   }
+  ]
+ }
+}
