@@ -82,8 +82,8 @@ with sync_playwright() as pw:
     print("  tür dağılımı:", json.dumps({k: {t: round(n / 400, 2) for t, n in v.items()} for k, v in d["tur"].items()}, ensure_ascii=False))
     b = lambda k, h: set(d["tes"].get(k, {})) == {h}
     ok("teşhis: fark, kat, fazlasi, ekle, yarim", b("kat sorusunda fark", "fark") and b("fark sorusunda kat", "kat") and b("fazlası", "fazlasi") and b("alta ekledi", "ekle") and b("yalnız kat", "yarim"), json.dumps(d["tes"], ensure_ascii=False))
-    oku = page.evaluate("l => l.map(window.__I.mathSay)", ["Oran 2 : 3 ya da 2/3 diye yazılır.", "280 ÷ 4 = 70 km/sa.", "Kızlar sınıfın [[7/15]]'sidir.", "Akılda kalsın: 4 : ?", "40 TL/kg"])
-    ok("sesli okuma: oran, birim, kesir", oku == ["Oran 2 bölü 3 ya da 2 bölü 3 diye yazılır.", "280 bölü 4 eşittir 70 kilometre bölü saat.", "Kızlar sınıfın 15'te 7'sidir.", "Akılda kalsın: 4 bölü ?", "40 lira bölü kilogram"], str(oku))
+    oku = page.evaluate("l => l.map(window.__I.mathSay)", ["Oran 2 : 3 ya da 2/3 diye yazılır.", "280 ÷ 4 = 70 km/sa.", "Kızlar sınıfın [[7/15]]'sidir.", "Akılda kalsın: 4 : ?", "40 TL/kg", "24\u00a0000 liranın %15'i"])
+    ok("sesli okuma: oran, birim, kesir", oku == ["Oran 2 bölü 3 ya da 2 bölü 3 diye yazılır.", "280 bölü 4 eşittir 70 kilometre bölü saat.", "Kızlar sınıfın 15'te 7'sidir.", "Akılda kalsın: 4 bölü ?", "40 lira bölü kilogram", "24000 liranın yüzde 15'i"], str(oku))
     ok("Hızlı menüde beceri u6k1'de var", "Kaç katı?" in page.inner_text("body"))
     for no, svad in ((1, "Kaç fazla mı"), (2, "Kaçla çarpılır"), (3, "İki sıra, aynı kat")):
         page.goto(f"{URL}/mat2/#beceri-kat"); page.reload(); page.wait_for_timeout(900)

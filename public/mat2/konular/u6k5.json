@@ -1,0 +1,262 @@
+{
+ "id": "u6k5",
+ "unite": "6. Tema: Sayılar ve Nicelikler (2)",
+ "baslik": "Orantı: Doğru, Ters, Orantısız",
+ "sayfalar": "s. 57–61, 71",
+ "giris": "İki şey birlikte değişebilir: bilet sayısı ile para, işçi sayısı ile süre gibi. Bazen ikisi de artar, bazen biri artarken öteki azalır. Bazen de aralarında hiç orantı yoktur.",
+ "kavramlar": [
+  {
+   "ad": "Orantı",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='30.0' y='56.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f5f6fa'>3</text><path d='M13.0,62 h34' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='30.0' y='79.1' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f5f6fa'>150</text><text x='60.0' y='69.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#f2c14e'>=</text><text x='90.0' y='56.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f5f6fa'>6</text><path d='M73.0,62 h34' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='90.0' y='79.1' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f5f6fa'>300</text></svg>",
+   "aciklama": "Aynı çarpımsal ilişkiye sahip iki oranın eşitliğine orantı denir. Yani denk iki oranı eşitlersek orantı kurarız.",
+   "ek": "3 bilet 150 TL ise 6 bilet 300 TL'dir. 3 : 150 = 6 : 300 bir orantıdır. (s. 57)",
+   "akilda": "İki oran eşit",
+   "soru": {
+    "soru": "2 : 5 = 8 : ? orantısında soru işareti yerine hangi sayı gelir?",
+    "cevap": "20",
+    "ipucu": "2'den 8'e nasıl gelinmiş?",
+    "aciklama": "2 · 4 = 8 ve 5 · 4 = 20. (s. 57, 61)",
+    "yardim": {
+     "adimlar": [
+      "8 sayısı 2'nin kaç katı?",
+      "5'i de aynı sayıyla çarp."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Aynı Yönlü mü, Zıt Yönlü mü?",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M24,56 V26' stroke='#6fb3ff' stroke-width='5' stroke-linecap='round'/><path d='M17,35 L24,26 L31,35' stroke='#6fb3ff' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M44,56 V26' stroke='#ffa94d' stroke-width='5' stroke-linecap='round'/><path d='M37,35 L44,26 L51,35' stroke='#ffa94d' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><text x='83.0' y='46.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f5f6fa'>aynı</text><path d='M14,66 H106' stroke='#9aa3bf' stroke-width='1.6'/><path d='M24,106 V76' stroke='#6fb3ff' stroke-width='5' stroke-linecap='round'/><path d='M17,85 L24,76 L31,85' stroke='#6fb3ff' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M44,76 V106' stroke='#ffa94d' stroke-width='5' stroke-linecap='round'/><path d='M37,97 L44,106 L51,97' stroke='#ffa94d' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/><text x='83.0' y='97.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f5f6fa'>zıt</text></svg>",
+   "aciklama": "İki nicelik birlikte artıp birlikte azalıyorsa değişim aynı yönlüdür. Biri artarken öteki azalıyorsa zıt yönlüdür.",
+   "ek": "Ürün sayısı artarsa ödenen para da artar: aynı yönlü. Musluk hızlanırsa havuzun dolma süresi azalır: zıt yönlü. (s. 58, 59)",
+   "akilda": "İkisi de mi artıyor?",
+   "soru": {
+    "soru": "Hangisinde nicelikler zıt yönlü değişir?",
+    "secenekler": [
+     "Alınan yumurta sayısı ile ödenen para",
+     "Koşucunun hızı ile yarışı bitirme süresi",
+     "Karenin kenarı ile çevresi"
+    ],
+    "dogru": 1,
+    "ipucu": "Her şıkta ilk niceliği büyüt. İkincisine ne olur?",
+    "aciklama": "Koşucu hızlanırsa yarışı daha kısa sürede bitirir. (s. 61)"
+   }
+  },
+  {
+   "ad": "Doğru Orantı",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='20' y='18' width='40' height='24' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='40.0' y='34.9' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#6fb3ff'>4</text><rect x='60' y='18' width='40' height='24' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='80.0' y='34.9' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#ffa94d'>24</text><rect x='20' y='42' width='40' height='24' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='40.0' y='58.9' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#6fb3ff'>8</text><rect x='60' y='42' width='40' height='24' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='80.0' y='58.9' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#ffa94d'>48</text><text x='60.0' y='88.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>24 ÷ 4 = 6</text><text x='60.0' y='107.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>48 ÷ 8 = 6</text></svg>",
+   "aciklama": "Aynı yönlü ve sabit çarpımsal ilişki içeren nicelikler doğru orantılıdır. Biri kaç katına çıkarsa öteki de o kadar katına çıkar.",
+   "ek": "4 ürün 24 TL, 8 ürün 48 TL. Parayı ürün sayısına bölersek hep 6 çıkar. Bölüm sabittir. (s. 58)",
+   "akilda": "Bölüm hep aynı",
+   "soru": {
+    "soru": "Karenin kenarı 3 katına çıkarsa çevresi ne olur?",
+    "secenekler": [
+     "3 cm artar.",
+     "Değişmez.",
+     "3 katına çıkar."
+    ],
+    "dogru": 2,
+    "ipucu": "Kenarı 2 cm olan bir kareyle dene: çevresi 8 cm.",
+    "aciklama": "Kenar 2 cm iken çevre 8 cm, kenar 6 cm iken çevre 24 cm. İkisi de 3 katına çıktı. (s. 58)"
+   }
+  },
+  {
+   "ad": "Ters Orantı",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='20' y='18' width='40' height='24' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='40.0' y='34.9' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#6fb3ff'>5</text><rect x='60' y='18' width='40' height='24' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='80.0' y='34.9' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#ffa94d'>12</text><rect x='20' y='42' width='40' height='24' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='40.0' y='58.9' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#6fb3ff'>10</text><rect x='60' y='42' width='40' height='24' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='80.0' y='58.9' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#ffa94d'>6</text><text x='60.0' y='88.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>5 · 12 = 60</text><text x='60.0' y='107.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>10 · 6 = 60</text></svg>",
+   "aciklama": "Zıt yönlü ve sabit çarpımsal ilişki içeren nicelikler ters orantılıdır. Biri 2 katına çıkarsa öteki yarıya iner.",
+   "ek": "Musluk saatte 5 metreküp akıtınca havuz 12 saatte, 10 metreküp akıtınca 6 saatte dolar. 5 · 12 = 10 · 6 = 60. Çarpım sabittir. (s. 59)",
+   "akilda": "Çarpım hep aynı",
+   "cozum": {
+    "baslik": "Çarpımdan bul",
+    "problem": "Bir havuzu 3 eş musluk 8 saatte dolduruyor. 6 musluk kaç saatte doldurur?",
+    "adimlar": [
+     {
+      "metin": "Musluk 2 katına çıkınca süre yarıya iner: ters orantı.",
+      "islem": "çarpım sabit"
+     },
+     {
+      "metin": "Bildiğin satırı çarp.",
+      "islem": "3 · 8 = 24"
+     },
+     {
+      "metin": "24'ü yeni musluk sayısına böl.",
+      "islem": "24 ÷ 6 = 4"
+     }
+    ],
+    "sonuc": "6 musluk havuzu 4 saatte doldurur."
+   },
+   "soru": {
+    "soru": "Bir işi 2 işçi 12 günde bitiriyor. Aynı hızla çalışan 4 işçi bu işi kaç günde bitirir?",
+    "cevap": "6",
+    "ipucu": "İşçi sayısı 2 katına çıktı. Süre uzar mı, kısalır mı?",
+    "aciklama": "2 · 12 = 24 ve 24 ÷ 4 = 6 gün. (s. 61)",
+    "birim": "gün",
+    "yardim": {
+     "adimlar": [
+      "4 işçi, 2 işçinin kaç katı? Süre buna göre nasıl değişir?",
+      "2 işçinin satırında çarpım kaç? 4 işçinin satırında kaç olmalı?"
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Tablodan Tanı",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='36.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>bölüm aynı</text><text x='60.0' y='54.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#6fb3ff'>→ doğru</text><path d='M20,63 H100' stroke='#9aa3bf' stroke-width='1.6'/><text x='60.0' y='84.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>çarpım aynı</text><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#ffa94d'>→ ters</text></svg>",
+   "aciklama": "Her satırda ikinci sayıyı birinciye böl. Bölüm hep aynıysa doğru orantı vardır. Bölüm değişiyorsa çarp. Çarpım hep aynıysa ters orantı vardır.",
+   "ek": "50 ile 75, 70 ile 105, 100 ile 150: ikinci sayı hep birincinin 1,5 katı. Doğru orantı. (s. 61)",
+   "akilda": "Önce böl, sonra çarp",
+   "soru": {
+    "soru": "Tabloda 2 ile 18, 3 ile 12, 4 ile 9 yan yana. Bu tablo hangisini gösterir?",
+    "secenekler": [
+     "Doğru orantı",
+     "Ters orantı",
+     "Orantı yok"
+    ],
+    "dogru": 1,
+    "ipucu": "Her satırdaki iki sayıyı önce böl, sonra çarp.",
+    "aciklama": "2 · 18 = 3 · 12 = 4 · 9 = 36. Çarpım sabit. (s. 61)"
+   }
+  },
+  {
+   "ad": "Orantılı Değil",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='26.0' width='20.0' height='14' rx='5' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><rect x='14.0' y='43.0' width='40.0' height='14' rx='5' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><text x='88.0' y='47.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>2 katı</text><rect x='14.0' y='72.0' width='60.0' height='14' rx='5' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><rect x='14.0' y='89.0' width='80.0' height='14' rx='5' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><text x='103.0' y='86.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#ff8f8f'>?</text></svg>",
+   "aciklama": "Bölüm de çarpım da sabit değilse nicelikler orantılı değildir. Birlikte artmak yetmez. Birinin artıp ötekinin azalması da yetmez.",
+   "ek": "Yusuf 5, Merve 10 yaşında. Yusuf 15 olunca Merve 20 yaşında olur. Merve artık Yusuf'un 2 katı değildir. (s. 71)",
+   "akilda": "Birlikte artmak yetmez",
+   "soru": {
+    "soru": "Hangi iki nicelik orantılı değildir?",
+    "secenekler": [
+     "Aynı sütten alınan kutu sayısı ile ödenen para",
+     "Sabit hızla giden arabanın süresi ile yolu",
+     "Kişinin kitap sayısı ile kitap okuma süresi"
+    ],
+    "dogru": 2,
+    "ipucu": "Birini 2 katına çıkar. Ötekinin ne olacağını kesin bilebilir misin?",
+    "aciklama": "Çok kitabı olan biri az okuyabilir. Aralarında sabit bir kat yoktur. (s. 57)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "İki oranın eşitliğine orantı denir.",
+  "Doğru orantıda biri kaç katına çıkarsa öteki de o kadar katına çıkar.",
+  "Doğru orantıda bölüm hep aynıdır.",
+  "Ters orantıda biri artarken öteki azalır.",
+  "Ters orantıda çarpım hep aynıdır.",
+  "Bölüm de çarpım da değişiyorsa orantı yoktur."
+ ],
+ "sorular": [
+  {
+   "soru": "Su filtresi sabit hızla çalışıyor. Çift sayı doğrusuna göre 18 dakikada kaç litre su arıtır?",
+   "cevap": "81",
+   "ipucu": "18 dakikaya 6 dakikadan nasıl gelirsin?",
+   "aciklama": "18 sayısı 6'nın 3 katı. 27 · 3 = 81 litre. (s. 58)",
+   "kavram": "Doğru Orantı",
+   "birim": "L",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Çift sayı doğrusu: 6 dakikada 27 litre, 12 dakikada 54 litre, 18 dakikada soru işareti'><rect width='300' height='180' rx='16' fill='#1b2340'/><path d='M70,70 H276' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><polygon points='285,70 274,65 274,75' fill='#f5f6fa'/><path d='M70,118 H276' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><polygon points='285,118 274,113 274,123' fill='#f5f6fa'/><text x='34.0' y='75.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#6fb3ff'>dakika</text><text x='34.0' y='123.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#ffa94d'>litre</text><path d='M70.0,63 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><path d='M70.0,111 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='70.0' y='56.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#6fb3ff'>0</text><text x='70.0' y='144.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#ffa94d'>0</text><path d='M130.0,63 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><path d='M130.0,111 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='130.0' y='56.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#6fb3ff'>6</text><text x='130.0' y='144.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#ffa94d'>27</text><path d='M190.0,63 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><path d='M190.0,111 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='190.0' y='56.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#6fb3ff'>12</text><text x='190.0' y='144.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#ffa94d'>54</text><path d='M250.0,63 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><path d='M250.0,111 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='250.0' y='56.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#6fb3ff'>18</text><text x='250.0' y='144.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f2c14e'>?</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "6 dakikadan 18 dakikaya kaç kat var?",
+     "27'yi de aynı sayıyla çarp."
+    ]
+   }
+  },
+  {
+   "soru": "Tekerlekteki teller eşit aralıklı. 6 tel olursa yan yana iki tel arası kaç derece olur?",
+   "cevap": "60",
+   "ipucu": "Tel sayısı artınca açıya ne oluyor? Bu hangi orantı?",
+   "aciklama": "3 · 120 = 4 · 90 = 360. 360 ÷ 6 = 60 derece. (s. 60)",
+   "kavram": "Ters Orantı",
+   "birim": "°",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='3 telli tekerlekte teller arası 120 derece, 4 telli tekerlekte 90 derece'><rect width='300' height='180' rx='16' fill='#1b2340'/><circle cx='80' cy='80' r='50' fill='none' stroke='#f5f6fa' stroke-width='5'/><path d='M80,80 L80.0,30.0' stroke='#6fb3ff' stroke-width='4'/><path d='M80,80 L123.3,105.0' stroke='#6fb3ff' stroke-width='4'/><path d='M80,80 L36.7,105.0' stroke='#6fb3ff' stroke-width='4'/><circle cx='80' cy='80' r='5' fill='#f2c14e'/><circle cx='220' cy='80' r='50' fill='none' stroke='#f5f6fa' stroke-width='5'/><path d='M220,80 L220.0,30.0' stroke='#6fb3ff' stroke-width='4'/><path d='M220,80 L270.0,80.0' stroke='#6fb3ff' stroke-width='4'/><path d='M220,80 L220.0,130.0' stroke='#6fb3ff' stroke-width='4'/><path d='M220,80 L170.0,80.0' stroke='#6fb3ff' stroke-width='4'/><circle cx='220' cy='80' r='5' fill='#f2c14e'/><text x='80.0' y='160.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f5f6fa'>3 tel: 120°</text><text x='220.0' y='160.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f5f6fa'>4 tel: 90°</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "3 telli ve 4 telli tekerlekte hangi işlemin sonucu aynı çıkıyor?",
+     "6 telde de aynı sonuç çıkmalı. Açı kaç olur?"
+    ]
+   }
+  },
+  {
+   "soru": "Görseldeki C ve D sayıları için hangisi doğrudur?",
+   "secenekler": [
+    "Doğru orantılıdır.",
+    "Ters orantılıdır.",
+    "Orantılı değildir."
+   ],
+   "dogru": 2,
+   "ipucu": "Önce D'yi C'ye böl, sonra ikisini çarp.",
+   "aciklama": "20 ÷ 10 = 2 ama 60 ÷ 12 = 5. Çarpımlar da farklı: 200, 440, 720. (s. 61)",
+   "kavram": "Tablodan Tanı",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='C ve D tablosu: 10 ile 20, 11 ile 40, 12 ile 60'><rect width='300' height='180' rx='16' fill='#1b2340'/><rect x='80' y='14' width='70' height='34' fill='#303c6b' stroke='#9aa3bf' stroke-width='1.6'/><text x='115.0' y='37.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#6fb3ff'>C</text><rect x='150' y='14' width='70' height='34' fill='#303c6b' stroke='#9aa3bf' stroke-width='1.6'/><text x='185.0' y='37.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#ffa94d'>D</text><rect x='80' y='48' width='70' height='38' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='115.0' y='73.3' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#6fb3ff'>10</text><rect x='150' y='48' width='70' height='38' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='185.0' y='73.3' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#ffa94d'>20</text><rect x='80' y='86' width='70' height='38' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='115.0' y='111.3' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#6fb3ff'>11</text><rect x='150' y='86' width='70' height='38' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='185.0' y='111.3' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#ffa94d'>40</text><rect x='80' y='124' width='70' height='38' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='115.0' y='149.3' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#6fb3ff'>12</text><rect x='150' y='124' width='70' height='38' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='185.0' y='149.3' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#ffa94d'>60</text></svg>"
+  },
+  {
+   "soru": "? : 6 = 14 : 42 orantısında soru işareti yerine hangi sayı gelir?",
+   "cevap": "2",
+   "ipucu": "42'den 6'ya nasıl gelinmiş?",
+   "aciklama": "42 ÷ 7 = 6 ve 14 ÷ 7 = 2. (s. 61)",
+   "kavram": "Orantı",
+   "yardim": {
+    "adimlar": [
+     "42'yi hangi sayıya bölersen 6 olur?",
+     "14'ü de aynı sayıya böl."
+    ]
+   }
+  },
+  {
+   "soru": "Eş makineler belli bir miktar ürün üretiyor. Makine sayısı artarsa üretim süresi nasıl değişir?",
+   "secenekler": [
+    "Süre artar, değişim aynı yönlüdür.",
+    "Süre azalır, değişim zıt yönlüdür.",
+    "Süre değişmez."
+   ],
+   "dogru": 1,
+   "ipucu": "Aynı işi daha çok makine yaparsa iş ne zaman biter?",
+   "aciklama": "Makine artar, süre azalır: zıt yönlü değişim. (s. 61)",
+   "kavram": "Aynı Yönlü mü, Zıt Yönlü mü?"
+  },
+  {
+   "soru": "1 tişört güneşte 40 dakikada kuruyor. Yan yana aynı anda asılan 10 tişört kaç dakikada kurur?",
+   "secenekler": [
+    "400 dakikada",
+    "4 dakikada",
+    "40 dakikada"
+   ],
+   "dogru": 2,
+   "ipucu": "Tişörtler sırayla mı kuruyor, birlikte mi?",
+   "aciklama": "Hepsi aynı anda kurur: yine 40 dakika. Tişört sayısı ile süre orantılı değildir. (s. 71)",
+   "kavram": "Orantılı Değil"
+  },
+  {
+   "soru": "Selin “2 eş musluk havuzu 8 saatte doldurursa 4 eş musluk 16 saatte doldurur.” dedi. Nerede hata yaptı?",
+   "secenekler": [
+    "Ters orantıyı doğru orantı sandı.",
+    "2 ile 8'i toplamayı unuttu.",
+    "Musluk sayısını yarıya indirdi."
+   ],
+   "dogru": 0,
+   "ipucu": "Musluk çoğalınca havuz daha geç mi dolar?",
+   "aciklama": "Musluk 2 katına çıkınca süre yarıya iner: 4 saat. (s. 59)",
+   "kavram": "Ters Orantı"
+  },
+  {
+   "soru": "Hangi iki nicelik doğru orantılıdır?",
+   "secenekler": [
+    "Fotokopi sayfası sayısı ile ödenen ücret",
+    "İşçi sayısı ile işin bitme süresi",
+    "Çocuğun yaşı ile boyu"
+   ],
+   "dogru": 0,
+   "ipucu": "Birini 2 katına çıkar. Öteki de tam 2 katına çıkıyor mu?",
+   "aciklama": "Sayfa sayısı 2 katına çıkarsa ücret de 2 katına çıkar. (s. 61)",
+   "kavram": "Doğru Orantı"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

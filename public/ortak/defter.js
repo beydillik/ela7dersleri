@@ -55,7 +55,7 @@
   // Oran okunuşu (mat2, 27 Aralık 2026): "3 : 2" ve "3/2" → "3 bölü 2"; "km/sa." → "kilometre bölü saat". Kesir belirten yerde [[3/2]] yazılır, o "2'de 3" okunur.
   const ORAN_BR = { "km/sa": "kilometre bölü saat", "L/sa": "litre bölü saat", "TL/kg": "lira bölü kilogram", "kelime/dakika": "kelime bölü dakika", "dakika/kelime": "dakika bölü kelime", "litre/saat": "litre bölü saat" };
   const oranSay = s => S.ders && S.ders.kod === "mat2" ? s.replace(/(^|[^A-Za-zÇĞİÖŞÜçğıöşü])(km\/sa|L\/sa|TL\/kg|kelime\/dakika|dakika\/kelime|litre\/saat)(?![a-zçğıöşü])/g, (m, o, b) => o + ORAN_BR[b])
-    .replace(/([\da-z?]) : (?=[\da-z?])/g, "$1 bölü ").replace(/(^|[\s(“])(\d+)\/(\d+)(?=[\s).,'’”:]|$)/g, "$1$2 bölü $3") : s;
+    .replace(/(\d)\u00a0(\d{3})(?!\d)/g, "$1$2").replace(/%(\d)/g, "yüzde $1").replace(/([\da-z?]) : (?=[\da-z?])/g, "$1 bölü ").replace(/(^|[\s(“])(\d+)\/(\d+)(?=[\s).,'’”:]|$)/g, "$1$2 bölü $3") : s;
   const mathSay = s => oranSay(noktaSay(String(s))).replace(/(^|[^\p{L}])Hz\.\s*/gu, "$1Hazreti ")
     .replace(/\s*\((?:SB |WB )?s\.\s?\d[^)]*\)/g, "")   // sayfa notu sesli okunmaz (5 Aralık 2026)
     .replace(/(^|[\s("“])(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.(?=\s+[A-ZÇĞİÖŞÜ])/g, (m, o, r) => o + ROMA_SIRA[r])

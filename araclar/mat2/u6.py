@@ -1,8 +1,8 @@
-"""Matematik 2. dönem 6. tema konu dosyaları, 1. parça (u6k1–u6k4; 27 Aralık 2026).
-Kullanım: python3 -I araclar/mat2/u6.py  → public/mat2/konular/u6k*.json; ardından kendiliğinden izle/uret.py (u6k1, u6k3) ve hizli/uret.py (u6k2, u6k4) çalışır.
-Konu JSON'unu elle düzenleme; burada düzelt. Kitap: s. 38–56. Kitaptaki sayılar kullanılınca sayfa yazılı, öteki örnekler bizimdir (cevap anahtarı PDF'te yok).
+"""Matematik 2. dönem 6. tema konu dosyaları (u6k1–u6k7; 27 Aralık 2026).
+Kullanım: python3 -I araclar/mat2/u6.py  → public/mat2/konular/u6k*.json; ardından kendiliğinden izle/uret.py (u6k1, u6k3, u6k5) ve hizli/uret.py (u6k2, u6k4, u6k6, u6k7) çalışır.
+Konu JSON'unu elle düzenleme; burada düzelt. Kitap: s. 38–72. Kitaptaki sayılar kullanılınca sayfa yazılı, öteki örnekler bizimdir (cevap anahtarı PDF'te yok).
 Yazım: oran "3 : 2" ya da "3/2" (sesli "3 bölü 2"); kesir belirten yerde [[3/2]] (sesli "2'de 3")."""
-import json, os, runpy, subprocess, sys
+import json, math, os, re, runpy, subprocess, sys
 K = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 globals().update({k: v for k, v in runpy.run_path(f"{K}/araclar/izle/mat2/_oran.py").items() if not k.startswith("__")})
 RENK = ["#1d8f80", "#2364c7", "#d9661f", "#c2255c", "#2f9e44", "#7048c8", "#b7791f"]
@@ -172,6 +172,127 @@ KONU["u6k4"] = {"giris": "Markette iki paket var: Biri küçük ve ucuz, öteki 
   S("4 işçi 1 günde 20 metre duvar örüyor. “20 ÷ 4 = 5” sonucu neyi söyler?", ["1 metre duvarı 5 işçi örer.", "5 işçi 4 metre duvar örer.", "1 işçiye 5 metre duvar düşer."], 2, "Hangi sayıyı 1 yapmak için 4'e böldük?", "İşçi sayısını 1'e indirdik; 1 işçiye 5 metre düşer. (s. 51)", "Birimin Anlamı"),
  ]}
 
+# ---------- Blok 3: orantı, doğru orantı problemleri, yüzde ----------
+ok_ = lambda x, y1, y2, r: f"<path d='M{x},{y1} V{y2}' stroke='{r}' stroke-width='5' stroke-linecap='round'/><path d='M{x - 7},{y2 + (9 if y2 < y1 else -9)} L{x},{y2} L{x + 7},{y2 + (9 if y2 < y1 else -9)}' stroke='{r}' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/>"
+def tablok(x, y, w, h, satir, s=14): return "".join(hucre(x + j * w, y + i * h, w, h, t, (MAV, TUR, SARI)[j], "#26315a", s) for i, r in enumerate(satir) for j, t in enumerate(r))
+yuzde = lambda x, y, w, p, r=SARI, h=20: serit(x, y, w, h, "#3a4a86", 1, 3) + serit(x, y, w * p / 100, h, r, 1, 3)
+teker = lambda cx, cy, r, n: f"<circle cx='{cx}' cy='{cy}' r='{r}' fill='none' stroke='{ACIK}' stroke-width='5'/>" + "".join(f"<path d='M{cx},{cy} L{cx + r * math.sin(2 * math.pi * i / n):.1f},{cy - r * math.cos(2 * math.pi * i / n):.1f}' stroke='{MAV}' stroke-width='4'/>" for i in range(n)) + f"<circle cx='{cx}' cy='{cy}' r='5' fill='{SARI}'/>"
+KART.update({
+ "Orantı": kart(kesirciz(30, 62, "3", "150", ACIK, 19, 34), yz(60, 69, "=", SARI, 24), kesirciz(90, 62, "6", "300", ACIK, 19, 34)),
+ "Aynı Yönlü mü, Zıt Yönlü mü?": kart(ok_(24, 56, 26, MAV), ok_(44, 56, 26, TUR), yz(83, 46, "aynı", ACIK, 16), f"<path d='M14,66 H106' stroke='{SOLUK}' stroke-width='1.6'/>", ok_(24, 106, 76, MAV), ok_(44, 76, 106, TUR), yz(83, 97, "zıt", ACIK, 16)),
+ "Doğru Orantı": kart(tablok(20, 18, 40, 24, (("4", "24"), ("8", "48"))), yz(60, 88, "24 ÷ 4 = 6", ACIK, 15), yz(60, 107, "48 ÷ 8 = 6", ACIK, 15)),
+ "Ters Orantı": kart(tablok(20, 18, 40, 24, (("5", "12"), ("10", "6"))), yz(60, 88, "5 · 12 = 60", ACIK, 15), yz(60, 107, "10 · 6 = 60", ACIK, 15)),
+ "Tablodan Tanı": kart(yz(60, 36, "bölüm aynı", ACIK, 15), yz(60, 54, "→ doğru", MAV, 15), f"<path d='M20,63 H100' stroke='{SOLUK}' stroke-width='1.6'/>", yz(60, 84, "çarpım aynı", ACIK, 15), yz(60, 102, "→ ters", TUR, 15)),
+ "Orantılı Değil": kart(serit(14, 26, 20, 14, MAV), serit(14, 43, 40, 14, TUR), yz(88, 47, "2 katı", ACIK, 14), serit(14, 72, 60, 14, MAV), serit(14, 89, 80, 14, TUR), yz(103, 86, "?", KIR, 22)),
+ "Önce Tabloya Yaz": kart(hucre(14, 26, 46, 22, "saat", MAV, "#303c6b", 13), hucre(60, 26, 46, 22, "poğaça", TUR, "#303c6b", 11), tablok(14, 48, 46, 25, (("4", "120"), ("7", "?")), 16)),
+ "Kat Bulma": kart(tablok(30, 34, 32, 28, (("4", "70"), ("12", "?")), 15), yayok(26, 46, 26, 80, -12, 0, KIR, 2.6, 6), yayok(98, 46, 98, 80, 12, 0, KIR, 2.6, 6), yz(60, 112, "× 3", KIR, 17)),
+ "1'e İnme": kart(tablok(28, 16, 32, 27, (("4", "120"), ("1", "30"), ("7", "210")), 14), yayok(25, 30, 25, 54, -10, 0, KIR, 2.4, 6), yayok(25, 58, 25, 84, -10, 0, YES, 2.4, 6), yz(60, 112, "÷ 4, sonra × 7", SARI, 13)),
+ "İçler-Dışlar Çarpımı": kart(yz(60, 66, "2 : 3 = 5 : 7,5", ACIK, 15), f"<path d='M12,48 V34 H102 V48' stroke='{MAV}' stroke-width='3' fill='none'/><path d='M34,76 V88 H74 V76' stroke='{TUR}' stroke-width='3' fill='none'/>", yz(57, 27, "dışlar", MAV, 13), yz(54, 104, "içler", TUR, 13)),
+ "Ölçek": kart(f"<path d='M10,58 H110 M34,58 V26 M86,58 V26 M10,56 Q20,36 34,28 Q60,72 86,28 Q100,36 110,56' stroke='{ACIK}' stroke-width='3.4' fill='none' stroke-linecap='round'/>", yz(60, 82, "1 cm", MAV, 15), yz(60, 102, "gerçekte 20 m", TUR, 13)),
+ "Oranla Paylaştırma": kart(*[serit(15 + i * 13, 34, 13, 26, MAV if i < 3 else TUR, 1, 0) for i in range(7)], yz(34, 80, "3", MAV, 18), yz(80, 80, "4", TUR, 18), yz(60, 104, "7 eş parça", SARI, 15)),
+ "Bütün, %100": kart(yuzde(14, 40, 92, 75), yz(48, 32, "%75", SARI, 15), yz(94, 32, "%100", ACIK, 13), yz(60, 88, "parça ve bütün", ACIK, 13)),
+ "Parçayı Bulma": kart(yuzde(14, 34, 92, 30), yz(28, 72, "?", SARI, 22), yz(92, 71, "200", ACIK, 16), yz(60, 102, "%30'u kaç?", ACIK, 15)),
+ "Bütünü Bulma": kart(yuzde(14, 34, 92, 75), "".join(f"<path d='M{14 + 23 * i},34 v20' stroke='{KOYU}' stroke-width='2'/>" for i in (1, 2, 3)), yz(48, 72, "9", SARI, 18), yz(98, 73, "?", ACIK, 22), yz(60, 102, "%75'i 9", ACIK, 15)),
+ "Yüzde Kaçı?": kart(kesirciz(34, 56, "28", "80", ACIK, 21, 34), yz(82, 63, "× 100", KIR, 16), yz(60, 104, "%35", SARI, 22)),
+ "İndirimli Fiyat": kart(f"<path d='M18,54 L44,26 H102 V82 H44 Z' fill='{TUR}' stroke='{KOYU}' stroke-width='2'/><circle cx='38' cy='54' r='5' fill='{KOYU}'/>", yz(73, 61, "−%15", KOYU, 18), yz(60, 106, "indirimi çıkar", ACIK, 13)),
+ "Kalan Yüzdeden Git": kart(serit(14, 36, 78, 24, YES, 1, 3), serit(92, 36, 14, 24, KIR, 1, 3), yz(53, 53, "%85", KOYU, 15), yz(60, 88, "%100 − %15", ACIK, 15), yz(60, 107, "= %85", YES, 15)),
+ "Zam": kart(serit(12, 36, 80, 24, MAV, 1, 3), serit(92, 36, 16, 24, TUR, 1, 3), yz(52, 53, "%100", KOYU, 15), yz(60, 88, "%100 + %20", ACIK, 15), yz(60, 107, "= %120", SARI, 15)),
+})
+SV.update({
+ "gri": cift("Çift sayı doğrusu: 6 dakikada 27 litre, 12 dakikada 54 litre, 18 dakikada soru işareti", "dakika", "litre", [(70, "0", "0"), (130, "6", "27"), (190, "12", "54"), (250, "18", "?")]),
+ "teker": gorsel("3 telli tekerlekte teller arası 120 derece, 4 telli tekerlekte 90 derece", teker(80, 80, 50, 3), teker(220, 80, 50, 4), yz(80, 160, "3 tel: 120°", ACIK, 16), yz(220, 160, "4 tel: 90°", ACIK, 16)),
+ "cd": gorsel("C ve D tablosu: 10 ile 20, 11 ile 40, 12 ile 60", hucre(80, 14, 70, 34, "C", MAV, "#303c6b", 17), hucre(150, 14, 70, 34, "D", TUR, "#303c6b", 17), tablok(80, 48, 70, 38, (("10", "20"), ("11", "40"), ("12", "60")), 18)),
+ "yol": tablo2("Saat ve kilometre tablosu", "saat", "km", ["3", "5"], ["240", "?"], 76),
+ "yuz40": cift("Çift sayı doğrusu: yüzde 40 ile 60 sayfa, yüzde 100 ile soru işareti", "yüzde", "sayfa", [(70, "0", "0"), (146, "40", "60"), (260, "100", "?")]),
+})
+KONU["u6k5"] = {"giris": "İki şey birlikte değişebilir: bilet sayısı ile para, işçi sayısı ile süre gibi. Bazen ikisi de artar, bazen biri artarken öteki azalır. Bazen de aralarında hiç orantı yoktur.",
+ "kavramlar": [
+  KV("Orantı", "Aynı çarpımsal ilişkiye sahip iki oranın eşitliğine orantı denir. Yani denk iki oranı eşitlersek orantı kurarız.", "3 bilet 150 TL ise 6 bilet 300 TL'dir. 3 : 150 = 6 : 300 bir orantıdır. (s. 57)", "İki oran eşit",
+     N("2 : 5 = 8 : ? orantısında soru işareti yerine hangi sayı gelir?", 20, "2'den 8'e nasıl gelinmiş?", "2 · 4 = 8 ve 5 · 4 = 20. (s. 57, 61)", ["8 sayısı 2'nin kaç katı?", "5'i de aynı sayıyla çarp."])),
+  KV("Aynı Yönlü mü, Zıt Yönlü mü?", "İki nicelik birlikte artıp birlikte azalıyorsa değişim aynı yönlüdür. Biri artarken öteki azalıyorsa zıt yönlüdür.", "Ürün sayısı artarsa ödenen para da artar: aynı yönlü. Musluk hızlanırsa havuzun dolma süresi azalır: zıt yönlü. (s. 58, 59)", "İkisi de mi artıyor?",
+     S("Hangisinde nicelikler zıt yönlü değişir?", ["Alınan yumurta sayısı ile ödenen para", "Koşucunun hızı ile yarışı bitirme süresi", "Karenin kenarı ile çevresi"], 1, "Her şıkta ilk niceliği büyüt. İkincisine ne olur?", "Koşucu hızlanırsa yarışı daha kısa sürede bitirir. (s. 61)")),
+  KV("Doğru Orantı", "Aynı yönlü ve sabit çarpımsal ilişki içeren nicelikler doğru orantılıdır. Biri kaç katına çıkarsa öteki de o kadar katına çıkar.", "4 ürün 24 TL, 8 ürün 48 TL. Parayı ürün sayısına bölersek hep 6 çıkar. Bölüm sabittir. (s. 58)", "Bölüm hep aynı",
+     S("Karenin kenarı 3 katına çıkarsa çevresi ne olur?", ["3 cm artar.", "Değişmez.", "3 katına çıkar."], 2, "Kenarı 2 cm olan bir kareyle dene: çevresi 8 cm.", "Kenar 2 cm iken çevre 8 cm, kenar 6 cm iken çevre 24 cm. İkisi de 3 katına çıktı. (s. 58)")),
+  KV("Ters Orantı", "Zıt yönlü ve sabit çarpımsal ilişki içeren nicelikler ters orantılıdır. Biri 2 katına çıkarsa öteki yarıya iner.", "Musluk saatte 5 metreküp akıtınca havuz 12 saatte, 10 metreküp akıtınca 6 saatte dolar. 5 · 12 = 10 · 6 = 60. Çarpım sabittir. (s. 59)", "Çarpım hep aynı",
+     N("Bir işi 2 işçi 12 günde bitiriyor. Aynı hızla çalışan 4 işçi bu işi kaç günde bitirir?", 6, "İşçi sayısı 2 katına çıktı. Süre uzar mı, kısalır mı?", "2 · 12 = 24 ve 24 ÷ 4 = 6 gün. (s. 61)", ["4 işçi, 2 işçinin kaç katı? Süre buna göre nasıl değişir?", "2 işçinin satırında çarpım kaç? 4 işçinin satırında kaç olmalı?"], birim="gün"),
+     CZ("Çarpımdan bul", "Bir havuzu 3 eş musluk 8 saatte dolduruyor. 6 musluk kaç saatte doldurur?", [("Musluk 2 katına çıkınca süre yarıya iner: ters orantı.", "çarpım sabit"), ("Bildiğin satırı çarp.", "3 · 8 = 24"), ("24'ü yeni musluk sayısına böl.", "24 ÷ 6 = 4")], "6 musluk havuzu 4 saatte doldurur.")),
+  KV("Tablodan Tanı", "Her satırda ikinci sayıyı birinciye böl. Bölüm hep aynıysa doğru orantı vardır. Bölüm değişiyorsa çarp. Çarpım hep aynıysa ters orantı vardır.", "50 ile 75, 70 ile 105, 100 ile 150: ikinci sayı hep birincinin 1,5 katı. Doğru orantı. (s. 61)", "Önce böl, sonra çarp",
+     S("Tabloda 2 ile 18, 3 ile 12, 4 ile 9 yan yana. Bu tablo hangisini gösterir?", ["Doğru orantı", "Ters orantı", "Orantı yok"], 1, "Her satırdaki iki sayıyı önce böl, sonra çarp.", "2 · 18 = 3 · 12 = 4 · 9 = 36. Çarpım sabit. (s. 61)")),
+  KV("Orantılı Değil", "Bölüm de çarpım da sabit değilse nicelikler orantılı değildir. Birlikte artmak yetmez. Birinin artıp ötekinin azalması da yetmez.", "Yusuf 5, Merve 10 yaşında. Yusuf 15 olunca Merve 20 yaşında olur. Merve artık Yusuf'un 2 katı değildir. (s. 71)", "Birlikte artmak yetmez",
+     S("Hangi iki nicelik orantılı değildir?", ["Aynı sütten alınan kutu sayısı ile ödenen para", "Sabit hızla giden arabanın süresi ile yolu", "Kişinin kitap sayısı ile kitap okuma süresi"], 2, "Birini 2 katına çıkar. Ötekinin ne olacağını kesin bilebilir misin?", "Çok kitabı olan biri az okuyabilir. Aralarında sabit bir kat yoktur. (s. 57)")),
+ ],
+ "akildaKalsin": ["İki oranın eşitliğine orantı denir.", "Doğru orantıda biri kaç katına çıkarsa öteki de o kadar katına çıkar.", "Doğru orantıda bölüm hep aynıdır.", "Ters orantıda biri artarken öteki azalır.", "Ters orantıda çarpım hep aynıdır.", "Bölüm de çarpım da değişiyorsa orantı yoktur."],
+ "sorular": [
+  N("Su filtresi sabit hızla çalışıyor. Çift sayı doğrusuna göre 18 dakikada kaç litre su arıtır?", 81, "18 dakikaya 6 dakikadan nasıl gelirsin?", "18 sayısı 6'nın 3 katı. 27 · 3 = 81 litre. (s. 58)", ["6 dakikadan 18 dakikaya kaç kat var?", "27'yi de aynı sayıyla çarp."], "Doğru Orantı", birim="L", svg=SV["gri"]),
+  N("Tekerlekteki teller eşit aralıklı. 6 tel olursa yan yana iki tel arası kaç derece olur?", 60, "Tel sayısı artınca açıya ne oluyor? Bu hangi orantı?", "3 · 120 = 4 · 90 = 360. 360 ÷ 6 = 60 derece. (s. 60)", ["3 telli ve 4 telli tekerlekte hangi işlemin sonucu aynı çıkıyor?", "6 telde de aynı sonuç çıkmalı. Açı kaç olur?"], "Ters Orantı", birim="°", svg=SV["teker"]),
+  S("Görseldeki C ve D sayıları için hangisi doğrudur?", ["Doğru orantılıdır.", "Ters orantılıdır.", "Orantılı değildir."], 2, "Önce D'yi C'ye böl, sonra ikisini çarp.", "20 ÷ 10 = 2 ama 60 ÷ 12 = 5. Çarpımlar da farklı: 200, 440, 720. (s. 61)", "Tablodan Tanı", svg=SV["cd"]),
+  N("? : 6 = 14 : 42 orantısında soru işareti yerine hangi sayı gelir?", 2, "42'den 6'ya nasıl gelinmiş?", "42 ÷ 7 = 6 ve 14 ÷ 7 = 2. (s. 61)", ["42'yi hangi sayıya bölersen 6 olur?", "14'ü de aynı sayıya böl."], "Orantı"),
+  S("Eş makineler belli bir miktar ürün üretiyor. Makine sayısı artarsa üretim süresi nasıl değişir?", ["Süre artar, değişim aynı yönlüdür.", "Süre azalır, değişim zıt yönlüdür.", "Süre değişmez."], 1, "Aynı işi daha çok makine yaparsa iş ne zaman biter?", "Makine artar, süre azalır: zıt yönlü değişim. (s. 61)", "Aynı Yönlü mü, Zıt Yönlü mü?"),
+  S("1 tişört güneşte 40 dakikada kuruyor. Yan yana aynı anda asılan 10 tişört kaç dakikada kurur?", ["400 dakikada", "4 dakikada", "40 dakikada"], 2, "Tişörtler sırayla mı kuruyor, birlikte mi?", "Hepsi aynı anda kurur: yine 40 dakika. Tişört sayısı ile süre orantılı değildir. (s. 71)", "Orantılı Değil"),
+  S("Selin “2 eş musluk havuzu 8 saatte doldurursa 4 eş musluk 16 saatte doldurur.” dedi. Nerede hata yaptı?", ["Ters orantıyı doğru orantı sandı.", "2 ile 8'i toplamayı unuttu.", "Musluk sayısını yarıya indirdi."], 0, "Musluk çoğalınca havuz daha geç mi dolar?", "Musluk 2 katına çıkınca süre yarıya iner: 4 saat. (s. 59)", "Ters Orantı"),
+  S("Hangi iki nicelik doğru orantılıdır?", ["Fotokopi sayfası sayısı ile ödenen ücret", "İşçi sayısı ile işin bitme süresi", "Çocuğun yaşı ile boyu"], 0, "Birini 2 katına çıkar. Öteki de tam 2 katına çıkıyor mu?", "Sayfa sayısı 2 katına çıkarsa ücret de 2 katına çıkar. (s. 61)", "Doğru Orantı"),
+ ]}
+KONU["u6k6"] = {"giris": "Doğru orantı problemlerinde üç sayı bilinir, dördüncüsü aranır. Aynı problemi birkaç yoldan çözebiliriz. Hepsini göreceğiz, sen sana kolay geleni seçeceksin.",
+ "kavramlar": [
+  KV("Önce Tabloya Yaz", "Problemdeki iki niceliği bul ve küçük bir tabloya yaz. Aynı birimler aynı sütunda, birbirine ait sayılar yan yana durur.", "4 saatte 120 poğaça pişiyor. 7 saatte kaç tane pişer? 4'ün yanına 120, 7'nin yanına soru işareti yazarız. (s. 66)", "Birbirine ait olan yan yana",
+     S("6 kalem 48 TL, 9 kalem kaç TL? Tabloda 48 hangi sayının yanına yazılır?", ["6", "9", "57"], 0, "48 TL kaç kalemin parası?", "48 TL, 6 kalemin parasıdır. 9'un yanına soru işareti gelir. (s. 66)")),
+  KV("Kat Bulma", "İstenen sayı, bildiğin sayının kaç katı? Önce bunu bul. Sonra öteki niceliği de aynı sayıyla çarp.", "4 defter 70 TL. 12 defter, 4 defterin 3 katıdır. 70 · 3 = 210 TL. (s. 66, 68)", "Kaç katıysa o kadar",
+     N("5 tepsi börek için 8 yumurta gerekiyor. 15 tepsi için kaç yumurta gerekir?", 24, "Tepsi sayısı kaç katına çıktı?", "15 sayısı 5'in 3 katı. 8 · 3 = 24 yumurta. (s. 66)", ["5'ten 15'e hangi sayıyla çarparak gelirsin?", "8'i de aynı sayıyla çarp."])),
+  KV("1'e İnme", "Kat kolay çıkmıyorsa önce 1'e düşeni bul. Sonra istenen sayıyla çarp.", "4 saatte 120 poğaça ise 1 saatte 120 ÷ 4 = 30 poğaça pişer. 7 saatte 30 · 7 = 210 poğaça pişer. (s. 66)", "Önce 1'i bul",
+     N("Yazıcı 5 dakikada 60 sayfa basıyor. Aynı hızla 8 dakikada kaç sayfa basar?", 96, "5'ten 8'e kolay bir kat var mı? Yoksa önce kaça inersin?", "60 ÷ 5 = 12 ve 12 · 8 = 96 sayfa. (s. 66)", ["60'ı 5'e böl.", "Bulduğunu 8 ile çarp."], birim="sayfa"),
+     CZ("Önce 1, sonra istenen", "3 kg portakal 105 TL. 5 kg portakal kaç TL?", [("Tabloya yaz.", "3 kg: 105 TL, 5 kg: ?"), ("1 kilogramı bul.", "105 ÷ 3 = 35 TL"), ("5 ile çarp.", "35 · 5 = 175 TL")], "5 kg portakal 175 TL'dir.")),
+  KV("İçler-Dışlar Çarpımı", "Bir orantıda kenardaki iki sayının çarpımı, içteki iki sayının çarpımına eşittir. Bu yönteme içler-dışlar çarpımı denir.", "2 : 3 = 5 : 7,5 orantısına bak. Dışlar: 2 ile 7,5. İçler: 3 ile 5. 2 · 7,5 = 15 ve 3 · 5 = 15. (s. 66)", "İçler çarpımı = dışlar çarpımı",
+     S("3 : 4 = 9 : 12 orantısında içler çarpımı hangisidir?", ["3 · 12", "4 · 9", "3 · 9"], 1, "Dört sayıdan ortada duran ikisini bul.", "İçler 4 ve 9'dur: 4 · 9 = 36. Dışlar da 3 · 12 = 36 eder. (s. 66)"),
+     CZ("Soru işaretini bul", "6 : 9 = 10 : ? orantısında soru işareti kaçtır?", [("Ortadaki iki sayıyı çarp.", "9 · 10 = 90"), ("Kenardaki 6 ile soru işaretinin çarpımı da 90 olmalı.", "6 · ? = 90"), ("90'ı 6'ya böl.", "90 ÷ 6 = 15")], "Soru işareti 15'tir.")),
+  KV("Ölçek", "Maket, plan ve haritada bütün uzunluklar aynı oranda küçültülür. Bu orana ölçek denir.", "4600 metrelik köprünün maketi 230 cm. Makette 1 cm, gerçekte 20 metredir. 320 metrelik kule makette 320 ÷ 20 = 16 cm olur. (s. 62, 63)", "Hepsi aynı oranda küçülür",
+     N("Ev planında 1 cm, gerçekte 50 cm'dir. Planda 6 cm olan duvar gerçekte kaç cm'dir?", 300, "Plandaki her 1 cm gerçekte ne kadar?", "6 · 50 = 300 cm, yani 3 metre. (s. 72)", ["Planda 2 cm olan duvar gerçekte kaç cm olur?", "Şimdi 6 cm için düşün."], birim="cm")),
+  KV("Oranla Paylaştırma", "Bir şeyi verilen oranda paylaştırırken önce oranın sayılarını topla. Bu, kaç eş parça olduğunu söyler.", "35 fide 3 : 4 oranında paylaşılsın. 3 + 4 = 7 eş parça. Bir parça 35 ÷ 7 = 5 fide. Paylar 15 ve 20 fide olur. (s. 68)", "Topla, böl, çarp",
+     N("Bilyeler iki arkadaşa 2 : 3 oranında paylaştırılacak. Bilyeler önce kaç eş parçaya ayrılır?", 5, "Oranın iki sayısı neyi anlatıyor?", "2 + 3 = 5 eş parça. (s. 68)", ["Her arkadaş kaç parça alacak?", "Bütün parçaları yan yana koysan kaç parça olur?"], birim="parça"),
+     CZ("Topla, böl, çarp", "24 kurabiye 1 : 3 oranında paylaşılsın.", [("Oranın sayılarını topla.", "1 + 3 = 4 eş parça"), ("Bir parçayı bul.", "24 ÷ 4 = 6 kurabiye"), ("Payları bul.", "1 · 6 = 6 ve 3 · 6 = 18")], "Paylar 6 ve 18 kurabiyedir. 6 + 18 = 24.")),
+ ],
+ "akildaKalsin": ["Birbirine ait iki sayıyı tabloda yan yana yaz.", "Biri kaç katına çıkarsa öteki de o kadar katına çıkar.", "Kat kolay çıkmazsa önce 1'e düşeni bul.", "Orantıda içler çarpımı dışlar çarpımına eşittir.", "Maket ve planda bütün uzunluklar aynı oranda küçülür.", "Oranla paylaştırırken önce oranın sayılarını topla."],
+ "sorular": [
+  N("Araba sabit hızla gidiyor. Tabloda soru işareti yerine hangi sayı gelir?", 400, "3'ten 5'e kolay bir kat yok. Başka hangi yol vardı?", "240 ÷ 3 = 80 km ve 80 · 5 = 400 km. (s. 66)", ["1 saatte kaç km gider?", "Bulduğunu 5 ile çarp."], "1'e İnme", birim="km", svg=SV["yol"]),
+  N("90 metrelik geminin maketi 45 cm. Geminin direği gerçekte 30 metre. Maketteki direk kaç cm olur?", 15, "Makette 1 cm, gerçekte kaç metre?", "90 ÷ 45 = 2: Makette 1 cm, gerçekte 2 metre. 30 ÷ 2 = 15 cm. (s. 63)", ["90 metre 45 cm olmuş. 1 cm'ye kaç metre düşer?", "30 metrede bundan kaç tane var?"], "Ölçek", birim="cm"),
+  S("4 kg un 100 TL. Deniz, 6 kg un için “102 TL” dedi. Nerede hata yaptı?", ["100'ü 2 ile çarptı.", "Kilolar 2 arttı diye paraya da 2 ekledi.", "Kiloları ters yazdı."], 1, "100'den 102'ye nasıl gidildiğine bak.", "Doğru orantıda aynı sayı eklenmez. 1 kg 25 TL, 6 kg 150 TL'dir. (s. 66)", "Kat Bulma"),
+  N("6 : 8 = 15 : ? orantısında soru işareti yerine hangi sayı gelir?", 20, "Hangi iki sayının çarpımını hemen bulabilirsin?", "8 · 15 = 120 ve 120 ÷ 6 = 20. (s. 66)", ["Ortadaki iki sayıyı çarp.", "6'yı kaçla çarparsan aynı sonuç çıkar?"], "İçler-Dışlar Çarpımı"),
+  N("Defne ile Ege 48 çıkartmayı 3 : 5 oranında paylaştı. Defne kaç çıkartma aldı?", 18, "Kaç eş parça var, Defne kaçını alıyor?", "3 + 5 = 8 parça, 48 ÷ 8 = 6. Defne 3 · 6 = 18 çıkartma aldı. (s. 68)", ["Önce bir parçada kaç çıkartma olduğunu bul.", "İlk söylenen Defne: oranın ilk sayısı onun."], "Oranla Paylaştırma"),
+  S("3 saatte 84 km giden bisikletli, 5 saatte kaç km gider? Hangi orantı doğru kurulmuştur?", ["3 : 84 = ? : 5", "3 : 5 = ? : 84", "3 : 84 = 5 : ?"], 2, "Eşitliğin iki yanında da saat ve km aynı sırada mı?", "3 saatin eşi 84 km, 5 saatin eşi soru işareti. Bu yüzden 3 : 84 = 5 : ? olur. (s. 66)", "Önce Tabloya Yaz"),
+  N("1 metrekareye 36 kasımpatı dikiliyor. 2,5 metrekareye kaç kasımpatı dikilir?", 90, "Alan 1'den 2,5'e çıktı.", "36 · 2,5 = 90 kasımpatı. (s. 72)", ["2 metrekareye kaç kasımpatı dikilir?", "Yarım metrekareye kaç kasımpatı dikilir? Onu da ekle."], "Kat Bulma"),
+  S("Hangi problem doğru orantı problemi değildir?", ["2 paket un 60 TL ise 5 paket kaç TL?", "3 işçi duvarı 8 günde örerse 6 işçi kaç günde örer?", "4 saatte 20 oyuncak yapılırsa 9 saatte kaç oyuncak yapılır?"], 1, "Her şıkta ilk niceliği büyüt. İkincisi de büyüyor mu?", "İşçi 2 katına çıkınca süre yarıya iner: ters orantı. Ötekiler doğru orantıdır. (s. 61, 66)", "Önce Tabloya Yaz"),
+ ]}
+KONU["u6k7"] = {"giris": "Sınavda %75 başarı, mağazada %15 indirim… Yüzde her yerde. Yüzde problemi de bir orantı problemidir: Bütünün yanına 100 yazarız, gerisini biliyorsun.",
+ "kavramlar": [
+  KV("Bütün, %100", "Yüzde, bütün 100 eş parça olsaydı kaç parça alacağımızı söyler. Bu yüzden bütün, her zaman %100'e karşılık gelir.", "Nur soruların %75'ini doğru yapmış, bu 9 soruymuş. 9'un yanına 75, soruların hepsinin yanına 100 yazarız. (s. 64)", "Bütünün yanına 100",
+     S("40 kişilik sınıfın %30'u gözlüklü. %100'ün yanına hangi sayı yazılır?", ["30", "12", "40"], 2, "Sınıfta toplam kaç kişi var?", "Bütün, sınıftaki 40 kişidir. (s. 64)")),
+  KV("Parçayı Bulma", "Bütün belli, parça soruluyorsa önce %1'i ya da %10'u bul. Sonra istenen yüzdeye çık.", "200'ün %10'u 20'dir. %30'u bunun 3 katı: 60. (s. 67)", "Önce %10, sonra çarp",
+     N("80 sayısının %20'si kaçtır?", 16, "%20'ye hangi kolay yüzdeden çıkabilirsin?", "%10'u 8, %20'si 8 · 2 = 16. (s. 67)", ["80'i 10'a böl.", "%20, %10'un kaç katı?"])),
+  KV("Bütünü Bulma", "Parça ve yüzdesi belli, bütün soruluyorsa önce kolay bir yüzdeye in. Sonra %100'e çık.", "%75'i 9 olan sayıyı arayalım. 3'e bölersek %25'i 3 olur. 4 ile çarparsak %100'ü 12 olur. (s. 64)", "İn, sonra %100'e çık",
+     N("Bir sayının %20'si 6'dır. Bu sayı kaçtır?", 30, "%20'den %100'e nasıl çıkarsın?", "%100, %20'nin 5 katı. 6 · 5 = 30. (s. 64)", ["%100'ün içinde kaç tane %20 var?", "6'yı da aynı sayıyla çarp."]),
+     CZ("Bütünü bul", "Bir otoparkın %60'ı dolu, bu 90 araba. Otopark kaç arabalık?", [("Kolay bir yüzdeye in: 6'ya böl.", "%10 → 90 ÷ 6 = 15"), ("%100'e çık: 10 ile çarp.", "15 · 10 = 150")], "Otopark 150 arabalıktır.")),
+  KV("Yüzde Kaçı?", "Parça ve bütün belli, yüzde soruluyorsa parçayı bütüne böl ve 100 ile çarp.", "80 ton suyun 28 tonu arıtılmış. 28 ÷ 80 = 0,35 ve 0,35 · 100 = 35. Suyun %35'i arıtılmış. (s. 65)", "Parça ÷ bütün × 100",
+     N("20 atışın 13'ü isabet etti. Atışların yüzde kaçı isabet etti?", 65, "20 atış 100 atış olsaydı 13 kaç olurdu?", "20 · 5 = 100 ve 13 · 5 = 65: %65. (s. 65)", ["20'yi kaçla çarparsan 100 olur?", "13'ü de aynı sayıyla çarp."])),
+  KV("İndirimli Fiyat", "Önce indirim tutarını bul. Sonra bu tutarı eski fiyattan çıkar.", "24 000 TL'lik bilgisayarda %15 indirim: %10'u 2400, %5'i 1200, toplam 3600 TL. 24 000 − 3600 = 20 400 TL. (s. 67)", "Bul, sonra çıkar",
+     N("400 TL'lik montta %10 indirim var. İndirimli fiyatı kaç TL'dir?", 360, "Bulduğun tutar indirim mi, yeni fiyat mı?", "400'ün %10'u 40. 400 − 40 = 360 TL. (s. 67)", ["400'ün %10'unu bul.", "Bu tutar indirim. Fiyat artar mı, azalır mı? Buna göre bitir."], birim="TL")),
+  KV("Kalan Yüzdeden Git", "İndirim yüzdesini %100'den çıkarırsan ödenecek yüzdeyi bulursun. Eski fiyatın bu yüzdesi, indirimli fiyattır.", "%15 indirimde %100 − %15 = %85 öderiz. 24 000 TL'nin %85'i 20 400 TL'dir. (s. 67)", "Kalan yüzdeyi öde",
+     S("Üründe %30 indirim var. Eski fiyatın yüzde kaçını öderiz?", ["%130", "%70", "%30"], 1, "Bütün %100'dü. İndirim bundan ne kadar götürdü?", "%100 − %30 = %70. (s. 67)")),
+  KV("Zam", "Zamda fiyat artar. Önce zam tutarını bul, sonra eski fiyata ekle.", "24 000 TL'lik bilgisayara %15 zam gelirse 3600 TL eklenir: 27 600 TL. Bu, eski fiyatın %115'idir. (s. 67)", "Bul, sonra ekle",
+     N("200 TL'lik ayakkabıya %20 zam geldi. Yeni fiyatı kaç TL'dir?", 240, "Fiyat artacak mı, azalacak mı?", "200'ün %20'si 40. 200 + 40 = 240 TL. (s. 67)", ["200'ün %20'sini bul.", "Bu tutar zam. Fiyat artar mı, azalır mı? Buna göre bitir."], birim="TL")),
+ ],
+ "akildaKalsin": ["Yüzde problemlerinde bütün %100'e karşılık gelir.", "Parçayı bulmak için önce %10'u ya da %1'i bul.", "Bütünü bulmak için kolay bir yüzdeye in, sonra %100'e çık.", "Yüzde kaçı sorusunda parçayı bütüne böl, 100 ile çarp.", "İndirimde bulduğun tutarı eski fiyattan çıkar.", "Zamda bulduğun tutarı eski fiyata ekle."],
+ "sorular": [
+  N("Elif kitabın %40'ını okudu, bu 60 sayfa. Kitabın tamamı kaç sayfadır?", 150, "40'tan 100'e tek adımda çıkmak zor. Önce hangi kolay yüzdeye inebilirsin?", "%20'si 30 sayfa, %100'ü 30 · 5 = 150 sayfa. (s. 64)", ["%40'ı 2'ye bölersen %20 olur. 60'ı da 2'ye böl.", "%20'den %100'e 5 ile çarparak çık."], "Bütünü Bulma", birim="sayfa", svg=SV["yuz40"]),
+  N("Bir tesise gelen 50 ton suyun 12 tonu arıtıldı. Suyun yüzde kaçı arıtıldı?", 24, "50 ton yerine 100 ton su gelseydi kaç tonu arıtılırdı?", "50 · 2 = 100 ve 12 · 2 = 24: %24. (s. 65)", ["50'yi kaçla çarparsan 100 olur?", "12'yi de aynı sayıyla çarp."], "Yüzde Kaçı?"),
+  S("500 TL'lik çantada %20 indirim var. Can “Yeni fiyat 100 TL.” dedi. Nerede hata yaptı?", ["İndirim tutarını yeni fiyat sandı.", "İndirimi eski fiyata ekledi.", "%20'yi yanlış hesapladı."], 0, "500'ün %20'sini bul. Bu sayı neyi anlatıyor?", "500'ün %20'si 100 TL; bu, indirim tutarıdır. Yeni fiyat 500 − 100 = 400 TL. (s. 67)", "İndirimli Fiyat"),
+  N("250 TL'lik oyunda %30 indirim var. Kasada kaç TL ödenir?", 175, "Fiyatın yüzde kaçı ödenecek?", "%70'i ödenir. %10'u 25, %70'i 25 · 7 = 175 TL. (s. 67)", ["%100'den %30'u çıkar.", "250'nin %10'unu bul. Ödenecek yüzde bunun kaç katı?"], "Kalan Yüzdeden Git", birim="TL"),
+  S("Hangi soruda bütünü arıyoruz?", ["80'in %25'i kaçtır?", "%25'i 80 olan sayı kaçtır?", "80'in yüzde kaçı 20'dir?"], 1, "Her soruda %100'ün yanına yazılacak sayı belli mi?", "%25'i 80 ise 80 parçadır, %100'ü bilmiyoruz. (s. 64)", "Bütün, %100"),
+  N("600 kişilik salonun %45'i dolu. Salonda kaç kişi var?", 270, "%45'i hesabı kolay iki yüzdeye ayırabilir misin?", "%10'u 60. %40'ı 240, %5'i 30. 240 + 30 = 270 kişi. (s. 67)", ["600'ün %10'u kaç? %40'ı bunun kaç katı?", "Geriye %5 kaldı. Bu, %10'un ne kadarı?"], "Parçayı Bulma", birim="kişi"),
+  N("80 TL'lik bilete %25 zam geldi. Bilet şimdi kaç TL?", 100, "%25, bütünün dörtte biridir.", "80 ÷ 4 = 20 TL zam. 80 + 20 = 100 TL. (s. 67)", ["80'in dörtte birini bul.", "Bu tutar zam. Yeni fiyatı bulmak için ne yaparsın?"], "Zam", birim="TL"),
+  S("Aynı top A mağazasında 400 TL ve %25 indirimli, B mağazasında indirimsiz 320 TL. Hangisi doğrudur?", ["B daha ucuz, çünkü 320 TL daha küçük bir sayı.", "İkisi aynı fiyat.", "A daha ucuz, çünkü 300 TL oluyor."], 2, "Önce A mağazasında ödenecek parayı hesapla.", "400'ün %25'i 100. A'da 300 TL ödenir, B'de 320 TL. (s. 67)", "İndirimli Fiyat"),
+ ]}
+
+BIN = lambda x: re.sub(r"(?<!\d)(\d{1,3}) (\d{3})(?!\d)", "\\1\u00a0\\2", x) if isinstance(x, str) else [BIN(y) for y in x] if isinstance(x, list) else {a: b if a == "svg" else BIN(b) for a, b in x.items()} if isinstance(x, dict) else x   # "24 000" satır sonunda bölünmesin, tek sayı okunsun
+
 D = json.load(open(f"{K}/public/mat2/ders.json", encoding="utf-8")); KB = {k["id"]: (u["ad"], k) for u in D["uniteler"] for k in u["konular"]}
 for k, v in KONU.items():
     u, m = KB[k]
@@ -179,8 +300,8 @@ for k, v in KONU.items():
     kv = [{a_: x[a_] for a_ in ("ad", "renk", "svg", "aciklama", "ek", "akilda", "cozum", "soru") if a_ in x} for x in v["kavramlar"]]
     ad = {x["ad"] for x in kv}; assert all(q["kavram"] in ad for q in v["sorular"]) and len(v["sorular"]) == 8 and len({q["soru"] for q in v["sorular"]}) == 8, k
     assert ad == {q["kavram"] for q in v["sorular"]}, (k, ad - {q["kavram"] for q in v["sorular"]})
-    d_ = {"id": k, "unite": u, "baslik": m["baslik"], "sayfalar": m["sayfalar"], "giris": v["giris"], "kavramlar": kv, "akildaKalsin": v["akildaKalsin"], "sorular": v["sorular"], "isinma": False, "eskiKonu": False}
+    d_ = {"id": k, "unite": u, "baslik": m["baslik"], "sayfalar": m["sayfalar"], "giris": v["giris"], "kavramlar": kv, "akildaKalsin": v["akildaKalsin"], "sorular": v["sorular"], "isinma": False, "eskiKonu": False}; d_ = BIN(d_)
     open(f"{K}/public/mat2/konular/{k}.json", "w", encoding="utf-8").write(json.dumps(d_, ensure_ascii=False, indent=1) + "\n")
     s = [q["dogru"] for q in [x["soru"] for x in kv] + v["sorular"] if "dogru" in q]; print(k, "kavram", len(kv), "| Test", len(v["sorular"]), "| tuş takımı", sum("cevap" in q for q in v["sorular"]), "| doğru şık yeri", [s.count(i) for i in range(3)])
-for y, ks in (("izle", ["u6k1", "u6k3"]), ("hizli", ["u6k2", "u6k4"])):
+for y, ks in (("izle", ["u6k1", "u6k3", "u6k5"]), ("hizli", ["u6k2", "u6k4", "u6k6", "u6k7"])):
     if subprocess.run([sys.executable, "-I", f"{K}/araclar/{y}/uret.py", "mat2", *ks]).returncode: sys.exit(1)

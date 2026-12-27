@@ -1,0 +1,338 @@
+{
+ "id": "u6k6",
+ "unite": "6. Tema: Sayılar ve Nicelikler (2)",
+ "baslik": "Doğru Orantı Problemleri",
+ "sayfalar": "s. 62–63, 66, 68, 72",
+ "giris": "Doğru orantı problemlerinde üç sayı bilinir, dördüncüsü aranır. Aynı problemi birkaç yoldan çözebiliriz. Hepsini göreceğiz, sen sana kolay geleni seçeceksin.",
+ "kavramlar": [
+  {
+   "ad": "Önce Tabloya Yaz",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14' y='26' width='46' height='22' fill='#303c6b' stroke='#9aa3bf' stroke-width='1.6'/><text x='37.0' y='41.5' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#6fb3ff'>saat</text><rect x='60' y='26' width='46' height='22' fill='#303c6b' stroke='#9aa3bf' stroke-width='1.6'/><text x='83.0' y='40.9' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='11' fill='#ffa94d'>poğaça</text><rect x='14' y='48' width='46' height='25' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='37.0' y='66.1' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#6fb3ff'>4</text><rect x='60' y='48' width='46' height='25' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='83.0' y='66.1' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#ffa94d'>120</text><rect x='14' y='73' width='46' height='25' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='37.0' y='91.1' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#6fb3ff'>7</text><rect x='60' y='73' width='46' height='25' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='83.0' y='91.1' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#ffa94d'>?</text></svg>",
+   "aciklama": "Problemdeki iki niceliği bul ve küçük bir tabloya yaz. Aynı birimler aynı sütunda, birbirine ait sayılar yan yana durur.",
+   "ek": "4 saatte 120 poğaça pişiyor. 7 saatte kaç tane pişer? 4'ün yanına 120, 7'nin yanına soru işareti yazarız. (s. 66)",
+   "akilda": "Birbirine ait olan yan yana",
+   "soru": {
+    "soru": "6 kalem 48 TL, 9 kalem kaç TL? Tabloda 48 hangi sayının yanına yazılır?",
+    "secenekler": [
+     "6",
+     "9",
+     "57"
+    ],
+    "dogru": 0,
+    "ipucu": "48 TL kaç kalemin parası?",
+    "aciklama": "48 TL, 6 kalemin parasıdır. 9'un yanına soru işareti gelir. (s. 66)"
+   }
+  },
+  {
+   "ad": "Kat Bulma",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='30' y='34' width='32' height='28' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='46.0' y='53.2' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#6fb3ff'>4</text><rect x='62' y='34' width='32' height='28' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='78.0' y='53.2' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#ffa94d'>70</text><rect x='30' y='62' width='32' height='28' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='46.0' y='81.2' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#6fb3ff'>12</text><rect x='62' y='62' width='32' height='28' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='78.0' y='81.2' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#ffa94d'>?</text><path d='M26.0,46.0 Q14.0,63.0 26.0,80.0' stroke='#ff8f8f' stroke-width='2.6' fill='none' stroke-linecap='round'/><polygon points='26.0,80.0 20.6,77.4 25.3,74.0' fill='#ff8f8f'/><path d='M98.0,46.0 Q110.0,63.0 98.0,80.0' stroke='#ff8f8f' stroke-width='2.6' fill='none' stroke-linecap='round'/><polygon points='98.0,80.0 98.7,74.0 103.4,77.4' fill='#ff8f8f'/><text x='60.0' y='112.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#ff8f8f'>× 3</text></svg>",
+   "aciklama": "İstenen sayı, bildiğin sayının kaç katı? Önce bunu bul. Sonra öteki niceliği de aynı sayıyla çarp.",
+   "ek": "4 defter 70 TL. 12 defter, 4 defterin 3 katıdır. 70 · 3 = 210 TL. (s. 66, 68)",
+   "akilda": "Kaç katıysa o kadar",
+   "soru": {
+    "soru": "5 tepsi börek için 8 yumurta gerekiyor. 15 tepsi için kaç yumurta gerekir?",
+    "cevap": "24",
+    "ipucu": "Tepsi sayısı kaç katına çıktı?",
+    "aciklama": "15 sayısı 5'in 3 katı. 8 · 3 = 24 yumurta. (s. 66)",
+    "yardim": {
+     "adimlar": [
+      "5'ten 15'e hangi sayıyla çarparak gelirsin?",
+      "8'i de aynı sayıyla çarp."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "1'e İnme",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='28' y='16' width='32' height='27' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='44.0' y='34.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#6fb3ff'>4</text><rect x='60' y='16' width='32' height='27' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='76.0' y='34.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#ffa94d'>120</text><rect x='28' y='43' width='32' height='27' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='44.0' y='61.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#6fb3ff'>1</text><rect x='60' y='43' width='32' height='27' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='76.0' y='61.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#ffa94d'>30</text><rect x='28' y='70' width='32' height='27' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='44.0' y='88.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#6fb3ff'>7</text><rect x='60' y='70' width='32' height='27' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='76.0' y='88.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#ffa94d'>210</text><path d='M25.0,30.0 Q15.0,42.0 25.0,54.0' stroke='#ff8f8f' stroke-width='2.4' fill='none' stroke-linecap='round'/><polygon points='25.0,54.0 19.4,51.8 23.8,48.1' fill='#ff8f8f'/><path d='M25.0,58.0 Q15.0,71.0 25.0,84.0' stroke='#57d68d' stroke-width='2.4' fill='none' stroke-linecap='round'/><polygon points='25.0,84.0 19.5,81.6 24.1,78.1' fill='#57d68d'/><text x='60.0' y='112.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f2c14e'>÷ 4, sonra × 7</text></svg>",
+   "aciklama": "Kat kolay çıkmıyorsa önce 1'e düşeni bul. Sonra istenen sayıyla çarp.",
+   "ek": "4 saatte 120 poğaça ise 1 saatte 120 ÷ 4 = 30 poğaça pişer. 7 saatte 30 · 7 = 210 poğaça pişer. (s. 66)",
+   "akilda": "Önce 1'i bul",
+   "cozum": {
+    "baslik": "Önce 1, sonra istenen",
+    "problem": "3 kg portakal 105 TL. 5 kg portakal kaç TL?",
+    "adimlar": [
+     {
+      "metin": "Tabloya yaz.",
+      "islem": "3 kg: 105 TL, 5 kg: ?"
+     },
+     {
+      "metin": "1 kilogramı bul.",
+      "islem": "105 ÷ 3 = 35 TL"
+     },
+     {
+      "metin": "5 ile çarp.",
+      "islem": "35 · 5 = 175 TL"
+     }
+    ],
+    "sonuc": "5 kg portakal 175 TL'dir."
+   },
+   "soru": {
+    "soru": "Yazıcı 5 dakikada 60 sayfa basıyor. Aynı hızla 8 dakikada kaç sayfa basar?",
+    "cevap": "96",
+    "ipucu": "5'ten 8'e kolay bir kat var mı? Yoksa önce kaça inersin?",
+    "aciklama": "60 ÷ 5 = 12 ve 12 · 8 = 96 sayfa. (s. 66)",
+    "birim": "sayfa",
+    "yardim": {
+     "adimlar": [
+      "60'ı 5'e böl.",
+      "Bulduğunu 8 ile çarp."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "İçler-Dışlar Çarpımı",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='66.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>2 : 3 = 5 : 7,5</text><path d='M12,48 V34 H102 V48' stroke='#6fb3ff' stroke-width='3' fill='none'/><path d='M34,76 V88 H74 V76' stroke='#ffa94d' stroke-width='3' fill='none'/><text x='57.0' y='27.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#6fb3ff'>dışlar</text><text x='54.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#ffa94d'>içler</text></svg>",
+   "aciklama": "Bir orantıda kenardaki iki sayının çarpımı, içteki iki sayının çarpımına eşittir. Bu yönteme içler-dışlar çarpımı denir.",
+   "ek": "2 : 3 = 5 : 7,5 orantısına bak. Dışlar: 2 ile 7,5. İçler: 3 ile 5. 2 · 7,5 = 15 ve 3 · 5 = 15. (s. 66)",
+   "akilda": "İçler çarpımı = dışlar çarpımı",
+   "cozum": {
+    "baslik": "Soru işaretini bul",
+    "problem": "6 : 9 = 10 : ? orantısında soru işareti kaçtır?",
+    "adimlar": [
+     {
+      "metin": "Ortadaki iki sayıyı çarp.",
+      "islem": "9 · 10 = 90"
+     },
+     {
+      "metin": "Kenardaki 6 ile soru işaretinin çarpımı da 90 olmalı.",
+      "islem": "6 · ? = 90"
+     },
+     {
+      "metin": "90'ı 6'ya böl.",
+      "islem": "90 ÷ 6 = 15"
+     }
+    ],
+    "sonuc": "Soru işareti 15'tir."
+   },
+   "soru": {
+    "soru": "3 : 4 = 9 : 12 orantısında içler çarpımı hangisidir?",
+    "secenekler": [
+     "3 · 12",
+     "4 · 9",
+     "3 · 9"
+    ],
+    "dogru": 1,
+    "ipucu": "Dört sayıdan ortada duran ikisini bul.",
+    "aciklama": "İçler 4 ve 9'dur: 4 · 9 = 36. Dışlar da 3 · 12 = 36 eder. (s. 66)"
+   }
+  },
+  {
+   "ad": "Ölçek",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M10,58 H110 M34,58 V26 M86,58 V26 M10,56 Q20,36 34,28 Q60,72 86,28 Q100,36 110,56' stroke='#f5f6fa' stroke-width='3.4' fill='none' stroke-linecap='round'/><text x='60.0' y='82.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#6fb3ff'>1 cm</text><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#ffa94d'>gerçekte 20 m</text></svg>",
+   "aciklama": "Maket, plan ve haritada bütün uzunluklar aynı oranda küçültülür. Bu orana ölçek denir.",
+   "ek": "4600 metrelik köprünün maketi 230 cm. Makette 1 cm, gerçekte 20 metredir. 320 metrelik kule makette 320 ÷ 20 = 16 cm olur. (s. 62, 63)",
+   "akilda": "Hepsi aynı oranda küçülür",
+   "soru": {
+    "soru": "Ev planında 1 cm, gerçekte 50 cm'dir. Planda 6 cm olan duvar gerçekte kaç cm'dir?",
+    "cevap": "300",
+    "ipucu": "Plandaki her 1 cm gerçekte ne kadar?",
+    "aciklama": "6 · 50 = 300 cm, yani 3 metre. (s. 72)",
+    "birim": "cm",
+    "yardim": {
+     "adimlar": [
+      "Planda 2 cm olan duvar gerçekte kaç cm olur?",
+      "Şimdi 6 cm için düşün."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Oranla Paylaştırma",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='15.0' y='34.0' width='13.0' height='26' rx='0' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><rect x='28.0' y='34.0' width='13.0' height='26' rx='0' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><rect x='41.0' y='34.0' width='13.0' height='26' rx='0' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><rect x='54.0' y='34.0' width='13.0' height='26' rx='0' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><rect x='67.0' y='34.0' width='13.0' height='26' rx='0' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><rect x='80.0' y='34.0' width='13.0' height='26' rx='0' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><rect x='93.0' y='34.0' width='13.0' height='26' rx='0' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><text x='34.0' y='80.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#6fb3ff'>3</text><text x='80.0' y='80.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#ffa94d'>4</text><text x='60.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f2c14e'>7 eş parça</text></svg>",
+   "aciklama": "Bir şeyi verilen oranda paylaştırırken önce oranın sayılarını topla. Bu, kaç eş parça olduğunu söyler.",
+   "ek": "35 fide 3 : 4 oranında paylaşılsın. 3 + 4 = 7 eş parça. Bir parça 35 ÷ 7 = 5 fide. Paylar 15 ve 20 fide olur. (s. 68)",
+   "akilda": "Topla, böl, çarp",
+   "cozum": {
+    "baslik": "Topla, böl, çarp",
+    "problem": "24 kurabiye 1 : 3 oranında paylaşılsın.",
+    "adimlar": [
+     {
+      "metin": "Oranın sayılarını topla.",
+      "islem": "1 + 3 = 4 eş parça"
+     },
+     {
+      "metin": "Bir parçayı bul.",
+      "islem": "24 ÷ 4 = 6 kurabiye"
+     },
+     {
+      "metin": "Payları bul.",
+      "islem": "1 · 6 = 6 ve 3 · 6 = 18"
+     }
+    ],
+    "sonuc": "Paylar 6 ve 18 kurabiyedir. 6 + 18 = 24."
+   },
+   "soru": {
+    "soru": "Bilyeler iki arkadaşa 2 : 3 oranında paylaştırılacak. Bilyeler önce kaç eş parçaya ayrılır?",
+    "cevap": "5",
+    "ipucu": "Oranın iki sayısı neyi anlatıyor?",
+    "aciklama": "2 + 3 = 5 eş parça. (s. 68)",
+    "birim": "parça",
+    "yardim": {
+     "adimlar": [
+      "Her arkadaş kaç parça alacak?",
+      "Bütün parçaları yan yana koysan kaç parça olur?"
+     ]
+    }
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Birbirine ait iki sayıyı tabloda yan yana yaz.",
+  "Biri kaç katına çıkarsa öteki de o kadar katına çıkar.",
+  "Kat kolay çıkmazsa önce 1'e düşeni bul.",
+  "Orantıda içler çarpımı dışlar çarpımına eşittir.",
+  "Maket ve planda bütün uzunluklar aynı oranda küçülür.",
+  "Oranla paylaştırırken önce oranın sayılarını topla."
+ ],
+ "sorular": [
+  {
+   "soru": "Araba sabit hızla gidiyor. Tabloda soru işareti yerine hangi sayı gelir?",
+   "cevap": "400",
+   "ipucu": "3'ten 5'e kolay bir kat yok. Başka hangi yol vardı?",
+   "aciklama": "240 ÷ 3 = 80 km ve 80 · 5 = 400 km. (s. 66)",
+   "kavram": "1'e İnme",
+   "birim": "km",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Saat ve kilometre tablosu'><rect width='300' height='180' rx='16' fill='#1b2340'/><rect x='12' y='46' width='76' height='42' fill='#303c6b' stroke='#9aa3bf' stroke-width='1.6'/><text x='50.0' y='72.2' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#6fb3ff'>saat</text><rect x='12' y='88' width='76' height='42' fill='#303c6b' stroke='#9aa3bf' stroke-width='1.6'/><text x='50.0' y='114.2' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#ffa94d'>km</text><rect x='88' y='46' width='76' height='42' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='126.0' y='74.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>3</text><rect x='164' y='46' width='76' height='42' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='202.0' y='74.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>5</text><rect x='88' y='88' width='76' height='42' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='126.0' y='116.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>240</text><rect x='164' y='88' width='76' height='42' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='202.0' y='116.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f2c14e'>?</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "1 saatte kaç km gider?",
+     "Bulduğunu 5 ile çarp."
+    ]
+   }
+  },
+  {
+   "soru": "90 metrelik geminin maketi 45 cm. Geminin direği gerçekte 30 metre. Maketteki direk kaç cm olur?",
+   "cevap": "15",
+   "ipucu": "Makette 1 cm, gerçekte kaç metre?",
+   "aciklama": "90 ÷ 45 = 2: Makette 1 cm, gerçekte 2 metre. 30 ÷ 2 = 15 cm. (s. 63)",
+   "kavram": "Ölçek",
+   "birim": "cm",
+   "yardim": {
+    "adimlar": [
+     "90 metre 45 cm olmuş. 1 cm'ye kaç metre düşer?",
+     "30 metrede bundan kaç tane var?"
+    ]
+   }
+  },
+  {
+   "soru": "4 kg un 100 TL. Deniz, 6 kg un için “102 TL” dedi. Nerede hata yaptı?",
+   "secenekler": [
+    "100'ü 2 ile çarptı.",
+    "Kilolar 2 arttı diye paraya da 2 ekledi.",
+    "Kiloları ters yazdı."
+   ],
+   "dogru": 1,
+   "ipucu": "100'den 102'ye nasıl gidildiğine bak.",
+   "aciklama": "Doğru orantıda aynı sayı eklenmez. 1 kg 25 TL, 6 kg 150 TL'dir. (s. 66)",
+   "kavram": "Kat Bulma"
+  },
+  {
+   "soru": "6 : 8 = 15 : ? orantısında soru işareti yerine hangi sayı gelir?",
+   "cevap": "20",
+   "ipucu": "Hangi iki sayının çarpımını hemen bulabilirsin?",
+   "aciklama": "8 · 15 = 120 ve 120 ÷ 6 = 20. (s. 66)",
+   "kavram": "İçler-Dışlar Çarpımı",
+   "yardim": {
+    "adimlar": [
+     "Ortadaki iki sayıyı çarp.",
+     "6'yı kaçla çarparsan aynı sonuç çıkar?"
+    ]
+   }
+  },
+  {
+   "soru": "Defne ile Ege 48 çıkartmayı 3 : 5 oranında paylaştı. Defne kaç çıkartma aldı?",
+   "cevap": "18",
+   "ipucu": "Kaç eş parça var, Defne kaçını alıyor?",
+   "aciklama": "3 + 5 = 8 parça, 48 ÷ 8 = 6. Defne 3 · 6 = 18 çıkartma aldı. (s. 68)",
+   "kavram": "Oranla Paylaştırma",
+   "yardim": {
+    "adimlar": [
+     "Önce bir parçada kaç çıkartma olduğunu bul.",
+     "İlk söylenen Defne: oranın ilk sayısı onun."
+    ]
+   }
+  },
+  {
+   "soru": "3 saatte 84 km giden bisikletli, 5 saatte kaç km gider? Hangi orantı doğru kurulmuştur?",
+   "secenekler": [
+    "3 : 84 = ? : 5",
+    "3 : 5 = ? : 84",
+    "3 : 84 = 5 : ?"
+   ],
+   "dogru": 2,
+   "ipucu": "Eşitliğin iki yanında da saat ve km aynı sırada mı?",
+   "aciklama": "3 saatin eşi 84 km, 5 saatin eşi soru işareti. Bu yüzden 3 : 84 = 5 : ? olur. (s. 66)",
+   "kavram": "Önce Tabloya Yaz"
+  },
+  {
+   "soru": "1 metrekareye 36 kasımpatı dikiliyor. 2,5 metrekareye kaç kasımpatı dikilir?",
+   "cevap": "90",
+   "ipucu": "Alan 1'den 2,5'e çıktı.",
+   "aciklama": "36 · 2,5 = 90 kasımpatı. (s. 72)",
+   "kavram": "Kat Bulma",
+   "yardim": {
+    "adimlar": [
+     "2 metrekareye kaç kasımpatı dikilir?",
+     "Yarım metrekareye kaç kasımpatı dikilir? Onu da ekle."
+    ]
+   }
+  },
+  {
+   "soru": "Hangi problem doğru orantı problemi değildir?",
+   "secenekler": [
+    "2 paket un 60 TL ise 5 paket kaç TL?",
+    "3 işçi duvarı 8 günde örerse 6 işçi kaç günde örer?",
+    "4 saatte 20 oyuncak yapılırsa 9 saatte kaç oyuncak yapılır?"
+   ],
+   "dogru": 1,
+   "ipucu": "Her şıkta ilk niceliği büyüt. İkincisi de büyüyor mu?",
+   "aciklama": "İşçi 2 katına çıkınca süre yarıya iner: ters orantı. Ötekiler doğru orantıdır. (s. 61, 66)",
+   "kavram": "Önce Tabloya Yaz"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Önce Tabloya Yaz": {
+    "ara": {
+     "yer": "e",
+     "soru": "Soru işareti hangi sayının yanına gelir? Dokun.",
+     "cumle": "2 bilet 90 TL. 8 bilet kaç TL? {90} · {2} · {+8}"
+    }
+   },
+   "1'e İnme": {
+    "ara": {
+     "yer": "e",
+     "soru": "Bir kutudaki bardak sayısını hangisi verir? Dokun.",
+     "cumle": "3 kutuda 18 bardak: {18 · 3} · {+18 ÷ 3} · {18 − 3}"
+    }
+   },
+   "İçler-Dışlar Çarpımı": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi sayı dışlardan biridir? Dokun.",
+     "cumle": "{+5} : {8} = {10} : 16"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 3,
+    "c": "Orantıda içler çarpımı dışlar çarpımına {eşittir|eşit değildir}."
+   },
+   {
+    "i": 5,
+    "c": "Oranla paylaştırırken önce oranın sayılarını {topla|çarp}."
+   }
+  ]
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "id": "u6k7",
+ "unite": "6. Tema: Sayılar ve Nicelikler (2)",
+ "baslik": "Yüzde Problemleri",
+ "sayfalar": "s. 64–65, 67",
+ "giris": "Sınavda %75 başarı, mağazada %15 indirim… Yüzde her yerde. Yüzde problemi de bir orantı problemidir: Bütünün yanına 100 yazarız, gerisini biliyorsun.",
+ "kavramlar": [
+  {
+   "ad": "Bütün, %100",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='40.0' width='92.0' height='20' rx='3' fill='#3a4a86' stroke='#1b2340' stroke-width='1.6'/><rect x='14.0' y='40.0' width='69.0' height='20' rx='3' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/><text x='48.0' y='32.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f2c14e'>%75</text><text x='94.0' y='32.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f5f6fa'>%100</text><text x='60.0' y='88.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f5f6fa'>parça ve bütün</text></svg>",
+   "aciklama": "Yüzde, bütün 100 eş parça olsaydı kaç parça alacağımızı söyler. Bu yüzden bütün, her zaman %100'e karşılık gelir.",
+   "ek": "Nur soruların %75'ini doğru yapmış, bu 9 soruymuş. 9'un yanına 75, soruların hepsinin yanına 100 yazarız. (s. 64)",
+   "akilda": "Bütünün yanına 100",
+   "soru": {
+    "soru": "40 kişilik sınıfın %30'u gözlüklü. %100'ün yanına hangi sayı yazılır?",
+    "secenekler": [
+     "30",
+     "12",
+     "40"
+    ],
+    "dogru": 2,
+    "ipucu": "Sınıfta toplam kaç kişi var?",
+    "aciklama": "Bütün, sınıftaki 40 kişidir. (s. 64)"
+   }
+  },
+  {
+   "ad": "Parçayı Bulma",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='34.0' width='92.0' height='20' rx='3' fill='#3a4a86' stroke='#1b2340' stroke-width='1.6'/><rect x='14.0' y='34.0' width='27.6' height='20' rx='3' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/><text x='28.0' y='72.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#f2c14e'>?</text><text x='92.0' y='71.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f5f6fa'>200</text><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>%30'u kaç?</text></svg>",
+   "aciklama": "Bütün belli, parça soruluyorsa önce %1'i ya da %10'u bul. Sonra istenen yüzdeye çık.",
+   "ek": "200'ün %10'u 20'dir. %30'u bunun 3 katı: 60. (s. 67)",
+   "akilda": "Önce %10, sonra çarp",
+   "soru": {
+    "soru": "80 sayısının %20'si kaçtır?",
+    "cevap": "16",
+    "ipucu": "%20'ye hangi kolay yüzdeden çıkabilirsin?",
+    "aciklama": "%10'u 8, %20'si 8 · 2 = 16. (s. 67)",
+    "yardim": {
+     "adimlar": [
+      "80'i 10'a böl.",
+      "%20, %10'un kaç katı?"
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Bütünü Bulma",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='34.0' width='92.0' height='20' rx='3' fill='#3a4a86' stroke='#1b2340' stroke-width='1.6'/><rect x='14.0' y='34.0' width='69.0' height='20' rx='3' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/><path d='M37,34 v20' stroke='#1b2340' stroke-width='2'/><path d='M60,34 v20' stroke='#1b2340' stroke-width='2'/><path d='M83,34 v20' stroke='#1b2340' stroke-width='2'/><text x='48.0' y='72.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f2c14e'>9</text><text x='98.0' y='73.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#f5f6fa'>?</text><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>%75'i 9</text></svg>",
+   "aciklama": "Parça ve yüzdesi belli, bütün soruluyorsa önce kolay bir yüzdeye in. Sonra %100'e çık.",
+   "ek": "%75'i 9 olan sayıyı arayalım. 3'e bölersek %25'i 3 olur. 4 ile çarparsak %100'ü 12 olur. (s. 64)",
+   "akilda": "İn, sonra %100'e çık",
+   "cozum": {
+    "baslik": "Bütünü bul",
+    "problem": "Bir otoparkın %60'ı dolu, bu 90 araba. Otopark kaç arabalık?",
+    "adimlar": [
+     {
+      "metin": "Kolay bir yüzdeye in: 6'ya böl.",
+      "islem": "%10 → 90 ÷ 6 = 15"
+     },
+     {
+      "metin": "%100'e çık: 10 ile çarp.",
+      "islem": "15 · 10 = 150"
+     }
+    ],
+    "sonuc": "Otopark 150 arabalıktır."
+   },
+   "soru": {
+    "soru": "Bir sayının %20'si 6'dır. Bu sayı kaçtır?",
+    "cevap": "30",
+    "ipucu": "%20'den %100'e nasıl çıkarsın?",
+    "aciklama": "%100, %20'nin 5 katı. 6 · 5 = 30. (s. 64)",
+    "yardim": {
+     "adimlar": [
+      "%100'ün içinde kaç tane %20 var?",
+      "6'yı da aynı sayıyla çarp."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Yüzde Kaçı?",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='34.0' y='50.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#f5f6fa'>28</text><path d='M17.0,56 h34' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='34.0' y='74.9' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#f5f6fa'>80</text><text x='82.0' y='63.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#ff8f8f'>× 100</text><text x='60.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#f2c14e'>%35</text></svg>",
+   "aciklama": "Parça ve bütün belli, yüzde soruluyorsa parçayı bütüne böl ve 100 ile çarp.",
+   "ek": "80 ton suyun 28 tonu arıtılmış. 28 ÷ 80 = 0,35 ve 0,35 · 100 = 35. Suyun %35'i arıtılmış. (s. 65)",
+   "akilda": "Parça ÷ bütün × 100",
+   "soru": {
+    "soru": "20 atışın 13'ü isabet etti. Atışların yüzde kaçı isabet etti?",
+    "cevap": "65",
+    "ipucu": "20 atış 100 atış olsaydı 13 kaç olurdu?",
+    "aciklama": "20 · 5 = 100 ve 13 · 5 = 65: %65. (s. 65)",
+    "yardim": {
+     "adimlar": [
+      "20'yi kaçla çarparsan 100 olur?",
+      "13'ü de aynı sayıyla çarp."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "İndirimli Fiyat",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M18,54 L44,26 H102 V82 H44 Z' fill='#ffa94d' stroke='#1b2340' stroke-width='2'/><circle cx='38' cy='54' r='5' fill='#1b2340'/><text x='73.0' y='61.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#1b2340'>−%15</text><text x='60.0' y='106.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f5f6fa'>indirimi çıkar</text></svg>",
+   "aciklama": "Önce indirim tutarını bul. Sonra bu tutarı eski fiyattan çıkar.",
+   "ek": "24 000 TL'lik bilgisayarda %15 indirim: %10'u 2400, %5'i 1200, toplam 3600 TL. 24 000 − 3600 = 20 400 TL. (s. 67)",
+   "akilda": "Bul, sonra çıkar",
+   "soru": {
+    "soru": "400 TL'lik montta %10 indirim var. İndirimli fiyatı kaç TL'dir?",
+    "cevap": "360",
+    "ipucu": "Bulduğun tutar indirim mi, yeni fiyat mı?",
+    "aciklama": "400'ün %10'u 40. 400 − 40 = 360 TL. (s. 67)",
+    "birim": "TL",
+    "yardim": {
+     "adimlar": [
+      "400'ün %10'unu bul.",
+      "Bu tutar indirim. Fiyat artar mı, azalır mı? Buna göre bitir."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Kalan Yüzdeden Git",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='36.0' width='78.0' height='24' rx='3' fill='#57d68d' stroke='#1b2340' stroke-width='1.6'/><rect x='92.0' y='36.0' width='14.0' height='24' rx='3' fill='#ff8f8f' stroke='#1b2340' stroke-width='1.6'/><text x='53.0' y='53.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>%85</text><text x='60.0' y='88.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>%100 − %15</text><text x='60.0' y='107.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#57d68d'>= %85</text></svg>",
+   "aciklama": "İndirim yüzdesini %100'den çıkarırsan ödenecek yüzdeyi bulursun. Eski fiyatın bu yüzdesi, indirimli fiyattır.",
+   "ek": "%15 indirimde %100 − %15 = %85 öderiz. 24 000 TL'nin %85'i 20 400 TL'dir. (s. 67)",
+   "akilda": "Kalan yüzdeyi öde",
+   "soru": {
+    "soru": "Üründe %30 indirim var. Eski fiyatın yüzde kaçını öderiz?",
+    "secenekler": [
+     "%130",
+     "%70",
+     "%30"
+    ],
+    "dogru": 1,
+    "ipucu": "Bütün %100'dü. İndirim bundan ne kadar götürdü?",
+    "aciklama": "%100 − %30 = %70. (s. 67)"
+   }
+  },
+  {
+   "ad": "Zam",
+   "renk": "#b7791f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12.0' y='36.0' width='80.0' height='24' rx='3' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><rect x='92.0' y='36.0' width='16.0' height='24' rx='3' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><text x='52.0' y='53.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>%100</text><text x='60.0' y='88.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>%100 + %20</text><text x='60.0' y='107.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f2c14e'>= %120</text></svg>",
+   "aciklama": "Zamda fiyat artar. Önce zam tutarını bul, sonra eski fiyata ekle.",
+   "ek": "24 000 TL'lik bilgisayara %15 zam gelirse 3600 TL eklenir: 27 600 TL. Bu, eski fiyatın %115'idir. (s. 67)",
+   "akilda": "Bul, sonra ekle",
+   "soru": {
+    "soru": "200 TL'lik ayakkabıya %20 zam geldi. Yeni fiyatı kaç TL'dir?",
+    "cevap": "240",
+    "ipucu": "Fiyat artacak mı, azalacak mı?",
+    "aciklama": "200'ün %20'si 40. 200 + 40 = 240 TL. (s. 67)",
+    "birim": "TL",
+    "yardim": {
+     "adimlar": [
+      "200'ün %20'sini bul.",
+      "Bu tutar zam. Fiyat artar mı, azalır mı? Buna göre bitir."
+     ]
+    }
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Yüzde problemlerinde bütün %100'e karşılık gelir.",
+  "Parçayı bulmak için önce %10'u ya da %1'i bul.",
+  "Bütünü bulmak için kolay bir yüzdeye in, sonra %100'e çık.",
+  "Yüzde kaçı sorusunda parçayı bütüne böl, 100 ile çarp.",
+  "İndirimde bulduğun tutarı eski fiyattan çıkar.",
+  "Zamda bulduğun tutarı eski fiyata ekle."
+ ],
+ "sorular": [
+  {
+   "soru": "Elif kitabın %40'ını okudu, bu 60 sayfa. Kitabın tamamı kaç sayfadır?",
+   "cevap": "150",
+   "ipucu": "40'tan 100'e tek adımda çıkmak zor. Önce hangi kolay yüzdeye inebilirsin?",
+   "aciklama": "%20'si 30 sayfa, %100'ü 30 · 5 = 150 sayfa. (s. 64)",
+   "kavram": "Bütünü Bulma",
+   "birim": "sayfa",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Çift sayı doğrusu: yüzde 40 ile 60 sayfa, yüzde 100 ile soru işareti'><rect width='300' height='180' rx='16' fill='#1b2340'/><path d='M70,70 H276' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><polygon points='285,70 274,65 274,75' fill='#f5f6fa'/><path d='M70,118 H276' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><polygon points='285,118 274,113 274,123' fill='#f5f6fa'/><text x='34.0' y='75.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#6fb3ff'>yüzde</text><text x='34.0' y='123.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#ffa94d'>sayfa</text><path d='M70.0,63 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><path d='M70.0,111 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='70.0' y='56.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#6fb3ff'>0</text><text x='70.0' y='144.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#ffa94d'>0</text><path d='M146.0,63 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><path d='M146.0,111 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='146.0' y='56.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#6fb3ff'>40</text><text x='146.0' y='144.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#ffa94d'>60</text><path d='M260.0,63 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><path d='M260.0,111 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='260.0' y='56.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#6fb3ff'>100</text><text x='260.0' y='144.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f2c14e'>?</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "%40'ı 2'ye bölersen %20 olur. 60'ı da 2'ye böl.",
+     "%20'den %100'e 5 ile çarparak çık."
+    ]
+   }
+  },
+  {
+   "soru": "Bir tesise gelen 50 ton suyun 12 tonu arıtıldı. Suyun yüzde kaçı arıtıldı?",
+   "cevap": "24",
+   "ipucu": "50 ton yerine 100 ton su gelseydi kaç tonu arıtılırdı?",
+   "aciklama": "50 · 2 = 100 ve 12 · 2 = 24: %24. (s. 65)",
+   "kavram": "Yüzde Kaçı?",
+   "yardim": {
+    "adimlar": [
+     "50'yi kaçla çarparsan 100 olur?",
+     "12'yi de aynı sayıyla çarp."
+    ]
+   }
+  },
+  {
+   "soru": "500 TL'lik çantada %20 indirim var. Can “Yeni fiyat 100 TL.” dedi. Nerede hata yaptı?",
+   "secenekler": [
+    "İndirim tutarını yeni fiyat sandı.",
+    "İndirimi eski fiyata ekledi.",
+    "%20'yi yanlış hesapladı."
+   ],
+   "dogru": 0,
+   "ipucu": "500'ün %20'sini bul. Bu sayı neyi anlatıyor?",
+   "aciklama": "500'ün %20'si 100 TL; bu, indirim tutarıdır. Yeni fiyat 500 − 100 = 400 TL. (s. 67)",
+   "kavram": "İndirimli Fiyat"
+  },
+  {
+   "soru": "250 TL'lik oyunda %30 indirim var. Kasada kaç TL ödenir?",
+   "cevap": "175",
+   "ipucu": "Fiyatın yüzde kaçı ödenecek?",
+   "aciklama": "%70'i ödenir. %10'u 25, %70'i 25 · 7 = 175 TL. (s. 67)",
+   "kavram": "Kalan Yüzdeden Git",
+   "birim": "TL",
+   "yardim": {
+    "adimlar": [
+     "%100'den %30'u çıkar.",
+     "250'nin %10'unu bul. Ödenecek yüzde bunun kaç katı?"
+    ]
+   }
+  },
+  {
+   "soru": "Hangi soruda bütünü arıyoruz?",
+   "secenekler": [
+    "80'in %25'i kaçtır?",
+    "%25'i 80 olan sayı kaçtır?",
+    "80'in yüzde kaçı 20'dir?"
+   ],
+   "dogru": 1,
+   "ipucu": "Her soruda %100'ün yanına yazılacak sayı belli mi?",
+   "aciklama": "%25'i 80 ise 80 parçadır, %100'ü bilmiyoruz. (s. 64)",
+   "kavram": "Bütün, %100"
+  },
+  {
+   "soru": "600 kişilik salonun %45'i dolu. Salonda kaç kişi var?",
+   "cevap": "270",
+   "ipucu": "%45'i hesabı kolay iki yüzdeye ayırabilir misin?",
+   "aciklama": "%10'u 60. %40'ı 240, %5'i 30. 240 + 30 = 270 kişi. (s. 67)",
+   "kavram": "Parçayı Bulma",
+   "birim": "kişi",
+   "yardim": {
+    "adimlar": [
+     "600'ün %10'u kaç? %40'ı bunun kaç katı?",
+     "Geriye %5 kaldı. Bu, %10'un ne kadarı?"
+    ]
+   }
+  },
+  {
+   "soru": "80 TL'lik bilete %25 zam geldi. Bilet şimdi kaç TL?",
+   "cevap": "100",
+   "ipucu": "%25, bütünün dörtte biridir.",
+   "aciklama": "80 ÷ 4 = 20 TL zam. 80 + 20 = 100 TL. (s. 67)",
+   "kavram": "Zam",
+   "birim": "TL",
+   "yardim": {
+    "adimlar": [
+     "80'in dörtte birini bul.",
+     "Bu tutar zam. Yeni fiyatı bulmak için ne yaparsın?"
+    ]
+   }
+  },
+  {
+   "soru": "Aynı top A mağazasında 400 TL ve %25 indirimli, B mağazasında indirimsiz 320 TL. Hangisi doğrudur?",
+   "secenekler": [
+    "B daha ucuz, çünkü 320 TL daha küçük bir sayı.",
+    "İkisi aynı fiyat.",
+    "A daha ucuz, çünkü 300 TL oluyor."
+   ],
+   "dogru": 2,
+   "ipucu": "Önce A mağazasında ödenecek parayı hesapla.",
+   "aciklama": "400'ün %25'i 100. A'da 300 TL ödenir, B'de 320 TL. (s. 67)",
+   "kavram": "İndirimli Fiyat"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Bütün, %100": {
+    "ara": {
+     "yer": "e",
+     "soru": "Burada bütün hangisidir? Dokun.",
+     "cumle": "Sepetteki {+50 meyvenin} %40'ı elma: {20 elma}, {30 armut}."
+    }
+   },
+   "Yüzde Kaçı?": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi sayı parçadır? Dokun.",
+     "cumle": "{25 öğrencilik} sınıfta {+4 öğrenci} solak."
+    }
+   },
+   "İndirimli Fiyat": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kasada ödenecek para hangisi? Dokun.",
+     "cumle": "Eski fiyat {300 TL}, indirim {60 TL}, kalan {+240 TL}."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Yüzde problemlerinde bütün {%100'e|%10'a} karşılık gelir."
+   },
+   {
+    "i": 4,
+    "c": "İndirimde bulduğun tutarı eski fiyattan {çıkar|böl}."
+   }
+  ]
+ }
+}
