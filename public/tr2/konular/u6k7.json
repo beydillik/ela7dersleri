@@ -1,0 +1,291 @@
+{
+ "id": "u6k7",
+ "unite": "6. Tema: Hak ve Sorumluluklar",
+ "baslik": "Üç Soru: Olay Örgüsü ve Mesaj",
+ "sayfalar": "s. 148–151, 154",
+ "giris": "Bu hikâyeyi Lev Tolstoy yazmış. Bir kral üç sorunun cevabını arıyor. Önce olayları sırayla izleyeceğiz, sonra hikâyenin mesajını bulacağız.",
+ "kavramlar": [
+  {
+   "ad": "Kralın Üç Sorusu",
+   "renk": "#c0453f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 74) scale(1.25)'><path d='M-14,0 Q-16,-26 0,-27 Q16,-26 14,0 Z' fill='#a3343c' stroke='#1b2340'/><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#6a3d9a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(0 -36) scale(0.8)'><path d='M-9,0 L-11,-12 L-4,-6 L0,-15 L4,-6 L11,-12 L9,0 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1'/></g></g><text x='22' y='44' text-anchor='middle' fill='#ffd166' font-size='30' font-weight='700'>?</text><text x='60' y='24' text-anchor='middle' fill='#ffd166' font-size='24' font-weight='700'>?</text><text x='98' y='44' text-anchor='middle' fill='#ffd166' font-size='30' font-weight='700'>?</text><text x='60' y='98' text-anchor='middle' fill='#fff' font-size='12' font-weight='700'>ne zaman, kim,</text><text x='60' y='112' text-anchor='middle' fill='#fff' font-size='12' font-weight='700'>hangi iş</text></svg>",
+   "aciklama": "Kral üç şeyi bilirse hiçbir işte başarısız olmayacağını düşünür: doğru zaman, en gerekli insanlar, en önemli iş.",
+   "ek": "Ülkeye haber salar. Cevabı öğretene büyük bir ödül verecektir. (s. 148)",
+   "akilda": "Ne zaman, kim, ne?",
+   "soru": {
+    "soru": "Kral, cevabı öğretene ne verecekti?",
+    "secenekler": [
+     "Büyük bir ödül",
+     "Kendi tahtını",
+     "Bir at"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Kral, cevabı öğretene büyük bir ödül vadetmiş. (s. 148)"
+   }
+  },
+  {
+   "ad": "Bilginlerin Cevapları",
+   "renk": "#2f7fb8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(24 50) scale(0.75)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.2'/></g><g transform='translate(60 42) scale(0.75)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#9fe0b8' stroke='#1b2340' stroke-width='1.2'/></g><g transform='translate(96 50) scale(0.75)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#ffb3c6' stroke='#1b2340' stroke-width='1.2'/></g><g transform='translate(24 90) scale(1)'><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#8a6bb8' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(60 90) scale(1)'><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f7a5a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(96 90) scale(1)'><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>her biri başka</text></svg>",
+   "aciklama": "Bilginler her soruya farklı cevap verir. Biri çizelge yap der, biri danışma kurulu kur der.",
+   "ek": "Kral bu cevapların hiçbirini kabul etmez ve kimseye ödül vermez. (s. 148–149)",
+   "akilda": "Birbirini tutmuyor",
+   "soru": {
+    "soru": "Kral neden kimseye ödül vermedi?",
+    "secenekler": [
+     "Parası bittiği için",
+     "Cevaplar birbirinden farklı olduğu için",
+     "Bilginler saraya gelmediği için"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Tüm cevaplar farklı olunca kral hiçbirini kabul etmemiş. (s. 149)"
+   }
+  },
+  {
+   "ad": "Sade Kıyafet",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(44 88) scale(1)'><g transform='translate(0 0) scale(1.5)'><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#6f8f5a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/><path d='M-8,-35 Q0,-44 8,-35 L11,-34 Z' fill='#5c677d' stroke='#1b2340' stroke-width='1'/></g></g></g><g transform='translate(92 60) scale(1.3)'><path d='M-9,0 L-11,-12 L-4,-6 L0,-15 L4,-6 L11,-12 L9,0 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1'/></g><path d='M76,72 L108,40' stroke='#e0565b' stroke-width='5' stroke-linecap='round'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>bir köylü gibi</text></svg>",
+   "aciklama": "Ormanda yaşayan keşiş yalnız sıradan halkı kabul eder. Kral da köylü gibi giyinir, atından iner, muhafızını geride bırakır.",
+   "ek": "Keşiş, ibadet için tek başına yaşayan din adamıdır. (kitap dışı tanım)",
+   "akilda": "Halktan biri gibi",
+   "soru": {
+    "soru": "Kral neden köylü gibi giyindi?",
+    "secenekler": [
+     "Hava çok sıcak olduğu için",
+     "Kıyafeti yırtıldığı için",
+     "Keşiş onu kabul etsin diye"
+    ],
+    "dogru": 2,
+    "ipucu": "Keşiş yanına kimleri alıyordu?",
+    "aciklama": "Keşiş, sıradan halktan başkasını kabul etmezmiş. (s. 149)"
+   }
+  },
+  {
+   "ad": "Kürek ve Tarhlar",
+   "renk": "#7a5ce0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 68) scale(1.05)'><path d='M0,-14 V-56 M-7,-57 H7' stroke='#1b2340' stroke-width='6.5' stroke-linecap='round'/><path d='M0,-14 V-56 M-7,-57 H7' stroke='#c98f4a' stroke-width='4' stroke-linecap='round'/><path d='M-9,-18 H9 V-6 Q7,3 0,6 Q-7,3 -9,-6 Z' fill='#cfd8ea' stroke='#1b2340' stroke-width='1.3'/></g><g transform='translate(32 96) scale(0.62)'><rect x='-40' y='-15' width='80' height='17' rx='8' fill='#6b4423' stroke='#1b2340' stroke-width='1.3'/><path d='M-30,-9 H-16 M-6,-5 H8 M16,-10 H30' stroke='#9a6a3c' stroke-width='3' stroke-linecap='round'/></g><g transform='translate(88 96) scale(0.62)'><rect x='-40' y='-15' width='80' height='17' rx='8' fill='#6b4423' stroke='#1b2340' stroke-width='1.3'/><path d='M-30,-9 H-16 M-6,-5 H8 M16,-10 H30' stroke='#9a6a3c' stroke-width='3' stroke-linecap='round'/></g><text x='60' y='113' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>iki tarh</text></svg>",
+   "aciklama": "Keşiş zayıftır, toprağı kazarken çok yorulur. Kral küreği ondan alır ve iki tarh kazar.",
+   "ek": "Tarh, bahçede bitki ekmek için ayrılan küçük bölümdür. (kitap dışı tanım)",
+   "akilda": "Kral yardım ediyor",
+   "soru": {
+    "soru": "Kral küreği neden keşişin elinden aldı?",
+    "secenekler": [
+     "Keşiş yorulduğu için",
+     "Toprakta hazine aradığı için",
+     "Küreği beğendiği için"
+    ],
+    "dogru": 0,
+    "ipucu": "Keşiş toprağı kazarken nasıldı?",
+    "aciklama": "Kral “Yoruldun” demiş ve küreği istemiş. (s. 149)"
+   }
+  },
+  {
+   "ad": "Yaralıya Yardım",
+   "renk": "#d9822b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(36 58) scale(1.3)'><path d='M-18,-24 H18 V-4 L10,2 L2,-3 L-6,2 L-18,-3 Z' fill='#fff' stroke='#8fa3d8' stroke-width='1.6'/><path d='M-12,-18 H12 V-9 H-12 Z' fill='none' stroke='#e0565b' stroke-width='1.8' stroke-dasharray='4 3'/></g><g transform='translate(86 60) scale(1.3)'><path d='M-14,-24 H14 L10,0 H-10 Z' fill='#cfe9ff' stroke='#fff' stroke-width='2'/><path d='M-12.5,-16 H12.5 L10,-1 H-10 Z' fill='#4f9be0'/></g><text x='60' y='90' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>sardı, su verdi</text><text x='60' y='108' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>“Bağışla beni!”</text></svg>",
+   "aciklama": "Ormandan yaralı bir adam gelir. Kral yarayı mendili ve havluyla sarar, ona su verir.",
+   "ek": "Sabah kral uyanınca adam “Bağışla beni!” der. Çünkü krala saldırmak için gelmiştir. (s. 150)",
+   "akilda": "Düşmandı, barıştı",
+   "soru": {
+    "soru": "Adam sabah krala ne dedi?",
+    "secenekler": [
+     "“Atımı getir!”",
+     "“Bağışla beni!”",
+     "“Beni yalnız bırak!”"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın üçüncü cümlesini hatırla.",
+    "aciklama": "Adam cılız bir sesle af dilemiş. (s. 150)"
+   }
+  },
+  {
+   "ad": "Keşişin Cevabı",
+   "renk": "#c2487f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(32 40) scale(1)'><circle r='20' fill='#fff' stroke='#1b2340' stroke-width='3'/><circle cx='0.0' cy='-16.0' r='1.8' fill='#1b2340'/><circle cx='8.0' cy='-13.9' r='1.8' fill='#1b2340'/><circle cx='13.9' cy='-8.0' r='1.8' fill='#1b2340'/><circle cx='16.0' cy='-0.0' r='1.8' fill='#1b2340'/><circle cx='13.9' cy='8.0' r='1.8' fill='#1b2340'/><circle cx='8.0' cy='13.9' r='1.8' fill='#1b2340'/><circle cx='0.0' cy='16.0' r='1.8' fill='#1b2340'/><circle cx='-8.0' cy='13.9' r='1.8' fill='#1b2340'/><circle cx='-13.9' cy='8.0' r='1.8' fill='#1b2340'/><circle cx='-16.0' cy='0.0' r='1.8' fill='#1b2340'/><circle cx='-13.9' cy='-8.0' r='1.8' fill='#1b2340'/><circle cx='-8.0' cy='-13.9' r='1.8' fill='#1b2340'/><path d='M0,0 L10.0,-0.0' stroke='#c0392b' stroke-width='4.5' stroke-linecap='round'/><path d='M0,0 L0.0,-14.0' stroke='#1b2340' stroke-width='3.5' stroke-linecap='round'/></g><g transform='translate(88 60) scale(1)'><g transform='translate(-9 0) scale(0.9)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(9 0) scale(0.9)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(60 82) scale(1.1)'><g transform='translate(0 0) scale(1)'><path d='M0,10 C-22,-6 -12,-22 0,-11 C12,-22 22,-6 0,10 Z' fill='#ff5c7a' stroke='#1b2340' stroke-width='1.3'/></g></g><text x='60' y='112' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>şimdi · yanında</text></svg>",
+   "aciklama": "Keşişe göre önemli olan tek vakit şu andır. En gerekli insan, o an yanımızda olandır.",
+   "ek": "En önemli iş de ona iyilik yapmaktır. Hikâyenin mesajı budur. (s. 150)",
+   "akilda": "Üçünün de karşılığı",
+   "soru": {
+    "soru": "Keşişe göre en gerekli insan kimdir?",
+    "secenekler": [
+     "En güçlü olan",
+     "En çok bilen",
+     "Yanımızda olan"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Keşiş, en gerekli insanın yanında olduğun insan olduğunu söyler. (s. 150)"
+   }
+  },
+  {
+   "ad": "Sorundan Çözüme",
+   "renk": "#1f9e8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='4.0' y='15' width='112' height='26' rx='5' fill='#b8434e'/><text x='60' y='33' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>Ne yapmalıyım?</text><path d='M60,44 L60.0,54.0' stroke='#ffd166' stroke-width='5' stroke-linecap='round'/><path d='M60,60 L54.7,50.3 L65.3,50.3 Z' fill='#ffd166'/><g transform='translate(36 92) scale(0.55)'><path d='M0,-14 V-56 M-7,-57 H7' stroke='#1b2340' stroke-width='6.5' stroke-linecap='round'/><path d='M0,-14 V-56 M-7,-57 H7' stroke='#c98f4a' stroke-width='4' stroke-linecap='round'/><path d='M-9,-18 H9 V-6 Q7,3 0,6 Q-7,3 -9,-6 Z' fill='#cfd8ea' stroke='#1b2340' stroke-width='1.3'/></g><g transform='translate(84 88) scale(0.8)'><path d='M-18,-24 H18 V-4 L10,2 L2,-3 L-6,2 L-18,-3 Z' fill='#fff' stroke='#8fa3d8' stroke-width='1.6'/><path d='M-12,-18 H12 V-9 H-12 Z' fill='none' stroke='#e0565b' stroke-width='1.8' stroke-dasharray='4 3'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>yaşayınca anladı</text></svg>",
+   "aciklama": "Kralın sorunu, doğru kararı nasıl vereceğini bilmemesidir. Bilginlere sorar ama çözüm bulamaz.",
+   "ek": "Kazarak ve yardım ederek cevabı yaşar. Keşiş ona yalnız bunu hatırlatır. (s. 154; yorum bizim)",
+   "akilda": "Yaşadı, sonra anladı",
+   "soru": {
+    "soru": "Kralın sorunu sonunda nasıl çözüldü?",
+    "secenekler": [
+     "Cevabı yaşayarak öğrendi.",
+     "Bir çizelge hazırladı.",
+     "Bilginlere yeniden sordu."
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın üçüncü cümlesini hatırla.",
+    "aciklama": "Keşiş “Sen zaten cevabını aldın!” diyor. (s. 150)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Kral doğru zamanı, gerekli insanı ve en önemli işi sorar.",
+  "Bilginlerin cevapları birbirini tutmaz.",
+  "Kral, keşişin yanına sade kıyafetle gider.",
+  "Kral, yorgun keşişe ve yaralı adama yardım eder.",
+  "En önemli vakit şu andır.",
+  "Kral cevabı yaşayarak öğrenir."
+ ],
+ "sorular": [
+  {
+   "soru": "“Proje için kimin sözünü dinlesem?” Bu soru kralın hangi sorusuna benziyor?",
+   "secenekler": [
+    "En gerekli insanlar kimler?",
+    "İşin doğru zamanı ne?",
+    "En önemli iş hangisi?"
+   ],
+   "dogru": 0,
+   "ipucu": "Cümlede bir kişi mi, bir saat mi, bir iş mi aranıyor?",
+   "aciklama": "Sözü dinlenecek kişi aranıyor. (s. 148; örnek bizim)",
+   "kavram": "Kralın Üç Sorusu"
+  },
+  {
+   "soru": "Bilginlerin cevapları işe yaramayınca kral ne yapmaya karar verdi?",
+   "secenekler": [
+    "Sorularından vazgeçmeye",
+    "Bir keşişe danışmaya",
+    "Bilginleri ülkeden kovmaya"
+   ],
+   "dogru": 1,
+   "ipucu": "Saraydan sonra hikâye nerede geçiyor?",
+   "aciklama": "Kral, bilgeliğiyle tanınan keşişe danışmaya karar vermiş. (s. 149)",
+   "kavram": "Bilginlerin Cevapları"
+  },
+  {
+   "soru": "Hangi olay en son gerçekleşiyor?",
+   "secenekler": [
+    "Kral tarhları kazıyor.",
+    "Kral bilginleri dinliyor.",
+    "Keşiş tarhlara tohum ekiyor."
+   ],
+   "dogru": 2,
+   "ipucu": "Saraydaki olaydan başlayıp sırala.",
+   "aciklama": "Tarhlar önce kazılır, ertesi gün tohum ekilir. (s. 148–150)",
+   "kavram": "Kürek ve Tarhlar"
+  },
+  {
+   "soru": "Kral, keşişe giderken hangisini yapmadı?",
+   "secenekler": [
+    "Keşişe ödül götürmek",
+    "Sade kıyafet giymek",
+    "Muhafızını geride bırakmak"
+   ],
+   "dogru": 0,
+   "ipucu": "Kral nasıl biri gibi görünmek istiyordu?",
+   "aciklama": "Kral sade giyindi, atından indi, muhafızını bıraktı. (s. 149)",
+   "kavram": "Sade Kıyafet"
+  },
+  {
+   "soru": "Kral, tanımadığı adamın yarasını sardı ve ona su verdi. Bu davranış kralın hangi yönünü gösterir?",
+   "secenekler": [
+    "Unutkanlığını",
+    "Sabırsızlığını",
+    "Yardımseverliğini"
+   ],
+   "dogru": 2,
+   "ipucu": "Tanımadığın biri için uğraşmak nasıl bir davranıştır?",
+   "aciklama": "Kral karşılık beklemeden yardım ediyor. (s. 150)",
+   "kavram": "Yaralıya Yardım"
+  },
+  {
+   "soru": "Yolda yanındaki teyze torbalarını düşürdü. Keşişin öğüdüne uyan ne yapar?",
+   "secenekler": [
+    "Yarın yardım etmeyi düşünür.",
+    "Hemen torbaları toplar.",
+    "Önce bir bilene danışır."
+   ],
+   "dogru": 1,
+   "ipucu": "Keşişe göre önemli olan vakit hangisiydi?",
+   "aciklama": "Vakit şu an, insan yanındaki teyze, iş de ona iyilik. (s. 150; örnek bizim)",
+   "kavram": "Keşişin Cevabı"
+  },
+  {
+   "metinBaslik": "Yarım Kalan Kule",
+   "metin": [
+    "Akşam kardeşim kule yapıyordu, beni de çağırdı.",
+    "Ben “Yarın oynarız.” dedim.",
+    "Ertesi sabah o, dedemin köyüne gitti.",
+    "Keşke o akşam yanına otursaydım."
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Anlatanın kardeşine verdiği cevabı ara.",
+   "serit": "Pişman olunan davranış",
+   "soru": "Anlatan neye pişman olmuş?",
+   "secenekler": [
+    "Kuleyi yıkmasına",
+    "Oyunu ertelemesine",
+    "Dedesine gitmesine"
+   ],
+   "dogru": 1,
+   "ipucu": "“Keşke” ile başlayan cümleden geriye bak.",
+   "aciklama": "Kardeşi yanındayken “Yarın oynarız.” demiş. (s. 150; metin bizim)",
+   "kavram": "Keşişin Cevabı",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Anlatanın pişman olduğu davranışı istiyor.",
+     "Anahtar kelime: pişman.",
+     "Kanıt: Anlatanın kardeşine ne dediğini bul.",
+     "Şıkları ele: Her şık için sor: Anlatan bunu yapmış mı?"
+    ]
+   }
+  },
+  {
+   "metinBaslik": "Hangi Kulüp?",
+   "metin": [
+    "Zeynep hangi kulübe gireceğini bilemiyordu.",
+    "Abisi satrancı, arkadaşı tiyatroyu önerdi.",
+    "Zeynep her kulübe birer gün katıldı.",
+    "Tiyatroda çok eğlendi ve orada kaldı."
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Zeynep'in kendi yaptığı şeyi ara.",
+   "serit": "Karar verme yolu",
+   "soru": "Zeynep kararını nasıl vermiş?",
+   "secenekler": [
+    "Abisinin dediğini yaparak",
+    "Kararı arkadaşına bırakarak",
+    "Kulüpleri kendisi deneyerek"
+   ],
+   "dogru": 2,
+   "ipucu": "Zeynep'in önerilerden sonra yaptığı işi ara.",
+   "aciklama": "Zeynep de kral gibi, cevabı yaşayarak bulmuş. (s. 154; metin bizim)",
+   "kavram": "Sorundan Çözüme",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Kararın nasıl verildiğini istiyor.",
+     "Anahtar kelime: nasıl.",
+     "Kanıt: Zeynep'in önerilerden sonra ne yaptığını bul.",
+     "Şıkları ele: Her şık için sor: Metin Zeynep'in bunu yaptığını söylüyor mu?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

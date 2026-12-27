@@ -1,0 +1,333 @@
+{
+ "id": "u6k5",
+ "unite": "6. Tema: Hak ve Sorumluluklar",
+ "baslik": "Hak, Sorumluluk, Eşitlik ve Adalet",
+ "sayfalar": "s. 135, 138, 141, 152",
+ "giris": "Haklarımız nelerdir, sorumluluklarımız neden var? Eşitlik ile adalet aynı şey midir? Bu konuda bu dört kavramı ayakkabı örneğiyle ve kısa cümlelerle ayıracağız.",
+ "kavramlar": [
+  {
+   "ad": "Hak Nedir?",
+   "renk": "#c0453f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 58) scale(0.62)'><rect x='-42' y='-36' width='84' height='36' fill='#ffe3b0' stroke='#1b2340'/><rect x='-14' y='-50' width='28' height='50' fill='#ffd08a' stroke='#1b2340'/><path d='M-18.0,-50 L0,-64 L18.0,-50 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-36' y='-27' width='10' height='11' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='26' y='-27' width='10' height='11' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-6' y='-15' width='12' height='15' fill='#6b4a2b'/><circle cy='-38' r='5' fill='#fff' stroke='#1b2340' stroke-width='.8'/><path d='M0,-41 V-38 H2.5' stroke='#1b2340' fill='none'/></g><g transform='translate(88 56) scale(1.2)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#ffd166' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(60 96) scale(0.9)'><rect x='-15' y='-22' width='10' height='17' rx='3' fill='#e0565b' stroke='#1b2340' stroke-width='.8'/><g transform='translate(0 0) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(9 -4) scale(0.42)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#ffd166' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g></g><text x='60' y='113' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>her çocukta var</text></svg>",
+   "aciklama": "Her çocuğun güvenli ve sağlıklı yaşama hakkı vardır. Eğitim görmek, oyun oynamak, dinlenmek ve düşündüğünü söylemek de haktır.",
+   "ek": "Hak, bir insanın sahip olduğu ve isteyebileceği şeydir. (kitap dışı tanım)",
+   "akilda": "Kimse elinden alamaz",
+   "soru": {
+    "soru": "Hangisi her çocuğun temel hakkıdır?",
+    "secenekler": [
+     "Oyun oynamak",
+     "Her istediğini almak",
+     "Başkasının yerine karar vermek"
+    ],
+    "dogru": 0,
+    "ipucu": "Karttaki örnekleri hatırla.",
+    "aciklama": "Oyun oynamak, eğitim görmek ve dinlenmek temel haklardandır. (s. 135)"
+   }
+  },
+  {
+   "ad": "Sorumluluk Nedir?",
+   "renk": "#2f7fb8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(38 94) scale(1)'><g transform='translate(0 0) scale(1.3)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><rect x='72' y='56' width='32' height='40' rx='5' fill='#2f9e6e'/><rect x='68' y='50' width='40' height='7' rx='5' fill='#57d68d'/><path d='M50,52 L72.5,42.4' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M78,40 L71.2,48.6 L67.0,39.0 Z' fill='#ffd166'/><g transform='translate(80 34) scale(0.6)'><path d='M-10,-13 H5 L10,-8 V13 H-10 Z' fill='#fff' stroke='#5c6aa0'/><path d='M-6,-6 H3 M-6,-1 H6 M-6,4 H6 M-6,9 H2' stroke='#7d8bb8' stroke-width='1.5'/></g><text x='60' y='113' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>bana düşen iş</text></svg>",
+   "aciklama": "Çöpü kutuya atmak, trafik kurallarına uymak ve yaşlılara yardım etmek birer sorumluluktur.",
+   "ek": "Sorumluluk, bize düşen görevi yerine getirmektir. (kitap dışı tanım)",
+   "akilda": "Bana düşen iş",
+   "soru": {
+    "soru": "Çöpümüzü çöp kutusuna atmak nedir?",
+    "secenekler": [
+     "Bir hak",
+     "Bir sorumluluk",
+     "Bir ödül"
+    ],
+    "dogru": 1,
+    "ipucu": "Karttaki örneklere bak.",
+    "aciklama": "Çöpü kutuya atmak, çevreye karşı görevimizdir. (s. 152)"
+   }
+  },
+  {
+   "ad": "Sözü Dinlenen Çocuk",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 46) scale(1.1)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.2'/><text x='0' y='-16' text-anchor='middle' fill='#1b2340' font-size='12' font-weight='700'>Bence…</text></g><g transform='translate(42 92) scale(1)'><g transform='translate(0 0) scale(1.2)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(82 92) scale(1)'><g transform='translate(0 0) scale(1.2)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f7a5a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><text x='60' y='111' text-anchor='middle' fill='#ffd166' font-size='14' font-weight='700'>değerliyim</text></svg>",
+   "aciklama": "Fikrini özgürce söyleyen çocuk kendini değerli hisseder. Anlaşıldığını görünce kendine güveni artar.",
+   "ek": "Güven, birine ya da kendine inanıp çekinmeden davranmaktır. (kitap dışı tanım)",
+   "akilda": "Beni duyuyorlar",
+   "soru": {
+    "soru": "Bir çocuk ne zaman kendini değerli hisseder?",
+    "secenekler": [
+     "Fikrini özgürce söyleyince",
+     "Hep susunca",
+     "Başkası onun yerine konuşunca"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Fikrini özgürce söyleyebilen çocuk kendini değerli hisseder. (s. 135)"
+   }
+  },
+  {
+   "ad": "Eşitlik: Aynı Ayakkabı",
+   "renk": "#7a5ce0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(24 58) scale(1)'><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(24 88) scale(0.62)'><path d='M-20,0 V-17 H-8 Q-2,-8 12,-8 Q21,-7 21,0 Z' fill='#4f9be0' stroke='#1b2340' stroke-width='1.5'/><path d='M-22,0 H22' stroke='#fff' stroke-width='4' stroke-linecap='round'/><path d='M-6,-13 L-1,-17 M-1,-9 L4,-13' stroke='#fff' stroke-width='2'/></g><g transform='translate(60 58) scale(1)'><g transform='translate(0 0) scale(0.75)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(60 88) scale(0.62)'><path d='M-20,0 V-17 H-8 Q-2,-8 12,-8 Q21,-7 21,0 Z' fill='#4f9be0' stroke='#1b2340' stroke-width='1.5'/><path d='M-22,0 H22' stroke='#fff' stroke-width='4' stroke-linecap='round'/><path d='M-6,-13 L-1,-17 M-1,-9 L4,-13' stroke='#fff' stroke-width='2'/></g><g transform='translate(96 58) scale(1)'><g transform='translate(0 0) scale(1.2)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(96 88) scale(0.62)'><path d='M-20,0 V-17 H-8 Q-2,-8 12,-8 Q21,-7 21,0 Z' fill='#4f9be0' stroke='#1b2340' stroke-width='1.5'/><path d='M-22,0 H22' stroke='#fff' stroke-width='4' stroke-linecap='round'/><path d='M-6,-13 L-1,-17 M-1,-9 L4,-13' stroke='#fff' stroke-width='2'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>hepsi 36 numara</text></svg>",
+   "aciklama": "Eşitlik, herkese aynısını vermektir. Uzmanlar bunu herkese aynı ayakkabıyı vermeye benzetir.",
+   "ek": "Haklarımız da eşittir: Kimsenin hakkı başkasından az değildir. (s. 135)",
+   "akilda": "Tıpatıp aynısı",
+   "soru": {
+    "soru": "Eşitlik örneğinde ayakkabılar nasıl dağıtılıyor?",
+    "secenekler": [
+     "En büyüğü ilk gelene",
+     "Herkese aynısından",
+     "Yalnız isteyene"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Eşitlikte herkese aynı ayakkabı verilir. (s. 138)"
+   }
+  },
+  {
+   "ad": "Adalet: Uyan Ayakkabı",
+   "renk": "#d9822b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(24 58) scale(1)'><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(24 88) scale(0.62)'><path d='M-20,0 V-17 H-8 Q-2,-8 12,-8 Q21,-7 21,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1.5'/><path d='M-22,0 H22' stroke='#fff' stroke-width='4' stroke-linecap='round'/><path d='M-6,-13 L-1,-17 M-1,-9 L4,-13' stroke='#fff' stroke-width='2'/></g><g transform='translate(60 58) scale(1)'><g transform='translate(0 0) scale(0.75)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(60 88) scale(0.46)'><path d='M-20,0 V-17 H-8 Q-2,-8 12,-8 Q21,-7 21,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1.5'/><path d='M-22,0 H22' stroke='#fff' stroke-width='4' stroke-linecap='round'/><path d='M-6,-13 L-1,-17 M-1,-9 L4,-13' stroke='#fff' stroke-width='2'/></g><g transform='translate(96 58) scale(1)'><g transform='translate(0 0) scale(1.2)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(96 88) scale(0.76)'><path d='M-20,0 V-17 H-8 Q-2,-8 12,-8 Q21,-7 21,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1.5'/><path d='M-22,0 H22' stroke='#fff' stroke-width='4' stroke-linecap='round'/><path d='M-6,-13 L-1,-17 M-1,-9 L4,-13' stroke='#fff' stroke-width='2'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='14' font-weight='700'>36 · 32 · 41</text></svg>",
+   "aciklama": "Adalet, herkese ihtiyacına uygun olanı vermektir. Uzmanlar bunu ayağa uyan ayakkabıya benzetir.",
+   "ek": "Aynı ayakkabı birine küçük, birine büyük gelebilir. Adalette herkes rahat yürür. (kitap dışı açıklama)",
+   "akilda": "Kime ne gerekiyorsa",
+   "soru": {
+    "soru": "Adalet örneğinde ayakkabı neye bakılarak veriliyor?",
+    "secenekler": [
+     "Kimin önce geldiğine",
+     "Ayakkabının rengine",
+     "Kişinin ayağına"
+    ],
+    "dogru": 2,
+    "ipucu": "Karttaki benzetmeyi hatırla.",
+    "aciklama": "Adalette herkese ayağına uyan ayakkabı verilir. (s. 138)"
+   }
+  },
+  {
+   "ad": "Neden Yapmalıyız?",
+   "renk": "#c2487f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='8.0' y='19' width='104' height='26' rx='5' fill='#2f7fb8'/><text x='60' y='37' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>kurala uyarız</text><path d='M60,48 L60.0,58.0' stroke='#ffd166' stroke-width='5' stroke-linecap='round'/><path d='M60,64 L54.7,54.3 L65.3,54.3 Z' fill='#ffd166'/><rect x='6.0' y='69' width='108' height='26' rx='5' fill='#2f9e6e'/><text x='60' y='87' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>güvende oluruz</text><text x='60' y='112' text-anchor='middle' fill='#ffd166' font-size='15' font-weight='700'>çünkü…</text></svg>",
+   "aciklama": "Her sorumluluğun bir sebebi vardır. Çünkü, için, olduğundan gibi sözler bu sebebi gösterir.",
+   "ek": "Örneğin: Kendimiz ve başkaları güvende olsun diye trafik kurallarına uyarız. Hayvanlar bu dünyanın bir parçası olduğundan onları koruruz. (s. 152)",
+   "akilda": "Sebebini ara",
+   "soru": {
+    "soru": "Trafik kurallarına neden uyarız?",
+    "secenekler": [
+     "Eve erken varmak için",
+     "Ödül almak için",
+     "Herkes güvende olsun diye"
+    ],
+    "dogru": 2,
+    "ipucu": "Karttaki ilk örneği hatırla.",
+    "aciklama": "Kendi güvenliğimiz ve başkalarının güvenliği için uyarız. (s. 152)"
+   }
+  },
+  {
+   "ad": "İkisi Bir Arada",
+   "renk": "#1f9e8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 38) scale(1)'><g transform='translate(0 0) scale(1.7)'><path d='M0,-18 V16 M-10,17 H10 M-20,-13 H20' stroke='#ffd166' stroke-width='3' stroke-linecap='round' fill='none'/><circle cy='-18' r='3' fill='#ffd166'/><path d='M-20,-13 L-27,4 H-13 Z M20,-13 L13,4 H27 Z' fill='none' stroke='#ffd166' stroke-width='1.5'/><path d='M-28,4 a8,6 0 0 0 16,0 Z M12,4 a8,6 0 0 0 16,0 Z' fill='#ffd166'/></g></g><text x='22' y='72' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>hak</text><text x='95' y='72' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>görev</text><text x='60' y='100' text-anchor='middle' fill='#57d68d' font-size='17' font-weight='700'>huzur</text></svg>",
+   "aciklama": "Haklar özgürlüğümüzü korur. Sorumluluklar ise bu özgürlüğü toplumda huzura dönüştürür.",
+   "ek": "Hakkımızı kullanırken başkasının hakkını çiğnemeyiz. (s. 141)",
+   "akilda": "Özgürlük ve görev yan yana",
+   "soru": {
+    "soru": "Sorumluluklar özgürlüğü neye dönüştürür?",
+    "secenekler": [
+     "Huzura",
+     "Yarışa",
+     "Korkuya"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Sorumluluklar, özgürlüğün toplumsal huzura dönüşmesini sağlar. (s. 152)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Yaşamak, öğrenmek, oynamak ve fikrini söylemek temel haklardır.",
+  "Sorumluluk, bize düşen görevdir.",
+  "Eşitlik, herkese aynısını vermektir.",
+  "Adalet, herkese ihtiyacına uygun olanı vermektir.",
+  "Fikri dinlenen çocuğun kendine güveni artar.",
+  "Haklar özgürlüğü korur, sorumluluklar huzur getirir."
+ ],
+ "sorular": [
+  {
+   "soru": "“Sınıf toplantısında herkes sırayla önerisini anlattı.” Burada hangi hak kullanılıyor?",
+   "secenekler": [
+    "Düşüncesini söyleme hakkı",
+    "Dinlenme hakkı",
+    "Oyun oynama hakkı"
+   ],
+   "dogru": 0,
+   "ipucu": "Öğrenciler toplantıda ne yapıyor?",
+   "aciklama": "Öneri anlatmak, düşünceyi ifade etmektir. (s. 135; örnek bizim)",
+   "kavram": "Hak Nedir?"
+  },
+  {
+   "soru": "Hangi cümle bir sorumluluğu anlatıyor?",
+   "secenekler": [
+    "Hafta sonu dinlenebilirim.",
+    "Okula gidebilirim.",
+    "Kedimin suyunu her gün değiştirmeliyim."
+   ],
+   "dogru": 2,
+   "ipucu": "Kişiye düşen bir görev arıyorsun.",
+   "aciklama": "Kedinin suyunu değiştirmek, sahibine düşen görevdir. (s. 152; örnek bizim)",
+   "kavram": "Sorumluluk Nedir?"
+  },
+  {
+   "soru": "Az konuşan Ada söz aldı. Öğretmen onu dikkatle dinledi, fikrini tahtaya yazdı. Bundan sonra Ada'dan ne beklenir?",
+   "secenekler": [
+    "Bir daha konuşmaması",
+    "Yeniden söz istemesi",
+    "Sırasını değiştirmesi"
+   ],
+   "dogru": 1,
+   "ipucu": "Dinlenen çocuk kendini nasıl hissederdi?",
+   "aciklama": "Fikrine değer verilen çocuğun kendine güveni artar, yine konuşmak ister. (s. 135; örnek bizim)",
+   "kavram": "Sözü Dinlenen Çocuk"
+  },
+  {
+   "soru": "Kütüphaneci her öğrenciye üçer kitap verdi. Kimseye fazla ya da eksik vermedi. Bu davranış hangisine örnektir?",
+   "secenekler": [
+    "Adalet",
+    "Eşitlik",
+    "Güven"
+   ],
+   "dogru": 1,
+   "ipucu": "Öğrencilerin aldığı kitap sayılarını karşılaştır.",
+   "aciklama": "Herkese aynı sayıda kitap verilmiş; bu, eşitliktir. (s. 138; örnek bizim)",
+   "kavram": "Eşitlik: Aynı Ayakkabı"
+  },
+  {
+   "soru": "Can, kısa boylu olduğu için arka sıradan tahtayı göremiyor. Adaletli çözüm hangisidir?",
+   "secenekler": [
+    "Herkesi olduğu yerde bırakmak",
+    "Bütün sınıfı ayakta tutmak",
+    "Can'ı ön sıraya almak"
+   ],
+   "dogru": 2,
+   "ipucu": "Can'ın neye ihtiyacı var, düşün.",
+   "aciklama": "Adalet, kişinin ihtiyacına uygun olanı vermektir. (s. 138; örnek bizim)",
+   "kavram": "Adalet: Uyan Ayakkabı"
+  },
+  {
+   "metinBaslik": "Okul Çıkışı",
+   "metin": [
+    "Okul çıkışında herkes bisikletine binip yola çıkıyordu.",
+    "Bir gün iki öğrenci kavşakta az kalsın çarpışacaktı.",
+    "Bunun üzerine sınıfça bir kural koyduk.",
+    "Artık kavşakta iniyor, karşıya yürüyerek geçiyoruz."
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Kuraldan önce yaşanan olayı ara.",
+   "serit": "Kuralın sebebi",
+   "soru": "Sınıf bu kuralı neden koymuş?",
+   "secenekler": [
+    "Kaza tehlikesi yaşandığı için",
+    "Bisikletler bozulduğu için",
+    "Yürümeyi sevdikleri için"
+   ],
+   "dogru": 0,
+   "ipucu": "Kuraldan hemen önce ne olmuş, ara.",
+   "aciklama": "İki öğrenci az kalsın çarpışacakmış. Kural, güvenlik için konmuş. (s. 152; metin bizim)",
+   "kavram": "Neden Yapmalıyız?",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Kuralın sebebini istiyor.",
+     "Anahtar kelime: neden.",
+     "Kanıt: “Bunun üzerine” sözünden önceki cümleyi oku.",
+     "Şıkları ele: Her şık için sor: Metinde böyle bir şey yazıyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "Parkta oynamak hakkımızdır. Bu hakkı kullanırken hangi davranış huzuru korur?",
+   "secenekler": [
+    "Salıncağa sırayla binmek",
+    "Salıncağı hep kendine ayırmak",
+    "Parka başkasını almamak"
+   ],
+   "dogru": 0,
+   "ipucu": "Öbür çocukların da aynı hakkı var.",
+   "aciklama": "Sıraya uymak, başkasının hakkına saygıdır; huzur böyle olur. (s. 152; örnek bizim)",
+   "kavram": "İkisi Bir Arada"
+  },
+  {
+   "metinBaslik": "Fidan Dikme Günü",
+   "metin": [
+    "Fidan dikme gününde öğretmen, fidanları bahçeye getirdi.",
+    "Herkese birer kürek verdi.",
+    "Eli incinen Mert küreği tutamadı.",
+    "Öğretmen ona sulama işini verdi, Mert de çalışmaya katıldı."
+   ],
+   "kanit": [
+    3
+   ],
+   "kanitIpucu": "İhtiyaca göre davranılan cümleyi ara.",
+   "serit": "İhtiyaca uygun davranış",
+   "soru": "Öğretmenin hangi davranışı adalete örnektir?",
+   "secenekler": [
+    "Herkese birer kürek vermesi",
+    "Fidanları bahçeye getirmesi",
+    "Mert'e yapabileceği bir iş vermesi"
+   ],
+   "dogru": 2,
+   "ipucu": "Adalet, herkese aynısını vermek miydi?",
+   "aciklama": "Mert küreği tutamıyor. Öğretmen ona uygun olan işi vermiş. (s. 138; metin bizim)",
+   "kavram": "Adalet: Uyan Ayakkabı",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Adaletli davranışı istiyor.",
+     "Anahtar kelime: adalete.",
+     "Kanıt: Bir kişinin durumuna göre yapılan işi bul.",
+     "Şıkları ele: Her şık için sor: Bu, herkese aynı mı, yoksa kişiye uygun mu?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Hak Nedir?": {
+    "ek": "Hak, bir insanın sahip olduğu ve isteyebileceği şeydir."
+   },
+   "Sorumluluk Nedir?": {
+    "ek": "Sorumluluk, bize düşen görevi yerine getirmektir.",
+    "ara": {
+     "yer": "e",
+     "soru": "Kişiye düşen görevi hangi parça söylüyor? Dokun.",
+     "cumle": "{Elif} {her akşam} {+çiçekleri sulamalı.}"
+    }
+   },
+   "Sözü Dinlenen Çocuk": {
+    "ek": "Güven, birine ya da kendine inanıp çekinmeden davranmaktır.",
+    "ara": {
+     "yer": "e",
+     "soru": "Can'ı mutlu eden davranış hangisi? Dokun.",
+     "cumle": "{Öğretmen} {+fikrini dinleyince} {Can} {gülümsedi.}"
+    }
+   },
+   "Adalet: Uyan Ayakkabı": {
+    "ek": "Aynı ayakkabı birine küçük, birine büyük gelebilir. Adalette herkes rahat yürür."
+   },
+   "Neden Yapmalıyız?": {
+    "ara": {
+     "yer": "e",
+     "soru": "Sebebi hangi parça söylüyor? Dokun.",
+     "cumle": "{Sessiz olmalıyız} {+çünkü bebek uyuyor.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 3,
+    "c": "Adalet, herkese {ihtiyacına uygun|tıpatıp aynı} olanı vermektir."
+   },
+   {
+    "i": 5,
+    "c": "Haklar {özgürlüğü|yarışı} korur, sorumluluklar huzur getirir."
+   }
+  ]
+ }
+}

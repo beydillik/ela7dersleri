@@ -1,0 +1,328 @@
+{
+ "id": "u6k8",
+ "unite": "6. Tema: Hak ve Sorumluluklar",
+ "baslik": "Noktalama Turu",
+ "sayfalar": "s. 44, 105, 157",
+ "giris": "Bu, dönemin son noktalama durağı. Kitaptaki boşluklu paragrafı dolduracağız ve bildiğin işaretleri bir arada hatırlayacağız.",
+ "kavramlar": [
+  {
+   "ad": "Cevap Bekleyen Cümle",
+   "renk": "#c0453f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60' y='78' text-anchor='middle' fill='#ffd166' font-size='70' font-weight='800'>?</text><text x='60' y='106' text-anchor='middle' fill='#fff' font-size='15' font-weight='700'>ne ister?</text></svg>",
+   "aciklama": "Karşıdan cevap bekliyorsak cümlenin sonuna soru işareti koyarız.",
+   "ek": "Örneğin: Bir çocuk ne ister? (s. 157; işaret bizim)",
+   "akilda": "Soru soran işaret",
+   "soru": {
+    "soru": "“Bu kitabı kim yazdı ( )” Boşluğa hangisi gelir?",
+    "secenekler": [
+     "Soru işareti",
+     "Virgül",
+     "İki nokta"
+    ],
+    "dogru": 0,
+    "ipucu": "Cümle senden bir şey istiyor mu?",
+    "aciklama": "Cümle cevap bekliyor. (s. 157; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Arka Arkaya Sıralama",
+   "renk": "#2f7fb8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60' y='62' text-anchor='middle' fill='#ffd166' font-size='86' font-weight='800'>,</text><rect x='4.0' y='79' width='40' height='26' rx='5' fill='#2f9e6e'/><text x='24' y='97' text-anchor='middle' fill='#fff' font-size='12' font-weight='700'>elma</text><text x='48' y='98' text-anchor='middle' fill='#ffd166' font-size='20' font-weight='700'>,</text><rect x='56.0' y='79' width='28' height='26' rx='5' fill='#2f7fb8'/><text x='70' y='97' text-anchor='middle' fill='#fff' font-size='12' font-weight='700'>su</text><text x='88' y='98' text-anchor='middle' fill='#ffd166' font-size='20' font-weight='700'>,</text><rect x='92.0' y='79' width='24' height='26' rx='5' fill='#7a5ce0'/><text x='104' y='97' text-anchor='middle' fill='#fff' font-size='12' font-weight='700'>ip</text></svg>",
+   "aciklama": "Aynı görevdeki sözleri art arda dizerken aralarına virgül koyarız.",
+   "ek": "Örneğin: Özgürce konuşmak, fikrini söyleyebilmek, fikrinin önemli olduğunu bilmek. (s. 157; işaret bizim)",
+   "akilda": "Araya virgül",
+   "soru": {
+    "soru": "“Uzun, dar, karanlık bir yoldan geçtik.” Virgüller neden konmuş?",
+    "secenekler": [
+     "Cümle soru sorduğu için",
+     "Yolu anlatan sözler sıralandığı için",
+     "Ardından açıklama geldiği için"
+    ],
+    "dogru": 1,
+    "ipucu": "Virgüllerin ayırdığı sözler neyi anlatıyor?",
+    "aciklama": "Üç söz de yolu anlatıyor ve sıralanıyor. (s. 157; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Açıklama Geliyor",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='30' y='74' text-anchor='middle' fill='#ffd166' font-size='76' font-weight='800'>:</text><path d='M46,52 L66.0,52.0' stroke='#fff' stroke-width='5' stroke-linecap='round'/><path d='M72,52 L62.3,57.3 L62.3,46.7 Z' fill='#fff'/><rect x='78' y='34' width='32' height='36' rx='5' fill='#fff'/><path d='M84,44 H104 M84,52 H104 M84,60 H104' stroke='#2f7fb8' stroke-width='3' stroke-linecap='round'/><text x='60' y='104' text-anchor='middle' fill='#ffd166' font-size='16' font-weight='700'>şudur:</text></svg>",
+   "aciklama": "Sözün ardından açıklama ya da örnek gelecekse iki nokta koyarız.",
+   "ek": "Örneğin: En çok ihtiyaç duyduğu şey şudur: Kendini rahatça ifade edebileceği bir ortam. (s. 157; işaret bizim)",
+   "akilda": "Devamında bilgi var",
+   "soru": {
+    "soru": "“Çantamda üç şey var ( ) su, elma, peçete.” Boşluğa ne gelir?",
+    "secenekler": [
+     "Virgül",
+     "Soru işareti",
+     "İki nokta"
+    ],
+    "dogru": 2,
+    "ipucu": "Boşluktan sonra üç şeyin adı söyleniyor.",
+    "aciklama": "Üç şeyin ne olduğu ardından açıklanıyor. (s. 157; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Söz Burada Bitti",
+   "renk": "#7a5ce0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60' y='66' text-anchor='middle' fill='#ffd166' font-size='120' font-weight='800'>.</text><text x='60' y='98' text-anchor='middle' fill='#fff' font-size='15' font-weight='700'>tamamlandı</text></svg>",
+   "aciklama": "Cümle tamamlandıysa ve soru sormuyorsa sonuna nokta koyarız.",
+   "ek": "Kitaptaki paragrafın son boşluğuna da nokta gelir. (s. 157; cevap bizim)",
+   "akilda": "Bitince dur",
+   "soru": {
+    "soru": "“Fikrimi rahatça söyledim ( )” Boşluğa ne gelir?",
+    "secenekler": [
+     "Nokta",
+     "Virgül",
+     "Soru işareti"
+    ],
+    "dogru": 0,
+    "ipucu": "Cümle tamam mı, bir şey soruyor mu?",
+    "aciklama": "Cümle bitti ve soru sormuyor. (s. 157; örnek bizim)"
+   }
+  },
+  {
+   "ad": "İki Bağlı Cümle",
+   "renk": "#d9822b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='4.0' y='15' width='112' height='26' rx='5' fill='#2f7fb8'/><text x='60' y='33' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>Zil çaldı, koştuk</text><text x='60' y='72' text-anchor='middle' fill='#ffd166' font-size='50' font-weight='800'>;</text><rect x='11.0' y='83' width='98' height='26' rx='5' fill='#2f9e6e'/><text x='60' y='101' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>bahçe doldu</text></svg>",
+   "aciklama": "Yan yana iki cümlenin içinde zaten virgül varsa bu cümleleri noktalı virgülle ayırırız.",
+   "ek": "Örneğin: Müzede minyatürler, çiniler ve hat eserleri bulunuyordu; ziyaretçiler özellikle hat sanatına ilgi gösteriyordu. (s. 44; işaret bizim)",
+   "akilda": "Virgül yetmeyince",
+   "soru": {
+    "soru": "“Güneş battı, hava serinledi ( ) sokak lambaları yandı.” Boşluğa hangisi gelir?",
+    "secenekler": [
+     "Tırnak işareti",
+     "Noktalı virgül",
+     "Soru işareti"
+    ],
+    "dogru": 1,
+    "ipucu": "Cümlenin başında zaten bir virgül var.",
+    "aciklama": "İlk bölümde virgül var; iki bölümü noktalı virgül ayırır. (s. 44; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Çift Gelen İşaretler",
+   "renk": "#c2487f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60' y='42' text-anchor='middle' fill='#ffd166' font-size='32' font-weight='700'>“  ”</text><text x='60' y='64' text-anchor='middle' fill='#fff' font-size='22' font-weight='700'>(  )</text><text x='60' y='92' text-anchor='middle' fill='#9fe0b8' font-size='22' font-weight='700'>[  ]</text><text x='60' y='114' text-anchor='middle' fill='#fff' font-size='11' font-weight='700'>açılır, kapanır</text></svg>",
+   "aciklama": "Tırnak, yay ayraç ve köşeli ayraç açılır, sonra kapanır. İki boşluk görürsen bunları düşün.",
+   "ek": "Tırnak sözü ya da eser adını, ayraç ek bilgiyi içine alır. (s. 44, 105)",
+   "akilda": "Aç ve kapat",
+   "soru": {
+    "soru": "“( ) Kar Altında ( ) filmini dün izledik.” İki boşluğa ne gelir?",
+    "secenekler": [
+     "Virgül",
+     "İki nokta",
+     "Tırnak işareti"
+    ],
+    "dogru": 2,
+    "ipucu": "Eser adını içine alan işareti hatırla.",
+    "aciklama": "Eser adı tırnak içine alınabilir. (s. 44, 105)"
+   }
+  },
+  {
+   "ad": "Önce Oku, Sonra Koy",
+   "renk": "#1f9e8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(24 28) scale(1)'><circle r='13' fill='#2f7fb8'/><text x='0' y='5' text-anchor='middle' fill='#fff' font-size='15' font-weight='700'>1</text></g><g transform='translate(24 60) scale(1)'><circle r='13' fill='#d9822b'/><text x='0' y='5' text-anchor='middle' fill='#fff' font-size='15' font-weight='700'>2</text></g><g transform='translate(24 92) scale(1)'><circle r='13' fill='#2f9e6e'/><text x='0' y='5' text-anchor='middle' fill='#fff' font-size='15' font-weight='700'>3</text></g><text x='72' y='33' text-anchor='middle' fill='#fff' font-size='16' font-weight='700'>oku</text><text x='76' y='65' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>görevi bul</text><text x='74' y='97' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>işareti koy</text></svg>",
+   "aciklama": "Boşluğu doldururken cümleyi sonuna kadar oku. Sonra boşluğun görevini bul: Soruyor mu, sıralıyor mu, açıklıyor mu?",
+   "ek": "En son işareti koy ve cümleyi yeniden oku. (kitap dışı açıklama)",
+   "akilda": "Acele etme",
+   "soru": {
+    "soru": "Boşluklu cümlede ilk ne yaparız?",
+    "secenekler": [
+     "Cümleyi sonuna kadar okuruz.",
+     "Aklımıza ilk gelen işareti koyarız.",
+     "Bütün boşluklara virgül koyarız."
+    ],
+    "dogru": 0,
+    "ipucu": "Karttaki sırayı hatırla.",
+    "aciklama": "Cümle bitmeden boşluğun görevi anlaşılmaz. (s. 157; örnek bizim)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Soru işareti, cevap bekleyen cümlenin sonuna gelir.",
+  "Sıralanan sözlerin arasına virgül konur.",
+  "İki noktadan sonra açıklama ya da örnek gelir.",
+  "Biten cümlenin sonuna nokta konur.",
+  "Cümlede açılan tırnak ve ayraç mutlaka kapatılır.",
+  "Boşluğu doldurmadan önce cümleyi sonuna kadar oku."
+ ],
+ "sorular": [
+  {
+   "soru": "Hangi cümlenin sonuna soru işareti gelir?",
+   "secenekler": [
+    "Ne güzel bir gün ( )",
+    "Dönüşte seni ararım ( )",
+    "Akşam yemeğinde ne var ( )"
+   ],
+   "dogru": 2,
+   "ipucu": "Hangi cümle senden cevap bekliyor?",
+   "aciklama": "Öbür iki cümle cevap beklemiyor. (s. 157; örnek bizim)",
+   "kavram": "Cevap Bekleyen Cümle"
+  },
+  {
+   "soru": "“Dinlemek ( ) sormak ( ) düşünmek öğrenmenin yoludur ( )” Sırayla hangileri gelir?",
+   "secenekler": [
+    "virgül, virgül, nokta",
+    "iki nokta, virgül, soru işareti",
+    "nokta, nokta, virgül"
+   ],
+   "dogru": 0,
+   "ipucu": "Önce sıralanan sözleri bul, sonra cümlenin sonuna bak.",
+   "aciklama": "Üç iş sıralanıyor, sonra cümle bitiyor. (s. 157; örnek bizim)",
+   "kavram": "Arka Arkaya Sıralama"
+  },
+  {
+   "soru": "Hangi cümlede iki nokta doğru yerdedir?",
+   "secenekler": [
+    "Kardeşim: okula gitti.",
+    "Yarın hava şöyle olacak: Sabah güneş, akşam yağmur var.",
+    "Yarın nereye gidiyoruz:"
+   ],
+   "dogru": 1,
+   "ipucu": "Ardından açıklama gelen cümleyi ara.",
+   "aciklama": "Havanın nasıl olacağı iki noktadan sonra açıklanıyor. (s. 157; örnek bizim)",
+   "kavram": "Açıklama Geliyor"
+  },
+  {
+   "soru": "“Zil çaldı, kapılar açıldı ( ) çocuklar bahçeye koştu.” Boşluğa neden noktalı virgül koyarız?",
+   "secenekler": [
+    "Cümle soru sorduğu için",
+    "Birinin sözü aktarıldığı için",
+    "Cümlede zaten virgül olduğu için"
+   ],
+   "dogru": 2,
+   "ipucu": "Boşluktan önceki bölümde hangi işaret var?",
+   "aciklama": "Virgüllü bölümü öbür cümleden noktalı virgül ayırır. (s. 44; örnek bizim)",
+   "kavram": "İki Bağlı Cümle"
+  },
+  {
+   "soru": "“Kardeşim (en küçüğümüz dün bize şarkı söyledi.” Bu cümlede hangi işaret unutulmuş?",
+   "secenekler": [
+    "Kapanan yay ayraç",
+    "Açılan tırnak",
+    "Kısa çizgi"
+   ],
+   "dogru": 0,
+   "ipucu": "Açılan her işaretin eşini ara.",
+   "aciklama": "Yay ayraç açılmış ama “küçüğümüz” sözünden sonra kapanmamış. (s. 44, 105; örnek bizim)",
+   "kavram": "Çift Gelen İşaretler"
+  },
+  {
+   "soru": "Selin, “Okula neden yürüdüğünü bana anlattı ( )” cümlesine soru işareti koydu. Selin neyi atladı?",
+   "secenekler": [
+    "Kelimeleri saymayı",
+    "Cümlenin sonuna bakmayı",
+    "Büyük harfle başlamayı"
+   ],
+   "dogru": 1,
+   "ipucu": "Bu cümle cevap bekliyor mu?",
+   "aciklama": "“Neden” sözünü görünce durmuş. Cümle ise bitmiş, soru sormuyor. (s. 157; örnek bizim)",
+   "kavram": "Önce Oku, Sonra Koy"
+  },
+  {
+   "metinBaslik": "Buzdolabındaki Not",
+   "metin": [
+    "Annem buzdolabına bir not bırakmış.",
+    "“Bugün üç iş var: çiçekleri sulamak, masayı toplamak, kediyi doyurmak.”",
+    "Ben yalnız ilk işi yaptım.",
+    "Akşam kedi kapımda miyavladı."
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "İki nokta işaretinin olduğu cümleyi ara.",
+   "serit": "İki noktadan sonrası",
+   "soru": "Notta iki noktadan sonra ne geliyor?",
+   "secenekler": [
+    "Yapılacak işler",
+    "Kedinin adı",
+    "Annenin sorusu"
+   ],
+   "dogru": 0,
+   "ipucu": "İki noktanın geçtiği cümleyi bul.",
+   "aciklama": "“Üç iş var” sözü, ardından gelen işlerle açıklanıyor. (s. 157; metin bizim)",
+   "kavram": "Açıklama Geliyor",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? İki noktanın ardından gelen bilgiyi istiyor.",
+     "Anahtar kelime: iki noktadan sonra.",
+     "Kanıt: Notun yazdığı cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu, iki noktanın sağında yazıyor mu?"
+    ]
+   }
+  },
+  {
+   "metinBaslik": "Kerem'in Mektubu",
+   "metin": [
+    "Canım dedem, seni çok özledim.",
+    "Bize ne zaman geleceksin.",
+    "Bahçedeki erik ağacı çiçek açtı.",
+    "Seni bekliyorum."
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Her cümleyi sesli oku, işareti uymayanı ara.",
+   "serit": "Yanlış işaret",
+   "soru": "Kerem hangi işareti yanlış koymuş?",
+   "secenekler": [
+    "İlk cümledeki virgülü",
+    "İkinci cümledeki noktayı",
+    "Son cümledeki noktayı"
+   ],
+   "dogru": 1,
+   "ipucu": "Her cümlenin sonundaki işareti kontrol et.",
+   "aciklama": "“Ne zaman geleceksin” cevap bekler; sonuna soru işareti gelmeli. (s. 157; metin bizim)",
+   "kavram": "Söz Burada Bitti",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Yanlış konan işareti istiyor.",
+     "Anahtar kelime: yanlış.",
+     "Kanıt: Sonundaki işaret anlamına uymayan cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu işaret cümlenin görevine uyuyor mu?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Önce Oku, Sonra Koy": {
+    "ek": "En son işareti koy ve cümleyi yeniden oku."
+   },
+   "Cevap Bekleyen Cümle": {
+    "ara": {
+     "yer": "e",
+     "soru": "Soruyu hangi kelime kuruyor? Dokun.",
+     "cumle": "{Yarın sabah} {+kaçta} {buluşuyoruz?}"
+    }
+   },
+   "Arka Arkaya Sıralama": {
+    "ara": {
+     "yer": "e",
+     "soru": "Virgülle dizilen sözler hangi parçada? Dokun.",
+     "cumle": "{Ormanda} {+tilki, sincap, baykuş} {gördük.}"
+    }
+   },
+   "Açıklama Geliyor": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kuralı açıklayan parça hangisi? Dokun.",
+     "cumle": "{Evde} {tek bir kural var:} {+Sofrada telefon yok.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "İki noktadan sonra {açıklama|soru} ya da örnek gelir."
+   },
+   {
+    "i": 4,
+    "c": "Cümlede açılan tırnak ve ayraç mutlaka {kapatılır|silinir}."
+   }
+  ]
+ }
+}

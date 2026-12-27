@@ -1837,3 +1837,150 @@ Yandaki çalışmalardan birini yapınız: • Film afişi tasarlayınız.
 D. Hazırladığınız çalışmayı arkadaşlarınıza sununuz.
 
 [s. 167]
+
+> Aşağıdaki sayfalar 4. ve 5. temadandır; u6k6 (s. 28–29) ve u6k8 (s. 44, 105) konuları kullanır.
+
+4. TEMA
+
+4. ETKİNLİK
+A. Okuduğunuz metinde düşünceyi geliştirme yollarının nerelerde kullanıldığını belirleyiniz.
+B. Metinde kullanılan düşünceyi geliştirme yolları ile ilgili aşağıdaki soruların cevaplarını
+sınıfça tartışınız.
+•
+•
+
+Kukla sanatının anlatıldığı bölümde sayısal ifadeler kullanılmamış olsaydı metnin anlatımında ne eksik kalırdı?
+Orta oyununun anlatıldığı metnin son bölümünde yazarın diğer bölümlere göre daha
+fazla karşılaştırmaya yer vermesinin sebebi ne olabilir?
+
+5. ETKİNLİK
+
+A. Yukarıda verilen afişteki çoklu ortam ögelerini inceleyiniz. Bu ögelerin işlevlerini (eş anlam
+oluşturma, anlamı destekleme veya tek başına anlam oluşturma) ilgili alanlara yazınız.
+Afişin üst kısmındaki logo ve yanındaki yazı:
+
+[s. 28]
+
+TÜRK SANATI
+Afişin sağ üst kısmında karekodla verilen içerik:
+
+Afişin üst kısmında verilen mısra:
+
+Afişin orta kısmındaki görsel ve büyük puntolarla yazılmış isim:
+
+Afişin sağ alt tarafındaki sayısal ifade ve altındaki yazı:
+
+Afişin en altında yer alan büyük puntolarla yazılmış ifade:
+
+B. Belirlediğiniz ögelerin birbiriyle etkileşimini ve ilişkisini belirleyerek sözlü olarak açıklayınız.
+
+Karekodu okutarak “Meşgale, elbette medeniyetimizdir.” Süheyl
+Ünver adlı içeriği izleyiniz.
+Dinleme/İzleme
+
+6. ETKİNLİK
+A. İzlediğiniz içerikte anlatılanlara göre aşağıdaki bölümleri doldurunuz.
+
+İçerikte tanıtılan kişi: .............................
+
+İçeriğin konusu: ....................................
+
+..............................................................
+
+..............................................................
+
+..............................................................
+
+..............................................................
+
+İçerikte tanıtılan kişinin Türk sanatına katkıları: ...............................................................
+.......................................................................................................................................
+.......................................................................................................................................
+.......................................................................................................................................
+
+[s. 29]
+
+4. TEMA
+
+8. ETKİNLİK
+Aşağıdaki cümlelerde yay ayraçla gösterilen bölümlere uygun noktalama işaretlerini (ünlem,
+kısa çizgi, noktalı virgül, tırnak işareti, yay ayraç, köşeli ayraç) getiriniz. Daha sonra ilgili
+işaretin cümlede hangi işlevde kullanılmış olabileceğine dair fikirlerinizi sınıfta tartışınız.
+Müzede minyatürler, çiniler ve hat eserleri bulunuyordu ( ) ziyaretçiler özellikle hat
+sanatına ilgi gösteriyordu.
+Sanat tarihimizi anlamamız için çok önemli olan bu eserde, özellikle 16 ( )17. asırdaki Türk müziği çok ilgi çekici biçimde anlatılmış.
+
+Ressam, yeni eserine ( ) Sessiz Renkler ( ) adını verdi.
+
+Konserde kullanılan çalgılar arasında ney, ud ve kanun ( ) Türk musikisinin önemli
+çalgıları ( ) bulunuyordu.
+“Sakarya Türküsü” ( ) Necip Fazıl Kısakürek (1904-1983) ( ) Türk şiirinin en güzel
+örneklerinden biridir.
+
+9. ETKİNLİK
+A. Aşağıdaki cümleleri renkli yazılmış dil yapılarına ve söz varlığı unsurlarına dikkat ederek
+okuyunuz. Bunların kullanıldıkları cümlenin anlamına nasıl katkıda bulunduğunu
+arkadaşlarınızla tartışınız.
+Yazdığı tiyatro oyunu hiç sahnelenemedi oysaki ödül alabilirdi.
+Tiyatroya seninle gelirim yalnız diğer seansa yetişebilirim.
+Ada, günlerdir provalara katılamıyordu meğerse hastaymış.
+Sergi salonunda çıkan tartışmaya karşın nezaketini asla kaybetmedi.
+Bu hafta prova yapmalarına rağmen ikinci sahneye geçemediler.
+Gelgelelim bu deseni herkes beğenmeyebilir.
+İpek, ablasının zıddına kendi bildiğini okuyan bir çocuktu.
+Geleneksel el sanatlarına verilen emek ne kadar büyük olsa da beklenen değeri görmüyor.
+
+[s. 44]
+
+OKUMA KÜLTÜRÜ
+
+Konuşma Vakti
+7. ETKİNLİK
+A. Gelecek derse hazırlık görevi kapsamında incelediğiniz kitap ve bu kitabın kapak tasarımı
+ile ilgili notlarınızı inceleyiniz. Ardından aşağıdaki yönergeler doğrultusunda içeriğinizi oluşturarak bir konuşma yapınız.
+•
+
+Konuşmanızın giriş bölümünde seçtiğiniz kitap ve kitabın kapak tasarımı hakkında kısa
+bilgi veriniz.
+
+•
+
+Kapak tasarımının size göre sorunlu olan yönünü (renk, figür, çizim kalitesi vb.) özetleyiniz.
+
+•
+
+Kitap kapağını kendi yaş grubunuz için daha ilgi çekici yapacak önerilerde bulununuz.
+
+•
+
+Önerileriniz içinden en önemli olanını seçiniz ve bunun uygulanması durumunda tasarıma nasıl katkı sağlayacağını açıklayarak konuşmanızı sonlandırınız.
+
+B. Konuşmanız sırasında aşağıdakilere dikkat ediniz.
+•
+
+Konuşmanıza uygun bir hitap ifadesi ile başlayınız ve uygun ifadelerle sürdürüp sonlandırınız.
+
+•
+
+Konuşmanızı tamamladıktan sonra soru sormak isteyen arkadaşlarınıza söz veriniz.
+
+•
+
+Sorulan soruları nezaketle cevaplayınız.
+
+8. ETKİNLİK
+Aşağıdaki cümlelerde noktalama işaretleri farklı görevlerde kullanılmıştır. Verilen örneklerden
+hareketle bu işaretlerin hangi amaçlarla kullanıldığını belirleyiniz.
+A. Aşağıdaki cümleleri dikkatle okuyunuz.
+1. Öğretmenimiz derste “Okumak, insanın kendini tanıma yolculuğudur.” dedi.
+2. Kitabın uzun zamandır merak ettiği sonuna geldiğinde gözleri doldu (Sayfaları yavaşça
+çevirdi.).
+3. Okuma defterinde [ikinci haftanın notlarında (kenarına yıldız koyduğu satırda)] kısa bir
+cümle yer alıyordu.
+4. Okuma sürecinde en zor şey “kitabı yarım bırakmamak”tı.
+5. Şiir okuma yarışmasında “Kendi Gök Kubbemiz” adlı şiirle dereceye girdi.
+6. Bir söyleşide yazar “Okur, metnin sessiz ortağıdır.” ifadesini kullandı.
+7. Öğrenci defterini açtı (İlk sayfaya baktı).
+8. Bu alışkanlığı öğretmenimiz “okur disiplini” olarak adlandırdı.
+
+[s. 105]

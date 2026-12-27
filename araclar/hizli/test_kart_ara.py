@@ -25,7 +25,7 @@ with sync_playwright() as pw:
     b = pw.chromium.launch(); p = sayfa(b, {"gorunum": "hizli"}); ac(p)
     for n, i in enumerate(SIRA):
         a = soru(i); git(p, i); p.evaluate("window.__soz = []"); git(p, i); p.wait_for_selector(".kart-ara", timeout=20000); p.wait_for_timeout(500); soz = p.evaluate("window.__soz")
-        son = (KV[i]["aciklama"] if a["yer"] == "a" else KV[i]["ek"]).split()[-1]; top = duz("".join(soz)); sq = duz(a["soru"])   # {{…}} parçaları ayrı okunur: birleştirip bak
+        son = (KV[i]["aciklama"] if a["yer"] == "a" else re.sub(r"\s*\(s\. [^)]*\)\s*$", "", KV[i]["ek"])).split()[-1]; top = duz("".join(soz)); sq = duz(a["soru"])   # {{…}} parçaları ayrı okunur: birleştirip bak
         ok(f"Kart {i + 1} ({KV[i]['ad']}): robot {'açıklamadan' if a['yer'] == 'a' else 'karttan'} sonra durdu, soruyu söyledi", top.endswith(sq) and (re.search(r"\d", son) or top[:-len(sq)].endswith(duz(son)[-5:])), str(soz[-3:]))
         y = p.evaluate("(() => { const r = document.querySelector('.kart-ara').getBoundingClientRect(); return [r.top, r.bottom, innerHeight]; })()"); ok("  Soru ve cümle ekranda", y[0] >= 0 and y[1] <= y[2] + 1, str(y))
         ok("  Devam kilitli", "kilitli" in p.get_attribute("[data-hk-ileri]", "class"))
