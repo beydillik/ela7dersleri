@@ -1,0 +1,308 @@
+{
+ "id": "u5k10",
+ "unite": "5. Tema: Okuma Kültürü",
+ "baslik": "Tırnak, Yay Ayraç ve Köşeli Ayraç",
+ "sayfalar": "s. 105–106",
+ "giris": "Aynı işaret farklı işler yapabilir. Tırnak bazen birinin sözünü, bazen dikkat çeken bir sözü gösterir. Bu konuda tırnağın ve ayraçların görevlerini bulacağız.",
+ "kavramlar": [
+  {
+   "ad": "Birinin Sözü",
+   "renk": "#c0453f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(62 82) scale(1.9)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#fff' stroke='#1b2340' stroke-width='1.2'/></g><text x='62' y='46' text-anchor='middle' fill='#1b2340' font-size='26' font-weight='700'>“ … ”</text><text x='60' y='108' text-anchor='middle' fill='#ffd166' font-size='14' font-weight='700'>aynen aktar</text></svg>",
+   "aciklama": "Birinin söylediği sözü hiç değiştirmeden yazıyorsak tırnak içine alırız.",
+   "ek": "Öğretmenimiz “Okumak, insanın kendini tanıma yolculuğudur.” dedi.",
+   "akilda": "Söz olduğu gibi",
+   "soru": {
+    "soru": "Hangi cümlede birinin sözü aynen aktarılmıştır?",
+    "secenekler": [
+     "Annem erken yatmamı istedi.",
+     "Annem “Erken yat.” dedi.",
+     "Annem bana kızdı."
+    ],
+    "dogru": 1,
+    "ipucu": "Hangi cümlede söz hiç değişmeden duruyor?",
+    "aciklama": "“Erken yat.” sözü değiştirilmeden tırnak içinde verilmiştir. (s. 105–106; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Dikkat Çeken Söz",
+   "renk": "#2f7fb8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='6.0' y='33' width='108' height='26' rx='5' fill='#b8661a'/><text x='60' y='51' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>“okur disiplini”</text><path d='M60,8 v14 M34,14 l6,12 M86,14 l-6,12' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><text x='60' y='94' text-anchor='middle' fill='#ffd166' font-size='14' font-weight='700'>buraya bak!</text></svg>",
+   "aciklama": "Yazar bir sözü öne çıkarmak isterse onu tırnak içine alır.",
+   "ek": "Bu alışkanlığı öğretmenimiz “okur disiplini” olarak adlandırdı.",
+   "akilda": "Yazar öne çıkarır",
+   "soru": {
+    "soru": "“Biz bu ağaca ‘masal ağacı’ diyoruz.” Tırnak neden kullanılmış?",
+    "secenekler": [
+     "Bir soruyu göstermek için",
+     "Bir tarihi belirtmek için",
+     "Bir adı öne çıkarmak için"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "“Masal ağacı” sözüne dikkat çekilmek istenmiştir. (s. 105–106; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Tırnaktan Sonraki Ek",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='8.0' y='33' width='76' height='26' rx='5' fill='#3b6fc4'/><text x='46' y='51' text-anchor='middle' fill='#fff' font-size='15' font-weight='700'>“kitap”</text><rect x='85.0' y='33' width='30' height='26' rx='5' fill='#2f7a5a'/><text x='100' y='51' text-anchor='middle' fill='#fff' font-size='15' font-weight='700'>tı</text><path d='M76,22 l8,8 M84,22 l-8,8' stroke='#ff6b6b' stroke-width='3.5'/><text x='60' y='84' text-anchor='middle' fill='#ffd166' font-size='15' font-weight='700'>kesme yok</text><text x='60' y='104' text-anchor='middle' fill='#fff' font-size='15' font-weight='700'>“…”tı</text></svg>",
+   "aciklama": "Tırnaktan sonra gelen ek için kesme işareti kullanmayız. Ek, tırnağın hemen yanına yazılır.",
+   "ek": "En zor şey “kitabı yarım bırakmamak”tı. (kitap dışı kural)",
+   "akilda": "Ek bitişik gelir",
+   "soru": {
+    "soru": "Hangisi doğru yazılmıştır?",
+    "secenekler": [
+     "“Çalı Kuşu”nu okudum.",
+     "“Çalı Kuşu”’nu okudum.",
+     "“Çalı Kuşu” nu okudum."
+    ],
+    "dogru": 0,
+    "ipucu": "Tırnak ile ek arasında ne olduğuna bak.",
+    "aciklama": "Ek, kesme işareti olmadan tırnağın yanına yazılır. (s. 105; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Ayraçla Açıklama",
+   "renk": "#7a5ce0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='22' y='72' text-anchor='middle' fill='#ffd166' font-size='64' font-weight='700'>(</text><text x='98' y='72' text-anchor='middle' fill='#ffd166' font-size='64' font-weight='700'>)</text><path d='M40,42 H80 M40,54 H80 M40,66 H80' stroke='#fff' stroke-width='5' stroke-linecap='round'/><text x='60' y='106' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>kısa açıklama</text></svg>",
+   "aciklama": "Yay ayraç, cümleyi tamamlayan kısa bir açıklama için kullanılır.",
+   "ek": "Öğrenci defterini açtı (İlk sayfaya baktı).",
+   "akilda": "Araya bilgi girer",
+   "soru": {
+    "soru": "“Ali çok sevindi (Sınavı geçmişti).” Ayraç içindeki cümle ne yapıyor?",
+    "secenekler": [
+     "Ali'nin sözünü aktarıyor.",
+     "Sevincin sebebini açıklıyor.",
+     "Yeni bir soru soruyor."
+    ],
+    "dogru": 1,
+    "ipucu": "Ayraçtaki cümle neyi daha iyi anlamanı sağlıyor?",
+    "aciklama": "Ayraç içindeki cümle, Ali'nin neden sevindiğini açıklar. (s. 105–106; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Ayraç İçinde Ayraç",
+   "renk": "#d9822b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='16' y='70' text-anchor='middle' fill='#8fd0ff' font-size='58' font-weight='700'>[</text><text x='104' y='70' text-anchor='middle' fill='#8fd0ff' font-size='58' font-weight='700'>]</text><text x='38' y='66' text-anchor='middle' fill='#ffd166' font-size='40' font-weight='700'>(</text><text x='82' y='66' text-anchor='middle' fill='#ffd166' font-size='40' font-weight='700'>)</text><path d='M50,48 H70 M50,60 H70' stroke='#fff' stroke-width='4' stroke-linecap='round'/><text x='60' y='106' text-anchor='middle' fill='#8fd0ff' font-size='13' font-weight='700'>dışta köşeli</text></svg>",
+   "aciklama": "Açıklamanın içinde bir açıklama daha varsa iki ayraç gerekir. Dıştaki köşeli, içteki yay ayraç olur.",
+   "ek": "Okuma defterinde [ikinci haftanın notlarında (kenarına yıldız koyduğu satırda)] kısa bir cümle yer alıyordu.",
+   "akilda": "İç içe iki işaret",
+   "soru": {
+    "soru": "Köşeli ayracı ne zaman kullanırız?",
+    "secenekler": [
+     "Birinin sözünü yazarken",
+     "Cümle bitince",
+     "Açıklamanın içinde bir açıklama daha varken"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "İç içe iki ayraçta dıştaki köşeli olur. (s. 105–106)"
+   }
+  },
+  {
+   "ad": "Görevi Bulma",
+   "renk": "#c2487f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(50 40) scale(1.7)'><circle r='15' fill='#cfe6ff' fill-opacity='.45' stroke='#ffd166' stroke-width='4.5'/><path d='M11,11 L23,23' stroke='#ffd166' stroke-width='7' stroke-linecap='round'/></g><text x='50' y='47' text-anchor='middle' fill='#ffd166' font-size='20' font-weight='700'>“ ”</text><text x='60' y='94' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>işaret ne</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>işe yarıyor?</text></svg>",
+   "aciklama": "İşaretin görevini bulmak için içindeki söze bakarız.",
+   "ek": "Birinin sözü mü, öne çıkan bir ad mı, yoksa açıklama mı?",
+   "akilda": "İçine bak, sor",
+   "soru": {
+    "soru": "Tırnak içinde bir konuşma görürsen hangi görevi düşünürsün?",
+    "secenekler": [
+     "Söz aktarma",
+     "Açıklama yapma",
+     "Kelimeyi bölme"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesindeki sorulara bak.",
+    "aciklama": "Konuşma tırnak içindeyse birinin sözü aktarılıyordur. (s. 106)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Birinin sözünü hiç değiştirmeden aktarırken tırnak kullanırız.",
+  "Dikkat çekilmek istenen söz de tırnak içine alınır.",
+  "Kısa açıklamalar yay ayraç içine yazılır.",
+  "İç içe iki ayraç gerekirse dıştaki köşeli ayraç olur.",
+  "İşaretin görevini bulmak için içindeki söze bakarız."
+ ],
+ "sorular": [
+  {
+   "soru": "“Bir söyleşide yazar ‘Okur, metnin sessiz ortağıdır.’ ifadesini kullandı.” Tırnak burada ne yapıyor?",
+   "secenekler": [
+    "Yazarın sözünü aktarıyor.",
+    "Bir kitabın adını veriyor.",
+    "Zor bir kelimeyi açıklıyor."
+   ],
+   "dogru": 0,
+   "ipucu": "Tırnağın hemen dışındaki sözleri de oku.",
+   "aciklama": "Söz, yazarın ağzından değiştirilmeden verilmiştir. (s. 105–106)",
+   "kavram": "Birinin Sözü"
+  },
+  {
+   "soru": "Hangi cümlede tırnak, bir söze dikkat çekmek için kullanılmıştır?",
+   "secenekler": [
+    "Babam “Hava soğuk.” dedi.",
+    "Ayşe “Geliyorum!” diye bağırdı.",
+    "Ona sınıfta “kitap kurdu” deriz."
+   ],
+   "dogru": 2,
+   "ipucu": "Her tırnağın içini oku, görevini sor.",
+   "aciklama": "“Kitap kurdu” bir takma addır; öbürlerinde konuşma aktarılır. (s. 105–106; örnek bizim)",
+   "kavram": "Dikkat Çeken Söz"
+  },
+  {
+   "metinBaslik": "Dedemin Sandığı",
+   "metin": [
+    "Dedemin odasında eski bir sandık var.",
+    "Sandığı açınca tozlu kitaplar çıktı.",
+    "Dedem “Kitaplar sabır ister.” dedi.",
+    "O günden beri yavaş yavaş okuyorum."
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Konuşma aktarılan cümleyi ara.",
+   "serit": "Tırnak içindeki söz",
+   "soru": "Dedenin söylediği söz hangisidir?",
+   "secenekler": [
+    "Kitaplar sabır ister",
+    "Eski sandık",
+    "Tozlu kitaplar"
+   ],
+   "dogru": 0,
+   "ipucu": "Tırnak içindeki sözü ara.",
+   "aciklama": "Dedenin sözü tırnak içinde aynen verilmiştir. (s. 105; metin bizim)",
+   "kavram": "Birinin Sözü",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Dedenin ağzından çıkan sözü istiyor.",
+     "Anahtar kelime: söylediği söz.",
+     "Kanıt: “Dedi” kelimesinin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bunu dede mi söylüyor?"
+    ]
+   }
+  },
+  {
+   "soru": "“Elif koşarak geldi. Otobüsü kaçırmıştı.” İkinci cümleyi kısa bir açıklama yapmak istiyoruz. Onu hangi işaretin içine yazarız?",
+   "secenekler": [
+    "Tırnak işareti",
+    "Yay ayraç",
+    "Köşeli ayraç"
+   ],
+   "dogru": 1,
+   "ipucu": "Kartlardaki işaretlerin görevlerini sırayla hatırla.",
+   "aciklama": "Tek bir kısa açıklama yay ayraç içine yazılır: Elif koşarak geldi (Otobüsü kaçırmıştı). (s. 105–106; örnek bizim)",
+   "kavram": "Ayraçla Açıklama"
+  },
+  {
+   "soru": "“Odada [en üstteki rafta (sol köşede)] bir kitap vardı.” Açıklamanın içindeki ikinci açıklama hangisidir?",
+   "secenekler": [
+    "en üstteki rafta",
+    "bir kitap",
+    "sol köşede"
+   ],
+   "dogru": 2,
+   "ipucu": "İşaretleri dıştan içe doğru sırayla oku.",
+   "aciklama": "Dıştaki açıklama köşeli ayraçta, onun içindeki ikinci açıklama yay ayraçtadır: sol köşede. (s. 105; örnek bizim)",
+   "kavram": "Ayraç İçinde Ayraç"
+  },
+  {
+   "metinBaslik": "Gece Okuru",
+   "metin": [
+    "Can gece kitabını almak için kalktı.",
+    "Parmak uçlarında yürüdü (Kardeşi uyuyordu).",
+    "Kitabı rafta buldu.",
+    "Yatağına dönüp iki sayfa okudu."
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Ayracın bulunduğu cümleyi ara.",
+   "serit": "Ayraç içindeki açıklama",
+   "soru": "Metindeki yay ayraç neyi açıklıyor?",
+   "secenekler": [
+    "Kütüphanenin yerini",
+    "Can'ın neden sessiz yürüdüğünü",
+    "Kitabın kaç sayfa olduğunu"
+   ],
+   "dogru": 1,
+   "ipucu": "Ayraç içindeki cümleyi oku.",
+   "aciklama": "“Kardeşi uyuyordu.” cümlesi, sessiz yürümenin sebebini açıklar. (s. 105–106; metin bizim)",
+   "kavram": "Ayraçla Açıklama",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Ayraçtaki cümlenin görevini istiyor.",
+     "Anahtar kelime: neyi açıklıyor.",
+     "Kanıt: İçinde ayraç olan cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Ayraçtaki cümle bunu söylüyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "“Annem geldi (Çok yorgundu).” ve “Annem ‘Çok yorgunum.’ dedi.” Bu iki cümlenin farkı nedir?",
+   "secenekler": [
+    "Birincide açıklama, ikincide annenin sözü var.",
+    "İkisinde de annenin sözü var.",
+    "İkisinde de açıklama var."
+   ],
+   "dogru": 0,
+   "ipucu": "Her işaretin içini oku, görevini sor.",
+   "aciklama": "Yay ayraçta yazarın açıklaması, tırnakta annenin kendi sözü vardır. (s. 106; örnek bizim)",
+   "kavram": "Görevi Bulma"
+  },
+  {
+   "soru": "Arkadaşın “Martı”’yı okudum. yazmış. Neyi düzeltmeli?",
+   "secenekler": [
+    "Eki ayrı yazmalı",
+    "Kesme işaretini silmeli",
+    "Tırnakları silmeli"
+   ],
+   "dogru": 1,
+   "ipucu": "Tırnaktan sonra gelen ek nasıl yazılıyordu?",
+   "aciklama": "Doğrusu: “Martı”yı okudum. Tırnaktan sonra kesme işareti konmaz. (s. 105; örnek bizim)",
+   "kavram": "Tırnaktan Sonraki Ek"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Tırnaktan Sonraki Ek": {
+    "ek": "En zor şey “kitabı yarım bırakmamak”tı."
+   },
+   "Birinin Sözü": {
+    "ara": {
+     "yer": "e",
+     "soru": "Aynen aktarılan bölüm hangisi? Dokun.",
+     "cumle": "{Dedem} {bana} {+“Acele etme.”} {dedi.}"
+    }
+   },
+   "Dikkat Çeken Söz": {
+    "ara": {
+     "yer": "e",
+     "soru": "Yazar hangi ifadeyi öne çıkarıyor? Dokun.",
+     "cumle": "{Sınıfımızda} {bu köşeye} {+“sessiz ada”} {diyoruz.}"
+    }
+   },
+   "Ayraçla Açıklama": {
+    "ara": {
+     "yer": "e",
+     "soru": "Açıklama nerede verilmiş? Dokun.",
+     "cumle": "{Çocuk} {gülümsedi} {+(Haberi yeni almıştı).}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Birinin sözünü hiç değiştirmeden aktarırken {tırnak|yay ayraç} kullanırız."
+   },
+   {
+    "i": 3,
+    "c": "İç içe iki ayraç gerekirse dıştaki {köşeli|yay} ayraç olur."
+   }
+  ]
+ }
+}

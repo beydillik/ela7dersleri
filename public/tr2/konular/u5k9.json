@@ -1,0 +1,314 @@
+{
+ "id": "u5k9",
+ "unite": "5. Tema: Okuma Kültürü",
+ "baslik": "İstek Bildiren Sözler",
+ "sayfalar": "s. 104",
+ "giris": "“Keşke pikniğe gitsek.” “Bizimle gelsene.” “Bana yardım eder misin?” Bu cümlelerin hepsinde bir istek var. Bu konuda isteği anlatan sözleri ve ekleri öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Keşke",
+   "renk": "#c0453f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(62 44) scale(1.05)'><path d='M-34,14 Q-52,12 -47,-4 Q-44,-17 -28,-14 Q-20,-33 2,-28 Q19,-31 25,-14 Q46,-16 46,1 Q46,14 31,14 Z' fill='#f4f7ff' stroke='#9fb0d8' stroke-width='1.5'/></g><g transform='translate(60 48) scale(1)'><g transform='translate(0 0) scale(1)'><path d='M0,10 C-22,-6 -12,-22 0,-11 C12,-22 22,-6 0,10 Z' fill='#ff5c7a' stroke='#1b2340' stroke-width='1.3'/></g></g><circle cx='34' cy='74' r='5' fill='#f4f7ff'/><circle cx='26' cy='86' r='3' fill='#f4f7ff'/><text x='60' y='108' text-anchor='middle' fill='#ffd166' font-size='15' font-weight='700'>keşke …</text></svg>",
+   "aciklama": "“Keşke” sözü, olmasını çok istediğimiz bir dileği anlatır. Fiil çoğunlukla “-se, -sa” ekini alır.",
+   "ek": "Örneğin: Keşke bu yıl da sınıf pikniği yapsak. (kitap dışı açıklama)",
+   "akilda": "İçten gelen dilek",
+   "soru": {
+    "soru": "“Keşke yarın kar (  ).” Boşluğa hangisi gelir?",
+    "secenekler": [
+     "yağdı",
+     "yağsa",
+     "yağıyor"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesindeki eklere bak.",
+    "aciklama": "“Keşke” sözünden sonra fiil “-sa, -se” ekini alır: yağsa. (s. 104; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Gelsene",
+   "renk": "#2f7fb8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(32 92) scale(1)'><g transform='translate(0 0) scale(1.3)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(90 92) scale(1)'><g transform='translate(0 0) scale(1.3)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><path d='M44,66 Q60,52 76,66' stroke='#ffd166' stroke-width='4' fill='none'/><text x='60' y='26' text-anchor='middle' fill='#ffd166' font-size='16' font-weight='700'>gel-sene</text><text x='60' y='110' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>davet</text></svg>",
+   "aciklama": "Fiile gelen “-sene, -sana” eki, karşımızdakinden bir şey istediğimizi anlatır.",
+   "ek": "Örneğin: Sen de bizimle doğa gezisine gelsene. Burada bir davet var. (kitap dışı açıklama)",
+   "akilda": "Haydi, sen de katıl",
+   "soru": {
+    "soru": "“Bize şarkını söylesene.” Bu cümlede isteği hangi ek veriyor?",
+    "secenekler": [
+     "-e (bize)",
+     "-nı (şarkını)",
+     "-sene"
+    ],
+    "dogru": 2,
+    "ipucu": "Fiilin sonuna bak.",
+    "aciklama": "“Söyle-sene” kelimesinde istek “-sene” ekiyle anlatılır. (s. 104; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Hazırlayayım",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='34' y='34' width='52' height='54' rx='10' fill='#e0565b' stroke='#fff' stroke-width='2'/><path d='M46,34 Q46,16 60,16 Q74,16 74,34' stroke='#fff' stroke-width='4' fill='none'/><rect x='44' y='58' width='32' height='20' rx='4' fill='#b8434e' stroke='#fff'/><text x='60' y='108' text-anchor='middle' fill='#ffd166' font-size='14' font-weight='700'>-ayım, -eyim</text></svg>",
+   "aciklama": "“-ayım, -eyim” eki, konuşanın kendi yapmak istediği işi anlatır.",
+   "ek": "Örneğin: Ben eve gidip çantamı hazırlayayım. Hazırlamak isteyen kişi, konuşanın kendisidir. (kitap dışı açıklama)",
+   "akilda": "Ben yapmak istiyorum",
+   "soru": {
+    "soru": "“Sofrayı ben kurayım.” Sofrayı kim kurmak istiyor?",
+    "secenekler": [
+     "Konuşan kişi",
+     "Dinleyen kişi",
+     "Komşu"
+    ],
+    "dogru": 0,
+    "ipucu": "Cümledeki “ben” sözüne bak.",
+    "aciklama": "“-ayım” eki, işi konuşanın yapmak istediğini gösterir. (s. 104; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Çözer misin?",
+   "renk": "#7a5ce0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='24' y='14' width='72' height='56' rx='5' fill='#fff'/><text x='60' y='52' text-anchor='middle' fill='#1b2340' font-size='24' font-weight='700'>3 + ?</text><text x='60' y='92' text-anchor='middle' fill='#ffd166' font-size='14' font-weight='700'>çözer misin?</text><text x='60' y='109' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>rica</text></svg>",
+   "aciklama": "Birinden nazikçe bir şey isterken soru sorarız: çözer misin, verir misin?",
+   "ek": "Örneğin: Şu soruyu sen çözer misin? Bu cümle bilgi sormaz, yardım ister. (kitap dışı açıklama)",
+   "akilda": "Nazik istek",
+   "soru": {
+    "soru": "“Pencereyi açar mısın?” diyen kişi ne istiyor?",
+    "secenekler": [
+     "Pencerenin rengini öğrenmek",
+     "Pencereyi satın almak",
+     "Pencerenin açılmasını"
+    ],
+    "dogru": 2,
+    "ipucu": "Bunu duyunca ne yaparsın, düşün.",
+    "aciklama": "Soru gibi görünür ama bir ricadır: Pencerenin açılmasını ister. (s. 104; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Ne Olur",
+   "renk": "#d9822b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 94) scale(1)'><g transform='translate(0 0) scale(1.6)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><path d='M52,72 L60,60 L68,72' stroke='#e9cfa8' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/><text x='60' y='24' text-anchor='middle' fill='#ffd166' font-size='16' font-weight='700'>ne olur!</text><text x='60' y='112' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>çok istiyor</text></svg>",
+   "aciklama": "“Ne olur” ve “lütfen” sözleri isteği güçlendirir. Kişi bunu gönülden ister.",
+   "ek": "“Ne olur, trafik kurallarına uy ve uymayanları uyar!” (kitap dışı açıklama)",
+   "akilda": "İsteği güçlendirir",
+   "soru": {
+    "soru": "“Buraya otur.” cümlesini hangi söz daha içten bir istek yapar?",
+    "secenekler": [
+     "Ne olur, buraya otur.",
+     "Hemen buraya otur.",
+     "Sen buraya otur."
+    ],
+    "dogru": 0,
+    "ipucu": "İsteği güçlendiren sözü ara.",
+    "aciklama": "“Ne olur” sözü isteği güçlendirir. (s. 104; örnek bizim)"
+   }
+  },
+  {
+   "ad": "İstek mi, Bilgi mi?",
+   "renk": "#c2487f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='19' width='92' height='26' rx='5' fill='#b8661a'/><text x='60' y='37' text-anchor='middle' fill='#fff' font-size='17' font-weight='700'>istek</text><rect x='14.0' y='61' width='92' height='26' rx='5' fill='#3b6fc4'/><text x='60' y='79' text-anchor='middle' fill='#fff' font-size='17' font-weight='700'>bilgi</text><text x='60' y='112' text-anchor='middle' fill='#ffd166' font-size='24' font-weight='800'>?</text></svg>",
+   "aciklama": "Her cümle istek bildirmez. “Pikniğe gittik.” cümlesi yalnız bilgi verir.",
+   "ek": "“Pikniğe gidelim.” cümlesinde ise istek vardır.",
+   "akilda": "Olmasını mı istiyor?",
+   "soru": {
+    "soru": "Hangi cümle yalnız bilgi verir?",
+    "secenekler": [
+     "Haydi, kitap okuyalım.",
+     "Keşke kitap okusak.",
+     "Dün kitap okuduk."
+    ],
+    "dogru": 2,
+    "ipucu": "Hangi cümledeki iş olup bitmiş?",
+    "aciklama": "“Dün kitap okuduk.” olmuş bir işi anlatır, istek bildirmez. (s. 104; örnek bizim)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "“Keşke” sözü, gerçekleşmesini istediğimiz bir dileği bildirir.",
+  "“-sene, -sana” eki davet ya da öneri anlatabilir.",
+  "“-ayım, -eyim” eki konuşanın kendi isteğini anlatır.",
+  "Rica ederken fiile soru eki getirebiliriz.",
+  "“Ne olur” ve “lütfen” isteği güçlendirir."
+ ],
+ "sorular": [
+  {
+   "soru": "Hangi cümlede istek anlamı vardır?",
+   "secenekler": [
+    "Maç akşam oynandı.",
+    "Keşke maçı biz kazansak.",
+    "Maçta üç gol oldu."
+   ],
+   "dogru": 1,
+   "ipucu": "Hangi cümlede kişinin içinden geçen bir dilek var?",
+   "aciklama": "“Keşke” sözü, olmasını dilediğimiz şeyi anlatır. (s. 104; örnek bizim)",
+   "kavram": "İstek mi, Bilgi mi?"
+  },
+  {
+   "soru": "“Kitabını bana verir misin?” Bu cümleye en uygun ad hangisidir?",
+   "secenekler": [
+    "Övgü",
+    "Şikâyet",
+    "Rica"
+   ],
+   "dogru": 2,
+   "ipucu": "Konuşan kişi bir şeyi nasıl istiyor?",
+   "aciklama": "Nazikçe istenen şeye rica denir. (s. 104; örnek bizim)",
+   "kavram": "Çözer misin?"
+  },
+  {
+   "metinBaslik": "Doğum Günü Hazırlığı",
+   "metin": [
+    "Yarın Ece'nin doğum günü.",
+    "Sen pastayı keser misin?",
+    "Balonları ben şişireyim.",
+    "Mert de müziği açsın."
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "“Ben” sözünün geçtiği cümleyi ara.",
+   "serit": "Konuşanın yapacağı iş",
+   "soru": "Metinde konuşanın kendi yapmak istediği iş nedir?",
+   "secenekler": [
+    "Balonları şişirmek",
+    "Pastayı kesmek",
+    "Müzik açmak"
+   ],
+   "dogru": 0,
+   "ipucu": "“-eyim, -ayım” ekini taşıyan fiili ara.",
+   "aciklama": "“Balonları ben şişireyim.” cümlesinde iş konuşana aittir. (s. 104; metin bizim)",
+   "kavram": "Hazırlayayım",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Konuşanın kendi isteğini istiyor.",
+     "Anahtar kelime: kendi.",
+     "Kanıt: Konuşanın kendinden söz ettiği cümleyi bul.",
+     "Şıkları ele: Her iş için sor: Bunu kim yapacak?"
+    ]
+   }
+  },
+  {
+   "soru": "“Akşam bize uğrasana.” cümlesini söyleyen kişi ne yapıyor?",
+   "secenekler": [
+    "Uyarıyor",
+    "Davet ediyor",
+    "Özür diliyor"
+   ],
+   "dogru": 1,
+   "ipucu": "Bunu duyan kişi akşam ne yapabilir?",
+   "aciklama": "“Uğrasana” diyen kişi, karşısındakini evine çağırıyor. (s. 104; örnek bizim)",
+   "kavram": "Gelsene"
+  },
+  {
+   "soru": "Hangisi isteği en nazik biçimde anlatır?",
+   "secenekler": [
+    "Suyu ver.",
+    "Su nerede?",
+    "Suyu uzatır mısın lütfen?"
+   ],
+   "dogru": 2,
+   "ipucu": "Üç cümleyi sana söylediklerini düşün. Hangisi daha kibar gelir?",
+   "aciklama": "Soru biçimi ve “lütfen” isteği nazikleştirir. (s. 104; örnek bizim)",
+   "kavram": "Çözer misin?"
+  },
+  {
+   "metinBaslik": "Kapıdaki Not",
+   "metin": [
+    "Sevgili komşum, bir haftalığına köye gidiyorum.",
+    "Kapıyı yeni boyattım, kokusu geçer.",
+    "Ne olur, çiçeklerimi sula.",
+    "Dönünce sana köyden ceviz getireceğim."
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "“Ne olur” sözünün geçtiği cümleyi ara.",
+   "serit": "Komşudan istenen iş",
+   "soru": "Notu yazan kişi en çok ne istiyor?",
+   "secenekler": [
+    "Çiçeklerin sulanmasını",
+    "Kapının boyanmasını",
+    "Mektup yazılmasını"
+   ],
+   "dogru": 0,
+   "ipucu": "İsteği güçlendiren sözü ara.",
+   "aciklama": "“Ne olur, çiçeklerimi sula.” diyor. (s. 104; metin bizim)",
+   "kavram": "Ne Olur",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Komşudan istenen işi istiyor.",
+     "Anahtar kelime: en çok ne istiyor.",
+     "Kanıt: Yalvarma sözünün geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu iş komşudan isteniyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "“Keşke dedem de burada olsa.” Bu cümleden ne anlarız?",
+   "secenekler": [
+    "Dedesi az önce gelmiş.",
+    "Dedesi burada değil ama gelmesini istiyor.",
+    "Dedesi gelmek istemiyor."
+   ],
+   "dogru": 1,
+   "ipucu": "Burada olan biri için “keşke burada olsa” der miyiz?",
+   "aciklama": "Kişi, olmayan bir şeyin olmasını diliyor. (s. 104; örnek bizim)",
+   "kavram": "Keşke"
+  },
+  {
+   "soru": "Hangi cümlede fiilin eki istek bildirir?",
+   "secenekler": [
+    "Biraz yürüyelim.",
+    "Dün yürüdük.",
+    "Her gün yürürüz."
+   ],
+   "dogru": 0,
+   "ipucu": "Hangi cümledeki iş henüz olmamış ve isteniyor?",
+   "aciklama": "“Yürüyelim” birlikte yapılmak istenen işi anlatır. (s. 104; örnek bizim)",
+   "kavram": "İstek mi, Bilgi mi?"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Keşke": {
+    "ek": "Örneğin: Keşke bu yıl da sınıf pikniği yapsak.",
+    "ara": {
+     "yer": "e",
+     "soru": "Bu cümle hangi dilek sözüyle başlıyor? Dokun.",
+     "cumle": "{+Keşke} {bugün} {denize} {gitsek.}"
+    }
+   },
+   "Gelsene": {
+    "ek": "Örneğin: Sen de bizimle doğa gezisine gelsene. Burada bir davet var."
+   },
+   "Hazırlayayım": {
+    "ek": "Örneğin: Ben eve gidip çantamı hazırlayayım. Hazırlamak isteyen kişi, konuşanın kendisidir."
+   },
+   "Çözer misin?": {
+    "ek": "Örneğin: Şu soruyu sen çözer misin? Bu cümle bilgi sormaz, yardım ister.",
+    "ara": {
+     "yer": "e",
+     "soru": "Ricayı bildiren parça hangisi? Dokun.",
+     "cumle": "{Kapının önündeki} {kutuyu} {içeri} {+alır mısın?}"
+    }
+   },
+   "Ne Olur": {
+    "ek": "“Ne olur, trafik kurallarına uy ve uymayanları uyar!”",
+    "ara": {
+     "yer": "e",
+     "soru": "Yalvarma anlatan söz hangisi? Dokun.",
+     "cumle": "{+Ne olur,} {beni de} {maça} {götürün.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "“Keşke” sözü, {gerçekleşmesini istediğimiz|gerçekleşmesinden korktuğumuz} bir dileği bildirir."
+   },
+   {
+    "i": 3,
+    "c": "Rica ederken fiile {soru eki|çoğul eki} getirebiliriz."
+   }
+  ]
+ }
+}

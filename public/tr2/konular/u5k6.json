@@ -1,0 +1,339 @@
+{
+ "id": "u5k6",
+ "unite": "5. Tema: Okuma Kültürü",
+ "baslik": "Metin ve Tablodan Sonuç Çıkarma",
+ "sayfalar": "s. 96–97",
+ "giris": "Türkiye'de kaç kişi kitap okuyor? Kütüphanelere gidenlerin sayısı artıyor mu? Bu konuda bir metindeki yüzdelerden ve bir tablodaki sayılardan sonuç çıkaracağız.",
+ "kavramlar": [
+  {
+   "ad": "Metindeki Yüzdeler",
+   "renk": "#c0453f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='16' y='14' width='7' height='5' rx='1' fill='#ffd166'/><rect x='25' y='14' width='7' height='5' rx='1' fill='#ffd166'/><rect x='34' y='14' width='7' height='5' rx='1' fill='#ffd166'/><rect x='43' y='14' width='7' height='5' rx='1' fill='#ffd166'/><rect x='52' y='14' width='7' height='5' rx='1' fill='#ffd166'/><rect x='61' y='14' width='7' height='5' rx='1' fill='#ffd166'/><rect x='70' y='14' width='7' height='5' rx='1' fill='#ffd166'/><rect x='79' y='14' width='7' height='5' rx='1' fill='#ffd166'/><rect x='88' y='14' width='7' height='5' rx='1' fill='#ffd166'/><rect x='97' y='14' width='7' height='5' rx='1' fill='#ffd166'/><rect x='16' y='21' width='7' height='5' rx='1' fill='#ffd166'/><rect x='25' y='21' width='7' height='5' rx='1' fill='#ffd166'/><rect x='34' y='21' width='7' height='5' rx='1' fill='#ffd166'/><rect x='43' y='21' width='7' height='5' rx='1' fill='#ffd166'/><rect x='52' y='21' width='7' height='5' rx='1' fill='#ffd166'/><rect x='61' y='21' width='7' height='5' rx='1' fill='#ffd166'/><rect x='70' y='21' width='7' height='5' rx='1' fill='#ffd166'/><rect x='79' y='21' width='7' height='5' rx='1' fill='#ffd166'/><rect x='88' y='21' width='7' height='5' rx='1' fill='#ffd166'/><rect x='97' y='21' width='7' height='5' rx='1' fill='#ffd166'/><rect x='16' y='28' width='7' height='5' rx='1' fill='#ffd166'/><rect x='25' y='28' width='7' height='5' rx='1' fill='#ffd166'/><rect x='34' y='28' width='7' height='5' rx='1' fill='#ffd166'/><rect x='43' y='28' width='7' height='5' rx='1' fill='#ffd166'/><rect x='52' y='28' width='7' height='5' rx='1' fill='#ffd166'/><rect x='61' y='28' width='7' height='5' rx='1' fill='#ffd166'/><rect x='70' y='28' width='7' height='5' rx='1' fill='#ffd166'/><rect x='79' y='28' width='7' height='5' rx='1' fill='#ffd166'/><rect x='88' y='28' width='7' height='5' rx='1' fill='#ffd166'/><rect x='97' y='28' width='7' height='5' rx='1' fill='#ffd166'/><rect x='16' y='35' width='7' height='5' rx='1' fill='#ffd166'/><rect x='25' y='35' width='7' height='5' rx='1' fill='#5c6480'/><rect x='34' y='35' width='7' height='5' rx='1' fill='#5c6480'/><rect x='43' y='35' width='7' height='5' rx='1' fill='#5c6480'/><rect x='52' y='35' width='7' height='5' rx='1' fill='#5c6480'/><rect x='61' y='35' width='7' height='5' rx='1' fill='#5c6480'/><rect x='70' y='35' width='7' height='5' rx='1' fill='#5c6480'/><rect x='79' y='35' width='7' height='5' rx='1' fill='#5c6480'/><rect x='88' y='35' width='7' height='5' rx='1' fill='#5c6480'/><rect x='97' y='35' width='7' height='5' rx='1' fill='#5c6480'/><rect x='16' y='42' width='7' height='5' rx='1' fill='#5c6480'/><rect x='25' y='42' width='7' height='5' rx='1' fill='#5c6480'/><rect x='34' y='42' width='7' height='5' rx='1' fill='#5c6480'/><rect x='43' y='42' width='7' height='5' rx='1' fill='#5c6480'/><rect x='52' y='42' width='7' height='5' rx='1' fill='#5c6480'/><rect x='61' y='42' width='7' height='5' rx='1' fill='#5c6480'/><rect x='70' y='42' width='7' height='5' rx='1' fill='#5c6480'/><rect x='79' y='42' width='7' height='5' rx='1' fill='#5c6480'/><rect x='88' y='42' width='7' height='5' rx='1' fill='#5c6480'/><rect x='97' y='42' width='7' height='5' rx='1' fill='#5c6480'/><rect x='16' y='49' width='7' height='5' rx='1' fill='#5c6480'/><rect x='25' y='49' width='7' height='5' rx='1' fill='#5c6480'/><rect x='34' y='49' width='7' height='5' rx='1' fill='#5c6480'/><rect x='43' y='49' width='7' height='5' rx='1' fill='#5c6480'/><rect x='52' y='49' width='7' height='5' rx='1' fill='#5c6480'/><rect x='61' y='49' width='7' height='5' rx='1' fill='#5c6480'/><rect x='70' y='49' width='7' height='5' rx='1' fill='#5c6480'/><rect x='79' y='49' width='7' height='5' rx='1' fill='#5c6480'/><rect x='88' y='49' width='7' height='5' rx='1' fill='#5c6480'/><rect x='97' y='49' width='7' height='5' rx='1' fill='#5c6480'/><rect x='16' y='56' width='7' height='5' rx='1' fill='#5c6480'/><rect x='25' y='56' width='7' height='5' rx='1' fill='#5c6480'/><rect x='34' y='56' width='7' height='5' rx='1' fill='#5c6480'/><rect x='43' y='56' width='7' height='5' rx='1' fill='#5c6480'/><rect x='52' y='56' width='7' height='5' rx='1' fill='#5c6480'/><rect x='61' y='56' width='7' height='5' rx='1' fill='#5c6480'/><rect x='70' y='56' width='7' height='5' rx='1' fill='#5c6480'/><rect x='79' y='56' width='7' height='5' rx='1' fill='#5c6480'/><rect x='88' y='56' width='7' height='5' rx='1' fill='#5c6480'/><rect x='97' y='56' width='7' height='5' rx='1' fill='#5c6480'/><rect x='16' y='63' width='7' height='5' rx='1' fill='#5c6480'/><rect x='25' y='63' width='7' height='5' rx='1' fill='#5c6480'/><rect x='34' y='63' width='7' height='5' rx='1' fill='#5c6480'/><rect x='43' y='63' width='7' height='5' rx='1' fill='#5c6480'/><rect x='52' y='63' width='7' height='5' rx='1' fill='#5c6480'/><rect x='61' y='63' width='7' height='5' rx='1' fill='#5c6480'/><rect x='70' y='63' width='7' height='5' rx='1' fill='#5c6480'/><rect x='79' y='63' width='7' height='5' rx='1' fill='#5c6480'/><rect x='88' y='63' width='7' height='5' rx='1' fill='#5c6480'/><rect x='97' y='63' width='7' height='5' rx='1' fill='#5c6480'/><rect x='16' y='70' width='7' height='5' rx='1' fill='#5c6480'/><rect x='25' y='70' width='7' height='5' rx='1' fill='#5c6480'/><rect x='34' y='70' width='7' height='5' rx='1' fill='#5c6480'/><rect x='43' y='70' width='7' height='5' rx='1' fill='#5c6480'/><rect x='52' y='70' width='7' height='5' rx='1' fill='#5c6480'/><rect x='61' y='70' width='7' height='5' rx='1' fill='#5c6480'/><rect x='70' y='70' width='7' height='5' rx='1' fill='#5c6480'/><rect x='79' y='70' width='7' height='5' rx='1' fill='#5c6480'/><rect x='88' y='70' width='7' height='5' rx='1' fill='#5c6480'/><rect x='97' y='70' width='7' height='5' rx='1' fill='#5c6480'/><rect x='16' y='77' width='7' height='5' rx='1' fill='#5c6480'/><rect x='25' y='77' width='7' height='5' rx='1' fill='#5c6480'/><rect x='34' y='77' width='7' height='5' rx='1' fill='#5c6480'/><rect x='43' y='77' width='7' height='5' rx='1' fill='#5c6480'/><rect x='52' y='77' width='7' height='5' rx='1' fill='#5c6480'/><rect x='61' y='77' width='7' height='5' rx='1' fill='#5c6480'/><rect x='70' y='77' width='7' height='5' rx='1' fill='#5c6480'/><rect x='79' y='77' width='7' height='5' rx='1' fill='#5c6480'/><rect x='88' y='77' width='7' height='5' rx='1' fill='#5c6480'/><rect x='97' y='77' width='7' height='5' rx='1' fill='#5c6480'/><text x='60' y='106' text-anchor='middle' fill='#ffd166' font-size='15' font-weight='700'>%31 okudu</text></svg>",
+   "aciklama": "Yüzde, “yüz kişiden kaçı?” demektir. Araştırmaya göre 15 yaş ve üzerindeki her yüz kişiden 69'u bir yılda ders dışı kitap okumamış.",
+   "ek": "En az bir kitap okuyanlar ise yüzde 31.",
+   "akilda": "Yüz kişiden kaçı?",
+   "soru": {
+    "soru": "“Öğrencilerin %40'ı bisiklete biniyor.” Yüz öğrenciden kaçı bisiklete biner?",
+    "secenekler": [
+     "60",
+     "40",
+     "4"
+    ],
+    "dogru": 1,
+    "ipucu": "Yüzdenin anlamını hatırla.",
+    "aciklama": "Yüzde 40, yüz kişiden 40'ı demektir. (s. 96; örnek bizim)"
+   }
+  },
+  {
+   "ad": "Yaş Gruplarını Karşılaştırmak",
+   "renk": "#2f7fb8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='22' y='18' width='30' height='68' rx='3' fill='#2f9e6e'/><rect x='68' y='67' width='30' height='19' rx='3' fill='#b8434e'/><text x='60' y='102' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>15-24     65+</text></svg>",
+   "aciklama": "En çok kitap okuyan grup, 15-24 yaş arasıdır. Bu gençlerin yarısından biraz fazlası okumuş.",
+   "ek": "65 yaş ve üzerinde ise oran yüzde 14'e iniyor.",
+   "akilda": "Genç ve yaşlı okur",
+   "soru": {
+    "soru": "En az kitap okuyan grup hangisidir?",
+    "secenekler": [
+     "15-24 yaş",
+     "25-34 yaş",
+     "65 yaş ve üzeri"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Oran 65 yaş ve üzerinde %14,1'dir; en düşük oran budur. (s. 96)"
+   }
+  },
+  {
+   "ad": "Metinden Problem Çıkarmak",
+   "renk": "#2f9e6e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='22' y='12' width='76' height='30' rx='5' fill='#ff9a9a'/><text x='60' y='32' text-anchor='middle' fill='#1b2340' font-size='14' font-weight='700'>problem</text><path d='M60,46 L60.0,54.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M60,60 L54.7,50.3 L65.3,50.3 Z' fill='#ffd166'/><rect x='22' y='64' width='76' height='30' rx='5' fill='#7be0a0'/><text x='60' y='84' text-anchor='middle' fill='#1b2340' font-size='14' font-weight='700'>öneri</text><text x='60' y='111' text-anchor='middle' fill='#fff' font-size='12' font-weight='700'>sırayla</text></svg>",
+   "aciklama": "Önce metindeki sorunu bir cümleyle söyleriz. Sonra çözüm önerileri buluruz, en uygununu seçeriz.",
+   "ek": "Bu metindeki problem şudur: İnsanların çoğu kitap okumuyor.",
+   "akilda": "Sorunu bir cümleyle söyle",
+   "soru": {
+    "soru": "Problemi bulduktan sonra ne yaparız?",
+    "secenekler": [
+     "Çözüm önerileri buluruz.",
+     "Metni baştan yazarız.",
+     "Yüzdeleri toplarız."
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Problem özetlenir, çözümler önerilir, en uygunu seçilir. (s. 96)"
+   }
+  },
+  {
+   "ad": "Tabloyu Okumak",
+   "renk": "#7a5ce0",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14' y='16' width='29' height='20' fill='#fff'/><rect x='45' y='16' width='29' height='20' fill='#ffd166'/><rect x='76' y='16' width='29' height='20' fill='#fff'/><rect x='14' y='38' width='29' height='20' fill='#fff'/><rect x='45' y='38' width='29' height='20' fill='#ffd166'/><rect x='76' y='38' width='29' height='20' fill='#fff'/><rect x='14' y='60' width='29' height='20' fill='#ffd166'/><rect x='45' y='60' width='29' height='20' fill='#ff8a5a'/><rect x='76' y='60' width='29' height='20' fill='#ffd166'/><text x='60' y='106' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>satır + sütun</text></svg>",
+   "aciklama": "Önce tablonun başlıklarına bakarız. Sonra yılın satırı ile şehrin sütununun kesiştiği kutuyu okuruz.",
+   "ek": "Kitaptaki tablo, üç şehirde halk kütüphanesini kullananların sayısını gösterir.",
+   "akilda": "Kesişen kutu",
+   "soru": {
+    "soru": "Tabloda satırlar yılları, sütunlar şehirleri gösteriyor. “İzmir, 2023” için ne yaparsın?",
+    "secenekler": [
+     "Yalnız 2023 satırını toplarım.",
+     "2023 satırı ile İzmir sütununun kesiştiği yere bakarım.",
+     "Yalnız İzmir sütununun başına bakarım."
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Aranan sayı, satır ile sütunun kesiştiği kutudadır. (s. 97)"
+   }
+  },
+  {
+   "ad": "Yıldan Yıla Değişim",
+   "renk": "#d9822b",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M14,82 L44,40 L76,62 L106,20' stroke='#ffd166' stroke-width='6' fill='none' stroke-linejoin='round' stroke-linecap='round'/><text x='60' y='108' text-anchor='middle' fill='#fff' font-size='11' font-weight='700'>arttı mı, azaldı mı?</text></svg>",
+   "aciklama": "Aynı şehrin sayılarını yıl yıl karşılaştırırız. Sayı büyüyorsa artış, küçülüyorsa azalma vardır.",
+   "ek": "İstanbul ve İzmir'de sayı her yıl artmış. Ankara'da önce artmış, sonra azalmış.",
+   "akilda": "Bir önceki yıla bak",
+   "soru": {
+    "soru": "Hangi şehirde sayı önce artmış, sonra azalmış?",
+    "secenekler": [
+     "İzmir",
+     "İstanbul",
+     "Ankara"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Ankara'da sayı 2023'te artmış, 2024'te azalmıştır. (s. 97)"
+   }
+  },
+  {
+   "ad": "Tablonun Söylemediği",
+   "renk": "#c2487f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='22' y='16' width='76' height='54' rx='5' fill='#fff'/><path d='M32,30 H88 M32,43 H88 M32,56 H88' stroke='#8a93ad' stroke-width='4' stroke-linecap='round'/><text x='60' y='60' text-anchor='middle' fill='#ff8a5a' font-size='44' font-weight='800'>?</text><text x='60' y='94' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>yazıyor mu,</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>tahmin mi?</text></svg>",
+   "aciklama": "Tabloda yalnız sayılar vardır. Sayının neden arttığını tablo söylemez.",
+   "ek": "“Yeni kütüphaneler açıldığı için arttı.” dersek bu bizim tahminimizdir.",
+   "akilda": "Tahmini bilgi sanma",
+   "soru": {
+    "soru": "Kullanıcı tablosundan hangisini kesin olarak öğreniriz?",
+    "secenekler": [
+     "İnsanların kütüphaneyi neden sevdiğini",
+     "İstanbul'da 2023'te kaç kullanıcı olduğunu",
+     "Gelecek yıl kaç kişinin geleceğini"
+    ],
+    "dogru": 1,
+    "ipucu": "Hangi bilgi tabloda sayı olarak yazıyor?",
+    "aciklama": "Tablo sayıyı verir; sebep ve gelecek tahmindir. (s. 97)"
+   }
+  },
+  {
+   "ad": "Aynı Sayı, Farklı Yorum",
+   "renk": "#1f9e8f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(36 56) scale(1.05)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#fff' stroke='#1b2340' stroke-width='1.2'/></g><g transform='translate(86 66) scale(1.05)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H14 L8,0 L4,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.2'/></g><text x='36' y='37' text-anchor='middle' fill='#1b2340' font-size='13' font-weight='700'>2023</text><text x='86' y='47' text-anchor='middle' fill='#1b2340' font-size='13' font-weight='700'>2023</text><text x='60' y='94' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>nesnel mi,</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kişisel mi?</text></svg>",
+   "aciklama": "Nesnel konuşan kişi yalnız sayıları söyler. Başka biri kendi duygusunu da katabilir.",
+   "ek": "Nesnel: “Sayı arttı.” Türkçe öğretmeni: “Öğrencilerim için çok sevindim!”",
+   "akilda": "Sayı aynı, söz başka",
+   "soru": {
+    "soru": "Hangi cümle nesneldir?",
+    "secenekler": [
+     "Ne yazık ki yine azalmış.",
+     "Bu artış beni çok mutlu etti.",
+     "İzmir'de sayı 2024'te 883.147 oldu."
+    ],
+    "dogru": 2,
+    "ipucu": "Hangi cümlede duygu yok, bak.",
+    "aciklama": "Son cümle yalnız tablodaki sayıyı söyler. (s. 97)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Yüzde, yüz kişiden kaçı demektir.",
+  "Yaş ilerledikçe kitap okuma oranı düşüyor.",
+  "Önce problemi, sonra çözümü yazarız.",
+  "Tabloda satır ile sütunun kesiştiği kutuya bakarız.",
+  "Tablo sayıyı söyler, sebebi söylemez.",
+  "Nesnel konuşan kişi duygusunu katmaz."
+ ],
+ "sorular": [
+  {
+   "soru": "Bir sınıfın %69’u yaz tatilinde kitap okumamış. Hangisi doğrudur?",
+   "secenekler": [
+    "Sınıfın tam yarısı okumuş.",
+    "Okumayanlar okuyanlardan çok.",
+    "Okuyanlar okumayanlardan çok."
+   ],
+   "dogru": 1,
+   "ipucu": "100’den 69’u çıkar, iki sayıyı karşılaştır.",
+   "aciklama": "%69 okumamış, %31 okumuş; okumayanlar daha çoktur. (s. 96; örnek bizim)",
+   "kavram": "Metindeki Yüzdeler"
+  },
+  {
+   "soru": "Okulda az kitap okunuyor. Hangisi bu probleme uygun bir çözümdür?",
+   "secenekler": [
+    "Her gün on dakika okuma saati yapmak",
+    "Kitaplığı ayda bir gün açmak",
+    "Kitapları yalnız öğretmenlere vermek"
+   ],
+   "dogru": 0,
+   "ipucu": "Hangi öneri çocukları kitapla buluşturur?",
+   "aciklama": "Okuma saati, çocukların daha çok okumasını sağlar. (s. 96; örnek bizim)",
+   "kavram": "Metinden Problem Çıkarmak"
+  },
+  {
+   "tablo": {
+    "baslik": "Sınıf Kitaplığı",
+    "basliklar": [
+     "Gün",
+     "Alınan kitap"
+    ],
+    "satirlar": [
+     [
+      "Pazartesi",
+      "18"
+     ],
+     [
+      "Salı",
+      "24"
+     ],
+     [
+      "Çarşamba",
+      "31"
+     ]
+    ]
+   },
+   "kanit": [
+    "t2"
+   ],
+   "kanitIpucu": "En büyük sayının olduğu satırı ara.",
+   "serit": "En büyük sayının satırı",
+   "soru": "Tabloya göre hangi gün en çok kitap alınmış?",
+   "secenekler": [
+    "Pazartesi",
+    "Salı",
+    "Çarşamba"
+   ],
+   "dogru": 2,
+   "ipucu": "Sayıları karşılaştır, en büyüğünü bul.",
+   "aciklama": "Çarşamba günü 31 kitap alınmış; en büyük sayı budur. (s. 97; tablo bizim)",
+   "kavram": "Tabloyu Okumak",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? En çok kitap alınan günü istiyor.",
+     "Anahtar kelime: en çok.",
+     "Kanıt: En büyük sayının olduğu satırı bul.",
+     "Şıkları ele: Her gün için sor: Bundan büyük bir sayı var mı?"
+    ]
+   }
+  },
+  {
+   "soru": "İstanbul'da 2022'de 2.084.519, 2023'te 5.184.788 kullanıcı var. Ne söyleyebiliriz?",
+   "secenekler": [
+    "Sayı yarıya inmiş.",
+    "Sayı iki katından fazla olmuş.",
+    "Sayı hiç değişmemiş."
+   ],
+   "dogru": 1,
+   "ipucu": "İki milyonun iki katı kaç eder, düşün.",
+   "aciklama": "2 milyonun iki katı 4 milyondur; 5 milyon bundan fazladır. (s. 97)",
+   "kavram": "Yıldan Yıla Değişim"
+  },
+  {
+   "metinBaslik": "Mahalle Kütüphanesi",
+   "metin": [
+    "Mahallemizin kütüphanesi geniş ve aydınlıktır.",
+    "Fakat saat 16.00'da kapandığı için okuldan sonra yetişemiyoruz.",
+    "Kitaplığında yeni romanlar da var.",
+    "Görevlisi bizi güler yüzle karşılar."
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Yolunda gitmeyen şeyi söyleyen cümleyi ara.",
+   "serit": "Yolunda gitmeyen durum",
+   "soru": "Bu metindeki problem nedir?",
+   "secenekler": [
+    "Kütüphanenin erken kapanması",
+    "Kütüphanenin küçük olması",
+    "Kitapların eski olması"
+   ],
+   "dogru": 0,
+   "ipucu": "Öğrencilerin işini zorlaştıran şeyi ara.",
+   "aciklama": "Kütüphane 16.00'da kapandığı için öğrenciler okuldan sonra yetişemiyor. (s. 96; metin bizim)",
+   "kavram": "Metinden Problem Çıkarmak",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Çözülmesi gereken durumu istiyor.",
+     "Anahtar kelime: problem.",
+     "Kanıt: Şikâyet bildiren cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin bundan şikâyet ediyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "“Ankara'da sayı azaldı çünkü insanlar e-kitaba geçti.” Bu cümlenin hangi kısmı tahmindir?",
+   "secenekler": [
+    "Ankara'da sayının azalması",
+    "Cümlenin tamamı",
+    "İnsanların e-kitaba geçmesi"
+   ],
+   "dogru": 2,
+   "ipucu": "Hangi bilgi tabloda sayı olarak var?",
+   "aciklama": "Azalma tabloda görülür; sebebi tabloda yazmaz. (s. 97)",
+   "kavram": "Tablonun Söylemediği"
+  },
+  {
+   "soru": "Bir okulda kitap okuyanların oranı 5. sınıfta %60, 6. sınıfta %50, 7. sınıfta %40. Hangi sonuç çıkar?",
+   "secenekler": [
+    "Sınıf büyüdükçe oran düşüyor.",
+    "Oran hep aynı kalıyor.",
+    "Sınıf büyüdükçe oran artıyor."
+   ],
+   "dogru": 0,
+   "ipucu": "Üç sayıyı sırayla oku.",
+   "aciklama": "%60, %50, %40: Sınıf büyüdükçe sayı küçülüyor. (s. 96; örnek bizim)",
+   "kavram": "Yaş Gruplarını Karşılaştırmak"
+  },
+  {
+   "soru": "“Maalesef Ankara’da sayı 2024’te azaldı.” Cümlenin nesnel olması için hangi söz çıkarılmalı?",
+   "secenekler": [
+    "2024’te",
+    "Maalesef",
+    "Ankara’da"
+   ],
+   "dogru": 1,
+   "ipucu": "Her sözü tek tek çıkarıp cümleyi yeniden oku.",
+   "aciklama": "“Maalesef” konuşanın üzüntüsünü gösterir. O çıkınca yalnız bilgi kalır. (s. 97; örnek bizim)",
+   "kavram": "Aynı Sayı, Farklı Yorum"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Metindeki Yüzdeler": {
+    "ara": {
+     "yer": "e",
+     "soru": "Okumayanların payını hangi parça söylüyor? Dokun.",
+     "cumle": "{Yüz kişiden} {+altmış dokuzu} {ders dışında} {kitap okumamış.}"
+    }
+   },
+   "Tabloyu Okumak": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi şehrin sayısından söz ediliyor? Dokun.",
+     "cumle": "{2024 yılında} {+Ankara’da} {1.008.906} {kullanıcı} vardı."
+    }
+   },
+   "Yıldan Yıla Değişim": {
+    "ara": {
+     "yer": "e",
+     "soru": "Azalma ne zaman olmuş? Dokun.",
+     "cumle": "{Ankara’nın kullanıcı sayısı} {2023’te arttı,} {+2024’te} {düştü.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Yaş ilerledikçe kitap okuma oranı {düşüyor|yükseliyor}."
+   },
+   {
+    "i": 3,
+    "c": "Tabloda satır ile sütunun {kesiştiği|başladığı} kutuya bakarız."
+   }
+  ]
+ }
+}
