@@ -72,10 +72,11 @@
     .replace(/\[\[(-?)(?:(\d+) )?([-−]?\d+)\/(-?\d+)\]\]/g, (m, sg, w, a, b) => `${sg ? "eksi " : ""}${w ? w + " tam " : ""}${b.replace("-", "eksi ")}'${BULUNMA(b.replace("-", ""))} ${a.replace(/[-−]/, "eksi ")}`)
     .replace(/\|([^|]{1,12})\|/g, "mutlak değer $1")
     .replace(/(^|[\s(=:,;])[-−](\d)/g, "$1eksi $2").replace(/(^|[\s(=:,;])\+(\d)/g, "$1artı $2")
-    .replace(/(\d)[\s\u00a0]?°C['’]un\b/g, "$1 derecenin").replace(/(\d)[\s\u00a0]?°C/g, "$1 derece").replace(/(\d)[\s\u00a0]m\b(?![²³])/g, "$1 metre").replace(/\s*→\s*/g, ", ")
+    .replace(/(\d)[\s\u00a0]?°C['’]un\b/g, "$1 derecenin").replace(/(\d)[\s\u00a0]?°C/g, "$1 derece").replace(/(\d)[\s\u00a0]m(?![A-Za-zÇĞİÖŞÜçğıöşü\d²³])/g, "$1 metre").replace(/\s*→\s*/g, ", ")
     .replace(/(^|[^a-zçğıöşü])br³/gi, "$1birimküp").replace(/(^|[^a-zçğıöşü])br²/gi, "$1birimkare").replace(/(\d[\s\u00a0]|kaç |· )br(?![a-zçğıöşü])/gi, "$1birim")   // 2. tema (17 Aralık 2026)
     .replace(/(^|[^a-zçğıöşü])(dm|cm|mm|m)([²³])/gi, (m, o, b, u) => o + BIRIM_SOZ[b.toLowerCase()] + (u === "³" ? "küp" : "kare")).replace(/(^|[^A-Za-zÇĞİÖŞÜçğıöşü])([dcm])L(?![A-Za-zÇĞİÖŞÜçğıöşü])/g, (m, o, b) => o + BIRIM_SOZ[b + "L"])
     .replace(/(\d[\s\u00a0]|kaç )L(?![A-Za-zÇĞİÖŞÜçğıöşü])/g, "$1litre").replace(/(^|[\s(])L(?=['’](?:den|ye|nin|yi)\b)/g, "$1litre").replace(/(\d[\s\u00a0]|kaç )dm(?![a-zçğıöşü²³])/g, "$1desimetre").replace(/(^|[\s(])dm(?=['’])/g, "$1desimetre")
+    .replace(/\s*≤\s*/g, " küçük veya eşittir ").replace(/\s*≥\s*/g, " büyük veya eşittir ").replace(/(küçük|büyük) veya eşittir (?=[.,;:”)])/g, "$1 veya eşittir")   // eşitsizlik (mat2 u8k9, 28 Aralık 2026)
     .replace(/\s<\s/g, " küçüktür ").replace(/\s>\s/g, " büyüktür ").replace(/\s=\s/g, " eşittir ")
     .replace(/(\d)\s[-−]\s/g, "$1 eksi ").replace(/(\d|\))\s\+\s/g, "$1 artı ").replace(/\s[×·]\s/g, " çarpı ").replace(/\s÷\s/g, " bölü ");
   // Tarayıcı sesi: cancel() ile hemen ardından speak() bazı tarayıcılarda (Edge doğal sesler, Chrome) yeni cümlenin ilk hecesini yutuyor
@@ -969,6 +970,7 @@
       bitis: "Harika! Bütün seviyeleri geçtin. Üs, parantez, çarp-böl, topla-çıkar: sırayı artık biliyorsun. Çok adımlı işlemler konusu seni bekliyor." }
   };
   let BC_SEV = BC_SEV_TOPLAMA, BC_KART = BC_KART_TOPLAMA, BC_ANLAT = null;
+  BC_TANIM.carpma2 = BC_TANIM.carpma;   // aynı beceri ikinci kez önerilir (mat2 u8k10; kaydı ayrı)
   const bcTanim = id => BC_TANIM[id] || BC_TANIM.toplama;
   const bcSec = id => { S.bc = bcBul(id); const t = bcTanim(S.bc && S.bc.id); BC_SEV = t.sev; BC_KART = t.kart; BC_ANLAT = t.anlat(); };
   const bcSi = no => Math.max(0, BC_SEV.findIndex(s => s.no === no));

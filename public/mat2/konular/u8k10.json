@@ -1,0 +1,271 @@
+{
+ "id": "u8k10",
+ "unite": "8. Tema: İşlemlerle Cebirsel Düşünme ve Değişimler",
+ "baslik": "Eşitsizlik Çözme",
+ "sayfalar": "s. 138–139, 141–142, 144",
+ "giris": "Eşitsizlikleri de denklem gibi çözeceğiz: iki tarafa aynı işlemi yaparak. Ama bir farkı var. Eksi sayıyla çarpınca ya da bölünce bir şey dönüyor. Bakalım ne?",
+ "kavramlar": [
+  {
+   "ad": "Ekle, Çıkar: Yön Aynı",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='46.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='26' fill='#f5f6fa'>2 &lt; 5</text><text x='60.0' y='70.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#ffa94d'>+3   +3</text><text x='60.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='26' fill='#f2c14e'>5 &lt; 8</text></svg>",
+   "aciklama": "İşaretin yönü, sivri ucun baktığı taraftır. İki tarafa aynı sayıyı ekler ya da iki taraftan aynı sayıyı çıkarırsak bu yön değişmez.",
+   "ek": "2 < 5 için iki tarafa 3 ekleyince 5 < 8 olur. Harfli bir terim eklemek ya da çıkarmak da yönü değiştirmez. (s. 141)",
+   "akilda": "Ekle, çıkar: yön aynı",
+   "soru": {
+    "soru": "x − 6 < 10 eşitsizliğinde iki tarafa 6 ekleyince hangisi olur?",
+    "secenekler": [
+     "x < 4",
+     "x > 16",
+     "x < 16"
+    ],
+    "dogru": 2,
+    "ipucu": "Toplama yapınca işaretin yönü ne oluyordu?",
+    "aciklama": "10 + 6 = 16, yön aynı: x < 16. (s. 141)"
+   }
+  },
+  {
+   "ad": "Artı Sayıyla Çarp, Böl",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='46.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='26' fill='#f5f6fa'>2 &lt; 5</text><text x='60.0' y='70.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#57d68d'>·2   ·2</text><text x='60.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='26' fill='#f2c14e'>4 &lt; 10</text></svg>",
+   "aciklama": "İki tarafı aynı artı sayıyla çarpar ya da bölersek işaretin yönü yine değişmez.",
+   "ek": "2 < 5 için iki tarafı 2 ile çarpınca 4 < 10 olur. (s. 141)",
+   "akilda": "Artı sayı: yön aynı",
+   "soru": {
+    "soru": "2x ≥ 8 ise hangisi doğrudur?",
+    "secenekler": [
+     "x ≥ 4",
+     "x ≤ 4",
+     "x ≥ 6"
+    ],
+    "dogru": 0,
+    "ipucu": "2x'ten x'e geçmek için iki tarafı hangi sayıya bölersin?",
+    "aciklama": "İki tarafı 2'ye böl, yön aynı: x ≥ 4. (s. 142)"
+   }
+  },
+  {
+   "ad": "Eksi Sayıyla Çarp, Böl",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='46.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='26' fill='#f5f6fa'>2 &lt; 5</text><text x='60.0' y='70.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#ff8f8f'>·(−1)   ·(−1)</text><text x='60.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='25' fill='#f2c14e'>−2 &gt; −5</text></svg>",
+   "aciklama": "İki tarafı aynı eksi sayıyla çarpar ya da bölersek işaretin yönü ters çevrilir.",
+   "ek": "2 < 5 için iki tarafı −1 ile çarpınca −2 > −5 olur. (s. 139, 141)",
+   "akilda": "Eksi sayı: yön döner",
+   "soru": {
+    "soru": "−x < 5 eşitsizliğinde iki tarafı −1 ile çarpınca hangisi olur?",
+    "secenekler": [
+     "x < −5",
+     "x > −5",
+     "x > 5"
+    ],
+    "dogru": 1,
+    "ipucu": "İki şeye bak: 5'in işareti ve eşitsizliğin yönü.",
+    "aciklama": "5 · (−1) = −5 olur, yön de döner: x > −5. (s. 142)"
+   }
+  },
+  {
+   "ad": "Eşitsizliği Çözme",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='38.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f5f6fa'>2x + 3 &lt; 15</text><text x='60.0' y='68.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f5f6fa'>2x &lt; 12</text><text x='60.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='25' fill='#f2c14e'>x &lt; 6</text></svg>",
+   "aciklama": "Denklemdeki sırayı kullan. Önce toplanan ya da çıkarılan sayıyı, sonra harfin önündeki çarpanı yok et.",
+   "ek": "2x + 3 < 15 için önce 3 çıkarırız, 2x < 12 kalır. Sonra 2'ye böleriz, x < 6 olur. Sonuç tek sayı değildir, 6'dan küçük bütün sayılardır. Bu sayıların hepsine aralık deriz. (s. 141)",
+   "akilda": "Denklem gibi çöz",
+   "cozum": {
+    "baslik": "Adım adım çöz",
+    "problem": "4c + 6 > 2 eşitsizliğini çözelim.",
+    "adimlar": [
+     {
+      "metin": "İki taraftan 6 çıkar.",
+      "islem": "4c > −4"
+     },
+     {
+      "metin": "4'e böl. 4 artı sayı, yön aynı.",
+      "islem": "c > −1"
+     },
+     {
+      "metin": "Bir sayı dene: c = 0.",
+      "islem": "0 + 6 > 2, doğru"
+     }
+    ],
+    "sonuc": "c > −1."
+   },
+   "soru": {
+    "soru": "2a + 5 ≥ 17 ise hangisi doğrudur?",
+    "secenekler": [
+     "a ≤ 6",
+     "a ≥ 11",
+     "a ≥ 6"
+    ],
+    "dogru": 2,
+    "ipucu": "Önce iki taraftan hangi sayıyı çıkarırsın?",
+    "aciklama": "2a ≥ 12, sonra a ≥ 6. (s. 141)"
+   }
+  },
+  {
+   "ad": "Harfin Önünde Eksi",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='46.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='23' fill='#f5f6fa'>−3x ≥ 9</text><text x='60.0' y='70.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#ff8f8f'>÷ (−3)</text><text x='60.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='25' fill='#f2c14e'>x ≤ −3</text></svg>",
+   "aciklama": "Harfin katsayısı eksiyse son adımda eksi sayıya böleriz. İşareti o adımda çeviririz.",
+   "ek": "5 − 3x ≥ 14 için 5 çıkarınca −3x ≥ 9 kalır. −3 sayısına bölüp işareti çevirince x ≤ −3 olur. (s. 141)",
+   "akilda": "Eksiye bölünce çevir",
+   "soru": {
+    "soru": "−2x > −6 ise hangisi doğrudur?",
+    "secenekler": [
+     "x < 3",
+     "x > 3",
+     "x < −3"
+    ],
+    "dogru": 0,
+    "ipucu": "Hangi sayıya bölüyorsun? Artı mı, eksi mi?",
+    "aciklama": "−6 ÷ (−2) = 3 eder. Eksi sayıya böldük, yön döndü: x < 3. (s. 141, 142)"
+   }
+  },
+  {
+   "ad": "Harfliler İki Taraftaysa",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='32.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>3 − x &lt; 3x + 15</text><rect x='12.0' y='48.0' width='44.0' height='26' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='34.0' y='65.3' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#1b2340'>x &gt; −3</text><rect x='64.0' y='48.0' width='44.0' height='26' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='86.0' y='65.3' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#1b2340'>−3 &lt; x</text><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f2c14e'>ikisi aynı</text></svg>",
+   "aciklama": "Harfli terimleri bir tarafta, sayıları öteki tarafta topla. Harfleri solda da toplasan sağda da toplasan sonuç aynıdır.",
+   "ek": "3 − x < 3x + 15 için iki tarafa x ekleyince 3 < 4x + 15 olur. İki taraftan 15 çıkarınca −12 < 4x kalır. 4'e bölünce −3 < x çıkar. Bu, x > −3 ile aynı şeyi söyler. (s. 144)",
+   "akilda": "Sol ya da sağ, sonuç aynı",
+   "soru": {
+    "soru": "−4 < x ile aynı anlama gelen hangisidir?",
+    "secenekler": [
+     "x < −4",
+     "x > −4",
+     "x > 4"
+    ],
+    "dogru": 1,
+    "ipucu": "İki yazıda da küçük olan hangisi: −4 sayısı mı, yoksa x mi?",
+    "aciklama": "x, −4 sayısından büyüktür: x > −4. (s. 144)"
+   }
+  },
+  {
+   "ad": "Bir Sayı Dene",
+   "renk": "#b7791f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='38.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>x &lt; 6</text><text x='60.0' y='70.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#57d68d'>5 → 13 &lt; 15 ✓</text><text x='60.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#ff8f8f'>7 → 17 &lt; 15 ✗</text></svg>",
+   "aciklama": "Bulduğun aralıktan bir sayı seç. Onu ilk eşitsizlikte harfin yerine yaz. Doğru çıkmıyorsa işaretin yönüne ve hesabına yeniden bak.",
+   "ek": "2x + 3 < 15 için x < 6 bulduk. 5'i dene: 13 < 15, doğru. 7'yi dene: 17 < 15, yanlış. (s. 141)",
+   "akilda": "Seç, yaz, bak",
+   "soru": {
+    "soru": "x < 8 bulduk. Denemek için aralığın içinden hangi sayıyı seçebiliriz?",
+    "secenekler": [
+     "8",
+     "10",
+     "5"
+    ],
+    "dogru": 2,
+    "ipucu": "Seçtiğin sayı x < 8 eşitsizliğine uymalı.",
+    "aciklama": "5 sayısı 8'den küçüktür. 8 ve 10 uymaz. (s. 141)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Aynı sayıyı ekler ya da çıkarırsan işaretin yönü değişmez.",
+  "Eksi sayıyla çarpar ya da bölersen işaretin yönünü çevir.",
+  "Denklemdeki sırayla çöz, harfi yalnız bırak.",
+  "x > 3 ile 3 < x aynı şeyi söyler.",
+  "Bulduğun aralıktan bir sayı seç, ilk eşitsizlikte dene."
+ ],
+ "sorular": [
+  {
+   "soru": "x + 9 ≤ 20 ise x'in alabileceği en büyük değer kaçtır?",
+   "cevap": "11",
+   "ipucu": "x yalnız kalsın. Sonra sınırın dâhil olup olmadığına bak.",
+   "aciklama": "x ≤ 11 çıkar. Sınır dâhil, en büyük değer 11. (s. 141, 142)",
+   "kavram": "Ekle, Çıkar: Yön Aynı",
+   "yardim": {
+    "adimlar": [
+     "İki taraftan aynı sayıyı çıkar.",
+     "İşaretin altında çizgi var mı?"
+    ]
+   }
+  },
+  {
+   "soru": "[[a/3]] > 4 ise hangisi doğrudur?",
+   "secenekler": [
+    "a > 12",
+    "a < 12",
+    "a < 7"
+   ],
+   "dogru": 0,
+   "ipucu": "a, 3'e bölünmüş. Tersini iki tarafa uygula.",
+   "aciklama": "İki tarafı 3 ile çarp. 3 artı sayı, yön aynı: a > 12. (s. 142)",
+   "kavram": "Artı Sayıyla Çarp, Böl"
+  },
+  {
+   "soru": "Ali −4x ≥ 20 için x ≥ −5 yazdı. Neyi unuttu?",
+   "secenekler": [
+    "20'yi −4'e bölmeyi",
+    "İşaretin yönünü çevirmeyi",
+    "x'i yalnız bırakmayı"
+   ],
+   "dogru": 1,
+   "ipucu": "Ali'nin hesabı doğru mu? Yön doğru mu? Ayrı ayrı bak.",
+   "aciklama": "20 ÷ (−4) = −5 doğru. Eksi sayıya böldü, yön dönmeliydi: x ≤ −5. (s. 141)",
+   "kavram": "Harfin Önünde Eksi"
+  },
+  {
+   "soru": "8 > 3 doğrudur. İki tarafı −2 ile çarpınca hangisi doğru olur?",
+   "secenekler": [
+    "−16 > −6",
+    "16 < 6",
+    "−16 < −6"
+   ],
+   "dogru": 2,
+   "ipucu": "Çarpımları sayı doğrusunda düşün. Hangisi daha solda?",
+   "aciklama": "−16 daha solda, yani küçük. Yön döndü: −16 < −6. (s. 138, 139)",
+   "kavram": "Eksi Sayıyla Çarp, Böl"
+  },
+  {
+   "soru": "5x − 2 < 28 ise x'in alabileceği en büyük tam sayı kaçtır?",
+   "cevap": "5",
+   "ipucu": "Önce çöz. Sonra sınırın dâhil olup olmadığına bak.",
+   "aciklama": "5x < 30, x < 6 çıkar. 6 dâhil değil, en büyük tam sayı 5. (s. 141)",
+   "kavram": "Eşitsizliği Çözme",
+   "yardim": {
+    "adimlar": [
+     "İki tarafa 2 ekle, sonra 5'e böl.",
+     "Çıkan sınırın kendisi olur mu?"
+    ]
+   }
+  },
+  {
+   "soru": "7 − 3k ≤ 1 ise hangisi doğrudur?",
+   "secenekler": [
+    "k ≤ 2",
+    "k ≥ 2",
+    "k ≤ −2"
+   ],
+   "dogru": 1,
+   "ipucu": "Önce 7'yi yok et. Kalan çarpanın işareti ne?",
+   "aciklama": "−3k ≤ −6 kalır. Eksi 3'e bölünce yön döner: k ≥ 2. (s. 141)",
+   "kavram": "Harfin Önünde Eksi"
+  },
+  {
+   "soru": "7x + 1 > 2x − 9 ise hangisi doğrudur?",
+   "secenekler": [
+    "x > −2",
+    "x < −2",
+    "x > 2"
+   ],
+   "dogru": 0,
+   "ipucu": "x'li terimleri solda, sayıları sağda topla.",
+   "aciklama": "5x > −10, x > −2. (s. 144)",
+   "kavram": "Harfliler İki Taraftaysa"
+  },
+  {
+   "soru": "3x − 2 > 10 için x > 4 bulundu. İlk eşitsizlikte x yerine 4 yazınca ne anlarız?",
+   "secenekler": [
+    "10 > 10 doğru, 4 de olur.",
+    "12 > 10 doğru, 4 de olur.",
+    "10 > 10 yanlış, 4 olmaz."
+   ],
+   "dogru": 2,
+   "ipucu": "3 · 4 − 2 işlemini yap. Sonra 10 ile karşılaştır.",
+   "aciklama": "3 · 4 − 2 = 10 eder. 10 sayısı 10'dan büyük değildir. Sınır dâhil değil. (s. 141)",
+   "kavram": "Bir Sayı Dene"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

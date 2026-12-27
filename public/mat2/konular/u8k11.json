@@ -1,0 +1,299 @@
+{
+ "id": "u8k11",
+ "unite": "8. Tema: İşlemlerle Cebirsel Düşünme ve Değişimler",
+ "baslik": "Eşitsizlik Problemleri",
+ "sayfalar": "s. 140–143, 145, 149",
+ "giris": "Param yeter mi? En fazla kaç oyun oynarım? Hangi salon daha ucuz? Bu soruların cevabı tek sayı değil, bir aralıktır. Şimdi eşitsizlikle problem çözeceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Harf Ver, Yaz, Çöz, Yorumla",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='10.0' width='92.0' height='22' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='60.0' y='25.7' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#1b2340'>1. harf ver</text><rect x='14.0' y='36.0' width='92.0' height='22' rx='6' fill='#c3a6ff' stroke='#1b2340' stroke-width='1.8'/><text x='60.0' y='51.7' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#1b2340'>2. yaz</text><rect x='14.0' y='62.0' width='92.0' height='22' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='60.0' y='77.7' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#1b2340'>3. çöz</text><rect x='14.0' y='88.0' width='92.0' height='22' rx='6' fill='#57d68d' stroke='#1b2340' stroke-width='1.8'/><text x='60.0' y='103.7' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#1b2340'>4. yorumla</text></svg>",
+   "aciklama": "Dört adım var: Bilinmeyene harf ver. Eşitsizliği yaz. Çöz. Sonucun ne anlattığını sözle söyle.",
+   "ek": "800 TL ile 380 TL'lik tangram, 150 TL'lik bileklik ve x TL'lik kalem alındı, para arttı: 530 + x < 800 olur. Buradan x < 270 çıkar. Kalem 270 TL'den ucuz. (s. 140)",
+   "akilda": "Harf, eşitsizlik, çöz, söyle",
+   "soru": {
+    "soru": "Bir topun fiyatı t TL. Eşitsizliği çözünce t > 90 çıktı. Bu sonuç ne anlatır?",
+    "secenekler": [
+     "Top 90 TL'dir.",
+     "Top 90 TL'den pahalıdır.",
+     "Top en fazla 90 TL'dir."
+    ],
+    "dogru": 1,
+    "ipucu": "İşareti sözle oku. t neyin yerine yazılmıştı?",
+    "aciklama": "t büyüktür 90 demek, topun fiyatı 90 TL'den fazla demektir. (s. 140)"
+   }
+  },
+  {
+   "ad": "Yetti mi, Arttı mı?",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='34.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#57d68d'>yetti: ≤</text><text x='60.0' y='66.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#6fb3ff'>arttı: &lt;</text><text x='60.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#ff8f8f'>yetmedi: &gt;</text></svg>",
+   "aciklama": "“Para yetti” ise tutar paradan küçük ya da paraya eşittir. “Para arttı” ise tutar paradan küçüktür. “Yetmedi” ise tutar paradan büyüktür.",
+   "ek": "Tutar T, para P olsun. Yettiyse T ≤ P olur. Arttıysa T < P, yetmediyse T > P olur. (s. 140, 141)",
+   "akilda": "Yetti: tam da olabilir",
+   "soru": {
+    "soru": "Gizem'in 960 TL'si, tanesi y TL olan 3 çizgi romana yetmedi. Hangisi doğrudur?",
+    "secenekler": [
+     "3y > 960",
+     "3y < 960",
+     "3y = 960"
+    ],
+    "dogru": 0,
+    "ipucu": "Yetmediyse tutar mı büyük, para mı?",
+    "aciklama": "Tutar 3y, paradan büyük: 3y > 960. (s. 140)"
+   }
+  },
+  {
+   "ad": "En Büyük, En Küçük Değer",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='46.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='23' fill='#f5f6fa'>a &gt; 350</text><text x='60.0' y='74.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f2c14e'>en küçük</text><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='26' fill='#f2c14e'>351</text></svg>",
+   "aciklama": "Soru en büyük ya da en küçük değeri istiyorsa önce sınırı bul. Sınır dâhilse cevap odur. Dâhil değilse eşitsizliğe uyan en yakın tam sayıyı al.",
+   "ek": "İki kardeş a TL'lik oyunu paylaştı, her biri 175 TL'den fazla ödedi. [[a/2]] > 175, a > 350 olur. En küçük doğal sayı 351. (s. 141)",
+   "akilda": "Sınır dâhil mi, bak",
+   "soru": {
+    "soru": "Bir tişörtün fiyatı z ≤ 465 TL çıktı. Tişört en fazla kaç TL olabilir?",
+    "cevap": "465",
+    "ipucu": "İşaretin altındaki çizgi ne anlatıyordu?",
+    "aciklama": "Sınır dâhil: En fazla 465 TL. (s. 141)",
+    "birim": "TL",
+    "yardim": {
+     "adimlar": [
+      "z yerine sınırdaki sayıyı yaz.",
+      "Eşitsizlik doğru mu?"
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Adet Tam Sayıdır",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='40.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#f5f6fa'>x ≤ 6,3...</text><circle cx='20' cy='64' r='6' fill='#57d68d'/><circle cx='36' cy='64' r='6' fill='#57d68d'/><circle cx='52' cy='64' r='6' fill='#57d68d'/><circle cx='68' cy='64' r='6' fill='#57d68d'/><circle cx='84' cy='64' r='6' fill='#57d68d'/><circle cx='100' cy='64' r='6' fill='#57d68d'/><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#f2c14e'>6 oyun</text></svg>",
+   "aciklama": "Oyun, bilet ya da kişi sayısı kesirli olmaz. Sonuç virgüllü çıkarsa aralığın içinde kalan en yakın tam sayıyı al.",
+   "ek": "Giriş 75, bir oyun 90 TL, para 650 TL: 75 + 90x ≤ 650 olur. Buradan x en çok 6,3... çıkar, yani 6 oyun. (s. 149)",
+   "akilda": "Aralıkta kalan tam sayı",
+   "cozum": {
+    "baslik": "Kaç bilet?",
+    "problem": "50 TL param var. Yol 8 TL, bir bilet 12 TL. En fazla kaç bilet alırım?",
+    "adimlar": [
+     {
+      "metin": "Bilet sayısına x de.",
+      "islem": "8 + 12x ≤ 50"
+     },
+     {
+      "metin": "8 çıkar.",
+      "islem": "12x ≤ 42"
+     },
+     {
+      "metin": "12'ye böl.",
+      "islem": "x ≤ 3,5"
+     },
+     {
+      "metin": "Bilet sayısı tam sayıdır.",
+      "islem": "3"
+     }
+    ],
+    "sonuc": "En fazla 3 bilet. Kontrol: 8 + 36 = 44 TL yeter, 4 bilet için 56 TL gerekir."
+   },
+   "soru": {
+    "soru": "Kaç çorap almalıyız sorusunda x ≥ 4,2 çıktı. En az kaç çorap alınır?",
+    "cevap": "5",
+    "ipucu": "4 çorap bu koşula uyuyor mu?",
+    "aciklama": "4 sayısı 4,2'den küçük, uymaz. En az 5 çorap. (s. 142, 149)",
+    "yardim": {
+     "adimlar": [
+      "x kesirli olabilir mi?",
+      "4,2'den büyük ilk tam sayıyı ara."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "İki Seçeneği Karşılaştır",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='10.0' y='22.0' width='100.0' height='28' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='60.0' y='40.7' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#1b2340'>5000 + 2000x</text><text x='60.0' y='72.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='26' fill='#f5f6fa'>&lt;</text><rect x='10.0' y='82.0' width='100.0' height='28' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='60.0' y='101.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>3000x</text></svg>",
+   "aciklama": "Her seçeneğin tutarını aynı harfle yaz. Daha ucuz olmasını istediğini küçük tarafa koy ve çöz.",
+   "ek": "Birinci salonda kayıt 5000 TL, ay 2000 TL. İkincide kayıt yok, ay 3000 TL. x ayda birinci ucuzsa 5000 + 2000x < 3000x, buradan x > 5 çıkar. Yani 5 aydan uzun gidersen birinci salon ucuzdur. (s. 145)",
+   "akilda": "İki tutar, tek eşitsizlik",
+   "soru": {
+    "soru": "Aynı salonlarda 5 ay kalan biri ne öder?",
+    "secenekler": [
+     "Birincide daha az öder.",
+     "İkincide daha az öder.",
+     "İkisinde de aynı parayı öder."
+    ],
+    "dogru": 2,
+    "ipucu": "x yerine 5 yaz ve iki tutarı hesapla.",
+    "aciklama": "5000 + 10 000 = 15 000 ve 3000 · 5 = 15 000. (s. 145)"
+   }
+  },
+  {
+   "ad": "Her Zaman mı, Hiç mi?",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='32.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#f5f6fa'>5 &lt; 3</text><text x='60.0' y='54.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#ff8f8f'>hiçbir x</text><text x='60.0' y='84.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#f5f6fa'>3 &lt; 5</text><text x='60.0' y='106.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#57d68d'>her x</text></svg>",
+   "aciklama": "Harfler yok olursa geriye yalnız sayılar kalır. Kalan doğruysa her değer olur. Yanlışsa hiçbir değer olmaz.",
+   "ek": "5000 + 2000x < 3500 + 2000x için iki taraftan 2000x çıkarınca 5000 < 3500 kalır. Bu yanlış, hiçbir x olmaz. (s. 145)",
+   "akilda": "Kalan doğru mu, bak",
+   "soru": {
+    "soru": "x + 1 < x + 6 eşitsizliğini hangi değerler sağlar?",
+    "secenekler": [
+     "Hiçbir değer",
+     "Her değer",
+     "Yalnız 5"
+    ],
+    "dogru": 1,
+    "ipucu": "İki taraftan x çıkar. Kalan doğru mu?",
+    "aciklama": "1 < 6 kalır, bu hep doğrudur. (s. 145)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Harf ver, eşitsizliği yaz, çöz, sonucu sözle söyle.",
+  "Para yettiyse tutar paraya eşit de olabilir.",
+  "En büyük ya da en küçük değerde sınırın dâhil olup olmadığına bak.",
+  "Oyun, bilet, kişi sayısı tam sayı olmalıdır.",
+  "İki seçeneği aynı harfle yaz, sonra karşılaştır.",
+  "Harfler yok olunca kalan yanlışsa hiçbir değer olmaz."
+ ],
+ "sorular": [
+  {
+   "soru": "Görseldeki lunaparka 250 TL ile gidiyorsun. Girişten sonra en fazla kaç oyun oynayabilirsin?",
+   "cevap": "4",
+   "ipucu": "Oyun sayısına x de. Toplam tutar parayı geçmesin.",
+   "aciklama": "60 + 40x ≤ 250, buradan x ≤ 4,75 çıkar. En fazla 4 oyun. (s. 149)",
+   "kavram": "Adet Tam Sayıdır",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Lunapark tabelası: giriş 60 TL, bir oyun 40 TL'><rect width='300' height='180' rx='16' fill='#1b2340'/><rect x='46' y='24' width='208' height='124' rx='12' fill='#ffa94d'/><text x='150.0' y='54.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#1b2340'>LUNAPARK</text><text x='150.0' y='92.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#1b2340'>Giriş: 60 TL</text><text x='150.0' y='126.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#1b2340'>1 oyun: 40 TL</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "Girişten sonra kaç TL kalır?",
+     "Çıkan sayı virgüllü. Oyun sayısı nasıl olmalı?"
+    ]
+   }
+  },
+  {
+   "soru": "Asansör en fazla 690 kilogram taşıyor. Dört kişi toplam 250 kilogram. Yanlarında üç eş cihaz var. Bir cihaz en fazla kaç kilogram olabilir? Doğal sayı olarak yaz.",
+   "cevap": "146",
+   "ipucu": "Cihaza c de. İnsanlar ve üç cihaz sınırı geçmesin.",
+   "aciklama": "250 + 3c ≤ 690, 3c ≤ 440, c ≤ 146,6... olur. En büyük doğal sayı 146. (s. 142)",
+   "kavram": "En Büyük, En Küçük Değer",
+   "birim": "kg",
+   "yardim": {
+    "adimlar": [
+     "Cihazlara kaç kilogram kalıyor?",
+     "Kalanı 3'e böl. Virgüllü çıkarsa yukarı yuvarlamak sınırı aşar mı?"
+    ]
+   }
+  },
+  {
+   "soru": "500 TL ve üzeri alışverişte kargo ücretsiz. Sepette 305 TL'lik tişört var. Bir çorap 65 TL. Kargo ödememek için en az kaç çorap alınmalı?",
+   "cevap": "3",
+   "ipucu": "Çorap sayısına x de. Toplam 500 olabilir mi, daha az olabilir mi?",
+   "aciklama": "305 + 65x ≥ 500, 65x ≥ 195, buradan x ≥ 3 çıkar. En az 3 çorap. (s. 142)",
+   "kavram": "Harf Ver, Yaz, Çöz, Yorumla",
+   "yardim": {
+    "adimlar": [
+     "500 TL'ye kaç TL eksik?",
+     "Bu eksik kaç çorapla kapanır?"
+    ]
+   }
+  },
+  {
+   "soru": "Miraç'ın 1400 TL'si var. 470 TL'lik ürün ve tanesi z TL olan iki tişört aldı. Parası yetti. Bu durumu hangisi anlatır?",
+   "secenekler": [
+    "470 + 2z > 1400",
+    "470 + z ≤ 1400",
+    "470 + 2z ≤ 1400"
+   ],
+   "dogru": 2,
+   "ipucu": "Toplam tutarı yaz. “Yetti” ne demekti?",
+   "aciklama": "Tutar 470 + 2z. Yetti: 1400'ü geçmiyor. (s. 141)",
+   "kavram": "Yetti mi, Arttı mı?"
+  },
+  {
+   "soru": "Birinci internet paketi 300 TL kurulum ve ayda 100 TL. İkincide kurulum yok, ayda 150 TL. Birinci paket ne zaman daha ucuzdur?",
+   "secenekler": [
+    "6 aydan uzun kullanınca",
+    "6 aydan kısa kullanınca",
+    "Tam 6 ay kullanınca"
+   ],
+   "dogru": 0,
+   "ipucu": "Ay sayısına x de. Birinciyi küçük tarafa yaz.",
+   "aciklama": "300 + 100x < 150x, 300 < 50x, x > 6. (s. 145)",
+   "kavram": "İki Seçeneği Karşılaştır"
+  },
+  {
+   "soru": "Bir mağaza kulaklığı 3x + 40 TL'ye alıp 5x − 20 TL'ye satıyor ve kâr ediyor. Hangisi doğrudur?",
+   "secenekler": [
+    "x < 30",
+    "x > 30",
+    "x < 10"
+   ],
+   "dogru": 1,
+   "ipucu": "Kâr varsa hangi fiyat daha büyük: alış mı, satış mı?",
+   "aciklama": "5x − 20 > 3x + 40, 2x > 60, x > 30. (s. 143)",
+   "kavram": "İki Seçeneği Karşılaştır"
+  },
+  {
+   "soru": "2x + 9 < 2x + 4 eşitsizliğini hangi değerler sağlar?",
+   "secenekler": [
+    "Her değer",
+    "Yalnız 0",
+    "Hiçbir değer"
+   ],
+   "dogru": 2,
+   "ipucu": "İki taraftan 2x çıkar. Ne kaldı?",
+   "aciklama": "9 < 4 kalır, bu yanlıştır. (s. 145)",
+   "kavram": "Her Zaman mı, Hiç mi?"
+  },
+  {
+   "soru": "Görseldeki karenin bir kenarı 20 − 2x birim. Çevresi 32 birimden büyük. x'in alabileceği en büyük tam sayı kaçtır?",
+   "cevap": "5",
+   "ipucu": "Çevre 32'den büyükse bir kenar kaçtan büyüktür?",
+   "aciklama": "32'yi 4'e bölünce 8 eder, bir kenar 8'den büyük. 20 − 2x > 8, −2x > −12, buradan x < 6 çıkar. En büyük tam sayı 5. (s. 149)",
+   "kavram": "En Büyük, En Küçük Değer",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Bir kenarı 20 eksi 2x birim olan kare'><rect width='300' height='180' rx='16' fill='#1b2340'/><rect x='94' y='22' width='112' height='112' fill='#6fb3ff' fill-opacity='.3' stroke='#f5f6fa' stroke-width='4'/><text x='150.0' y='164.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='23' fill='#f2c14e'>20 − 2x</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "Bir kenar 8'den büyük: 20 − 2x > 8.",
+     "−2'ye bölerken işaretin yönüne ne olur?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Yetti mi, Arttı mı?": {
+    "ara": {
+     "yer": "e",
+     "soru": "Para tam denk gelebilir, hangisinde? Dokun.",
+     "cumle": "Tutar t, para 100 lira: {t < 100} · {+t ≤ 100} · {t > 100}"
+    }
+   },
+   "Adet Tam Sayıdır": {
+    "ara": {
+     "yer": "e",
+     "soru": "En fazla kaç kişi binebilir? Dokun.",
+     "cumle": "Kişi sayısı k ≤ 7,8 çıktı: {+7} · {7,8} · {8}"
+    }
+   },
+   "Her Zaman mı, Hiç mi?": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangisi kalırsa her değer olur? Dokun.",
+     "cumle": "Harfler gitti: {9 < 2} · {4 < 4} · {+2 < 9}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Para yettiyse tutar paraya eşit de {olabilir|olamaz}."
+   },
+   {
+    "i": 3,
+    "c": "Oyun, bilet, kişi sayısı {tam|kesirli} sayı olmalıdır."
+   }
+  ]
+ }
+}

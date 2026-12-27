@@ -1,0 +1,313 @@
+{
+ "id": "u8k9",
+ "unite": "8. Tema: İşlemlerle Cebirsel Düşünme ve Değişimler",
+ "baslik": "Eşitsizlik Yazma",
+ "sayfalar": "s. 131–137",
+ "giris": "Denklemde iki taraf eşittir. Hayatta ise çoğu zaman “en az”, “en fazla”, “geçmez” deriz. Bu sözleri matematik işaretleriyle yazmayı öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Eşitsizlik",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='36.0' y='50.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='40' fill='#6fb3ff'>&lt;</text><text x='84.0' y='50.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='40' fill='#ffa94d'>&gt;</text><text x='36.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='40' fill='#6fb3ff'>≤</text><text x='84.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='40' fill='#ffa94d'>≥</text></svg>",
+   "aciklama": "İki tarafı küçük ya da büyük diye karşılaştıran ifadeye eşitsizlik denir. Arada küçüktür ya da büyüktür gibi bir işaret bulunur.",
+   "ek": "Yüzmede birinci olan Kerem 48 saniyede bitirdi. İkinci olan Selin'in süresine x dersek x > 48 olur. (s. 131, 133)",
+   "akilda": "Eşit değil, karşılaştır",
+   "soru": {
+    "soru": "Hangisi bir eşitsizliktir?",
+    "secenekler": [
+     "x + 4 = 9",
+     "x > 4",
+     "x + 4"
+    ],
+    "dogru": 1,
+    "ipucu": "Hangi yazı iki tarafı küçük ya da büyük diye karşılaştırıyor?",
+    "aciklama": "x > 4 ifadesinde büyüktür işareti var. (s. 133)"
+   }
+  },
+  {
+   "ad": "Küçüktür, Büyüktür",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='46.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='28' fill='#f5f6fa'>b &lt; 7</text><path d='M12,84 H100' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><polygon points='109,84 98,79 98,89' fill='#f5f6fa'/><path d='M62,84 H14' stroke='#f2c14e' stroke-width='6' stroke-linecap='round'/><circle cx='68' cy='84' r='6.5' fill='#1b2340' stroke='#f2c14e' stroke-width='3'/><text x='68.0' y='110.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f5f6fa'>7</text></svg>",
+   "aciklama": "İşaretin açık ağzı büyük sayıya, sivri ucu küçük sayıya bakar. Karşılaştırdığımız sayıya sınır deriz. Bu iki işarette sınır dâhil değildir.",
+   "ek": "b < 7 demek, b sayısı 7'den küçük demektir. 6 olur, 6,9 olur, 7 olmaz. (s. 133)",
+   "akilda": "Sınır dâhil değil",
+   "soru": {
+    "soru": "x < 12 ise x hangisi olabilir?",
+    "secenekler": [
+     "12",
+     "13",
+     "11,5"
+    ],
+    "dogru": 2,
+    "ipucu": "12'nin kendisi 12'den küçük mü?",
+    "aciklama": "11,5 sayısı 12'den küçüktür. 12 ise 12'den küçük değildir. (s. 133)"
+   }
+  },
+  {
+   "ad": "Eşit de Olabilir",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='46.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='28' fill='#f5f6fa'>b ≤ 7</text><path d='M12,84 H100' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><polygon points='109,84 98,79 98,89' fill='#f5f6fa'/><path d='M62,84 H14' stroke='#f2c14e' stroke-width='6' stroke-linecap='round'/><circle cx='68' cy='84' r='6.5' fill='#f2c14e' stroke='#f2c14e' stroke-width='3'/><text x='68.0' y='110.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f5f6fa'>7</text></svg>",
+   "aciklama": "Küçüktür ya da büyüktür işaretinin altına çizgi gelirse “eşit de olabilir” demektir. O zaman sınırdaki sayı da dâhildir.",
+   "ek": "b ≤ 7 demek, b sayısı 7 olabilir ya da 7'den küçük olabilir. Takdir belgesi için ortalama 85 ve üzeri olmalı: x ≥ 85. (s. 132, 133)",
+   "akilda": "Çizgi varsa sınır dâhil",
+   "soru": {
+    "soru": "Takdir belgesi için x ≥ 85 olmalı. Ortalaması tam 85 olan Nisan takdir alır mı?",
+    "secenekler": [
+     "Evet, 85 de dâhil.",
+     "Hayır, en az 86 olmalı.",
+     "Hayır, 85'ten büyük olmalı."
+    ],
+    "dogru": 0,
+    "ipucu": "İşaretin altında çizgi var mı? O çizgi ne anlatıyordu?",
+    "aciklama": "Büyük veya eşittir: 85 de olur. (s. 132)"
+   }
+  },
+  {
+   "ad": "En Az, En Fazla",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='32.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#6fb3ff'>en az 70</text><text x='60.0' y='56.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#f5f6fa'>x ≥ 70</text><text x='60.0' y='84.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#ffa94d'>en fazla 70</text><text x='60.0' y='108.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#f5f6fa'>x ≤ 70</text></svg>",
+   "aciklama": "“En az 5” dersek sayı 5 ya da daha büyük olabilir. “En fazla 5” dersek sayı 5 ya da daha küçük olabilir.",
+   "ek": "En az 1000 takipçi gerekiyorsa t ≥ 1000 yazarız. Tünelde hız en fazla 70 ise h ≤ 70 yazarız. (s. 133)",
+   "akilda": "En az: ≥, en fazla: ≤",
+   "soru": {
+    "soru": "Asansöre en fazla 8 kişi binebiliyor. Kişi sayısı k ise hangisi doğrudur?",
+    "secenekler": [
+     "k ≥ 8",
+     "k ≤ 8",
+     "k < 8"
+    ],
+    "dogru": 1,
+    "ipucu": "8 kişi binebilir mi? 9 kişi binebilir mi?",
+    "aciklama": "8 olabilir ya da daha az: k ≤ 8. (s. 133, 134)"
+   }
+  },
+  {
+   "ad": "Geçmez, Az Değil",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='32.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#ffa94d'>geçmez</text><text x='60.0' y='56.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='26' fill='#f5f6fa'>≤</text><text x='60.0' y='84.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#6fb3ff'>az değil</text><text x='60.0' y='109.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='26' fill='#f5f6fa'>≥</text></svg>",
+   "aciklama": "“Geçmez” sözü “en fazla” ile aynıdır. “Az değildir” sözü “en az” ile aynıdır. Emin olmak için sınırdaki sayıyı dene.",
+   "ek": "“Yük 630 kilogramı geçmemeli” için x ≤ 630 yazarız. “Yük 630 kilogramdan az olmalı” için x < 630 yazarız. (s. 134)",
+   "akilda": "Sınırdaki sayıyı dene",
+   "soru": {
+    "soru": "“Oy kullananın yaşı 18'den az değildir.” Yaş y ise hangisi doğrudur?",
+    "secenekler": [
+     "y < 18",
+     "y > 18",
+     "y ≥ 18"
+    ],
+    "dogru": 2,
+    "ipucu": "18 yaşında biri bu söze uyuyor mu?",
+    "aciklama": "18 olabilir ya da daha büyük: y ≥ 18. (s. 134)"
+   }
+  },
+  {
+   "ad": "İki Sınır Arası",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='44.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f5f6fa'>48 &lt; x &lt; 53</text><path d='M12,82 H100' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><polygon points='109,82 98,77 98,87' fill='#f5f6fa'/><path d='M36,82 H76' stroke='#f2c14e' stroke-width='6'/><circle cx='32' cy='82' r='6.5' fill='#1b2340' stroke='#f2c14e' stroke-width='3'/><circle cx='80' cy='82' r='6.5' fill='#1b2340' stroke='#f2c14e' stroke-width='3'/><text x='32.0' y='108.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>48</text><text x='80.0' y='108.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>53</text></svg>",
+   "aciklama": "Bir sayının hem alt hem üst sınırı varsa iki işareti birlikte yazarız. Harf ortada durur.",
+   "ek": "Selin 48 saniyeden sonra, 53 saniyeden önce bitirdi: 48 < x < 53 olur. Teşekkür belgesi için 70 olur ama 85 olmaz: 70 ≤ y < 85. (s. 131, 132)",
+   "akilda": "Alt sınır, harf, üst sınır",
+   "soru": {
+    "soru": "Bir oyuncak en az 3, en fazla 9 yaş için. Yaş y ise hangisi doğrudur?",
+    "secenekler": [
+     "3 ≤ y ≤ 9",
+     "3 < y < 9",
+     "9 ≤ y ≤ 3"
+    ],
+    "dogru": 0,
+    "ipucu": "3 yaşında bir çocuk oynayabilir mi? 9 yaşındaki?",
+    "aciklama": "İki sınır da dâhil: 3 ≤ y ≤ 9. (s. 134)"
+   }
+  },
+  {
+   "ad": "Durumu Eşitsizliğe Çevirme",
+   "renk": "#b7791f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12.0' y='20.0' width='40.0' height='28' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='32.0' y='39.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>200</text><rect x='56.0' y='20.0' width='52.0' height='28' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='82.0' y='39.8' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#1b2340'>3x</text><text x='60.0' y='74.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f5f6fa'>200 + 3x</text><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#f2c14e'>≤ 700</text></svg>",
+   "aciklama": "Önce toplam miktarı harfli ifadeyle yaz. Sonra onu sınırla karşılaştır.",
+   "ek": "200 kalorilik fasulye ve 3 dilim ekmek yendi. Bir dilim x kalori. Toplam 700 kaloriyi geçmedi: 200 + 3x ≤ 700. (s. 136)",
+   "akilda": "Toplamı yaz, sınırla karşılaştır",
+   "cozum": {
+    "baslik": "Adım adım yaz",
+    "problem": "120 kişilik restoranda 45 kişi var. Her birinde x kişi olan 6 grup geldi. Restoran tam dolmadı.",
+    "adimlar": [
+     {
+      "metin": "Gelenleri yaz.",
+      "islem": "6x"
+     },
+     {
+      "metin": "Toplam kişiyi yaz.",
+      "islem": "45 + 6x"
+     },
+     {
+      "metin": "“Tam dolmadı” ne demek?",
+      "islem": "120'den az"
+     },
+     {
+      "metin": "Karşılaştır.",
+      "islem": "45 + 6x < 120"
+     }
+    ],
+    "sonuc": "Eşitsizlik: 45 + 6x < 120."
+   },
+   "soru": {
+    "soru": "1500 TL, eş fiyatlı 12 kitabın hepsini almaya yetti. Bir kitap x TL. Bu durumu hangisi anlatır?",
+    "secenekler": [
+     "x + 12 ≤ 1500",
+     "12x ≤ 1500",
+     "12x > 1500"
+    ],
+    "dogru": 1,
+    "ipucu": "12 kitabın toplam fiyatını yaz. Para yettiyse toplam 1500'ü geçer mi?",
+    "aciklama": "Toplam 12x TL ve 1500 TL'yi geçmiyor. (s. 137)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Eşitsizlik, iki tarafı küçük ya da büyük diye karşılaştırır.",
+  "İşaretin altında çizgi yoksa sınırdaki sayı dâhil değildir.",
+  "İşaretin altında çizgi varsa sınırdaki sayı da dâhildir.",
+  "“En az” büyük veya eşittir, “en fazla” küçük veya eşittir demektir.",
+  "Sözden emin değilsen sınırdaki sayıyı dene.",
+  "Önce toplamı yaz, sonra sınırla karşılaştır."
+ ],
+ "sorular": [
+  {
+   "soru": "Görseldeki levha, izin verilen en yüksek hızı gösteriyor. Kurala uyan aracın hızı h ise hangisi doğrudur?",
+   "secenekler": [
+    "h ≥ 50",
+    "h = 50",
+    "h ≤ 50"
+   ],
+   "dogru": 2,
+   "ipucu": "Saatte tam 50 kilometre hızla gitmek serbest mi? Peki 40?",
+   "aciklama": "En fazla 50: 50 olur, daha azı da olur. (s. 133)",
+   "kavram": "En Az, En Fazla",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Üzerinde 50 yazan yuvarlak hız levhası'><rect width='300' height='180' rx='16' fill='#1b2340'/><circle cx='150' cy='90' r='68' fill='#ffffff' stroke='#e03131' stroke-width='16'/><text x='150.0' y='111.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='58' fill='#1b2340'>50</text></svg>"
+  },
+  {
+   "soru": "x > 9 ise x'in alabileceği en küçük tam sayı kaçtır?",
+   "cevap": "10",
+   "ipucu": "9'un kendisi olur mu? İşaretin altına bak.",
+   "aciklama": "9 dâhil değil. 9'dan büyük ilk tam sayı 10. (s. 133)",
+   "kavram": "Küçüktür, Büyüktür",
+   "yardim": {
+    "adimlar": [
+     "9 yazınca doğru oluyor mu?",
+     "Sayı doğrusunda bir sağa geç."
+    ]
+   }
+  },
+  {
+   "soru": "k ≤ 14 ise k'nin alabileceği en büyük tam sayı kaçtır?",
+   "cevap": "14",
+   "ipucu": "Sınırdaki sayı dâhil mi? İşaretin altına bak.",
+   "aciklama": "Altında çizgi var, sınırdaki sayı da olur: 14. (s. 133)",
+   "kavram": "Eşit de Olabilir",
+   "yardim": {
+    "adimlar": [
+     "Bu işaret nasıl okunur?",
+     "k yerine sınırdaki sayıyı yazıp dene."
+    ]
+   }
+  },
+  {
+   "soru": "“Bavul 23 kilogramın üzerinde olamaz.” Bavulun kütlesi b kilogram ise hangisi doğrudur?",
+   "secenekler": [
+    "b ≤ 23",
+    "b < 23",
+    "b ≥ 23"
+   ],
+   "dogru": 0,
+   "ipucu": "Tam 23 kilogramlık bir bavul bu kurala uyar mı?",
+   "aciklama": "Üzerinde olamaz: 23 olabilir ya da daha az. (s. 134)",
+   "kavram": "Geçmez, Az Değil"
+  },
+  {
+   "soru": "Otobüsteki yolcu sayısı a olsun. Hangi durum a < 20 ile yazılır?",
+   "secenekler": [
+    "Otobüste en az 20 yolcu var.",
+    "Otobüste 20'den az yolcu var.",
+    "Otobüste tam 20 yolcu var."
+   ],
+   "dogru": 1,
+   "ipucu": "Her durumda 20 yolcu olabilir mi, 19 yolcu olabilir mi, bak.",
+   "aciklama": "20'den az: a < 20. (s. 134)",
+   "kavram": "Eşitsizlik"
+  },
+  {
+   "soru": "3 ≤ p < 8 ise p kaç farklı tam sayı olabilir?",
+   "cevap": "5",
+   "ipucu": "İki sınırı ayrı ayrı dene. Hangisi dâhil?",
+   "aciklama": "3, 4, 5, 6 ve 7 olabilir: 5 tane. (s. 132, 134)",
+   "kavram": "İki Sınır Arası",
+   "yardim": {
+    "adimlar": [
+     "3 dâhil mi? 8 dâhil mi?",
+     "Uyan sayıları sırayla yaz, sonra say."
+    ]
+   }
+  },
+  {
+   "soru": "Bir sporcu günde en az 2,5 litre su içmeli. Sabah 1,5 litre içti. Gün içinde x litre daha içecek. Hangisi doğrudur?",
+   "secenekler": [
+    "1,5 + x ≤ 2,5",
+    "1,5 + x < 2,5",
+    "1,5 + x ≥ 2,5"
+   ],
+   "dogru": 2,
+   "ipucu": "Önce günün toplamını yaz. Bu toplam 2,5'ten az olabilir mi?",
+   "aciklama": "Toplam 1,5 + x litre, en az 2,5 olmalı. (s. 137)",
+   "kavram": "Durumu Eşitsizliğe Çevirme"
+  },
+  {
+   "soru": "Görselde iki ağacın dikildikleri günkü boyu ve bir ayda uzaması yazıyor. a ay sonra kavak çınardan uzun ise hangisi doğrudur?",
+   "secenekler": [
+    "20 + 7a > 30 + 5a",
+    "20 + 7a < 30 + 5a",
+    "27a > 35a"
+   ],
+   "dogru": 0,
+   "ipucu": "Her ağacın a ay sonraki boyunu ayrı ayrı yaz.",
+   "aciklama": "Kavak 20 + 7a, çınar 30 + 5a. Kavak daha uzun. (s. 137)",
+   "kavram": "Durumu Eşitsizliğe Çevirme",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Çınar 30 santimetre, her ay 5 santimetre uzuyor. Kavak 20 santimetre, her ay 7 santimetre uzuyor'><rect width='300' height='180' rx='16' fill='#1b2340'/><path d='M62,150 v-74' stroke='#a9713b' stroke-width='7' stroke-linecap='round'/><ellipse cx='62' cy='76' rx='30' ry='24' fill='#57d68d'/><path d='M238,150 v-50' stroke='#a9713b' stroke-width='7' stroke-linecap='round'/><ellipse cx='238' cy='100' rx='15' ry='30' fill='#a9e34b'/><text x='150.0' y='50.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#57d68d'>Çınar: 30 cm</text><text x='150.0' y='74.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f5f6fa'>her ay + 5 cm</text><text x='150.0' y='114.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#a9e34b'>Kavak: 20 cm</text><text x='150.0' y='138.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f5f6fa'>her ay + 7 cm</text></svg>"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Küçüktür, Büyüktür": {
+    "ara": {
+     "yer": "e",
+     "soru": "5 hangisine uyar? Dokun.",
+     "cumle": "Üç yazı var: {x > 5} · {+x < 6} · {x < 4}"
+    }
+   },
+   "En Az, En Fazla": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangisi “en az 30” demek? Dokun.",
+     "cumle": "Sayı n olsun: {n ≤ 30} · {n < 30} · {+n ≥ 30}"
+    }
+   },
+   "İki Sınır Arası": {
+    "ara": {
+     "yer": "e",
+     "soru": "Üst sınır hangisi? Dokun.",
+     "cumle": "Sıcaklık s derece: {10} < {s} < {+25}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "İşaretin altında çizgi yoksa sınırdaki sayı {dâhil değildir|dâhildir}."
+   },
+   {
+    "i": 5,
+    "c": "Önce {toplamı|sınırı} yaz, sonra sınırla karşılaştır."
+   }
+  ]
+ }
+}

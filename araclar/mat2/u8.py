@@ -1,6 +1,6 @@
-"""Matematik 2. dönem 8. tema (cebir) konu dosyaları (u8k1–u8k8; 27–28 Aralık 2026).
-Kullanım: python3 -I araclar/mat2/u8.py  → public/mat2/konular/u8k*.json; ardından kendiliğinden izle/uret.py (u8k2, u8k3, u8k6, u8k7) ve hizli/uret.py (u8k1, u8k4, u8k5, u8k8) çalışır.
-Konu JSON'unu elle düzenleme; burada düzelt. Kitap: s. 95–130. Kitaptaki sayılar kullanılınca sayfa yazılı, öteki örnekler bizimdir (cevap anahtarı PDF'te yok).
+"""Matematik 2. dönem 8. tema (cebir) konu dosyaları (u8k1–u8k11; 27–28 Aralık 2026).
+Kullanım: python3 -I araclar/mat2/u8.py  → public/mat2/konular/u8k*.json; ardından kendiliğinden izle/uret.py (u8k2, u8k3, u8k6, u8k7, u8k10) ve hizli/uret.py (ötekiler) çalışır.
+Konu JSON'unu elle düzenleme; burada düzelt. Kitap: s. 95–149. Kitaptaki sayılar kullanılınca sayfa yazılı, öteki örnekler bizimdir (cevap anahtarı PDF'te yok).
 Yazım: harfli cevap tuş takımıyla yazılamaz, seçmeli olur; "m" harfi değişken yapılmaz ("3 m" metre okunur); s. 97'deki +3ab örneği hatalı, kullanılmaz. Sesli okuma: defter.js cebirSay."""
 import json, os, re, runpy, subprocess, sys
 K = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -299,6 +299,122 @@ KONU["u8k8"] = {"giris": "Denklem kurmayı ve çözmeyi biliyorsun. Şimdi ikisi
   S("2x + 5 = 2x + 9 denklemini hangi değerler sağlar?", ["x = 4", "Her değer", "Hiçbir değer"], 2, "İki taraftan 2x çıkar. Ne kaldı?", "5 = 9 kalır, bu hiç doğru olmaz. (s. 130)", "Kaç Değer Sağlar?"),
   S("Yemeğin kişi başı ücreti x TL. Dört arkadaş bir lokantada 4(x + 100) − 200 TL, ötekinde 4x + 200 TL ödüyor. Bu iki tutar x'in hangi değerleri için eşittir?", ["Her değer için", "Yalnız 100 için", "Hiçbir değer için"], 0, "Parantezi aç ve ilk ifadeyi sadeleştir.", "4x + 400 − 200 = 4x + 200. İki ifade aynı. (s. 129)", "Kaç Değer Sağlar?"),
  ]}
+# ================= u8k9–u8k11 (28 Aralık 2026; kitap s. 131–146, 148–149) =================
+dgr = lambda y=96, x1=12, x2=100: dogru(x1, x2, y)
+nk = lambda x, y, r=SARI, dolu=True: f"<circle cx='{x}' cy='{y}' r='6.5' fill='{r if dolu else KOYU}' stroke='{r}' stroke-width='3'/>"
+KART.update({
+ "Eşitsizlik": kart(yz(36, 50, "&lt;", MAV, 40), yz(84, 50, "&gt;", TUR, 40), yz(36, 98, "≤", MAV, 40), yz(84, 98, "≥", TUR, 40)),
+ "Küçüktür, Büyüktür": kart(yz(60, 46, "b &lt; 7", ACIK, 28), dgr(84), f"<path d='M62,84 H14' stroke='{SARI}' stroke-width='6' stroke-linecap='round'/>", nk(68, 84, SARI, False), yz(68, 110, "7", ACIK, 16)),
+ "Eşit de Olabilir": kart(yz(60, 46, "b ≤ 7", ACIK, 28), dgr(84), f"<path d='M62,84 H14' stroke='{SARI}' stroke-width='6' stroke-linecap='round'/>", nk(68, 84), yz(68, 110, "7", ACIK, 16)),
+ "En Az, En Fazla": kart(yz(60, 32, "en az 70", MAV, 17), yz(60, 56, "x ≥ 70", ACIK, 21), yz(60, 84, "en fazla 70", TUR, 17), yz(60, 108, "x ≤ 70", ACIK, 21)),
+ "Geçmez, Az Değil": kart(yz(60, 32, "geçmez", TUR, 18), yz(60, 56, "≤", ACIK, 26), yz(60, 84, "az değil", MAV, 18), yz(60, 109, "≥", ACIK, 26)),
+ "İki Sınır Arası": kart(yz(60, 44, "48 &lt; x &lt; 53", ACIK, 19), dgr(82), f"<path d='M36,82 H76' stroke='{SARI}' stroke-width='6'/>", nk(32, 82, SARI, False), nk(80, 82, SARI, False), yz(32, 108, "48", ACIK, 14), yz(80, 108, "53", ACIK, 14)),
+ "Durumu Eşitsizliğe Çevirme": kart(karo(12, 20, 40, "200", TUR, 28, 15), karo(56, 20, 52, "3x", MAV, 28, 16), yz(60, 74, "200 + 3x", ACIK, 19), yz(60, 102, "≤ 700", SARI, 22)),
+ "Ekle, Çıkar: Yön Aynı": kart(yz(60, 46, "2 &lt; 5", ACIK, 26), yz(60, 70, "+3   +3", TUR, 15), yz(60, 100, "5 &lt; 8", SARI, 26)),
+ "Artı Sayıyla Çarp, Böl": kart(yz(60, 46, "2 &lt; 5", ACIK, 26), yz(60, 70, "·2   ·2", YES, 15), yz(60, 100, "4 &lt; 10", SARI, 26)),
+ "Eksi Sayıyla Çarp, Böl": kart(yz(60, 46, "2 &lt; 5", ACIK, 26), yz(60, 70, "·(−1)   ·(−1)", KIR, 14), yz(60, 100, "−2 &gt; −5", SARI, 25)),
+ "Eşitsizliği Çözme": kart(yz(60, 38, "2x + 3 &lt; 15", ACIK, 18), yz(60, 68, "2x &lt; 12", ACIK, 18), yz(60, 100, "x &lt; 6", SARI, 25)),
+ "Harfin Önünde Eksi": kart(yz(60, 46, "−3x ≥ 9", ACIK, 23), yz(60, 70, "÷ (−3)", KIR, 15), yz(60, 100, "x ≤ −3", SARI, 25)),
+ "Harfliler İki Taraftaysa": kart(yz(60, 32, "3 − x &lt; 3x + 15", ACIK, 14), karo(12, 48, 44, "x &gt; −3", MAV, 26, 12), karo(64, 48, 44, "−3 &lt; x", TUR, 26, 12), yz(60, 102, "ikisi aynı", SARI, 17)),
+ "Bir Sayı Dene": kart(yz(60, 38, "x &lt; 6", ACIK, 20), yz(60, 70, "5 → 13 &lt; 15 ✓", YES, 13), yz(60, 98, "7 → 17 &lt; 15 ✗", KIR, 13)),
+ "Harf Ver, Yaz, Çöz, Yorumla": kart(*[karo(14, 10 + i * 26, 92, t, r, 22, 13) for i, (t, r) in enumerate((("1. harf ver", MAV), ("2. yaz", "#c3a6ff"), ("3. çöz", TUR), ("4. yorumla", YES)))]),
+ "Yetti mi, Arttı mı?": kart(yz(60, 34, "yetti: ≤", YES, 18), yz(60, 66, "arttı: &lt;", MAV, 18), yz(60, 98, "yetmedi: &gt;", KIR, 18)),
+ "En Büyük, En Küçük Değer": kart(yz(60, 46, "a &gt; 350", ACIK, 23), yz(60, 74, "en küçük", SARI, 14), yz(60, 102, "351", SARI, 26)),
+ "Adet Tam Sayıdır": kart(yz(60, 40, "x ≤ 6,3...", ACIK, 21), *[f"<circle cx='{20 + i * 16}' cy='64' r='6' fill='{YES}'/>" for i in range(6)], yz(60, 102, "6 oyun", SARI, 21)),
+ "İki Seçeneği Karşılaştır": kart(karo(10, 22, 100, "5000 + 2000x", MAV, 28, 13), yz(60, 72, "&lt;", ACIK, 26), karo(10, 82, 100, "3000x", TUR, 28, 15)),
+ "Her Zaman mı, Hiç mi?": kart(yz(60, 32, "5 &lt; 3", ACIK, 21), yz(60, 54, "hiçbir x", KIR, 15), yz(60, 84, "3 &lt; 5", ACIK, 21), yz(60, 106, "her x", YES, 15)),
+})
+SV.update({
+ "levha": gorsel("Üzerinde 50 yazan yuvarlak hız levhası", f"<circle cx='150' cy='90' r='68' fill='#ffffff' stroke='#e03131' stroke-width='16'/>", yazi(None, 150, 111, "50", KOYU, 58)),
+ "agac": gorsel("Çınar 30 santimetre, her ay 5 santimetre uzuyor. Kavak 20 santimetre, her ay 7 santimetre uzuyor", *[f"<path d='M{x},150 v{-h}' stroke='#a9713b' stroke-width='7' stroke-linecap='round'/><ellipse cx='{x}' cy='{150 - h}' rx='{r}' ry='{ry}' fill='{c}'/>" for x, h, r, ry, c in ((62, 74, 30, 24, YES), (238, 50, 15, 30, "#a9e34b"))], yazi(None, 150, 50, "Çınar: 30 cm", YES, 17), yazi(None, 150, 74, "her ay + 5 cm", ACIK, 16), yazi(None, 150, 114, "Kavak: 20 cm", "#a9e34b", 17), yazi(None, 150, 138, "her ay + 7 cm", ACIK, 16)),
+ "lunapark": gorsel("Lunapark tabelası: giriş 60 TL, bir oyun 40 TL", f"<rect x='46' y='24' width='208' height='124' rx='12' fill='{TUR}'/>", yazi(None, 150, 54, "LUNAPARK", KOYU, 22), yazi(None, 150, 92, "Giriş: 60 TL", KOYU, 22), yazi(None, 150, 126, "1 oyun: 40 TL", KOYU, 22)),
+ "kare": gorsel("Bir kenarı 20 eksi 2x birim olan kare", f"<rect x='94' y='22' width='112' height='112' fill='{MAV}' fill-opacity='.3' stroke='{ACIK}' stroke-width='4'/>", yazi(None, 150, 164, "20 − 2x", SARI, 23)),
+})
+KONU["u8k9"] = {"giris": "Denklemde iki taraf eşittir. Hayatta ise çoğu zaman “en az”, “en fazla”, “geçmez” deriz. Bu sözleri matematik işaretleriyle yazmayı öğreneceğiz.",
+ "kavramlar": [
+  KV("Eşitsizlik", "İki tarafı küçük ya da büyük diye karşılaştıran ifadeye eşitsizlik denir. Arada küçüktür ya da büyüktür gibi bir işaret bulunur.", "Yüzmede birinci olan Kerem 48 saniyede bitirdi. İkinci olan Selin'in süresine x dersek x > 48 olur. (s. 131, 133)", "Eşit değil, karşılaştır",
+     S("Hangisi bir eşitsizliktir?", ["x + 4 = 9", "x > 4", "x + 4"], 1, "Hangi yazı iki tarafı küçük ya da büyük diye karşılaştırıyor?", "x > 4 ifadesinde büyüktür işareti var. (s. 133)")),
+  KV("Küçüktür, Büyüktür", "İşaretin açık ağzı büyük sayıya, sivri ucu küçük sayıya bakar. Karşılaştırdığımız sayıya sınır deriz. Bu iki işarette sınır dâhil değildir.", "b < 7 demek, b sayısı 7'den küçük demektir. 6 olur, 6,9 olur, 7 olmaz. (s. 133)", "Sınır dâhil değil",
+     S("x < 12 ise x hangisi olabilir?", ["12", "13", "11,5"], 2, "12'nin kendisi 12'den küçük mü?", "11,5 sayısı 12'den küçüktür. 12 ise 12'den küçük değildir. (s. 133)")),
+  KV("Eşit de Olabilir", "Küçüktür ya da büyüktür işaretinin altına çizgi gelirse “eşit de olabilir” demektir. O zaman sınırdaki sayı da dâhildir.", "b ≤ 7 demek, b sayısı 7 olabilir ya da 7'den küçük olabilir. Takdir belgesi için ortalama 85 ve üzeri olmalı: x ≥ 85. (s. 132, 133)", "Çizgi varsa sınır dâhil",
+     S("Takdir belgesi için x ≥ 85 olmalı. Ortalaması tam 85 olan Nisan takdir alır mı?", ["Evet, 85 de dâhil.", "Hayır, en az 86 olmalı.", "Hayır, 85'ten büyük olmalı."], 0, "İşaretin altında çizgi var mı? O çizgi ne anlatıyordu?", "Büyük veya eşittir: 85 de olur. (s. 132)")),
+  KV("En Az, En Fazla", "“En az 5” dersek sayı 5 ya da daha büyük olabilir. “En fazla 5” dersek sayı 5 ya da daha küçük olabilir.", "En az 1000 takipçi gerekiyorsa t ≥ 1000 yazarız. Tünelde hız en fazla 70 ise h ≤ 70 yazarız. (s. 133)", "En az: ≥, en fazla: ≤",
+     S("Asansöre en fazla 8 kişi binebiliyor. Kişi sayısı k ise hangisi doğrudur?", ["k ≥ 8", "k ≤ 8", "k < 8"], 1, "8 kişi binebilir mi? 9 kişi binebilir mi?", "8 olabilir ya da daha az: k ≤ 8. (s. 133, 134)")),
+  KV("Geçmez, Az Değil", "“Geçmez” sözü “en fazla” ile aynıdır. “Az değildir” sözü “en az” ile aynıdır. Emin olmak için sınırdaki sayıyı dene.", "“Yük 630 kilogramı geçmemeli” için x ≤ 630 yazarız. “Yük 630 kilogramdan az olmalı” için x < 630 yazarız. (s. 134)", "Sınırdaki sayıyı dene",
+     S("“Oy kullananın yaşı 18'den az değildir.” Yaş y ise hangisi doğrudur?", ["y < 18", "y > 18", "y ≥ 18"], 2, "18 yaşında biri bu söze uyuyor mu?", "18 olabilir ya da daha büyük: y ≥ 18. (s. 134)")),
+  KV("İki Sınır Arası", "Bir sayının hem alt hem üst sınırı varsa iki işareti birlikte yazarız. Harf ortada durur.", "Selin 48 saniyeden sonra, 53 saniyeden önce bitirdi: 48 < x < 53 olur. Teşekkür belgesi için 70 olur ama 85 olmaz: 70 ≤ y < 85. (s. 131, 132)", "Alt sınır, harf, üst sınır",
+     S("Bir oyuncak en az 3, en fazla 9 yaş için. Yaş y ise hangisi doğrudur?", ["3 ≤ y ≤ 9", "3 < y < 9", "9 ≤ y ≤ 3"], 0, "3 yaşında bir çocuk oynayabilir mi? 9 yaşındaki?", "İki sınır da dâhil: 3 ≤ y ≤ 9. (s. 134)")),
+  KV("Durumu Eşitsizliğe Çevirme", "Önce toplam miktarı harfli ifadeyle yaz. Sonra onu sınırla karşılaştır.", "200 kalorilik fasulye ve 3 dilim ekmek yendi. Bir dilim x kalori. Toplam 700 kaloriyi geçmedi: 200 + 3x ≤ 700. (s. 136)", "Toplamı yaz, sınırla karşılaştır",
+     S("1500 TL, eş fiyatlı 12 kitabın hepsini almaya yetti. Bir kitap x TL. Bu durumu hangisi anlatır?", ["x + 12 ≤ 1500", "12x ≤ 1500", "12x > 1500"], 1, "12 kitabın toplam fiyatını yaz. Para yettiyse toplam 1500'ü geçer mi?", "Toplam 12x TL ve 1500 TL'yi geçmiyor. (s. 137)"),
+     CZ("Adım adım yaz", "120 kişilik restoranda 45 kişi var. Her birinde x kişi olan 6 grup geldi. Restoran tam dolmadı.", [("Gelenleri yaz.", "6x"), ("Toplam kişiyi yaz.", "45 + 6x"), ("“Tam dolmadı” ne demek?", "120'den az"), ("Karşılaştır.", "45 + 6x < 120")], "Eşitsizlik: 45 + 6x < 120.")),
+ ],
+ "akildaKalsin": ["Eşitsizlik, iki tarafı küçük ya da büyük diye karşılaştırır.", "İşaretin altında çizgi yoksa sınırdaki sayı dâhil değildir.", "İşaretin altında çizgi varsa sınırdaki sayı da dâhildir.", "“En az” büyük veya eşittir, “en fazla” küçük veya eşittir demektir.", "Sözden emin değilsen sınırdaki sayıyı dene.", "Önce toplamı yaz, sonra sınırla karşılaştır."],
+ "sorular": [
+  S("Görseldeki levha, izin verilen en yüksek hızı gösteriyor. Kurala uyan aracın hızı h ise hangisi doğrudur?", ["h ≥ 50", "h = 50", "h ≤ 50"], 2, "Saatte tam 50 kilometre hızla gitmek serbest mi? Peki 40?", "En fazla 50: 50 olur, daha azı da olur. (s. 133)", "En Az, En Fazla", svg=SV["levha"]),
+  N("x > 9 ise x'in alabileceği en küçük tam sayı kaçtır?", 10, "9'un kendisi olur mu? İşaretin altına bak.", "9 dâhil değil. 9'dan büyük ilk tam sayı 10. (s. 133)", ["9 yazınca doğru oluyor mu?", "Sayı doğrusunda bir sağa geç."], "Küçüktür, Büyüktür"),
+  N("k ≤ 14 ise k'nin alabileceği en büyük tam sayı kaçtır?", 14, "Sınırdaki sayı dâhil mi? İşaretin altına bak.", "Altında çizgi var, sınırdaki sayı da olur: 14. (s. 133)", ["Bu işaret nasıl okunur?", "k yerine sınırdaki sayıyı yazıp dene."], "Eşit de Olabilir"),
+  S("“Bavul 23 kilogramın üzerinde olamaz.” Bavulun kütlesi b kilogram ise hangisi doğrudur?", ["b ≤ 23", "b < 23", "b ≥ 23"], 0, "Tam 23 kilogramlık bir bavul bu kurala uyar mı?", "Üzerinde olamaz: 23 olabilir ya da daha az. (s. 134)", "Geçmez, Az Değil"),
+  S("Otobüsteki yolcu sayısı a olsun. Hangi durum a < 20 ile yazılır?", ["Otobüste en az 20 yolcu var.", "Otobüste 20'den az yolcu var.", "Otobüste tam 20 yolcu var."], 1, "Her durumda 20 yolcu olabilir mi, 19 yolcu olabilir mi, bak.", "20'den az: a < 20. (s. 134)", "Eşitsizlik"),
+  N("3 ≤ p < 8 ise p kaç farklı tam sayı olabilir?", 5, "İki sınırı ayrı ayrı dene. Hangisi dâhil?", "3, 4, 5, 6 ve 7 olabilir: 5 tane. (s. 132, 134)", ["3 dâhil mi? 8 dâhil mi?", "Uyan sayıları sırayla yaz, sonra say."], "İki Sınır Arası"),
+  S("Bir sporcu günde en az 2,5 litre su içmeli. Sabah 1,5 litre içti. Gün içinde x litre daha içecek. Hangisi doğrudur?", ["1,5 + x ≤ 2,5", "1,5 + x < 2,5", "1,5 + x ≥ 2,5"], 2, "Önce günün toplamını yaz. Bu toplam 2,5'ten az olabilir mi?", "Toplam 1,5 + x litre, en az 2,5 olmalı. (s. 137)", "Durumu Eşitsizliğe Çevirme"),
+  S("Görselde iki ağacın dikildikleri günkü boyu ve bir ayda uzaması yazıyor. a ay sonra kavak çınardan uzun ise hangisi doğrudur?", ["20 + 7a > 30 + 5a", "20 + 7a < 30 + 5a", "27a > 35a"], 0, "Her ağacın a ay sonraki boyunu ayrı ayrı yaz.", "Kavak 20 + 7a, çınar 30 + 5a. Kavak daha uzun. (s. 137)", "Durumu Eşitsizliğe Çevirme", svg=SV["agac"]),
+ ]}
+KONU["u8k10"] = {"giris": "Eşitsizlikleri de denklem gibi çözeceğiz: iki tarafa aynı işlemi yaparak. Ama bir farkı var. Eksi sayıyla çarpınca ya da bölünce bir şey dönüyor. Bakalım ne?",
+ "kavramlar": [
+  KV("Ekle, Çıkar: Yön Aynı", "İşaretin yönü, sivri ucun baktığı taraftır. İki tarafa aynı sayıyı ekler ya da iki taraftan aynı sayıyı çıkarırsak bu yön değişmez.", "2 < 5 için iki tarafa 3 ekleyince 5 < 8 olur. Harfli bir terim eklemek ya da çıkarmak da yönü değiştirmez. (s. 141)", "Ekle, çıkar: yön aynı",
+     S("x − 6 < 10 eşitsizliğinde iki tarafa 6 ekleyince hangisi olur?", ["x < 4", "x > 16", "x < 16"], 2, "Toplama yapınca işaretin yönü ne oluyordu?", "10 + 6 = 16, yön aynı: x < 16. (s. 141)")),
+  KV("Artı Sayıyla Çarp, Böl", "İki tarafı aynı artı sayıyla çarpar ya da bölersek işaretin yönü yine değişmez.", "2 < 5 için iki tarafı 2 ile çarpınca 4 < 10 olur. (s. 141)", "Artı sayı: yön aynı",
+     S("2x ≥ 8 ise hangisi doğrudur?", ["x ≥ 4", "x ≤ 4", "x ≥ 6"], 0, "2x'ten x'e geçmek için iki tarafı hangi sayıya bölersin?", "İki tarafı 2'ye böl, yön aynı: x ≥ 4. (s. 142)")),
+  KV("Eksi Sayıyla Çarp, Böl", "İki tarafı aynı eksi sayıyla çarpar ya da bölersek işaretin yönü ters çevrilir.", "2 < 5 için iki tarafı −1 ile çarpınca −2 > −5 olur. (s. 139, 141)", "Eksi sayı: yön döner",
+     S("−x < 5 eşitsizliğinde iki tarafı −1 ile çarpınca hangisi olur?", ["x < −5", "x > −5", "x > 5"], 1, "İki şeye bak: 5'in işareti ve eşitsizliğin yönü.", "5 · (−1) = −5 olur, yön de döner: x > −5. (s. 142)")),
+  KV("Eşitsizliği Çözme", "Denklemdeki sırayı kullan. Önce toplanan ya da çıkarılan sayıyı, sonra harfin önündeki çarpanı yok et.", "2x + 3 < 15 için önce 3 çıkarırız, 2x < 12 kalır. Sonra 2'ye böleriz, x < 6 olur. Sonuç tek sayı değildir, 6'dan küçük bütün sayılardır. Bu sayıların hepsine aralık deriz. (s. 141)", "Denklem gibi çöz",
+     S("2a + 5 ≥ 17 ise hangisi doğrudur?", ["a ≤ 6", "a ≥ 11", "a ≥ 6"], 2, "Önce iki taraftan hangi sayıyı çıkarırsın?", "2a ≥ 12, sonra a ≥ 6. (s. 141)"),
+     CZ("Adım adım çöz", "4c + 6 > 2 eşitsizliğini çözelim.", [("İki taraftan 6 çıkar.", "4c > −4"), ("4'e böl. 4 artı sayı, yön aynı.", "c > −1"), ("Bir sayı dene: c = 0.", "0 + 6 > 2, doğru")], "c > −1.")),
+  KV("Harfin Önünde Eksi", "Harfin katsayısı eksiyse son adımda eksi sayıya böleriz. İşareti o adımda çeviririz.", "5 − 3x ≥ 14 için 5 çıkarınca −3x ≥ 9 kalır. −3 sayısına bölüp işareti çevirince x ≤ −3 olur. (s. 141)", "Eksiye bölünce çevir",
+     S("−2x > −6 ise hangisi doğrudur?", ["x < 3", "x > 3", "x < −3"], 0, "Hangi sayıya bölüyorsun? Artı mı, eksi mi?", "−6 ÷ (−2) = 3 eder. Eksi sayıya böldük, yön döndü: x < 3. (s. 141, 142)")),
+  KV("Harfliler İki Taraftaysa", "Harfli terimleri bir tarafta, sayıları öteki tarafta topla. Harfleri solda da toplasan sağda da toplasan sonuç aynıdır.", "3 − x < 3x + 15 için iki tarafa x ekleyince 3 < 4x + 15 olur. İki taraftan 15 çıkarınca −12 < 4x kalır. 4'e bölünce −3 < x çıkar. Bu, x > −3 ile aynı şeyi söyler. (s. 144)", "Sol ya da sağ, sonuç aynı",
+     S("−4 < x ile aynı anlama gelen hangisidir?", ["x < −4", "x > −4", "x > 4"], 1, "İki yazıda da küçük olan hangisi: −4 sayısı mı, yoksa x mi?", "x, −4 sayısından büyüktür: x > −4. (s. 144)")),
+  KV("Bir Sayı Dene", "Bulduğun aralıktan bir sayı seç. Onu ilk eşitsizlikte harfin yerine yaz. Doğru çıkmıyorsa işaretin yönüne ve hesabına yeniden bak.", "2x + 3 < 15 için x < 6 bulduk. 5'i dene: 13 < 15, doğru. 7'yi dene: 17 < 15, yanlış. (s. 141)", "Seç, yaz, bak",
+     S("x < 8 bulduk. Denemek için aralığın içinden hangi sayıyı seçebiliriz?", ["8", "10", "5"], 2, "Seçtiğin sayı x < 8 eşitsizliğine uymalı.", "5 sayısı 8'den küçüktür. 8 ve 10 uymaz. (s. 141)")),
+ ],
+ "akildaKalsin": ["Aynı sayıyı ekler ya da çıkarırsan işaretin yönü değişmez.", "Eksi sayıyla çarpar ya da bölersen işaretin yönünü çevir.", "Denklemdeki sırayla çöz, harfi yalnız bırak.", "x > 3 ile 3 < x aynı şeyi söyler.", "Bulduğun aralıktan bir sayı seç, ilk eşitsizlikte dene."],
+ "sorular": [
+  N("x + 9 ≤ 20 ise x'in alabileceği en büyük değer kaçtır?", 11, "x yalnız kalsın. Sonra sınırın dâhil olup olmadığına bak.", "x ≤ 11 çıkar. Sınır dâhil, en büyük değer 11. (s. 141, 142)", ["İki taraftan aynı sayıyı çıkar.", "İşaretin altında çizgi var mı?"], "Ekle, Çıkar: Yön Aynı"),
+  S("[[a/3]] > 4 ise hangisi doğrudur?", ["a > 12", "a < 12", "a < 7"], 0, "a, 3'e bölünmüş. Tersini iki tarafa uygula.", "İki tarafı 3 ile çarp. 3 artı sayı, yön aynı: a > 12. (s. 142)", "Artı Sayıyla Çarp, Böl"),
+  S("Ali −4x ≥ 20 için x ≥ −5 yazdı. Neyi unuttu?", ["20'yi −4'e bölmeyi", "İşaretin yönünü çevirmeyi", "x'i yalnız bırakmayı"], 1, "Ali'nin hesabı doğru mu? Yön doğru mu? Ayrı ayrı bak.", "20 ÷ (−4) = −5 doğru. Eksi sayıya böldü, yön dönmeliydi: x ≤ −5. (s. 141)", "Harfin Önünde Eksi"),
+  S("8 > 3 doğrudur. İki tarafı −2 ile çarpınca hangisi doğru olur?", ["−16 > −6", "16 < 6", "−16 < −6"], 2, "Çarpımları sayı doğrusunda düşün. Hangisi daha solda?", "−16 daha solda, yani küçük. Yön döndü: −16 < −6. (s. 138, 139)", "Eksi Sayıyla Çarp, Böl"),
+  N("5x − 2 < 28 ise x'in alabileceği en büyük tam sayı kaçtır?", 5, "Önce çöz. Sonra sınırın dâhil olup olmadığına bak.", "5x < 30, x < 6 çıkar. 6 dâhil değil, en büyük tam sayı 5. (s. 141)", ["İki tarafa 2 ekle, sonra 5'e böl.", "Çıkan sınırın kendisi olur mu?"], "Eşitsizliği Çözme"),
+  S("7 − 3k ≤ 1 ise hangisi doğrudur?", ["k ≤ 2", "k ≥ 2", "k ≤ −2"], 1, "Önce 7'yi yok et. Kalan çarpanın işareti ne?", "−3k ≤ −6 kalır. Eksi 3'e bölünce yön döner: k ≥ 2. (s. 141)", "Harfin Önünde Eksi"),
+  S("7x + 1 > 2x − 9 ise hangisi doğrudur?", ["x > −2", "x < −2", "x > 2"], 0, "x'li terimleri solda, sayıları sağda topla.", "5x > −10, x > −2. (s. 144)", "Harfliler İki Taraftaysa"),
+  S("3x − 2 > 10 için x > 4 bulundu. İlk eşitsizlikte x yerine 4 yazınca ne anlarız?", ["10 > 10 doğru, 4 de olur.", "12 > 10 doğru, 4 de olur.", "10 > 10 yanlış, 4 olmaz."], 2, "3 · 4 − 2 işlemini yap. Sonra 10 ile karşılaştır.", "3 · 4 − 2 = 10 eder. 10 sayısı 10'dan büyük değildir. Sınır dâhil değil. (s. 141)", "Bir Sayı Dene"),
+ ]}
+KONU["u8k11"] = {"giris": "Param yeter mi? En fazla kaç oyun oynarım? Hangi salon daha ucuz? Bu soruların cevabı tek sayı değil, bir aralıktır. Şimdi eşitsizlikle problem çözeceğiz.",
+ "kavramlar": [
+  KV("Harf Ver, Yaz, Çöz, Yorumla", "Dört adım var: Bilinmeyene harf ver. Eşitsizliği yaz. Çöz. Sonucun ne anlattığını sözle söyle.", "800 TL ile 380 TL'lik tangram, 150 TL'lik bileklik ve x TL'lik kalem alındı, para arttı: 530 + x < 800 olur. Buradan x < 270 çıkar. Kalem 270 TL'den ucuz. (s. 140)", "Harf, eşitsizlik, çöz, söyle",
+     S("Bir topun fiyatı t TL. Eşitsizliği çözünce t > 90 çıktı. Bu sonuç ne anlatır?", ["Top 90 TL'dir.", "Top 90 TL'den pahalıdır.", "Top en fazla 90 TL'dir."], 1, "İşareti sözle oku. t neyin yerine yazılmıştı?", "t büyüktür 90 demek, topun fiyatı 90 TL'den fazla demektir. (s. 140)")),
+  KV("Yetti mi, Arttı mı?", "“Para yetti” ise tutar paradan küçük ya da paraya eşittir. “Para arttı” ise tutar paradan küçüktür. “Yetmedi” ise tutar paradan büyüktür.", "Tutar T, para P olsun. Yettiyse T ≤ P olur. Arttıysa T < P, yetmediyse T > P olur. (s. 140, 141)", "Yetti: tam da olabilir",
+     S("Gizem'in 960 TL'si, tanesi y TL olan 3 çizgi romana yetmedi. Hangisi doğrudur?", ["3y > 960", "3y < 960", "3y = 960"], 0, "Yetmediyse tutar mı büyük, para mı?", "Tutar 3y, paradan büyük: 3y > 960. (s. 140)")),
+  KV("En Büyük, En Küçük Değer", "Soru en büyük ya da en küçük değeri istiyorsa önce sınırı bul. Sınır dâhilse cevap odur. Dâhil değilse eşitsizliğe uyan en yakın tam sayıyı al.", "İki kardeş a TL'lik oyunu paylaştı, her biri 175 TL'den fazla ödedi. [[a/2]] > 175, a > 350 olur. En küçük doğal sayı 351. (s. 141)", "Sınır dâhil mi, bak",
+     N("Bir tişörtün fiyatı z ≤ 465 TL çıktı. Tişört en fazla kaç TL olabilir?", 465, "İşaretin altındaki çizgi ne anlatıyordu?", "Sınır dâhil: En fazla 465 TL. (s. 141)", ["z yerine sınırdaki sayıyı yaz.", "Eşitsizlik doğru mu?"], birim="TL")),
+  KV("Adet Tam Sayıdır", "Oyun, bilet ya da kişi sayısı kesirli olmaz. Sonuç virgüllü çıkarsa aralığın içinde kalan en yakın tam sayıyı al.", "Giriş 75, bir oyun 90 TL, para 650 TL: 75 + 90x ≤ 650 olur. Buradan x en çok 6,3... çıkar, yani 6 oyun. (s. 149)", "Aralıkta kalan tam sayı",
+     N("Kaç çorap almalıyız sorusunda x ≥ 4,2 çıktı. En az kaç çorap alınır?", 5, "4 çorap bu koşula uyuyor mu?", "4 sayısı 4,2'den küçük, uymaz. En az 5 çorap. (s. 142, 149)", ["x kesirli olabilir mi?", "4,2'den büyük ilk tam sayıyı ara."]),
+     CZ("Kaç bilet?", "50 TL param var. Yol 8 TL, bir bilet 12 TL. En fazla kaç bilet alırım?", [("Bilet sayısına x de.", "8 + 12x ≤ 50"), ("8 çıkar.", "12x ≤ 42"), ("12'ye böl.", "x ≤ 3,5"), ("Bilet sayısı tam sayıdır.", "3")], "En fazla 3 bilet. Kontrol: 8 + 36 = 44 TL yeter, 4 bilet için 56 TL gerekir.")),
+  KV("İki Seçeneği Karşılaştır", "Her seçeneğin tutarını aynı harfle yaz. Daha ucuz olmasını istediğini küçük tarafa koy ve çöz.", "Birinci salonda kayıt 5000 TL, ay 2000 TL. İkincide kayıt yok, ay 3000 TL. x ayda birinci ucuzsa 5000 + 2000x < 3000x, buradan x > 5 çıkar. Yani 5 aydan uzun gidersen birinci salon ucuzdur. (s. 145)", "İki tutar, tek eşitsizlik",
+     S("Aynı salonlarda 5 ay kalan biri ne öder?", ["Birincide daha az öder.", "İkincide daha az öder.", "İkisinde de aynı parayı öder."], 2, "x yerine 5 yaz ve iki tutarı hesapla.", "5000 + 10 000 = 15 000 ve 3000 · 5 = 15 000. (s. 145)")),
+  KV("Her Zaman mı, Hiç mi?", "Harfler yok olursa geriye yalnız sayılar kalır. Kalan doğruysa her değer olur. Yanlışsa hiçbir değer olmaz.", "5000 + 2000x < 3500 + 2000x için iki taraftan 2000x çıkarınca 5000 < 3500 kalır. Bu yanlış, hiçbir x olmaz. (s. 145)", "Kalan doğru mu, bak",
+     S("x + 1 < x + 6 eşitsizliğini hangi değerler sağlar?", ["Hiçbir değer", "Her değer", "Yalnız 5"], 1, "İki taraftan x çıkar. Kalan doğru mu?", "1 < 6 kalır, bu hep doğrudur. (s. 145)")),
+ ],
+ "akildaKalsin": ["Harf ver, eşitsizliği yaz, çöz, sonucu sözle söyle.", "Para yettiyse tutar paraya eşit de olabilir.", "En büyük ya da en küçük değerde sınırın dâhil olup olmadığına bak.", "Oyun, bilet, kişi sayısı tam sayı olmalıdır.", "İki seçeneği aynı harfle yaz, sonra karşılaştır.", "Harfler yok olunca kalan yanlışsa hiçbir değer olmaz."],
+ "sorular": [
+  N("Görseldeki lunaparka 250 TL ile gidiyorsun. Girişten sonra en fazla kaç oyun oynayabilirsin?", 4, "Oyun sayısına x de. Toplam tutar parayı geçmesin.", "60 + 40x ≤ 250, buradan x ≤ 4,75 çıkar. En fazla 4 oyun. (s. 149)", ["Girişten sonra kaç TL kalır?", "Çıkan sayı virgüllü. Oyun sayısı nasıl olmalı?"], "Adet Tam Sayıdır", svg=SV["lunapark"]),
+  N("Asansör en fazla 690 kilogram taşıyor. Dört kişi toplam 250 kilogram. Yanlarında üç eş cihaz var. Bir cihaz en fazla kaç kilogram olabilir? Doğal sayı olarak yaz.", 146, "Cihaza c de. İnsanlar ve üç cihaz sınırı geçmesin.", "250 + 3c ≤ 690, 3c ≤ 440, c ≤ 146,6... olur. En büyük doğal sayı 146. (s. 142)", ["Cihazlara kaç kilogram kalıyor?", "Kalanı 3'e böl. Virgüllü çıkarsa yukarı yuvarlamak sınırı aşar mı?"], "En Büyük, En Küçük Değer", birim="kg"),
+  N("500 TL ve üzeri alışverişte kargo ücretsiz. Sepette 305 TL'lik tişört var. Bir çorap 65 TL. Kargo ödememek için en az kaç çorap alınmalı?", 3, "Çorap sayısına x de. Toplam 500 olabilir mi, daha az olabilir mi?", "305 + 65x ≥ 500, 65x ≥ 195, buradan x ≥ 3 çıkar. En az 3 çorap. (s. 142)", ["500 TL'ye kaç TL eksik?", "Bu eksik kaç çorapla kapanır?"], "Harf Ver, Yaz, Çöz, Yorumla"),
+  S("Miraç'ın 1400 TL'si var. 470 TL'lik ürün ve tanesi z TL olan iki tişört aldı. Parası yetti. Bu durumu hangisi anlatır?", ["470 + 2z > 1400", "470 + z ≤ 1400", "470 + 2z ≤ 1400"], 2, "Toplam tutarı yaz. “Yetti” ne demekti?", "Tutar 470 + 2z. Yetti: 1400'ü geçmiyor. (s. 141)", "Yetti mi, Arttı mı?"),
+  S("Birinci internet paketi 300 TL kurulum ve ayda 100 TL. İkincide kurulum yok, ayda 150 TL. Birinci paket ne zaman daha ucuzdur?", ["6 aydan uzun kullanınca", "6 aydan kısa kullanınca", "Tam 6 ay kullanınca"], 0, "Ay sayısına x de. Birinciyi küçük tarafa yaz.", "300 + 100x < 150x, 300 < 50x, x > 6. (s. 145)", "İki Seçeneği Karşılaştır"),
+  S("Bir mağaza kulaklığı 3x + 40 TL'ye alıp 5x − 20 TL'ye satıyor ve kâr ediyor. Hangisi doğrudur?", ["x < 30", "x > 30", "x < 10"], 1, "Kâr varsa hangi fiyat daha büyük: alış mı, satış mı?", "5x − 20 > 3x + 40, 2x > 60, x > 30. (s. 143)", "İki Seçeneği Karşılaştır"),
+  S("2x + 9 < 2x + 4 eşitsizliğini hangi değerler sağlar?", ["Her değer", "Yalnız 0", "Hiçbir değer"], 2, "İki taraftan 2x çıkar. Ne kaldı?", "9 < 4 kalır, bu yanlıştır. (s. 145)", "Her Zaman mı, Hiç mi?"),
+  N("Görseldeki karenin bir kenarı 20 − 2x birim. Çevresi 32 birimden büyük. x'in alabileceği en büyük tam sayı kaçtır?", 5, "Çevre 32'den büyükse bir kenar kaçtan büyüktür?", "32'yi 4'e bölünce 8 eder, bir kenar 8'den büyük. 20 − 2x > 8, −2x > −12, buradan x < 6 çıkar. En büyük tam sayı 5. (s. 149)", ["Bir kenar 8'den büyük: 20 − 2x > 8.", "−2'ye bölerken işaretin yönüne ne olur?"], "En Büyük, En Küçük Değer", svg=SV["kare"]),
+ ]}
 BIN = lambda x: re.sub(r"(?<!\d)(\d{1,3}) (\d{3})(?!\d)", "\\1\u00a0\\2", x) if isinstance(x, str) else [BIN(y) for y in x] if isinstance(x, list) else {a: b if a == "svg" else BIN(b) for a, b in x.items()} if isinstance(x, dict) else x   # "24 000" satır sonunda bölünmesin, tek sayı okunsun
 
 D = json.load(open(f"{K}/public/mat2/ders.json", encoding="utf-8")); KB = {k["id"]: (u["ad"], k) for u in D["uniteler"] for k in u["konular"]}
@@ -311,5 +427,5 @@ for k, v in KONU.items():
     d_ = {"id": k, "unite": u, "baslik": m["baslik"], "sayfalar": m["sayfalar"], "giris": v["giris"], "kavramlar": kv, "akildaKalsin": v["akildaKalsin"], "sorular": v["sorular"], "isinma": False, "eskiKonu": False}; d_ = BIN(d_)
     open(f"{K}/public/mat2/konular/{k}.json", "w", encoding="utf-8").write(json.dumps(d_, ensure_ascii=False, indent=1) + "\n")
     s = [q["dogru"] for q in [x["soru"] for x in kv] + v["sorular"] if "dogru" in q]; print(k, "kavram", len(kv), "| Test", len(v["sorular"]), "| tuş takımı", sum("cevap" in q for q in v["sorular"]), "| doğru şık yeri", [s.count(i) for i in range(3)])
-for y, ks in (("izle", ["u8k2", "u8k3", "u8k6", "u8k7"]), ("hizli", ["u8k1", "u8k4", "u8k5", "u8k8"])):
+for y, ks in (("izle", ["u8k2", "u8k3", "u8k6", "u8k7", "u8k10"]), ("hizli", ["u8k1", "u8k4", "u8k5", "u8k8", "u8k9", "u8k11"])):
     if subprocess.run([sys.executable, "-I", f"{K}/araclar/{y}/uret.py", "mat2", *ks]).returncode: sys.exit(1)
