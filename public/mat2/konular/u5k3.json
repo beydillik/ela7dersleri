@@ -1,0 +1,238 @@
+{
+ "id": "u5k3",
+ "unite": "5. Tema: Geometrik Şekiller",
+ "baslik": "Kesişim Noktaları ve Ağırlık Merkezi",
+ "sayfalar": "s. 22–25",
+ "giris": "Bir üçgende üç açıortay, üç kenarortay ve üç yükseklik çizebiliriz. Aynı türden üç çizgi hep tek noktada buluşur. Peki bu nokta içeride mi, dışarıda mı?",
+ "kavramlar": [
+  {
+   "ad": "Açıortayların Kesişimi",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='46.0,22.0 14.0,94.0 108.0,94.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3' stroke-linejoin='round'/><path d='M46.0,22.0 L56.6,94.0' stroke='#6fb3ff' stroke-width='2.4' stroke-linecap='round' fill='none'/><path d='M14.0,94.0 L74.3,54.8' stroke='#6fb3ff' stroke-width='2.4' stroke-linecap='round' fill='none'/><path d='M108.0,94.0 L29.9,58.2' stroke='#6fb3ff' stroke-width='2.4' stroke-linecap='round' fill='none'/><circle cx='52.9' cy='68.7' r='5' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/></svg>",
+   "aciklama": "Bir üçgenin üç açıortayı tek bir noktada kesişir.",
+   "ek": "Bu nokta her üçgende iç bölgededir.",
+   "akilda": "Üç açıortay, tek nokta",
+   "soru": {
+    "soru": "Bir üçgenin üç açıortayı kaç farklı noktada kesişir?",
+    "secenekler": [
+     "Üç",
+     "İki",
+     "Bir"
+    ],
+    "dogru": 2,
+    "ipucu": "Karttaki sarı noktayı say.",
+    "aciklama": "Üç açıortay tek bir noktada kesişir. (s. 22–23)"
+   }
+  },
+  {
+   "ad": "Ağırlık Merkezi",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='46.0,22.0 14.0,94.0 108.0,94.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3' stroke-linejoin='round'/><path d='M46.0,22.0 L61.0,94.0' stroke='#57d68d' stroke-width='2.4' stroke-linecap='round' fill='none'/><path d='M14.0,94.0 L77.0,58.0' stroke='#57d68d' stroke-width='2.4' stroke-linecap='round' fill='none'/><path d='M108.0,94.0 L30.0,58.0' stroke='#57d68d' stroke-width='2.4' stroke-linecap='round' fill='none'/><circle cx='56.0' cy='70.0' r='5' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/></svg>",
+   "aciklama": "Bir üçgende kenarortayların kesiştiği noktaya ağırlık merkezi denir.",
+   "ek": "Karton bir üçgeni bu noktadan kalem ucuna koyarsan dengede durur.",
+   "akilda": "Kenarortayların buluşma yeri",
+   "soru": {
+    "soru": "Ağırlık merkezi hangi çizgilerin kesiştiği noktadır?",
+    "secenekler": [
+     "Kenarortayların",
+     "Yüksekliklerin",
+     "Açıortayların"
+    ],
+    "dogru": 0,
+    "ipucu": "Bilgi kartının ilk cümlesinde bir çizgi adı var.",
+    "aciklama": "Kenarortayların kesiştiği noktaya ağırlık merkezi denir. (s. 23)"
+   }
+  },
+  {
+   "ad": "Hep İçeride Olanlar",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='30.0,60.0 14.0,98.0 108.0,98.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3' stroke-linejoin='round'/><circle cx='38.2' cy='81.9' r='5' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><circle cx='50.7' cy='85.3' r='5' fill='#57d68d' stroke='#1b2340' stroke-width='1.6'/><text x='60.0' y='34.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#f2c14e'>hep içeride</text></svg>",
+   "aciklama": "Açıortaylar ve kenarortaylar, üçgenin türü ne olursa olsun iç bölgede kesişir.",
+   "ek": "Dar, dik ya da geniş açılı olması bunu değiştirmez.",
+   "akilda": "Açıortay, kenarortay: hep iç",
+   "soru": {
+    "soru": "Hangi ikisinin kesişim noktası her üçgende içeridedir?",
+    "secenekler": [
+     "Yükseklikler ve açıortaylar",
+     "Açıortaylar ve kenarortaylar",
+     "Yükseklikler ve kenarortaylar"
+    ],
+    "dogru": 1,
+    "ipucu": "Üçgenin türüne göre yeri değişen çizgiyi ele.",
+    "aciklama": "Açıortayların ve kenarortayların kesişim noktası her zaman iç bölgededir. (s. 23)"
+   }
+  },
+  {
+   "ad": "Dar Açılıda Yükseklikler",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='46.0,22.0 14.0,94.0 108.0,94.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3' stroke-linejoin='round'/><path d='M46.0,22.0 L46.0,94.0' stroke='#ffa94d' stroke-width='2.4' stroke-linecap='round' fill='none'/><path d='M14.0,94.0 L68.0,47.5' stroke='#ffa94d' stroke-width='2.4' stroke-linecap='round' fill='none'/><path d='M108.0,94.0 L29.5,59.1' stroke='#ffa94d' stroke-width='2.4' stroke-linecap='round' fill='none'/><circle cx='46.0' cy='66.4' r='5' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/></svg>",
+   "aciklama": "Dar açılı üçgende yükseklikler iç bölgede kesişir.",
+   "ek": "Dar açılı üçgenin bütün açıları 90°'den küçüktür.",
+   "akilda": "Dar açılı: içeride",
+   "soru": {
+    "soru": "Dar açılı üçgende yüksekliklerin kesiştiği nokta nerededir?",
+    "secenekler": [
+     "Bir köşede",
+     "İç bölgede",
+     "Dış bölgede"
+    ],
+    "dogru": 1,
+    "ipucu": "Karttaki sarı noktanın yerine bak.",
+    "aciklama": "Dar açılı üçgende yükseklikler iç bölgede kesişir. (s. 25)"
+   }
+  },
+  {
+   "ad": "Dik Açılıda Yükseklikler",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='24.0,24.0 24.0,98.0 102.0,98.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3' stroke-linejoin='round'/><path d='M24.0,98.0 L60.9,59.1' stroke='#ffa94d' stroke-width='3' stroke-linecap='round' fill='none'/><path d='M24.0,24.0 L24.0,98.0' stroke='#ffa94d' stroke-width='4' stroke-linecap='round' fill='none'/><path d='M24.0,98.0 L102.0,98.0' stroke='#ffa94d' stroke-width='4' stroke-linecap='round' fill='none'/><path d='M24.0,84.0 L38.0,84.0 L38.0,98.0' stroke='#f2c14e' stroke-width='2.6' fill='none'/><circle cx='24.0' cy='98.0' r='6' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/></svg>",
+   "aciklama": "Dik açılı üçgende yükseklikler dik açının köşesinde kesişir.",
+   "ek": "Birbirine dik iki kenar zaten birer yüksekliktir. Üçüncü yükseklik de aynı köşeden çıkar.",
+   "akilda": "Dik açılı: dik köşede",
+   "soru": {
+    "soru": "Dik açılı üçgende yüksekliklerin ikisi zaten çizilidir. Bunlar nedir?",
+    "secenekler": [
+     "Birbirine dik iki kenar",
+     "En uzun kenar ve bir açı",
+     "İki kenarortay"
+    ],
+    "dogru": 0,
+    "ipucu": "Bilgi kartının ikinci cümlesine bak.",
+    "aciklama": "Dik kenarlar birbirine dik indiği için birer yüksekliktir. (s. 24–25)"
+   }
+  },
+  {
+   "ad": "Geniş Açılıda Yükseklikler",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='48.0,78.0 12.0,104.0 100.0,104.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3' stroke-linejoin='round'/><path d='M12.0,104.0 L48.0,32.0' stroke='#ffa94d' stroke-width='2.4' stroke-linecap='round' fill='none' stroke-dasharray='7 6'/><path d='M100.0,104.0 L48.0,32.0' stroke='#ffa94d' stroke-width='2.4' stroke-linecap='round' fill='none' stroke-dasharray='7 6'/><path d='M48.0,104.0 L48.0,32.0' stroke='#ffa94d' stroke-width='2.4' stroke-linecap='round' fill='none' stroke-dasharray='7 6'/><circle cx='48.0' cy='32.0' r='5' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/></svg>",
+   "aciklama": "Geniş açılı üçgende yüksekliklerin uzantıları dış bölgede kesişir.",
+   "ek": "İki yükseklik, kenarın kendisine değil uzantısına iner. Bu yüzden kenarları uzatarak çizeriz.",
+   "akilda": "Geniş açılı: dışarıda",
+   "soru": {
+    "soru": "Geniş açılı üçgende yükseklik çizerken neden bazı kenarları uzatırız?",
+    "secenekler": [
+     "Üçgeni büyütmek için",
+     "Kenarı ortalamak için",
+     "Dikme kenarın uzantısına indiği için"
+    ],
+    "dogru": 2,
+    "ipucu": "Yüksekliğin nereye indiğini söyleyen cümleyi oku.",
+    "aciklama": "Geniş açılı üçgende iki yükseklik kenarların uzantısına iner. (s. 24–25)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Üç açıortay tek noktada, iç bölgede kesişir.",
+  "Kenarortayların kesiştiği noktaya ağırlık merkezi denir.",
+  "Dar açılı üçgende yükseklikler iç bölgede kesişir.",
+  "Dik açılı üçgende yükseklikler dik açının köşesinde kesişir.",
+  "Geniş açılı üçgende yükseklikler dış bölgede kesişir.",
+  "Ağırlık merkezi her üçgende iç bölgededir."
+ ],
+ "sorular": [
+  {
+   "soru": "Görselde iki kenarın orta noktası karşı köşelere bağlanmış. G noktasına ne ad verilir?",
+   "secenekler": [
+    "Ağırlık merkezi",
+    "Dik köşe",
+    "Kenar orta dikme"
+   ],
+   "dogru": 0,
+   "ipucu": "Orta noktayı köşeye bağlayan çizginin adını bul.",
+   "aciklama": "Bu çizgiler kenarortaydır; kesiştikleri nokta ağırlık merkezidir. (s. 23)",
+   "kavram": "Ağırlık Merkezi",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='ABC üçgeninde iki kenarın orta noktası karşı köşelere bağlanmış, çizgiler G noktasında kesişiyor'><rect width='300' height='180' rx='16' fill='#1b2340'/><polygon points='120.0,28.0 50.0,144.0 262.0,144.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3.5' stroke-linejoin='round'/><path d='M120.0,28.0 L156.0,144.0' stroke='#cfe0ff' stroke-width='3' stroke-linecap='round' fill='none'/><path d='M262.0,144.0 L85.0,86.0' stroke='#cfe0ff' stroke-width='3' stroke-linecap='round' fill='none'/><path d='M103.0,152.0 L103.0,136.0' stroke='#f2c14e' stroke-width='3' stroke-linecap='round'/><path d='M209.0,152.0 L209.0,136.0' stroke='#f2c14e' stroke-width='3' stroke-linecap='round'/><path d='M97.2,50.3 L110.9,58.6' stroke='#f2c14e' stroke-width='3' stroke-linecap='round'/><path d='M94.1,55.4 L107.8,63.7' stroke='#f2c14e' stroke-width='3' stroke-linecap='round'/><path d='M62.2,108.3 L75.9,116.6' stroke='#f2c14e' stroke-width='3' stroke-linecap='round'/><path d='M59.1,113.4 L72.8,121.7' stroke='#f2c14e' stroke-width='3' stroke-linecap='round'/><circle cx='144.0' cy='105.3' r='6' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/><text x='158.0' y='97.3' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f2c14e'>G</text><text x='106.0' y='30.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>A</text><text x='36.0' y='154.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>B</text><text x='276.0' y='154.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>C</text></svg>"
+  },
+  {
+   "soru": "Bir üçgenin yükseklikleri tam bir köşesinde kesişti. Bu üçgenin en büyük açısı kaç derecedir?",
+   "cevap": "90",
+   "ipucu": "Hangi tür üçgende böyle olur?",
+   "aciklama": "Yükseklikler yalnız dik açılı üçgende bir köşede kesişir; en büyük açı 90°'dir. (s. 25)",
+   "kavram": "Dik Açılıda Yükseklikler",
+   "birim": "°",
+   "yardim": {
+    "adimlar": [
+     "Kesişim içeride değil, dışarıda da değil.",
+     "Bu üçgenin türünü söyle.",
+     "O türün adını veren açıyı yaz."
+    ]
+   }
+  },
+  {
+   "soru": "Bir üçgenin yükseklikleri iç bölgede kesişiyor. Açıları hangisi olabilir?",
+   "secenekler": [
+    "100°, 50°, 30°",
+    "90°, 45°, 45°",
+    "70°, 60°, 50°"
+   ],
+   "dogru": 2,
+   "ipucu": "Her şıkta en büyük açıya bak.",
+   "aciklama": "Kesişim içerideyse üçgen dar açılıdır; bütün açıları 90°'den küçüktür. (s. 25)",
+   "kavram": "Dar Açılıda Yükseklikler"
+  },
+  {
+   "soru": "Hangisi her üçgen için doğrudur?",
+   "secenekler": [
+    "Yükseklikler iç bölgede kesişir.",
+    "Kenarortaylar iç bölgede kesişir.",
+    "Açıortaylar bir köşede kesişir."
+   ],
+   "dogru": 1,
+   "ipucu": "Her cümleyi geniş açılı bir üçgende dene.",
+   "aciklama": "Kenarortayların kesişim noktası her zaman iç bölgededir. (s. 23)",
+   "kavram": "Hep İçeride Olanlar"
+  },
+  {
+   "soru": "Bir üçgende en çok kaç kenarortay çizilebilir?",
+   "cevap": "3",
+   "ipucu": "Her kenarın bir orta noktası var.",
+   "aciklama": "Üç kenarın her birine bir kenarortay çizilir: 3. (s. 23)",
+   "kavram": "Ağırlık Merkezi",
+   "yardim": {
+    "adimlar": [
+     "Üçgenin kaç kenarı var?",
+     "Her kenar için bir kenarortay say."
+    ]
+   }
+  },
+  {
+   "soru": "Ece, “Geniş açılı üçgende ağırlık merkezi dışarıda olur.” dedi. Bu söz için ne dersin?",
+   "secenekler": [
+    "Yanlış, bir köşede olur.",
+    "Doğru, çünkü yükseklikler dışarıda kesişir.",
+    "Yanlış, içeride olur."
+   ],
+   "dogru": 2,
+   "ipucu": "Ece hangi iki çizgiyi karıştırmış olabilir?",
+   "aciklama": "Dışarıda kesişen yüksekliklerdir. Ağırlık merkezi her üçgende iç bölgededir. (s. 23, 25)",
+   "kavram": "Hep İçeride Olanlar"
+  },
+  {
+   "soru": "Görselde yüksekliklerin uzantıları H noktasında kesişiyor. Bu üçgen hangi türdendir?",
+   "secenekler": [
+    "Geniş açılı",
+    "Dar açılı",
+    "Dik açılı"
+   ],
+   "dogru": 0,
+   "ipucu": "H noktası üçgenin neresinde?",
+   "aciklama": "Kesişim noktası dış bölgede olduğuna göre üçgen geniş açılıdır. (s. 25)",
+   "kavram": "Geniş Açılıda Yükseklikler",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Bir üçgen ve üçgenin üstünde, dışarıda duran H noktası'><rect width='300' height='180' rx='16' fill='#1b2340'/><polygon points='120.0,90.0 60.0,150.0 240.0,150.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3.5' stroke-linejoin='round'/><path d='M60.0,150.0 L120.0,30.0' stroke='#ffa94d' stroke-width='2.6' stroke-linecap='round' fill='none' stroke-dasharray='7 6'/><path d='M240.0,150.0 L120.0,30.0' stroke='#ffa94d' stroke-width='2.6' stroke-linecap='round' fill='none' stroke-dasharray='7 6'/><path d='M120.0,150.0 L120.0,30.0' stroke='#ffa94d' stroke-width='2.6' stroke-linecap='round' fill='none' stroke-dasharray='7 6'/><circle cx='120.0' cy='30.0' r='6' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/><text x='136.0' y='34.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f2c14e'>H</text></svg>"
+  },
+  {
+   "soru": "Efe aynı üçgende açıortayların ve yüksekliklerin kesişim noktalarını işaretledi. Biri içeride, biri dışarıda çıktı. İçerideki hangi çizgilerin noktasıdır?",
+   "secenekler": [
+    "Yüksekliklerin",
+    "Açıortayların",
+    "İkisi de olabilir"
+   ],
+   "dogru": 1,
+   "ipucu": "Hangi çizginin noktası üçgenin türüne göre yer değiştirir?",
+   "aciklama": "Açıortaylar her üçgende iç bölgede kesişir. Dışarıdaki nokta yüksekliklerindir. (s. 23, 25)",
+   "kavram": "Açıortayların Kesişimi"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

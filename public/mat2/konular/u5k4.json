@@ -1,0 +1,238 @@
+{
+ "id": "u5k4",
+ "unite": "5. Tema: Geometrik Şekiller",
+ "baslik": "Kenarortay İnşası",
+ "sayfalar": "s. 28–30",
+ "giris": "Kenarortayı cetvelle ölçmeden çizebilir miyiz? Evet! Pergel ve ölçüsüz cetvelle önce kenarın ortasını bulacak, sonra bu noktayı köşeyle birleştireceğiz. Buna inşa etmek denir.",
+ "kavramlar": [
+  {
+   "ad": "Pergel ve Ölçüsüz Cetvel",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M56.0,34.0 L36.0,78.0' stroke='#c9d2ea' stroke-width='6' stroke-linecap='round' fill='none'/><path d='M56.0,34.0 L72.0,69.2' stroke='#c9d2ea' stroke-width='6' stroke-linecap='round' fill='none'/><path d='M72.0,69.2 L76.0,78.0' stroke='#f2c14e' stroke-width='7' stroke-linecap='round' fill='none'/><circle cx='56.0' cy='34.0' r='8' fill='#8fa0cc' stroke='#1b2340' stroke-width='2'/><rect x='52.0' y='12.0' width='8' height='16' rx='3' fill='#8fa0cc'/><g transform='translate(18 88) rotate(0)'><rect x='0' y='0' width='84' height='24' rx='4' fill='#ffd98a' stroke='#8a6d3b' stroke-width='2'/><circle cx='70' cy='12' r='4' fill='#1b2340'/></g></svg>",
+   "aciklama": "Kenarortay inşasında yalnız iki araç kullanılır: pergel ve ölçüsüz cetvel.",
+   "ek": "Ölçüsüz cetvelde sayı yoktur. Onunla ölçmeyiz, yalnız düz çizgi çizeriz.",
+   "akilda": "Ölçmek yok, çizmek var",
+   "soru": {
+    "soru": "Ölçüsüz cetvel ne işe yarar?",
+    "secenekler": [
+     "Uzunluk ölçmeye",
+     "Düz çizgi çizmeye",
+     "Açı ölçmeye"
+    ],
+    "dogru": 1,
+    "ipucu": "Bu cetvelde sayı olmadığını düşün.",
+    "aciklama": "Ölçüsüz cetvelle yalnız düz çizgi çizilir. (s. 28)"
+   }
+  },
+  {
+   "ad": "Önce Orta Nokta",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='46.0,22.0 14.0,94.0 108.0,94.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3' stroke-linejoin='round'/><path d='M34.5,100.0 L34.5,88.0' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><path d='M40.5,100.0 L40.5,88.0' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><path d='M81.5,100.0 L81.5,88.0' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><path d='M87.5,100.0 L87.5,88.0' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><circle cx='61.0' cy='94.0' r='6' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/><circle cx='46.0' cy='22.0' r='4' fill='#f5f6fa' stroke='#1b2340' stroke-width='1.6'/></svg>",
+   "aciklama": "Kenarortay iki noktayı birleştirir: köşe ve karşı kenarın orta noktası.",
+   "ek": "Köşe zaten hazırdır. Bu yüzden inşa, orta noktayı bulmakla başlar.",
+   "akilda": "İlk iş: orta nokta",
+   "soru": {
+    "soru": "Kenarortay inşasında önce hangi nokta bulunur?",
+    "secenekler": [
+     "Kenarın orta noktası",
+     "Ağırlık merkezi",
+     "Yüksekliğin indiği nokta"
+    ],
+    "dogru": 0,
+    "ipucu": "Hazır olmayan noktayı düşün.",
+    "aciklama": "Önce kenarın orta noktası belirlenir. (s. 28)"
+   }
+  },
+  {
+   "ad": "İki Yay, Aynı Açıklık",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M24.0,72.0 L96.0,72.0' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round' fill='none'/><path d='M50.4,34.3 A46.0,46.0 0 0 1 50.4,109.7' stroke='#6fb3ff' stroke-width='2.6' fill='none' stroke-linecap='round'/><path d='M69.6,34.3 A46.0,46.0 0 0 0 69.6,109.7' stroke='#6fb3ff' stroke-width='2.6' fill='none' stroke-linecap='round'/><circle cx='60.0' cy='43.4' r='4.5' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/><circle cx='60.0' cy='100.6' r='4.5' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/><circle cx='24.0' cy='72.0' r='4' fill='#f5f6fa' stroke='#1b2340' stroke-width='1.6'/><circle cx='96.0' cy='72.0' r='4' fill='#f5f6fa' stroke='#1b2340' stroke-width='1.6'/></svg>",
+   "aciklama": "Pergelin ucu önce kenarın bir ucuna, sonra öteki ucuna konur. Aynı açıklıkla iki yay çizilir.",
+   "ek": "Açıklık kenarın yarısından büyük olmalıdır. Yoksa yaylar iki noktada kesişmez.",
+   "akilda": "Pergelin ayarını bozma",
+   "soru": {
+    "soru": "İkinci yayı çizmeden önce pergelin açıklığı ne olmalı?",
+    "secenekler": [
+     "Biraz büyütülmeli",
+     "Yarıya indirilmeli",
+     "Hiç değişmemeli"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın akılda kalsın sözüne bak.",
+    "aciklama": "İki yay da aynı açıklıkla çizilir. (s. 28)"
+   }
+  },
+  {
+   "ad": "K ile L'yi Birleştir",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M24.0,72.0 L96.0,72.0' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round' fill='none'/><path d='M50.4,34.3 A46.0,46.0 0 0 1 50.4,109.7' stroke='#6fb3ff' stroke-width='2.6' fill='none' stroke-linecap='round'/><path d='M69.6,34.3 A46.0,46.0 0 0 0 69.6,109.7' stroke='#6fb3ff' stroke-width='2.6' fill='none' stroke-linecap='round'/><path d='M60.0,43.4 L60.0,100.6' stroke='#f783ac' stroke-width='3' stroke-linecap='round' fill='none'/><circle cx='60.0' cy='43.4' r='4.5' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/><circle cx='60.0' cy='100.6' r='4.5' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/><text x='74.0' y='39.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#f2c14e'>K</text><text x='74.0' y='112.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#f2c14e'>L</text><circle cx='60.0' cy='72.0' r='4' fill='#57d68d' stroke='#1b2340' stroke-width='1.6'/></svg>",
+   "aciklama": "Yayların kesiştiği K ve L noktaları cetvelle birleştirilir. Bu çizgi, kenarın orta dikmesidir.",
+   "ek": "Orta dikmenin kenarı kestiği yer, aradığımız orta noktadır.",
+   "akilda": "Orta dikme ortayı gösterir",
+   "soru": {
+    "soru": "K ile L'yi birleştiren çizgi, alt kenarın neyidir?",
+    "secenekler": [
+     "Açıortayı",
+     "Orta dikmesi",
+     "Yüksekliği"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesini oku.",
+    "aciklama": "K ve L'yi birleştiren çizgi kenarın orta dikmesidir. (s. 28)"
+   }
+  },
+  {
+   "ad": "Köşeyle Birleştir",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='46.0,22.0 14.0,94.0 108.0,94.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3' stroke-linejoin='round'/><path d='M61.0,94.0 L46.0,22.0' stroke='#57d68d' stroke-width='4' stroke-linecap='round' fill='none'/><circle cx='61.0' cy='94.0' r='5' fill='#57d68d' stroke='#1b2340' stroke-width='1.6'/><circle cx='46.0' cy='22.0' r='5' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/></svg>",
+   "aciklama": "Son adımda orta nokta, karşısındaki köşeyle birleştirilir. Oluşan doğru parçası kenarortaydır.",
+   "ek": "Yaylar ve orta dikme yalnız orta noktayı bulmak içindir.",
+   "akilda": "Son çizgi kenarortay",
+   "soru": {
+    "soru": "Orta noktayı buldun. Kenarortay için onu nereyle birleştirirsin?",
+    "secenekler": [
+     "K noktasıyla",
+     "Kenarın bir ucuyla",
+     "Karşısındaki köşeyle"
+    ],
+    "dogru": 2,
+    "ipucu": "Kenarortayın nereden nereye gittiğini düşün.",
+    "aciklama": "Orta nokta, kenarın karşısındaki köşeyle birleştirilir. (s. 28–29)"
+   }
+  },
+  {
+   "ad": "Orta Dikme Yetince",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='60.0,20.0 26.0,96.0 94.0,96.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3' stroke-linejoin='round'/><path d='M37.5,55.5 L48.5,60.5' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><path d='M71.5,60.5 L82.5,55.5' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><path d='M60.0,8.0 L60.0,112.0' stroke='#f783ac' stroke-width='3.4' stroke-linecap='round' fill='none'/><circle cx='60.0' cy='20.0' r='5' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/></svg>",
+   "aciklama": "İkizkenar üçgenin eşit olmayan kenarında orta dikme, karşıdaki köşeden de geçer. Eşkenar üçgende bu, her kenarda olur.",
+   "ek": "O zaman kenarortay, orta dikmenin üzerindedir. Ayrıca birleştirmeye gerek kalmaz.",
+   "akilda": "İkizkenarda bir, eşkenarda üç kenar",
+   "soru": {
+    "soru": "Hangi üçgende orta dikme, üç kenarda da karşı köşeden geçer?",
+    "secenekler": [
+     "Eşkenar üçgende",
+     "Çeşitkenar üçgende",
+     "Hiçbir üçgende"
+    ],
+    "dogru": 0,
+    "ipucu": "Bilgi kartında “her kenarda” sözünü bul.",
+    "aciklama": "Eşkenar üçgende her kenarın orta dikmesi karşı köşeden geçer. (s. 29)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Kenarortay inşasında önce kenarın orta noktası bulunur.",
+  "İki yay da aynı pergel açıklığıyla çizilir.",
+  "Pergel açıklığı, kenarın yarısından büyük olmalıdır.",
+  "Orta dikme, kenarın orta noktasını gösterir.",
+  "Son adımda orta nokta, karşısındaki köşeyle birleştirilir.",
+  "Eşkenar üçgende orta dikme her kenarda köşeden de geçer."
+ ],
+ "sorular": [
+  {
+   "soru": "BC kenarı 10 cm. Yayların iki noktada kesişmesi için pergel açıklığı hangisi olabilir?",
+   "secenekler": [
+    "3 cm",
+    "4 cm",
+    "7 cm"
+   ],
+   "dogru": 2,
+   "ipucu": "Yaylar birbirine yetişmezse kesişebilir mi?",
+   "aciklama": "Açıklık 10 ÷ 2 = 5 cm'den büyük olmalı. 7 cm uygundur. (s. 28)",
+   "kavram": "İki Yay, Aynı Açıklık"
+  },
+  {
+   "soru": "Kenarortay inşasının adımları hangisinde doğru sıradadır?",
+   "secenekler": [
+    "Köşeyle birleştir, iki yay çiz, orta noktayı bul",
+    "İki yay çiz, orta noktayı bul, köşeyle birleştir",
+    "Orta noktayı bul, köşeyle birleştir, iki yay çiz"
+   ],
+   "dogru": 1,
+   "ipucu": "Yayların ne işe yaradığını düşün.",
+   "aciklama": "Yaylar orta noktayı buldurur; en son köşeyle birleştirilir. (s. 28–29)",
+   "kavram": "Köşeyle Birleştir"
+  },
+  {
+   "soru": "BC kenarı 18 cm. İnşada orta dikme BC'yi F noktasında kesti. FC kaç santimetredir?",
+   "cevap": "9",
+   "ipucu": "Orta dikme kenarı nasıl böler?",
+   "aciklama": "F, BC'nin orta noktasıdır. 18 ÷ 2 = 9 cm. (s. 28)",
+   "kavram": "K ile L'yi Birleştir",
+   "birim": "cm",
+   "yardim": {
+    "adimlar": [
+     "F noktası BC'nin neresindedir?",
+     "18'i iki eşit parçaya ayır."
+    ]
+   }
+  },
+  {
+   "soru": "Ali çeşitkenar üçgende K ile L'yi birleştirdi ve “Kenarortay bitti.” dedi. Hangi adımı unuttu?",
+   "secenekler": [
+    "Orta noktayı köşeyle birleştirmeyi",
+    "Pergelin açıklığını değiştirmeyi",
+    "Kenarı cetvelle ölçmeyi"
+   ],
+   "dogru": 0,
+   "ipucu": "Ali'nin çizdiği çizginin adını düşün.",
+   "aciklama": "Ali orta dikmeyi çizdi. Orta noktayı karşı köşeyle birleştirmeliydi. (s. 28–29)",
+   "kavram": "Köşeyle Birleştir"
+  },
+  {
+   "soru": "B ve C merkezli yaylar 8 cm açıklıkla çizildi ve K noktasında kesişti. KC kaç santimetredir?",
+   "cevap": "8",
+   "ipucu": "K noktası C merkezli yayın üzerinde.",
+   "aciklama": "Yayın her noktası merkeze pergel açıklığı kadar uzaktır. KC = 8 cm. (s. 28)",
+   "kavram": "İki Yay, Aynı Açıklık",
+   "birim": "cm",
+   "yardim": {
+    "adimlar": [
+     "C merkezli yay hangi açıklıkla çizildi?",
+     "K bu yayın üzerinde. C'ye uzaklığını yaz."
+    ]
+   }
+  },
+  {
+   "soru": "ABC üçgeninde BC kenarının orta dikmesi A köşesinden geçti. AB = 7 cm ise AC kaç santimetredir?",
+   "cevap": "7",
+   "ipucu": "Orta dikme hangi tür üçgende karşı köşeden geçiyordu?",
+   "aciklama": "Orta dikme karşı köşeden geçiyorsa AB ile AC eşittir. AC = 7 cm. (s. 29)",
+   "kavram": "Orta Dikme Yetince",
+   "birim": "cm",
+   "yardim": {
+    "adimlar": [
+     "Üçgeni çiz, BC altta olsun.",
+     "Bu üçgenin yan kenarlarını karşılaştır."
+    ]
+   }
+  },
+  {
+   "soru": "Selin inşa yaparken kenarın ortasını cetvelin sayılarına bakarak buldu. Neden kurala uymadı?",
+   "secenekler": [
+    "Pergel hiç kullanılmamalıydı.",
+    "Üçgen çeşitkenar olmamalıydı.",
+    "İnşada ölçüm yapılmaz."
+   ],
+   "dogru": 2,
+   "ipucu": "İnşada hangi cetvelin kullanıldığını düşün.",
+   "aciklama": "İnşada yalnız pergel ve ölçüsüz cetvel kullanılır; uzunluk ölçülmez. (s. 28)",
+   "kavram": "Pergel ve Ölçüsüz Cetvel"
+  },
+  {
+   "soru": "A köşesinden çıkan kenarortayı inşa edeceksin. Yayların merkezleri hangi noktalar olmalı?",
+   "secenekler": [
+    "A ve B",
+    "B ve C",
+    "A ve C"
+   ],
+   "dogru": 1,
+   "ipucu": "A köşesinin karşısındaki kenarın uçlarını bul.",
+   "aciklama": "A'nın karşısındaki kenar BC'dir; yaylar B ve C merkezli çizilir. (s. 28)",
+   "kavram": "Önce Orta Nokta"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

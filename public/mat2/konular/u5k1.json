@@ -1,0 +1,241 @@
+{
+ "id": "u5k1",
+ "unite": "5. Tema: Geometrik Şekiller",
+ "baslik": "Üçgenin Yardımcı Elemanları",
+ "sayfalar": "s. 15–18, 21",
+ "giris": "Üçgenin kenarları ve açıları var. Peki üzerine başka hangi çizgiler çizilir? Kâğıttan bir üçgeni katlayarak dört özel çizgi bulacağız: açıortay, yükseklik, kenar orta dikme ve kenarortay.",
+ "kavramlar": [
+  {
+   "ad": "Temel ve Yardımcı Eleman",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='28.0,22.0 14.0,94.0 108.0,94.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3' stroke-linejoin='round'/><path d='M28.0,22.0 L28.0,94.0' stroke='#ffa94d' stroke-width='2.6' stroke-linecap='round' fill='none'/><path d='M28.0,22.0 L52.1,94.0' stroke='#6fb3ff' stroke-width='2.6' stroke-linecap='round' fill='none'/><path d='M28.0,22.0 L61.0,94.0' stroke='#57d68d' stroke-width='2.6' stroke-linecap='round' fill='none'/></svg>",
+   "aciklama": "Üçgenin kenarları ve açıları temel elemandır. Açıortay, yükseklik, kenar orta dikme ve kenarortay ise yardımcı elemandır.",
+   "ek": "Yardımcı elemanları üçgene sonradan biz çizeriz.",
+   "akilda": "Temel: kenar ve açı",
+   "soru": {
+    "soru": "Yükseklik ve kenarortay üçgenin nasıl elemanlarıdır?",
+    "secenekler": [
+     "Temel eleman",
+     "Yardımcı eleman",
+     "Dış eleman"
+    ],
+    "dogru": 1,
+    "ipucu": "Bilgi kartının ilk iki cümlesini karşılaştır.",
+    "aciklama": "Kenar ve açı temel; açıortay, yükseklik, kenar orta dikme ve kenarortay yardımcı elemandır. (s. 21)"
+   }
+  },
+  {
+   "ad": "Açıortay",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='46.0,22.0 14.0,94.0 108.0,94.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3' stroke-linejoin='round'/><path d='M46.0,22.0 L56.6,94.0' stroke='#6fb3ff' stroke-width='3' stroke-linecap='round' fill='none'/><path d='M37.9,40.3 A20,20 0 0 0 48.9,41.8' stroke='#f2c14e' stroke-width='3' fill='none' stroke-linecap='round'/><path d='M49.5,45.7 A24,24 0 0 0 61.7,40.2' stroke='#f2c14e' stroke-width='3' fill='none' stroke-linecap='round'/></svg>",
+   "aciklama": "Üçgenin bir iç açısını iki eş açıya bölen ve karşı kenarı kesen çizgiye açıortay denir.",
+   "ek": "İki yan kenar üst üste gelecek biçimde katlarsan kat izi açıortay olur.",
+   "akilda": "Açıyı ikiye böler",
+   "soru": {
+    "soru": "Açıortay neyi iki eş parçaya böler?",
+    "secenekler": [
+     "Bir açıyı",
+     "Bir kenarı",
+     "Üçgenin çevresini"
+    ],
+    "dogru": 0,
+    "ipucu": "Bu çizginin adındaki ilk kelimeye bak.",
+    "aciklama": "Açıortay bir iç açıyı iki eş açıya böler. (s. 16)"
+   }
+  },
+  {
+   "ad": "Yükseklik",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='46.0,22.0 14.0,94.0 108.0,94.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3' stroke-linejoin='round'/><path d='M46.0,22.0 L46.0,94.0' stroke='#ffa94d' stroke-width='3' stroke-linecap='round' fill='none'/><path d='M46.0,83.0 L57.0,83.0 L57.0,94.0' stroke='#f2c14e' stroke-width='2.6' fill='none'/></svg>",
+   "aciklama": "Bir köşeden karşı kenara ya da kenarın uzantısına çizilen dikmeye yükseklik denir.",
+   "ek": "Alt kenarı kendi üstüne, tepe köşesinin hizasından katlarsan kat izi yükseklik olur.",
+   "akilda": "Köşeden dik iner",
+   "soru": {
+    "soru": "Yükseklik, indiği kenarla kaç derecelik açı yapar?",
+    "cevap": "90",
+    "ipucu": "Karttaki köşeli işaretin anlamını düşün.",
+    "aciklama": "Yükseklik kenara dik iner; dik açı 90°'dir. (s. 17)",
+    "birim": "°",
+    "yardim": {
+     "adimlar": [
+      "Yükseklik kenara nasıl iner?",
+      "Dik açının ölçüsünü düşün."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Kenar Orta Dikme",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='46.0,22.0 14.0,94.0 108.0,94.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3' stroke-linejoin='round'/><path d='M61.0,38.0 L61.0,108.0' stroke='#f783ac' stroke-width='3' stroke-linecap='round' fill='none'/><path d='M61.0,83.0 L72.0,83.0 L72.0,94.0' stroke='#f2c14e' stroke-width='2.6' fill='none'/><path d='M34.5,100.0 L34.5,88.0' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><path d='M40.5,100.0 L40.5,88.0' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><path d='M81.5,100.0 L81.5,88.0' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><path d='M87.5,100.0 L87.5,88.0' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/></svg>",
+   "aciklama": "Bir kenarı dik kesen ve iki eşit parçaya ayıran çizgiye kenar orta dikme denir.",
+   "ek": "İki köşe üst üste gelecek biçimde katlarsan kat izi kenar orta dikme olur.",
+   "akilda": "Hem ortada hem dik",
+   "soru": {
+    "soru": "Kenar orta dikmenin iki özelliği hangisinde birlikte verilmiştir?",
+    "secenekler": [
+     "Açıyı böler ve köşeden çıkar.",
+     "Köşeden çıkar ve kenara diktir.",
+     "Kenarı ortalar ve kenara diktir."
+    ],
+    "dogru": 2,
+    "ipucu": "Çizginin adındaki üç kelimeyi tek tek düşün.",
+    "aciklama": "Kenar orta dikme kenarı iki eşit parçaya ayırır ve kenara diktir. (s. 18)"
+   }
+  },
+  {
+   "ad": "Kenarortay",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='46.0,22.0 14.0,94.0 108.0,94.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3' stroke-linejoin='round'/><path d='M46.0,22.0 L61.0,94.0' stroke='#57d68d' stroke-width='3' stroke-linecap='round' fill='none'/><path d='M34.5,100.0 L34.5,88.0' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><path d='M40.5,100.0 L40.5,88.0' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><path d='M81.5,100.0 L81.5,88.0' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><path d='M87.5,100.0 L87.5,88.0' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><circle cx='61.0' cy='94.0' r='4' fill='#57d68d' stroke='#1b2340' stroke-width='1.6'/></svg>",
+   "aciklama": "Bir kenarın orta noktasını karşısındaki köşeyle birleştiren doğru parçasına kenarortay denir.",
+   "ek": "Önce katlayarak kenarın ortasını buluruz, sonra bu noktayı köşeye bağlarız.",
+   "akilda": "Köşeden kenarın ortasına",
+   "soru": {
+    "soru": "Kenarortay hangi iki noktayı birleştirir?",
+    "secenekler": [
+     "İki köşeyi",
+     "Bir köşe ile karşı kenarın ortasını",
+     "İki kenarın ortasını"
+    ],
+    "dogru": 1,
+    "ipucu": "Bilgi kartında birleştirilen iki noktayı bul.",
+    "aciklama": "Kenarortay, kenarın orta noktası ile karşı köşeyi birleştirir. (s. 18)"
+   }
+  },
+  {
+   "ad": "Kenarortay mı, Orta Dikme mi?",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='46.0,22.0 14.0,94.0 108.0,94.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3' stroke-linejoin='round'/><path d='M46.0,22.0 L61.0,94.0' stroke='#57d68d' stroke-width='3' stroke-linecap='round' fill='none'/><path d='M61.0,38.0 L61.0,108.0' stroke='#f783ac' stroke-width='3' stroke-linecap='round' fill='none'/><circle cx='61.0' cy='94.0' r='4' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/></svg>",
+   "aciklama": "İkisi de kenarın ortasından geçer. Kenarortay her zaman köşeden çıkar; kenar orta dikme her zaman kenara diktir.",
+   "ek": "Şüphede kalırsan iki şeye bak: Çizgi köşeden çıkıyor mu? Kenarla dik açı yapıyor mu?",
+   "akilda": "Köşe mi, dik açı mı?",
+   "soru": {
+    "soru": "Hangisi her üçgende kenara diktir?",
+    "secenekler": [
+     "Kenarortay",
+     "Açıortay",
+     "Kenar orta dikme"
+    ],
+    "dogru": 2,
+    "ipucu": "Çizgilerin adlarını yavaşça oku.",
+    "aciklama": "Kenar orta dikme her zaman kenara diktir; kenarortayın dik olması gerekmez. (s. 18)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Kenar ve açı, üçgenin temel elemanlarıdır.",
+  "Açıortay, bir açıyı iki eş parçaya böler.",
+  "Yükseklik, köşeden karşı kenara dik iner.",
+  "Kenar orta dikme, kenarı ortasından dik keser.",
+  "Kenarortay, köşeyi karşı kenarın ortasına bağlar.",
+  "Katlayınca kalan iz, bize bu çizgileri gösterir."
+ ],
+ "sorular": [
+  {
+   "soru": "Görseldeki AD hangi yardımcı elemandır?",
+   "secenekler": [
+    "Kenarortay",
+    "Yükseklik",
+    "Açıortay"
+   ],
+   "dogru": 2,
+   "ipucu": "AD çizgisinin iki yanındaki sayıları karşılaştır.",
+   "aciklama": "AD, A açısını 35° ve 35° olmak üzere iki eş açıya bölüyor; bu bir açıortaydır. (s. 16)",
+   "kavram": "Açıortay",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='ABC üçgeninde AD çizgisi, iki yanındaki 35 derecelik açılar'><rect width='300' height='180' rx='16' fill='#1b2340'/><polygon points='120.0,28.0 75.0,144.0 253.0,144.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3.5' stroke-linejoin='round'/><path d='M120.0,28.0 L148.6,144.0' stroke='#f5f6fa' stroke-width='3.5' stroke-linecap='round' fill='none'/><path d='M110.6,52.2 A26,26 0 0 0 126.2,53.2' stroke='#f2c14e' stroke-width='3' fill='none' stroke-linecap='round'/><path d='M127.2,57.1 A30,30 0 0 0 142.6,47.7' stroke='#f2c14e' stroke-width='3' fill='none' stroke-linecap='round'/><text x='116.3' y='90.9' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f2c14e'>35°</text><text x='150.2' y='82.5' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f2c14e'>35°</text><text x='106.0' y='30.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>A</text><text x='61.0' y='154.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>B</text><text x='267.0' y='154.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>C</text><text x='148.6' y='164.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>D</text></svg>"
+  },
+  {
+   "soru": "Açıortay bir açıyı 27° ve 27° olarak ikiye böldü. Bölünmeden önce açı kaç dereceydi?",
+   "cevap": "54",
+   "ipucu": "Bütün açı, iki parçadan oluşur.",
+   "aciklama": "27 + 27 = 54°. (s. 16)",
+   "kavram": "Açıortay",
+   "birim": "°",
+   "yardim": {
+    "adimlar": [
+     "Verilenler açının iki parçasıdır.",
+     "Bütünü bulmak için iki parçayı topla."
+    ]
+   }
+  },
+  {
+   "soru": "Kâğıt üçgenin iki köşesini üst üste getirip katladın. Kat izi hangi yardımcı elemandır?",
+   "secenekler": [
+    "Kenar orta dikme",
+    "Açıortay",
+    "Yükseklik"
+   ],
+   "dogru": 0,
+   "ipucu": "Üçüncü katlamayı gözünde canlandır.",
+   "aciklama": "İki köşe üst üste gelince kat izi, aradaki kenarı ortasından dik keser. Bu, kenar orta dikmedir. (s. 17–18)",
+   "kavram": "Kenar Orta Dikme"
+  },
+  {
+   "soru": "AF kenarortay ve BF = 7 cm. BC kenarı kaç santimetredir?",
+   "cevap": "14",
+   "ipucu": "F noktası BC kenarının neresinde?",
+   "aciklama": "F orta nokta olduğu için FC de 7 cm'dir. 7 + 7 = 14 cm. (s. 18)",
+   "kavram": "Kenarortay",
+   "birim": "cm",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='ABC üçgeninde AF kenarortayı, BF 7 santimetre'><rect width='300' height='180' rx='16' fill='#1b2340'/><polygon points='120.0,28.0 50.0,144.0 262.0,144.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3.5' stroke-linejoin='round'/><path d='M120.0,28.0 L156.0,144.0' stroke='#57d68d' stroke-width='3.5' stroke-linecap='round' fill='none'/><circle cx='156.0' cy='144.0' r='5' fill='#57d68d' stroke='#1b2340' stroke-width='1.6'/><text x='106.0' y='30.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>A</text><text x='36.0' y='154.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>B</text><text x='276.0' y='154.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>C</text><text x='156.0' y='166.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>F</text><text x='103.0' y='166.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f2c14e'>7 cm</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "Kenarortay, karşı kenarın hangi noktasına gider?",
+     "FC'nin uzunluğunu da yaz.",
+     "İki parçayı topla."
+    ]
+   }
+  },
+  {
+   "soru": "Hangisi üçgenin temel elemanıdır?",
+   "secenekler": [
+    "Kenar orta dikme",
+    "Kenar",
+    "Açıortay"
+   ],
+   "dogru": 1,
+   "ipucu": "Üçgeni ilk çizdiğinde kendiliğinden oluşanı düşün.",
+   "aciklama": "Kenarlar ve açılar temel elemandır. (s. 21)",
+   "kavram": "Temel ve Yardımcı Eleman"
+  },
+  {
+   "soru": "Zeynep, gönyeyle bir köşeden karşı kenara 90° yapan bir çizgi çizdi. Ne çizdi?",
+   "secenekler": [
+    "Kenarortay",
+    "Yükseklik",
+    "Açıortay"
+   ],
+   "dogru": 1,
+   "ipucu": "Çizginin nereden başladığına ve kenarla yaptığı açıya bak.",
+   "aciklama": "Köşeden karşı kenara çizilen dikme yüksekliktir. (s. 17)",
+   "kavram": "Yükseklik"
+  },
+  {
+   "soru": "Bir çizgi köşeden çıkıyor, kenarı ortalıyor ama kenara dik değil. Bu çizgi hangisidir?",
+   "secenekler": [
+    "Kenarortay",
+    "Yükseklik",
+    "Kenar orta dikme"
+   ],
+   "dogru": 0,
+   "ipucu": "Önce “dik değil” sözüne uymayanları ele.",
+   "aciklama": "Yükseklik ve kenar orta dikme diktir. Köşeyi kenarın ortasına bağlayan çizgi kenarortaydır. (s. 17–18)",
+   "kavram": "Kenarortay"
+  },
+  {
+   "soru": "Kenarortay ile kenar orta dikmenin ortak yanı hangisidir?",
+   "secenekler": [
+    "İkisi de her zaman bir köşeden çıkar.",
+    "İkisi de her zaman kenara diktir.",
+    "İkisi de kenarın orta noktasından geçer."
+   ],
+   "dogru": 2,
+   "ipucu": "Her şıkkı iki çizgi için ayrı ayrı kontrol et.",
+   "aciklama": "Kenar orta dikme köşeden çıkmak, kenarortay dik olmak zorunda değildir. İkisi de orta noktadan geçer. (s. 18)",
+   "kavram": "Kenarortay mı, Orta Dikme mi?"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

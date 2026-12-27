@@ -1,0 +1,277 @@
+{
+ "id": "u5k2",
+ "unite": "5. Tema: Geometrik Şekiller",
+ "baslik": "Çeşitkenar, İkizkenar ve Eşkenar Üçgende",
+ "sayfalar": "s. 20–21, 25, 27",
+ "giris": "Açıortay, yükseklik, kenarortay ve kenar orta dikme bazen aynı çizgi olur, bazen ayrı ayrı durur. Hangi üçgende ne olduğunu göreceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Çeşitkenar Üçgen",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='28.0,22.0 14.0,94.0 108.0,94.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3' stroke-linejoin='round'/><path d='M28.0,22.0 L28.0,94.0' stroke='#ffa94d' stroke-width='3' stroke-linecap='round' fill='none'/><path d='M28.0,22.0 L52.1,94.0' stroke='#6fb3ff' stroke-width='3' stroke-linecap='round' fill='none'/><path d='M28.0,22.0 L61.0,94.0' stroke='#57d68d' stroke-width='3' stroke-linecap='round' fill='none'/><circle cx='28.0' cy='94.0' r='4' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><circle cx='52.1' cy='94.0' r='4' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><circle cx='61.0' cy='94.0' r='4' fill='#57d68d' stroke='#1b2340' stroke-width='1.6'/></svg>",
+   "aciklama": "Çeşitkenar üçgende aynı köşeden çıkan yükseklik, açıortay ve kenarortay üç ayrı çizgidir.",
+   "ek": "Üç kenarı farklı uzunluktadır. Bu yüzden açıortay karşı kenarı iki eşit parçaya bölmez.",
+   "akilda": "Her çizgi ayrı yerde",
+   "soru": {
+    "soru": "Çeşitkenar üçgende bir köşeden çizilen açıortay, yükseklik ve kenarortay nasıl durur?",
+    "secenekler": [
+     "Hepsi üst üste gelir.",
+     "Üçü de ayrı çizgidir.",
+     "Hiçbiri köşeden çıkmaz."
+    ],
+    "dogru": 1,
+    "ipucu": "Karttaki üç renkli çizgiye bak.",
+    "aciklama": "Çeşitkenar üçgende bu üç çizgi birbirinden ayrıdır. (s. 20, 25)"
+   }
+  },
+  {
+   "ad": "İkizkenarın Eşit Olmayan Kenarı",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='60.0,20.0 26.0,96.0 94.0,96.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3' stroke-linejoin='round'/><path d='M37.5,55.5 L48.5,60.5' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><path d='M71.5,60.5 L82.5,55.5' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><path d='M60.0,20.0 L60.0,96.0' stroke='#57d68d' stroke-width='4' stroke-linecap='round' fill='none'/><path d='M60.0,85.0 L71.0,85.0 L71.0,96.0' stroke='#f2c14e' stroke-width='2.6' fill='none'/></svg>",
+   "aciklama": "İkizkenar üçgende, eşit olmayan kenara çizilen dört yardımcı eleman üst üste gelir.",
+   "ek": "Tepe köşesinden inen tek çizgi hem açıortay hem yükseklik hem de kenarortaydır. Kenar orta dikme de bu çizginin üstündedir.",
+   "akilda": "Dört çizgi bir arada",
+   "soru": {
+    "soru": "İkizkenar üçgende dört yardımcı eleman hangi kenarda üst üste gelir?",
+    "secenekler": [
+     "Eşit kenarların ikisinde",
+     "Kenarların hepsinde",
+     "Eşit olmayan kenarda"
+    ],
+    "dogru": 2,
+    "ipucu": "Bilgi kartının ilk cümlesine bak.",
+    "aciklama": "Dördü yalnız eşit uzunlukta olmayan kenarda çakışır. (s. 21)"
+   }
+  },
+  {
+   "ad": "Simetri Doğrusu",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='60.0,20.0 26.0,96.0 60.0,96.0' fill='#6fb3ff' stroke='#f5f6fa' stroke-width='2' stroke-linejoin='round'/><polygon points='60.0,20.0 60.0,96.0 94.0,96.0' fill='#ffb3cd' stroke='#f5f6fa' stroke-width='2' stroke-linejoin='round'/><path d='M60.0,10.0 L60.0,110.0' stroke='#f2c14e' stroke-width='3' stroke-linecap='round' fill='none' stroke-dasharray='7 6'/></svg>",
+   "aciklama": "İkizkenar üçgende üst üste gelen bu çizgiler, üçgenin simetri doğrusunun üzerindedir.",
+   "ek": "Üçgeni bu doğrudan katlarsan iki yarısı tam üst üste gelir.",
+   "akilda": "Katla, yarılar tam otursun",
+   "soru": {
+    "soru": "İkizkenar üçgeni simetri doğrusundan katlarsan ne olur?",
+    "secenekler": [
+     "İki yarı tam üst üste gelir.",
+     "Bir yarı ötekinden taşar.",
+     "Üçgenin açıları büyür."
+    ],
+    "dogru": 0,
+    "ipucu": "Karttaki iki renkli yarıyı üst üste düşün.",
+    "aciklama": "Simetri doğrusu şekli iki eş yarıya ayırır. (s. 20–21)"
+   }
+  },
+  {
+   "ad": "İkizkenarın Eşit Kenarları",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='60.0,20.0 26.0,96.0 94.0,96.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3' stroke-linejoin='round'/><path d='M37.5,55.5 L48.5,60.5' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><path d='M71.5,60.5 L82.5,55.5' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><path d='M26.0,96.0 L77.0,58.0' stroke='#57d68d' stroke-width='3' stroke-linecap='round' fill='none'/><path d='M26.0,96.0 L82.7,70.7' stroke='#ffa94d' stroke-width='3' stroke-linecap='round' fill='none'/></svg>",
+   "aciklama": "Tabanı farklı uzunlukta olan ikizkenar üçgende, eşit kenarlara çizilen kenarortay o kenara dik değildir.",
+   "ek": "Bu kenarlarda kenarortay ile yükseklik iki ayrı çizgidir.",
+   "akilda": "Eşit kenarda çizgiler ayrı",
+   "soru": {
+    "soru": "Tabanı farklı uzunlukta olan ikizkenar üçgende, eşit kenarlardan birine çizilen kenarortay için hangisi doğrudur?",
+    "secenekler": [
+     "Aynı zamanda yüksekliktir.",
+     "Kenara dik değildir.",
+     "Simetri doğrusudur."
+    ],
+    "dogru": 1,
+    "ipucu": "Bilgi kartında “dik” sözünün geçtiği yeri bul.",
+    "aciklama": "Eşit kenarlara ait kenarortay ile yükseklik ayrı çizgilerdir. (s. 21)"
+   }
+  },
+  {
+   "ad": "Eşkenar Üçgen",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='60.0,22.0 17.0,96.5 103.0,96.5' fill='#26315a' stroke='#f5f6fa' stroke-width='3' stroke-linejoin='round'/><path d='M60.0,22.0 L60.0,96.5' stroke='#57d68d' stroke-width='3' stroke-linecap='round' fill='none'/><path d='M17.0,96.5 L81.5,59.2' stroke='#57d68d' stroke-width='3' stroke-linecap='round' fill='none'/><path d='M103.0,96.5 L38.5,59.2' stroke='#57d68d' stroke-width='3' stroke-linecap='round' fill='none'/><path d='M44.9,38.1 L53.6,43.1' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><path d='M32.1,80.4 L23.4,75.4' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><path d='M66.4,43.1 L75.1,38.1' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><path d='M96.6,75.4 L87.9,80.4' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><path d='M38.5,101.5 L38.5,91.5' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/><path d='M81.5,91.5 L81.5,101.5' stroke='#f2c14e' stroke-width='2' stroke-linecap='round'/></svg>",
+   "aciklama": "Eşkenar üçgende dört yardımcı eleman, üç kenarın her birinde üst üste gelir.",
+   "ek": "Bu bir tesadüf değil, bütün kenarların eşit olmasının sonucudur.",
+   "akilda": "Üç kenarda da çakışır",
+   "soru": {
+    "soru": "Eşkenar üçgende dört çizginin çakıştığı kaç kenar vardır?",
+    "secenekler": [
+     "Yalnız bir kenar",
+     "İki kenar",
+     "Üç kenar"
+    ],
+    "dogru": 2,
+    "ipucu": "Eşkenar üçgende hangi kenar ötekilerden farklı?",
+    "aciklama": "Eşkenar üçgenin bütün kenarlarında dört yardımcı eleman çakışır. (s. 21)"
+   }
+  },
+  {
+   "ad": "En Kısa Yol",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='28.0,22.0 14.0,94.0 108.0,94.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3' stroke-linejoin='round'/><path d='M28.0,22.0 L61.0,94.0' stroke='#9aa3bf' stroke-width='2.4' stroke-linecap='round' fill='none' stroke-dasharray='7 6'/><path d='M28.0,22.0 L52.1,94.0' stroke='#9aa3bf' stroke-width='2.4' stroke-linecap='round' fill='none' stroke-dasharray='7 6'/><path d='M28.0,22.0 L28.0,94.0' stroke='#ffa94d' stroke-width='4.5' stroke-linecap='round' fill='none'/><path d='M28.0,83.0 L39.0,83.0 L39.0,94.0' stroke='#f2c14e' stroke-width='2.6' fill='none'/></svg>",
+   "aciklama": "Çeşitkenar üçgende aynı köşeden çıkan üç çizginin en kısası yükseklik, en uzunu kenarortaydır.",
+   "ek": "Açıortayın uzunluğu ikisinin arasında kalır.",
+   "akilda": "Dik giden en kısa",
+   "soru": {
+    "soru": "Çeşitkenar üçgende aynı köşeden çıkan yükseklik, açıortay ve kenarortaydan uzunluğu ortada kalan hangisidir?",
+    "secenekler": [
+     "Yükseklik",
+     "Açıortay",
+     "Kenarortay"
+    ],
+    "dogru": 1,
+    "ipucu": "En kısayı ve en uzunu ayır, geriye kalana bak.",
+    "aciklama": "Sıra kısadan uzuna: yükseklik, açıortay, kenarortay. (s. 25)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Çeşitkenar üçgende aynı köşeden çıkan üç çizgi ayrıdır.",
+  "İkizkenar üçgende dört çizgi, eşit olmayan kenarda üst üste gelir.",
+  "Üst üste gelen çizgiler simetri doğrusunun üzerindedir.",
+  "Eşkenar üçgende dört çizgi her kenarda üst üste gelir.",
+  "Aynı köşeden çıkan üç çizginin en kısası yüksekliktir.",
+  "Çeşitkenar üçgende en uzun olan kenarortaydır."
+ ],
+ "sorular": [
+  {
+   "soru": "Görselde AB = AC, AH yükseklik ve BC = 10 cm. BH kaç santimetredir?",
+   "cevap": "5",
+   "ipucu": "Bu üçgende yükseklik aynı zamanda başka hangi çizgidir?",
+   "aciklama": "İkizkenar üçgende bu yükseklik aynı zamanda kenarortaydır. 10 ÷ 2 = 5 cm. (s. 21)",
+   "kavram": "İkizkenarın Eşit Olmayan Kenarı",
+   "birim": "cm",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='İkizkenar ABC üçgeninde AH yüksekliği, BC 10 santimetre'><rect width='300' height='180' rx='16' fill='#1b2340'/><polygon points='150.0,24.0 90.0,144.0 210.0,144.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3.5' stroke-linejoin='round'/><path d='M112.8,80.4 L127.2,87.6' stroke='#f2c14e' stroke-width='3' stroke-linecap='round'/><path d='M172.8,87.6 L187.2,80.4' stroke='#f2c14e' stroke-width='3' stroke-linecap='round'/><path d='M150.0,24.0 L150.0,144.0' stroke='#ffa94d' stroke-width='3.5' stroke-linecap='round' fill='none'/><path d='M150.0,131.0 L163.0,131.0 L163.0,144.0' stroke='#f2c14e' stroke-width='2.6' fill='none'/><text x='136.0' y='26.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>A</text><text x='76.0' y='154.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>B</text><text x='224.0' y='154.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>C</text><text x='150.0' y='162.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>H</text><text x='248.0' y='60.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f2c14e'>BC = 10 cm</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "AB = AC olduğuna göre üçgen hangi türden?",
+     "H noktası BC'nin neresinde olur?",
+     "BC'yi ikiye böl."
+    ]
+   }
+  },
+  {
+   "soru": "Eşkenar üçgenin kaç simetri doğrusu vardır?",
+   "cevap": "3",
+   "ipucu": "Kâğıt bir eşkenar üçgeni kaç farklı biçimde ortadan katlarsın?",
+   "aciklama": "Her kenarda dört çizgi çakışır ve bir simetri doğrusu oluşturur. Üç kenar için 3 doğru. (s. 21)",
+   "kavram": "Simetri Doğrusu",
+   "yardim": {
+    "adimlar": [
+     "Bir köşeden katlayınca yarılar üst üste gelir.",
+     "Bunu öteki köşelerden de dene ve say."
+    ]
+   }
+  },
+  {
+   "soru": "Çeşitkenar üçgende A köşesinden çıkan yükseklik, açıortay ve kenarortayın uzunlukları 8 cm, 9 cm ve 11 cm. Kenarortay kaç santimetredir?",
+   "cevap": "11",
+   "ipucu": "Üç çizginin uzunluk sırasını düşün.",
+   "aciklama": "En kısa yükseklik, en uzun kenarortaydır. Kenarortay 11 cm'dir. (s. 25)",
+   "kavram": "En Kısa Yol",
+   "birim": "cm",
+   "yardim": {
+    "adimlar": [
+     "En kısa olan hangi çizgi?",
+     "En uzun olan hangi çizgi?",
+     "Sayıları bu sırayla eşleştir."
+    ]
+   }
+  },
+  {
+   "soru": "Bir üçgende dört yardımcı eleman yalnız 9 cm'lik kenarda çakışıyor. Öteki iki kenar hangisi olabilir?",
+   "secenekler": [
+    "9 cm ve 9 cm",
+    "6 cm ve 6 cm",
+    "6 cm ve 9 cm"
+   ],
+   "dogru": 1,
+   "ipucu": "“Yalnız” sözüne dikkat et, sonra her şıktaki üçgenin türünü bul.",
+   "aciklama": "Çakışma yalnız bir kenarda ise üçgen ikizkenardır ve 9 cm eşit olmayan kenardır. Öteki ikisi eşit: 6 cm ve 6 cm. (s. 21)",
+   "kavram": "İkizkenarın Eşit Olmayan Kenarı"
+  },
+  {
+   "soru": "Çeşitkenar bir üçgende açıortay çizildi. Hangisi kesinlikle doğrudur?",
+   "secenekler": [
+    "Bir açıyı iki eş açıya böler.",
+    "Karşı kenarı iki eşit parçaya böler.",
+    "Karşı kenara diktir."
+   ],
+   "dogru": 0,
+   "ipucu": "Açıortayın tanımını düşün, sonra üçgenin türüne bak.",
+   "aciklama": "Açıortay açıyı böler. Çeşitkenar üçgende karşı kenarı ortalamaz ve ona dik olmaz. (s. 20)",
+   "kavram": "Çeşitkenar Üçgen"
+  },
+  {
+   "soru": "Bir üçgenin üç kenarında da kenarortay aynı zamanda yükseklik. Bu üçgen hangi türdendir?",
+   "secenekler": [
+    "Çeşitkenar",
+    "Eşit kenarları 5 cm, tabanı 8 cm olan ikizkenar",
+    "Eşkenar"
+   ],
+   "dogru": 2,
+   "ipucu": "“Üç kenarında da” sözüne dikkat et.",
+   "aciklama": "Bütün kenarlarda çakışma yalnız eşkenar üçgende olur. (s. 21, 27)",
+   "kavram": "Eşkenar Üçgen"
+  },
+  {
+   "soru": "Eşkenar üçgenin bir açısı 60°'dir. Bu köşeden çizilen yükseklik açıyı iki parçaya ayırır. Parçalardan biri kaç derecedir?",
+   "cevap": "30",
+   "ipucu": "Eşkenar üçgende yükseklik hangi görevi de yapar?",
+   "aciklama": "Eşkenar üçgende yükseklik aynı zamanda açıortaydır. 60 ÷ 2 = 30°. (s. 21)",
+   "kavram": "Eşkenar Üçgen",
+   "birim": "°",
+   "yardim": {
+    "adimlar": [
+     "Eşkenar üçgende yükseklik başka hangi çizgiyle çakışır?",
+     "O çizgi açıya ne yapar? 60'a uygula."
+    ]
+   }
+  },
+  {
+   "soru": "Kenarları 7 cm, 7 cm ve 4 cm olan üçgen için Berk, “Her kenarortay kenarına diktir.” dedi. Berk haklı mı?",
+   "secenekler": [
+    "Haklı, üç kenarortay da diktir.",
+    "Haksız, hiçbir kenarortay dik değildir.",
+    "Haksız, yalnız 4 cm'lik kenara çizilen diktir."
+   ],
+   "dogru": 2,
+   "ipucu": "Eşit kenarları ve eşit olmayan kenarı ayrı ayrı düşün.",
+   "aciklama": "İkizkenar üçgende kenarortay yalnız eşit olmayan kenara diktir. (s. 21)",
+   "kavram": "İkizkenarın Eşit Kenarları"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "İkizkenarın Eşit Olmayan Kenarı": {
+    "ara": {
+     "yer": "e",
+     "soru": "Dört çizgi çatının hangi kenarında üst üste gelir? Dokun.",
+     "cumle": "Çatının kenarları {5 metre}, {5 metre} ve {+8 metre} uzunluğunda.",
+     "yanlis": "Eşit olmayan kenarı ara."
+    }
+   },
+   "Eşkenar Üçgen": {
+    "ara": {
+     "yer": "e",
+     "soru": "Dört çizgi hangi levhada her kenarda çakışır? Dokun.",
+     "cumle": "{4, 4 ve 6 cm kenarlı} · {+5, 5 ve 5 cm kenarlı} · {3, 4 ve 5 cm kenarlı}"
+    }
+   },
+   "En Kısa Yol": {
+    "ara": {
+     "yer": "e",
+     "soru": "En az ip hangi yolda gider? Dokun.",
+     "cumle": "İpi köşeden {kenarın ortasına} · {+kenara dik} · {açıyı bölerek} uzatabilirsin."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "İkizkenar üçgende dört çizgi, {eşit olmayan|eşit} kenarda üst üste gelir."
+   },
+   {
+    "i": 4,
+    "c": "Aynı köşeden çıkan üç çizginin en kısası {yüksekliktir|kenarortaydır}."
+   }
+  ]
+ }
+}
