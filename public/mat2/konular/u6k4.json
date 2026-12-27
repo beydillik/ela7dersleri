@@ -1,0 +1,291 @@
+{
+ "id": "u6k4",
+ "unite": "6. Tema: Sayılar ve Nicelikler (2)",
+ "baslik": "Birim Oran",
+ "sayfalar": "s. 51–53, 55–56",
+ "giris": "Markette iki paket var: Biri küçük ve ucuz, öteki büyük ve pahalı. Hangisi daha hesaplı? Cevabı bulmak için ikisini de 1'e indireceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Birim Oran",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='46.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#f5f6fa'>6 : 2</text><text x='60.0' y='66.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#9aa3bf'>↓</text><text x='48.0' y='96.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='26' fill='#f5f6fa'>3 :</text><text x='78.0' y='96.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='30' fill='#f2c14e'>1</text></svg>",
+   "aciklama": "Sayılarından biri 1 olan orana birim oran denir.",
+   "ek": "3 kutu süt 60 TL ise 1 kutu 20 TL'dir. 1 : 20 bir birim orandır. (s. 52)",
+   "akilda": "Biri 1 olacak",
+   "soru": {
+    "soru": "Hangisi birim orandır?",
+    "secenekler": [
+     "2 : 4",
+     "1 : 8",
+     "10 : 5"
+    ],
+    "dogru": 1,
+    "ipucu": "Oranların içinde hangi sayıyı arıyorsun?",
+    "aciklama": "1 : 8 oranında sayılardan biri 1'dir. (s. 52)"
+   }
+  },
+  {
+   "ad": "İkisini de Aynı Sayıya Böl",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='28.0' y='44.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f5f6fa'>4 kg</text><text x='92.0' y='44.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f5f6fa'>60 TL</text><path d='M28.0,50.0 Q16.0,68.0 28.0,86.0' stroke='#ff8f8f' stroke-width='2.6' fill='none' stroke-linecap='round'/><polygon points='28.0,86.0 22.7,83.2 27.5,80.0' fill='#ff8f8f'/><path d='M92.0,50.0 Q104.0,68.0 92.0,86.0' stroke='#ff8f8f' stroke-width='2.6' fill='none' stroke-linecap='round'/><polygon points='92.0,86.0 92.5,80.0 97.3,83.2' fill='#ff8f8f'/><text x='60.0' y='74.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#ff8f8f'>÷ 4</text><text x='28.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f2c14e'>1 kg</text><text x='92.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f2c14e'>15 TL</text></svg>",
+   "aciklama": "1'e düşen miktarı bulmak için iki sayıyı da 1 yapmak istediğin sayıya bölersin.",
+   "ek": "4 kg elma 60 TL. 1 kg istiyorsak ikisini de 4'e böleriz: 1 kg 15 TL. (s. 51)",
+   "akilda": "1 olacak sayıya böl",
+   "cozum": {
+    "baslik": "1'den istenen miktara git",
+    "problem": "3 saatte 216 km giden araç 5 saatte kaç km gider?",
+    "adimlar": [
+     {
+      "metin": "Önce 1 saati bul.",
+      "islem": "216 ÷ 3 = 72 km"
+     },
+     {
+      "metin": "Sonra 5 saate çık.",
+      "islem": "72 · 5 = 360 km"
+     }
+    ],
+    "sonuc": "Araç 5 saatte 360 km gider."
+   },
+   "soru": {
+    "soru": "5 kalem 45 TL. 1 kalem kaç TL'dir?",
+    "cevap": "9",
+    "ipucu": "Hangi sayının 1 olmasını istiyorsun?",
+    "aciklama": "İkisini de 5'e böl: 45 ÷ 5 = 9 TL. (s. 51)",
+    "birim": "TL",
+    "yardim": {
+     "adimlar": [
+      "5 kalemi 1 kaleme indirmek için kaça bölersin?",
+      "45'i de aynı sayıya böl."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "İki Yönlü Birim Oran",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='34.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>3 : 4</text><text x='32.0' y='72.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f2c14e'>1 :</text><text x='54.0' y='60.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>4</text><path d='M46.0,66 h16' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='54.0' y='78.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>3</text><text x='74.0' y='86.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>3</text><path d='M66.0,92 h16' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='74.0' y='104.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>4</text><text x='98.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f2c14e'>: 1</text></svg>",
+   "aciklama": "Her orandan iki birim oran çıkar. Ya birinci sayıyı ya da ikinci sayıyı 1 yaparız.",
+   "ek": "Ali 3 sayfayı 4 dakikada okudu. 1 sayfa [[4/3]] dakika sürer. 1 dakikada [[3/4]] sayfa okur. (s. 51)",
+   "akilda": "Hangisi 1 olsun?",
+   "soru": {
+    "soru": "5 kaşık kakaoya 3 bardak süt koyuyoruz. 1 bardak süte kaç kaşık kakao düşer?",
+    "secenekler": [
+     "[[3/5]]",
+     "[[5/3]]",
+     "[[1/3]]"
+    ],
+    "dogru": 1,
+    "ipucu": "Hangisinin 1 olması isteniyor: kakao mu, süt mü?",
+    "aciklama": "İkisini de 3'e böleriz: 5 ÷ 3 = [[5/3]] kaşık. (s. 52)"
+   }
+  },
+  {
+   "ad": "Birimin Anlamı",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M22,82 A38,38 0 0 1 98,82' fill='none' stroke='#f5f6fa' stroke-width='6' stroke-linecap='round'/><path d='M60,82 L82,56' stroke='#ff8f8f' stroke-width='4' stroke-linecap='round'/><circle cx='60' cy='82' r='6' fill='#f2c14e'/><text x='60.0' y='108.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f2c14e'>km/sa.</text></svg>",
+   "aciklama": "Birim oranın birimi, 1'e ne düştüğünü söyler. “km/sa.” 1 saatte gidilen kilometreyi anlatır.",
+   "ek": "“TL/kg” 1 kilogramın kaç lira olduğunu, “L/sa.” 1 saatte akan litreyi anlatır. (s. 45)",
+   "akilda": "Çizgiden sonraki birim 1 tanedir",
+   "soru": {
+    "soru": "“Fiyatı 40 TL/kg” ne demektir?",
+    "secenekler": [
+     "40 kg'ı 1 TL",
+     "1 TL'si 40 kg",
+     "1 kg'ı 40 TL"
+    ],
+    "dogru": 2,
+    "ipucu": "Akılda kalsın sözüne bak: Eğik çizgiden sonra hangi birim var?",
+    "aciklama": "TL/kg, 1 kilogramın fiyatını söyler. (s. 45, 52)"
+   }
+  },
+  {
+   "ad": "Hangisi Ekonomik?",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14' y='40' width='38' height='44' rx='6' fill='#57d68d' stroke='#1b2340' stroke-width='1.6'/><text x='33.0' y='67.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#1b2340'>A</text><text x='33.0' y='101.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f5f6fa'>12 TL</text><rect x='68' y='40' width='38' height='44' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><text x='87.0' y='67.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#1b2340'>B</text><text x='87.0' y='101.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f5f6fa'>10 TL</text><text x='60.0' y='28.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f2c14e'>1 kg kaç TL?</text></svg>",
+   "aciklama": "İki ürünü karşılaştırmak için ikisinin de 1 birimlik fiyatını buluruz. Birim fiyatı düşük olan daha ekonomiktir.",
+   "ek": "3 kg pirinç 120 TL, 5 kg pirinç 175 TL. 1 kilogramları 40 TL ve 35 TL. Büyük paket daha ekonomik. (s. 53)",
+   "akilda": "1 birimin fiyatına bak",
+   "soru": {
+    "soru": "A: 2 L süt 50 TL. B: 3 L süt 60 TL. Hangisi daha ekonomiktir?",
+    "secenekler": [
+     "B, çünkü litresi 20 TL",
+     "A, çünkü 50, 60'tan küçük",
+     "A, çünkü litresi 20 TL"
+    ],
+    "dogru": 0,
+    "ipucu": "İkisinin de 1 litresini hesapla.",
+    "aciklama": "A: 50 ÷ 2 = 25 TL. B: 60 ÷ 3 = 20 TL. B daha ekonomik. (s. 53)"
+   }
+  },
+  {
+   "ad": "Ortak Miktarda Eşitle",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='28.0' y='34.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>30 g</text><text x='92.0' y='34.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>40 g</text><path d='M28.0,40.0 Q31.0,59.0 50.0,66.0' stroke='#ff8f8f' stroke-width='2.6' fill='none' stroke-linecap='round'/><polygon points='50.0,66.0 44.1,66.9 46.1,61.5' fill='#ff8f8f'/><path d='M92.0,40.0 Q89.0,59.0 70.0,66.0' stroke='#ff8f8f' stroke-width='2.6' fill='none' stroke-linecap='round'/><polygon points='70.0,66.0 73.9,61.5 75.9,66.9' fill='#ff8f8f'/><text x='24.0' y='64.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#ff8f8f'>× 4</text><text x='98.0' y='64.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#ff8f8f'>× 3</text><text x='60.0' y='92.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f2c14e'>120 g</text></svg>",
+   "aciklama": "Bölme zor çıkıyorsa iki ürünü aynı miktara getirip fiyatlarını karşılaştırabilirsin.",
+   "ek": "A: 30 g 50 TL, B: 40 g 60 TL. İkisini 120 g yapalım: A 200 TL, B 180 TL. B daha ekonomik. (s. 53)",
+   "akilda": "Miktarı eşitle, fiyata bak",
+   "soru": {
+    "soru": "30 g ve 40 g'lık paketleri 120 g'da eşitliyoruz. 30 g'lık paketten kaç tane gerekir?",
+    "cevap": "4",
+    "ipucu": "120'nin içinde kaç tane 30 var?",
+    "aciklama": "120 ÷ 30 = 4 paket. (s. 53)",
+    "birim": "paket",
+    "yardim": {
+     "adimlar": [
+      "30, 60, 90 diye say.",
+      "120'ye kaçıncıda ulaştın?"
+     ]
+    }
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Sayılarından biri 1 olan orana birim oran denir.",
+  "1'e indirmek için iki sayıyı da aynı sayıya böl.",
+  "Her orandan iki birim oran çıkar.",
+  "km/sa. 1 saatte gidilen kilometreyi söyler.",
+  "Birim fiyatı düşük olan ürün daha ekonomiktir.",
+  "Miktarları eşitleyip fiyatları karşılaştırabilirsin."
+ ],
+ "sorular": [
+  {
+   "soru": "Bir tren 10 saatte 330 km yol aldı. Tren saatte kaç km yol alır?",
+   "cevap": "33",
+   "ipucu": "Saatin 1 olması gerekiyor.",
+   "aciklama": "330 ÷ 10 = 33 km. (s. 56)",
+   "kavram": "Birim Oran",
+   "birim": "km",
+   "yardim": {
+    "adimlar": [
+     "10 saati 1 saate indir.",
+     "330'u da aynı sayıya böl."
+    ]
+   }
+  },
+  {
+   "soru": "20 litrelik su 125 TL. 1 litresi kaç TL'dir?",
+   "cevap": "6,25",
+   "ipucu": "Litreyi 1 yapmak için neye bölersin?",
+   "aciklama": "125 ÷ 20 = 6,25 TL. (s. 56)",
+   "kavram": "İkisini de Aynı Sayıya Böl",
+   "birim": "TL",
+   "yardim": {
+    "adimlar": [
+     "Önce 10'a böl: 12,5.",
+     "20, 10'un 2 katı. Sonucu bir de 2'ye böl."
+    ]
+   }
+  },
+  {
+   "soru": "Haritada 15 cm, gerçekte 6 km'dir. Haritada kaç cm, gerçekte 1 km'dir?",
+   "secenekler": [
+    "0,4 cm",
+    "2,5 cm",
+    "9 cm"
+   ],
+   "dogru": 1,
+   "ipucu": "Haritadaki uzunluk mu, gerçek uzunluk mu 1 olacak?",
+   "aciklama": "15 ÷ 6 = 2,5 cm. (s. 52)",
+   "kavram": "İki Yönlü Birim Oran"
+  },
+  {
+   "soru": "Patenci 60 dakikada 18 km, koşucu 40 dakikada 8 km gitti. Hangisi daha hızlıdır?",
+   "secenekler": [
+    "Patenci",
+    "Koşucu",
+    "Hızları eşit"
+   ],
+   "dogru": 0,
+   "ipucu": "Süreler farklı. Karşılaştırmak için ne yapmalısın?",
+   "aciklama": "120 dakikada patenci 36 km, koşucu 24 km gider. Patenci daha hızlı. (s. 53)",
+   "kavram": "Ortak Miktarda Eşitle"
+  },
+  {
+   "soru": "Celal Aşkın dakikada 156 kelime yazdı. Bu hızın birimi hangisidir?",
+   "secenekler": [
+    "dakika/kelime",
+    "kelime · dakika",
+    "kelime/dakika"
+   ],
+   "dogru": 2,
+   "ipucu": "1 dakikaya ne düştüğünü söyleyen birimi ara.",
+   "aciklama": "1 dakikada yazılan kelime: 156 kelime/dakika. (s. 46)",
+   "kavram": "Birimin Anlamı"
+  },
+  {
+   "soru": "X: 4 defter 100 TL. Y: 6 defter 132 TL. Hangisi doğrudur?",
+   "secenekler": [
+    "Y daha ekonomik, defteri 22 TL.",
+    "X daha ekonomik, defteri 22 TL.",
+    "X daha ekonomik, çünkü 100 TL."
+   ],
+   "dogru": 0,
+   "ipucu": "Paketlerdeki defter sayısı farklı. Neyi karşılaştırman gerekir?",
+   "aciklama": "X: 100 ÷ 4 = 25 TL. Y: 132 ÷ 6 = 22 TL. Y daha ekonomik. (s. 53)",
+   "kavram": "Hangisi Ekonomik?"
+  },
+  {
+   "soru": "15 g bademde 90 kcal enerji var. 40 g bademde kaç kcal vardır?",
+   "cevap": "240",
+   "ipucu": "Önce 1 grama düşen enerjiyi bul.",
+   "aciklama": "90 ÷ 15 = 6 kcal, 6 · 40 = 240 kcal. (s. 56)",
+   "kavram": "İkisini de Aynı Sayıya Böl",
+   "birim": "kcal",
+   "yardim": {
+    "adimlar": [
+     "1 gramda kaç kcal var?",
+     "Bulduğunu 40 ile çarp."
+    ]
+   }
+  },
+  {
+   "soru": "4 işçi 1 günde 20 metre duvar örüyor. “20 ÷ 4 = 5” sonucu neyi söyler?",
+   "secenekler": [
+    "1 metre duvarı 5 işçi örer.",
+    "5 işçi 4 metre duvar örer.",
+    "1 işçiye 5 metre duvar düşer."
+   ],
+   "dogru": 2,
+   "ipucu": "Hangi sayıyı 1 yapmak için 4'e böldük?",
+   "aciklama": "İşçi sayısını 1'e indirdik; 1 işçiye 5 metre düşer. (s. 51)",
+   "kavram": "Birimin Anlamı"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "İkisini de Aynı Sayıya Böl": {
+    "ara": {
+     "yer": "e",
+     "soru": "Bir simidin parasını bulmak için kaça böleriz? Dokun.",
+     "cumle": "{+6} simit {72} TL tuttu."
+    }
+   },
+   "Birimin Anlamı": {
+    "ara": {
+     "yer": "e",
+     "soru": "Bir saatte ne kadar yol gidilir? Dokun.",
+     "cumle": "Tabelada 80 km/sa. yazıyor: {80 saat} · {+80 km} · {1 km}"
+    }
+   },
+   "Hangisi Ekonomik?": {
+    "ara": {
+     "yer": "e",
+     "soru": "En ekonomik meyve hangisi? Dokun.",
+     "cumle": "{Elmanın kilosu 30 TL} · {+Armudun kilosu 25 TL} · {Ayvanın kilosu 40 TL}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Sayılarından biri {1|2} olan orana birim oran denir."
+   },
+   {
+    "i": 4,
+    "c": "Birim fiyatı {düşük|yüksek} olan ürün daha ekonomiktir."
+   }
+  ]
+ }
+}

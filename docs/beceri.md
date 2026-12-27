@@ -352,3 +352,12 @@ Ela'nın baştan çalışma sırası: önce tam sayı hattı u1k1 → u1k3 → u
 - **İçerik kontrolü (ayrı alt ajan) sonrası:** birim ipucu "dm, dm² ve dm³ birbirine uyar"; m³ ipuçları cevabı söylemez; "akvaryum ağzına kadar dolu değil"; "konan taşlar tamamen suya batınca".
 - **Test:** `test_dedektif_problem.py` (19–20; cevaplar problemin metninden yeniden hesaplanır). Animasyon ve Beceri sayfası 29 parça (16 beceri, 7 animasyon, 6 Dedektif).
 - **Bakılacak (kayıt gelince):** 3. seviye beş tür taşıyor, yorarsa bölünebilir; `akv` hatası 2. seviyede sürüyor mu; 1. hesapta mı 2. hesapta mı takılıyor.
+
+## Matematik 2. dönem: "Kaç katı?" (u6k1'in önünde; 27 Aralık 2026)
+- **Yer:** `mat2/ders.json` → `beceriler`: `{id: "kat", once: "u6k1"}`; adres `mat2/#beceri-kat`, kayıt `ela7:mat2:beceri-kat`. u6k1–u6k4'ü (oran) hazırlar. Plan: 2. dönemde yalnız 4 yeni beceri (öbürleri u8k2, u8k5, u8k6).
+- **Kart** (u6k1 ve u6k3 sözleriyle): 1) Kaç fazla? Çıkar 2) Kaç katı? Böl 3) Katı biliyorsan çarp 4) İki sıra, aynı kat.
+- **Seviyeler:** 1 Kaç fazla mı, kaç katı mı? (4 fark + 4 kat; iki çift aynı sayılara iki soru) · 2 Kaçla çarpılır? (5 "3 · ? = 12" + 3 "3 sayısının 4 katı") · 3 İki sıra, aynı kat (6 tablo + 1 kat + 1 katını bul). Üretici `ktTurUret`; fark ile kat hiçbir soruda aynı sayı değil; şeritler ölçekli.
+- **Teşhis:** `fark` (kat yerine farkı yazdı), `kat`, `fazlasi` (4 katı yerine 4 fazlası), `ekle` (tabloda alta da aynı sayıyı ekledi: oranın en yaygın hatası), `yarim`, `topla`, `carp`, `hesap`. Kayıt gelince önce `fark` ve `ekle` sayısına bak.
+- **Yeniden önerilen beceri:** ilk dönemin `kesir` becerisi mat2'de u6k3'ün önünde (`giris` ve `bitis` sözü artık ders.json'daki beceri satırından değiştirilebilir; kaydı mat2'ye ayrı).
+- **Sesli okuma:** mat2'de "3 : 2" ve "3/2" → "3 bölü 2", "km/sa." → "kilometre bölü saat" (`oranSay`). Kesir belirten yerde `[[3/2]]` yaz.
+- **Test:** `python3 araclar/beceri/test_beceri_kat.py [--resim klasör]`.

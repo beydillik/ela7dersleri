@@ -5,6 +5,7 @@
  "donem": "2. Dönem",
  "animasyon": true,
  "gorunum": "hizli",
+ "beceriler": [{"id": "kat", "botKonu": "u6k1", "once": "u6k1", "ad": "Kaç katı?"}, {"id": "kesir", "botKonu": "u6k3", "once": "u6k3", "ad": "Kesir parçaları ve denk kesir (hatırlama)", "giris": "Bu beceriyi ilk dönem yapmıştık. Denk oran da denk kesir gibi çalışır: iki sayıyı da aynı sayıyla çarparız ya da böleriz. Hatırlamak istersen buradan başla. Bir tur 8 soru.", "bitis": "Harika! Genişletmeyi ve sadeleştirmeyi hatırladın. Denk oran konusu seni bekliyor."}],
  "tekrarYok": true,
  "ogrenSade": true,
  "isinma": false,
@@ -108,7 +109,7 @@
        40
       ]
      ],
-     "hazir": false
+     "hazir": true
     },
     {
      "id": "u6k2",
@@ -120,7 +121,7 @@
        46
       ]
      ],
-     "hazir": false
+     "hazir": true
     },
     {
      "id": "u6k3",
@@ -132,7 +133,7 @@
        50
       ]
      ],
-     "hazir": false
+     "hazir": true
     },
     {
      "id": "u6k4",
@@ -148,7 +149,7 @@
        56
       ]
      ],
-     "hazir": false
+     "hazir": true
     },
     {
      "id": "u6k5",

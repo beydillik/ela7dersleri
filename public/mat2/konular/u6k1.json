@@ -1,0 +1,242 @@
+{
+ "id": "u6k1",
+ "unite": "6. Tema: Sayılar ve Nicelikler (2)",
+ "baslik": "Kaç Fazla, Kaç Katı?",
+ "sayfalar": "s. 38–40",
+ "giris": "İki uzunluğu, iki süreyi ya da iki parayı nasıl karşılaştırırız? İki yol var: Biri “kaç fazla?”, öteki “kaç katı?” diye sorar. İkisi de doğrudur ama cevapları farklıdır.",
+ "kavramlar": [
+  {
+   "ad": "Toplamsal Karşılaştırma",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='34.0' width='92.0' height='18' rx='5' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><rect x='14.0' y='66.0' width='40.0' height='18' rx='5' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><rect x='54' y='66' width='52' height='18' rx='3' fill='none' stroke='#f2c14e' stroke-width='2.4' stroke-dasharray='5 4'/><text x='80.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f2c14e'>fark</text></svg>",
+   "aciklama": "Bir sayının ötekinden ne kadar fazla ya da ne kadar az olduğunu bulmaktır. Toplama ya da çıkarma yaparız.",
+   "ek": "Dinozorun boynu 15 m, zürafanınki 2,5 m. Fark 12,5 metredir. (s. 38)",
+   "akilda": "Kaç fazla? Çıkar.",
+   "soru": {
+    "soru": "Çağan 36 dakika, Ali 12 dakika koştu. Çağan kaç dakika fazla koştu?",
+    "cevap": "24",
+    "ipucu": "Kartın akılda kalsın sözüne bak.",
+    "aciklama": "36 − 12 = 24 dakika. (s. 39)",
+    "birim": "dk",
+    "yardim": {
+     "adimlar": [
+      "“Fazla” sözü hangi işlemi ister?",
+      "36'dan 12'yi çıkar."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Çarpımsal Karşılaştırma",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='34.0' width='92.0' height='18' rx='5' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><rect x='14.0' y='66.0' width='92.0' height='18' rx='5' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><path d='M37.0,66 v18' stroke='#1b2340' stroke-width='2'/><path d='M60.0,66 v18' stroke='#1b2340' stroke-width='2'/><path d='M83.0,66 v18' stroke='#1b2340' stroke-width='2'/><text x='60.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f2c14e'>4 katı</text></svg>",
+   "aciklama": "Bir sayının ötekinin kaç katı ya da kaçta kaçı olduğunu bulmaktır. Çarpma ya da bölme yaparız.",
+   "ek": "Zürafanın boynu, dinozorun boynuna 6 kez sığar. Dinozorun boynu 6 katıdır. (s. 38)",
+   "akilda": "Kaç katı? Böl.",
+   "soru": {
+    "soru": "Çağan 36 dakika, Ali 12 dakika koştu. Çağan'ın süresi Ali'nin süresinin kaç katı?",
+    "cevap": "3",
+    "ipucu": "Kartın akılda kalsın sözüne bak.",
+    "aciklama": "36 ÷ 12 = 3 katı. (s. 39)",
+    "yardim": {
+     "adimlar": [
+      "“Katı” sözü hangi işlemi ister?",
+      "36'nın içinde kaç tane 12 var?"
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Sözden İlişkiyi Tanı",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='42.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>kaç fazla?</text><text x='60.0' y='62.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#f2c14e'>−</text><text x='60.0' y='86.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>kaç katı?</text><text x='60.0' y='108.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#f2c14e'>÷</text></svg>",
+   "aciklama": "Cümlede “fazla, az, uzun, kısa” ile bir miktar varsa ilişki toplamsaldır. “Katı, kaçta kaçı” varsa çarpımsaldır.",
+   "ek": "“Her 1 bardak pirinç için 1,5 bardak su” sözü de çarpımsaldır. Pirinç 2 katına çıkarsa su da 2 katına çıkar. (s. 39)",
+   "akilda": "Fazla mı, katı mı?",
+   "soru": {
+    "soru": "Hangisi çarpımsal bir karşılaştırmadır?",
+    "secenekler": [
+     "Ece, Can'dan 4 cm uzundur.",
+     "Ece'nin kitap sayısı Can'ınkinin 2 katıdır.",
+     "Can'ın 3 kalemi eksiktir."
+    ],
+    "dogru": 1,
+    "ipucu": "Kartta çarpımsal ilişki için yazan sözleri şıklarda ara.",
+    "aciklama": "“Katı” sözü çarpımsal ilişkiyi gösterir. (s. 39)"
+   }
+  },
+  {
+   "ad": "Kaçta Kaçı?",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='34.0' width='30.0' height='18' rx='5' fill='#57d68d' stroke='#1b2340' stroke-width='1.6'/><rect x='14.0' y='60.0' width='90.0' height='18' rx='5' fill='#ffe066' stroke='#1b2340' stroke-width='1.6'/><path d='M44.0,60 v18' stroke='#1b2340' stroke-width='2'/><path d='M74.0,60 v18' stroke='#1b2340' stroke-width='2'/><rect x='14.0' y='60.0' width='30.0' height='18' rx='5' fill='#57d68d' stroke='#1b2340' stroke-width='1.6'/><text x='60.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f2c14e'>üçte biri</text></svg>",
+   "aciklama": "Büyüğün küçüğün kaç katı olduğunu bulduysan, tersten de söyleyebilirsin.",
+   "ek": "Sarı kalem yeşilin 3 katıysa yeşil kalem sarının [[1/3]]'idir. (s. 39)",
+   "akilda": "Tersten söyle",
+   "soru": {
+    "soru": "Mavi ip, kırmızı ipin 5 katı. Kırmızı ip, mavi ipin kaçta kaçıdır?",
+    "secenekler": [
+     "[[1/5]]'i",
+     "[[5/1]]'i",
+     "[[1/4]]'i"
+    ],
+    "dogru": 0,
+    "ipucu": "Karttaki sarı ve yeşil kalemi düşün.",
+    "aciklama": "Mavi ipin içinde 5 kırmızı ip var. Kırmızı ip, mavinin [[1/5]]'idir. (s. 39)"
+   }
+  },
+  {
+   "ad": "Katı mı, Katı Kadar Fazla mı?",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='24.0' width='23.0' height='15' rx='5' fill='#57d68d' stroke='#1b2340' stroke-width='1.6'/><rect x='14.0' y='47.0' width='69.0' height='15' rx='5' fill='#ffe066' stroke='#1b2340' stroke-width='1.6'/><path d='M37.0,47 v15' stroke='#1b2340' stroke-width='2'/><path d='M60.0,47 v15' stroke='#1b2340' stroke-width='2'/><rect x='14.0' y='70.0' width='92.0' height='15' rx='5' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M37.0,70 v15' stroke='#1b2340' stroke-width='2'/><path d='M60.0,70 v15' stroke='#1b2340' stroke-width='2'/><path d='M83.0,70 v15' stroke='#1b2340' stroke-width='2'/><rect x='14.0' y='70.0' width='23.0' height='15' rx='5' fill='#57d68d' stroke='#1b2340' stroke-width='1.6'/><path d='M37.0,90 v12 M37.0,96 H106.0 M106.0,90 v12' stroke='#f2c14e' stroke-width='3' fill='none' stroke-linecap='round'/><text x='71.0' y='114.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#f2c14e'>fazlası</text></svg>",
+   "aciklama": "“3 katı” için sayıyı 3 ile çarparız. “3 katı kadar fazla” için bu sonuca sayının kendisini de ekleriz.",
+   "ek": "5'in 3 katı 15'tir. 5'ten 3 katı kadar fazla olan sayı 5 + 15 = 20'dir. (s. 39)",
+   "akilda": "“Katı kadar fazla” varsa kendisini de ekle",
+   "soru": {
+    "soru": "Bir ip 4 metre. Öteki ip bundan 2 katı kadar fazla. Öteki ip kaç metredir?",
+    "cevap": "12",
+    "ipucu": "Kartta “kadar fazla” sözünden sonra ne yaptığımıza bak.",
+    "aciklama": "4'ün 2 katı 8'dir. 4 + 8 = 12 metre. (s. 39)",
+    "birim": "m",
+    "yardim": {
+     "adimlar": [
+      "Önce 4'ün 2 katını bul.",
+      "“Kadar fazla” dediği için 4'ü de ekle."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Aynı Artış, Farklı Kat",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='18' y='64' width='16' height='32' fill='#8bc34a' stroke='#1b2340' stroke-width='1.2'/><rect x='36' y='48' width='16' height='48' fill='#ffa94d' stroke='#1b2340' stroke-width='1.2'/><rect x='68' y='48' width='16' height='48' fill='#8bc34a' stroke='#1b2340' stroke-width='1.2'/><rect x='86' y='32' width='16' height='64' fill='#ffa94d' stroke='#1b2340' stroke-width='1.2'/><path d='M12,96 H110' stroke='#f5f6fa' stroke-width='2.4'/><text x='35.0' y='38.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f2c14e'>+4</text><text x='85.0' y='24.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f2c14e'>+4</text></svg>",
+   "aciklama": "İki şey aynı miktarda artabilir ama katları farklı olabilir. Küçük olan, boyuna göre daha çok büyümüş olur.",
+   "ek": "Fesleğen 8'den 12'ye, nane 12'den 16'ya çıktı. İkisi de 4 cm uzadı. Fesleğen 1,5 katına, nane bundan azına çıktı. (s. 40)",
+   "akilda": "Artış aynı, kat başka",
+   "soru": {
+    "soru": "Fesleğen ve nane aynı miktarda uzadı. Kendi boyuna göre hangisi daha çok uzadı?",
+    "secenekler": [
+     "Nane",
+     "İkisi eşit",
+     "Fesleğen"
+    ],
+    "dogru": 2,
+    "ipucu": "Bilgi kartında 1,5 katına çıkan fideyi bul.",
+    "aciklama": "Fesleğen 1,5 katına çıktı; nane daha az katına. (s. 40)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Kaç fazla sorusunda çıkarma yaparız.",
+  "Kaç katı sorusunda bölme yaparız.",
+  "Fazla ve az sözleri toplamsal ilişkiyi gösterir.",
+  "Kat ve kaçta kaç sözleri çarpımsal ilişkiyi gösterir.",
+  "“3 katı kadar fazla” derken sayının kendisi de eklenir.",
+  "Artış aynı olsa bile kat farklı olabilir."
+ ],
+ "sorular": [
+  {
+   "soru": "Görselde iki şerit var. Turuncu şerit, yeşil şeridin kaç katıdır?",
+   "cevap": "4",
+   "ipucu": "Yeşil şeridi turuncunun üstüne yan yana dizdiğini düşün.",
+   "aciklama": "24 ÷ 6 = 4 katı. (s. 39)",
+   "kavram": "Çarpımsal Karşılaştırma",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Yeşil şerit 6 birim, turuncu şerit 24 birim'><rect width='300' height='180' rx='16' fill='#1b2340'/><rect x='28.0' y='62.0' width='60.0' height='26' rx='5' fill='#57d68d' stroke='#1b2340' stroke-width='1.6'/><text x='28.0' y='54.0' text-anchor='start' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>6 cm</text><rect x='28.0' y='122.0' width='240.0' height='26' rx='5' fill='#ffa94d' stroke='#1b2340' stroke-width='1.6'/><text x='28.0' y='114.0' text-anchor='start' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>24 cm</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "Soru farkı mı, katı mı istiyor?",
+     "24'ün içinde kaç tane 6 var?"
+    ]
+   }
+  },
+  {
+   "soru": "“Su faturamız geçen aydan 60 TL az geldi.” Bu nasıl bir karşılaştırmadır?",
+   "secenekler": [
+    "Çarpımsal",
+    "Toplamsal",
+    "Karşılaştırma değildir"
+   ],
+   "dogru": 1,
+   "ipucu": "Cümlede “kat” sözü mü var, yoksa bir miktar mı?",
+   "aciklama": "“60 TL az” farkı söyler; bu toplamsal karşılaştırmadır. (s. 39)",
+   "kavram": "Sözden İlişkiyi Tanı"
+  },
+  {
+   "soru": "Defne'nin 7 çıkartması var. Kuzey'in çıkartmaları Defne'ninkilerin 3 katı. Kuzey'in kaç çıkartması var?",
+   "cevap": "21",
+   "ipucu": "“3 katı” ile “3 fazla”yı karıştırma.",
+   "aciklama": "7 · 3 = 21 çıkartma.",
+   "kavram": "Çarpımsal Karşılaştırma",
+   "yardim": {
+    "adimlar": [
+     "“3 katı” ne demek?",
+     "7'yi 3 kez topla ya da 3 ile çarp."
+    ]
+   }
+  },
+  {
+   "soru": "Zürafa 5,5 m, fil 3 m boyunda. Zürafa filden kaç metre uzundur?",
+   "cevap": "2,5",
+   "ipucu": "Soru farkı mı, katı mı istiyor?",
+   "aciklama": "5,5 − 3 = 2,5 metre.",
+   "kavram": "Toplamsal Karşılaştırma",
+   "birim": "m",
+   "yardim": {
+    "adimlar": [
+     "Uzunlukların farkı soruluyor.",
+     "5,5'ten 3'ü çıkar."
+    ]
+   }
+  },
+  {
+   "soru": "Küçük şişe, büyük şişenin [[1/4]]'i kadar su alıyor. Büyük şişe, küçük şişenin kaç katı su alır?",
+   "secenekler": [
+    "3 katı",
+    "[[1/4]] katı",
+    "4 katı"
+   ],
+   "dogru": 2,
+   "ipucu": "İki şişeyi yer değiştirerek düşün.",
+   "aciklama": "Büyük şişenin içinde 4 küçük şişelik yer var: 4 katı. (s. 39)",
+   "kavram": "Kaçta Kaçı?"
+  },
+  {
+   "soru": "Ada'nın 10 TL'si var. Mert'in parası Ada'nınkinden 2 katı kadar fazla. Mert'in kaç lirası var?",
+   "secenekler": [
+    "30 TL",
+    "20 TL",
+    "12 TL"
+   ],
+   "dogru": 0,
+   "ipucu": "“2 katı” ile “2 katı kadar fazla” aynı şey mi?",
+   "aciklama": "10'un 2 katı 20'dir. 10 + 20 = 30 TL. (s. 39)",
+   "kavram": "Katı mı, Katı Kadar Fazla mı?"
+  },
+  {
+   "soru": "A fidanı 2 cm'den 6 cm'ye, B fidanı 10 cm'den 14 cm'ye uzadı. Hangisi doğrudur?",
+   "secenekler": [
+    "İkisi de 3 katına çıktı.",
+    "İkisi de 4 cm uzadı ama A'nın katı daha büyük.",
+    "B'nin katı daha büyük."
+   ],
+   "dogru": 1,
+   "ipucu": "Her fidan için hem farkı hem katı bul.",
+   "aciklama": "Artış ikisinde de 4 cm. A 3 katına, B 1,4 katına çıktı. (s. 40)",
+   "kavram": "Aynı Artış, Farklı Kat"
+  },
+  {
+   "soru": "Bilet fiyatı 20 TL'den 60 TL'ye çıktı. Hangisi yanlıştır?",
+   "secenekler": [
+    "40 TL arttı.",
+    "3 katına çıktı.",
+    "2 katına çıktı."
+   ],
+   "dogru": 2,
+   "ipucu": "Bir şıkta fark, ikisinde kat var. Hepsini hesapla.",
+   "aciklama": "60 − 20 = 40 TL artış ve 60 ÷ 20 = 3 katı. “2 katı” yanlıştır.",
+   "kavram": "Çarpımsal Karşılaştırma"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

@@ -220,7 +220,7 @@
    "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Bir üçgen ve üçgenin üstünde, dışarıda duran H noktası'><rect width='300' height='180' rx='16' fill='#1b2340'/><polygon points='120.0,90.0 60.0,150.0 240.0,150.0' fill='#26315a' stroke='#f5f6fa' stroke-width='3.5' stroke-linejoin='round'/><path d='M60.0,150.0 L120.0,30.0' stroke='#ffa94d' stroke-width='2.6' stroke-linecap='round' fill='none' stroke-dasharray='7 6'/><path d='M240.0,150.0 L120.0,30.0' stroke='#ffa94d' stroke-width='2.6' stroke-linecap='round' fill='none' stroke-dasharray='7 6'/><path d='M120.0,150.0 L120.0,30.0' stroke='#ffa94d' stroke-width='2.6' stroke-linecap='round' fill='none' stroke-dasharray='7 6'/><circle cx='120.0' cy='30.0' r='6' fill='#f2c14e' stroke='#1b2340' stroke-width='1.6'/><text x='136.0' y='34.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f2c14e'>H</text></svg>"
   },
   {
-   "soru": "Efe aynı üçgende açıortayların ve yüksekliklerin kesişim noktalarını işaretledi. Biri içeride, biri dışarıda çıktı. İçerideki hangi çizgilerin noktasıdır?",
+   "soru": "Efe aynı üçgende açıortayların ve yüksekliklerin kesişim noktalarını işaretledi. Biri içeride, biri dışarıda çıktı. İçerideki nokta hangi çizgilerindir?",
    "secenekler": [
     "Yüksekliklerin",
     "Açıortayların",

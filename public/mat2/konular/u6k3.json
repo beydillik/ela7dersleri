@@ -1,0 +1,282 @@
+{
+ "id": "u6k3",
+ "unite": "6. Tema: Sayılar ve Nicelikler (2)",
+ "baslik": "Denk Oran",
+ "sayfalar": "s. 47–50",
+ "giris": "Limonatanın tadı aynı kalsın ama miktarı artsın istiyoruz. Ne yapmalıyız? İki malzemeyi de aynı sayıyla çarparsak oran denk kalır.",
+ "kavramlar": [
+  {
+   "ad": "Denk Oran",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><ellipse cx='26' cy='34' rx='8' ry='6.2' fill='#ffe066' stroke='#c99a06' stroke-width='1.6'/><path d='M34.0,34 l2.4,0' stroke='#c99a06' stroke-width='3' stroke-linecap='round'/><ellipse cx='46' cy='34' rx='8' ry='6.2' fill='#ffe066' stroke='#c99a06' stroke-width='1.6'/><path d='M54.0,34 l2.4,0' stroke='#c99a06' stroke-width='3' stroke-linecap='round'/><g transform='translate(70 34) scale(0.7)'><path d='M-9,-13 H9 L6.5,13 H-6.5 Z' fill='#dbeafe' fill-opacity='.35' stroke='#dbeafe' stroke-width='1.8'/><path d='M-8.1,-5 H8.1 L6.2,11.6 H-6.2 Z' fill='#6fb3ff'/></g><g transform='translate(87 34) scale(0.7)'><path d='M-9,-13 H9 L6.5,13 H-6.5 Z' fill='#dbeafe' fill-opacity='.35' stroke='#dbeafe' stroke-width='1.8'/><path d='M-8.1,-5 H8.1 L6.2,11.6 H-6.2 Z' fill='#6fb3ff'/></g><g transform='translate(104 34) scale(0.7)'><path d='M-9,-13 H9 L6.5,13 H-6.5 Z' fill='#dbeafe' fill-opacity='.35' stroke='#dbeafe' stroke-width='1.8'/><path d='M-8.1,-5 H8.1 L6.2,11.6 H-6.2 Z' fill='#6fb3ff'/></g><ellipse cx='16' cy='64' rx='5' ry='3.9' fill='#ffe066' stroke='#c99a06' stroke-width='1.6'/><path d='M21.0,64 l1.5,0' stroke='#c99a06' stroke-width='3' stroke-linecap='round'/><ellipse cx='27' cy='64' rx='5' ry='3.9' fill='#ffe066' stroke='#c99a06' stroke-width='1.6'/><path d='M32.0,64 l1.5,0' stroke='#c99a06' stroke-width='3' stroke-linecap='round'/><ellipse cx='38' cy='64' rx='5' ry='3.9' fill='#ffe066' stroke='#c99a06' stroke-width='1.6'/><path d='M43.0,64 l1.5,0' stroke='#c99a06' stroke-width='3' stroke-linecap='round'/><ellipse cx='49' cy='64' rx='5' ry='3.9' fill='#ffe066' stroke='#c99a06' stroke-width='1.6'/><path d='M54.0,64 l1.5,0' stroke='#c99a06' stroke-width='3' stroke-linecap='round'/><g transform='translate(64.0 64) scale(0.38)'><path d='M-9,-13 H9 L6.5,13 H-6.5 Z' fill='#dbeafe' fill-opacity='.35' stroke='#dbeafe' stroke-width='1.8'/><path d='M-8.1,-5 H8.1 L6.2,11.6 H-6.2 Z' fill='#6fb3ff'/></g><g transform='translate(72.6 64) scale(0.38)'><path d='M-9,-13 H9 L6.5,13 H-6.5 Z' fill='#dbeafe' fill-opacity='.35' stroke='#dbeafe' stroke-width='1.8'/><path d='M-8.1,-5 H8.1 L6.2,11.6 H-6.2 Z' fill='#6fb3ff'/></g><g transform='translate(81.2 64) scale(0.38)'><path d='M-9,-13 H9 L6.5,13 H-6.5 Z' fill='#dbeafe' fill-opacity='.35' stroke='#dbeafe' stroke-width='1.8'/><path d='M-8.1,-5 H8.1 L6.2,11.6 H-6.2 Z' fill='#6fb3ff'/></g><g transform='translate(89.8 64) scale(0.38)'><path d='M-9,-13 H9 L6.5,13 H-6.5 Z' fill='#dbeafe' fill-opacity='.35' stroke='#dbeafe' stroke-width='1.8'/><path d='M-8.1,-5 H8.1 L6.2,11.6 H-6.2 Z' fill='#6fb3ff'/></g><g transform='translate(98.4 64) scale(0.38)'><path d='M-9,-13 H9 L6.5,13 H-6.5 Z' fill='#dbeafe' fill-opacity='.35' stroke='#dbeafe' stroke-width='1.8'/><path d='M-8.1,-5 H8.1 L6.2,11.6 H-6.2 Z' fill='#6fb3ff'/></g><g transform='translate(107.0 64) scale(0.38)'><path d='M-9,-13 H9 L6.5,13 H-6.5 Z' fill='#dbeafe' fill-opacity='.35' stroke='#dbeafe' stroke-width='1.8'/><path d='M-8.1,-5 H8.1 L6.2,11.6 H-6.2 Z' fill='#6fb3ff'/></g><text x='60.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f2c14e'>2 : 3 = 4 : 6</text></svg>",
+   "aciklama": "Aynı çarpımsal ilişkiye sahip oranlara denk oranlar denir.",
+   "ek": "2 limon ve 3 bardak su ile 4 limon ve 6 bardak su aynı tadı verir: 2 : 3 = 4 : 6. (s. 47, 49)",
+   "akilda": "Miktar değişir, oran aynı",
+   "soru": {
+    "soru": "İkisini de 2 ile çarparsan 5 : 3 oranı hangi denk orana dönüşür?",
+    "secenekler": [
+     "7 : 5",
+     "10 : 6",
+     "10 : 3"
+    ],
+    "dogru": 1,
+    "ipucu": "Karttaki limon ve suyun ikisine de ne olduğuna bak.",
+    "aciklama": "5 · 2 = 10 ve 3 · 2 = 6. (s. 49)"
+   }
+  },
+  {
+   "ad": "Eklemek Oranı Bozar",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='40.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#f5f6fa'>2 : 3</text><text x='34.0' y='64.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#ff8f8f'>+1</text><text x='86.0' y='64.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#ff8f8f'>+1</text><text x='60.0' y='92.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#f5f6fa'>3 : 4</text><text x='96.0' y='34.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#ff8f8f'>✗</text></svg>",
+   "aciklama": "Denk oran bulmak için iki sayıyı da aynı sayıyla çarparız ya da böleriz. İkisine de aynı sayıyı eklersek oran değişir.",
+   "ek": "2 : 3 tarifine birer tane eklersek 3 : 4 olur ve tat değişir.",
+   "akilda": "Ekleme yok, çarp ya da böl",
+   "soru": {
+    "soru": "4 : 5 oranına denk oran bulmak için hangisi yapılmaz?",
+    "secenekler": [
+     "İkisine de 3 eklemek",
+     "İkisini de 3 ile çarpmak",
+     "İkisini de 10 ile çarpmak"
+    ],
+    "dogru": 0,
+    "ipucu": "Karttaki akılda kalsın sözüne bak.",
+    "aciklama": "Aynı sayıyı eklemek oranı bozar: 7 : 8 denk değildir."
+   }
+  },
+  {
+   "ad": "Yatay İlişki",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='28' y='42' width='32' height='26' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='44.0' y='60.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#6fb3ff'>2</text><rect x='60' y='42' width='32' height='26' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='76.0' y='60.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#6fb3ff'>8</text><rect x='28' y='68' width='32' height='26' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='44.0' y='86.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#ffa94d'>5</text><rect x='60' y='68' width='32' height='26' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='76.0' y='86.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#ffa94d'>20</text><path d='M44.0,38.0 Q59.0,24.0 74.0,38.0' stroke='#ff8f8f' stroke-width='2.6' fill='none' stroke-linecap='round'/><polygon points='74.0,38.0 68.2,36.5 72.1,32.3' fill='#ff8f8f'/><path d='M44.0,98.0 Q59.0,112.0 74.0,98.0' stroke='#ff8f8f' stroke-width='2.6' fill='none' stroke-linecap='round'/><polygon points='74.0,98.0 72.1,103.7 68.2,99.5' fill='#ff8f8f'/><text x='98.0' y='34.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#ff8f8f'>× 4</text><text x='98.0' y='110.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#ff8f8f'>× 4</text></svg>",
+   "aciklama": "Oranları yan yana yazınca iki sıra da aynı sayıyla çarpılır. Biri kaç katına çıkarsa öteki de o kadar katına çıkar.",
+   "ek": "2 kalem 5 TL ise 8 kalem 20 TL'dir. Kalem de para da 4 katına çıktı. (s. 49)",
+   "akilda": "İki sıra, aynı kat",
+   "soru": {
+    "soru": "3 bilet 40 TL. Bilet sayısı 2 katına çıkarsa ödenen para kaç TL olur?",
+    "cevap": "80",
+    "ipucu": "Bilet sayısına ne olduysa paraya da aynısı olur.",
+    "aciklama": "40 · 2 = 80 TL. (s. 49)",
+    "birim": "TL",
+    "yardim": {
+     "adimlar": [
+      "Bilet 2 katına çıktı.",
+      "Parayı da 2 katına çıkar."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Dikey İlişki",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12' y='34' width='30' height='28' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='27.0' y='53.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#6fb3ff'>2</text><rect x='42' y='34' width='30' height='28' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='57.0' y='53.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#6fb3ff'>4</text><rect x='12' y='62' width='30' height='28' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='27.0' y='81.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#ffa94d'>5</text><rect x='42' y='62' width='30' height='28' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='57.0' y='81.6' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#ffa94d'>10</text><path d='M75.0,44.0 Q89.0,62.0 75.0,80.0' stroke='#c3a6ff' stroke-width='2.6' fill='none' stroke-linecap='round'/><polygon points='75.0,80.0 76.0,74.1 80.5,77.6' fill='#c3a6ff'/><text x='99.0' y='67.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#c3a6ff'>× 2,5</text></svg>",
+   "aciklama": "Bir orandaki iki sayı arasında da bir kat vardır. Bu kat bütün denk oranlarda aynıdır.",
+   "ek": "2 mavi kovaya 5 sarı kova: Sarı her zaman mavinin 2,5 katıdır. 4 maviye 10, 6 maviye 15 sarı gerekir. (s. 48)",
+   "akilda": "Yukarıdan aşağı hep aynı kat",
+   "soru": {
+    "soru": "Bir tarifte su, unun hep 3 katı. 5 bardak una kaç bardak su gerekir?",
+    "cevap": "15",
+    "ipucu": "Undan suya geçerken hangi sayıyla çarpılıyor?",
+    "aciklama": "5 · 3 = 15 bardak. (s. 48)",
+    "yardim": {
+     "adimlar": [
+      "Su, unun kaç katı?",
+      "5'i bu sayıyla çarp."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Denk Oranları Topla",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='36.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f5f6fa'>2 : 5</text><text x='60.0' y='60.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f5f6fa'>6 : 15</text><text x='22.0' y='50.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f2c14e'>+</text><path d='M20,70 h80' stroke='#f5f6fa' stroke-width='2.4'/><text x='60.0' y='94.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#f2c14e'>8 : 20</text></svg>",
+   "aciklama": "Denk iki oranın ilk sayılarını kendi arasında, ikinci sayılarını kendi arasında toplarsan yine denk oran bulursun.",
+   "ek": "2 : 5 ve 6 : 15 denktir. 2 + 6 = 8, 5 + 15 = 20: 8 : 20 de denktir. Çıkarma da olur. (s. 50)",
+   "akilda": "Denkleri topla, yine denk",
+   "soru": {
+    "soru": "7 : 4 ve 14 : 8 denk oranlar. İkisini toplarsan hangi denk oranı bulursun?",
+    "secenekler": [
+     "21 : 8",
+     "18 : 15",
+     "21 : 12"
+    ],
+    "dogru": 2,
+    "ipucu": "İlk sayıları ayrı, ikinci sayıları ayrı topla.",
+    "aciklama": "7 + 14 = 21 ve 4 + 8 = 12. (s. 50)"
+   }
+  },
+  {
+   "ad": "Çift Sayı Doğrusu",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M14,46 H100' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><polygon points='109,46 98,41 98,51' fill='#f5f6fa'/><path d='M14,76 H100' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><polygon points='109,76 98,71 98,81' fill='#f5f6fa'/><path d='M20.0,41 v10' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><path d='M20.0,71 v10' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='20.0' y='34.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#6fb3ff'>0</text><text x='20.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#ffa94d'>0</text><path d='M42.0,41 v10' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><path d='M42.0,71 v10' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='42.0' y='34.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#6fb3ff'>1</text><text x='42.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#ffa94d'>80</text><path d='M86.0,41 v10' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><path d='M86.0,71 v10' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='86.0' y='34.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#6fb3ff'>3</text><text x='86.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#ffa94d'>240</text></svg>",
+   "aciklama": "Alt alta iki sayı doğrusu çizeriz. Birbirine karşılık gelen sayılar aynı hizada durur.",
+   "ek": "3 metre kumaş 240 TL ise 1 metre 80 TL, 5 metre 400 TL'dir. Üstte ne yaptıysak altta da onu yaptık.",
+   "akilda": "Üstte ne, altta da o",
+   "soru": {
+    "soru": "Çift sayı doğrusunda 4 kg'ın altında 100 TL var. 1 kg'ın altına kaç yazılır?",
+    "cevap": "25",
+    "ipucu": "4'ten 1'e nasıl gelirsin?",
+    "aciklama": "4 ÷ 4 = 1 ve 100 ÷ 4 = 25 TL. (s. 49)",
+    "birim": "TL",
+    "yardim": {
+     "adimlar": [
+      "4'ü hangi sayıya bölersen 1 olur?",
+      "100'ü de aynı sayıya böl."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "En Sade Oran",
+   "renk": "#b7791f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='38.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>12 : 8</text><path d='M30.0,42.0 Q18.0,61.0 30.0,80.0' stroke='#ff8f8f' stroke-width='2.6' fill='none' stroke-linecap='round'/><polygon points='30.0,80.0 24.8,77.1 29.6,74.0' fill='#ff8f8f'/><text x='60.0' y='66.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#ff8f8f'>÷ 4</text><text x='60.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='25' fill='#f2c14e'>3 : 2</text></svg>",
+   "aciklama": "Denk oranlar içinde en küçük tam sayılardan oluşan orana en sade oran denir. Sayıları aralarında asaldır: 1'den başka ortak bölenleri yoktur.",
+   "ek": "12 : 8 oranında ikisini de 4'e bölersek 3 : 2 olur. (s. 50)",
+   "akilda": "Ortak bölen kalmayana dek böl",
+   "cozum": {
+    "baslik": "Oranı sadeleştir",
+    "problem": "18 : 24 oranının en sade hâlini bulalım.",
+    "adimlar": [
+     {
+      "metin": "İkisini de bölen bir sayı bul: 2.",
+      "islem": "18 ÷ 2 = 9, 24 ÷ 2 = 12"
+     },
+     {
+      "metin": "9 ve 12'yi de bölen var: 3.",
+      "islem": "9 ÷ 3 = 3, 12 ÷ 3 = 4"
+     },
+     {
+      "metin": "3 ile 4'ün 1'den başka ortak böleni yok. Dur.",
+      "islem": "3 : 4"
+     }
+    ],
+    "sonuc": "En sade hâli 3 : 4'tür."
+   },
+   "soru": {
+    "soru": "30 kalem, 24 silgi var. 30 : 24 oranının en sade hâli hangisidir?",
+    "secenekler": [
+     "15 : 12",
+     "5 : 4",
+     "6 : 5"
+    ],
+    "dogru": 1,
+    "ipucu": "Şıktaki iki sayının ortak böleni kaldı mı?",
+    "aciklama": "İkisini de 6'ya böl: 5 : 4. (s. 50)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Denk oranlarda çarpımsal ilişki aynıdır.",
+  "İki sayıya da aynı sayıyı eklemek oranı bozar.",
+  "Biri kaç katına çıkarsa öteki de o kadar katına çıkar.",
+  "Çift sayı doğrusunda üstte ne yaparsan altta da onu yap.",
+  "Denk iki oranı toplarsan yine denk oran bulursun.",
+  "En sade oranda sayılar aralarında asaldır."
+ ],
+ "sorular": [
+  {
+   "soru": "Hangisi 4 : 12 oranına denktir?",
+   "secenekler": [
+    "6 : 14",
+    "6 : 18",
+    "8 : 16"
+   ],
+   "dogru": 1,
+   "ipucu": "4 : 12 oranında ikinci sayı birincinin kaç katı?",
+   "aciklama": "12, 4'ün 3 katıdır. 18 de 6'nın 3 katıdır. (s. 49)",
+   "kavram": "Dikey İlişki"
+  },
+  {
+   "soru": "Tabloda oranlar denk. Soru işareti yerine hangi sayı gelir?",
+   "cevap": "9",
+   "ipucu": "Tabloda 45 TL'den 135 TL'ye nasıl gelinmiş?",
+   "aciklama": "45'ten 135'e 3 katına çıkılmış. 3 · 3 = 9 defter. İki sütunu toplasan da 3 + 6 = 9 bulursun. (s. 49)",
+   "kavram": "Yatay İlişki",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Defter sayısı ve fiyat tablosu'><rect width='300' height='180' rx='16' fill='#1b2340'/><rect x='12' y='46' width='76' height='42' fill='#303c6b' stroke='#9aa3bf' stroke-width='1.6'/><text x='50.0' y='72.2' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#6fb3ff'>defter</text><rect x='12' y='88' width='76' height='42' fill='#303c6b' stroke='#9aa3bf' stroke-width='1.6'/><text x='50.0' y='114.2' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#ffa94d'>TL</text><rect x='88' y='46' width='54' height='42' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='115.0' y='74.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>3</text><rect x='142' y='46' width='54' height='42' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='169.0' y='74.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>6</text><rect x='196' y='46' width='54' height='42' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='223.0' y='74.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f2c14e'>?</text><rect x='88' y='88' width='54' height='42' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='115.0' y='116.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>45</text><rect x='142' y='88' width='54' height='42' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='169.0' y='116.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>90</text><rect x='196' y='88' width='54' height='42' fill='#26315a' stroke='#9aa3bf' stroke-width='1.6'/><text x='223.0' y='116.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>135</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "135, 45'in kaç katı?",
+     "3'ü de aynı sayıyla çarp."
+    ]
+   }
+  },
+  {
+   "soru": "Mira 3 : 7 oranından 6 : 10 oranını buldu ve “Denk.” dedi. Nerede hata yaptı?",
+   "secenekler": [
+    "İkisini de 2 ile çarptı.",
+    "Sayıların sırasını değiştirdi.",
+    "İkisine de 3 ekledi."
+   ],
+   "dogru": 2,
+   "ipucu": "3'ten 6'ya ve 7'den 10'a nasıl gidildiğini yaz.",
+   "aciklama": "3 + 3 = 6 ve 7 + 3 = 10. Eklemek oranı bozar; denk olan 6 : 14'tür.",
+   "kavram": "Eklemek Oranı Bozar"
+  },
+  {
+   "soru": "Bir musluk 6 dakikada 30 litre su akıtıyor. Çift sayı doğrusuna göre 2 dakikada kaç litre akar?",
+   "cevap": "10",
+   "ipucu": "Üstteki doğruda 6'dan 2'ye nasıl gelirsin?",
+   "aciklama": "6 ÷ 3 = 2 ve 30 ÷ 3 = 10 litre. (s. 49)",
+   "kavram": "Çift Sayı Doğrusu",
+   "birim": "L",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Çift sayı doğrusu: 6 dakikada 30 litre, 2 dakikada soru işareti, 8 dakikada 40 litre'><rect width='300' height='180' rx='16' fill='#1b2340'/><path d='M70,70 H276' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><polygon points='285,70 274,65 274,75' fill='#f5f6fa'/><path d='M70,118 H276' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><polygon points='285,118 274,113 274,123' fill='#f5f6fa'/><text x='34.0' y='75.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#6fb3ff'>dakika</text><text x='34.0' y='123.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#ffa94d'>litre</text><path d='M70.0,63 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><path d='M70.0,111 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='70.0' y='56.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#6fb3ff'>0</text><text x='70.0' y='144.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#ffa94d'>0</text><path d='M118.0,63 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><path d='M118.0,111 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='118.0' y='56.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#6fb3ff'>2</text><text x='118.0' y='144.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f2c14e'>?</text><path d='M214.0,63 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><path d='M214.0,111 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='214.0' y='56.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#6fb3ff'>6</text><text x='214.0' y='144.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#ffa94d'>30</text><path d='M262.0,63 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><path d='M262.0,111 v14' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='262.0' y='56.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#6fb3ff'>8</text><text x='262.0' y='144.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#ffa94d'>40</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "6'yı hangi sayıya bölersen 2 olur?",
+     "30'u da aynı sayıya böl."
+    ]
+   }
+  },
+  {
+   "soru": "35 kitap ve 14 dergi eş setlere ayrılacak. En çok set yapılırsa her sette kaç kitap, kaç dergi olur?",
+   "secenekler": [
+    "5 kitap, 2 dergi",
+    "7 kitap, 5 dergi",
+    "7 kitap, 2 dergi"
+   ],
+   "dogru": 0,
+   "ipucu": "En çok kaç set yapılabilir?",
+   "aciklama": "İkisi de 7'ye bölünür: 5 kitap, 2 dergi. (s. 56)",
+   "kavram": "En Sade Oran"
+  },
+  {
+   "soru": "5 : 2 ve 20 : 8 denk oranlardır. Bunlara göre hangisi de denktir?",
+   "secenekler": [
+    "25 : 16",
+    "15 : 6",
+    "15 : 10"
+   ],
+   "dogru": 1,
+   "ipucu": "Denk iki oranla yeni bir denk oran nasıl bulunuyordu?",
+   "aciklama": "20 − 5 = 15 ve 8 − 2 = 6. 15 : 6 da denktir. (s. 50)",
+   "kavram": "Denk Oranları Topla"
+  },
+  {
+   "soru": "3 paket makarna 8 kişiye yetiyor. 24 kişi için kaç paket gerekir?",
+   "cevap": "9",
+   "ipucu": "Kişi sayısı kaç katına çıktı?",
+   "aciklama": "24 kişi, 8'in 3 katı. 3 · 3 = 9 paket.",
+   "kavram": "Yatay İlişki",
+   "birim": "paket",
+   "yardim": {
+    "adimlar": [
+     "8 kişiden 24 kişiye kaç kat var?",
+     "Paketi de aynı sayıyla çarp."
+    ]
+   }
+  },
+  {
+   "soru": "Pembe boyada kırmızının beyaza oranı 1 : 3. Hangi karışım aynı pembeyi verir?",
+   "secenekler": [
+    "3 kırmızı, 5 beyaz",
+    "3 kırmızı, 6 beyaz",
+    "3 kırmızı, 9 beyaz"
+   ],
+   "dogru": 2,
+   "ipucu": "Beyaz, kırmızının kaç katı olmalı?",
+   "aciklama": "Beyaz hep kırmızının 3 katı: 3 · 3 = 9. (s. 48)",
+   "kavram": "Denk Oran"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

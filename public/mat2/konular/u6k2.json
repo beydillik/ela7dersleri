@@ -1,0 +1,290 @@
+{
+ "id": "u6k2",
+ "unite": "6. Tema: Sayılar ve Nicelikler (2)",
+ "baslik": "Oran: Birimli ve Birimsiz",
+ "sayfalar": "s. 41–46",
+ "giris": "İki sayıyı bölerek karşılaştırmanın bir adı var: oran. Oranı nasıl yazarız, sırası neden önemli, bazen neden birimi olur? Hepsini tek tek göreceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Oran",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M13,36 v-6 l5,-1 l4,-7 h9 l5,7 l4,1 v6 Z' fill='#ffe066' stroke='#1b2340' stroke-width='1.2'/><circle cx='20' cy='37' r='3.6' fill='#dbeafe'/><circle cx='34' cy='37' r='3.6' fill='#dbeafe'/><path d='M46,36 v-6 l5,-1 l4,-7 h9 l5,7 l4,1 v6 Z' fill='#ffe066' stroke='#1b2340' stroke-width='1.2'/><circle cx='53' cy='37' r='3.6' fill='#dbeafe'/><circle cx='67' cy='37' r='3.6' fill='#dbeafe'/><path d='M13,62 v-6 l5,-1 l4,-7 h9 l5,7 l4,1 v6 Z' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.2'/><circle cx='20' cy='63' r='3.6' fill='#dbeafe'/><circle cx='34' cy='63' r='3.6' fill='#dbeafe'/><path d='M46,62 v-6 l5,-1 l4,-7 h9 l5,7 l4,1 v6 Z' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.2'/><circle cx='53' cy='63' r='3.6' fill='#dbeafe'/><circle cx='67' cy='63' r='3.6' fill='#dbeafe'/><path d='M79,62 v-6 l5,-1 l4,-7 h9 l5,7 l4,1 v6 Z' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.2'/><circle cx='86' cy='63' r='3.6' fill='#dbeafe'/><circle cx='100' cy='63' r='3.6' fill='#dbeafe'/><text x='38.0' y='96.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>2 : 3</text><text x='88.0' y='82.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>2</text><path d='M78.0,88 h20' stroke='#f5f6fa' stroke-width='3' stroke-linecap='round'/><text x='88.0' y='103.3' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>3</text></svg>",
+   "aciklama": "Oran, iki niceliğin çarpımsal olarak karşılaştırılmasıdır. Nicelik, sayabildiğimiz ya da ölçebildiğimiz şeydir.",
+   "ek": "2 sarı, 3 mavi araba var. Sarıların mavilere oranı 2 : 3 ya da 2/3 diye yazılır. “2 bölü 3” diye okunur. (s. 41)",
+   "akilda": "İki sayıyı bölerek karşılaştır",
+   "soru": {
+    "soru": "“2 : 3” oranı nasıl okunur?",
+    "secenekler": [
+     "2 çarpı 3",
+     "2 bölü 3",
+     "2 eksi 3"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın son cümlesine bak.",
+    "aciklama": "a : b oranı “a bölü b” diye okunur. (s. 41)"
+   }
+  },
+  {
+   "ad": "Sıra Önemli",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='48.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='26' fill='#f5f6fa'>2 : 3</text><text x='60.0' y='70.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#ff8f8f'>≠</text><text x='60.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='26' fill='#f5f6fa'>3 : 2</text></svg>",
+   "aciklama": "Oranda önce söylenen önce yazılır. Sıra değişirse oran da değişir.",
+   "ek": "2 sarı, 3 mavi araba için: Sarının maviye oranı 2 : 3, mavinin sarıya oranı 3 : 2'dir. (s. 41)",
+   "akilda": "Önce söylenen öne",
+   "soru": {
+    "soru": "5 akbalıkçıl, 3 arı kuşu var. Arı kuşlarının akbalıkçıllara oranı nedir?",
+    "secenekler": [
+     "3 : 5",
+     "5 : 3",
+     "3 : 8"
+    ],
+    "dogru": 0,
+    "ipucu": "Soruda önce hangi kuş söylendi?",
+    "aciklama": "Önce arı kuşu söylendi: 3 : 5. (s. 41)"
+   }
+  },
+  {
+   "ad": "Parça-Parça Oranı",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='38.0' width='13.0' height='26' rx='0' fill='#ffe066' stroke='#1b2340' stroke-width='1.6'/><rect x='27.0' y='38.0' width='13.0' height='26' rx='0' fill='#ffe066' stroke='#1b2340' stroke-width='1.6'/><rect x='40.0' y='38.0' width='13.0' height='26' rx='0' fill='#ffe066' stroke='#1b2340' stroke-width='1.6'/><rect x='53.0' y='38.0' width='13.0' height='26' rx='0' fill='#ffe066' stroke='#1b2340' stroke-width='1.6'/><rect x='66.0' y='38.0' width='13.0' height='26' rx='0' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><rect x='79.0' y='38.0' width='13.0' height='26' rx='0' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><rect x='92.0' y='38.0' width='13.0' height='26' rx='0' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M16.0,22 v8 M16.0,26 H64.0 M64.0,22 v8' stroke='#ffe066' stroke-width='3' fill='none' stroke-linecap='round'/><path d='M68.0,22 v8 M68.0,26 H103.0 M103.0,22 v8' stroke='#6fb3ff' stroke-width='3' fill='none' stroke-linecap='round'/><text x='60.0' y='96.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#f5f6fa'>4 : 3</text></svg>",
+   "aciklama": "Bir bütünün iki parçasını birbiriyle karşılaştırırsak parça-parça oranı kurarız.",
+   "ek": "7 kız, 8 erkek olan sınıfta kızların erkeklere oranı 7 : 8'dir. Kesir gibi yazılsa da bir kesir belirtmez. (s. 44)",
+   "akilda": "Parça ile parça",
+   "soru": {
+    "soru": "Hangisi parça-parça oranıdır?",
+    "secenekler": [
+     "Kızların tüm sınıfa oranı",
+     "Erkeklerin tüm sınıfa oranı",
+     "Kızların erkeklere oranı"
+    ],
+    "dogru": 2,
+    "ipucu": "“Tüm” sözü olan şıkları düşün: Orada ne var?",
+    "aciklama": "Kızlar ve erkekler sınıfın iki parçasıdır. (s. 44)"
+   }
+  },
+  {
+   "ad": "Parça-Bütün Oranı",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='42.0' width='13.0' height='26' rx='0' fill='#ffe066' stroke='#1b2340' stroke-width='1.6'/><rect x='27.0' y='42.0' width='13.0' height='26' rx='0' fill='#ffe066' stroke='#1b2340' stroke-width='1.6'/><rect x='40.0' y='42.0' width='13.0' height='26' rx='0' fill='#ffe066' stroke='#1b2340' stroke-width='1.6'/><rect x='53.0' y='42.0' width='13.0' height='26' rx='0' fill='#ffe066' stroke='#1b2340' stroke-width='1.6'/><rect x='66.0' y='42.0' width='13.0' height='26' rx='0' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><rect x='79.0' y='42.0' width='13.0' height='26' rx='0' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><rect x='92.0' y='42.0' width='13.0' height='26' rx='0' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M16.0,26 v8 M16.0,30 H64.0 M64.0,26 v8' stroke='#ffe066' stroke-width='3' fill='none' stroke-linecap='round'/><path d='M16.0,74 v8 M16.0,78 H103.0 M103.0,74 v8' stroke='#f5f6fa' stroke-width='3' fill='none' stroke-linecap='round'/><text x='60.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>4 : 7</text></svg>",
+   "aciklama": "Bir parçayı bütünle karşılaştırırsak parça-bütün oranı kurarız. Bu oran bir kesir belirtir.",
+   "ek": "7 kız, 8 erkek: Sınıf 15 kişi. Kızların sınıfa oranı 7 : 15'tir; kızlar sınıfın [[7/15]]'sidir. (s. 44)",
+   "akilda": "Önce bütünü bul",
+   "cozum": {
+    "baslik": "Bütünü bulup oranı yaz",
+    "problem": "Bir sepette 6 elma ve 4 armut var. Elmaların bütün meyvelere oranı kaçtır?",
+    "adimlar": [
+     {
+      "metin": "Parçaları yaz.",
+      "islem": "6 elma, 4 armut"
+     },
+     {
+      "metin": "Bütünü bul.",
+      "islem": "6 + 4 = 10 meyve"
+     },
+     {
+      "metin": "Önce söyleneni öne yaz.",
+      "islem": "6 : 10"
+     }
+    ],
+    "sonuc": "Oran 6 : 10'dur."
+   },
+   "soru": {
+    "soru": "Kutuda 4 kırmızı, 5 mavi kalem var. Kırmızıların bütün kalemlere oranı 4 : ?",
+    "cevap": "9",
+    "ipucu": "Kutudaki bütün kalemleri say.",
+    "aciklama": "4 + 5 = 9 kalem. Oran 4 : 9'dur. (s. 44)",
+    "yardim": {
+     "adimlar": [
+      "Bütün, iki rengin toplamıdır.",
+      "4 ile 5'i topla."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Birimsiz Oran",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='50.0' y='48.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>3 kg</text><path d='M26,57 h48' stroke='#f5f6fa' stroke-width='3'/><text x='50.0' y='80.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>5 kg</text><path d='M56,45 l18,-10 M56,77 l18,-10' stroke='#ff8f8f' stroke-width='3'/><text x='60.0' y='106.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f2c14e'>aynı birim</text></svg>",
+   "aciklama": "Aynı birimle ölçülen iki niceliğin oranında birim kalmaz. Buna birimsiz oran denir.",
+   "ek": "İki kedinin kütleleri 3 kg ve 5 kg. Kütlelerinin oranı 3/5'tir; kg yazılmaz. (s. 44)",
+   "akilda": "Aynı birim, birim yok",
+   "soru": {
+    "soru": "6 metrelik ipin 11 metrelik ipe oranı nasıl yazılır?",
+    "secenekler": [
+     "6/11 metre",
+     "6/11",
+     "17 metre"
+    ],
+    "dogru": 1,
+    "ipucu": "İki uzunluğun birimlerini karşılaştır.",
+    "aciklama": "İkisi de metre olduğu için oran birimsizdir: 6/11. (s. 44)"
+   }
+  },
+  {
+   "ad": "Birimli Oran",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='48.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>120 km</text><path d='M22,57 h76' stroke='#f5f6fa' stroke-width='3'/><text x='60.0' y='80.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f5f6fa'>2 sa.</text><text x='60.0' y='106.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f2c14e'>60 km/sa.</text></svg>",
+   "aciklama": "Farklı birimlerle ölçülen iki niceliğin oranında birim yazılır. Buna birimli oran denir.",
+   "ek": "3 saatte 90 litre su kullanılırsa oran 90 ÷ 3 = 30 L/sa. olur. Bu, 1 saatte kullanılan suyu anlatır. (s. 45)",
+   "akilda": "Farklı birim, birim yaz",
+   "soru": {
+    "soru": "Hangisi birimli orandır?",
+    "secenekler": [
+     "120 cm'nin 160 cm'ye oranı",
+     "4 kg'ın 7 kg'a oranı",
+     "250 km'nin 5 saate oranı"
+    ],
+    "dogru": 2,
+    "ipucu": "Her şıkta iki birim aynı mı, farklı mı?",
+    "aciklama": "Kilometre ve saat farklı birimlerdir: 250 ÷ 5 = 50 km/sa. (s. 45)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Oran, iki niceliği bölerek karşılaştırır.",
+  "Oranda önce söylenen önce yazılır.",
+  "Parça-bütün oranı için önce bütünü bul.",
+  "Parça-bütün oranı kesir belirtir, parça-parça oranı belirtmez.",
+  "Birimler aynıysa oran birimsizdir.",
+  "Birimler farklıysa oranın birimi yazılır."
+ ],
+ "sorular": [
+  {
+   "soru": "Görseldeki mavi topların kırmızı toplara oranı kaçtır?",
+   "secenekler": [
+    "4 : 7",
+    "7 : 4",
+    "4 : 11"
+   ],
+   "dogru": 0,
+   "ipucu": "Soruda önce söylenen rengi bul, sonra say.",
+   "aciklama": "4 mavi, 7 kırmızı top var. Önce mavi söylendi: 4 : 7. (s. 41)",
+   "kavram": "Sıra Önemli",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='7 kırmızı, 4 mavi top'><rect width='300' height='180' rx='16' fill='#1b2340'/><circle cx='48' cy='66' r='13' fill='#ff8f8f' stroke='#1b2340' stroke-width='1.4'/><circle cx='82' cy='66' r='13' fill='#ff8f8f' stroke='#1b2340' stroke-width='1.4'/><circle cx='116' cy='66' r='13' fill='#ff8f8f' stroke='#1b2340' stroke-width='1.4'/><circle cx='150' cy='66' r='13' fill='#ff8f8f' stroke='#1b2340' stroke-width='1.4'/><circle cx='184' cy='66' r='13' fill='#ff8f8f' stroke='#1b2340' stroke-width='1.4'/><circle cx='218' cy='66' r='13' fill='#ff8f8f' stroke='#1b2340' stroke-width='1.4'/><circle cx='252' cy='66' r='13' fill='#ff8f8f' stroke='#1b2340' stroke-width='1.4'/><circle cx='48' cy='112' r='13' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.4'/><circle cx='82' cy='112' r='13' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.4'/><circle cx='116' cy='112' r='13' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.4'/><circle cx='150' cy='112' r='13' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.4'/></svg>"
+  },
+  {
+   "soru": "Tarifte 2 ölçek yulaf, 1 ölçek badem, 3 ölçek üzüm var. 3 : 1 oranı neyi anlatır?",
+   "secenekler": [
+    "Yulafın bademe oranını",
+    "Bademin üzüme oranını",
+    "Üzümün bademe oranını"
+   ],
+   "dogru": 2,
+   "ipucu": "Oranın ilk sayısı hangi malzemenin?",
+   "aciklama": "3 üzümün, 1 bademin ölçeğidir. Üzümün bademe oranı 3 : 1'dir. (s. 41)",
+   "kavram": "Oran"
+  },
+  {
+   "soru": "Ali 70 sayfalık kitabın 30 sayfasını okudu. Okuduklarının kalan sayfalara oranı 30 : ?",
+   "cevap": "40",
+   "ipucu": "Kalan sayfaları soru söylemiyor; önce onu bul.",
+   "aciklama": "70 − 30 = 40 sayfa kaldı. Oran 30 : 40'tır. (s. 46)",
+   "kavram": "Parça-Parça Oranı",
+   "yardim": {
+    "adimlar": [
+     "Bütün 70, okunan parça 30.",
+     "Kalan parçayı bul."
+    ]
+   }
+  },
+  {
+   "soru": "40 soruluk sınavda 32 doğru var. Doğruların bütün sorulara oranı için hangisi doğrudur?",
+   "secenekler": [
+    "Parça-parça oranıdır, 32 : 8.",
+    "Parça-bütün oranıdır, 32 : 40.",
+    "Birimli orandır, 40 : 32."
+   ],
+   "dogru": 1,
+   "ipucu": "“Bütün sorular” sözüne dikkat et.",
+   "aciklama": "Doğrular parça, 40 soru bütündür: 32 : 40. (s. 44)",
+   "kavram": "Parça-Bütün Oranı"
+  },
+  {
+   "soru": "Bir araç 4 saatte 280 km gitti. Yolun süreye oranı kaç km/sa.?",
+   "cevap": "70",
+   "ipucu": "km/sa. birimi 1 saat için ne söyler?",
+   "aciklama": "280 ÷ 4 = 70 km/sa. (s. 45)",
+   "kavram": "Birimli Oran",
+   "birim": "km/sa.",
+   "yardim": {
+    "adimlar": [
+     "Birim km/sa.: Önce km, sonra saat.",
+     "280'i 4'e böl."
+    ]
+   }
+  },
+  {
+   "soru": "Hangi oranın yanına birim yazılmaz?",
+   "secenekler": [
+    "60 TL'nin 5 kilograma oranı",
+    "8 kg'ın 12 kg'a oranı",
+    "90 sorunun 180 dakikaya oranı"
+   ],
+   "dogru": 1,
+   "ipucu": "Her şıkta iki niceliğin birimini yaz.",
+   "aciklama": "kg ve kg aynı birim olduğu için oran birimsizdir. (s. 44, 55)",
+   "kavram": "Birimsiz Oran"
+  },
+  {
+   "soru": "Sınıfta 12 kız, 13 erkek var. Hangi oran bir kesir belirtir?",
+   "secenekler": [
+    "Kızların sınıfa oranı",
+    "Kızların erkeklere oranı",
+    "Erkeklerin kızlara oranı"
+   ],
+   "dogru": 0,
+   "ipucu": "Kesir neyi anlatırdı? Şıklarda onu ara.",
+   "aciklama": "Kesir, bütünün bir parçasını anlatır. Kızların sınıfa oranı 12 : 25'tir. (s. 44)",
+   "kavram": "Parça-Bütün Oranı"
+  },
+  {
+   "soru": "Can, 4 kedi ve 7 köpek için “Köpeklerin kedilere oranı 4 : 7” yazdı. Can neyi karıştırdı?",
+   "secenekler": [
+    "Toplama ile çıkarmayı",
+    "Oranın birimini",
+    "Sayıların sırasını"
+   ],
+   "dogru": 2,
+   "ipucu": "Cümlede önce söylenen hayvanı bul, sonra Can'ın ilk sayısına bak.",
+   "aciklama": "Önce köpek söylendi; oran 7 : 4 olmalıydı. (s. 41)",
+   "kavram": "Sıra Önemli"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Sıra Önemli": {
+    "ara": {
+     "yer": "e",
+     "soru": "Muzların kivilere oranı hangisi? Dokun.",
+     "cumle": "Tabakta 4 muz, 9 kivi var: {+4 : 9} · {9 : 4} · {4 : 13}"
+    }
+   },
+   "Parça-Bütün Oranı": {
+    "ara": {
+     "yer": "e",
+     "soru": "Bütün hangi sayıdır? Dokun.",
+     "cumle": "Kavanozda {6 düğme} siyah, {5 düğme} beyaz; hepsi {+11 düğme}."
+    }
+   },
+   "Birimli Oran": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi ikilinin birimleri farklı? Dokun.",
+     "cumle": "{8 cm ile 3 cm} · {+90 TL ile 2 kg} · {5 L ile 7 L}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Oranda önce söylenen {önce|sonra} yazılır."
+   },
+   {
+    "i": 4,
+    "c": "Birimler aynıysa oran {birimsizdir|birimlidir}."
+   }
+  ]
+ }
+}

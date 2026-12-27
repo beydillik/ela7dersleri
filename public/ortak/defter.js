@@ -52,7 +52,11 @@
   const ROMA_SIRA = { I: "Birinci", II: "İkinci", III: "Üçüncü", IV: "Dördüncü", V: "Beşinci", VI: "Altıncı", VII: "Yedinci", VIII: "Sekizinci", IX: "Dokuzuncu", X: "Onuncu", XI: "On birinci", XII: "On ikinci" };
   const BIRIM_SOZ = { m: "metre", dm: "desimetre", cm: "santimetre", mm: "milimetre", dL: "desilitre", cL: "santilitre", mL: "mililitre" };
   const noktaSay = s => S.ders && !/^mat/.test(S.ders.kod) ? s.replace(/\s·(?=\s|$)/g, ",") : s;   // "·" yalnız Matematik'te "çarpı"; öteki derslerde ayraçtır (25 Aralık 2026)
-  const mathSay = s => noktaSay(String(s)).replace(/(^|[^\p{L}])Hz\.\s*/gu, "$1Hazreti ")
+  // Oran okunuşu (mat2, 27 Aralık 2026): "3 : 2" ve "3/2" → "3 bölü 2"; "km/sa." → "kilometre bölü saat". Kesir belirten yerde [[3/2]] yazılır, o "2'de 3" okunur.
+  const ORAN_BR = { "km/sa": "kilometre bölü saat", "L/sa": "litre bölü saat", "TL/kg": "lira bölü kilogram", "kelime/dakika": "kelime bölü dakika", "dakika/kelime": "dakika bölü kelime", "litre/saat": "litre bölü saat" };
+  const oranSay = s => S.ders && S.ders.kod === "mat2" ? s.replace(/(^|[^A-Za-zÇĞİÖŞÜçğıöşü])(km\/sa|L\/sa|TL\/kg|kelime\/dakika|dakika\/kelime|litre\/saat)(?![a-zçğıöşü])/g, (m, o, b) => o + ORAN_BR[b])
+    .replace(/([\da-z?]) : (?=[\da-z?])/g, "$1 bölü ").replace(/(^|[\s(“])(\d+)\/(\d+)(?=[\s).,'’”:]|$)/g, "$1$2 bölü $3") : s;
+  const mathSay = s => oranSay(noktaSay(String(s))).replace(/(^|[^\p{L}])Hz\.\s*/gu, "$1Hazreti ")
     .replace(/\s*\((?:SB |WB )?s\.\s?\d[^)]*\)/g, "")   // sayfa notu sesli okunmaz (5 Aralık 2026)
     .replace(/(^|[\s("“])(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.(?=\s+[A-ZÇĞİÖŞÜ])/g, (m, o, r) => o + ROMA_SIRA[r])
     .replace(/(\d*),(\d*)\[\[d:(\d+)\]\]/g, (m, a, b, c) => `${a || "0"} virgül ${b ? b + " " : ""}devreden ${c}`).replace(/\[\[d:(\d+)\]\]/g, " devreden $1")
@@ -273,7 +277,7 @@
       v: "Kayıt biçimi sürümü (1)", k: "Olayın benzersiz kimliği", ts: "Zaman damgası (ms)", t: "Yerel tarih-saat (YYYY-AA-GGTss:dd:ss)",
       cihaz: "Cihaz kimliği (tarayıcıya özgü rastgele)", oturum: "Oturum kimliği (30 dk ara → yeni oturum)",
       ders: "Ders kodu (tr1 Türkçe 1. dönem, tr2 Türkçe 2. dönem, mat1 Matematik 1. dönem, mat2 Matematik 2. dönem, fen1 Fen 1. dönem, fen2 Fen 2. dönem, ing1 İngilizce MEB, own1 İngilizce Own It, sos1 Sosyal 1. dönem, sos2 Sosyal 2. dönem, din1 Din Kültürü, bil1 Teknoloji ve Tasarım)",
-      konu: "Konu kimliği (u1k2 = 1. ünite 2. konu; u1t1 = 1. ünite Ara Durak 1; atolye:<metin> = Okuma Atölyesi; beceri = Matematik Beceri Atölyesi; dedektif = Matematik İşlem Dedektifi)", bc: "Beceri Atölyesi'nde hangi beceri (7 Aralık 2026'dan beri; isaret = Artı ve eksi gerçek hayatta, u1k1'in önünde: 1 kelimeden sayıya, 2 sayıyı tanı; toplama = Toplama ve çıkarma, u1k6'nın önünde: 1–4; alan yoksa toplama — eski kayıtlarda seviye 0 sayıyı tanıydı)", konuBaslik: "Konunun adı",
+      konu: "Konu kimliği (u1k2 = 1. ünite 2. konu; u1t1 = 1. ünite Ara Durak 1; atolye:<metin> = Okuma Atölyesi; beceri = Matematik Beceri Atölyesi; dedektif = Matematik İşlem Dedektifi)", bc: "Beceri Atölyesi'nde hangi beceri (7 Aralık 2026'dan beri; isaret = Artı ve eksi gerçek hayatta, u1k1'in önünde: 1 kelimeden sayıya, 2 sayıyı tanı; toplama = Toplama ve çıkarma, u1k6'nın önünde: 1–4; kat = Kaç katı?, mat2 u6k1'in önünde: 1 kaç fazla mı kaç katı mı, 2 kaçla çarpılır, 3 iki sıra aynı kat; alan yoksa toplama — eski kayıtlarda seviye 0 sayıyı tanıydı)", konuBaslik: "Konunun adı",
       bolum: "Ekran: ogren (Öğren), bak (Konuya Bak), tekrar (Tekrar oyunları), test (Test), okuma (Oku ve Dinle), izle / hatirla / tarama / oyunlar (Ara Durak; izle = Hatırla ve İzle), hizli (konudaki Hızlı Tekrar), hizli-konu (⚡ Hızlı görünüm: animasyon ya da kart → hap bilgi → kısa oyun), animasyon (Animasyonlar listesi), atolye, beceri, dedektif (İşlem Dedektifi), rapor",
       olay: "Olay türü (aşağıdaki 'olaylar' listesi)",
       soru: "Soru metninin başı (en çok 60 harf)", tur: "Soru türü: secim (şıklı), nokta (sayı doğrusunda seçme), girdi (sayı yazma); test olaylarında test / tarama",
@@ -793,6 +797,19 @@
     { n: 3, b: "Sıvıda her basamak 10.", k: "L, dL, cL, mL. Basamakları say: iki basamak 10 · 10 = 100, üç basamak 1000.", o: "2 L = 20 dL = 200 cL" },
     { n: 4, b: "Köprü: 1 dm³ = 1 L, 1 cm³ = 1 mL.", k: "Köprüden geçerken sayı değişmez. Başka bir hacim birimi verilmişse önce köprünün başına git.", o: "6 m³ = 6000 dm³ = 6000 L" }
   ];
+  // ---- 2. dönem 6. tema: "Kaç katı?" (mat2 u6k1'in önünde, u6k1–u6k4'ü hazırlar; 27 Aralık 2026). Sözler u6k1 ve u6k3 kartlarıyla birebir
+  // (kitap s. 39, 49): kaç fazla? çıkar · kaç katı? böl · iki sıra, aynı kat. Beklenen hata: kat sorusunda farkı yazmak, tabloda aynı sayıyı eklemek.
+  const BC_SEV_KAT = [
+    { no: 1, ad: "Kaç fazla mı, kaç katı mı?", genel: "kat", satir: [1, 2], ornek: "3 ve 12: 9 fazlası, 4 katı", aciklama: "Aynı iki sayıya iki farklı soru. “Ne kadar fazla?” derse çıkar, “kaç katı?” derse böl. Önce soruda “katı” sözünü ara." },
+    { no: 2, ad: "Kaçla çarpılır?", genel: "kat", satir: [2, 3], ornek: "3 · ? = 12 → 12 ÷ 3 = 4", aciklama: "Küçük sayıyı kaçla çarparsan büyük sayı olur? Bölerek bul. Arada “4 katı kaç?” soruları da gelir: orada çarp." },
+    { no: 3, ad: "İki sıra, aynı kat", genel: "kat", satir: [4], ornek: "3 → 12 ise 5 → 20", aciklama: "Üst sıra kaç katına çıktıysa alt sıra da o kadar katına çıkar. Aynı sayıyı ekleme! Arada kaç katı soruları da gelir." }
+  ];
+  const BC_KART_KAT = [
+    { n: 1, b: "Kaç fazla? Çıkar.", k: "“Ne kadar fazla, ne kadar az, ne kadar daha uzun?” farkı sorar.", o: "12 − 3 = 9 fazlası" },
+    { n: 2, b: "Kaç katı? Böl.", k: "Küçük sayı, büyük sayının içine kaç kez sığar?", o: "12 ÷ 3 = 4 katı" },
+    { n: 3, b: "Katı biliyorsan çarp.", k: "3'ün 4 katı, dört tane 3 demektir. 4 fazlası ise 3 + 4'tür.", o: "3 · 4 = 12" },
+    { n: 4, b: "İki sıra, aynı kat.", k: "Biri kaç katına çıkarsa öteki de o kadar katına çıkar. Ekleme yok, çarp.", o: "3 → 12 ise 5 → 20" }
+  ];
   const BC_TANIM = {
     toplama: { sev: BC_SEV_TOPLAMA, kart: BC_KART_TOPLAMA, kartAlt: "Toplama ve çıkarmada", baslik: "Tam Sayılarla Toplama ve Çıkarma", anlat: () => BC_ANLAT_TOPLAMA,
       giris: "Burada her gün biraz alıştırma yapacağız. Hep aynı kartı kullanıyoruz: önce kurala bak, sonra hesapla. Cevabını tuşlarla yaz. Bir tur 8 soru.",
@@ -878,6 +895,11 @@
         yon: "aşağı mı, yukarı mı (1. satır)", islem: "hacimde 1000 (2. satır)", virgul: "virgülü doğru yöne 3 kez kaydırmak (2. satır)", kac: "sıvıda basamakları saymak (3. satır)", ikibas: "hacimde basamakları saymak (2. satır)", cins: "hacim mi, sıvı mı (2. ve 3. satır)", hangisi: "köprünün eşleri (4. satır)" },
       giris: "Bir kamyon kum da küp şeker de hacimle ölçülür, ama birimleri farklı. Birimler basamak basamak dizilir: aşağı inince çarparız, yukarı çıkınca böleriz. Kart hep yanında. Bir tur 8 soru.",
       bitis: "Harika! Bütün seviyeleri geçtin. Aşağı çarp, yukarı böl; hacimde 1000, sıvıda 10; 1 dm³ = 1 L. Birim konuları seni bekliyor." },
+    kat: { sev: BC_SEV_KAT, kart: BC_KART_KAT, kartAlt: "İki sayıyı karşılaştırırken", baslik: "Kaç Katı?", anlat: () => BC_ANLAT_KAT,
+      hataAd: { fark: "kaç katı sorusunda bölmek (2. satır)", kat: "kaç fazla sorusunda çıkarmak (1. satır)", topla: "iki sayıyı toplamamak (1. ve 2. satır)", carp: "çarpmak değil bölmek (2. satır)", fazlasi: "4 katı ile 4 fazlasını ayırmak (3. satır)",
+        ekle: "aynı sayıyı eklemek değil çarpmak (4. satır)", yarim: "bulduğun katı alt sırada kullanmak (4. satır)", hesap: "çarpmayı ve bölmeyi dikkatle yapmak", soru: "soruyu okumak: fazla mı, katı mı (1. ve 2. satır)", islem: "katı bulmak için bölmek (2. satır)", bul: "katı biliyorsan çarpmak (3. satır)", sira: "üst sıranın katını bulmak (4. satır)" },
+      giris: "İki sayıyı iki yolla karşılaştırırız: Biri kaç fazla, öteki kaç katı? Bu ikisini ayırmayı öğreneceğiz. Oran konularında hep “kaç katı” işimize yarayacak. Bir tur 8 soru.",
+      bitis: "Harika! Bütün seviyeleri geçtin. Fazlasını çıkararak, katını bölerek buluyorsun. Oran konuları seni bekliyor." },
     sira: { sev: BC_SEV_SIRA, kart: BC_KART_SIRA, kartAlt: "Çok adımlı işlemlerde", baslik: "İşlem Sırası", anlat: () => BC_ANLAT_SIRA,
       hataAd: { secim: "sıradaki işlemi seçmek: merdivene bak (1.–3. satır)", sira: "merdiven: önce üs, sonra çarp-böl, en son topla-çıkar (1. satır)", kardes: "kardeşlerde soldan sağa (3. satır)",
         parantez: "önce parantezin içi (2. satır)", us: "üs çarpılmaz: taban üs kadar çarpılır (1. satır)", cizgi: "kesir çizgisi: önce üst, sonra alt, en son böl (4. satır)",
@@ -1036,7 +1058,7 @@
         ${acik ? `<div class="bc-sev-btn"><button class="btn${s.gecti ? " ghost" : " primary"}" data-bsev="${sv.no}">Tur başlat</button>${bcIzleL(sv) ? `<button class="btn ghost" data-bizle="${sv.no}">▶ Önce izle</button>` : ""}<button class="btn ghost bc-anlat-btn" data-banlat="${sv.no}">🔊 ${esc(botAd())} anlatsın</button>${!s.gecti && si.tur >= BC_TAKILDI && bcIslem(sv) ? `<button class="btn ghost" data-bbirlikte="${sv.no}">Önce birlikte bakalım</button>` : ""}</div>` : ""}</div>`;
     };
     const zaman = bcZaman(k), digerB = BCL().filter(b => b.id !== S.bc.id);
-    root.innerHTML = `${zaman ? `<section>${robotDer(S.bc.id === "toplama" ? "Tekrar zamanı! Karışık seviyeden bir tur yaparsan kural aklında kalır." : "Tekrar zamanı! Son seviyeden bir tur yaparsan aklında kalır.")}</section>` : ""}<section>${robotDer(bcTanim(S.bc.id).giris, "buyuk")}</section>
+    root.innerHTML = `${zaman ? `<section>${robotDer(S.bc.id === "toplama" ? "Tekrar zamanı! Karışık seviyeden bir tur yaparsan kural aklında kalır." : "Tekrar zamanı! Son seviyeden bir tur yaparsan aklında kalır.")}</section>` : ""}<section>${robotDer(S.bc.giris || bcTanim(S.bc.id).giris, "buyuk")}</section>
       <section>${bcKartHTML(null, false)}</section>
       <div class="sev-liste">${BC_SEV.map(kart).join("")}</div>
       ${DTL().filter(d => d.sonra && d.sonra === S.bc.once).map(d => `<section class="dt-bag"><a class="anim-satir beceri" href="#${dtHash(d.id)}"><span class="anim-no">🕵️</span><span class="anim-ad"><b>Konudan sonra: ${esc(d.ad || "İşlem Dedektifi")}</b><small>${(() => { const kk = allTopics().find(x => x.id === d.sonra); return kk ? `${esc(kk.baslik)} konusunu bitirince problemlerle çalış: hangi işlem?` : "Problemde hangi işlem? Hesaptan önce düşün."; })()}</small></span><span class="anim-oyna">→</span></a></section>`).join("")}
@@ -3059,6 +3081,103 @@
       { s: "Küçük köprü de şu: bir santimetreküp, bir <mark>mililitre</mark> eder.", satir: 4, g: pdEs("300 cm³", "300 mL") },
       { s: "Metreküp köprünün başında değil. Önce <mark>desimetreküpe</mark> in, sonra köprüden geç.", satir: 4, g: pdEs("6 m³", "6000 dm³", "6000 L") }]
   };
+  // ================= "Kaç katı?" (mat2 u6k1'in önünde; 27 Aralık 2026) =================
+  // Çizimler ölçekli: iki şeridin uzunluk oranı sayıların oranıyla aynı. bol: kısa şerit uzunun içine kaç kez sığıyor (yalnız geri bildirimde ve anlatımda).
+  const ktMav = "#6fb3ff", ktTur = "#ffa94d", ktSar = "#f2c14e", ktAk = "#f5f6fa";
+  const ktYazi = (x, y, t, f = ktAk, s = 16, h = "middle") => `<text x="${x}" y="${y}" text-anchor="${h}" font-size="${s}" font-weight="800" fill="${f}">${t}</text>`;
+  function ktSerit(a, b, o = {}) {
+    const W = 330, x = 16, w = W * a / b, br = o.br ? NB + o.br : "", n = b / a;
+    let g = ktYazi(x, 22, `${o.adA ? o.adA + ": " : ""}${a}${br}`, ktAk, 16, "start") + `<rect x="${x}" y="30" width="${w.toFixed(1)}" height="26" rx="4" fill="${ktMav}"/>` + ktYazi(x, 84, `${o.adB ? o.adB + ": " : ""}${b}${br}`, ktAk, 16, "start") + `<rect x="${x}" y="92" width="${W}" height="26" rx="4" fill="${ktTur}"/>`;
+    if (o.bol) for (let i = 0; i < n; i++) g += `${i ? `<path d="M${(x + i * w).toFixed(1)} 92v26" stroke="#1b2340" stroke-width="2.5"/>` : ""}${w > 16 ? ktYazi((x + (i + .5) * w).toFixed(1), 111, i + 1, "#1b2340", 15) : ""}`;
+    if (o.fark) g += `<rect x="${(x + w).toFixed(1)}" y="30" width="${(W - w).toFixed(1)}" height="26" rx="4" fill="none" stroke="${ktSar}" stroke-width="2.5" stroke-dasharray="6 5"/>`;
+    return `<svg viewBox="0 0 362 132" role="img" aria-label="${a} ve ${b} uzunluğunda iki şerit">${g}</svg>`;
+  }
+  // Tablo: üst sıra a → a·k, alt sıra c → ? (o.ok: katı gösteren oklar, geri bildirimde)
+  function ktTablo(a, a2, c, c2, o = {}) {
+    const H = (x, y, w, t, f = ktAk, z = "#26315a") => `<rect x="${x}" y="${y}" width="${w}" height="44" fill="${z}" stroke="#9aa3bf" stroke-width="1.5"/>${ktYazi(x + w / 2, y + 29, t, f, 20)}`;
+    const ok = (y, d) => `<path d="M176 ${y}Q223 ${y + d * 34} 268 ${y + d * 3}" fill="none" stroke="#ff8f8f" stroke-width="3"/><path d="M270 ${y + d}l-9 ${d * 2}l5 ${d * 8}z" fill="#ff8f8f"/>${ktYazi(223, y + d * 24 + 6, "× " + o.ok, "#ff8f8f", 17)}`;
+    return `<svg viewBox="0 0 362 176" role="img" aria-label="Tablo: üst sıra ${a} ve ${a2}, alt sıra ${c} ve ${c2}">${H(30, 44, 100, o.ust, ktMav, "#303c6b")}${H(130, 44, 92, a)}${H(222, 44, 92, a2)}${H(30, 88, 100, o.alt, ktTur, "#303c6b")}${H(130, 88, 92, c)}${H(222, 88, 92, c2, ktSar)}${o.ok ? ok(40, -1) + ok(136, 1) : ""}</svg>`;
+  }
+  const KT_BAG = [
+    { a: "kısa ip", b: "uzun ip", br: "m", fark: "Uzun ip, kısa ipten kaç metre daha uzun?", kat: "Uzun ip, kısa ipin kaç katı?" },
+    { a: "mavi çubuk", b: "turuncu çubuk", br: "cm", fark: "Turuncu çubuk, mavi çubuktan kaç santimetre daha uzun?", kat: "Turuncu çubuk, mavi çubuğun kaç katı uzunluğunda?" },
+    { a: "Can'ın pulu", b: "Ece'nin pulu", br: "", fark: "Ece'nin pulu, Can'ın pulundan kaç fazla?", kat: "Ece'nin pulu, Can'ın pulunun kaç katı?" },
+    { a: "küçük kova", b: "büyük kova", br: "L", fark: "Büyük kova, küçük kovadan kaç litre fazla su alır?", kat: "Büyük kova, küçük kovanın kaç katı su alır?" }
+  ];
+  const KT_TAB = [["paket", "kalem"], ["bilet", "lira"], ["limon", "bardak"], ["kutu", "yumurta"]];
+  const ktSor = (svg, s) => `${hcG(svg)}<p class="q-text">${s}</p>`;
+  function ktKiyas(tur, a, k, B) {   // tur: "fark" | "kat"; iki soru da aynı iki sayıya
+    const b = a * k, kat = tur === "kat", cevap = kat ? k : b - a, bir = B.br ? NB + B.br : "";
+    return { k: `${tur}:${a},${b}`, tur, cevap, birim: kat ? "katı" : B.br || undefined, adimOlabilir: true, satirSon: kat ? 2 : 1,
+      html: ktSor(ktSerit(a, b, { adA: B.a, adB: B.b, br: B.br }), kat ? B.kat : B.fark), ses: `${B.a}: ${a}${bir}. ${B.b}: ${b}${bir}. ${kat ? B.kat : B.fark}`,
+      adimlar: [{ ad: "soru", s: "<b>1. adım:</b> Soru hangisini istiyor?", satir: kat ? 2 : 1, sec: shuffle([["Ne kadar fazla → çıkar", kat ? 0 : 1], ["Kaç katı → böl", kat ? 1 : 0]]), ipucu: "Soruda “katı” sözü var mı, yok mu?", sonra: kat ? `Şimdi böl: ${b} ÷ ${a}.` : `Şimdi çıkar: ${b} − ${a}.` }],
+      hata: v => kat && v === b - a ? { h: "fark", satir: 2, m: "Bu, aradaki fark. Soru kaç katı diye soruyor: Küçük, büyüğün içine kaç kez sığar?" }
+        : !kat && v === k ? { h: "kat", satir: 1, m: "Bu, kaç katı olduğu. Soru aradaki farkı istiyor." }
+        : v === a + b ? { h: "topla", satir: kat ? 2 : 1, m: "İki sayıyı topladın. Biz karşılaştırıyoruz. Soruda “katı” sözü var mı?" }
+        : kat && v === a * b ? { h: "carp", satir: 2, m: "İki sayıyı çarptın. Katı bulmak için büyüğü küçüğe böl." }
+        : { h: "hesap", satir: kat ? 2 : 1, m: kat ? `${a}, ${2 * a}, ${3 * a} diye say. ${b} sayısına kaçıncıda gelirsin?` : `${b} sayısından ${a} çıkar. Dikkatle bir daha dene.` },
+      son: () => ({ html: hcG(ktSerit(a, b, { adA: B.a, adB: B.b, br: B.br, bol: kat, fark: !kat })) + (kat ? pdEs(`${b} ÷ ${a}`, `${k} katı`) : pdEs(`${b} − ${a}`, `${b - a}${bir}`)), ses: "" }) };
+  }
+  function ktCarpan(a, k) {   // 3 · ? = 12
+    const b = a * k;
+    return { k: `carpan:${a},${b}`, tur: "carpan", cevap: k, adimOlabilir: true, satirSon: 2,
+      html: `<div class="bc-islem">${a} ${bcX("*")} <span class="bc-soru">?</span> = ${b}</div><p class="q-text">${a} sayısını kaçla çarparsan ${b} olur?</p>`, ses: `${a} sayısını kaçla çarparsan ${b} olur?`,
+      adimlar: [{ ad: "islem", s: "<b>1. adım:</b> Katı hangi işlem buldurur?", satir: 2, sec: shuffle([[`${b} ÷ ${a}`, 1], [`${b} − ${a}`, 0], [`${b} + ${a}`, 0]]), ipucu: "Küçük sayının büyük sayıya kaç kez sığdığını arıyoruz.", sonra: `${b} sayısının içinde kaç tane ${a} var?` }],
+      hata: v => v === b - a ? { h: "fark", satir: 2, m: `${a} sayısına ${b - a} eklersen ${b} olur. Ama soru kaçla çarpacağını istiyor.` }
+        : v === a + b ? { h: "topla", satir: 2, m: "İki sayıyı topladın. Katı bulmak için büyüğü küçüğe böl." }
+        : { h: "hesap", satir: 2, m: `Kontrol et: ${a} · ${v} = ${a * v}. ${a}, ${2 * a}, ${3 * a} diye saymayı dene.` },
+      son: () => ({ html: hcG(ktSerit(a, b, { bol: true })) + pdEs(`${b} ÷ ${a}`, `${k}`), ses: "" }) };
+  }
+  function ktBul(a, k) {   // 3'ün 4 katı kaç?
+    const b = a * k;
+    return { k: `bul:${a},${k}`, tur: "bul", cevap: b, adimOlabilir: true, satirSon: 3,
+      html: `<div class="bc-islem">${a} sayısının ${k} katı = <span class="bc-soru">?</span></div>`, ses: `${a} sayısının ${k} katı kaç?`,
+      adimlar: [{ ad: "bul", s: `<b>1. adım:</b> “${k} katı” ne demek?`, satir: 3, sec: shuffle([[`${k} tane ${a}`, 1], [`${a} artı ${k}`, 0]]), ipucu: "Kat demek, aynı sayının tekrar tekrar alınması demektir.", sonra: `Şimdi çarp: ${a} · ${k}.` }],
+      hata: v => v === a + k ? { h: "fazlasi", satir: 3, m: `Bu, ${k} fazlası. ${k} katı için ${k} tane ${a} al.` } : { h: "hesap", satir: 3, m: `${k} tane ${a}. ${a}, ${2 * a}, ${3 * a} diye art arda ekle.` },
+      son: () => ({ html: pdEs(`${a} · ${k}`, `${b}`), ses: "" }) };
+  }
+  function ktSira(a, k, c, T) {   // üst a → a·k, alt c → ?
+    const a2 = a * k, c2 = c * k, sec = [...new Set([k, a2 - a, k + 1, k + 2])].slice(0, 3);
+    return { k: `sira:${a},${a2},${c}`, tur: "sira", cevap: c2, adimOlabilir: true, satirSon: 4,
+      html: ktSor(ktTablo(a, a2, c, "?", { ust: T[0], alt: T[1] }), "Üst sıra kaç katına çıktıysa alt sıra da o kadar katına çıkıyor. Soru işaretinin yerine kaç gelir?"), ses: `Üst sıra ${a} iken ${a2} oldu. Alt sıra ${c} idi. Şimdi kaç?`,
+      adimlar: [{ ad: "sira", s: `<b>1. adım:</b> Üst sıra kaç katına çıktı? ${a} → ${a2}`, ses: `Üst sıra kaç katına çıktı? ${a}, ${a2} oldu.`, satir: 4, sec: shuffle(sec.map((x, i) => [`${x} katına`, i === 0 ? 1 : 0])), ipucu: `${a2} sayısını ${a} sayısına böl.`, sonra: `Alt sırayı da ${k} ile çarp.` }],
+      hata: v => v === c + a2 - a ? { h: "ekle", satir: 4, m: `Alt sıraya da ${a2 - a} ekledin. Ekleme yok: Üst sıra kaç katına çıktıysa altı da o sayıyla çarp.` }
+        : v === k ? { h: "yarim", satir: 4, m: "Kaç katına çıktığını buldun. Şimdi alt sıradaki sayıyı bununla çarp." }
+        : { h: "hesap", satir: 4, m: `Önce katı bul: ${a2} ÷ ${a}. Sonra ${c} sayısını bu katla çarp.` },
+      son: () => ({ html: hcG(ktTablo(a, a2, c, c2, { ust: T[0], alt: T[1], ok: k })) + pdEs(`${c} · ${k}`, `${c2}`), ses: "" }) };
+  }
+  function ktTurUret(no, k) {
+    const yasak = new Set(k.son), l = [], al = new Set();
+    const ekle = q => { if (al.has(q.k) || yasak.has(q.k)) return false; al.add(q.k); l.push(q); return true; };
+    const cift = () => { for (;;) { const a = bcRast(2, 9), kk = bcRast(2, 6); if (a * kk - a !== kk && a * kk <= 45) return [a, kk]; } };   // fark ile kat aynı sayı olmasın
+    const n = (f, m) => { let d = 0; const h = l.length + m; while (l.length < h && d++ < 300) ekle(f()); };
+    const tab = () => { for (;;) { const T = pick(KT_TAB), a = bcRast(2, 6), kk = bcRast(2, 5), c = T[0] === "limon" ? bcRast(2, 9) : a * bcRast(2, 5);   // paket, bilet, kutu: birine düşen tam sayı olsun
+      if (a !== c && c * kk <= 60) return ktSira(a, kk, c, T); } };
+    if (no === 1) {   // iki çift: aynı sayılara iki soru; kalanlar karışık
+      for (let i = 0, d = 0; i < 2 && d < 60; d++) { const [a, kk] = cift(), B = pick(KT_BAG), q1 = ktKiyas("fark", a, kk, B), q2 = ktKiyas("kat", a, kk, B); if (yasak.has(q1.k) || yasak.has(q2.k) || al.has(q1.k)) continue; ekle(q1); ekle(q2); i++; }
+      n(() => ktKiyas("kat", ...cift(), pick(KT_BAG)), 2); n(() => ktKiyas("fark", ...cift(), pick(KT_BAG)), 2);
+    } else if (no === 2) { n(() => ktCarpan(...cift()), 5); n(() => ktBul(...cift()), 3); }
+    else { n(tab, 6); n(() => ktKiyas("kat", ...cift(), pick(KT_BAG)), 1); n(() => ktBul(...cift()), 1); }
+    for (let d = 0; l.length < BC_TUR && d < 300; d++) { const q = no === 3 ? tab() : no === 2 ? ktCarpan(...cift()) : ktKiyas(pick(["fark", "kat"]), ...cift(), pick(KT_BAG)); if (!al.has(q.k)) { al.add(q.k); l.push(q); } }
+    return shuffle(l);
+  }
+  const BC_ANLAT_KAT = {
+    1: () => [
+      { s: "Merhaba, ben Pisi! Kısa ip üç metre, uzun ip on iki metre. Bu ikisini <mark>iki yolla</mark> karşılaştırırız.", satir: 1, g: hcG(ktSerit(3, 12, { adA: "kısa ip", adB: "uzun ip", br: "m" })) },
+      { s: "“Ne kadar daha uzun?” diye sorarsak <mark>çıkarırız</mark>: on iki eksi üç, dokuz metre.", satir: 1, g: hcG(ktSerit(3, 12, { adA: "kısa ip", adB: "uzun ip", br: "m", fark: true })) },
+      { s: "“Kaç katı?” diye sorarsak <mark>böleriz</mark>. Kısa ip, uzun ipin içine dört kez sığdı: dört katı.", satir: 2, g: hcG(ktSerit(3, 12, { adA: "kısa ip", adB: "uzun ip", br: "m", bol: true })) },
+      { s: "Sayılar aynı, cevaplar farklı. Bu yüzden önce soruda <mark>“katı” sözünü</mark> ara.", satir: 1, g: bcBuyukYaz("fazla → çıkar &nbsp; katı → böl") }],
+    2: () => [
+      { s: "Beş sayısını kaçla çarparsak on beş olur? Yani şunu soruyoruz: On beş, <mark>beşin kaç katı?</mark>", satir: 2, g: bcBuyukYaz("5 · ? = 15") },
+      { s: "Bölerek buluruz: on beş <mark>bölü</mark> beş, üç.", satir: 2, g: hcG(ktSerit(5, 15, { bol: true })) },
+      { s: "Bazen kat bellidir. Beşin üç katı, <mark>üç tane beş</mark> demektir: beş çarpı üç, on beş.", satir: 3, g: pdEs("5 · 3", "15") },
+      { s: "Dikkat: Üç katı ile <mark>üç fazlası</mark> aynı değil. Üç fazlası sekiz ederdi.", satir: 3, g: pdEs("5 + 3", "8") }],
+    3: () => [
+      { s: "Bir tabloda iki sıra <mark>birlikte</mark> büyür. İki pakette sekiz kalem varsa altı pakette kaç kalem vardır?", satir: 4, g: hcG(ktTablo(2, 6, 8, "?", { ust: "paket", alt: "kalem" })) },
+      { s: "Önce üst sıraya bak: iki, altı oldu. <mark>Üç katına</mark> çıktı.", satir: 2, g: pdEs("6 ÷ 2", "3 katı") },
+      { s: "Alt sıra da üç katına çıkar: sekiz çarpı üç, <mark>yirmi dört</mark> kalem.", satir: 4, g: hcG(ktTablo(2, 6, 8, 24, { ust: "paket", alt: "kalem", ok: 3 })) },
+      { s: "Üste dört eklendi diye alta da dört <mark>ekleme</mark>. İki sıra, aynı kat.", satir: 4, g: bcBuyukYaz("ekleme yok, çarp") }]
+  };
   function bcAnlat(root, si, sonra) {
     bcYer(si);
     const sv = BC_SEV[si], adimlar = BC_ANLAT[sv.no](); let i = 0, kosu = 0;
@@ -3157,7 +3276,7 @@
 
   function bcTur(root, si) {
     bcYer(si);
-    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = sv.tani ? bcTaniUret() : sv.kelime ? dtTaniUret() : sv.uzak ? uzTurUret(sv.no, k0) : sv.genel === "tablo" ? tbTurUret(sv.no, k0) : sv.genel === "carpma" ? cpTurUret(sv.no, k0) : sv.genel === "kesir" ? ksTurUret(sv.no, k0) : sv.genel === "karsi" ? kaTurUret(sv.no, k0) : sv.genel === "payda" ? pdTurUret(sv.no, k0) : sv.genel === "kural" || sv.genel === "kuralb" ? krTurUret(sv.no, k0, sv.genel) : sv.genel === "us" ? usTurUret(sv.no, k0) : sv.genel === "sira" ? srTurUret(sv.no, k0) : sv.genel === "gorunum" ? grTurUret(sv.no, k0) : sv.genel === "yuzey" ? yzTurUret(sv.no, k0) : sv.genel === "hacim" ? hcTurUret(sv.no, k0) : sv.genel === "basamak" ? brTurUret(sv.no, k0) : bcTurUret(sv.no, k0);
+    const sv = BC_SEV[si], k0 = bcKayit.get(), liste = sv.tani ? bcTaniUret() : sv.kelime ? dtTaniUret() : sv.uzak ? uzTurUret(sv.no, k0) : sv.genel === "tablo" ? tbTurUret(sv.no, k0) : sv.genel === "carpma" ? cpTurUret(sv.no, k0) : sv.genel === "kesir" ? ksTurUret(sv.no, k0) : sv.genel === "karsi" ? kaTurUret(sv.no, k0) : sv.genel === "payda" ? pdTurUret(sv.no, k0) : sv.genel === "kural" || sv.genel === "kuralb" ? krTurUret(sv.no, k0, sv.genel) : sv.genel === "us" ? usTurUret(sv.no, k0) : sv.genel === "sira" ? srTurUret(sv.no, k0) : sv.genel === "gorunum" ? grTurUret(sv.no, k0) : sv.genel === "yuzey" ? yzTurUret(sv.no, k0) : sv.genel === "hacim" ? hcTurUret(sv.no, k0) : sv.genel === "basamak" ? brTurUret(sv.no, k0) : sv.genel === "kat" ? ktTurUret(sv.no, k0) : bcTurUret(sv.no, k0);
     const st = { i: 0, sonuc: [], t0: simdi() };
     KAYIT.olay("beceri-basla", { seviye: sv.no });
     const ciz = () => {
@@ -3780,7 +3899,7 @@
       const HATA_AD = { tani: "sayıyı işaretiyle görmek", kelime: "kelimeden işareti bulmak (kartın 1. ve 2. satırı)", sifir: "başlangıç çizgisi: sıfır (3. satır)", sayi: "sayıyı ifadeden okumak", cevir: "çıkarmayı çevirmek (1. satır)", islem: "toplama mı çıkarma mı (2. ve 3. satır)", isaret: "sonucun işareti", hesap: "hesap", baslangic: "önce başlangıcı bulmak (kartın 1. satırı)", zipla: "birer birer zıplamak (2. satır)", sayma: "zıplamaları saymak (2. satır)", eksi: "uzaklık hiç eksi olmaz (4. satır)", konum: "hedeften saymak (1. satır)", yer: "yer mi, uzaklık mı (1. satır)", yon: "yukarısı artı (1. satır)", sayi: "sayıyı sorudan okumak", iki: "iki cevabı bulmak: sağda ve solda (4. satır)" };
       const HA = { ...HATA_AD, ...(bcTanim(S.bc.id).hataAd || {}) };
       const enCok = Object.entries(hs).sort((a, b) => b[1] - a[1])[0];
-      const mesaj = yeniAcildi ? (sonraki ? `Harika! ${sv.ad} seviyesini geçtin, ${sonraki.no}. seviye açıldı: ${sonraki.ad}.` : bcTanim(S.bc.id).bitis)
+      const mesaj = yeniAcildi ? (sonraki ? `Harika! ${sv.ad} seviyesini geçtin, ${sonraki.no}. seviye açıldı: ${sonraki.ad}.` : S.bc.bitis || bcTanim(S.bc.id).bitis)
         : oran >= BC_ESIK ? (si2.tur < BC_MIN_TUR ? "Çok iyi! Bir tur daha böyle yaparsan sonraki seviye açılacak." : "Çok iyi! Kuralı dikkatle uyguladın.")
         : `İyi çalıştın. ${enCok ? `Sıradaki hedefin: ${HA[enCok[0]] || enCok[0]}. ` : ""}Bir tur daha yaparsan daha kolay gelecek.`;
       root.innerHTML = `<div class="stage"><div class="kicker">Beceri Atölyesi · ${sv.no}. seviye · Tur sonucu</div><h3>${yeniAcildi ? "Yeni seviye açıldı!" : oran >= BC_ESIK ? "Kuralı uyguladın!" : "Tur bitti!"}</h3>${robotDer(mesaj)}
