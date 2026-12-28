@@ -49,4 +49,20 @@ KONU = {
   },
   "hap": [(1, "Para yettiyse tutar paraya eşit de {olabilir|olamaz}."), (3, "Oyun, bilet, kişi sayısı {tam|kesirli} sayı olmalıdır.")],
  },
+ "u8k12": {
+  "ara": {
+   "Domino ile Tek ve Çift": ("e", "Hangisinde bir nokta açıkta kalır?", "Noktaları eşleştir: {8} · {12} · {+11}"),
+   "Karşıt Örnek": ("e", "“Her kuş uçar.” sözünü hangisi çürütür?", "Üç hayvan: {kartal} · {+penguen} · {yarasa}"),
+   "En Az Bir": ("e", "Hangisini göstermek için tek örnek yeter?", "İki söz: {+En az bir sayı 7'den büyüktür.} · {Her sayı 7'den büyüktür.}"),
+  },
+  "hap": [(1, "“Her” diyen ifadede çok örnek denemek ispat yerine {geçmez|geçer}."), (3, "“Her” diyen ifadeyi çürütmek için {tek|en az yüz} karşıt örnek yeter.")],
+ },
+ "u8k13": {
+  "ara": {
+   "Tek Sayı: 2a + 1": ("e", "Hangi parça sayıyı tek yapıyor?", "Tek sayı: {2k} {+1 fazlası}"),
+   "İki Çift Sayının Toplamı": ("e", "Çift olduğunu hangi çarpan gösteriyor?", "Toplam şöyle yazıldı: {+2} çarpı {(k + n)}"),
+   "Ardışık Üç Sayının Toplamı": ("e", "Toplam hangisinin 3 katı?", "Üç sayı var: {8} · {+9} · {10}"),
+  },
+  "hap": [(1, "Farklı sayılara {farklı|aynı} harf ver."), (4, "Ardışık üç sayının toplamı, {ortadakinin|en küçüğün} 3 katıdır.")],
+ },
 }

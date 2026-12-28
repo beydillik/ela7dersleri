@@ -1,0 +1,314 @@
+{
+ "id": "u8k13",
+ "unite": "8. Tema: İşlemlerle Cebirsel Düşünme ve Değişimler",
+ "baslik": "Cebirle İspat",
+ "sayfalar": "s. 154–157",
+ "giris": "Bütün çift sayıları deneyemeyiz. Ama hepsini tek bir harfle yazabiliriz! Bu konuda sayıların yerine harf koyup her durum için ispat yapacağız.",
+ "kavramlar": [
+  {
+   "ad": "Çift Sayı: 2a",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='40.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f5f6fa'>6 = 2 · 3</text><text x='60.0' y='64.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f5f6fa'>14 = 2 · 7</text><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='32' fill='#f2c14e'>2a</text></svg>",
+   "aciklama": "Her çift sayı, 2 ile bir tam sayının çarpımıdır. a bir tam sayı olmak üzere çift sayıyı 2a diye yazarız.",
+   "ek": "6 = 2 · 3 ve 14 = 2 · 7. a yerine hangi tam sayıyı yazarsan yaz, 2a çift çıkar. (s. 154)",
+   "akilda": "2 çarpı bir tam sayı",
+   "soru": {
+    "soru": "22 sayısını 2a biçiminde yazarsak a kaç olur?",
+    "cevap": "11",
+    "ipucu": "2 ile hangi sayının çarpımı 22 eder?",
+    "aciklama": "22 = 2 · 11, yani a = 11 olur. (s. 154)",
+    "yardim": {
+     "adimlar": [
+      "2a, 2 çarpı a demek.",
+      "22'nin yarısını bul."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Tek Sayı: 2a + 1",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='34' cy='26' r='6' fill='#6fb3ff'/><circle cx='34' cy='43' r='6' fill='#6fb3ff'/><circle cx='51' cy='26' r='6' fill='#6fb3ff'/><circle cx='51' cy='43' r='6' fill='#6fb3ff'/><circle cx='68' cy='26' r='6' fill='#6fb3ff'/><circle cx='68' cy='43' r='6' fill='#6fb3ff'/><circle cx='85' cy='26' r='6' fill='#ffa94d'/><circle cx='85' cy='26' r='9.5' fill='none' stroke='#ffa94d' stroke-width='2'/><text x='60.0' y='72.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f5f6fa'>7 = 2 · 3 + 1</text><text x='60.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='26' fill='#f2c14e'>2a + 1</text></svg>",
+   "aciklama": "Tek sayıyı ikişer ikişer eşleştirince 1 kalır. Bu yüzden tek sayı, bir çift sayının 1 fazlasıdır: 2a + 1.",
+   "ek": "7 = 2 · 3 + 1 ve 15 = 2 · 7 + 1. Domino modelindeki açıkta kalan nokta, buradaki 1'dir. (s. 151, 156)",
+   "akilda": "Çiftin 1 fazlası",
+   "soru": {
+    "soru": "n bir tam sayı. Hangisi n ne olursa olsun tek sayıdır?",
+    "secenekler": [
+     "3n",
+     "2n + 1",
+     "n + 1"
+    ],
+    "dogru": 1,
+    "ipucu": "Her şıkta n yerine önce 1, sonra 2 yaz.",
+    "aciklama": "2n çifttir, 1 fazlası hep tektir. n = 2 için 3n = 6, n = 1 için n + 1 = 2 çift çıkar. (s. 156)"
+   }
+  },
+  {
+   "ad": "Farklı Sayıya Farklı Harf",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='26.0' width='42.0' height='36' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='35.0' y='51.2' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#1b2340'>2a</text><rect x='64.0' y='26.0' width='42.0' height='36' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='85.0' y='51.2' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#1b2340'>2b</text><text x='60.0' y='96.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f2c14e'>a ile b</text></svg>",
+   "aciklama": "İki sayı birbirinden farklı olabilir. Bu yüzden her birine ayrı harf veririz: 2a ve 2b.",
+   "ek": "2a + 2a yazarsak iki sayı hep aynı olur. O zaman 6 + 8 gibi durumları göstermemiş oluruz. (s. 154)",
+   "akilda": "Biri a, öteki b",
+   "soru": {
+    "soru": "a ve b herhangi iki tam sayı olsun. İki çift sayının toplamını hangisi gösterir?",
+    "secenekler": [
+     "2a + 2a",
+     "a + b",
+     "2a + 2b"
+    ],
+    "dogru": 2,
+    "ipucu": "Sayılar çift olmalı ve birbirinden farklı olabilmeli.",
+    "aciklama": "2a ile 2b çifttir, a ile b farklı olabilir. (s. 154)"
+   }
+  },
+  {
+   "ad": "İki Çift Sayının Toplamı",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='40.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#f5f6fa'>2a + 2b</text><text x='60.0' y='74.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#f2c14e'>= 2(a + b)</text><text x='60.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#57d68d'>2 çarpanı var</text></svg>",
+   "aciklama": "Topla, sonra ortak çarpanı parantezin dışına al: 2a + 2b = 2(a + b). Sonuç yine 2 çarpı bir tam sayı, yani çift.",
+   "ek": "a ile b her tam sayı olabilir. Bu yüzden bir seferde bütün çift sayılar için göstermiş olduk. İspat budur. (s. 154)",
+   "akilda": "2'yi dışarı al",
+   "cozum": {
+    "baslik": "İki tek sayının toplamı",
+    "problem": "“İki tek sayının toplamı her zaman çifttir.” önermesini ispatlayalım.",
+    "adimlar": [
+     {
+      "metin": "Sayıları harfle yaz.",
+      "islem": "2a + 1 ve 2b + 1"
+     },
+     {
+      "metin": "Topla.",
+      "islem": "2a + 2b + 2"
+     },
+     {
+      "metin": "2'yi dışarı al.",
+      "islem": "2(a + b + 1)"
+     },
+     {
+      "metin": "Yorumla.",
+      "islem": "2 çarpı bir tam sayı"
+     }
+    ],
+    "sonuc": "Toplam her zaman çifttir. Harfler her tam sayı olabildiği için ispat bitti."
+   },
+   "soru": {
+    "soru": "2a + 2b = 2(a + b) yazdık. Toplamın çift olduğunu nereden anlarız?",
+    "secenekler": [
+     "Bir tam sayı 2 ile çarpılmış.",
+     "a ile b birbirine eşit.",
+     "a + b her zaman çift."
+    ],
+    "dogru": 0,
+    "ipucu": "Çift sayı nasıl yazılıyordu?",
+    "aciklama": "a + b bir tam sayıdır. 2 ile çarpılınca sonuç çift olur. (s. 154)"
+   }
+  },
+  {
+   "ad": "Ardışık Sayılar",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='6.0' y='38.0' width='28.0' height='34' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='20.0' y='61.1' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#1b2340'>n</text><rect x='38.0' y='38.0' width='36.0' height='34' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='56.0' y='60.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>n+1</text><rect x='78.0' y='38.0' width='36.0' height='34' rx='6' fill='#57d68d' stroke='#1b2340' stroke-width='1.8'/><text x='96.0' y='60.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>n+2</text><text x='60.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f2c14e'>birer artar</text></svg>",
+   "aciklama": "Birer birer artarak art arda gelen sayılara ardışık sayılar denir. En küçüğü n ise sonrakiler n + 1 ve n + 2 olur.",
+   "ek": "n = 7 ise sayılar 7, 8 ve 9 olur. (s. 155)",
+   "akilda": "n, n + 1, n + 2",
+   "soru": {
+    "soru": "Ardışık beş sayının en küçüğü n ise en büyüğü hangisidir?",
+    "secenekler": [
+     "n + 5",
+     "n + 4",
+     "5n"
+    ],
+    "dogru": 1,
+    "ipucu": "n yerine 1 yaz ve beş sayıyı sırala.",
+    "aciklama": "n, n + 1, n + 2, n + 3, n + 4. (s. 155, 156)"
+   }
+  },
+  {
+   "ad": "Ardışık Üç Sayının Toplamı",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='38.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f5f6fa'>4 + 5 + 6</text><text x='60.0' y='66.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#f2c14e'>= 3 · 5</text><text x='60.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#57d68d'>3 · ortadaki</text></svg>",
+   "aciklama": "n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1). Ortadaki sayı n + 1 olduğu için toplam, ortadakinin 3 katıdır.",
+   "ek": "4 + 5 + 6 = 15 ve 3 · 5 = 15. Harfle yazınca bütün ardışık üçlüler için gösterdik. (s. 155)",
+   "akilda": "Ortadakinin 3 katı",
+   "soru": {
+    "soru": "Ardışık üç sayının ortadakisi 20. Toplamları kaçtır?",
+    "cevap": "60",
+    "ipucu": "Toplam, ortadaki sayının kaç katıydı?",
+    "aciklama": "3 · 20 = 60. Kontrol: 19 + 20 + 21 = 60. (s. 155)",
+    "yardim": {
+     "adimlar": [
+      "Ortadaki sayıyı biliyorsun.",
+      "Toplam bunun 3 katı."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Baştan ve Sondan Eşleştir",
+   "renk": "#b7791f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='58.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>1 2 3 ... 8 9 10</text><path d='M16.0,42.0 Q59.0,16.0 102.0,42.0' stroke='#f2c14e' stroke-width='2.8' fill='none' stroke-linecap='round'/><polygon points='102.0,42.0 95.0,41.7 98.5,35.9' fill='#f2c14e'/><path d='M28.0,42.0 Q58.0,30.0 88.0,42.0' stroke='#f2c14e' stroke-width='2.8' fill='none' stroke-linecap='round'/><polygon points='88.0,42.0 81.0,42.8 83.5,36.6' fill='#f2c14e'/><text x='60.0' y='96.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f2c14e'>hep 11</text></svg>",
+   "aciklama": "1'den başlayan ardışık sayıları toplarken baştaki ile sondakini eşleştir. Sayı adedi çiftse herkesin eşi olur ve her ikilinin toplamı aynıdır.",
+   "ek": "1'den 10'a kadar: 1 + 10, 2 + 9, 3 + 8... Her ikili 11 eder, 5 ikili var: 5 · 11 = 55. n'ye kadar toplamın kısa yolu: n · (n + 1) ÷ 2. (s. 155)",
+   "akilda": "İlk ile son, hep aynı",
+   "soru": {
+    "soru": "1 + 2 + 3 + 4 + 5 + 6 toplamı kaçtır? Baştan ve sondan eşleştir.",
+    "cevap": "21",
+    "ipucu": "İlk ikili 1 + 6. Bunun gibi kaç ikili var?",
+    "aciklama": "Her ikili 7 eder, 3 ikili var: 3 · 7 = 21. (s. 155)",
+    "yardim": {
+     "adimlar": [
+      "İkililer: 1 ile 6, 2 ile 5, 3 ile 4.",
+      "Bir ikilinin toplamını, ikili adediyle çarp."
+     ]
+    }
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Çift sayıyı 2a, tek sayıyı 2a + 1 diye yaz.",
+  "Farklı sayılara farklı harf ver.",
+  "Sonuç 2 çarpı bir tam sayıysa çifttir.",
+  "Ardışık sayılar n, n + 1, n + 2 diye gider.",
+  "Ardışık üç sayının toplamı, ortadakinin 3 katıdır.",
+  "Harfle yapılan ispat, harfin yerine yazılabilen bütün tam sayılar için geçerlidir."
+ ],
+ "sorular": [
+  {
+   "soru": "2a bir çift sayı. Ondan sonra gelen ilk çift sayı hangisidir?",
+   "secenekler": [
+    "2a + 1",
+    "3a",
+    "2a + 2"
+   ],
+   "dogru": 2,
+   "ipucu": "a yerine 5 yaz. 2a kaç olur, sonraki çift sayı kaç?",
+   "aciklama": "Çift sayılar ikişer artar: 2a + 2. (s. 154)",
+   "kavram": "Çift Sayı: 2a"
+  },
+  {
+   "soru": "Üç çift sayı 2a, 2b ve 2c olsun. “Toplamları 2 ile kalansız bölünür.” ispatının son satırı hangisidir?",
+   "secenekler": [
+    "2(a + b + c)",
+    "3(a + b + c)",
+    "2a + b + c"
+   ],
+   "dogru": 0,
+   "ipucu": "2a + 2b + 2c ifadesinde ortak çarpan hangisi?",
+   "aciklama": "2a + 2b + 2c = 2(a + b + c). (s. 157)",
+   "kavram": "İki Çift Sayının Toplamı"
+  },
+  {
+   "soru": "Ardışık beş sayının toplamı 5n + 10 = 5(n + ?) olur. Soru işareti yerine kaç gelir?",
+   "cevap": "2",
+   "ipucu": "Dıştaki 5 ile hangi sayının çarpımı 10 eder?",
+   "aciklama": "5 · 2 = 10. Toplam 5(n + 2), yani hep 5'in katı. (s. 156)",
+   "kavram": "Ardışık Sayılar",
+   "yardim": {
+    "adimlar": [
+     "5'i içeriye dağıttığını düşün.",
+     "İkinci terim 10 olmalı."
+    ]
+   }
+  },
+  {
+   "soru": "Can “İki çift sayı 2a + 2a = 4a eder, demek ki toplam hep 4'ün katıdır.” dedi. Hatası nerede?",
+   "secenekler": [
+    "Toplama işlemini yanlış yaptı.",
+    "İki sayıya da aynı harfi verdi.",
+    "Çift sayıyı 2a diye yazdı."
+   ],
+   "dogru": 1,
+   "ipucu": "4 + 10 toplamını dene. Can'ın yazdığı bunu gösterebilir mi?",
+   "aciklama": "Sayılar farklı olabilir: 2a + 2b. 4 + 10 = 14, 4'ün katı değildir. (s. 154)",
+   "kavram": "Farklı Sayıya Farklı Harf"
+  },
+  {
+   "soru": "Ardışık üç sayının toplamı 72. Ortadaki sayı kaçtır?",
+   "cevap": "24",
+   "ipucu": "Toplam, ortadaki sayının 3 katıydı. Ortadakini bulmak için ne yaparsın?",
+   "aciklama": "72 ÷ 3 = 24. Kontrol: 23 + 24 + 25 = 72. (s. 155)",
+   "kavram": "Ardışık Üç Sayının Toplamı",
+   "yardim": {
+    "adimlar": [
+     "Ortadaki sayıya x de: 3x = 72.",
+     "İki tarafı 3'e böl."
+    ]
+   }
+  },
+  {
+   "soru": "Tek sayı ile çift sayıyı topladık: (2a + 1) + 2b = 2(a + b) + 1. Bu sonuç ne anlatır?",
+   "secenekler": [
+    "Toplam her zaman çifttir.",
+    "Toplam her zaman 1'dir.",
+    "Toplam her zaman tektir."
+   ],
+   "dogru": 2,
+   "ipucu": "Sonucu tek ve çift sayının yazılışlarıyla karşılaştır.",
+   "aciklama": "Bir çift sayının 1 fazlası: tek sayı. (s. 151, 156)",
+   "kavram": "Tek Sayı: 2a + 1"
+  },
+  {
+   "soru": "1'den 20'ye kadar olan sayıların toplamı kaçtır?",
+   "cevap": "210",
+   "ipucu": "Baştan ve sondan eşleştir. Bir ikili kaç eder, kaç ikili var?",
+   "aciklama": "Her ikili 21 eder, 10 ikili var: 10 · 21 = 210. (s. 155)",
+   "kavram": "Baştan ve Sondan Eşleştir",
+   "yardim": {
+    "adimlar": [
+     "İlk ikili 1 ile 20.",
+     "20 sayıdan kaç ikili çıkar?"
+    ]
+   }
+  },
+  {
+   "soru": "2 + 3 + 4 + 5 + 6 = 5 · 4 ve 6 + 7 + 8 + 9 + 10 = 5 · 8. Ardışık beş sayının toplamı için hangisi doğrudur?",
+   "secenekler": [
+    "Ortadaki sayının 5 katıdır.",
+    "En küçük sayının 5 katıdır.",
+    "En büyük sayının 5 katıdır."
+   ],
+   "dogru": 0,
+   "ipucu": "Sağdaki 4 ve 8, soldaki sayıların arasında nerede duruyor?",
+   "aciklama": "n + 2 ortadaki sayıdır ve toplam 5(n + 2) eder. (s. 156, 157)",
+   "kavram": "Ardışık Sayılar"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Tek Sayı: 2a + 1": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi parça sayıyı tek yapıyor? Dokun.",
+     "cumle": "Tek sayı: {2k} {+1 fazlası}"
+    }
+   },
+   "İki Çift Sayının Toplamı": {
+    "ara": {
+     "yer": "e",
+     "soru": "Çift olduğunu hangi çarpan gösteriyor? Dokun.",
+     "cumle": "Toplam şöyle yazıldı: {+2} çarpı {(k + n)}"
+    }
+   },
+   "Ardışık Üç Sayının Toplamı": {
+    "ara": {
+     "yer": "e",
+     "soru": "Toplam hangisinin 3 katı? Dokun.",
+     "cumle": "Üç sayı var: {8} · {+9} · {10}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Farklı sayılara {farklı|aynı} harf ver."
+   },
+   {
+    "i": 4,
+    "c": "Ardışık üç sayının toplamı, {ortadakinin|en küçüğün} 3 katıdır."
+   }
+  ]
+ }
+}

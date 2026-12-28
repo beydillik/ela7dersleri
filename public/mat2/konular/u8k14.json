@@ -1,0 +1,260 @@
+{
+ "id": "u8k14",
+ "unite": "8. Tema: İşlemlerle Cebirsel Düşünme ve Değişimler",
+ "baslik": "Algoritma: Sözde Kod ve Akış Şeması",
+ "sayfalar": "s. 158–166",
+ "giris": "Bilgisayar, ona verdiğimiz adımları sırayla yapar. Bu konuda adımları sözle ve şemayla yazacağız. Karar veren ve dönüp tekrar eden adımları göreceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Algoritma",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='18.0' y='12.0' width='84.0' height='26' rx='6' fill='#6fb3ff' stroke='#1b2340' stroke-width='1.8'/><text x='60.0' y='30.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#1b2340'>1. gir</text><rect x='18.0' y='46.0' width='84.0' height='26' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='60.0' y='64.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#1b2340'>2. hesapla</text><rect x='18.0' y='80.0' width='84.0' height='26' rx='6' fill='#57d68d' stroke='#1b2340' stroke-width='1.8'/><text x='60.0' y='98.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#1b2340'>3. yazdır</text></svg>",
+   "aciklama": "Bir işi bitirmek için sırayla yapılan, açık adımlara algoritma denir.",
+   "ek": "25 sayısını 111 ile çarpmak için: 25'i 10 ile çarp, 100 ile çarp, sonuçları topla, 25 ekle. Sonuç 2775 eder. (s. 159)",
+   "akilda": "Sıralı, açık adımlar",
+   "soru": {
+    "soru": "Hangisi bir algoritmadır?",
+    "secenekler": [
+     "Sayılar çok büyük olabilir.",
+     "Sayıyı gir, 2 ile çarp, sonucu yazdır.",
+     "12 sayısı çifttir."
+    ],
+    "dogru": 1,
+    "ipucu": "Hangisinde sırayla yapılacak adımlar var?",
+    "aciklama": "Üç adım var ve sırası belli. (s. 159)"
+   }
+  },
+  {
+   "ad": "Sözde Kod",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='14.0' y='34.0' text-anchor='start' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#57d68d'>1. Başla.</text><text x='14.0' y='58.0' text-anchor='start' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#6fb3ff'>2. x gir.</text><text x='14.0' y='82.0' text-anchor='start' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#ffa94d'>3. x · 3 hesapla.</text><text x='14.0' y='106.0' text-anchor='start' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f5f6fa'>4. Yazdır.</text></svg>",
+   "aciklama": "Adımları numaralayıp kısa komutlarla yazarsak buna sözde kod denir. Konuşur gibi anlatırsak doğal dil olur.",
+   "ek": "Doğal dil: “Sayıyı al, 5 ile çarp, sonucu söyle.” Sözde kodda her komut ayrı bir numarada durur: başla, sayıyı gir, 5 ile çarp, yazdır, bitir. (s. 159)",
+   "akilda": "Numaralı kısa komutlar",
+   "soru": {
+    "soru": "Hangisi sözde kod biçiminde yazılmıştır?",
+    "secenekler": [
+     "1. Adım: Kenarı gir. 2. Adım: 4 ile çarp.",
+     "Karenin kenarını alıp dörtle çarparız.",
+     "Kare, dört kenarı eş olan şekildir."
+    ],
+    "dogru": 0,
+    "ipucu": "Komutlar hangisinde numaralı?",
+    "aciklama": "Adımlar numaralı ve kısa komutlarla yazılmış. (s. 159)"
+   }
+  },
+  {
+   "ad": "Akış Şeması",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='30.0' y='10.0' width='60' height='20' rx='10.0' fill='#57d68d' stroke='#1b2340' stroke-width='2' stroke-linejoin='round'/><text x='60.0' y='24.3' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#1b2340'>Başla</text><path d='M60,30 L60,42' stroke='#c9d2ea' stroke-width='3' fill='none' stroke-linejoin='round'/><polygon points='60,42 53,35 67,35' fill='#c9d2ea'/><polygon points='37.0,42.0 97.0,42.0 83.0,62.0 23.0,62.0' fill='#6fb3ff' stroke='#1b2340' stroke-width='2' stroke-linejoin='round'/><text x='60.0' y='56.3' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#1b2340'>x gir</text><path d='M60,62 L60,74' stroke='#c9d2ea' stroke-width='3' fill='none' stroke-linejoin='round'/><polygon points='60,74 53,67 67,67' fill='#c9d2ea'/><rect x='27.0' y='74.0' width='66' height='20' fill='#ffa94d' stroke='#1b2340' stroke-width='2' stroke-linejoin='round'/><text x='60.0' y='88.3' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#1b2340'>x · 3</text></svg>",
+   "aciklama": "Adımları şekillerle ve oklarla çizersek akış şeması olur. Her şeklin bir görevi vardır.",
+   "ek": "Oval: başla, bitir. Paralelkenar (yana yatık): veri gir. Dikdörtgen: işlem yap. Baklava: soru sor. Altı dalgalı şekil: sonucu yazdır. (s. 158, 160)",
+   "akilda": "Her şeklin bir görevi var",
+   "soru": {
+    "soru": "Akış şemasında “Sonucu 3 ile topla.” adımı hangi şekle yazılır?",
+    "secenekler": [
+     "Ovale",
+     "Baklavaya",
+     "Dikdörtgene"
+    ],
+    "dogru": 2,
+    "ipucu": "Bu adım soru mu soruyor, işlem mi yapıyor?",
+    "aciklama": "Toplama bir işlemdir, dikdörtgene yazılır. (s. 158, 160)"
+   }
+  },
+  {
+   "ad": "Karar",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='60,16.0 106.0,42 60,68.0 14.0,42' fill='#c3a6ff' stroke='#1b2340' stroke-width='2' stroke-linejoin='round'/><text x='60.0' y='46.7' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#1b2340'>x &lt; 1 mi?</text><path d='M38,58 L38,88' stroke='#c9d2ea' stroke-width='3' fill='none' stroke-linejoin='round'/><polygon points='38,88 31,81 45,81' fill='#c9d2ea'/><path d='M82,58 L82,88' stroke='#c9d2ea' stroke-width='3' fill='none' stroke-linejoin='round'/><polygon points='82,88 75,81 89,81' fill='#c9d2ea'/><text x='34.0' y='106.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#57d68d'>Evet</text><text x='86.0' y='106.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#ff8f8f'>Hayır</text></svg>",
+   "aciklama": "Algoritma bazen bir soru sorar. Cevap evetse bir yoldan, hayırsa öteki yoldan devam eder.",
+   "ek": "Taksi: Yol 1 kilometreden kısaysa ücret 80 TL. Değilse 80 + 15(x − 1) TL. (s. 160)",
+   "akilda": "Evet mi, hayır mı?",
+   "soru": {
+    "soru": "Takside yol 1 kilometreden kısa değilse ücret 80 + 15(x − 1) TL. 3 kilometre giden kaç TL öder?",
+    "cevap": "110",
+    "ipucu": "x yerine 3 yaz. Önce parantezi hesapla.",
+    "aciklama": "80 + 15 · 2 = 110 TL. (s. 160)",
+    "birim": "TL",
+    "yardim": {
+     "adimlar": [
+      "3 − 1 kaç eder?",
+      "Onu 15 ile çarp, sonra 80 ekle."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Döngü",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='36.0' y='19.0' width='60' height='26' fill='#ffa94d' stroke='#1b2340' stroke-width='2' stroke-linejoin='round'/><text x='66.0' y='37.4' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>+ 1</text><path d='M66,45 L66,58' stroke='#c9d2ea' stroke-width='3' fill='none' stroke-linejoin='round'/><polygon points='66,58 59,51 73,51' fill='#c9d2ea'/><polygon points='66,59.0 105.0,80 66,101.0 27.0,80' fill='#c3a6ff' stroke='#1b2340' stroke-width='2' stroke-linejoin='round'/><text x='66.0' y='84.3' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#1b2340'>eşit mi?</text><path d='M28,80 L14,80 L14,32 L34,32' stroke='#ff8f8f' stroke-width='3' fill='none' stroke-linejoin='round'/><polygon points='34,32 27,25 27,39' fill='#ff8f8f'/></svg>",
+   "aciklama": "Bir koşul sağlanana kadar aynı adımların tekrar edilmesine döngü denir.",
+   "ek": "Baba 38, çocukların toplamı 24. Her turda baba 1, çocukların toplamı 2 artar. 14 tur sonra ikisi de 52 olur, döngü biter. Durduran koşul yoksa döngü hiç bitmez. (s. 158)",
+   "akilda": "Koşul olana kadar tekrar",
+   "soru": {
+    "soru": "Sayı 10 ile başlıyor. Her turda 5 ekleniyor. Sayı 25 olunca döngü bitiyor. Kaç tur yapılır?",
+    "cevap": "3",
+    "ipucu": "Her turdan sonra sayıyı yaz, turları say.",
+    "aciklama": "15, 20, 25: 3 tur. (s. 158)",
+    "yardim": {
+     "adimlar": [
+      "Birinci turdan sonra sayı 15.",
+      "25 olana kadar devam et ve turları say."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Değişkenin Yeni Değeri",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='44.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='24' fill='#9aa3bf'>x = 6</text><path d='M28,36 H92' stroke='#ff8f8f' stroke-width='4' stroke-linecap='round'/><text x='60.0' y='68.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f5f6fa'>↓</text><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='26' fill='#f2c14e'>x = 12</text></svg>",
+   "aciklama": "Algoritmada bir harfin değeri adım adım değişebilir. Yeni değer yazılınca eski değer silinir.",
+   "ek": "İki otobüste x = 6 ve y = 42 öğrenci var. y'den x'e 6 öğrenci geçince x = 12 ve y = 36 olur. (s. 161, 162)",
+   "akilda": "Eski gider, yeni kalır",
+   "soru": {
+    "soru": "a = 4 ile başladık. Adım: “a'nın yeni değeri, eski değerinin 3 katı olsun.” Şimdi a kaçtır?",
+    "cevap": "12",
+    "ipucu": "Eski değer 4. Adım bu değere ne yapıyor?",
+    "aciklama": "3 · 4 = 12. Artık a = 12 olur. (s. 162)",
+    "yardim": {
+     "adimlar": [
+      "a'nın eski değerini bul.",
+      "O değeri 3 ile çarp."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Hatayı Bul",
+   "renk": "#b7791f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='16.0' y='36.0' text-anchor='start' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>1. çıkar ✓</text><text x='16.0' y='66.0' text-anchor='start' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>2. böl ✓</text><text x='16.0' y='96.0' text-anchor='start' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#ff8f8f'>3. ? eksik</text></svg>",
+   "aciklama": "Sonuç yanlışsa adımları sırayla izle. Bir adım eksik, fazla ya da yanlış sırada olabilir.",
+   "ek": "Her gün harçlığın üçte biri kumbaraya atılıyor. 15 günde 300 TL birikti. 300 ÷ 15 = 20 TL, harçlığın üçte biri. “3 ile çarp” adımı unutulmuş. Doğrusu 60 TL. (s. 164)",
+   "akilda": "Adımları tek tek izle",
+   "soru": {
+    "soru": "Karenin çevresi için yazıldı: 1. adım: Kenarı gir. 2. adım: 3 ile çarp. 3. adım: Yazdır. Hangi adım hatalı?",
+    "secenekler": [
+     "1. adım",
+     "2. adım",
+     "3. adım"
+    ],
+    "dogru": 1,
+    "ipucu": "Kenarı 5 olan kareyi dene. Çevresi kaç olmalı?",
+    "aciklama": "Karenin 4 eş kenarı var, 4 ile çarpılmalı. (s. 164)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Algoritmanın adımları sırayla ve açık olmalıdır.",
+  "Sözde kod numaralı, kısa komutlarla yazılır.",
+  "Baklava şeklinde soru vardır, yol evet ve hayır diye ayrılır.",
+  "Döngü, koşul sağlanana kadar aynı adımları tekrarlar.",
+  "Harfe yeni değer verilince eski değeri silinir.",
+  "Hata ararken adımları tek tek izle."
+ ],
+ "sorular": [
+  {
+   "soru": "Görseldeki akış şemasında a yerine 6 girildi. Hangi sayı yazdırılır?",
+   "cevap": "17",
+   "ipucu": "Okları yukarıdan aşağı izle. Her kutudan sonra sayıyı yaz.",
+   "aciklama": "6 · 2 = 12, 12 + 5 = 17. (s. 159)",
+   "kavram": "Akış Şeması",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Akış şeması: a gir, 2 ile çarp, 5 ekle, yazdır'><rect width='300' height='180' rx='16' fill='#1b2340'/><polygon points='94.0,10.0 220.0,10.0 206.0,42.0 80.0,42.0' fill='#6fb3ff' stroke='#1b2340' stroke-width='2' stroke-linejoin='round'/><text x='150.0' y='32.5' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#1b2340'>a gir</text><path d='M150,42 L150,58' stroke='#c9d2ea' stroke-width='3' fill='none' stroke-linejoin='round'/><polygon points='150,58 143,51 157,51' fill='#c9d2ea'/><rect x='80.0' y='58.0' width='140' height='32' fill='#ffa94d' stroke='#1b2340' stroke-width='2' stroke-linejoin='round'/><text x='150.0' y='80.5' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#1b2340'>2 ile çarp</text><path d='M150,90 L150,106' stroke='#c9d2ea' stroke-width='3' fill='none' stroke-linejoin='round'/><polygon points='150,106 143,99 157,99' fill='#c9d2ea'/><rect x='80.0' y='106.0' width='140' height='32' fill='#ffa94d' stroke='#1b2340' stroke-width='2' stroke-linejoin='round'/><text x='150.0' y='128.5' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#1b2340'>5 ekle</text><path d='M150,138 L150,150' stroke='#c9d2ea' stroke-width='3' fill='none' stroke-linejoin='round'/><polygon points='150,150 143,143 157,143' fill='#c9d2ea'/><path d='M90.0,151.0 H210.0 V173.0 Q180.0,165.0 150,175.0 T90.0,173.0 Z' fill='#f3e6c8' stroke='#1b2340' stroke-width='2' stroke-linejoin='round'/><text x='150.0' y='167.8' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#1b2340'>Yazdır</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "Birinci dikdörtgenden sonra sayı kaç?",
+     "O sayıya ikinci dikdörtgendeki işlemi yap."
+    ]
+   }
+  },
+  {
+   "soru": "1. adım: Sayıyı gir. 2. adım: Girilen sayıyı 100 ile çarp. 3. adım: Girilen sayıyı 10 ile çarp. 4. adım: İki sonucu topla. 5. adım: Girilen sayıyı da ekle ve yazdır. 12 girilirse kaç yazdırılır?",
+   "cevap": "1332",
+   "ipucu": "Her adımın sonucunu ayrı yaz.",
+   "aciklama": "1200 + 120 + 12 = 1332. Bu, 12 · 111 demektir. (s. 159)",
+   "kavram": "Sözde Kod",
+   "yardim": {
+    "adimlar": [
+     "12 · 100 ve 12 · 10 kaç?",
+     "İki sonucu topla, sonra 12 ekle."
+    ]
+   }
+  },
+  {
+   "soru": "Işık değeri 200 ya da daha büyükse hava karanlıktır. Kural: “Hava karanlıksa ve hareket varsa lambayı yak.” Işık değeri 250, hareket yok. Lamba yakılır mı?",
+   "secenekler": [
+    "Evet, 250 yeterli.",
+    "Evet, hareket önemli değil.",
+    "Hayır, iki koşul birlikte sağlanmalı."
+   ],
+   "dogru": 2,
+   "ipucu": "Kuralda kaç koşul var? Aralarında hangi kelime duruyor?",
+   "aciklama": "Işık koşulu sağlandı ama hareket yok. “Ve” ikisini birden ister. (s. 161)",
+   "kavram": "Karar"
+  },
+  {
+   "soru": "İki otobüste 2 ve 30 öğrenci var. Her turda az olan, çok olandan kendi sayısı kadar öğrenci alıyor. Kaç tur sonra sayılar eşit olur?",
+   "cevap": "3",
+   "ipucu": "Her turdan sonra iki sayıyı da yaz.",
+   "aciklama": "4 ve 28, sonra 8 ve 24, sonra 16 ve 16: 3 tur. (s. 162)",
+   "kavram": "Döngü",
+   "yardim": {
+    "adimlar": [
+     "Birinci turda 2 öğrenci geçer. İki sayı kaç olur?",
+     "Eşit değilse aynı kuralı yeniden uygula."
+    ]
+   }
+  },
+  {
+   "soru": "x = 10 ve y = 20. Aynı anda x iki katına çıkıyor, y ise x'in eski değeri kadar azalıyor. y'nin yeni değeri kaçtır?",
+   "cevap": "10",
+   "ipucu": "x'in eski değeri kaçtı? y'den onu çıkar.",
+   "aciklama": "20 − 10 = 10. x de 20 olur. (s. 162)",
+   "kavram": "Değişkenin Yeni Değeri",
+   "yardim": {
+    "adimlar": [
+     "x'in yeni değerini değil, eski değerini kullan.",
+     "y'nin eski değerinden çıkar."
+    ]
+   }
+  },
+  {
+   "soru": "Barajı izleyen algoritmada “Bitir” adımı yok. Son adım “3. adıma geri dön.” diyor. Bu algoritma nasıl çalışır?",
+   "secenekler": [
+    "Durmadan tekrar eder.",
+    "Bir kez çalışıp durur.",
+    "Yalnız üç kez tekrar eder."
+   ],
+   "dogru": 0,
+   "ipucu": "Son adımdan sonra nereye gidiliyor? Durduran bir koşul var mı?",
+   "aciklama": "Hep 3. adıma döner, su miktarını sürekli yeniden ölçer. (s. 166)",
+   "kavram": "Döngü"
+  },
+  {
+   "soru": "İki sayının ortalaması için yazıldı: 1. adım: Sayıları gir. 2. adım: Topla. 3. adım: Yazdır. Hangi adım eksik?",
+   "secenekler": [
+    "2 ile çarp.",
+    "2'ye böl.",
+    "Sayıları çıkar."
+   ],
+   "dogru": 1,
+   "ipucu": "4 ile 6'yı dene. Ortalama 5 olmalı, algoritma ne yazdırıyor?",
+   "aciklama": "Toplam 10 yazdırılıyor. Yazdırmadan önce 2'ye bölünmeli. (s. 164)",
+   "kavram": "Hatayı Bul"
+  },
+  {
+   "soru": "Eşkenar üçgenin çevresi için adımlar karıştı. A: Sonucu yazdır. B: Kenarı gir. C: 3 ile çarp. Doğru sıra hangisidir?",
+   "secenekler": [
+    "A, B, C",
+    "C, B, A",
+    "B, C, A"
+   ],
+   "dogru": 2,
+   "ipucu": "Çarpmak için önce neyi bilmen gerekir?",
+   "aciklama": "Önce kenar girilir, sonra çarpılır, en son yazdırılır. (s. 159, 165)",
+   "kavram": "Algoritma"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

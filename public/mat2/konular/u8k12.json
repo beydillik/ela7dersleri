@@ -1,0 +1,312 @@
+{
+ "id": "u8k12",
+ "unite": "8. Tema: İşlemlerle Cebirsel Düşünme ve Değişimler",
+ "baslik": "Varsayım, Önerme ve Karşıt Örnek",
+ "sayfalar": "s. 150–154",
+ "giris": "İki çift sayıyı toplayınca hep çift sayı mı çıkar? Birkaç örnek denemek yeter mi? Matematikte bir şeyin doğru ya da yanlış olduğunu nasıl gösterdiğimize bakacağız.",
+ "kavramlar": [
+  {
+   "ad": "Varsayım",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='40.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f5f6fa'>2 + 4 = 6</text><text x='60.0' y='62.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f5f6fa'>8 + 6 = 14</text><text x='60.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f2c14e'>hep çift mi?</text></svg>",
+   "aciklama": "Her durumda doğru olduğunu düşündüğümüz ama henüz ispatlamadığımız ifadeye varsayım denir.",
+   "ek": "2 + 4 = 6, 8 + 6 = 14, 10 + 12 = 22... Buna bakıp “İki çift sayının toplamı hep çifttir.” dersek bu bir varsayımdır. (s. 150)",
+   "akilda": "Düşündük, daha göstermedik",
+   "soru": {
+    "soru": "Ece birkaç örnek denedi. Sonra “Üç çift sayının toplamı hep çifttir.” dedi. Bunu daha ispatlamadı. Ece'nin sözü nedir?",
+    "secenekler": [
+     "İspat",
+     "Varsayım",
+     "Karşıt örnek"
+    ],
+    "dogru": 1,
+    "ipucu": "Ece bunun doğru olduğunu düşünüyor. Her durum için gösterdi mi?",
+    "aciklama": "Doğru olduğunu düşündüğümüz ama ispatlamadığımız ifade varsayımdır. (s. 150)"
+   }
+  },
+  {
+   "ad": "Örnek Yetmez",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='42.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='22' fill='#57d68d'>✓ ✓ ✓ ✓</text><text x='60.0' y='72.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f5f6fa'>sonrası?</text><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f2c14e'>ispat gerek</text></svg>",
+   "aciklama": "Birkaç örneğin doğru çıkması, ifadenin her durumda doğru olduğunu göstermez. Her durumda doğru olduğunu gösteren açıklamaya ispat denir.",
+   "ek": "Çift sayılar bitmez, hepsini tek tek deneyemeyiz. Bu yüzden ispat yaparız. (s. 150)",
+   "akilda": "Her durum için ispat",
+   "soru": {
+    "soru": "“İki çift sayının toplamı çifttir.” sözü için 100 örnek denedik. Hepsi doğru çıktı. Bu bir ispat mıdır?",
+    "secenekler": [
+     "Evet, 100 örnek yeter.",
+     "Evet, hiç yanlış çıkmadı.",
+     "Hayır, denemediğimiz sayılar var."
+    ],
+    "dogru": 2,
+    "ipucu": "Bütün çift sayıları denemiş olduk mu?",
+    "aciklama": "Çift sayılar bitmez. Örnekler ispat yerine geçmez. (s. 150)"
+   }
+  },
+  {
+   "ad": "Domino ile Tek ve Çift",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='22' cy='26' r='6' fill='#6fb3ff'/><circle cx='22' cy='43' r='6' fill='#6fb3ff'/><circle cx='39' cy='26' r='6' fill='#6fb3ff'/><circle cx='39' cy='43' r='6' fill='#6fb3ff'/><circle cx='56' cy='26' r='6' fill='#6fb3ff'/><circle cx='56' cy='43' r='6' fill='#6fb3ff'/><text x='86.0' y='40.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#6fb3ff'>6 çift</text><circle cx='15' cy='74' r='6' fill='#6fb3ff'/><circle cx='15' cy='90' r='6' fill='#6fb3ff'/><circle cx='31' cy='74' r='6' fill='#6fb3ff'/><circle cx='31' cy='90' r='6' fill='#6fb3ff'/><circle cx='47' cy='74' r='6' fill='#6fb3ff'/><circle cx='47' cy='90' r='6' fill='#6fb3ff'/><circle cx='63' cy='74' r='6' fill='#ffa94d'/><circle cx='63' cy='74' r='9.5' fill='none' stroke='#ffa94d' stroke-width='2'/><text x='95.0' y='88.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#ffa94d'>7 tek</text></svg>",
+   "aciklama": "Bir sayıyı noktalarla göster, noktaları ikişer ikişer eşleştir. Açıkta nokta kalmazsa sayı çifttir. Bir nokta kalırsa tektir.",
+   "ek": "İki tek sayıda birer nokta açıkta kalır. Toplayınca bu iki nokta birbiriyle eşleşir. Bu yüzden tek + tek = çift olur. (s. 151)",
+   "akilda": "Eşi olmayan nokta: tek",
+   "soru": {
+    "soru": "9 nokta ile 6 noktayı bir araya getirip ikişer ikişer eşleştirdik. Kaç nokta açıkta kalır?",
+    "cevap": "1",
+    "ipucu": "Önce her sayıyı ayrı ayrı eşleştir. Hangisinde nokta kalır?",
+    "aciklama": "9 tek, bir noktası açıkta. 6 çift, hepsi eşli. Toplamda 1 nokta kalır, 15 tektir. (s. 151)",
+    "yardim": {
+     "adimlar": [
+      "6 noktanın hepsinin eşi var mı?",
+      "9 noktayı ikişer ikişer ayır, kalana bak."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Önerme",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='36.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>kesin yargı</text><rect x='16.0' y='54.0' width='40.0' height='36' rx='6' fill='#57d68d' stroke='#1b2340' stroke-width='1.8'/><text x='36.0' y='79.2' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#1b2340'>D</text><rect x='64.0' y='54.0' width='40.0' height='36' rx='6' fill='#ff8f8f' stroke='#1b2340' stroke-width='1.8'/><text x='84.0' y='79.2' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#1b2340'>Y</text><text x='60.0' y='110.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='11' fill='#f2c14e'>doğru ya da yanlış</text></svg>",
+   "aciklama": "Kesin olarak doğru ya da kesin olarak yanlış olan yargıya önerme denir. “Çoğu zaman” gibi belirsiz sözler önermede kullanılmaz.",
+   "ek": "“İki tek sayının toplamı her zaman çift sayıdır.” bir önermedir. Yanlış bir yargı da önerme olabilir, yeter ki kesin olsun. (s. 151)",
+   "akilda": "Kesin doğru ya da kesin yanlış",
+   "soru": {
+    "soru": "Hangisi bir önermedir?",
+    "secenekler": [
+     "Her tek sayı 2'ye tam bölünür.",
+     "Sayılar çok güzeldir.",
+     "Çoğu zaman toplam büyür."
+    ],
+    "dogru": 0,
+    "ipucu": "Hangi cümleye herkes aynı cevabı verir: kesin doğru ya da kesin yanlış?",
+    "aciklama": "Bu cümle kesin olarak yanlıştır, bu yüzden önermedir. Ötekiler kesin değil. (s. 151)"
+   }
+  },
+  {
+   "ad": "Karşıt Örnek",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='32.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>“Her çift sayı</text><text x='60.0' y='50.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>4'e bölünür.”</text><text x='60.0' y='84.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='32' fill='#f2c14e'>6</text><text x='60.0' y='106.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#ff8f8f'>bölünmez ✗</text></svg>",
+   "aciklama": "“Her” diyen bir ifadenin yanlış olduğunu göstermek için ona uymayan tek bir örnek yeter. Buna karşıt örnek denir.",
+   "ek": "“Her çift sayı 4 ile tam bölünür.” yanlıştır. 6 sayısı çifttir ama 4 ile tam bölünmez. Karşıt örnek 6 sayısıdır. (s. 154)",
+   "akilda": "Çürütmek için tek örnek",
+   "cozum": {
+    "baslik": "Bir varsayımı sınayalım",
+    "problem": "İpek: “İki sayının toplamı her zaman bu iki sayıdan büyüktür.”",
+    "adimlar": [
+     {
+      "metin": "Kolay bir örnek dene.",
+      "islem": "3 + 5 = 8, uyuyor"
+     },
+     {
+      "metin": "Başka tür sayı dene: eksi sayı.",
+      "islem": "3 + (−3) = 0"
+     },
+     {
+      "metin": "Karşılaştır.",
+      "islem": "0 < 3, uymuyor"
+     },
+     {
+      "metin": "Karşıt örneği bulduk.",
+      "islem": "Varsayım yanlış"
+     }
+    ],
+    "sonuc": "Her sayı için doğru değil. Pozitif tam sayılarla sınırlarsak doğru olur."
+   },
+   "soru": {
+    "soru": "“Her tek sayı asaldır.” ifadesinin karşıt örneği hangisidir?",
+    "secenekler": [
+     "7",
+     "4",
+     "9"
+    ],
+    "dogru": 2,
+    "ipucu": "Aradığın sayı tek olmalı ama asal olmamalı.",
+    "aciklama": "9 tektir ama 3'e de bölünür, asal değildir. 4 tek olmadığı için karşıt örnek olamaz. (s. 154)"
+   }
+  },
+  {
+   "ad": "En Az Bir",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='32.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f5f6fa'>“En az bir çift</text><text x='60.0' y='50.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f5f6fa'>asal sayı var.”</text><text x='60.0' y='84.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='32' fill='#f2c14e'>2</text><text x='60.0' y='106.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#57d68d'>yeter ✓</text></svg>",
+   "aciklama": "“En az bir” diyen bir önermenin doğru olduğunu göstermek için ona uyan tek bir örnek yeter.",
+   "ek": "“En az bir çift asal sayı vardır.” doğrudur, çünkü 2 hem çift hem asaldır. (s. 154)",
+   "akilda": "Göstermek için tek örnek",
+   "soru": {
+    "soru": "“20 ile 30 arasında en az bir asal sayı vardır.” Bunun doğru olduğunu hangi sayı gösterir?",
+    "secenekler": [
+     "21",
+     "23",
+     "27"
+    ],
+    "dogru": 1,
+    "ipucu": "Asal sayı, 1 ve kendisinden başka sayıya bölünmez. Şıkları 3 ile dene.",
+    "aciklama": "23 asaldır. 21 ve 27 sayıları 3 ile bölünür. Tek örnek yeter. (s. 154)"
+   }
+  },
+  {
+   "ad": "Her Zaman mı, Bazen mi?",
+   "renk": "#b7791f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='14.0' width='92.0' height='26' rx='6' fill='#57d68d' stroke='#1b2340' stroke-width='1.8'/><text x='60.0' y='32.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#1b2340'>her zaman</text><rect x='14.0' y='47.0' width='92.0' height='26' rx='6' fill='#ffa94d' stroke='#1b2340' stroke-width='1.8'/><text x='60.0' y='65.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#1b2340'>bazen</text><rect x='14.0' y='80.0' width='92.0' height='26' rx='6' fill='#ff8f8f' stroke='#1b2340' stroke-width='1.8'/><text x='60.0' y='97.7' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#1b2340'>hiçbir zaman</text></svg>",
+   "aciklama": "Bazı ifadeler her zaman, bazıları bazen doğrudur. Bazıları ise hiçbir zaman doğru değildir. Farklı türde sayılar deneyerek fikir ediniriz.",
+   "ek": "“Üç ardışık (art arda gelen) sayının toplamı tektir.” sözünü dene: 2 + 3 + 4 = 9 tek, 1 + 2 + 3 = 6 çift. Demek ki bazen doğru. (s. 153)",
+   "akilda": "Farklı sayılar dene",
+   "soru": {
+    "soru": "“İki tek sayının toplamı tek sayıdır.” ifadesi için hangisi doğrudur?",
+    "secenekler": [
+     "Her zaman doğrudur.",
+     "Bazen doğrudur.",
+     "Hiçbir zaman doğru değildir."
+    ],
+    "dogru": 2,
+    "ipucu": "Dominoyu hatırla. Açıkta kalan iki nokta ne oluyordu?",
+    "aciklama": "İki tek sayının toplamı her zaman çifttir. (s. 151, 153)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Doğru olduğunu düşündüğümüz ama ispatlamadığımız ifade varsayımdır.",
+  "“Her” diyen ifadede çok örnek denemek ispat yerine geçmez.",
+  "Önerme, kesin doğru ya da kesin yanlış bir yargıdır.",
+  "“Her” diyen ifadeyi çürütmek için tek karşıt örnek yeter.",
+  "“En az bir” diyen önermeyi göstermek için tek örnek yeter.",
+  "Tek ile tek toplanınca çift olur."
+ ],
+ "sorular": [
+  {
+   "soru": "“Her çift sayı 4 ile tam bölünür.” yanlıştır. Bunu gösteren başka bir karşıt örnek hangisidir?",
+   "secenekler": [
+    "10",
+    "8",
+    "5"
+   ],
+   "dogru": 0,
+   "ipucu": "Sayı çift olmalı ama 4 ile tam bölünmemeli.",
+   "aciklama": "10 çifttir, 4 ile tam bölünmez. 8 bölünür, 5 ise çift değildir. (s. 154)",
+   "kavram": "Karşıt Örnek"
+  },
+  {
+   "soru": "Görseldeki 5 nokta ile 3 noktayı birleştirip yeniden ikişer ikişer eşleştir. Kaç nokta açıkta kalır?",
+   "cevap": "0",
+   "ipucu": "İki grupta da birer nokta açıkta. Bir araya gelince ne olur?",
+   "aciklama": "Açıktaki iki nokta birbiriyle eşleşir. 5 + 3 = 8 çifttir. (s. 151)",
+   "kavram": "Domino ile Tek ve Çift",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Üstte 5 nokta, altta 3 nokta, ikişerli dizilmiş'><rect width='300' height='180' rx='16' fill='#1b2340'/><circle cx='70' cy='34' r='11' fill='#6fb3ff'/><circle cx='70' cy='64' r='11' fill='#6fb3ff'/><circle cx='100' cy='34' r='11' fill='#6fb3ff'/><circle cx='100' cy='64' r='11' fill='#6fb3ff'/><circle cx='130' cy='34' r='11' fill='#ffa94d'/><circle cx='130' cy='34' r='14.5' fill='none' stroke='#ffa94d' stroke-width='2'/><circle cx='70' cy='114' r='11' fill='#57d68d'/><circle cx='70' cy='144' r='11' fill='#57d68d'/><circle cx='100' cy='114' r='11' fill='#ffa94d'/><circle cx='100' cy='114' r='14.5' fill='none' stroke='#ffa94d' stroke-width='2'/><text x='224.0' y='58.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#6fb3ff'>5 nokta</text><text x='224.0' y='138.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#57d68d'>3 nokta</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "Her grupta eşi olmayan noktayı bul.",
+     "Bu noktaları yan yana getir."
+    ]
+   }
+  },
+  {
+   "soru": "Ali 4 + 5 + 6 = 15 ve 6 + 7 + 8 = 21 buldu. “Üç ardışık sayının toplamı hep tektir.” dedi. Ali'ye ne söylersin?",
+   "secenekler": [
+    "Haklısın, iki örnek yeter.",
+    "Haklı değilsin, 3 + 4 + 5 = 12.",
+    "Haklı değilsin, toplam hep çifttir."
+   ],
+   "dogru": 1,
+   "ipucu": "Küçüğü tek sayı olan üç ardışık sayı dene.",
+   "aciklama": "3 + 4 + 5 = 12 çifttir. İki örnek her durumu göstermez. (s. 150, 153)",
+   "kavram": "Örnek Yetmez"
+  },
+  {
+   "soru": "Hangisi önerme değildir?",
+   "secenekler": [
+    "2 asal sayıdır.",
+    "Her sayının karesi çifttir.",
+    "Büyük sayılar zordur."
+   ],
+   "dogru": 2,
+   "ipucu": "Hangi cümleye kesin doğru ya da kesin yanlış diyemezsin?",
+   "aciklama": "“Zor” kişiye göre değişir, kesin değildir. Ötekilerin biri doğru, biri yanlış önermedir. (s. 151)",
+   "kavram": "Önerme"
+  },
+  {
+   "soru": "“En az bir tek sayı 5 ile tam bölünür.” önermesinin doğru olduğunu nasıl gösterirsin?",
+   "secenekler": [
+    "Buna uyan bir örnek veririm.",
+    "Bütün tek sayıları denerim.",
+    "Uymayan bir örnek veririm."
+   ],
+   "dogru": 0,
+   "ipucu": "Önerme “her” demiyor. Ne diyor?",
+   "aciklama": "15 gibi tek bir örnek yeter. (s. 154)",
+   "kavram": "En Az Bir"
+  },
+  {
+   "soru": "“İki tek sayının çarpımı tek sayıdır.” Bu ifade için hangisi doğrudur?",
+   "secenekler": [
+    "Bazen doğrudur.",
+    "Her zaman doğrudur.",
+    "Hiçbir zaman doğru değildir."
+   ],
+   "dogru": 1,
+   "ipucu": "3 · 5 ve 7 · 9 dene. Çarpanlarda 2 var mı, düşün.",
+   "aciklama": "Tek sayılar 2'ye tam bölünmez. Çarpımları da bölünmez, hep tektir. (s. 153)",
+   "kavram": "Her Zaman mı, Bazen mi?"
+  },
+  {
+   "soru": "2 + 4 = 2 · 3 ve 2 + 4 + 6 = 3 · 4 bulduk. Varsayımımız: Bu düzen hep sürer. Öyleyse 2 + 4 + 6 + 8 = 4 · ? eşitliğinde soru işareti kaçtır?",
+   "cevap": "5",
+   "ipucu": "İki eşitlikte de sağdaki iki sayıyı karşılaştır.",
+   "aciklama": "Sağdaki sayılar ardışık: 4 · 5 = 20. Toplam da 20 eder. (s. 152)",
+   "kavram": "Varsayım",
+   "yardim": {
+    "adimlar": [
+     "2 · 3 ve 3 · 4 çarpımlarında ikinci sayı birinciden kaç fazla?",
+     "Aynı düzeni 4 için kullan."
+    ]
+   }
+  },
+  {
+   "soru": "“Bir sayma sayısı her zaman karesinden küçüktür.” ifadesinin karşıt örneği hangisidir?",
+   "secenekler": [
+    "2",
+    "5",
+    "1"
+   ],
+   "dogru": 2,
+   "ipucu": "Her şıktaki sayıyı kendisiyle çarp. Sonuç sayıdan büyük çıkmıyorsa ifade o sayıya uymaz.",
+   "aciklama": "1 · 1 = 1. Karesi kendisine eşit, daha büyük değil. (s. 156)",
+   "kavram": "Karşıt Örnek"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Domino ile Tek ve Çift": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangisinde bir nokta açıkta kalır? Dokun.",
+     "cumle": "Noktaları eşleştir: {8} · {12} · {+11}"
+    }
+   },
+   "Karşıt Örnek": {
+    "ara": {
+     "yer": "e",
+     "soru": "“Her kuş uçar.” sözünü hangisi çürütür? Dokun.",
+     "cumle": "Üç hayvan: {kartal} · {+penguen} · {yarasa}"
+    }
+   },
+   "En Az Bir": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangisini göstermek için tek örnek yeter? Dokun.",
+     "cumle": "İki söz: {+En az bir sayı 7'den büyüktür.} · {Her sayı 7'den büyüktür.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "“Her” diyen ifadede çok örnek denemek ispat yerine {geçmez|geçer}."
+   },
+   {
+    "i": 3,
+    "c": "“Her” diyen ifadeyi çürütmek için {tek|en az yüz} karşıt örnek yeter."
+   }
+  ]
+ }
+}
