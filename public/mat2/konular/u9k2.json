@@ -1,0 +1,262 @@
+{
+ "id": "u9k2",
+ "unite": "9. Tema: Geometrik Nicelikler (2)",
+ "baslik": "Daire Diliminin Alanı",
+ "sayfalar": "s. 179–185",
+ "giris": "Bir pizza dilimi yedin. Pizzanın kaçta kaçını yedin? Dilimin ortadaki açısı bunu söyler! Bu konuda dilimin alanını ve kenarındaki yayın uzunluğunu bulacağız.",
+ "kavramlar": [
+  {
+   "ad": "Merkez Açı",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='60' cy='50' r='34' fill='#46527e' fill-opacity='1' stroke='#1b2340' stroke-width='3'/><path d='M60.0,50.0 L60.0,16.0 A34,34 0 0 1 91.9,38.4 Z' fill='#f2c14e' fill-opacity='1' stroke='#1b2340' stroke-width='2' stroke-linejoin='round'/><path d='M60.0,37.0 A13,13 0 0 1 72.2,45.6' fill='none' stroke='#ff8f8f' stroke-width='4' stroke-linecap='round'/><text x='60.0' y='108.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>ortadaki açı</text></svg>",
+   "aciklama": "İki yarıçap ile aralarındaki yayın çevrelediği parça daire dilimidir. Dilimin merkezdeki açısına merkez açı denir.",
+   "ek": "Bütün dairenin merkez açısı 360°'dir. Açı büyüdükçe dilim de büyür. (s. 179, 182)",
+   "akilda": "Bütünü 360 derece",
+   "soru": {
+    "soru": "Aynı pizzadan üç dilim kesildi. Merkez açıları 40°, 75° ve 60°. En büyük dilim hangisidir?",
+    "secenekler": [
+     "40° olan",
+     "75° olan",
+     "60° olan"
+    ],
+    "dogru": 1,
+    "ipucu": "Yelpazeyi daha çok açarsan ne olur?",
+    "aciklama": "Aynı dairede açısı büyük olan dilim daha büyüktür. (s. 179)"
+   }
+  },
+  {
+   "ad": "Kaç Eş Dilim?",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M60.0,44.0 L60.0,12.0 A32,32 0 0 1 82.6,21.4 Z' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='1.4' stroke-linejoin='round'/><path d='M60.0,44.0 L82.6,21.4 A32,32 0 0 1 92.0,44.0 Z' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='1.4' stroke-linejoin='round'/><path d='M60.0,44.0 L92.0,44.0 A32,32 0 0 1 82.6,66.6 Z' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='1.4' stroke-linejoin='round'/><path d='M60.0,44.0 L82.6,66.6 A32,32 0 0 1 60.0,76.0 Z' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='1.4' stroke-linejoin='round'/><path d='M60.0,44.0 L60.0,76.0 A32,32 0 0 1 37.4,66.6 Z' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='1.4' stroke-linejoin='round'/><path d='M60.0,44.0 L37.4,66.6 A32,32 0 0 1 28.0,44.0 Z' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='1.4' stroke-linejoin='round'/><path d='M60.0,44.0 L28.0,44.0 A32,32 0 0 1 37.4,21.4 Z' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='1.4' stroke-linejoin='round'/><path d='M60.0,44.0 L37.4,21.4 A32,32 0 0 1 60.0,12.0 Z' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='1.4' stroke-linejoin='round'/><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f2c14e'>360 ÷ açı</text></svg>",
+   "aciklama": "Eş dilim sayısını bulmak için 360'ı merkez açıya böl.",
+   "ek": "Merkez açı 40° ise 360 ÷ 40 = 9 eş dilim çıkar. (s. 182)",
+   "akilda": "360 ÷ merkez açı",
+   "soru": {
+    "soru": "Merkez açısı 72° olan dilimden bir daireye kaç tane sığar?",
+    "cevap": "5",
+    "ipucu": "360 derecenin içinde kaç tane 72 var?",
+    "aciklama": "360 ÷ 72 = 5 dilim. (s. 182)",
+    "yardim": {
+     "adimlar": [
+      "72'yi üst üste ekle: 72, 144...",
+      "360 olana kadar kaç tane ekledin?"
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Daire Diliminin Alanı",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='60' cy='40' r='28' fill='#46527e' fill-opacity='1' stroke='#1b2340' stroke-width='3'/><path d='M60.0,40.0 L60.0,12.0 A28,28 0 0 1 88.0,40.0 Z' fill='#f2c14e' fill-opacity='1' stroke='#1b2340' stroke-width='2' stroke-linejoin='round'/><text x='60.0' y='90.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>daire</text><text x='60.0' y='109.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>÷ dilim sayısı</text></svg>",
+   "aciklama": "Dilimin alanını bulmak için dairenin alanını eş dilim sayısına böl.",
+   "ek": "Yarıçap 11 cm, merkez açı 120°, π = 3: Daire 363 cm², dilim sayısı 3. Dilim 363 ÷ 3 = 121 cm². Kesirle yazılışı: 363 · [[120/360]]. (s. 182)",
+   "akilda": "Daireyi eş paylaştır",
+   "cozum": {
+    "baslik": "Fıskiye ne kadar yer sular?",
+    "problem": "Bir çim fıskiyesi 10 m uzağa su atıyor ve 120° dönüyor. Kaç m² sular? (π = 3)",
+    "adimlar": [
+     {
+      "metin": "Bütün dairenin alanını bul.",
+      "islem": "3 · 10 · 10 = 300"
+     },
+     {
+      "metin": "Eş dilim sayısını bul.",
+      "islem": "360 ÷ 120 = 3"
+     },
+     {
+      "metin": "Alanı dilimlere paylaştır.",
+      "islem": "300 ÷ 3 = 100"
+     }
+    ],
+    "sonuc": "Fıskiye 100 m² sular."
+   },
+   "soru": {
+    "soru": "Dairenin alanı 160 cm². Merkez açısı 45° olan dilimin alanı kaç cm²?",
+    "cevap": "20",
+    "ipucu": "Önce kaç eş dilim çıktığını bul.",
+    "aciklama": "360 ÷ 45 = 8 dilim. 160 ÷ 8 = 20 cm². (s. 183)",
+    "birim": "cm²",
+    "yardim": {
+     "adimlar": [
+      "360 ÷ 45 kaç eder?",
+      "160'ı bu sayıya böl."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Yay Uzunluğu",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='60' cy='46' r='32' fill='#46527e' fill-opacity='1' stroke='#1b2340' stroke-width='3'/><path d='M60.0,14.0 A32,32 0 0 1 91.5,51.6' fill='none' stroke='#ff8f8f' stroke-width='7' stroke-linecap='round'/><text x='60.0' y='105.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#f5f6fa'>çemberin parçası</text></svg>",
+   "aciklama": "Dilimin kenarındaki eğri çizgiye merkez açının gördüğü yay denir. Uzunluğu için çemberin uzunluğunu eş dilim sayısına böl.",
+   "ek": "Çember 36 cm, merkez açı 90° ise yay 36 ÷ 4 = 9 cm olur. Alanla karıştırma: Yayın birimi cm'dir. (s. 181, 182)",
+   "akilda": "Çemberi eş paylaştır",
+   "soru": {
+    "soru": "Yarıçapı 9 cm olan dairede merkez açı 60°. Yayın uzunluğu hangi işlemle bulunur? (π = 3)",
+    "secenekler": [
+     "(2 · 3 · 9) ÷ 6",
+     "(3 · 9 · 9) ÷ 6",
+     "(2 · 3 · 9) ÷ 60"
+    ],
+    "dogru": 0,
+    "ipucu": "Yay, alanın mı yoksa çemberin mi parçası?",
+    "aciklama": "Çember 2 · 3 · 9 = 54 cm. 360 ÷ 60 = 6 yay var. 54 ÷ 6 = 9 cm. (s. 182)"
+   }
+  },
+  {
+   "ad": "Açı 2 Katına Çıkarsa",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M18.0,58.0 L42.0,34.0 A34,34 0 0 1 52.0,58.0 Z' fill='#f2c14e' fill-opacity='1' stroke='#1b2340' stroke-width='2' stroke-linejoin='round'/><path d='M66.0,58.0 L66.0,24.0 A34,34 0 0 1 100.0,58.0 Z' fill='#f2c14e' fill-opacity='1' stroke='#1b2340' stroke-width='2' stroke-linejoin='round'/><text x='32.0' y='82.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>45°</text><text x='84.0' y='82.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>90°</text><text x='60.0' y='107.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f2c14e'>2 kat</text></svg>",
+   "aciklama": "Yarıçap değişmezse merkez açı ile dilimin alanı doğru orantılıdır. Açı kaç katına çıkarsa alan da o kadar katına çıkar.",
+   "ek": "Yarıçap 2 katına çıkarsa durum başka: Yarıçap iki kere çarpıldığı için alan 4 katına çıkar. (s. 182, 184)",
+   "akilda": "Açı ile alan doğru orantılı",
+   "soru": {
+    "soru": "30°'lik dilimin alanı 7 cm². Aynı dairede 90°'lik dilimin alanı kaç cm²?",
+    "secenekler": [
+     "14 cm²",
+     "63 cm²",
+     "21 cm²"
+    ],
+    "dogru": 2,
+    "ipucu": "90 sayısı 30'un kaç katı?",
+    "aciklama": "Açı 3 katına çıktı, alan da 3 katına çıkar: 3 · 7 = 21 cm². (s. 182)"
+   }
+  },
+  {
+   "ad": "Dilimden Açıya",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='60' cy='42' r='30' fill='#46527e' fill-opacity='1' stroke='#1b2340' stroke-width='3'/><path d='M60.0,42.0 L60.0,12.0 A30,30 0 0 1 86.0,27.0 Z' fill='#f2c14e' fill-opacity='1' stroke='#1b2340' stroke-width='2' stroke-linejoin='round'/><text x='70.0' y='34.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#1b2340'>?</text><text x='60.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f5f6fa'>360'ı paylaştır</text></svg>",
+   "aciklama": "Dairenin ve dilimin alanı biliniyorsa önce kaç eş dilim olduğunu bul. Sonra 360'ı bu sayıya böl.",
+   "ek": "Daire 100 cm², dilim 20 cm² ise 100 ÷ 20 = 5 dilim var. Merkez açı 360 ÷ 5 = 72° olur. (s. 183)",
+   "akilda": "Kaç dilim, sonra kaç derece",
+   "soru": {
+    "soru": "Dairenin alanı 400 cm², dilimin alanı 40 cm². Merkez açı kaç derecedir?",
+    "cevap": "36",
+    "ipucu": "Önce daireye bu dilimden kaç tane sığar, bul.",
+    "aciklama": "400 ÷ 40 = 10 dilim. 360 ÷ 10 = 36°. (s. 183)",
+    "birim": "°",
+    "yardim": {
+     "adimlar": [
+      "400 ÷ 40 kaç dilim eder?",
+      "360 dereceyi bu kadar dilime paylaştır."
+     ]
+    }
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Eş dilim sayısı = 360 ÷ merkez açı.",
+  "Dilimin alanı = dairenin alanı ÷ eş dilim sayısı.",
+  "Yay için çemberin uzunluğunu, dilim için dairenin alanını paylaştır.",
+  "Yarıçap aynıyken açı 2 katına çıkarsa dilimin alanı da 2 katına çıkar.",
+  "Merkez açıyı bulmak için 360'ı dilim sayısına böl."
+ ],
+ "sorular": [
+  {
+   "soru": "Görseldeki sarı dilimin alanı kaç cm²? (π = 3)",
+   "cevap": "18",
+   "ipucu": "Önce bütün dairenin alanını bul.",
+   "aciklama": "Daire 3 · 6 · 6 = 108 cm². 360 ÷ 60 = 6 dilim. 108 ÷ 6 = 18 cm². (s. 182, 184)",
+   "kavram": "Daire Diliminin Alanı",
+   "birim": "cm²",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Yarıçapı 6 cm, merkez açısı 60 derece olan daire dilimi'><rect width='300' height='180' rx='16' fill='#1b2340'/><circle cx='110' cy='90' r='72' fill='#2c365c' fill-opacity='1' stroke='#1b2340' stroke-width='3'/><path d='M110.0,90.0 L110.0,18.0 A72,72 0 0 1 172.4,54.0 Z' fill='#f2c14e' fill-opacity='1' stroke='#1b2340' stroke-width='2' stroke-linejoin='round'/><path d='M110.0,70.0 A20,20 0 0 1 127.3,80.0' fill='none' stroke='#ff8f8f' stroke-width='4' stroke-linecap='round'/><text x='133.0' y='54.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#1b2340'>60°</text><path d='M110,90 L110,18' stroke='#57d68d' stroke-width='5' fill='none' stroke-linecap='round'/><text x='82.0' y='60.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#57d68d'>6 cm</text><text x='238.0' y='96.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#f5f6fa'>π = 3</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "3 · 6 · 6 kaç eder?",
+     "60°'lik kaç dilim var? Alanı o sayıya böl."
+    ]
+   }
+  },
+  {
+   "soru": "Bir pasta 12 eş dilime kesildi. Bir dilimin merkez açısı kaç derecedir?",
+   "secenekler": [
+    "12°",
+    "30°",
+    "36°"
+   ],
+   "dogru": 1,
+   "ipucu": "360 dereceyi kaç dilim paylaşıyor?",
+   "aciklama": "360 ÷ 12 = 30°. (s. 182)",
+   "kavram": "Kaç Eş Dilim?"
+  },
+  {
+   "soru": "Bahçenin köşesindeki fıskiye 90° dönüyor ve suyu 4 metre uzağa atıyor. Kaç m² sular? (π = 3)",
+   "cevap": "12",
+   "ipucu": "Suyun gittiği uzaklık dairenin nesidir?",
+   "aciklama": "Yarıçap 4 m: 3 · 4 · 4 = 48. 360 ÷ 90 = 4. 48 ÷ 4 = 12 m². (s. 185)",
+   "kavram": "Daire Diliminin Alanı",
+   "birim": "m²",
+   "yardim": {
+    "adimlar": [
+     "Bütün dairenin alanını bul.",
+     "90°'lik 4 dilim var. Alanı paylaştır."
+    ]
+   }
+  },
+  {
+   "soru": "Uzunluğu 48 cm olan çemberde merkez açı 45°. Bu açının gördüğü yay kaç cm?",
+   "cevap": "6",
+   "ipucu": "Çember kaç eş yaya ayrılır?",
+   "aciklama": "360 ÷ 45 = 8 yay. 48 ÷ 8 = 6 cm. (s. 182)",
+   "kavram": "Yay Uzunluğu",
+   "birim": "cm",
+   "yardim": {
+    "adimlar": [
+     "360 ÷ 45 kaç eder?",
+     "48'i bu kadar yaya paylaştır."
+    ]
+   }
+  },
+  {
+   "soru": "Bir dilimin merkez açısı değişmiyor, yarıçapı 2 katına çıkıyor. Alanı kaç katına çıkar?",
+   "secenekler": [
+    "2 katına",
+    "4 katına",
+    "Değişmez."
+   ],
+   "dogru": 1,
+   "ipucu": "Yarıçapı 1 cm ve 2 cm olan iki dairenin alanını karşılaştır.",
+   "aciklama": "Yarıçap iki kere çarpılır: 2 · 2 = 4 kat. (s. 184)",
+   "kavram": "Açı 2 Katına Çıkarsa"
+  },
+  {
+   "soru": "Daire diliminin merkez açısı nerededir?",
+   "secenekler": [
+    "Yayın tam ortasında",
+    "Yayın yarıçapla buluştuğu yerde",
+    "İki yarıçapın buluştuğu yerde"
+   ],
+   "dogru": 2,
+   "ipucu": "“Merkez” sözcüğünü düşün.",
+   "aciklama": "İki yarıçap dairenin merkezinde buluşur. (s. 179, 182)",
+   "kavram": "Merkez Açı"
+  },
+  {
+   "soru": "Radarın yarıçapı 10 km, taradığı dilimin alanı 75 kilometrekare. Merkez açı kaç derecedir? (π = 3)",
+   "secenekler": [
+    "90°",
+    "75°",
+    "120°"
+   ],
+   "dogru": 0,
+   "ipucu": "Bütün dairenin alanı kaç kilometrekare? İçinde kaç tane 75 var?",
+   "aciklama": "Daire 3 · 10 · 10 = 300 kilometrekare. 300 ÷ 75 = 4 dilim. 360 ÷ 4 = 90°. (s. 185)",
+   "kavram": "Dilimden Açıya"
+  },
+  {
+   "soru": "Yelkovan 20 dakikada kaç derece döner?",
+   "secenekler": [
+    "20°",
+    "120°",
+    "90°"
+   ],
+   "dogru": 1,
+   "ipucu": "Yelkovan 60 dakikada bir tam tur atar. 60 dakikada kaç tane 20 dakika var?",
+   "aciklama": "60 ÷ 20 = 3. Tam turun üçte biri: 360 ÷ 3 = 120°. (s. 185)",
+   "kavram": "Kaç Eş Dilim?"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

@@ -1,0 +1,318 @@
+{
+ "id": "u9k5",
+ "unite": "9. Tema: Geometrik Nicelikler (2)",
+ "baslik": "Alan Problemleri",
+ "sayfalar": "s. 195, 199–206",
+ "giris": "Bir bahçe yolu, mısır kutusu, kaldırım... Gerçek hayatta şekiller karışık olur. İşin sırrı: bildiğin şekillere ayırmak. Sonra ya toplarsın ya çıkarırsın.",
+ "kavramlar": [
+  {
+   "ad": "Parçala",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='22' y='46' width='48' height='34' fill='#6fb3ff' stroke='#1b2340'/><polygon points='70.0,80.0 100.0,80.0 70.0,46.0' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><polygon points='22.0,46.0 70.0,46.0 46.0,16.0' fill='#57d68d' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><text x='60.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#f2c14e'>bildiğin şekiller</text></svg>",
+   "aciklama": "Tanımadığın bir şekli bildiğin şekillere ayır: dikdörtgen, üçgen, yamuk, eşkenar dörtgen, daire. Alanları bul, sonra topla.",
+   "ek": "Bir altıgen, ortadan çizilen bir çizgiyle iki yamuğa ayrılır. (s. 195, 199)",
+   "akilda": "Böl, bul, topla",
+   "soru": {
+    "soru": "Kareli kâğıttaki bir şekil, alanı 12 br² olan bir yamuk ile alanı 9 br² olan bir kareye ayrıldı. Şeklin alanı kaç br²?",
+    "secenekler": [
+     "3 br²",
+     "21 br²",
+     "108 br²"
+    ],
+    "dogru": 1,
+    "ipucu": "Parçalar bir araya gelince bütün şekil oluyor.",
+    "aciklama": "12 + 9 = 21 br². (s. 195)"
+   }
+  },
+  {
+   "ad": "Büyükten Küçüğü Çıkar",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='60' cy='46' r='34' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='3'/><circle cx='60' cy='46' r='22' fill='#1b2340' fill-opacity='1' stroke='#1b2340' stroke-width='3'/><text x='60.0' y='105.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f2c14e'>büyük − küçük</text></svg>",
+   "aciklama": "Ortası boş bir şekilde büyük alandan içteki alanı çıkar.",
+   "ek": "Yarıçapı 8 m olan dairesel bahçenin ortasında yarıçapı 6 m olan çiçeklik var. Etrafındaki yol 192 − 108 = 84 m² olur (π = 3). (s. 200)",
+   "akilda": "Bütün eksi boşluk",
+   "cozum": {
+    "baslik": "Yolun alanı",
+    "problem": "Yarıçapı 7 m olan dairesel parkın ortasında yarıçapı 4 m olan havuz var. Çevresi yol. Yol kaç m²? (π = 3)",
+    "adimlar": [
+     {
+      "metin": "Bütün parkın alanını bul.",
+      "islem": "3 · 7 · 7 = 147"
+     },
+     {
+      "metin": "Havuzun alanını bul.",
+      "islem": "3 · 4 · 4 = 48"
+     },
+     {
+      "metin": "Çıkar.",
+      "islem": "147 − 48 = 99"
+     }
+    ],
+    "sonuc": "Yol 99 m². Yarıçapları çıkarıp 3 · 3 · 3 yapmak yanlış olurdu."
+   },
+   "soru": {
+    "soru": "Yarıçapı 10 cm olan dairesel kâğıdın ortasından yarıçapı 5 cm olan daire kesildi. Kalan alan kaç cm²? (π = 3)",
+    "cevap": "225",
+    "ipucu": "İki dairenin alanını ayrı ayrı bul.",
+    "aciklama": "3 · 100 = 300 ve 3 · 25 = 75. Kalan 300 − 75 = 225 cm². (s. 200)",
+    "birim": "cm²",
+    "yardim": {
+     "adimlar": [
+      "Büyük daire 3 · 10 · 10, küçük daire 3 · 5 · 5.",
+      "Bütünden boşluğu çıkar."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Yarım ve Çeyrek Daire",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M36.0,56.0 L10.0,56.0 A26,26 0 0 1 62.0,56.0 Z' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='2' stroke-linejoin='round'/><path d='M76.0,56.0 L76.0,24.0 A32,32 0 0 1 108.0,56.0 Z' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='2' stroke-linejoin='round'/><text x='36.0' y='80.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>÷ 2</text><text x='90.0' y='80.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f5f6fa'>÷ 4</text><text x='60.0' y='108.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#f2c14e'>önce bütünü bul</text></svg>",
+   "aciklama": "Yarım daire için dairenin alanını 2'ye, çeyrek daire için 4'e böl.",
+   "ek": "Yarım dairede düz kenar çaptır, yarıçap onun yarısıdır. (s. 200, 201, 204)",
+   "akilda": "Önce bütün daire",
+   "soru": {
+    "soru": "Düz kenarı 8 cm olan yarım dairenin alanı kaç cm²? (π = 3)",
+    "cevap": "24",
+    "ipucu": "Düz kenar yarıçap mı, çap mı?",
+    "aciklama": "Yarıçap 4 cm. Daire 3 · 4 · 4 = 48 cm². Yarısı 24 cm². (s. 201)",
+    "birim": "cm²",
+    "yardim": {
+     "adimlar": [
+      "Yarıçapı bul, bütün dairenin alanını hesapla.",
+      "Bulduğun alanın yarısını al."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Şekilleri Birleştir",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M60.0,40.0 L34.0,40.0 A26,26 0 0 1 86.0,40.0 Z' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='2' stroke-linejoin='round'/><polygon points='34.0,40.0 86.0,40.0 78.0,84.0 42.0,84.0' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><text x='60.0' y='108.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f2c14e'>ikisini topla</text></svg>",
+   "aciklama": "Şekil iki parçadan oluşuyorsa her parçanın kendi kuralını kullan, sonra topla.",
+   "ek": "Mısır kutusunun önü: üstte yarım daire, altta yamuk. Her parçanın yüksekliğine ayrı ayrı bak. (s. 201)",
+   "akilda": "Her parçaya kendi kuralı",
+   "soru": {
+    "soru": "Bir kutunun önü, alanı 6 cm² olan yarım daire ile altındaki yamuktan oluşuyor. Yamuğun paralel kenarları 4 cm ve 2 cm, yüksekliği 5 cm. Toplam alan kaç cm²?",
+    "secenekler": [
+     "36 cm²",
+     "15 cm²",
+     "21 cm²"
+    ],
+    "dogru": 2,
+    "ipucu": "Önce yamuğun alanını bul. 2'ye bölmeyi unutma.",
+    "aciklama": "(4 + 2) · 5 ÷ 2 = 15 cm². 6 + 15 = 21 cm². (s. 201)"
+   }
+  },
+  {
+   "ad": "Köşeye Bağlı İp",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M62.0,44.0 L34.0,44.0 A28,28 0 1 1 62.0,72.0 Z' fill='#57d68d' fill-opacity='1' stroke='#1b2340' stroke-width='2' stroke-linejoin='round'/><rect x='12' y='44' width='50' height='40' fill='#ff8f8f' stroke='#1b2340'/><text x='60.0' y='107.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#f2c14e'>360 − 90</text></svg>",
+   "aciklama": "İp gergin dönünce ucu bir yay çizer. İpin boyu yarıçaptır. Dönebildiği açı, dilimin merkez açısıdır.",
+   "ek": "Kulübenin dış köşesine bağlı koyun, kulübenin içine giremez. Köşedeki 90° çıkar, 360 − 90 = 270° kalır. Kitaptaki kulübe duvara bitişik, orada dönebildiği açı daha küçük. (s. 203)",
+   "akilda": "İp = yarıçap",
+   "soru": {
+    "soru": "Büyük bir kulübenin dış köşesine 4 m iple bir koyun bağlı. 270° dönebiliyor. Kaç m² otlar? (π = 3)",
+    "cevap": "36",
+    "ipucu": "270 derece, dairenin 4 eş parçasından kaçıdır?",
+    "aciklama": "Daire 3 · 4 · 4 = 48 m². Dörtte biri 12 m². Üç parçası 36 m². (s. 203)",
+    "birim": "m²",
+    "yardim": {
+     "adimlar": [
+      "Bütün dairenin alanını bul.",
+      "90°'lik bir parçanın alanını bul, 3 ile çarp."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Kaç Tane Gerekir?",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='22' y='20' width='18' height='18' fill='#6fb3ff'/><rect x='22' y='40' width='18' height='18' fill='#ffa94d'/><rect x='22' y='60' width='18' height='18' fill='#6fb3ff'/><rect x='42' y='20' width='18' height='18' fill='#ffa94d'/><rect x='42' y='40' width='18' height='18' fill='#6fb3ff'/><rect x='42' y='60' width='18' height='18' fill='#ffa94d'/><rect x='62' y='20' width='18' height='18' fill='#6fb3ff'/><rect x='62' y='40' width='18' height='18' fill='#ffa94d'/><rect x='62' y='60' width='18' height='18' fill='#6fb3ff'/><rect x='82' y='20' width='18' height='18' fill='#ffa94d'/><rect x='82' y='40' width='18' height='18' fill='#6fb3ff'/><rect x='82' y='60' width='18' height='18' fill='#ffa94d'/><text x='60.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#f2c14e'>birimler aynı mı?</text></svg>",
+   "aciklama": "Bir yeri taşla kaplamak için yerin alanını bir taşın alanına böl. Önce birimleri aynı yap.",
+   "ek": "1 m² = 10 000 cm². Çünkü kenarı 100 cm olan karenin alanı 100 · 100 = 10 000 cm² eder. (s. 204)",
+   "akilda": "Önce birimleri eşitle",
+   "soru": {
+    "soru": "Bir taşın alanı 50 cm². 1 m²'lik yeri kaplamak için kaç taş gerekir?",
+    "secenekler": [
+     "200 taş",
+     "2 taş",
+     "50 taş"
+    ],
+    "dogru": 0,
+    "ipucu": "1 m² kaç cm² eder?",
+    "aciklama": "10 000 ÷ 50 = 200 taş. (s. 204)"
+   }
+  },
+  {
+   "ad": "Uzunluklar 2 Katına Çıkarsa",
+   "renk": "#b7791f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='16' y='50' width='22' height='22' fill='#6fb3ff'/><rect x='54' y='26' width='22' height='22' fill='#ffa94d'/><rect x='54' y='49' width='22' height='22' fill='#ffa94d'/><rect x='77' y='26' width='22' height='22' fill='#ffa94d'/><rect x='77' y='49' width='22' height='22' fill='#ffa94d'/><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f2c14e'>say bakalım</text></svg>",
+   "aciklama": "Bir şeklin bütün uzunlukları 2 katına çıkarsa alanı 4 katına çıkar.",
+   "ek": "Kenarı 3 cm olan karenin alanı 9 cm². Kenar 6 cm olursa alan 36 cm² olur. Daire ve yamukta da böyledir. (s. 201)",
+   "akilda": "Hem en hem boy büyür",
+   "soru": {
+    "soru": "Bir afişin alanı 50 cm². Bütün uzunlukları 2 katına çıkarıldı. Yeni alan kaç cm²?",
+    "secenekler": [
+     "100 cm²",
+     "200 cm²",
+     "50 cm²"
+    ],
+    "dogru": 1,
+    "ipucu": "Afişin yalnız eni mi büyüdü?",
+    "aciklama": "En 2 kat, boy 2 kat: alan 4 kat. 4 · 50 = 200 cm². (s. 201)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Karışık şekli bildiğin şekillere ayır.",
+  "Ortası boşsa büyük alandan küçük alanı çıkar.",
+  "Yarım dairenin düz kenarı çaptır.",
+  "Gergin ipin boyu, dilimin yarıçapıdır.",
+  "Alanları bölmeden önce birimleri aynı yap.",
+  "Bütün uzunluklar 2 katına çıkarsa alan 4 katına çıkar."
+ ],
+ "sorular": [
+  {
+   "soru": "Görselde büyük dairenin yarıçapı 5 m, mavi havuzunki 3 m. Yeşil yer çim. Çimin alanı kaç m²? (π = 3)",
+   "cevap": "48",
+   "ipucu": "Çim, bütün daireden neyin çıkmış hâli?",
+   "aciklama": "3 · 5 · 5 = 75 ve 3 · 3 · 3 = 27. Çim 75 − 27 = 48 m². (s. 200)",
+   "kavram": "Büyükten Küçüğü Çıkar",
+   "birim": "m²",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Yarıçapı 5 metre olan dairesel bahçe, içinde yarıçapı 3 metre olan havuz'><rect width='300' height='180' rx='16' fill='#1b2340'/><circle cx='110' cy='90' r='80' fill='#57d68d' fill-opacity='1' stroke='#1b2340' stroke-width='3'/><circle cx='110' cy='90' r='48' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='3'/><path d='M110,90 L158,90' stroke='#1b2340' stroke-width='4' fill='none' stroke-linecap='round'/><text x='134.0' y='84.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#1b2340'>3 m</text><path d='M110,90 L110,10' stroke='#1b2340' stroke-width='4' fill='none' stroke-linecap='round'/><text x='128.0' y='34.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#1b2340'>5 m</text><text x='244.0' y='72.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#57d68d'>yeşil: çim</text><text x='244.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#6fb3ff'>mavi: havuz</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "Büyük ve küçük dairenin alanlarını ayrı ayrı bul.",
+     "Büyük alandan havuzu çıkar."
+    ]
+   }
+  },
+  {
+   "soru": "Görseldeki şekil bir dikdörtgen ile bir yamuktan oluşuyor. Her kare 1 br². Şeklin alanı kaç br²?",
+   "cevap": "34",
+   "ipucu": "Kareleri sayarak kenarları bul. Turuncu parça yamuk.",
+   "aciklama": "Dikdörtgen 8 · 2 = 16 br². Yamuk (8 + 4) · 3 ÷ 2 = 18 br². Toplam 34 br². (s. 195)",
+   "kavram": "Parçala",
+   "birim": "br²",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Kareli zeminde dikdörtgen ile üstündeki yamuktan oluşan şekil'><rect width='300' height='180' rx='16' fill='#1b2340'/><path d='M50,12 V164 M69,12 V164 M88,12 V164 M107,12 V164 M126,12 V164 M145,12 V164 M164,12 V164 M183,12 V164 M202,12 V164 M221,12 V164 M240,12 V164 M50,12 H240 M50,31 H240 M50,50 H240 M50,69 H240 M50,88 H240 M50,107 H240 M50,126 H240 M50,145 H240 M50,164 H240' stroke='#7d8bbd' stroke-width='1' fill='none'/><rect x='69' y='107' width='152' height='38' fill='#6fb3ff' stroke='#1b2340' stroke-width='2'/><polygon points='69.0,107.0 221.0,107.0 183.0,50.0 107.0,50.0' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/></svg>",
+   "yardim": {
+    "adimlar": [
+     "Mavi parçanın enini ve boyunu kare sayarak bul.",
+     "Turuncunun iki paralel kenarını ve yüksekliğini say. İki alanı bul, topla."
+    ]
+   }
+  },
+  {
+   "soru": "Sahnenin köşesinde çeyrek daire biçiminde bir perde var. Yarıçapı 2 m. Alanı kaç m²? (π = 3)",
+   "secenekler": [
+    "12 m²",
+    "6 m²",
+    "3 m²"
+   ],
+   "dogru": 2,
+   "ipucu": "Bütün dairenin alanını bul. Çeyrek, dörtte bir demek.",
+   "aciklama": "3 · 2 · 2 = 12, 12 ÷ 4 = 3 m². (s. 204)",
+   "kavram": "Yarım ve Çeyrek Daire"
+  },
+  {
+   "soru": "Yan yana iki şekil: köşegenleri 6 cm ve 4 cm olan eşkenar dörtgen ile kenarı 5 cm olan kare. Toplam alan kaç cm²?",
+   "secenekler": [
+    "37 cm²",
+    "49 cm²",
+    "24 cm²"
+   ],
+   "dogru": 0,
+   "ipucu": "Her şeklin kendi kuralı var. Köşegenli olanda son adımı unutma.",
+   "aciklama": "6 · 4 ÷ 2 = 12 ve 5 · 5 = 25. Toplam 37 cm². (s. 195, 201)",
+   "kavram": "Şekilleri Birleştir"
+  },
+  {
+   "soru": "Köşegenleri 8 cm ve 10 cm olan eşkenar dörtgen taşlarla 2 m² yer kaplanacak. Kaç taş gerekir? (1 m² = 10 000 cm²)",
+   "cevap": "500",
+   "ipucu": "Bir taşın alanı kaç cm²? Yerin alanı kaç cm²?",
+   "aciklama": "Taş 8 · 10 ÷ 2 = 40 cm². Yer 20 000 cm². 20 000 ÷ 40 = 500 taş. (s. 204)",
+   "kavram": "Kaç Tane Gerekir?",
+   "birim": "taş",
+   "yardim": {
+    "adimlar": [
+     "Bir taşın alanını bul.",
+     "2 m²'yi cm² yap, taşın alanına böl."
+    ]
+   }
+  },
+  {
+   "soru": "Duvarın dibindeki düz bir yere 4 m iple keçi bağlı. Duvar yüzünden yarım daire kadar dönebiliyor. Kaç m² otlar? (π = 3)",
+   "secenekler": [
+    "48 m²",
+    "24 m²",
+    "12 m²"
+   ],
+   "dogru": 1,
+   "ipucu": "İpin boyu yarıçap. 180°, bütün dairenin ne kadarı?",
+   "aciklama": "3 · 4 · 4 = 48, yarısı 24 m². (s. 203)",
+   "kavram": "Köşeye Bağlı İp"
+  },
+  {
+   "soru": "Bir uçurtmanın iki köşegeni de 2 katına çıkarıldı. Eski alan 60 cm² idi. Yeni alan kaç cm²?",
+   "secenekler": [
+    "120 cm²",
+    "60 cm²",
+    "240 cm²"
+   ],
+   "dogru": 2,
+   "ipucu": "Küçük bir örnek dene: köşegenler 2 ve 4, sonra 4 ve 8.",
+   "aciklama": "Alan 4 katına çıkar: 4 · 60 = 240 cm². (s. 201)",
+   "kavram": "Uzunluklar 2 Katına Çıkarsa"
+  },
+  {
+   "soru": "Yarıçapı 6 m olan yuvarlak bahçenin ortasında yarıçapı 2 m olan havuz var. Elif “6 − 2 = 4, çevresindeki alan 3 · 4 · 4 = 48 m².” dedi. Doğrusu nedir? (π = 3)",
+   "secenekler": [
+    "48 m² doğru.",
+    "3 · 36 − 3 · 4 = 96 m²",
+    "3 · 36 + 3 · 4 = 120 m²"
+   ],
+   "dogru": 1,
+   "ipucu": "Yarıçapları mı çıkarmalı, alanları mı?",
+   "aciklama": "Alanlar çıkarılır: 108 − 12 = 96 m². (s. 200)",
+   "kavram": "Büyükten Küçüğü Çıkar"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Büyükten Küçüğü Çıkar": {
+    "ara": {
+     "yer": "e",
+     "soru": "Simidin alanı için hangi işlem gerekir? Dokun.",
+     "cumle": "Simidin ortası boş. Büyük daire ile deliğin alanını {topla} · {+çıkar} · {çarp}"
+    }
+   },
+   "Yarım ve Çeyrek Daire": {
+    "ara": {
+     "yer": "e",
+     "soru": "Bu karpuz diliminin yarıçapı hangisi? Dokun.",
+     "cumle": "Yarım daire biçimindeki karpuz diliminin düz kenarı 30 cm. Yarıçap: {30 cm} · {60 cm} · {+15 cm}"
+    }
+   },
+   "Kaç Tane Gerekir?": {
+    "ara": {
+     "yer": "e",
+     "soru": "Bölmeden önce ne yapılır? Dokun.",
+     "cumle": "Yer 3 m², karo 20 cm². {+Birimleri aynı yap} · {Hemen 3'ü 20'ye böl}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Ortası boşsa büyük alandan küçük alanı {çıkar|topla}."
+   },
+   {
+    "i": 5,
+    "c": "Bütün uzunluklar 2 katına çıkarsa alan {4|2} katına çıkar."
+   }
+  ]
+ }
+}

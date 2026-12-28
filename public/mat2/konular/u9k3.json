@@ -1,0 +1,246 @@
+{
+ "id": "u9k3",
+ "unite": "9. Tema: Geometrik Nicelikler (2)",
+ "baslik": "Eşkenar Dörtgenin Alanı",
+ "sayfalar": "s. 186–190",
+ "giris": "Uçurtma, baklava dilimi, bazı kaldırım taşları... Bunlar eşkenar dörtgene benzer. Alanını bulmanın iki kolay yolu var. Hangisini seçeceğini verilen uzunluklar söyler.",
+ "kavramlar": [
+  {
+   "ad": "Dikdörtgenin Yarısı",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='16' y='22' width='88' height='56' fill='#ffa94d'/><polygon points='60.0,22.0 104.0,50.0 60.0,78.0 16.0,50.0' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><text x='60.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f2c14e'>yarısı</text></svg>",
+   "aciklama": "Köşegen, karşılıklı iki köşeyi birleştiren çizgidir. Eşkenar dörtgenin köşelerinden geçen dikdörtgenin kenarları köşegenler kadardır. Eşkenar dörtgen bunun yarısıdır.",
+   "ek": "Eşkenar dörtgenin köşegenleri birbirini dik keser ve ortalar. (s. 186, 187)",
+   "akilda": "Dışarıda da aynısı kadar",
+   "soru": {
+    "soru": "Alanı 80 cm² olan dikdörtgenin içine, köşeleri kenarların ortasına gelen bir eşkenar dörtgen çizildi. Alanı kaç cm²?",
+    "cevap": "40",
+    "ipucu": "İçerideki üçgenlerle dışarıdaki üçgenler eşti.",
+    "aciklama": "Eşkenar dörtgen dikdörtgenin yarısıdır: 80 ÷ 2 = 40 cm². (s. 187)",
+    "birim": "cm²",
+    "yardim": {
+     "adimlar": [
+      "Dikdörtgen 8 eş üçgene ayrılıyor.",
+      "Kaçı içeride kalıyor?"
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Köşegenleri Çarp, 2'ye Böl",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='60.0,14.0 100.0,42.0 60.0,70.0 20.0,42.0' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><path d='M20,42 L100,42' stroke='#ff8f8f' stroke-width='4' fill='none' stroke-linecap='round'/><path d='M60,14 L60,70' stroke='#ff8f8f' stroke-width='4' fill='none' stroke-linecap='round'/><text x='44.0' y='38.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>e</text><text x='69.0' y='62.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#1b2340'>f</text><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#f2c14e'>e · f ÷ 2</text></svg>",
+   "aciklama": "İki köşegenin uzunluğu verilirse çarp ve 2'ye böl.",
+   "ek": "Çizimde e ile f köşegenlerin uzunluğudur. Köşegenler 10 cm ve 13 cm ise 10 · 13 = 130, 130 ÷ 2 = 65 cm² olur. (s. 188)",
+   "akilda": "Çarp, yarısını al",
+   "soru": {
+    "soru": "Köşegenleri 7 cm ve 8 cm olan eşkenar dörtgenin alanı kaç cm²?",
+    "cevap": "28",
+    "ipucu": "İki uzunluk da köşegen. Hangi kural?",
+    "aciklama": "7 · 8 = 56, 56 ÷ 2 = 28 cm². (s. 188)",
+    "birim": "cm²",
+    "yardim": {
+     "adimlar": [
+      "7 · 8 kaç eder?",
+      "Dikdörtgenin yarısını al."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Dört Dik Üçgen",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='63.0,43.0 101.0,43.0 63.0,15.0' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><polygon points='63.0,49.0 101.0,49.0 63.0,77.0' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><polygon points='57.0,49.0 19.0,49.0 57.0,77.0' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><polygon points='57.0,43.0 19.0,43.0 57.0,15.0' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><text x='60.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f2c14e'>4 eş parça</text></svg>",
+   "aciklama": "Köşegenler eşkenar dörtgeni 4 eş dik üçgene ayırır. Bir üçgenin alanını bulup 4 ile çarpabilirsin.",
+   "ek": "Üçgenin dik kenarları, köşegenlerin yarısı kadardır. Köşegenler 8 ve 10 cm ise dik kenarlar 4 ve 5 cm olur. (s. 187)",
+   "akilda": "Biri çarpı 4",
+   "soru": {
+    "soru": "Eşkenar dörtgenin köşegenleri 6 cm ve 14 cm. İçindeki bir dik üçgenin dik kenarları kaç cm?",
+    "secenekler": [
+     "6 cm ve 14 cm",
+     "3 cm ve 7 cm",
+     "3 cm ve 14 cm"
+    ],
+    "dogru": 1,
+    "ipucu": "Köşegenler birbirini tam ortadan kesiyor.",
+    "aciklama": "Her köşegen ikiye bölünür: 3 cm ve 7 cm. (s. 187)"
+   }
+  },
+  {
+   "ad": "Taban Çarpı Yükseklik",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='20.0,74.0 70.0,74.0 100.0,34.0 50.0,34.0' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><path d='M20,74 L70,74' stroke='#ffa94d' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M50,34 L50,74' stroke='#57d68d' stroke-width='4' fill='none' stroke-linecap='round'/><text x='45.0' y='92.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#ffa94d'>taban</text><text x='60.0' y='24.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#57d68d'>yükseklik</text><text x='60.0' y='111.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f2c14e'>ikisini çarp</text></svg>",
+   "aciklama": "Her eşkenar dörtgen aynı zamanda paralelkenardır. Bir kenarı ve o kenara ait yüksekliği verilirse ikisini çarp.",
+   "ek": "Kenar 8 cm, yükseklik 6 cm ise alan 8 · 6 = 48 cm² olur. Burada 2'ye bölmeyiz. Yükseklik, kenara dik çizilir. (s. 188)",
+   "akilda": "Paralelkenar gibi",
+   "soru": {
+    "soru": "Eşkenar dörtgenin kenarı 9 cm, bu kenara ait yüksekliği 7 cm. Alanı kaç cm²?",
+    "secenekler": [
+     "63 cm²",
+     "31,5 cm²",
+     "32 cm²"
+    ],
+    "dogru": 0,
+    "ipucu": "Verilenler köşegen mi, kenar ile yükseklik mi?",
+    "aciklama": "Taban çarpı yükseklik: 9 · 7 = 63 cm². (s. 188)"
+   }
+  },
+  {
+   "ad": "Kayıp Köşegen",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='60.0,12.0 96.0,42.0 60.0,72.0 24.0,42.0' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><path d='M24,42 L96,42' stroke='#f3e6c8' stroke-width='4' fill='none' stroke-linecap='round'/><path d='M60,12 L60,72' stroke='#ff8f8f' stroke-width='4' fill='none' stroke-linecap='round'/><text x='70.0' y='62.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='17' fill='#1b2340'>?</text><text x='60.0' y='103.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='11' fill='#f5f6fa'>alan · 2 ÷ köşegen</text></svg>",
+   "aciklama": "Alan ve bir köşegen verilirse alanı 2 ile çarp, bilinen köşegene böl.",
+   "ek": "Alan 36 cm², köşegen 9 cm ise 36 · 2 = 72, 72 ÷ 9 = 8 cm olur. (s. 189)",
+   "akilda": "2 ile çarp, sonra böl",
+   "soru": {
+    "soru": "Alanı 30 cm², bir köşegeni 6 cm olan eşkenar dörtgenin öteki köşegeni kaç cm?",
+    "cevap": "10",
+    "ipucu": "Kuralda en son 2'ye bölüyorduk. Onu geri al.",
+    "aciklama": "30 · 2 = 60, 60 ÷ 6 = 10 cm. (s. 189)",
+    "birim": "cm",
+    "yardim": {
+     "adimlar": [
+      "30'u 2 ile çarp.",
+      "Çıkan sayı iki köşegenin çarpımı. Bilinen köşegene böl."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Köşegeni Verilen Kare",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='34' y='16' width='52' height='52' fill='#6fb3ff' stroke='#1b2340'/><path d='M34,68 L86,16' stroke='#ff8f8f' stroke-width='5' fill='none' stroke-linecap='round'/><text x='60.0' y='92.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f5f6fa'>kare de bir</text><text x='60.0' y='109.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#f2c14e'>eşkenar dörtgen</text></svg>",
+   "aciklama": "Kare de bir eşkenar dörtgendir ve köşegenleri eşit uzunluktadır. Köşegeni verilirse kendisiyle çarp, 2'ye böl.",
+   "ek": "Köşegeni 5 cm olan karenin alanı 5 · 5 ÷ 2 = 12,5 cm² olur. (s. 190)",
+   "akilda": "Aynı sayıyı iki kere yaz",
+   "soru": {
+    "soru": "Köşegeni 8 cm olan karenin alanı kaç cm²?",
+    "cevap": "32",
+    "ipucu": "8 cm karenin kenarı değil, köşegeni.",
+    "aciklama": "8 · 8 = 64, 64 ÷ 2 = 32 cm². (s. 190)",
+    "birim": "cm²",
+    "yardim": {
+     "adimlar": [
+      "Karenin iki köşegeni de 8 cm.",
+      "Çarp, sonra yarısını al."
+     ]
+    }
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Eşkenar dörtgen, köşegenleriyle çizilen dikdörtgenin yarısıdır.",
+  "Köşegenleri çarp, 2'ye böl.",
+  "Kenar ve yükseklik verilirse ikisini çarpmak yeter.",
+  "Kayıp köşegen için alanı 2 ile çarp, bilinen köşegene böl.",
+  "Kare de bir eşkenar dörtgendir."
+ ],
+ "sorular": [
+  {
+   "soru": "Görselde mavi eşkenar dörtgenin köşeleri, dikdörtgenin kenarlarının ortasında. Turuncu parçaların toplam alanı kaç cm²?",
+   "cevap": "70",
+   "ipucu": "Turuncu parçalar dikdörtgenin ne kadarı?",
+   "aciklama": "Dikdörtgen 14 · 10 = 140 cm². Yarısı mavi, yarısı turuncu: 70 cm². (s. 187, 189)",
+   "kavram": "Dikdörtgenin Yarısı",
+   "birim": "cm²",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Kenarları 14 cm ve 10 cm olan dikdörtgenin içinde eşkenar dörtgen'><rect width='300' height='180' rx='16' fill='#1b2340'/><rect x='66' y='20' width='168' height='120' fill='#ffa94d'/><polygon points='150.0,20.0 234.0,80.0 150.0,140.0 66.0,80.0' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><text x='150.0' y='164.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f5f6fa'>14 cm</text><text x='266.0' y='86.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='19' fill='#f5f6fa'>10 cm</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "Dikdörtgenin alanını bul.",
+     "Mavi ile turuncu eşit alan kaplıyor."
+    ]
+   }
+  },
+  {
+   "soru": "Eşkenar dörtgenin köşegenleri 10 cm ve 24 cm. Alanı kaç cm²?",
+   "secenekler": [
+    "240 cm²",
+    "120 cm²",
+    "34 cm²"
+   ],
+   "dogru": 1,
+   "ipucu": "Çarpınca dikdörtgenin alanı çıkar. Bir adım daha var.",
+   "aciklama": "10 · 24 = 240, 240 ÷ 2 = 120 cm². (s. 198)",
+   "kavram": "Köşegenleri Çarp, 2'ye Böl"
+  },
+  {
+   "soru": "Kenarı 50 cm, bu kenara ait yüksekliği 48 cm, köşegenleri 60 cm ve 80 cm olan eşkenar dörtgenin alanını hangi işlem vermez?",
+   "secenekler": [
+    "50 · 48",
+    "60 · 80 ÷ 2",
+    "60 · 48"
+   ],
+   "dogru": 2,
+   "ipucu": "Hangi işlemde bir köşegen ile yükseklik karışmış?",
+   "aciklama": "50 · 48 = 2400 ve 60 · 80 ÷ 2 = 2400. 60 · 48 ise iki kuralı karıştırır. (s. 198)",
+   "kavram": "Taban Çarpı Yükseklik"
+  },
+  {
+   "soru": "Eşkenar dörtgen 4 eş dik üçgene ayrıldı. Bir üçgenin alanı 11 cm². Eşkenar dörtgenin alanı kaç cm²?",
+   "cevap": "44",
+   "ipucu": "Kaç tane eş üçgen var?",
+   "aciklama": "4 · 11 = 44 cm². (s. 187)",
+   "kavram": "Dört Dik Üçgen",
+   "birim": "cm²",
+   "yardim": {
+    "adimlar": [
+     "Bütün şekil bu üçgenlerden oluşuyor.",
+     "Üçgen sayısı ile bir üçgenin alanını çarp."
+    ]
+   }
+  },
+  {
+   "soru": "Uçurtmanın alanı 600 cm². Çıtaları, köşegenleridir. Bir çıta 30 cm. Öteki çıta kaç cm?",
+   "cevap": "40",
+   "ipucu": "Önce iki çıtanın çarpımını bul.",
+   "aciklama": "600 · 2 = 1200, 1200 ÷ 30 = 40 cm. (s. 189)",
+   "kavram": "Kayıp Köşegen",
+   "birim": "cm",
+   "yardim": {
+    "adimlar": [
+     "600 · 2 kaç eder?",
+     "Bunu bildiğin çıtaya böl."
+    ]
+   }
+  },
+  {
+   "soru": "Bir karenin kenarı 6 cm. Bir eşkenar dörtgenin iki köşegeni de 6 cm. Hangisi doğrudur?",
+   "secenekler": [
+    "Karenin alanı 2 katıdır.",
+    "Alanları eşittir.",
+    "Eşkenar dörtgenin alanı 2 katıdır."
+   ],
+   "dogru": 0,
+   "ipucu": "6 cm, karede kenardır. Eşkenar dörtgende ise köşegendir.",
+   "aciklama": "Kare 6 · 6 = 36 cm². Eşkenar dörtgen 36 ÷ 2 = 18 cm². (s. 198)",
+   "kavram": "Köşegeni Verilen Kare"
+  },
+  {
+   "soru": "Hangisini bilirsek eşkenar dörtgenin alanını bulabiliriz?",
+   "secenekler": [
+    "Bir kenarının uzunluğu",
+    "İki köşegeninin uzunluğu",
+    "Bir köşegeninin uzunluğu"
+   ],
+   "dogru": 1,
+   "ipucu": "Kuralı yaz. Eksik sayı kalmamalı.",
+   "aciklama": "İki köşegen biliniyorsa çarpıp 2'ye böleriz. (s. 190)",
+   "kavram": "Köşegenleri Çarp, 2'ye Böl"
+  },
+  {
+   "soru": "Alanı 56 cm², bir kenarı 8 cm olan eşkenar dörtgenin bu kenara ait yüksekliği kaç cm?",
+   "secenekler": [
+    "14 cm",
+    "7 cm",
+    "48 cm"
+   ],
+   "dogru": 1,
+   "ipucu": "Taban çarpı yükseklik alanı veriyor. 2 ile çarpmak gerekir mi?",
+   "aciklama": "56 ÷ 8 = 7 cm. Bu kuralda 2'ye bölme yok. (s. 188, 190)",
+   "kavram": "Taban Çarpı Yükseklik"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

@@ -8,7 +8,7 @@
  "beceriler": [{"id": "kat", "botKonu": "u6k1", "once": "u6k1", "ad": "Kaç katı?"}, {"id": "kesir", "botKonu": "u6k3", "once": "u6k3", "ad": "Kesir parçaları ve denk kesir (hatırlama)", "giris": "Bu beceriyi ilk dönem yapmıştık. Denk oran da denk kesir gibi çalışır: iki sayıyı da aynı sayıyla çarparız ya da böleriz. Hatırlamak istersen buradan başla. Bir tur 8 soru.", "bitis": "Harika! Genişletmeyi ve sadeleştirmeyi hatırladın. Denk oran konusu seni bekliyor."}, {"id": "toplama", "botKonu": "u8k2", "once": "u8k2", "ad": "Tam sayılarla toplama ve çıkarma (hatırlama)", "giris": "Bu beceriyi ilk dönem yapmıştık. Harfli terimlerde katsayılar eksi de olabilir: 3t − 7t gibi. Hatırlamak istersen buradan başla. Bir tur 8 soru.", "bitis": "Harika! Artı ve eksi sayılarla toplamayı hatırladın. Harfli terimler seni bekliyor."}, {"id": "harf", "botKonu": "u8k2", "once": "u8k2", "ad": "Harfli terimler"}, {"id": "carpma", "botKonu": "u8k3", "once": "u8k3", "ad": "Çarpma ve bölmede işaret (hatırlama)", "giris": "Bu beceriyi ilk dönem yapmıştık. Parantez açarken eksi sayılarla çarpacağız: −2 · (−x) gibi. Hatırlamak istersen buradan başla. Bir tur 8 soru.", "bitis": "Harika! Çarpmada işaret kuralını hatırladın. Parantez açma konusu seni bekliyor."},
   {"id": "soz", "botKonu": "u8k5", "once": "u8k5", "ad": "Sözden ifadeye"},
   {"id": "terazi", "botKonu": "u8k6", "once": "u8k6", "ad": "Terazi"},
-  {"id": "payda", "botKonu": "u8k7", "once": "u8k7", "ad": "Payda kapısı (hatırlama)", "giris": "Bu beceriyi ilk dönem yapmıştık. Kesirli denklemlerde ortak paydayı bulmak işimize yarayacak. Hatırlamak istersen buradan başla. Cevabını kutulara yaz. Bir tur 8 soru.", "bitis": "Harika! Ortak paydayı bulmayı hatırladın. Kesirli denklemler seni bekliyor."}, {"id": "carpma2", "botKonu": "u8k10", "once": "u8k10", "ad": "Çarpma ve bölmede işaret (hatırlama)", "giris": "Eşitsizlik çözerken eksi sayıyla çarpıp böleceğiz: 9 ÷ (−3) gibi. İşaret kuralını hatırlamak istersen buradan başla. Bir tur 8 soru.", "bitis": "Harika! Eksi sayıyla çarpmayı ve bölmeyi hatırladın. Eşitsizlik çözme konusu seni bekliyor."}],
+  {"id": "payda", "botKonu": "u8k7", "once": "u8k7", "ad": "Payda kapısı (hatırlama)", "giris": "Bu beceriyi ilk dönem yapmıştık. Kesirli denklemlerde ortak paydayı bulmak işimize yarayacak. Hatırlamak istersen buradan başla. Cevabını kutulara yaz. Bir tur 8 soru.", "bitis": "Harika! Ortak paydayı bulmayı hatırladın. Kesirli denklemler seni bekliyor."}, {"id": "carpma2", "botKonu": "u8k10", "once": "u8k10", "ad": "Çarpma ve bölmede işaret (hatırlama)", "giris": "Eşitsizlik çözerken eksi sayıyla çarpıp böleceğiz: 9 ÷ (−3) gibi. İşaret kuralını hatırlamak istersen buradan başla. Bir tur 8 soru.", "bitis": "Harika! Eksi sayıyla çarpmayı ve bölmeyi hatırladın. Eşitsizlik çözme konusu seni bekliyor."}, {"id": "us", "botKonu": "u9k1", "once": "u9k1", "ad": "Üslü ifadeler (hatırlama)", "giris": "Bu beceriyi ilk dönem yapmıştık. Dairenin alanında r² var: r · r demek. Hatırlamak istersen buradan başla, birinci seviye yeter. Bir tur 8 soru.", "bitis": "Harika! Karesini almayı hatırladın. Dairenin alanı seni bekliyor."}],
  "tekrarYok": true,
  "ogrenSade": true,
  "isinma": false,
@@ -470,7 +470,7 @@
        177
       ]
      ],
-     "hazir": false
+     "hazir": true
     },
     {
      "id": "u9k2",
@@ -482,7 +482,7 @@
        185
       ]
      ],
-     "hazir": false
+     "hazir": true
     },
     {
      "id": "u9k3",
@@ -494,7 +494,7 @@
        190
       ]
      ],
-     "hazir": false
+     "hazir": true
     },
     {
      "id": "u9k4",
@@ -510,7 +510,7 @@
        198
       ]
      ],
-     "hazir": false
+     "hazir": true
     },
     {
      "id": "u9k5",
@@ -526,7 +526,7 @@
        206
       ]
      ],
-     "hazir": false
+     "hazir": true
     }
    ]
   }

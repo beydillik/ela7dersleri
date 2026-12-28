@@ -1,0 +1,243 @@
+{
+ "id": "u9k1",
+ "unite": "9. Tema: Geometrik Nicelikler (2)",
+ "baslik": "Dairenin Alanı",
+ "sayfalar": "s. 174–177",
+ "giris": "Pizza, masa, madalya... Hepsi daire! Peki yuvarlak bir şeklin alanı nasıl bulunur? Daireyi kesip dikdörtgene çevireceğiz, sonra kuralı kendimiz çıkaracağız.",
+ "kavramlar": [
+  {
+   "ad": "Kes ve Diz",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M60.0,36.0 L60.0,12.0 A24,24 0 0 1 77.0,19.0 Z' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='1' stroke-linejoin='round'/><path d='M60.0,36.0 L77.0,19.0 A24,24 0 0 1 84.0,36.0 Z' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='1' stroke-linejoin='round'/><path d='M60.0,36.0 L84.0,36.0 A24,24 0 0 1 77.0,53.0 Z' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='1' stroke-linejoin='round'/><path d='M60.0,36.0 L77.0,53.0 A24,24 0 0 1 60.0,60.0 Z' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='1' stroke-linejoin='round'/><path d='M60.0,36.0 L60.0,60.0 A24,24 0 0 1 43.0,53.0 Z' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='1' stroke-linejoin='round'/><path d='M60.0,36.0 L43.0,53.0 A24,24 0 0 1 36.0,36.0 Z' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='1' stroke-linejoin='round'/><path d='M60.0,36.0 L36.0,36.0 A24,24 0 0 1 43.0,19.0 Z' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='1' stroke-linejoin='round'/><path d='M60.0,36.0 L43.0,19.0 A24,24 0 0 1 60.0,12.0 Z' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='1' stroke-linejoin='round'/><path d='M33.2,72.0 L42.4,94.2 A24,24 0 0 1 24.0,94.2 Z' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='1' stroke-linejoin='round'/><path d='M42.4,94.2 L33.2,72.0 A24,24 0 0 1 51.6,72.0 Z' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='1' stroke-linejoin='round'/><path d='M51.6,72.0 L60.7,94.2 A24,24 0 0 1 42.4,94.2 Z' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='1' stroke-linejoin='round'/><path d='M60.7,94.2 L51.6,72.0 A24,24 0 0 1 69.9,72.0 Z' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='1' stroke-linejoin='round'/><path d='M69.9,72.0 L79.1,94.2 A24,24 0 0 1 60.7,94.2 Z' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='1' stroke-linejoin='round'/><path d='M79.1,94.2 L69.9,72.0 A24,24 0 0 1 88.3,72.0 Z' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='1' stroke-linejoin='round'/><path d='M88.3,72.0 L97.5,94.2 A24,24 0 0 1 79.1,94.2 Z' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='1' stroke-linejoin='round'/><path d='M97.5,94.2 L88.3,72.0 A24,24 0 0 1 106.7,72.0 Z' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='1' stroke-linejoin='round'/><text x='60.0' y='113.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f2c14e'>alan aynı</text></svg>",
+   "aciklama": "Daireyi eş dilimlere kesip dilimleri bir yukarı, bir aşağı dizersek paralelkenara benzer bir şekil çıkar. Alan değişmez.",
+   "ek": "Dilimler çoğalıp inceldikçe şekil dikdörtgene yaklaşır. Alanını bildiğimiz bir şekle çevirmiş oluruz. (s. 174, 175)",
+   "akilda": "Şekil değişir, alan değişmez",
+   "soru": {
+    "soru": "Bir daireyi 8 dilime, eşini 32 dilime kesip dizdik. Hangisi dikdörtgene daha çok benzer?",
+    "secenekler": [
+     "8 dilimli olan",
+     "32 dilimli olan",
+     "İkisi de aynı ölçüde benzer."
+    ],
+    "dogru": 1,
+    "ipucu": "Dilimler inceldikçe alt ve üst kenara ne oluyordu?",
+    "aciklama": "Dilim sayısı arttıkça kenarlar düzleşir. (s. 174, 175)"
+   }
+  },
+  {
+   "ad": "Uzun ve Kısa Kenar",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='28' y='42' width='82' height='30' fill='#46527e'/><path d='M28,42 L110,42' stroke='#6fb3ff' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M28,72 L110,72' stroke='#ffa94d' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M28,42 L28,72' stroke='#57d68d' stroke-width='5' fill='none' stroke-linecap='round'/><text x='69.0' y='34.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#6fb3ff'>π · r</text><text x='16.0' y='62.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#57d68d'>r</text><text x='66.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f5f6fa'>yarım çember</text></svg>",
+   "aciklama": "Oluşan dikdörtgenin kısa kenarı yarıçaptır (r). Uzun kenarı çemberin uzunluğunun yarısıdır (π · r).",
+   "ek": "Çemberin yarısı üst kenara, yarısı alt kenara gider. 2 · π · r uzunluğunun yarısı π · r eder. (s. 175)",
+   "akilda": "Yarıçap ve yarım çember",
+   "soru": {
+    "soru": "Çevresi 60 cm olan bir daireyi çok ince dilimlere kesip dikdörtgen yaptık. Uzun kenar kaç cm olur?",
+    "secenekler": [
+     "60 cm",
+     "120 cm",
+     "30 cm"
+    ],
+    "dogru": 2,
+    "ipucu": "Çemberin tamamı mı tek kenara gidiyor?",
+    "aciklama": "Çember iki uzun kenara paylaşılır: 60 ÷ 2 = 30 cm. (s. 175)"
+   }
+  },
+  {
+   "ad": "Dairenin Alanı",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='60' cy='42' r='28' fill='#46527e' fill-opacity='1' stroke='#1b2340' stroke-width='3'/><path d='M60,42 L88,42' stroke='#57d68d' stroke-width='4' fill='none' stroke-linecap='round'/><text x='73.0' y='36.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#57d68d'>r</text><text x='60.0' y='102.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='26' fill='#f2c14e'>π · r²</text></svg>",
+   "aciklama": "Dairenin alanı, π sayısı ile yarıçapın karesinin çarpımıdır: π · r².",
+   "ek": "r² demek r · r demektir. Yarıçap 7 cm ve π = 3 ise alan 3 · 7 · 7 = 147 cm² olur. (s. 176)",
+   "akilda": "π çarpı r kare",
+   "soru": {
+    "soru": "Yarıçapı 9 cm olan dairenin alanı kaç cm²? (π = 3)",
+    "cevap": "243",
+    "ipucu": "r² için 9'u kendisiyle çarp.",
+    "aciklama": "3 · 9 · 9 = 3 · 81 = 243 cm². (s. 176)",
+    "birim": "cm²",
+    "yardim": {
+     "adimlar": [
+      "Önce 9 · 9 kaç eder?",
+      "Çıkan sayıyı 3 ile çarp."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Çap Verilirse",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='60' cy='40' r='28' fill='#46527e' fill-opacity='1' stroke='#1b2340' stroke-width='3'/><path d='M32,40 L88,40' stroke='#ffa94d' stroke-width='5' fill='none' stroke-linecap='round'/><text x='60.0' y='33.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#ffa94d'>çap</text><text x='60.0' y='90.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='16' fill='#f5f6fa'>çap ÷ 2 = r</text><text x='60.0' y='110.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#f2c14e'>önce bunu yap</text></svg>",
+   "aciklama": "Alan kuralında yarıçap var. Soruda çap verildiyse önce çapı 2'ye böl.",
+   "ek": "Çapı 18 cm olan dairenin yarıçapı 9 cm olur. Kurala 9 yazılır, 18 yazılmaz. (s. 176)",
+   "akilda": "Önce yarısını al",
+   "soru": {
+    "soru": "Çapı 16 cm olan dairenin alanı hangi işlemle bulunur? (π = 3)",
+    "secenekler": [
+     "3 · 8 · 8",
+     "3 · 16 · 16",
+     "3 · 16"
+    ],
+    "dogru": 0,
+    "ipucu": "16 sayısı çemberi boydan boya geçen uzunluk. Kurala hangisi yazılır?",
+    "aciklama": "Yarıçap 16 ÷ 2 = 8 cm. Alan 3 · 8 · 8 = 192 cm². (s. 176)"
+   }
+  },
+  {
+   "ad": "Alandan Yarıçapa",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60.0' y='34.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f5f6fa'>3 · r · r</text><text x='60.0' y='62.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#ffa94d'>÷ 3</text><text x='60.0' y='96.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#f2c14e'>r · r = ?</text></svg>",
+   "aciklama": "Alan verilip yarıçap sorulursa geriye git: Alanı 3'e böl (π = 3 ise), çıkan sayı r · r olur.",
+   "ek": "Alan 147 cm² ise 147 ÷ 3 = 49 olur. 7 · 7 = 49, demek ki yarıçap 7 cm. (s. 176)",
+   "akilda": "Önce böl, sonra: hangi sayının karesi?",
+   "soru": {
+    "soru": "Alanı 108 cm² olan dairenin yarıçapı kaç cm? (π = 3)",
+    "cevap": "6",
+    "ipucu": "Önce 3 ile çarpmayı geri al.",
+    "aciklama": "108 ÷ 3 = 36 ve 6 · 6 = 36. Yarıçap 6 cm. (s. 176)",
+    "birim": "cm",
+    "yardim": {
+     "adimlar": [
+      "108'i 3'e böl.",
+      "Hangi sayı kendisiyle çarpılınca bunu verir?"
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Yarıçap 2 Katına Çıkarsa",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='28' cy='54' r='14' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='3'/><circle cx='80' cy='54' r='28' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='3'/><text x='28.0' y='32.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>r</text><text x='80.0' y='20.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>2r</text><text x='60.0' y='108.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#f2c14e'>alan 2 kat değil!</text></svg>",
+   "aciklama": "Yarıçap 2 katına çıkarsa alan 4 katına çıkar. Çünkü yarıçap kendisiyle çarpılıyor.",
+   "ek": "Yarıçap 2 cm ise alan 3 · 4 = 12 cm². Yarıçap 4 cm ise alan 3 · 16 = 48 cm². 48 sayısı 12'nin 4 katıdır. (s. 176'daki kuraldan)",
+   "akilda": "2 kat · 2 kat = 4 kat",
+   "soru": {
+    "soru": "Küçük pizzanın alanı 300 cm². Büyük pizzanın yarıçapı, küçüğünkinin 2 katı. Büyük pizzanın alanı kaç cm²?",
+    "secenekler": [
+     "600 cm²",
+     "1200 cm²",
+     "900 cm²"
+    ],
+    "dogru": 1,
+    "ipucu": "Yarıçap kurala kaç kere yazılıyor?",
+    "aciklama": "Alan 4 katına çıkar: 4 · 300 = 1200 cm². (s. 176'daki kuraldan)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "Daireyi dilimleyip dizince alanı değişmez.",
+  "Dairenin alanı = π · r².",
+  "Soruda çap verilirse önce 2'ye böl, yarıçapı bul.",
+  "Alandan yarıçapa giderken önce π sayısına (3'e) böl, sonra karesi bu olan sayıyı bul.",
+  "Yarıçap 2 katına çıkarsa alan 4 katına çıkar.",
+  "Alan cm² ile, çemberin uzunluğu cm ile yazılır."
+ ],
+ "sorular": [
+  {
+   "soru": "Görseldeki dairenin çapı 26 cm. Alanı kaç cm²? (π = 3)",
+   "cevap": "507",
+   "ipucu": "Turuncu çizgi çap mı, yarıçap mı?",
+   "aciklama": "Yarıçap 26 ÷ 2 = 13 cm. Alan 3 · 13 · 13 = 507 cm². (s. 176)",
+   "kavram": "Çap Verilirse",
+   "birim": "cm²",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Çapı 26 cm olan daire'><rect width='300' height='180' rx='16' fill='#1b2340'/><circle cx='150' cy='90' r='68' fill='#46527e' fill-opacity='1' stroke='#1b2340' stroke-width='3'/><path d='M82,90 L218,90' stroke='#ffa94d' stroke-width='5' fill='none' stroke-linecap='round'/><text x='150.0' y='80.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='21' fill='#f5f6fa'>26 cm</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "Yarıçapı bul.",
+     "Yarıçapı kendisiyle, sonra 3 ile çarp."
+    ]
+   }
+  },
+  {
+   "soru": "Yarıçapı 5 cm olan daire için iki işlem yapıldı: 2 · 3 · 5 ve 3 · 5 · 5. Hangisi alanı verir?",
+   "secenekler": [
+    "2 · 3 · 5 = 30",
+    "3 · 5 · 5 = 75",
+    "İkisi de alanı verir."
+   ],
+   "dogru": 1,
+   "ipucu": "Alan kuralında yarıçap kaç kere çarpılıyor?",
+   "aciklama": "2 · 3 · 5 çemberin uzunluğudur (30 cm). Alan 3 · 5 · 5 = 75 cm². (s. 175, 176)",
+   "kavram": "Dairenin Alanı"
+  },
+  {
+   "soru": "Pergelin iğnesi ile kalemi arasındaki uzaklık 11 cm. Pergelle çizilen dairenin alanı kaç cm²? (π = 3)",
+   "cevap": "363",
+   "ipucu": "İğne merkezde, kalem çemberde. Aradaki uzaklık nedir?",
+   "aciklama": "Bu uzaklık yarıçaptır: 3 · 11 · 11 = 363 cm². (s. 176)",
+   "kavram": "Dairenin Alanı",
+   "birim": "cm²",
+   "yardim": {
+    "adimlar": [
+     "İğne ile kalem arası çap mı, yarıçap mı?",
+     "11 · 11 = 121 eder. Bir adım kaldı."
+    ]
+   }
+  },
+  {
+   "soru": "Çok ince dilimlerle dikdörtgene çevrilen dairenin yarıçapı 4 cm. Dikdörtgenin kenarları kaç cm? (π = 3)",
+   "secenekler": [
+    "4 cm ve 24 cm",
+    "8 cm ve 12 cm",
+    "4 cm ve 12 cm"
+   ],
+   "dogru": 2,
+   "ipucu": "Kısa kenar yarıçap. Uzun kenar, çemberin yarısı.",
+   "aciklama": "Kısa kenar 4 cm, uzun kenar 3 · 4 = 12 cm. (s. 175)",
+   "kavram": "Uzun ve Kısa Kenar"
+  },
+  {
+   "soru": "Alanı 27 cm² olan dairenin çapı kaç cm? (π = 3)",
+   "cevap": "6",
+   "ipucu": "Önce yarıçapı bul. Soru çapı soruyor, dikkat!",
+   "aciklama": "27 ÷ 3 = 9 ve 3 · 3 = 9. Yarıçap 3 cm, çap 6 cm. (s. 176)",
+   "kavram": "Alandan Yarıçapa",
+   "birim": "cm",
+   "yardim": {
+    "adimlar": [
+     "27'yi 3'e böl. Hangi sayının karesi?",
+     "Bulduğun yarıçap. Çapa nasıl geçersin?"
+    ]
+   }
+  },
+  {
+   "soru": "Deniz bir daireyi 12 dilime kesti, dilimleri yan yana dizdi. “Şekil uzadı, alan büyüdü.” dedi. Haklı mı?",
+   "secenekler": [
+    "Haklı değil, parça eklenmedi.",
+    "Haklı, uzayan şekil büyür.",
+    "Haklı değil, alan küçüldü."
+   ],
+   "dogru": 0,
+   "ipucu": "Kâğıdın bir parçası atıldı mı ya da yeni parça geldi mi?",
+   "aciklama": "Aynı parçalar yer değiştirdi. Alan aynı kaldı. (s. 174)",
+   "kavram": "Kes ve Diz"
+  },
+  {
+   "soru": "Bir dairenin yarıçapı 3 katına çıkıyor. Alanı kaç katına çıkar?",
+   "secenekler": [
+    "3 katına",
+    "6 katına",
+    "9 katına"
+   ],
+   "dogru": 2,
+   "ipucu": "Yarıçapı 1 cm ve 3 cm olan daireleri karşılaştır.",
+   "aciklama": "3 · 1 · 1 = 3 ve 3 · 3 · 3 = 27. 27 ÷ 3 = 9 kat. (s. 176'daki kuraldan)",
+   "kavram": "Yarıçap 2 Katına Çıkarsa"
+  },
+  {
+   "soru": "Yarıçapı 4 cm olan daire ile kenarları 6 cm ve 8 cm olan dikdörtgen var. Alanları için hangisi doğrudur? (π = 3)",
+   "secenekler": [
+    "Dairenin alanı büyüktür.",
+    "Alanları eşittir.",
+    "Dikdörtgenin alanı büyüktür."
+   ],
+   "dogru": 1,
+   "ipucu": "İki alanı da ayrı ayrı hesapla.",
+   "aciklama": "Daire 3 · 4 · 4 = 48 cm², dikdörtgen 6 · 8 = 48 cm². (s. 177)",
+   "kavram": "Dairenin Alanı"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

@@ -1,0 +1,244 @@
+{
+ "id": "u9k4",
+ "unite": "9. Tema: Geometrik Nicelikler (2)",
+ "baslik": "Yamuğun Alanı",
+ "sayfalar": "s. 191–195, 198",
+ "giris": "Yamuğun iki kenarı paralel ama uzunlukları farklı olabilir. Hangisini taban alacağız? İkisini de! Aynı yamuktan bir tane daha alınca iş çok kolaylaşıyor.",
+ "kavramlar": [
+  {
+   "ad": "Paralel Kenarlar ve Yükseklik",
+   "renk": "#1d8f80",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='16.0,78.0 104.0,78.0 82.0,32.0 38.0,32.0' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><path d='M16,78 L104,78' stroke='#f2c14e' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M38,32 L82,32' stroke='#f2c14e' stroke-width='5' fill='none' stroke-linecap='round'/><path d='M52,32 L52,78' stroke='#57d68d' stroke-width='4' fill='none' stroke-linecap='round'/><text x='60.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f2c14e'>sarılar paralel</text></svg>",
+   "aciklama": "Yamuk, karşılıklı kenar çiftlerinden en az biri paralel olan dörtgendir. Paralel kenarların arasındaki dik uzaklık yüksekliktir.",
+   "ek": "Eğik kenar yükseklik değildir. Yükseklik, paralel kenarlara dik çizilir. (s. 191, 193, 194)",
+   "akilda": "Yükseklik dik iner",
+   "soru": {
+    "soru": "Bir yamukta alt kenar 11 cm, üst kenar 6 cm. Yan kenarlardan biri 4 cm ve alt kenara dik. Öteki yan kenar eğik. Yükseklik kaç cm?",
+    "secenekler": [
+     "6 cm",
+     "4 cm",
+     "11 cm"
+    ],
+    "dogru": 1,
+    "ipucu": "Alt kenardan üst kenara dik çıkan çizgiyi ara.",
+    "aciklama": "Dik yan kenar, paralel kenarların arasındaki uzaklıktır: 4 cm. (s. 193)"
+   }
+  },
+  {
+   "ad": "İki Eş Yamuk",
+   "renk": "#2364c7",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='10.0,70.0 64.0,70.0 52.0,38.0 20.0,38.0' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><polygon points='64.0,70.0 96.0,70.0 106.0,38.0 52.0,38.0' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><text x='60.0' y='100.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f2c14e'>paralelkenar</text></svg>",
+   "aciklama": "Bir yamuğun eşini ters çevirip yanına koyarsan paralelkenar olur. Yamuğun alanı bu paralelkenarın yarısıdır.",
+   "ek": "Paralelkenarın tabanı, yamuğun iki paralel kenarının toplamı kadardır. Yüksekliği aynı kalır. (s. 192)",
+   "akilda": "Eşini ekle, yarısını al",
+   "soru": {
+    "soru": "Paralel kenarları 3 cm ve 8 cm olan iki eş yamuk birleşip paralelkenar oldu. Paralelkenarın tabanı kaç cm?",
+    "cevap": "11",
+    "ipucu": "Birinin alt kenarı ile ötekinin üst kenarı yan yana geldi.",
+    "aciklama": "3 + 8 = 11 cm. (s. 192)",
+    "birim": "cm",
+    "yardim": {
+     "adimlar": [
+      "Tabanda iki parça var.",
+      "Uzun kenar ile kısa kenarı yan yana koy."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Yamuğun Alanı",
+   "renk": "#d9661f",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='26.0,58.0 94.0,58.0 78.0,22.0 42.0,22.0' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><text x='60.0' y='17.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f2c14e'>b</text><text x='60.0' y='74.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='13' fill='#f2c14e'>a</text><path d='M50,22 L50,58' stroke='#57d68d' stroke-width='3' fill='none' stroke-linecap='round'/><text x='60.0' y='46.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#1b2340'>h</text><text x='60.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='14' fill='#f5f6fa'>(a + b) · h ÷ 2</text></svg>",
+   "aciklama": "Paralel kenarları topla, yükseklikle çarp, 2'ye böl: (a + b) · h ÷ 2.",
+   "ek": "a ile b paralel kenarlar, h yüksekliktir. a = 9, b = 3, h = 4 ise 12 · 4 = 48, 48 ÷ 2 = 24 olur. (s. 193)",
+   "akilda": "Topla, çarp, 2'ye böl",
+   "soru": {
+    "soru": "Paralel kenarları 7 cm ve 15 cm, yüksekliği 10 cm olan yamuğun alanı kaç cm²?",
+    "cevap": "110",
+    "ipucu": "Üç adımı sırayla yap.",
+    "aciklama": "7 + 15 = 22, 22 · 10 = 220, 220 ÷ 2 = 110 cm². (s. 194)",
+    "birim": "cm²",
+    "yardim": {
+     "adimlar": [
+      "Paralel kenarları topla.",
+      "10 ile çarp. Son adım kaldı: yarısını al."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "İki Üçgene Ayır",
+   "renk": "#c2255c",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='14.0,74.0 106.0,74.0 84.0,28.0' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><polygon points='14.0,74.0 84.0,28.0 36.0,28.0' fill='#ffa94d' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><text x='60.0' y='104.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f2c14e'>topla</text></svg>",
+   "aciklama": "Yamuğun bir köşegenini çizersen iki üçgen olur. Üçgenlerin alanlarını toplarsan yamuğun alanını bulursun.",
+   "ek": "Üçgenlerin tabanları yamuğun paralel kenarlarıdır. İkisinin yüksekliği de yamuğun yüksekliğidir. (s. 192)",
+   "akilda": "İki üçgenin toplamı",
+   "soru": {
+    "soru": "Paralel kenarları 5 cm ve 9 cm, yüksekliği 6 cm olan yamuk köşegeniyle iki üçgene ayrıldı. Tabanı 5 cm olan üçgenin alanı kaç cm²?",
+    "secenekler": [
+     "30 cm²",
+     "27 cm²",
+     "15 cm²"
+    ],
+    "dogru": 2,
+    "ipucu": "Üçgenin alanında taban ile yüksekliği çarptıktan sonra ne yaparız?",
+    "aciklama": "5 · 6 ÷ 2 = 15 cm². (s. 192)"
+   }
+  },
+  {
+   "ad": "Kayıp Yükseklik",
+   "renk": "#2f9e44",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='16.0,66.0 104.0,66.0 82.0,24.0 38.0,24.0' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><path d='M60,24 L60,66' stroke='#57d68d' stroke-width='4' fill='none' stroke-linecap='round'/><text x='74.0' y='52.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='20' fill='#1b2340'>?</text><text x='60.0' y='96.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='15' fill='#f5f6fa'>alan · 2</text><text x='60.0' y='112.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='12' fill='#f5f6fa'>sonra böl</text></svg>",
+   "aciklama": "Alan ve paralel kenarlar verilirse alanı 2 ile çarp, paralel kenarların toplamına böl.",
+   "ek": "Alan 40 cm², paralel kenarlar 4 ve 6 cm ise 80 ÷ 10 = 8 cm olur. (s. 193'teki kuraldan)",
+   "akilda": "2 ile çarp, toplama böl",
+   "soru": {
+    "soru": "Alanı 54 cm², paralel kenarları 5 cm ve 7 cm olan yamuğun yüksekliği kaç cm?",
+    "cevap": "9",
+    "ipucu": "Son adımdan geriye doğru git.",
+    "aciklama": "54 · 2 = 108, 5 + 7 = 12, 108 ÷ 12 = 9 cm. (s. 193'teki kuraldan)",
+    "birim": "cm",
+    "yardim": {
+     "adimlar": [
+      "54 · 2 kaç eder?",
+      "Bunu paralel kenarların toplamına böl."
+     ]
+    }
+   }
+  },
+  {
+   "ad": "Özel Yamuklar",
+   "renk": "#7048c8",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><polygon points='12.0,46.0 46.0,46.0 58.0,20.0 24.0,20.0' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><rect x='72' y='20' width='28' height='28' fill='#ffa94d'/><rect x='16' y='60' width='44' height='24' fill='#57d68d'/><polygon points='88.0,57.0 106.0,72.0 88.0,87.0 70.0,72.0' fill='#f2c14e' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><text x='60.0' y='108.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='11' fill='#f5f6fa'>paralel kenar var</text></svg>",
+   "aciklama": "Paralelkenar, dikdörtgen, eşkenar dörtgen ve karede de paralel kenarlar var. Bunlar özel birer yamuktur. Yamuk kuralı onlarda da çalışır.",
+   "ek": "Kenarları 6 cm ve 3 cm olan dikdörtgen: (6 + 6) · 3 ÷ 2 = 18. Bildiğimiz yolla da 6 · 3 = 18 cm². (s. 194)",
+   "akilda": "Kural onlarda da çalışır",
+   "soru": {
+    "soru": "Hangi şekil yamuk sayılmaz?",
+    "secenekler": [
+     "Kare",
+     "Paralelkenar",
+     "Üçgen"
+    ],
+    "dogru": 2,
+    "ipucu": "Yamuk bir dörtgendir ve paralel kenarları vardır.",
+    "aciklama": "Üçgenin üç kenarı var, dörtgen değildir. (s. 194)"
+   }
+  }
+ ],
+ "akildaKalsin": [
+  "İki eş yamuk bir paralelkenar yapar.",
+  "Paralel kenarları topla, yükseklikle çarp, 2'ye böl.",
+  "Bir köşegen, yamuğu iki üçgene ayırır.",
+  "Yükseklik için alanı 2 ile çarp, paralel kenarların toplamına böl.",
+  "Eğik kenar yükseklik değildir."
+ ],
+ "sorular": [
+  {
+   "soru": "Görseldeki yamuğun alanı kaç cm²?",
+   "cevap": "64",
+   "ipucu": "Dört uzunluk var, üçü gerekiyor. Yüksekliği bul: Hangi kenar dik?",
+   "aciklama": "(6 + 10) · 8 = 128, 128 ÷ 2 = 64 cm². 8,9 cm eğik kenardır, kullanılmaz. (s. 193, 198)",
+   "kavram": "Yamuğun Alanı",
+   "birim": "cm²",
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Dik yamuk: paralel kenarlar 6 cm ve 10 cm, dik kenar 8 cm, eğik kenar verilmiş'><rect width='300' height='180' rx='16' fill='#1b2340'/><polygon points='70.0,150.0 220.0,150.0 160.0,30.0 70.0,30.0' fill='#6fb3ff' fill-opacity='1' stroke='#1b2340' stroke-width='2.4' stroke-linejoin='round'/><path d='M83,150 V137 H70' stroke='#f2c14e' stroke-width='2.4' fill='none'/><text x='115.0' y='22.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f5f6fa'>6 cm</text><text x='145.0' y='171.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f5f6fa'>10 cm</text><text x='38.0' y='96.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f5f6fa'>8 cm</text><text x='228.0' y='88.0' text-anchor='middle' font-family='Lexend, Baloo 2, sans-serif' font-weight='800' font-size='18' fill='#f5f6fa'>8,9 cm</text></svg>",
+   "yardim": {
+    "adimlar": [
+     "Paralel kenarlar üstte ve altta.",
+     "Topla, dik kenarla çarp, yarısını al."
+    ]
+   }
+  },
+  {
+   "soru": "Hacer yamuğun eşini ters çevirip yanına koydu. Paralelkenarın alanı 90 cm² çıktı. Yamuğun alanı kaç cm²?",
+   "secenekler": [
+    "45 cm²",
+    "90 cm²",
+    "180 cm²"
+   ],
+   "dogru": 0,
+   "ipucu": "Paralelkenar kaç yamuktan oluşuyor?",
+   "aciklama": "90 ÷ 2 = 45 cm². (s. 192)",
+   "kavram": "İki Eş Yamuk"
+  },
+  {
+   "soru": "Paralel kenarları 11 cm ve 13 cm, yüksekliği 8 cm olan yamuk için hangi işlem doğrudur?",
+   "secenekler": [
+    "11 + 13 · 8 ÷ 2",
+    "(11 + 13) · 8 ÷ 2",
+    "11 · 13 · 8 ÷ 2"
+   ],
+   "dogru": 1,
+   "ipucu": "Önce hangi işlem yapılmalı? Onu ne gösterir?",
+   "aciklama": "Toplama önce yapılmalı, bu yüzden parantez gerekir: 24 · 8 ÷ 2 = 96 cm². (s. 193, 198)",
+   "kavram": "Yamuğun Alanı"
+  },
+  {
+   "soru": "Kümesin tabanı yamuk: Paralel kenarları 3 m ve 5 m, yüksekliği 4 m. Her kaz için 1 m² gerekiyor. En çok kaç kaz sığar?",
+   "cevap": "16",
+   "ipucu": "Önce tabanın alanını bul.",
+   "aciklama": "(3 + 5) · 4 ÷ 2 = 16 m². 16 kaz sığar. (s. 199)",
+   "kavram": "Yamuğun Alanı",
+   "birim": "kaz",
+   "yardim": {
+    "adimlar": [
+     "Paralel kenarları topla, yükseklikle çarp.",
+     "Yarısını al. Her metrekareye bir kaz düşer."
+    ]
+   }
+  },
+  {
+   "soru": "Yamuğun yüksekliği hangisidir?",
+   "secenekler": [
+    "En uzun kenarı",
+    "Eğik kenarlardan biri",
+    "Paralel kenarların arasındaki dik uzaklık"
+   ],
+   "dogru": 2,
+   "ipucu": "Boyunu ölçtürürken cetvel nasıl durur?",
+   "aciklama": "Yükseklik paralel kenarlara diktir. (s. 193)",
+   "kavram": "Paralel Kenarlar ve Yükseklik"
+  },
+  {
+   "soru": "Yamuk köşegeniyle iki üçgene ayrıldı. Üçgenlerin tabanları 4 cm ve 12 cm, ikisinin de yüksekliği 5 cm. Yamuğun alanı kaç cm²?",
+   "cevap": "40",
+   "ipucu": "İki üçgenin alanını ayrı ayrı bul.",
+   "aciklama": "4 · 5 ÷ 2 = 10 ve 12 · 5 ÷ 2 = 30. Toplam 40 cm². (s. 192)",
+   "kavram": "İki Üçgene Ayır",
+   "birim": "cm²",
+   "yardim": {
+    "adimlar": [
+     "Üçgenin alanı: taban çarpı yükseklik, sonra yarısı.",
+     "İki alanı topla."
+    ]
+   }
+  },
+  {
+   "soru": "Alanı 72 cm², paralel kenarları 8 cm ve 10 cm olan yamuğun yüksekliği kaç cm?",
+   "secenekler": [
+    "4 cm",
+    "8 cm",
+    "18 cm"
+   ],
+   "dogru": 1,
+   "ipucu": "2'ye bölmeyi geri almayı unutma.",
+   "aciklama": "72 · 2 = 144, 8 + 10 = 18, 144 ÷ 18 = 8 cm. (s. 193'teki kuraldan)",
+   "kavram": "Kayıp Yükseklik"
+  },
+  {
+   "soru": "Tabanı 12 cm, yüksekliği 5 cm olan paralelkenarda yamuk kuralını kullanırsak hangisini yazarız?",
+   "secenekler": [
+    "(12 + 12) · 5 ÷ 2",
+    "(12 + 5) · 5 ÷ 2",
+    "(12 + 5) · 12 ÷ 2"
+   ],
+   "dogru": 0,
+   "ipucu": "Paralelkenarda karşılıklı kenarlar eşittir.",
+   "aciklama": "Paralel kenarların ikisi de 12 cm: 24 · 5 ÷ 2 = 60 cm². 12 · 5 de 60 eder. (s. 194)",
+   "kavram": "Özel Yamuklar"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
