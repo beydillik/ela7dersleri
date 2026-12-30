@@ -130,3 +130,10 @@ Kemal taslakta Fen u3k1 testini denedi: son 2 soru (metinli) hâlâ "sorunun kal
 - Uygulandığı yer: fen1, tr1, mat1, sos1, ing1, own1'in dikkat paketli 72 konusu. Paketsiz konular (bil1, din1 ve diğer derslerin eski konuları) Kemal'in kararıyla kapsam dışı: onlarda soru eskisi gibi düz.
 - İçinde `<b>` ya da `[[ ]]` olan sorularda vurgu yok (düz görünür). `{{İngilizce}}` parçaları tek blok kalır, vurgu Türkçe soru kısmına düşer.
 - Test'te `ne` verisi olmayan sorularda sorunun kalbine dokunma adımı sürüyor; `ne` + ikiz verisi ünite ünite yazılıyor (fen1 u3k1–u3k2 `pilot.py`; fen1 u3k3–u3k10 `pilot_u3.py`, 12 Kasım 2026: 105 soruda `ne`, 29 ikiz çift, 30 yeni soru; üretici klasördeki bütün `.py` dosyalarını birleştirir). İkiz eşinin cevabı çeldiricilerden birinde bulunsun (yoksa ayırt etme ölçülmez); ipucu eşin cevabını söylemesin (ikizler karışık sırayla gelir).
+
+## Yazılıya Hazırlık · Matematik 2. yazılı (30 Aralık 2026; skill'e taşınacak)
+- `mat1` d1y2 (`#yazili2`, Senaryo 3, 7 soru): MEB örnek sorusu yok → `soruBaslik: "Örnek Sorular"`, `soruEtiket: "Soru"`; sorular kitaptaki soru kalıplarından yeni sayılarla. Senaryo: MAT.7.4.2 (2), 7.4.4 (1), 7.4.5 (1), 7.4.6 (1), 7.6.1 (2).
+- Kemal'in amacı: Ela önce denesin, bir şey yazsın, çözemezse de puan alsın → her Hatırla kartının son maddesi **"Takılırsan bunu yaz"**; anahtarların ilki çoğunlukla formül ya da ilk işlem.
+- Kazanımda isteğe bağlı `izle: [{konu, ad}]` → Hatırla kartının başında "🎬 Önce izle: …" (yeni sekmede `#<konu>/hizli`). Yeni animasyon üretmeden var olan İzle kullanılır.
+- `soruBaslik` varsa Konu Tekrarı ve prova köprüsü metinleri "MEB" demez (`yzSoruKucuk`).
+- Çizimler `cizim_mat.py`: `kutu_svg`, `acinim_svg`, `iki_kup_svg`, `cizgi_grafik`, `dereceli_svg`, `h_*`.

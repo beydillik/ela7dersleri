@@ -215,3 +215,160 @@ def h_sirala():
         s += f"<circle cx='{x(v):.1f}' cy='80' r='5' fill='{C['sifir']}'/>" + kesir(x(v) + dx, 40, t, 12)
     s += yazi(220, 134, "Sola gittikçe küçülür · negatiflerde mutlak değeri büyük olan küçük", 11, C["soluk"], 500)
     return svg(440, 146, s, "Sayı doğrusunda soldaki sayı daha küçüktür")
+
+
+# =====================================================================
+# 2. yazılı (d1y2): prizma, açınım, su kabı, çizgi grafiği. Renk kodu: ön/arka = turuncu, yan = mavi, alt/üst = altın.
+# =====================================================================
+def _kutu(x, y, g, h, d, su=None, ust=True, kesik=False):
+    """Eğik kutu: (x, y) ön yüzün sol üst köşesi, g genişlik, h yükseklik, d derinlik (px). su: su yüksekliği (px)."""
+    e, k = d * .7, d * .5
+    s = (f"<polygon points='{x + g},{y} {x + g + e:.1f},{y - k:.1f} {x + g + e:.1f},{y + h - k:.1f} {x + g},{y + h}' fill='{C['neg']}' fill-opacity='.45' stroke='{C['yazi']}' stroke-width='1.6'/>"
+         f"<polygon points='{x},{y} {x + e:.1f},{y - k:.1f} {x + g + e:.1f},{y - k:.1f} {x + g},{y}' fill='{C['sifir']}' fill-opacity='{.5 if ust else .06}' stroke='{C['yazi']}' stroke-width='1.6'/>"
+         f"<rect x='{x}' y='{y}' width='{g}' height='{h}' fill='{C['pos']}' fill-opacity='{.5 if su is None else .1}' stroke='{C['yazi']}' stroke-width='1.6'/>")
+    if su is not None: s += f"<rect x='{x + 1}' y='{y + h - su}' width='{g - 2}' height='{su - 1}' fill='#3b82f6' fill-opacity='.6'/>"
+    if kesik: s += f"<path d='M{x} {y + h / 2} H{x + g} l{e:.1f} {-k:.1f}' fill='none' stroke='{C['kirmizi']}' stroke-width='2.4' stroke-dasharray='6 4'/>"
+    return s
+
+
+def kutu_svg(a, b, c, g=150, h=80, d=70, etiket="Dikdörtgenler prizması", su=None, ust=True, kesik=False, su_yazi=None, alt=None):
+    """a: ön alt ayrıt, b: derinlik, c: yükseklik etiketi (yazı)."""
+    e, k = d * .7, d * .5
+    x, y = (340 - g - e) / 2, 16 + k
+    s = _kutu(x, y, g, h, d, su, ust, kesik)
+    s += (yazi(x + g / 2, y + h + 18, a, 13, C["pos"], 700) + yazi(round(x + g + e / 2 + 8, 1), round(y + h - k / 2 + 15, 1), b, 13, C["neg"], 700, "start")
+          + yazi(x - 8, y + h / 2 + 4, c, 13, C["sifir"], 700, "end"))
+    if su_yazi: s += yazi(x + g / 2, y + h - su / 2 + 5, su_yazi, 12, C["yazi"], 700)
+    if alt: s += yazi(170, y + h + 40, alt, 11, C["soluk"], 500)
+    return svg(340, round(y + h + (50 if alt else 30)), s, etiket)
+
+
+def iki_kup_svg(ayrit, etiket="İki eş küp", b=70, d=50):
+    s = ""
+    for x in (40, 195): s += _kutu(x, 40, b, b, d) + yazi(x + b / 2, 40 + b + 18, ayrit, 13, C["pos"], 700)
+    return svg(340, 142, s, etiket)
+
+
+def acinim(x, y, a, b, c, ya="", yb="", yc="", ad=True):
+    """Haç açınımı. a: genişlik, b: derinlik, c: yükseklik (px). Sıra (yukarıdan): arka, üst, ön, alt; ön yüzün yanlarında yan yüzler."""
+    renk = {"o": C["pos"], "u": C["sifir"], "y": C["neg"]}
+    p = [(x + c, y, a, c, "o", "arka"), (x + c, y + c, a, b, "u", "üst"), (x + c, y + c + b, a, c, "o", "ön"), (x + c, y + 2 * c + b, a, b, "u", "alt"),
+         (x, y + c, c, b, "y", "yan"), (x + c + a, y + c, c, b, "y", "yan")]
+    s = ""
+    for X, Yy, g, h, r, t in p:
+        s += f"<rect x='{X}' y='{Yy}' width='{g}' height='{h}' fill='{renk[r]}' fill-opacity='.45' stroke='{C['yazi']}' stroke-width='1.5'/>"
+        if ad: s += yazi(X + g / 2, Yy + h / 2 + 4, t, 11)
+    if ya: s += yazi(x + c + a / 2, y + 2 * (b + c) + 15, ya, 12, C["pos"], 700)
+    if yb: s += yazi(x - 6, y + c + b / 2 + 4, yb, 12, C["neg"], 700, "end")
+    if yc: s += yazi(x + c - 6, y + c / 2 + 4, yc, 12, C["sifir"], 700, "end")
+    return s
+
+
+def acinim_svg(a, b, c, ya, yb, yc, etiket="Prizmanın açınımı", ad=True):
+    g = a + 2 * c
+    return svg(340, 2 * (b + c) + 32, acinim((340 - g) / 2, 8, a, b, c, ya, yb, yc, ad), etiket)
+
+
+def cizgi_grafik(xs, ys, alt, ust, adim, x_ad="", y_ad="", baslik="", w=340, etiket="Çizgi grafiği"):
+    """xs: yatay etiketler, ys: değerler; dikey eksen alt–ust, adim aralıklı çizgiler. Değerler noktanın üstünde yazar."""
+    x0, x1, y0, y1 = 44, w - 22, 178, 46
+    X = lambda i: x0 + 24 + (x1 - x0 - 44) * i / max(1, len(xs) - 1)
+    Yy = lambda v: y0 - (y0 - y1) * (v - alt) / (ust - alt)
+    s = yazi(w / 2, 16, baslik, 12, C["yazi"], 700) + yazi(x0 - 30, 34, y_ad, 11, C["soluk"], 500, "start")
+    v = alt
+    while v <= ust:
+        s += f"<line x1='{x0}' y1='{Yy(v):.1f}' x2='{x1}' y2='{Yy(v):.1f}' stroke='{C['cizgi']}' stroke-width='.8'/>" + yazi(x0 - 6, round(Yy(v) + 4, 1), v, 11, C["soluk"], 500, "end"); v += adim
+    s += f"<path d='M{x0} {y1 - 6} V{y0} H{x1}' fill='none' stroke='{C['yazi']}' stroke-width='1.6'/>"
+    s += "<polyline points='" + " ".join(f"{X(i):.1f},{Yy(q):.1f}" for i, q in enumerate(ys)) + f"' fill='none' stroke='{C['pos']}' stroke-width='2.6'/>"
+    for i, q in enumerate(ys):
+        s += f"<circle cx='{X(i):.1f}' cy='{Yy(q):.1f}' r='4' fill='{C['sifir']}'/>" + yazi(round(X(i), 1), round(Yy(q) - 9, 1), str(q).replace(".", ","), 12, C["yazi"], 700) + yazi(round(X(i), 1), y0 + 17, xs[i], 11)
+    s += yazi(x1, y0 + 34, x_ad, 11, C["soluk"], 500, "end")
+    return svg(w, 220, s, etiket)
+
+
+def dereceli_svg(once, sonra, cisim="taş", ust=1000, etiket="Dereceli kap"):
+    """Aynı dereceli kap, cisim atılmadan önce ve sonra (mL)."""
+    s = ""
+    for x, v, ad in ((50, once, "önce"), (210, sonra, f"{cisim} atılınca")):
+        h = lambda q: 150 - 120 * q / ust
+        s += f"<path d='M{x} 24 V150 H{x + 80} V24' fill='none' stroke='{C['yazi']}' stroke-width='2'/><rect x='{x + 1}' y='{h(v):.1f}' width='78' height='{149 - h(v):.1f}' fill='#3b82f6' fill-opacity='.55'/>"
+        for q in range(ust // 10, ust + 1, ust // 10):
+            s += f"<line x1='{x}' y1='{h(q):.1f}' x2='{x + (16 if q % (ust // 2) == 0 else 9)}' y2='{h(q):.1f}' stroke='{C['yazi']}' stroke-width='1.2'/>"
+        if ad != "önce": s += f"<path d='M{x + 28} 148 q-4 -20 14 -22 q20 -2 20 12 q2 8 -4 10 z' fill='{C['soluk']}'/>"
+        s += yazi(x + 88, round(h(v) + 4, 1), f"{v} mL", 12, C["sifir"], 700, "start") + yazi(x + 40, 170, ad, 12, C["soluk"], 500)
+    return svg(340, 182, s, etiket)
+
+
+# ---------- Hatırla kartı çizimleri (d1y2) ----------
+def h_acinim():
+    s = acinim(24, 10, 62, 40, 30, ad=False) + yazi(85, 172, "3 çift eş yüz", 12, C["soluk"], 600)
+    for i, (r, t) in enumerate(((C["pos"], "ön + arka = 2 · a · c"), (C["sifir"], "alt + üst = 2 · a · b"), (C["neg"], "yan + yan = 2 · b · c"))):
+        s += f"<rect x='180' y='{22 + i * 28}' width='14' height='14' rx='3' fill='{r}'/>" + yazi(202, 34 + i * 28, t, 13, r, 700, "start")
+    s += f"<rect x='174' y='112' width='246' height='34' rx='8' fill='#2b3560'/>" + yazi(297, 134, "A = 2 · (a·b + a·c + b·c)", 15, C["yazi"], 700)
+    return svg(440, 184, s, "Açınım ve yüzey alanı bağıntısı")
+
+
+def h_kesme():
+    s = _kutu(44, 44, 60, 110, 44, kesik=True) + yazi(74, 174, "1 blok", 12, C["soluk"]) + yazi(172, 104, "→", 24)
+    s += _kutu(210, 74, 60, 55, 44) + _kutu(330, 74, 60, 55, 44)
+    s += yazi(300, 152, "Kesilen yerde 2 yeni yüz açılır.", 12, C["kirmizi"], 700) + yazi(300, 172, "Yüzey alanı artar, hacim aynı kalır.", 12, C["yazi"], 700)
+    return svg(440, 186, s, "Kesilen blokta iki yeni yüz oluşur")
+
+
+def h_katman():
+    s, b = "", 22
+    for kat in range(3):
+        y = 122 - kat * 30
+        for i in range(5):
+            s += f"<rect x='{40 + i * b}' y='{y}' width='{b}' height='{b}' fill='{C['pos']}' fill-opacity='{.35 + .15 * kat}' stroke='{C['yazi']}' stroke-width='1.2'/>"
+            for j in range(2):
+                X, Yy = 40 + i * b + j * 7, y - j * 5
+                s += f"<polygon points='{X},{Yy} {X + 7},{Yy - 5} {X + 7 + b},{Yy - 5} {X + b},{Yy}' fill='{C['sifir']}' fill-opacity='.4' stroke='{C['yazi']}' stroke-width='.8'/>"
+        s += yazi(178, y + 16, f"{kat + 1}. katman", 11, C["soluk"], 500, "start")
+    s += (yazi(340, 52, "1 katman: 5 · 2 = 10 küp", 13, C["pos"], 700) + yazi(340, 78, "3 katman: 10 · 3 = 30 br³", 13, C["sifir"], 700)
+          + f"<rect x='246' y='98' width='186' height='46' rx='8' fill='#2b3560'/>" + yazi(339, 117, "Hacim =", 12, C["soluk"]) + yazi(339, 136, "taban alanı · yükseklik", 14, C["yazi"], 700))
+    return svg(440, 160, s, "Katman katman hacim: taban alanı çarpı yükseklik")
+
+
+def h_birim():
+    s = ""
+    for i, t in enumerate(("m³", "dm³", "cm³", "mm³")):
+        x, y = 24 + i * 100, 24 + i * 22
+        s += f"<rect x='{x}' y='{y}' width='64' height='32' rx='8' fill='#2b3560' stroke='{C['sifir']}' stroke-width='1.5'/>" + yazi(x + 32, y + 21, t, 15, C["yazi"], 700)
+        if i < 3: s += yazi(x + 84, y + 14, "×1000", 11, C["pos"], 700) + yazi(x + 80, y + 46, "→", 14, C["pos"])
+    s += (f"<rect x='24' y='134' width='392' height='58' rx='10' fill='{C['neg']}' fill-opacity='.18' stroke='{C['neg']}' stroke-width='1.5'/>"
+          + yazi(220, 157, "Sıvı köprüsü: 1 dm³ = 1 L     1 cm³ = 1 mL", 14, C["neg"], 700) + yazi(220, 180, "1 L = 10 dL = 100 cL = 1000 mL", 13))
+    s += yazi(24, 112, "Geri dönerken : 1000", 12, C["soluk"], 600, "start")
+    return svg(440, 204, s, "Hacim birimleri ve sıvı birimleri arasındaki köprü")
+
+
+def h_problem():
+    s = (_kutu(30, 40, 90, 60, 40) + yazi(85, 122, "KAPLA", 14, C["pos"], 700) + yazi(85, 140, "yüzey alanı, cm²", 12) + yazi(85, 157, "kumaş, boya, kâğıt", 11, C["soluk"], 500)
+         + _kutu(170, 40, 90, 60, 40, su=40, ust=False) + yazi(225, 122, "DOLDUR", 14, C["neg"], 700) + yazi(225, 140, "hacim, cm³ ya da L", 12) + yazi(225, 157, "su, kum, kutu", 11, C["soluk"], 500)
+         + yazi(364, 34, "Kaç tane sığar?", 12, C["sifir"], 700) + yazi(364, 52, "büyük : küçük", 13) + yazi(364, 84, "Su ne kadar yükselir?", 12, C["sifir"], 700)
+         + yazi(364, 102, "hacim : taban alanı", 13) + yazi(364, 134, "Kaç TL?", 12, C["sifir"], 700) + yazi(364, 152, "alan · fiyat", 13))
+    return svg(440, 170, s, "Kaplamak yüzey alanı, doldurmak hacim")
+
+
+def h_veri():
+    s = ""
+    for i, (t, a) in enumerate((("1 Sor", "araştırma sorusu"), ("2 Topla", "anket, ölçme"), ("3 Analiz et", "grafik, özet"), ("4 Yorumla", "karar ver"))):
+        x = 12 + i * 106
+        s += f"<rect x='{x}' y='10' width='98' height='44' rx='9' fill='#2b3560'/>" + yazi(x + 49, 29, t, 13, C["sifir"], 700) + yazi(x + 49, 46, a, 11, C["soluk"], 500)
+    s += (f"<ellipse cx='112' cy='116' rx='98' ry='46' fill='{C['mor']}' fill-opacity='.18' stroke='{C['mor']}' stroke-width='2'/>" + yazi(112, 86, "Evren: herkes", 12, C["mor"], 700)
+          + f"<ellipse cx='112' cy='126' rx='56' ry='24' fill='{C['pos']}' fill-opacity='.25' stroke='{C['pos']}' stroke-width='2'/>" + yazi(112, 124, "Örneklem:", 11, C["pos"], 700) + yazi(112, 138, "seçilen grup", 11, C["pos"], 700))
+    s += (f"<rect x='226' y='68' width='202' height='44' rx='9' fill='{C['yesil']}' fill-opacity='.16'/>" + yazi(327, 86, "Sayılır → kesikli", 13, C["yesil"], 700) + yazi(327, 103, "kardeş, kitap sayısı", 11)
+          + f"<rect x='226' y='118' width='202' height='44' rx='9' fill='{C['neg']}' fill-opacity='.18'/>" + yazi(327, 136, "Ölçülür → sürekli", 13, C["neg"], 700) + yazi(327, 153, "boy, süre, sıcaklık", 11))
+    return svg(440, 172, s, "Araştırmanın 4 adımı, evren ve örneklem, kesikli ve sürekli veri")
+
+
+def h_yayilim():
+    s = ""
+    for y, ad, vs, r, t in ((44, "Yasemin", (15, 16, 17, 18, 19), C["yesil"], "açıklık 19 − 15 = 4 → istikrarlı"), (104, "Selma", (5, 13, 17, 18, 32), C["kirmizi"], "açıklık 32 − 5 = 27 → dalgalı")):
+        X = lambda v: 84 + (v - 5) * 12
+        s += yazi(10, y + 5, ad, 13, r, 700, "start") + f"<line x1='78' y1='{y}' x2='420' y2='{y}' stroke='{C['cizgi']}' stroke-width='2'/>"
+        s += f"<rect x='{X(vs[0])}' y='{y - 5}' width='{X(vs[-1]) - X(vs[0])}' height='10' rx='5' fill='{r}' fill-opacity='.4'/>"
+        for v in vs: s += f"<circle cx='{X(v)}' cy='{y}' r='5' fill='{r}'/>"
+        s += yazi(X(vs[0]) - (0 if ad == "Selma" else 4), y - 12, vs[0], 11) + yazi(X(vs[-1]) + (0 if ad == "Selma" else 4), y - 12, vs[-1], 11) + yazi(238, y + 26, t, 12, r, 700, "start")
+    s += f"<line x1='228' y1='20' x2='228' y2='112' stroke='{C['sifir']}' stroke-width='2' stroke-dasharray='5 4'/>" + yazi(228, 14, "ikisinin de ortalaması 17", 12, C["sifir"], 700)
+    return svg(440, 142, s, "Ortalamalar aynı, yayılımlar farklı")
