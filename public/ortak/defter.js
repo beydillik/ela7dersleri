@@ -137,6 +137,8 @@
   const fx = h => h.replace(US_RE, '<sup class="us">$1</sup>').replace(DV_RE, '<span class="devir">$1</span>').replace(FR_RE, (m, s, w, a, b) => `<span class="kesir-w">${s ? "−" : ""}${w || ""}<span class="kesir"><span>${a.replace("-", "−")}</span><span>${b.replace("-", "−")}</span></span></span>`).replace(HK_RE, (m, a, b) => `<span class="kesir-w"><span class="kesir"><span>${a.replace(/[()]/g, "")}</span><span>${b}</span></span></span>`);
   // Metin içi {{İngilizce}} parçaları: renkli gösterilir, dokununca okunur.
   const rx = s => fx(esc(s).replace(EN_RE, (m, t) => `<span class="en" lang="en" role="button" tabindex="0" data-say-en="${t}">${t}</span>`));
+  // Dokununca cevap sayılan düğmenin içi: {{İngilizce}} kalın durur ama ses düğmesi değildir. rx kullanılırsa yazıya dokunuş ses olur, cevap sayılmaz (30 Aralık 2026).
+  const rxSik = s => fx(esc(s).replace(EN_RE, '<span class="en-sik" lang="en">$1</span>'));
   const plain = s => String(s ?? "").replace(EN_RE, "$1").replace(US_RE, (m, u) => [...u].map(c => USTK[c]).join("")).replace(DV_RE, (m, d) => d.replace(/\d/g, "$&\u0305")).replace(FR_RE, (m, s_, w, a, b) => `${s_}${w ? w + " " : ""}${a}/${b}`).replace(HK_RE, "$1/$2");
   document.addEventListener("click", e => {
     const e1 = e.target.closest("[data-say-en]"); if (e1) { e.stopPropagation(); SES.dur(); tts.sayEn(e1.dataset.sayEn, e1.hasAttribute("data-slow")); return; }
@@ -5946,7 +5948,7 @@
     const dn = say && S.ders && onAdimSecim() === "kademeli" ? onAdimDurum() : null;   // adım yeniden açıldıysa ilk soruda kısa not
     const yeniden = !!(dn && dn.not); if (yeniden) { dn.not = false; store.set(key("onadim"), dn); }
     const sira = shuffle([[dogru, 1], [yanlis, 0]]), t0 = simdi(); let hata = 0;
-    kut.innerHTML = `${yeniden ? `<p class="on-adim-not">Bir süre bu adımı yeniden yapalım. Soruyu yavaşça oku.</p>` : ""}<p class="ne-s">${ICON.bak}<b>Bu soru senden ne istiyor?</b></p><div class="ne-opts">${sira.map(([t, d]) => `<button class="ne-opt" type="button" data-d="${d}">${rx(t)}</button>`).join("")}</div><p class="ne-not" hidden></p>`;
+    kut.innerHTML = `${yeniden ? `<p class="on-adim-not">Bir süre bu adımı yeniden yapalım. Soruyu yavaşça oku.</p>` : ""}<p class="ne-s">${ICON.bak}<b>Bu soru senden ne istiyor?</b></p><div class="ne-opts">${sira.map(([t, d]) => `<button class="ne-opt" type="button" data-d="${d}">${rxSik(t)}</button>`).join("")}</div><p class="ne-not" hidden></p>`;
     kut.onclick = e => {
       const b = e.target.closest(".ne-opt"); if (!b || b.disabled) return;
       if (b.dataset.d === "1") { state.ne = hata ? 2 : 1; KAYIT.olay("ne-bul", { soru: kisa(o.soru), sonuc: state.ne, sureSn: +((simdi() - t0) / 1000).toFixed(1) }); deg = say ? onAdimKaydet("adim", state.ne === 1) : ""; return bitti(); }
@@ -6532,7 +6534,7 @@
       let yanlis = 0, tamam = false;
       kutu.hidden = false;
       kutu.innerHTML = `${robotDer(`<b>Soru:</b> ${rx(q.soru)}${q.hedef ? " <small>(Resimde dokun.)</small>" : ""}`, "kucuk")}
-        ${q.secenekler ? `<div class="iz-sec">${q.secenekler.map((s, i) => `<button type="button" class="btn iz-sec-b" data-izs="${i}">${rx(s)}</button>`).join("")}</div>` : ""}
+        ${q.secenekler ? `<div class="iz-sec">${q.secenekler.map((s, i) => `<button type="button" class="btn iz-sec-b" data-izs="${i}">${rxSik(s)}</button>`).join("")}</div>` : ""}
         <div class="iz-geri" aria-live="polite"></div><div class="iz-son"></div>`;
       SES.konus(q.soru, { hizKat: hk });
       const svg = sv();

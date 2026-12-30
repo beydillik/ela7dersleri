@@ -330,6 +330,7 @@ textarea { width: 100%; min-height: 120px; border: 2px solid var(--line); border
    örnek cümle kutusu ve İngilizce tekrar oyunları (Dinle ve Bul, Kelimeyi Kur)
    =================================================================== */
 .en { color: var(--teal); font-weight: 800; cursor: pointer; border-bottom: 2px dotted currentColor; }
+.en-sik { font-weight: 800; }
 .en:hover, .en:focus-visible { background: var(--accent-soft); border-radius: 4px; outline: none; }
 .chip[data-say-en] { cursor: pointer; }
 .say-en-row { display: inline-flex; gap: 6px; vertical-align: middle; margin-left: 10px; }
