@@ -1,0 +1,350 @@
+{
+ "id": "u7k5",
+ "unite": "Unit 7: A world of celebration",
+ "baslik": "Reported statements (He said…, She told me…)",
+ "sayfalar": "SB s. 87, 88 · WB s. 60, 63, 100, 101",
+ "giris": "Arkadaşın bir şey söyledi, sen de başkasına anlatacaksın: “Yorgun olduğunu söyledi.” Buna {{reported speech}} denir. Önce animasyonu izle, sonra birlikte cümle kuralım.",
+ "kavramlar": [
+  {
+   "ad": "reported speech",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M32.0,44 l-6,13 l18,-13 Z' fill='#fff'/><rect x='16.0' y='16' width='88' height='30' rx='10' fill='#fff'/><text x='60' y='36' text-anchor='middle' fill='#1b2340' font-size='14' font-weight='700'>I'm tired.</text><path d='M20.0,94 l-6,13 l18,-13 Z' fill='#7a5ce0'/><rect x='4.0' y='66' width='112' height='30' rx='10' fill='#7a5ce0'/><text x='60' y='86' text-anchor='middle' fill='#fff' font-size='9.5' font-weight='700'>She said she was tired.</text></svg>",
+   "aciklama": "Birinin sözünü başkasına aktarmak: “… olduğunu söyledi.”",
+   "ek": "Aktarırken tırnak işareti kullanmayız. Fiil çoğu zaman bir adım geçmişe gider.",
+   "akilda": "… olduğunu söyledi",
+   "ornek": "She said she was thinking about volunteering.",
+   "ornekTr": "Gönüllü olmayı düşündüğünü söyledi. (SB s. 87)",
+   "soru": {
+    "soru": "Hangisi birinin sözünü başkasına aktarıyor?",
+    "secenekler": [
+     "Ece is happy today.",
+     "Ece, are you happy?",
+     "Ece said she was happy."
+    ],
+    "dogru": 2,
+    "ipucu": "“… söyledi” anlamı olan cümleyi ara.",
+    "aciklama": "{{Ece said she was happy.}} Ece mutlu olduğunu söyledi. (SB s. 87; cümle bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "am / is / are",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='21.0' y='19' width='78' height='30' rx='8' fill='#46527e'/><text x='60' y='40' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>am, is</text><g transform='translate(60 58) scale(0.6)'><g transform='rotate(90) scale(1)'><path d='M-16,0 H4' stroke='#ffd166' stroke-width='6' stroke-linecap='round'/><path d='M16,0 L2,-10 V10 Z' fill='#ffd166'/></g></g><rect x='14.0' y='73' width='92' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='94' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>was</text></svg>",
+   "aciklama": "{{am}} ve {{is}} aktarırken {{was}} olur. {{are}} ise {{were}} olur.",
+   "ek": "{{I'm waiting}} gibi cümlelerde de aynısı olur: {{she was waiting}}.",
+   "akilda": "is değişir: was",
+   "ornek": "He said the people were really friendly.",
+   "ornekTr": "İnsanların gerçekten arkadaş canlısı olduğunu söyledi. (SB s. 87)",
+   "soru": {
+    "soru": "Ali: {{“The shops are closed.”}} Aktaralım: {{Ali said the shops ____ closed.}}",
+    "secenekler": [
+     "was",
+     "were",
+     "be"
+    ],
+    "dogru": 1,
+    "ipucu": "Dükkânlar birden çok. Fiil bir adım geçmişe gidiyor.",
+    "aciklama": "{{are}} aktarılınca {{were}} oldu. (SB s. 87; cümle bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "want / wanted",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='21.0' y='19' width='78' height='30' rx='8' fill='#46527e'/><text x='60' y='40' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>want</text><g transform='translate(60 58) scale(0.6)'><g transform='rotate(90) scale(1)'><path d='M-16,0 H4' stroke='#ffd166' stroke-width='6' stroke-linecap='round'/><path d='M16,0 L2,-10 V10 Z' fill='#ffd166'/></g></g><rect x='14.0' y='73' width='92' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='94' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>wanted</text></svg>",
+   "aciklama": "Geniş zamandaki fiil aktarırken {{past simple}} olur.",
+   "ek": "{{have}} de {{had}} olur. Olumsuzu: {{don't}} yerine {{didn't}}.",
+   "akilda": "want değişir: wanted",
+   "ornek": "He said he wanted a new backpack.",
+   "ornekTr": "Yeni bir sırt çantası istediğini söyledi. (SB s. 88)",
+   "soru": {
+    "soru": "Ece: {{“I love this song.”}} Kurala göre nasıl aktarırız?",
+    "secenekler": [
+     "Ece said she loving that song.",
+     "Ece said she loved that song.",
+     "Ece said she will love that song."
+    ],
+    "dogru": 1,
+    "ipucu": "{{love}} bir adım geçmişe giderse ne olur?",
+    "aciklama": "{{love}} aktarılınca {{loved}} oldu. (SB s. 87; cümle bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "saw / had seen",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='21.0' y='19' width='78' height='30' rx='8' fill='#46527e'/><text x='60' y='40' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>saw</text><g transform='translate(60 58) scale(0.6)'><g transform='rotate(90) scale(1)'><path d='M-16,0 H4' stroke='#ffd166' stroke-width='6' stroke-linecap='round'/><path d='M16,0 L2,-10 V10 Z' fill='#ffd166'/></g></g><rect x='14.0' y='73' width='92' height='30' rx='8' fill='#b8661a'/><text x='60' y='94' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>had seen</text></svg>",
+   "aciklama": "Söz zaten geçmişteyse bir adım daha geri gideriz: {{had}} + {{past participle}}.",
+   "ek": "{{I have worked}} da aynı olur: {{she had worked}}.",
+   "akilda": "saw değişir: had seen",
+   "ornek": "She said she had seen Blue Wings.",
+   "ornekTr": "Blue Wings'i gördüğünü söyledi. (SB s. 87)",
+   "soru": {
+    "soru": "Kerem: {{“I broke my glasses.”}} Aktaralım: {{Kerem said he ____ his glasses.}}",
+    "secenekler": [
+     "breaks",
+     "is breaking",
+     "had broken"
+    ],
+    "dogru": 2,
+    "ipucu": "Söz zaten geçmişte. Bir adım daha geriye git.",
+    "aciklama": "{{broke}} aktarılınca {{had broken}} oldu. (SB s. 87; cümle bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "will / would",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='21.0' y='19' width='78' height='30' rx='8' fill='#46527e'/><text x='60' y='40' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>will</text><g transform='translate(60 58) scale(0.6)'><g transform='rotate(90) scale(1)'><path d='M-16,0 H4' stroke='#ffd166' stroke-width='6' stroke-linecap='round'/><path d='M16,0 L2,-10 V10 Z' fill='#ffd166'/></g></g><rect x='14.0' y='73' width='92' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='94' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>would</text></svg>",
+   "aciklama": "{{will}} aktarırken {{would}}, {{can}} ise {{could}} olur.",
+   "ek": "Arkalarındaki fiil yalın kalır: {{would come}}, {{could swim}}.",
+   "akilda": "will: would, can: could",
+   "ornek": "He told them they would never meet again.",
+   "ornekTr": "Onlara bir daha hiç görüşmeyeceklerini söyledi. (SB s. 87)",
+   "soru": {
+    "soru": "Mert: {{“I'll help you.”}} Aktaralım: {{Mert said he ____ help me.}}",
+    "secenekler": [
+     "would",
+     "had",
+     "was"
+    ],
+    "dogru": 0,
+    "ipucu": "{{I'll}} içinde hangi kelime saklı? Onu bir adım geçmişe götür.",
+    "aciklama": "{{will}} aktarılınca {{would}} oldu. (WB s. 60; cümle bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "say / tell",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='27.0' y='23' width='66' height='30' rx='8' fill='#3b6fc4'/><text x='60' y='44' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>said</text><text x='60' y='66' text-anchor='middle' fill='#c9d3f2' font-size='12' font-weight='700'>ya da</text><rect x='14.0' y='75' width='92' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='96' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>told me</text></svg>",
+   "aciklama": "İkisi de “söyledi”. {{told}} kelimesinden hemen sonra kişi gelir, {{said}} kelimesinden sonra gelmez.",
+   "ek": "{{He told me …}} doğru, {{He said me …}} yanlıştır. (SB s. 87)",
+   "akilda": "said; told me",
+   "ornek": "George told me that he had some new tracks for me to listen to.",
+   "ornekTr": "George bana dinleyeceğim birkaç yeni şarkısı olduğunu söyledi. (WB s. 60)",
+   "soru": {
+    "soru": "{{My mum ____ my brother dinner was ready.}} Hangisi gelir?",
+    "secenekler": [
+     "said",
+     "told",
+     "spoke"
+    ],
+    "dogru": 1,
+    "ipucu": "Boşluktan hemen sonra kim var?",
+    "aciklama": "{{told my brother}}: kardeşime söyledi. (SB s. 87; cümle bizim)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "I / he / she",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='40.0' y='23' width='40' height='30' rx='8' fill='#46527e'/><text x='60' y='44' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>I</text><g transform='translate(78 62) scale(0.6)'><g transform='rotate(65) scale(1)'><path d='M-16,0 H4' stroke='#ffd166' stroke-width='6' stroke-linecap='round'/><path d='M16,0 L2,-10 V10 Z' fill='#ffd166'/></g></g><g transform='translate(42 62) scale(0.6)'><g transform='rotate(115) scale(1)'><path d='M-16,0 H4' stroke='#ffd166' stroke-width='6' stroke-linecap='round'/><path d='M16,0 L2,-10 V10 Z' fill='#ffd166'/></g></g><text x='34' y='100' text-anchor='middle' fill='#8fd0ff' font-size='20' font-weight='700'>he</text><text x='88' y='100' text-anchor='middle' fill='#ff9fc0' font-size='20' font-weight='700'>she</text></svg>",
+   "aciklama": "Sözü aktarınca kişi de değişir: {{I}} yerine {{he}} ya da {{she}} gelir.",
+   "ek": "{{my}} yerine {{his}} ya da {{her}}, {{we}} yerine {{they}}.",
+   "akilda": "kişi değişir",
+   "ornek": "He said they were making their own clothes.",
+   "ornekTr": "Kendi giysilerini yaptıklarını söyledi. (WB s. 100)",
+   "soru": {
+    "soru": "Zeynep: {{“My phone is new.”}} Aktaralım: {{Zeynep said ____ phone was new.}}",
+    "secenekler": [
+     "my",
+     "your",
+     "her"
+    ],
+    "dogru": 2,
+    "ipucu": "Telefon benim mi, Zeynep'in mi?",
+    "aciklama": "{{my}} yerine {{her}}: onun, Zeynep'in telefonu. (WB s. 100; cümle bizim)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "backpack",
+   "tr": "sırt çantası"
+  },
+  {
+   "en": "friendly",
+   "tr": "arkadaş canlısı"
+  },
+  {
+   "en": "volunteer",
+   "tr": "gönüllü olmak"
+  },
+  {
+   "en": "direct speech",
+   "tr": "kişinin kendi sözü"
+  },
+  {
+   "en": "message",
+   "tr": "mesaj"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "He said the people were really friendly.",
+   "tr": "İnsanların gerçekten arkadaş canlısı olduğunu söyledi. (SB s. 87)"
+  },
+  {
+   "en": "She said she had seen Blue Wings.",
+   "tr": "Blue Wings'i gördüğünü söyledi. (SB s. 87)"
+  },
+  {
+   "en": "He said he wanted a new backpack.",
+   "tr": "Yeni bir sırt çantası istediğini söyledi. (SB s. 88)"
+  },
+  {
+   "en": "She told me she had worked really hard.",
+   "tr": "Bana gerçekten çok çalıştığını söyledi. (SB s. 87)"
+  },
+  {
+   "en": "He told them they would never meet again.",
+   "tr": "Onlara bir daha hiç görüşmeyeceklerini söyledi. (SB s. 87)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{reported speech}}: birinin sözünü aktarmak.",
+  "Fiil bir adım geçmişe gider: {{want}}, {{wanted}}.",
+  "Söz zaten geçmişteyse {{had}} gelir: {{had seen}}.",
+  "{{will}} yerine {{would}}, {{can}} yerine {{could}}.",
+  "Arkasında kişi varsa {{told}} deriz."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "He said he was busy.",
+    "She said she was busy.",
+    "He says he is busy."
+   ],
+   "dogru": 0,
+   "ipucu": "Kimden söz ediyor? Fiil şimdiki mi, geçmiş mi?",
+   "aciklama": "Duyduğun cümle {{He said he was busy.}} Meşgul olduğunu söyledi. (cümle bizim)",
+   "kavram": "am / is / are",
+   "dinle": "He said he was busy."
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "She told me she would come.",
+    "She told him she could come.",
+    "She told me she could come."
+   ],
+   "dogru": 2,
+   "ipucu": "İki yere dikkat et: kime söyledi, {{she}} kelimesinden sonra ne geldi?",
+   "aciklama": "Duyduğun cümle {{She told me she could come.}} Bana gelebileceğini söyledi. (cümle bizim)",
+   "kavram": "will / would",
+   "dinle": "She told me she could come."
+  },
+  {
+   "soru": "Selin: {{“I have a cat.”}} Kurala göre nasıl aktarırız?",
+   "secenekler": [
+    "Selin told she had a cat.",
+    "Selin said she had a cat.",
+    "Selin said I have a cat."
+   ],
+   "dogru": 1,
+   "ipucu": "Üç şeye bak: {{said}} mi {{told}} mu, kişi doğru mu, fiil geçmişe gitti mi?",
+   "aciklama": "{{I}} yerine {{she}}, {{have}} yerine {{had}}. (SB s. 87; cümle bizim)",
+   "kavram": "want / wanted"
+  },
+  {
+   "soru": "{{Mr Kaya ____ the class that the test was easy.}} Hangisi gelir?",
+   "secenekler": [
+    "told",
+    "said",
+    "spoke"
+   ],
+   "dogru": 0,
+   "ipucu": "Boşluktan hemen sonra kim var?",
+   "aciklama": "{{the class}} sınıf demek; kime söylendiği yazıyorsa {{told}}. (SB s. 87; cümle bizim)",
+   "kavram": "say / tell"
+  },
+  {
+   "soru": "{{Ali said he had finished his project.}} Ali'nin kendi sözü hangisi olabilir?",
+   "secenekler": [
+    "I'll finish my project.",
+    "I can finish my project.",
+    "I finished my project."
+   ],
+   "dogru": 2,
+   "ipucu": "{{had finished}} bir adım ileri gelirse ne olur?",
+   "aciklama": "{{I finished}} aktarılınca {{he had finished}} olur. (SB s. 87; cümle bizim)",
+   "kavram": "saw / had seen"
+  },
+  {
+   "soru": "Elif ve Kerem: {{“We can't find our tickets.”}} Nasıl aktarırız?",
+   "secenekler": [
+    "They said they couldn't find their tickets.",
+    "They said we can't find their tickets.",
+    "They said they couldn't find our tickets."
+   ],
+   "dogru": 0,
+   "ipucu": "İki kişi değişecek: {{we}} ve {{our}}.",
+   "aciklama": "{{we}} yerine {{they}}, {{our}} yerine {{their}}, {{can't}} yerine {{couldn't}}. (WB s. 100; cümle bizim)",
+   "kavram": "I / he / she"
+  },
+  {
+   "soru": "Büyükanne cumartesi ne yapacağını söyledi?",
+   "secenekler": [
+    "Telefon edeceğini",
+    "Ziyarete geleceğini",
+    "Odayı temizleyeceğini"
+   ],
+   "dogru": 1,
+   "ipucu": "{{Saturday}} hangi cümlede geçiyor?",
+   "aciklama": "{{she would visit us}}: bizi ziyaret edeceğini. (metin bizim)",
+   "kavram": "will / would",
+   "metinBaslik": "A Phone Call",
+   "metin": [
+    "{{Grandma phoned us last night.}}",
+    "{{She said she would visit us on Saturday.}}",
+    "{{She told Dad that the weather was bad there.}}",
+    "{{I'm going to clean my room for her.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "{{Saturday}} geçen cümleyi ara.",
+   "serit": "Büyükannenin cumartesi planı",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Cumartesi için söylenen sözü istiyor.",
+     "Anahtar kelime: {{Saturday}}, cumartesi.",
+     "Kanıt: Bu günün geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu, büyükannenin cumartesi planı mı?"
+    ]
+   }
+  },
+  {
+   "soru": "Deniz öğretmene neden geç kaldığını nasıl açıkladı?",
+   "secenekler": [
+    "Hastaydı.",
+    "Defterini unuttu.",
+    "Otobüsü kaçırdı."
+   ],
+   "dogru": 2,
+   "ipucu": "{{had missed}} sözünden sonrasını oku.",
+   "aciklama": "{{he had missed the bus}}: otobüsü kaçırmıştı. (metin bizim)",
+   "kavram": "saw / had seen",
+   "metinBaslik": "Deniz Is Late",
+   "metin": [
+    "{{Deniz came to school at ten o'clock.}}",
+    "{{He told the teacher he had missed the bus.}}",
+    "{{The teacher wasn't angry.}}",
+    "{{She gave him the exercise book.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Deniz'in öğretmene ne söylediğini ara.",
+   "serit": "Deniz'in geç kalma nedeni",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Geç kalma nedenini istiyor.",
+     "Anahtar kelime: {{told the teacher}}, öğretmene söyledi.",
+     "Kanıt: Deniz'in öğretmenle konuştuğu cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Deniz bunu söyledi mi?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

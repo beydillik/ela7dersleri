@@ -1,0 +1,375 @@
+{
+ "id": "u7k1",
+ "unite": "Unit 7: A world of celebration",
+ "baslik": "Festivals 1 (carnival, parade, costume…)",
+ "sayfalar": "SB s. 83, 124, 134 · WB s. 56, 62",
+ "giris": "Bir festivale gidiyoruz! Kalabalık, kostümler, geçit töreni… Festivali anlatan 6 kelime öğreneceğiz. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "carnival",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 72) scale(1.15)'><path d='M-26,-8 Q-28,-24 -12,-22 Q0,-18 12,-22 Q28,-24 26,-8 Q22,6 9,2 Q0,-6 -9,2 Q-22,6 -26,-8 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1.6'/><ellipse cx='-12' cy='-9' rx='6' ry='4.5' fill='#1b2340'/><ellipse cx='12' cy='-9' rx='6' ry='4.5' fill='#1b2340'/><path d='M-20,-22 Q-26,-44 -14,-46 Q-10,-34 -12,-22 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><path d='M20,-22 Q26,-44 14,-46 Q10,-34 12,-22 Z' fill='#4fb8a8' stroke='#1b2340' stroke-width='1.6'/><path d='M-6,-20 Q-4,-50 0,-52 Q4,-50 6,-20 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/></g><g transform='translate(20 90) scale(0.8)'><g transform='translate(0 0) scale(1)'><path d='M-7,0 V-24 L9,-28 V-4' stroke='#ffd166' stroke-width='3.5' fill='none'/><ellipse cx='-11' cy='1' rx='5.5' ry='4' fill='#ffd166'/><ellipse cx='5' cy='-3' rx='5.5' ry='4' fill='#ffd166'/></g></g><g transform='translate(102 90) scale(0.8)'><g transform='translate(0 0) scale(1)'><path d='M-7,0 V-24 L9,-28 V-4' stroke='#ff7a9a' stroke-width='3.5' fill='none'/><ellipse cx='-11' cy='1' rx='5.5' ry='4' fill='#ff7a9a'/><ellipse cx='5' cy='-3' rx='5.5' ry='4' fill='#ff7a9a'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>karnaval</text></svg>",
+   "aciklama": "Karnaval. Kostümlü, müzikli ve danslı büyük kutlama.",
+   "ek": "Karnavalda insanlar sokakta dans eder.",
+   "akilda": "karnaval",
+   "ornek": "The biggest carnival in the world is in Rio, Brazil.",
+   "ornekTr": "Dünyanın en büyük karnavalı Brezilya'da, Rio'dadır. (WB s. 56)",
+   "soru": {
+    "soru": "Bütün şehir sokakta. Herkes kostümlü, müzik ve dans var. Bu ne?",
+    "secenekler": [
+     "ceremony",
+     "carnival",
+     "crowd"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartta üç şey birlikte vardı: kostüm, müzik, dans.",
+    "aciklama": "{{carnival}}: karnaval. (SB s. 83; örnek bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "parade",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(16.0 78) scale(1.05)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(38.0 73) scale(1.05)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(60.0 78) scale(1.05)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(82.0 73) scale(1.05)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(104.0 78) scale(1.05)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M14,90 H96' stroke='#ffd166' stroke-width='5' stroke-linecap='round'/><path d='M108,90 L94,82 V98 Z' fill='#ffd166'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>geçit töreni</text></svg>",
+   "aciklama": "Geçit töreni. İnsanlar bir şeyi kutlamak için sokakta birlikte yürür.",
+   "ek": "Biz kaldırımda durup izleriz: {{watch the parade}}.",
+   "akilda": "geçit töreni",
+   "ornek": "In my town, there's a parade every year.",
+   "ornekTr": "Benim şehrimde her yıl bir geçit töreni olur. (SB s. 83)",
+   "soru": {
+    "soru": "Bando ve öğrenciler ana caddede sıra sıra yürüyor. Sen kaldırımdan izliyorsun. Bu ne?",
+    "secenekler": [
+     "parade",
+     "costume",
+     "atmosphere"
+    ],
+    "dogru": 0,
+    "ipucu": "Yürüyenler var, izleyenler var.",
+    "aciklama": "{{parade}}: geçit töreni. (WB s. 62; örnek bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "costume",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(32 92) scale(1.4)'><path d='M-14,0 Q-16,-26 0,-27 Q16,-26 14,0 Z' fill='#a3343c' stroke='#1b2340'/><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#6a3d9a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(0 -36) scale(0.8)'><path d='M-9,0 L-11,-12 L-4,-6 L0,-15 L4,-6 L11,-12 L9,0 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(88 92) scale(1)'><g transform='translate(0 0) scale(1.5)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#7a5ce0' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(0 -10) scale(0.7)'><path d='M-6,-24 Q-34,-44 -36,-14 Q-24,-18 -22,-8 Q-14,-14 -6,-10 Z M6,-24 Q34,-44 36,-14 Q24,-18 22,-8 Q14,-14 6,-10 Z' fill='#fff' stroke='#9fb0d8' stroke-width='1.5'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kostüm</text></svg>",
+   "aciklama": "Kostüm. Özel bir gün ya da gösteri için giydiğimiz kıyafet.",
+   "ek": "{{wear a costume}}: kostüm giymek. Günlük kıyafete {{clothes}} deriz.",
+   "akilda": "kostüm",
+   "ornek": "The dancers were all wearing amazing costumes.",
+   "ornekTr": "Dansçıların hepsi harika kostümler giyiyordu. (SB s. 134)",
+   "soru": {
+    "soru": "Okul gösterisinde korsan olacaksın. Üstüne ne giyersin?",
+    "secenekler": [
+     "a parade",
+     "a crowd",
+     "a costume"
+    ],
+    "dogru": 2,
+    "ipucu": "Gösteri için giyilen özel kıyafet.",
+    "aciklama": "{{a pirate costume}}: korsan kostümü. (WB s. 62; örnek bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "ceremony",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1.05)'><path d='M-46,-30 H46' stroke='#e0565b' stroke-width='8'/><path d='M0,-30 L-16,-42 V-18 Z M0,-30 L16,-42 V-18 Z' fill='#ff7a9a' stroke='#1b2340' stroke-width='1.6'/><circle cy='-30' r='5' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><path d='M-46,0 V-44 M46,0 V-44' stroke='#c9d3f2' stroke-width='6' stroke-linecap='round'/></g><g transform='translate(60 50) scale(1)'><g transform='translate(0 0) scale(1.2)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>tören</text></svg>",
+   "aciklama": "Tören. Önemli günlerde yapılan, kuralları olan etkinlik.",
+   "ek": "Düğün, mezuniyet ve açılış birer törendir.",
+   "akilda": "tören",
+   "ornek": "A ceremony is usually a formal event with a long history.",
+   "ornekTr": "Tören genellikle uzun geçmişi olan resmî bir etkinliktir. (WB s. 56)",
+   "soru": {
+    "soru": "Ablan mezun oldu. Konuşmalar yapıldı, diplomalar verildi. Bu etkinlik ne?",
+    "secenekler": [
+     "a carnival",
+     "a ceremony",
+     "a costume"
+    ],
+    "dogru": 1,
+    "ipucu": "Önemli bir gün ve belli bir sırası var.",
+    "aciklama": "{{graduation ceremony}}: mezuniyet töreni. (SB s. 89; örnek bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "crowd",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(18.0 50) scale(0.9)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(39.0 45) scale(0.9)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(60.0 50) scale(0.9)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(81.0 45) scale(0.9)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(102.0 50) scale(0.9)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(12.5 70) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(31.5 65) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(50.5 70) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(69.5 65) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(88.5 70) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(107.5 65) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#8a5a44' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(18.0 92) scale(1.1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(39.0 87) scale(1.1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(60.0 92) scale(1.1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(81.0 87) scale(1.1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(102.0 92) scale(1.1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kalabalık</text></svg>",
+   "aciklama": "Kalabalık. Bir yerde toplanmış çok sayıda insan.",
+   "ek": "{{a crowd of 500 people}}: 500 kişilik bir kalabalık.",
+   "akilda": "kalabalık",
+   "ornek": "There was already a crowd of 50,000 people at ten o'clock!",
+   "ornekTr": "Daha saat onda 50.000 kişilik bir kalabalık vardı! (WB s. 56)",
+   "soru": {
+    "soru": "Meydanda o kadar çok insan var ki yürüyemiyorsun. Çevrende ne var?",
+    "secenekler": [
+     "a crowd",
+     "a ceremony",
+     "a costume"
+    ],
+    "dogru": 0,
+    "ipucu": "Bir yerde toplanan insanları düşün.",
+    "aciklama": "{{crowd}}: kalabalık. (SB s. 83; örnek bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "atmosphere",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(32.0 92) scale(1.15)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(60.0 87) scale(1.15)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(88.0 92) scale(1.15)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(26 46) scale(1)'><g transform='translate(0 0) scale(1)'><path d='M-7,0 V-24 L9,-28 V-4' stroke='#ffd166' stroke-width='3.5' fill='none'/><ellipse cx='-11' cy='1' rx='5.5' ry='4' fill='#ffd166'/><ellipse cx='5' cy='-3' rx='5.5' ry='4' fill='#ffd166'/></g></g><g transform='translate(100 46) scale(1)'><g transform='translate(0 0) scale(1)'><path d='M-7,0 V-24 L9,-28 V-4' stroke='#ff7a9a' stroke-width='3.5' fill='none'/><ellipse cx='-11' cy='1' rx='5.5' ry='4' fill='#ff7a9a'/><ellipse cx='5' cy='-3' rx='5.5' ry='4' fill='#ff7a9a'/></g></g><g transform='translate(60 26) scale(1)'><path d='M0,-5.6 V-16.0' transform='rotate(0)' stroke='#ff7a9a' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(30)' stroke='#ffd166' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(60)' stroke='#ff7a9a' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(90)' stroke='#ffd166' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(120)' stroke='#ff7a9a' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(150)' stroke='#ffd166' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(180)' stroke='#ff7a9a' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(210)' stroke='#ffd166' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(240)' stroke='#ff7a9a' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(270)' stroke='#ffd166' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(300)' stroke='#ff7a9a' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(330)' stroke='#ffd166' stroke-width='3.4' stroke-linecap='round'/><circle r='3' fill='#fff'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>ortam, hava</text></svg>",
+   "aciklama": "Ortamın havası. Bir yerde hissettiğin duygu.",
+   "ek": "{{a great atmosphere}}: harika bir hava.",
+   "akilda": "ortamın havası",
+   "ornek": "Great music and lots of people usually make a good atmosphere.",
+   "ornekTr": "Güzel müzik ve çok sayıda insan genellikle iyi bir hava yaratır. (WB s. 56)",
+   "soru": {
+    "soru": "Stada girdin. Herkes şarkı söylüyor, sen de heyecanlandın. Neyi hissettin?",
+    "secenekler": [
+     "the ceremony",
+     "the costume",
+     "the atmosphere"
+    ],
+    "dogru": 2,
+    "ipucu": "Gözle görülen bir şey değil, bir duygu.",
+    "aciklama": "{{atmosphere}}: ortamın havası. (SB s. 83; örnek bizim)"
+   },
+   "renk": "#c2487f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "celebrate",
+   "tr": "kutlamak"
+  },
+  {
+   "en": "celebration",
+   "tr": "kutlama"
+  },
+  {
+   "en": "festival",
+   "tr": "festival, şenlik"
+  },
+  {
+   "en": "dancer",
+   "tr": "dansçı"
+  },
+  {
+   "en": "audience",
+   "tr": "seyirci"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "In my town, there's a parade every year.",
+   "tr": "Benim şehrimde her yıl bir geçit töreni olur. (SB s. 83)"
+  },
+  {
+   "en": "Everyone wears costumes and there are decorations in the streets.",
+   "tr": "Herkes kostüm giyer ve sokaklarda süsler olur. (SB s. 83)"
+  },
+  {
+   "en": "The biggest carnival in the world is in Rio, Brazil.",
+   "tr": "Dünyanın en büyük karnavalı Brezilya'da, Rio'dadır. (WB s. 56)"
+  },
+  {
+   "en": "The dancers were all wearing amazing costumes.",
+   "tr": "Dansçıların hepsi harika kostümler giyiyordu. (SB s. 134)"
+  },
+  {
+   "en": "A ceremony is usually a formal event with a long history.",
+   "tr": "Tören genellikle uzun geçmişi olan resmî bir etkinliktir. (WB s. 56)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{carnival}} karnaval · {{parade}} geçit töreni.",
+  "{{costume}}: kostüm.",
+  "{{ceremony}}: tören.",
+  "{{crowd}}: kalabalık.",
+  "{{atmosphere}}: ortamın havası."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "carnival",
+    "ceremony",
+    "celebration"
+   ],
+   "dogru": 1,
+   "ipucu": "Yavaş dinle. Kelimenin sonu nasıl bitiyor?",
+   "aciklama": "Duyduğun kelime {{ceremony}}: tören.",
+   "kavram": "ceremony",
+   "dinle": "ceremony"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "The crowd loved the carnival.",
+    "The king loved the parade.",
+    "The crowd loved the parade."
+   ],
+   "dogru": 2,
+   "ipucu": "İki yere dikkat et: kim sevdi, neyi sevdi?",
+   "aciklama": "Duyduğun cümle {{The crowd loved the parade.}} Kalabalık geçit törenini çok sevdi. (cümle bizim)",
+   "kavram": "crowd",
+   "dinle": "The crowd loved the parade."
+  },
+  {
+   "soru": "{{My little brother wore a lion ____ to the party.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "costume",
+    "crowd",
+    "parade"
+   ],
+   "dogru": 0,
+   "ipucu": "{{wore}}, giydi demek. Partide ne giyilir?",
+   "aciklama": "{{a lion costume}}: aslan kostümü. (WB s. 62; cümle bizim)",
+   "kavram": "costume"
+  },
+  {
+   "soru": "{{Three hundred children walked through the city centre in the ____.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "costume",
+    "atmosphere",
+    "parade"
+   ],
+   "dogru": 2,
+   "ipucu": "{{walked through}}: içinden yürüdü. Çocuklar hep birlikte ne yapıyor?",
+   "aciklama": "Birlikte sokakta yürünen kutlama: {{parade}}. (WB s. 62; cümle bizim)",
+   "kavram": "parade"
+  },
+  {
+   "soru": "Arkadaşın “Müzik, ışıklar, insanların neşesi… hava harikaydı!” diyor. İngilizcesi hangisi?",
+   "secenekler": [
+    "The costume was great!",
+    "The atmosphere was great!",
+    "The ceremony was great!"
+   ],
+   "dogru": 1,
+   "ipucu": "Buradaki “hava” yağmur ya da güneş değil.",
+   "aciklama": "Ortamın havası: {{atmosphere}}. (SB s. 83; cümle bizim)",
+   "kavram": "atmosphere"
+  },
+  {
+   "soru": "Hangisi bir {{ceremony}}?",
+   "secenekler": [
+    "a school lunch",
+    "a medal presentation",
+    "a football training"
+   ],
+   "dogru": 1,
+   "ipucu": "Önemli bir günde, belli kurallarla yapılanı ara.",
+   "aciklama": "{{medal presentation}} madalya töreni demek. (SB s. 83; örnek bizim)",
+   "kavram": "ceremony"
+  },
+  {
+   "soru": "Abla karnaval için ne yapıyor?",
+   "secenekler": [
+    "Kostüm dikiyor.",
+    "Davul çalıyor.",
+    "Meydanı süslüyor."
+   ],
+   "dogru": 0,
+   "ipucu": "{{makes}}, yapıyor demek. Ardından gelen kelimeye bak.",
+   "aciklama": "{{makes the costumes}}: kostümleri yapıyor. (metin bizim)",
+   "kavram": "costume",
+   "metinBaslik": "Carnival Day",
+   "metin": [
+    "{{Our town has a carnival every spring.}}",
+    "{{My sister makes the costumes at home.}}",
+    "{{I play the drum in the school band.}}",
+    "{{In the evening, we all dance in the square.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "{{sister}}, kız kardeş ya da abla geçen cümleyi ara.",
+   "serit": "Ablanın karnaval için yaptığı iş",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Ablanın işini istiyor, anlatanınkini değil.",
+     "Anahtar kelime: {{sister}}, kız kardeş, abla.",
+     "Kanıt: Ablanın geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu işi kim yapıyor?"
+    ]
+   }
+  },
+  {
+   "soru": "Maçta kaç kişi vardı?",
+   "secenekler": [
+    "yüz",
+    "bin",
+    "on bin"
+   ],
+   "dogru": 2,
+   "ipucu": "{{ten thousand}} sözünü iki parça hâlinde düşün.",
+   "aciklama": "{{a crowd of ten thousand people}}: on bin kişilik kalabalık. (metin bizim)",
+   "kavram": "crowd",
+   "metinBaslik": "A Big Match",
+   "metin": [
+    "{{We went to a big match on Sunday.}}",
+    "{{There was a crowd of ten thousand people.}}",
+    "{{It was cold, but everyone was singing.}}",
+    "{{We got home at midnight.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Sayı geçen cümleyi ara.",
+   "serit": "Maçtaki insan sayısı",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Kalabalığın kaç kişi olduğunu istiyor.",
+     "Anahtar kelime: {{people}}, insanlar.",
+     "Kanıt: İnsan sayısının yazdığı cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metindeki sayı bu mu?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "carnival": {
+    "ornekTr": "Dünyanın en büyük karnavalı Brezilya'da, Rio'dadır."
+   },
+   "parade": {
+    "ornekTr": "Benim şehrimde her yıl bir geçit töreni olur.",
+    "ara": {
+     "yer": "a",
+     "soru": "Sokakta birlikte yürüyenler hangi cümlede? Dokun.",
+     "cumle": "{The children are asleep.} {+Dancers in costumes walk past, and we wave from the pavement.} {My dad drives to work.}"
+    }
+   },
+   "costume": {
+    "ornekTr": "Dansçıların hepsi harika kostümler giyiyordu."
+   },
+   "ceremony": {
+    "ornekTr": "Tören genellikle uzun geçmişi olan resmî bir etkinliktir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Törende olan kim? Dokun.",
+     "cumle": "{Mert} plays in the garden, {+my aunt} gets married in front of her guests, and {Ece} eats popcorn."
+    }
+   },
+   "crowd": {
+    "ornekTr": "Daha saat onda 50.000 kişilik bir kalabalık vardı!",
+    "ara": {
+     "yer": "a",
+     "soru": "Kalabalık bir yer hangi cümlede? Dokun.",
+     "cumle": "{+Thousands of fans are waiting at the gate.} {Two boys are sitting under a tree.} {The classroom is empty.}"
+    }
+   },
+   "atmosphere": {
+    "ornekTr": "Güzel müzik ve çok sayıda insan genellikle iyi bir hava yaratır."
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "{{carnival}} karnaval · {{parade}} {geçit töreni|kalabalık}."
+   },
+   {
+    "i": 4,
+    "c": "{{atmosphere}}: {ortamın havası|özel kıyafet}."
+   }
+  ]
+ }
+}

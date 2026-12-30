@@ -1,0 +1,370 @@
+{
+ "id": "u7k3",
+ "unite": "Unit 7: A world of celebration",
+ "baslik": "Past perfect (had + V3)",
+ "sayfalar": "SB s. 85 · WB s. 58, 100, 101",
+ "giris": "Parka vardık ama havai fişekler bitmişti! Geçmişte iki olay varsa hangisi daha önce oldu? Bunu {{past perfect}} ile söyleriz. Önce animasyonu izle, sonra birlikte cümle kuralım.",
+ "kavramlar": [
+  {
+   "ad": "past perfect",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='7' y='34' width='50' height='34' rx='8' fill='#b8661a' stroke='#fff' stroke-width='1.5'/><text x='32' y='57' text-anchor='middle' fill='#fff' font-size='17' font-weight='700'>1</text><rect x='65' y='34' width='50' height='34' rx='8' fill='#3b6fc4' stroke='#fff' stroke-width='1.5'/><text x='90' y='57' text-anchor='middle' fill='#fff' font-size='17' font-weight='700'>2</text><path d='M8,82 H104' stroke='#c9d3f2' stroke-width='4' stroke-linecap='round'/><path d='M114,82 L100,74 V90 Z' fill='#c9d3f2'/><text x='32' y='106' text-anchor='middle' fill='#ffd166' font-size='16' font-weight='700'>had</text></svg>",
+   "aciklama": "Geçmişte iki olay varsa daha önce olanı anlatır.",
+   "ek": "Türkçedeki “bitmişti, gelmişti, görmüştü” gibi.",
+   "akilda": "daha önce olan: bitmişti",
+   "ornek": "When we got to the park, the fireworks had finished.",
+   "ornekTr": "Parka vardığımızda havai fişekler bitmişti. (SB s. 85)",
+   "soru": {
+    "soru": "{{When I got home, my dad had cooked dinner.}} Önce hangisi oldu?",
+    "secenekler": [
+     "Ben eve geldim.",
+     "Babam yemeği pişirdi.",
+     "İkisi aynı anda oldu."
+    ],
+    "dogru": 1,
+    "ipucu": "{{had}} hangi olayın yanında?",
+    "aciklama": "{{had cooked}}: pişirmişti. Yemek ben gelmeden önce pişti. (WB s. 100; cümle bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "had + past participle",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='32.0' y='25' width='56' height='30' rx='8' fill='#b8661a'/><text x='60' y='46' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>had</text><text x='60' y='68' text-anchor='middle' fill='#ffd166' font-size='20' font-weight='700'>+</text><rect x='14.0' y='77' width='92' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='98' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>finished</text></svg>",
+   "aciklama": "Kalıp iki parçalıdır: {{had}} ve fiilin {{past participle}} biçimi.",
+   "ek": "{{had}} herkes için aynıdır: {{I had, she had, they had}}. Kısası {{I'd, she'd, they'd}}.",
+   "akilda": "had + won",
+   "ornek": "I was happy because my team had won.",
+   "ornekTr": "Mutluydum, çünkü takımım kazanmıştı. (WB s. 101)",
+   "formul": [
+    [
+     {
+      "t": "My team",
+      "r": "ozne",
+      "alt": "kim"
+     },
+     {
+      "t": "had",
+      "r": "yard",
+      "alt": "hep aynı"
+     },
+     {
+      "t": "won",
+      "r": "fiil",
+      "alt": "past participle"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "{{She was sad because she ____ her keys.}} Hangisi gelir?",
+    "secenekler": [
+     "had lost",
+     "has lose",
+     "had lose"
+    ],
+    "dogru": 0,
+    "ipucu": "İki parçaya da bak: Yardımcı kelime ve fiilin biçimi.",
+    "aciklama": "{{had lost}}: kaybetmişti. (WB s. 100; cümle bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "hadn't",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='18.0' y='37' width='84' height='30' rx='8' fill='#b8434e'/><text x='60' y='58' text-anchor='middle' fill='#fff' font-size='20' font-weight='700'>hadn't</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>yapmamıştı</text></svg>",
+   "aciklama": "Olumsuzu {{hadn't}}: yapmamıştı, gitmemişti.",
+   "ek": "{{had not}} sözünün kısasıdır. Arkasındaki fiilin biçimi değişmez.",
+   "akilda": "yapmamıştı",
+   "ornek": "We hadn't seen the news, so we didn't know about the storms.",
+   "ornekTr": "Haberleri izlememiştik, bu yüzden fırtınaları bilmiyorduk. (WB s. 100)",
+   "soru": {
+    "soru": "{{Ali hadn't locked the door.}} Bu ne demek?",
+    "secenekler": [
+     "Ali kapıyı kilitlemişti.",
+     "Ali kapıyı kilitleyecekti.",
+     "Ali kapıyı kilitlememişti."
+    ],
+    "dogru": 2,
+    "ipucu": "Cümle olumlu mu, olumsuz mu?",
+    "aciklama": "{{hadn't locked}}: kilitlememişti. (WB s. 100; cümle bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Had …?",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='30.0' y='13' width='60' height='30' rx='8' fill='#b8661a'/><text x='60' y='34' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>Had</text><text x='60' y='72' text-anchor='middle' fill='#fff' font-size='17' font-weight='700'>he finished</text><text x='60' y='102' text-anchor='middle' fill='#ffd166' font-size='30' font-weight='700'>?</text></svg>",
+   "aciklama": "Soru yaparken {{had}} öznenin önüne geçer.",
+   "ek": "Kısa cevap: {{Yes, he had.}} Ya da: {{No, he hadn't.}}",
+   "akilda": "had öne geçer",
+   "ornek": "Had the parade already started when you arrived?",
+   "ornekTr": "Sen vardığında geçit töreni çoktan başlamış mıydı? (SB s. 85)",
+   "formul": [
+    [
+     {
+      "t": "Had",
+      "r": "yard"
+     },
+     {
+      "t": "the parade",
+      "r": "ozne",
+      "alt": "ne"
+     },
+     {
+      "t": "started",
+      "r": "fiil",
+      "alt": "past participle"
+     },
+     {
+      "t": "?",
+      "r": "diger"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "{{____ they eaten lunch before the match?}} Hangisi gelir?",
+    "secenekler": [
+     "Did",
+     "Had",
+     "Were"
+    ],
+    "dogru": 1,
+    "ipucu": "{{eaten}} üçüncü biçim. Yanına hangi yardımcı kelime gelir?",
+    "aciklama": "{{Had they eaten …?}} Öğle yemeği yemişler miydi? (WB s. 100; cümle bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "because",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 40) scale(1)'><path d='M-34,-15 H34 V-5 Q26,0 34,5 V15 H-34 V5 Q-26,0 -34,-5 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><path d='M18,-13 V13' stroke='#1b2340' stroke-width='1.6' stroke-dasharray='3 3'/><text x='-6' y='5' text-anchor='middle' fill='#1b2340' font-size='12' font-weight='700'>TICKET</text></g><g transform='translate(60 40) scale(1)'><path d='M-17,-17 L17,17 M17,-17 L-17,17' stroke='#ff5c5c' stroke-width='6' stroke-linecap='round'/></g><text x='60' y='86' text-anchor='middle' fill='#ffd166' font-size='20' font-weight='700'>because</text><text x='60' y='107' text-anchor='middle' fill='#c9d3f2' font-size='13' font-weight='700'>neden</text></svg>",
+   "aciklama": "Neden daha önce olduysa {{because}} tarafında {{past perfect}} kullanırız.",
+   "ek": "Sonuç cümlesi {{past simple}} olur: {{I couldn't}}, {{I was}}.",
+   "akilda": "çünkü … -mişti",
+   "ornek": "I couldn't call you on Friday because I had left my phone at home.",
+   "ornekTr": "Cuma günü seni arayamadım, çünkü telefonumu evde bırakmıştım. (WB s. 100)",
+   "soru": {
+    "soru": "{{I was tired because ____.}} Hangisi uyar?",
+    "secenekler": [
+     "I had slept badly",
+     "I went to bed now",
+     "I will sleep badly"
+    ],
+    "dogru": 0,
+    "ipucu": "Yorgunluktan önce ne olmuş olabilir?",
+    "aciklama": "{{I had slept badly}}: kötü uyumuştum. (WB s. 58; cümle bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "after / before",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g><circle cx='34' cy='40' r='14' fill='#e0565b' stroke='#fff' stroke-width='2.5'/><text x='34' y='46' text-anchor='middle' fill='#fff' font-size='17' font-weight='700'>1</text></g><g><circle cx='86' cy='40' r='14' fill='#3b6fc4' stroke='#fff' stroke-width='2.5'/><text x='86' y='46' text-anchor='middle' fill='#fff' font-size='17' font-weight='700'>2</text></g><text x='60' y='47' text-anchor='middle' fill='#ffd166' font-size='24' font-weight='700'>→</text><text x='60' y='84' text-anchor='middle' fill='#ffb27a' font-size='19' font-weight='700'>after</text><text x='60' y='106' text-anchor='middle' fill='#8fd0ff' font-size='19' font-weight='700'>before</text></svg>",
+   "aciklama": "{{after}}: -den sonra. {{before}}: -den önce. İkisi de olayları sıraya koyar.",
+   "ek": "{{After he'd phoned …, he ordered …}} Telefon önce, sipariş sonra.",
+   "akilda": "sonra, önce",
+   "ornek": "After he'd phoned his mum, he ordered a pizza.",
+   "ornekTr": "Annesini aradıktan sonra pizza sipariş etti. (WB s. 58)",
+   "soru": {
+    "soru": "{{Ece had read the book before she saw the film.}} Ece ne yaptı?",
+    "secenekler": [
+     "Önce filmi izledi.",
+     "Kitabı hiç okumadı.",
+     "Önce kitabı okudu."
+    ],
+    "dogru": 2,
+    "ipucu": "{{had}} hangi işin yanında, ona bak.",
+    "aciklama": "{{before she saw the film}}: filmi görmeden önce. (WB s. 58; cümle bizim)"
+   },
+   "renk": "#c2487f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "already",
+   "tr": "çoktan, zaten"
+  },
+  {
+   "en": "arrive",
+   "tr": "varmak"
+  },
+  {
+   "en": "leave",
+   "tr": "bırakmak, ayrılmak"
+  },
+  {
+   "en": "realise",
+   "tr": "farkına varmak"
+  },
+  {
+   "en": "miss",
+   "tr": "kaçırmak, özlemek"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "When we got to the park, the fireworks had finished.",
+   "tr": "Parka vardığımızda havai fişekler bitmişti. (SB s. 85)"
+  },
+  {
+   "en": "I was happy because my team had won.",
+   "tr": "Mutluydum, çünkü takımım kazanmıştı. (WB s. 101)"
+  },
+  {
+   "en": "After he'd phoned his mum, he ordered a pizza.",
+   "tr": "Annesini aradıktan sonra pizza sipariş etti. (WB s. 58)"
+  },
+  {
+   "en": "They hadn't been together long.",
+   "tr": "Uzun zamandır birlikte değillerdi. (SB s. 85; kısaltıldı)"
+  },
+  {
+   "en": "Had the parade already started when you arrived?",
+   "tr": "Sen vardığında geçit töreni çoktan başlamış mıydı? (SB s. 85)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{past perfect}}: geçmişte daha önce olan olay.",
+  "Kalıp: {{had}} + {{past participle}}.",
+  "Olumsuzu {{hadn't}}: yapmamıştı.",
+  "Soruda {{had}} başa geçer: {{Had he finished?}}",
+  "{{after}} -den sonra · {{before}} -den önce."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "The train has left.",
+    "The train had left.",
+    "The train hadn't left."
+   ],
+   "dogru": 1,
+   "ipucu": "{{train}} kelimesinden hemen sonrasını dinle.",
+   "aciklama": "Duyduğun cümle {{The train had left.}} Tren kalkmıştı. (cümle bizim)",
+   "kavram": "past perfect",
+   "dinle": "The train had left."
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "Have you met Ali before?",
+    "Did you meet Ali before?",
+    "Had you met Ali before?"
+   ],
+   "dogru": 2,
+   "ipucu": "Yalnız ilk kelimeye odaklan.",
+   "aciklama": "Duyduğun cümle {{Had you met Ali before?}} Ali'yle daha önce tanışmış mıydın? (cümle bizim)",
+   "kavram": "Had …?",
+   "dinle": "Had you met Ali before?"
+  },
+  {
+   "soru": "{{When we arrived at the hall, the show ____.}} Başını kaçırdık. Hangisi gelir?",
+   "secenekler": [
+    "had begun",
+    "had begin",
+    "hadn't begun"
+   ],
+   "dogru": 0,
+   "ipucu": "Başını kaçırdıysak gösteri başlamış mıydı? Bir de fiilin biçimine bak.",
+   "aciklama": "Gösteri biz varmadan başlamıştı: {{had begun}}. (WB s. 100; cümle bizim)",
+   "kavram": "had + past participle"
+  },
+  {
+   "soru": "“Selin bu şehri daha önce görmemişti” demek istiyorsun. Hangisi doğru?",
+   "secenekler": [
+    "Selin had seen this city before.",
+    "Selin didn't saw this city before.",
+    "Selin hadn't seen this city before."
+   ],
+   "dogru": 2,
+   "ipucu": "Cümle olumsuz ve “-memişti” ile bitiyor.",
+   "aciklama": "{{hadn't seen}}: görmemişti. (WB s. 100; cümle bizim)",
+   "kavram": "hadn't"
+  },
+  {
+   "soru": "{{The garden was wet because it ____ all night.}} Hangisi gelir?",
+   "secenekler": [
+    "rains",
+    "had rained",
+    "will rain"
+   ],
+   "dogru": 1,
+   "ipucu": "{{wet}} ıslak demek. Yağmur, bahçe ıslanmadan önce mi yağdı, sonra mı?",
+   "aciklama": "Önce yağmur yağmıştı: {{had rained}}. (WB s. 100; cümle bizim)",
+   "kavram": "because"
+  },
+  {
+   "soru": "{{After Kerem had washed the car, he watched TV.}} Hangi sıra doğru?",
+   "secenekler": [
+    "TV izledi → arabayı yıkadı",
+    "arabayı yıkadı → TV izledi",
+    "arabayı yıkarken TV izledi"
+   ],
+   "dogru": 1,
+   "ipucu": "{{After}} kelimesinin yanındaki iş önce mi oldu, sonra mı?",
+   "aciklama": "Önce arabayı yıkadı, sonra TV izledi. (WB s. 58; cümle bizim)",
+   "kavram": "after / before"
+  },
+  {
+   "soru": "Elif eve gelmeden önce arkadaşları ne yapmıştı?",
+   "secenekler": [
+    "Koltuğun arkasına saklanmıştı.",
+    "Şarkı söylemişti.",
+    "Eve dönmüştü."
+   ],
+   "dogru": 0,
+   "ipucu": "Elif gelmeden önceki işi {{had}} gösterir. Yanındaki fiile bak.",
+   "aciklama": "{{had hidden}}: saklanmıştı. (metin bizim)",
+   "kavram": "past perfect",
+   "metinBaslik": "The Surprise",
+   "metin": [
+    "{{Elif came home at six o'clock.}}",
+    "{{Her friends had hidden behind the sofa.}}",
+    "{{They jumped up and sang a song.}}",
+    "{{Elif was so happy that she cried.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "{{had}} geçen cümleyi ara.",
+   "serit": "Elif gelmeden önce olan şey",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Elif gelmeden önceki olayı istiyor, sonrakini değil.",
+     "Anahtar kelime: {{had}}, daha önce olanı gösterir.",
+     "Kanıt: {{had}} geçen cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu, Elif gelmeden önce mi oldu?"
+    ]
+   }
+  },
+  {
+   "soru": "Ozan çantasını nerede bırakmıştı?",
+   "secenekler": [
+    "evde",
+    "okulda",
+    "otobüste"
+   ],
+   "dogru": 2,
+   "ipucu": "{{had left}}: bırakmıştı. Devamını oku.",
+   "aciklama": "{{He had left it on the bus.}} Onu otobüste bırakmıştı. (metin bizim)",
+   "kavram": "had + past participle",
+   "metinBaslik": "A Bad Morning",
+   "metin": [
+    "{{Ozan got up late on Monday.}}",
+    "{{He couldn't find his bag at school.}}",
+    "{{He had left it on the bus.}}",
+    "{{The driver phoned him in the afternoon.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Çantayı nerede bıraktığını söyleyen cümleyi ara.",
+   "serit": "Çantanın kaldığı yer",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Çantanın bırakıldığı yeri istiyor, arandığı yeri değil.",
+     "Anahtar kelime: {{left}}, bıraktı.",
+     "Kanıt: Bırakmak fiilinin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Orada mı aradı, orada mı bıraktı?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

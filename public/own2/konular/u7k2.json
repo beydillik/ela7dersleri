@@ -1,0 +1,402 @@
+{
+ "id": "u7k2",
+ "unite": "Unit 7: A world of celebration",
+ "baslik": "Festivals 2 (stall, float, lantern…)",
+ "sayfalar": "SB s. 83, 124, 134 · WB s. 56, 62",
+ "giris": "Festival sokağında yürüyoruz. Tezgâhlar, fenerler, havai fişekler… Gördüğümüz 7 şeyin adını öğreneceğiz. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "stall",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1.15)'><rect x='-34' y='-24' width='68' height='24' fill='#a9743f' stroke='#1b2340' stroke-width='1.6'/><path d='M-32,-24 V-52 M32,-24 V-52' stroke='#c9d3f2' stroke-width='4'/><path d='M-38,-66 H-19 V-50 Q-28.5,-40 -38,-50 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><path d='M-19,-66 H0 V-50 Q-9.5,-40 -19,-50 Z' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M0,-66 H19 V-50 Q9.5,-40 0,-50 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><path d='M19,-66 H38 V-50 Q28.5,-40 19,-50 Z' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><circle cx='-20' cy='-29' r='6' fill='#ff9f5a'/><circle cx='-8' cy='-29' r='6' fill='#ff9f5a'/><circle cx='8' cy='-29' r='6' fill='#57d68d'/><circle cx='20' cy='-29' r='6' fill='#57d68d'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>tezgâh</text></svg>",
+   "aciklama": "Tezgâh. Sokakta bir şeyler satılan büyük masa.",
+   "ek": "{{a food stall}}: yiyecek tezgâhı.",
+   "akilda": "tezgâh",
+   "ornek": "There were several stalls selling different types of food.",
+   "ornekTr": "Farklı yiyecekler satan birkaç tezgâh vardı. (SB s. 134)",
+   "soru": {
+    "soru": "Festivalde sokakta mısır satılan masadan mısır aldın. Nereden aldın?",
+    "secenekler": [
+     "a float",
+     "a lantern",
+     "a stall"
+    ],
+    "dogru": 2,
+    "ipucu": "Sokakta satış yapılan yeri ara.",
+    "aciklama": "{{stall}}: tezgâh. (WB s. 62; örnek bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "float",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 90) scale(1)'><circle cx='-24' cy='-5' r='6.5' fill='#1b2340' stroke='#c9d3f2' stroke-width='2'/><circle cx='26' cy='-5' r='6.5' fill='#1b2340' stroke='#c9d3f2' stroke-width='2'/><path d='M-46,-10 V-28 H40 Q50,-26 50,-10 Z' fill='#7a5ce0' stroke='#1b2340' stroke-width='1.6'/><circle cx='-36' cy='-19' r='4.5' fill='#ffd166'/><circle cx='-22' cy='-19' r='4.5' fill='#ff7a9a'/><circle cx='-8' cy='-19' r='4.5' fill='#57d68d'/><circle cx='6' cy='-19' r='4.5' fill='#ffd166'/><circle cx='20' cy='-19' r='4.5' fill='#ff7a9a'/><circle cx='34' cy='-19' r='4.5' fill='#57d68d'/><g transform='translate(-24 -28) scale(1)'><g transform='translate(0 0) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(4 -28) scale(1)'><g transform='translate(0 0) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#ffb03a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(30 -28) scale(1)'><g transform='translate(0 0) scale(0.55)'><rect x='-5' y='-26' width='10' height='26' fill='#8a5a2e'/><circle cy='-42' r='22' fill='#3fa35f' stroke='#1b2340' stroke-width='1.6'/><circle cx='-14' cy='-32' r='12' fill='#3fa35f'/><circle cx='14' cy='-32' r='12' fill='#3fa35f'/></g></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>süslü araç</text></svg>",
+   "aciklama": "Süslü geçit aracı. Üstünde insanlar olur, sokaktan yavaşça geçer.",
+   "ek": "{{float}} fiil olunca suda yüzmek, batmadan durmak demektir. (kitap dışı bilgi)",
+   "akilda": "süslü geçit aracı",
+   "ornek": "We watched the musicians and dancers driving by on floats.",
+   "ornekTr": "Süslü araçlarla geçen müzisyenleri ve dansçıları izledik. (SB s. 134)",
+   "soru": {
+    "soru": "Geçit töreninde çiçekli bir kamyon geçiyor, üstünde dansçılar var. Bu ne?",
+    "secenekler": [
+     "a float",
+     "a funfair",
+     "a stall"
+    ],
+    "dogru": 0,
+    "ipucu": "Tekerlekleri var ve sokaktan geçiyor.",
+    "aciklama": "{{float}}: süslü geçit aracı. (WB s. 62; örnek bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "lantern",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(36 84) scale(1.15)'><path d='M0,-52 V-42' stroke='#c9d3f2' stroke-width='3'/><circle cy='-22' r='28' fill='#ffe58a' fill-opacity='.22'/><path d='M-10,-40 H10 Q22,-22 10,-5 H-10 Q-22,-22 -10,-40 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,-40 Q-11,-22 -4,-5 M4,-40 Q11,-22 4,-5' stroke='#ffd166' stroke-width='2' fill='none'/><rect x='-10' y='-43' width='20' height='5' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><rect x='-10' y='-6' width='20' height='5' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,0 v9 M0,0 v11 M4,0 v9' stroke='#ffd166' stroke-width='2'/></g><g transform='translate(86 74) scale(0.95)'><path d='M0,-52 V-42' stroke='#c9d3f2' stroke-width='3'/><circle cy='-22' r='28' fill='#ffe58a' fill-opacity='.22'/><path d='M-10,-40 H10 Q22,-22 10,-5 H-10 Q-22,-22 -10,-40 Z' fill='#ff9f5a' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,-40 Q-11,-22 -4,-5 M4,-40 Q11,-22 4,-5' stroke='#ffd166' stroke-width='2' fill='none'/><rect x='-10' y='-43' width='20' height='5' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><rect x='-10' y='-6' width='20' height='5' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,0 v9 M0,0 v11 M4,0 v9' stroke='#ffd166' stroke-width='2'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>fener</text></svg>",
+   "aciklama": "Fener. Elde taşınan ya da asılan süslü ışık.",
+   "ek": "Çoğu zaman kâğıttan yapılır.",
+   "akilda": "fener",
+   "ornek": "People had decorated the street with lanterns and it looked beautiful.",
+   "ornekTr": "İnsanlar sokağı fenerlerle süslemişti, çok güzel görünüyordu. (WB s. 62)",
+   "soru": {
+    "soru": "Ağaçların dallarına kâğıttan, içi ışıklı toplar asılmış. Bunlar ne?",
+    "secenekler": [
+     "programmes",
+     "lanterns",
+     "floats"
+    ],
+    "dogru": 1,
+    "ipucu": "Işık veriyorlar ve asılıyorlar.",
+    "aciklama": "{{lantern}}: fener. (WB s. 62; örnek bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "firework",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(40 44) scale(1)'><path d='M0,-9.8 V-28.0' transform='rotate(0)' stroke='#ff7a9a' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-9.8 V-28.0' transform='rotate(30)' stroke='#ffd166' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-9.8 V-28.0' transform='rotate(60)' stroke='#ff7a9a' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-9.8 V-28.0' transform='rotate(90)' stroke='#ffd166' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-9.8 V-28.0' transform='rotate(120)' stroke='#ff7a9a' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-9.8 V-28.0' transform='rotate(150)' stroke='#ffd166' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-9.8 V-28.0' transform='rotate(180)' stroke='#ff7a9a' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-9.8 V-28.0' transform='rotate(210)' stroke='#ffd166' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-9.8 V-28.0' transform='rotate(240)' stroke='#ff7a9a' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-9.8 V-28.0' transform='rotate(270)' stroke='#ffd166' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-9.8 V-28.0' transform='rotate(300)' stroke='#ff7a9a' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-9.8 V-28.0' transform='rotate(330)' stroke='#ffd166' stroke-width='3.4' stroke-linecap='round'/><circle r='3' fill='#fff'/></g><g transform='translate(88 34) scale(1)'><path d='M0,-7.0 V-20.0' transform='rotate(0)' stroke='#57d68d' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-7.0 V-20.0' transform='rotate(30)' stroke='#8fd0ff' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-7.0 V-20.0' transform='rotate(60)' stroke='#57d68d' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-7.0 V-20.0' transform='rotate(90)' stroke='#8fd0ff' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-7.0 V-20.0' transform='rotate(120)' stroke='#57d68d' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-7.0 V-20.0' transform='rotate(150)' stroke='#8fd0ff' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-7.0 V-20.0' transform='rotate(180)' stroke='#57d68d' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-7.0 V-20.0' transform='rotate(210)' stroke='#8fd0ff' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-7.0 V-20.0' transform='rotate(240)' stroke='#57d68d' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-7.0 V-20.0' transform='rotate(270)' stroke='#8fd0ff' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-7.0 V-20.0' transform='rotate(300)' stroke='#57d68d' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-7.0 V-20.0' transform='rotate(330)' stroke='#8fd0ff' stroke-width='3.4' stroke-linecap='round'/><circle r='3' fill='#fff'/></g><g transform='translate(88 78) scale(1)'><path d='M0,-5.6 V-16.0' transform='rotate(0)' stroke='#c86bd6' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(30)' stroke='#ff9f5a' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(60)' stroke='#c86bd6' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(90)' stroke='#ff9f5a' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(120)' stroke='#c86bd6' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(150)' stroke='#ff9f5a' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(180)' stroke='#c86bd6' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(210)' stroke='#ff9f5a' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(240)' stroke='#c86bd6' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(270)' stroke='#ff9f5a' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(300)' stroke='#c86bd6' stroke-width='3.4' stroke-linecap='round'/><path d='M0,-5.6 V-16.0' transform='rotate(330)' stroke='#ff9f5a' stroke-width='3.4' stroke-linecap='round'/><circle r='3' fill='#fff'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>havai fişek</text></svg>",
+   "aciklama": "Havai fişek. Gökyüzünde patlar, renkli ışık ve ses çıkarır.",
+   "ek": "Çoğu zaman çoğul söylenir: {{fireworks}}.",
+   "akilda": "havai fişek",
+   "ornek": "You can see a beautiful display of fireworks in the night sky, with thousands exploding over the Sydney Opera House.",
+   "ornekTr": "Gece göğünde güzel bir havai fişek gösterisi görebilirsin; binlercesi Sidney Opera Binası'nın üstünde patlar. (WB s. 56)",
+   "soru": {
+    "soru": "Gece gökyüzünde “bum!” diye bir ses, sonra renkli ışıklar. Ne gördün?",
+    "secenekler": [
+     "fireworks",
+     "stalls",
+     "decorations"
+    ],
+    "dogru": 0,
+    "ipucu": "Yeri gökyüzü, hem sesi hem ışığı var.",
+    "aciklama": "{{fireworks}}: havai fişekler. (WB s. 62; örnek bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "decoration",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 30) scale(1)'><path d='M-50.0,0 Q0,20 50.0,0' stroke='#c9d3f2' stroke-width='2' fill='none'/><path d='M-48.0,3.1 H-35.3 L-41.7,20.1 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><path d='M-31.3,7.5 H-18.7 L-25.0,24.5 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><path d='M-14.7,9.7 H-2.0 L-8.3,26.7 Z' fill='#4fb8a8' stroke='#1b2340' stroke-width='1.6'/><path d='M2.0,9.7 H14.7 L8.3,26.7 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1.6'/><path d='M18.7,7.5 H31.3 L25.0,24.5 Z' fill='#ff9f5a' stroke='#1b2340' stroke-width='1.6'/><path d='M35.3,3.1 H48.0 L41.7,20.1 Z' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/></g><g transform='translate(60 62) scale(1)'><path d='M-50.0,0 Q0,20 50.0,0' stroke='#c9d3f2' stroke-width='2' fill='none'/><path d='M-47.6,3.6 H-32.4 L-40.0,20.6 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><path d='M-27.6,8.4 H-12.4 L-20.0,25.4 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><path d='M-7.6,10.0 H7.6 L0.0,27.0 Z' fill='#4fb8a8' stroke='#1b2340' stroke-width='1.6'/><path d='M12.4,8.4 H27.6 L20.0,25.4 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1.6'/><path d='M32.4,3.6 H47.6 L40.0,20.6 Z' fill='#ff9f5a' stroke='#1b2340' stroke-width='1.6'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>süs</text></svg>",
+   "aciklama": "Süs. Bir yeri daha güzel göstermek için konan şey.",
+   "ek": "Fiili {{decorate}}: süslemek.",
+   "akilda": "süs",
+   "ornek": "There are colourful decorations all over the town and people dress up in traditional Japanese costumes.",
+   "ornekTr": "Şehrin her yerinde renkli süsler vardır; insanlar geleneksel Japon kostümleri giyer. (WB s. 56)",
+   "soru": {
+    "soru": "Doğum günü için odaya renkli bayraklar ve balonlar astın. Bunlar ne?",
+    "secenekler": [
+     "programmes",
+     "stalls",
+     "decorations"
+    ],
+    "dogru": 2,
+    "ipucu": "Oda daha güzel görünsün diye astın.",
+    "aciklama": "{{decorations}}: süsler. (WB s. 62; örnek bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "funfair",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 96) scale(1.05)'><g transform='translate(0 -44)'><path d='M0,0 L-20,44 M0,0 L20,44' stroke='#c9d3f2' stroke-width='5' stroke-linecap='round'/><circle r='32' fill='none' stroke='#ffd166' stroke-width='4'/><path d='M0,0 L0.0,-32.0' stroke='#ffd166' stroke-width='2'/><path d='M0,0 L27.7,-16.0' stroke='#ffd166' stroke-width='2'/><path d='M0,0 L27.7,16.0' stroke='#ffd166' stroke-width='2'/><path d='M0,0 L0.0,32.0' stroke='#ffd166' stroke-width='2'/><path d='M0,0 L-27.7,16.0' stroke='#ffd166' stroke-width='2'/><path d='M0,0 L-27.7,-16.0' stroke='#ffd166' stroke-width='2'/><rect x='-6.0' y='-34.0' width='12' height='11' rx='3' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><rect x='21.7' y='-18.0' width='12' height='11' rx='3' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='21.7' y='14.0' width='12' height='11' rx='3' fill='#57d68d' stroke='#1b2340' stroke-width='1.6'/><rect x='-6.0' y='30.0' width='12' height='11' rx='3' fill='#ff9f5a' stroke='#1b2340' stroke-width='1.6'/><rect x='-33.7' y='14.0' width='12' height='11' rx='3' fill='#c86bd6' stroke='#1b2340' stroke-width='1.6'/><rect x='-33.7' y='-18.0' width='12' height='11' rx='3' fill='#4fb8a8' stroke='#1b2340' stroke-width='1.6'/><circle r='5' fill='#fff'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>lunapark</text></svg>",
+   "aciklama": "Lunapark. Dönme dolap gibi aletlerin ve oyunların olduğu yer.",
+   "ek": "Lunaparkta bindiğimiz aletlere {{ride}} deriz.",
+   "akilda": "lunapark",
+   "ornek": "Children can enjoy fantastic rides at the funfair – like a 40-metre big wheel or a super-fast train.",
+   "ornekTr": "Çocuklar lunaparkta 40 metrelik dönme dolap ya da çok hızlı tren gibi harika aletlere binebilir. (WB s. 56)",
+   "soru": {
+    "soru": "Dönme dolaba ve çarpışan arabalara binmek istiyorsun. Nereye gidersin?",
+    "secenekler": [
+     "a stall",
+     "a funfair",
+     "a float"
+    ],
+    "dogru": 1,
+    "ipucu": "Binilecek aletlerin olduğu yer neresiydi?",
+    "aciklama": "{{funfair}}: lunapark. (WB s. 62; örnek bizim)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "programme",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 94) scale(1.2)'><rect x='-26' y='-66' width='52' height='66' rx='4' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><rect x='-26' y='-66' width='52' height='14' rx='4' fill='#7a5ce0'/><text x='-13' y='-38' text-anchor='middle' fill='#1b2340' font-size='9.5' font-weight='700'>18.00</text><path d='M2,-41 H20' stroke='#9aa4b8' stroke-width='4' stroke-linecap='round'/><text x='-13' y='-24' text-anchor='middle' fill='#1b2340' font-size='9.5' font-weight='700'>19.30</text><path d='M2,-27 H20' stroke='#9aa4b8' stroke-width='4' stroke-linecap='round'/><text x='-13' y='-10' text-anchor='middle' fill='#1b2340' font-size='9.5' font-weight='700'>21.00</text><path d='M2,-13 H20' stroke='#9aa4b8' stroke-width='4' stroke-linecap='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>program</text></svg>",
+   "aciklama": "Program. Hangi etkinliğin saat kaçta olduğunu gösteren plan.",
+   "ek": "Televizyon programına da {{programme}} deriz. (kitap dışı bilgi)",
+   "akilda": "etkinlik programı",
+   "ornek": "We checked our programme to see what time the band was on.",
+   "ornekTr": "Grubun saat kaçta çıkacağını görmek için programımıza baktık. (SB s. 134)",
+   "soru": {
+    "soru": "Dans gösterisi saat kaçta? Bunu öğrenmek için neye bakarsın?",
+    "secenekler": [
+     "the lantern",
+     "the decoration",
+     "the programme"
+    ],
+    "dogru": 2,
+    "ipucu": "Saatlerin yazılı olduğu kâğıdı düşün.",
+    "aciklama": "{{programme}}: etkinlik programı. (WB s. 62; örnek bizim)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "decorate",
+   "tr": "süslemek"
+  },
+  {
+   "en": "big wheel",
+   "tr": "dönme dolap"
+  },
+  {
+   "en": "ride",
+   "tr": "lunapark aleti"
+  },
+  {
+   "en": "display",
+   "tr": "gösteri"
+  },
+  {
+   "en": "traditional",
+   "tr": "geleneksel"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "There were several stalls selling different types of food.",
+   "tr": "Farklı yiyecekler satan birkaç tezgâh vardı. (SB s. 134)"
+  },
+  {
+   "en": "We checked our programme to see what time the band was on.",
+   "tr": "Grubun saat kaçta çıkacağını görmek için programımıza baktık. (SB s. 134)"
+  },
+  {
+   "en": "We watched the musicians and dancers driving by on floats.",
+   "tr": "Süslü araçlarla geçen müzisyenleri ve dansçıları izledik. (SB s. 134)"
+  },
+  {
+   "en": "When we got to the park, the fireworks had finished.",
+   "tr": "Parka vardığımızda havai fişekler bitmişti. (SB s. 85)"
+  },
+  {
+   "en": "There are colourful decorations all over the town.",
+   "tr": "Şehrin her yerinde renkli süsler var. (WB s. 56; kısaltıldı)"
+  }
+ ],
+ "resimEslestir": true,
+ "akildaKalsin": [
+  "{{stall}} tezgâh · {{float}} süslü geçit aracı.",
+  "{{lantern}} fener · {{firework}} havai fişek.",
+  "{{decoration}}: süs.",
+  "{{funfair}}: lunapark.",
+  "{{programme}}: etkinlik programı."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "firework",
+    "festival",
+    "funfair"
+   ],
+   "dogru": 2,
+   "ipucu": "Üçü de aynı harfle başlıyor. İkinci hecesini dinle.",
+   "aciklama": "Duyduğun kelime {{funfair}}: lunapark.",
+   "kavram": "funfair",
+   "dinle": "funfair"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "There's a lantern above the stall.",
+    "There's a lantern above the float.",
+    "There's a programme above the stall."
+   ],
+   "dogru": 0,
+   "ipucu": "İki yere dikkat et: ne var, neyin üstünde?",
+   "aciklama": "Duyduğun cümle {{There's a lantern above the stall.}} Tezgâhın üstünde bir fener var. (cümle bizim)",
+   "kavram": "lantern",
+   "dinle": "There's a lantern above the stall."
+  },
+  {
+   "soru": "{{I bought this bracelet at a ____ in the street market.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "float",
+    "stall",
+    "firework"
+   ],
+   "dogru": 1,
+   "ipucu": "{{bought}}, satın aldı demek. Pazarda nereden alışveriş yaparız?",
+   "aciklama": "Sokak pazarında tezgâhtan alınır: {{stall}}. (WB s. 62; cümle bizim)",
+   "kavram": "stall"
+  },
+  {
+   "soru": "{{Don't be scared! That loud noise is only ____.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "decorations",
+    "programmes",
+    "fireworks"
+   ],
+   "dogru": 2,
+   "ipucu": "{{loud noise}} yüksek ses demek. Hangisi ses çıkarır?",
+   "aciklama": "Yüksek sesi havai fişekler çıkarır: {{fireworks}}. (WB s. 62; cümle bizim)",
+   "kavram": "firework"
+  },
+  {
+   "soru": "Hangisi {{funfair}} yerinde yapılır?",
+   "secenekler": [
+    "ride a roller coaster",
+    "take an exam",
+    "visit a doctor"
+   ],
+   "dogru": 0,
+   "ipucu": "Oraya eğlenmeye gideriz.",
+   "aciklama": "Hız trenine lunaparkta binilir: {{ride a roller coaster}}. (WB s. 62; örnek bizim)",
+   "kavram": "funfair"
+  },
+  {
+   "soru": "“Süslü araç bizim sokaktan geçti” demek istiyorsun. Hangisi doğru?",
+   "secenekler": [
+    "The stall went down our street.",
+    "The float went down our street.",
+    "The lantern went down our street."
+   ],
+   "dogru": 1,
+   "ipucu": "Üç kelimeden hangisinin tekerlekleri var?",
+   "aciklama": "{{float}}: süslü geçit aracı. (WB s. 62; cümle bizim)",
+   "kavram": "float"
+  },
+  {
+   "soru": "Kerem otobüste ne kaybetti?",
+   "secenekler": [
+    "bileti",
+    "programı",
+    "telefonu"
+   ],
+   "dogru": 1,
+   "ipucu": "{{lost}} kelimesinden hemen sonrasını oku.",
+   "aciklama": "{{lost the programme}}: programı kaybetti. (metin bizim)",
+   "kavram": "programme",
+   "metinBaslik": "The Lost Paper",
+   "metin": [
+    "{{Kerem and I went to a film festival.}}",
+    "{{Kerem lost the programme on the bus.}}",
+    "{{So we didn't know the film times.}}",
+    "{{A kind woman gave us hers.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "{{lost}}, kaybetti geçen cümleyi ara.",
+   "serit": "Kerem'in otobüste kaybettiği şey",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Kaybolan şeyi istiyor.",
+     "Anahtar kelime: {{lost}}, kaybetti.",
+     "Kanıt: Kaybetmek fiilinin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin bunun kaybolduğunu söylüyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "Zeynep ne yaptı?",
+   "secenekler": [
+    "kâğıt süs",
+    "çikolatalı kek",
+    "sınıf için şarkı"
+   ],
+   "dogru": 0,
+   "ipucu": "{{made}}, yaptı demek. Ardından gelen iki kelimeyi oku.",
+   "aciklama": "{{paper decorations for the windows}}: pencereler için kâğıt süsler. (metin bizim)",
+   "kavram": "decoration",
+   "metinBaslik": "Class 7B's Room",
+   "metin": [
+    "{{We had a class party on Friday.}}",
+    "{{Ali brought a big chocolate cake.}}",
+    "{{Zeynep made paper decorations for the windows.}}",
+    "{{Our teacher played the guitar.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Zeynep'in adının geçtiği cümleyi ara.",
+   "serit": "Zeynep'in yaptığı şey",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Zeynep'in yaptığını istiyor, Ali'nin getirdiğini değil.",
+     "Anahtar kelime: {{made}}, yaptı.",
+     "Kanıt: Zeynep'in adının geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bunu Zeynep mi yaptı?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "float": {
+    "ek": "{{float}} fiil olunca suda yüzmek, batmadan durmak demektir.",
+    "ornekTr": "Süslü araçlarla geçen müzisyenleri ve dansçıları izledik."
+   },
+   "programme": {
+    "ek": "Televizyon programına da {{programme}} deriz.",
+    "ornekTr": "Grubun saat kaçta çıkacağını görmek için programımıza baktık.",
+    "ara": {
+     "yer": "a",
+     "soru": "Saatleri nereden öğreniyoruz? Dokun.",
+     "cumle": "Look at {+the plan of the day}, not at {the red balloon} or {the food table}."
+    }
+   },
+   "stall": {
+    "ornekTr": "Farklı yiyecekler satan birkaç tezgâh vardı.",
+    "ara": {
+     "yer": "a",
+     "soru": "Satış yapan kim? Dokun.",
+     "cumle": "{Ali} flies a kite, {Selin} reads a map, and {+Mrs Demir} sells scarves at her table outside."
+    }
+   },
+   "lantern": {
+    "ornekTr": "İnsanlar sokağı fenerlerle süslemişti, çok güzel görünüyordu.",
+    "ara": {
+     "yer": "a",
+     "soru": "Elde taşınan ışıklar hangi cümlede? Dokun.",
+     "cumle": "{The road is long and dark.} {+We carry small paper lights in our hands.} {The shop is closed today.}"
+    }
+   },
+   "firework": {
+    "ornekTr": "Gece göğünde güzel bir havai fişek gösterisi görebilirsin; binlercesi Sidney Opera Binası'nın üstünde patlar."
+   },
+   "decoration": {
+    "ornekTr": "Şehrin her yerinde renkli süsler vardır; insanlar geleneksel Japon kostümleri giyer."
+   },
+   "funfair": {
+    "ornekTr": "Çocuklar lunaparkta 40 metrelik dönme dolap ya da çok hızlı tren gibi harika aletlere binebilir."
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "{{lantern}} {fener|tezgâh} · {{firework}} havai fişek."
+   },
+   {
+    "i": 3,
+    "c": "{{funfair}}: {lunapark|geçit aracı}."
+   }
+  ]
+ }
+}

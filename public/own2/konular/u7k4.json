@@ -1,0 +1,402 @@
+{
+ "id": "u7k4",
+ "unite": "Unit 7: A world of celebration",
+ "baslik": "Music festivals and live music (gig, stage, encore…)",
+ "sayfalar": "SB s. 86, 124, 134 · WB s. 59, 62",
+ "giris": "Bir konsere gidiyoruz! Sahne, ana grup, son şarkı… Canlı müzik için 7 yeni kelime var. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "gig",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 84) scale(1)'><path d='M-46.0,0 V-14 H46.0 V0 Z' fill='#8a5a2e' stroke='#1b2340' stroke-width='1.6'/><path d='M-43.0,-14 V-72 H43.0 V-14' stroke='#c9d3f2' stroke-width='5' fill='none'/><path d='M-32.0,-70 l-10,40 h26 Z M32.0,-70 l10,40 h-26 Z' fill='#ffe58a' fill-opacity='.4'/><g transform='translate(-14 -14) scale(1)'><g transform='translate(0 0) scale(1.2)'><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M10,-20 L14,-27' stroke='#c9d3f2' stroke-width='3'/><circle cx='15' cy='-29' r='3.6' fill='#1b2340' stroke='#c9d3f2'/></g></g><g transform='translate(18 -36) scale(1)'><g transform='translate(0 0) scale(0.6)'><g transform='rotate(35)'><rect x='-3.5' y='-54' width='7' height='40' fill='#6b4a2b' stroke='#1b2340' stroke-width='1.6'/><rect x='-7' y='-62' width='14' height='11' rx='2' fill='#8a5a2e' stroke='#1b2340' stroke-width='1.6'/><path d='M0,-18 Q14,-18 12,-6 Q10,0 17,8 Q18,24 0,24 Q-18,24 -17,8 Q-10,0 -12,-6 Q-14,-18 0,-18 Z' fill='#e0913a' stroke='#1b2340' stroke-width='1.6'/><circle cy='2' r='5' fill='#1b2340'/></g></g></g></g><g transform='translate(24.0 100) scale(0.6)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(42.0 95) scale(0.6)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(60.0 100) scale(0.6)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(78.0 95) scale(0.6)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(96.0 100) scale(0.6)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></svg>",
+   "aciklama": "Konser, canlı müzik gösterisi.",
+   "ek": "Günlük dilde söylenir. Çoğu zaman küçük konserler için kullanılır. (kitap dışı bilgi)",
+   "akilda": "konser",
+   "ornek": "We went to a small gig last night – it was one of the best live events I've been to.",
+   "ornekTr": "Dün gece küçük bir konsere gittik; gittiğim en iyi canlı etkinliklerden biriydi. (WB s. 62)",
+   "soru": {
+    "soru": "Abinin grubu cumartesi bir kafede canlı çalacak. Bu etkinlik ne?",
+    "secenekler": [
+     "a venue",
+     "a gig",
+     "a track"
+    ],
+    "dogru": 1,
+    "ipucu": "Canlı müzik dinlemeye gidiyorsun.",
+    "aciklama": "{{gig}}: konser. (SB s. 86; örnek bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "venue",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 80) scale(1.05)'><rect x='-42' y='-36' width='84' height='36' fill='#ffe3b0' stroke='#1b2340'/><rect x='-14' y='-50' width='28' height='50' fill='#ffd08a' stroke='#1b2340'/><path d='M-18.0,-50 L0,-64 L18.0,-50 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-36' y='-27' width='10' height='11' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='26' y='-27' width='10' height='11' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><rect x='-6' y='-15' width='12' height='15' fill='#6b4a2b'/><circle cy='-38' r='5' fill='#fff' stroke='#1b2340' stroke-width='.8'/><path d='M0,-41 V-38 H2.5' stroke='#1b2340' fill='none'/></g><path d='M60,8 q-11,0 -11,10 q0,8 11,18 q11,-10 11,-18 q0,-10 -11,-10 Z' fill='#e0565b' stroke='#fff' stroke-width='1.5'/><circle cx='60' cy='18' r='4' fill='#fff'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>etkinlik yeri</text></svg>",
+   "aciklama": "Etkinliğin yapıldığı yer.",
+   "ek": "Konser salonu, stadyum ya da bir çiftlik olabilir.",
+   "akilda": "etkinlik yeri",
+   "ornek": "The venue for Glastonbury Festival is a farm in England.",
+   "ornekTr": "Glastonbury Festivali'nin yapıldığı yer İngiltere'de bir çiftliktir. (WB s. 59)",
+   "soru": {
+    "soru": "“Konser nerede olacak?” diye soruyorsun. Neyi öğrenmek istiyorsun?",
+    "secenekler": [
+     "the venue",
+     "the encore",
+     "the support act"
+    ],
+    "dogru": 0,
+    "ipucu": "Soru kelimen “nerede”.",
+    "aciklama": "{{venue}}: etkinliğin yeri. (SB s. 86; örnek bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "stage",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 90) scale(1)'><path d='M-52.0,0 V-14 H52.0 V0 Z' fill='#8a5a2e' stroke='#1b2340' stroke-width='1.6'/><path d='M-49.0,-14 V-72 H49.0 V-14' stroke='#c9d3f2' stroke-width='5' fill='none'/><path d='M-38.0,-70 l-10,40 h26 Z M38.0,-70 l10,40 h-26 Z' fill='#ffe58a' fill-opacity='.4'/><g transform='translate(0 -40) scale(1)'><g transform='rotate(90) scale(1)'><path d='M-16,0 H4' stroke='#ffd166' stroke-width='6' stroke-linecap='round'/><path d='M16,0 L2,-10 V10 Z' fill='#ffd166'/></g></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>sahne</text></svg>",
+   "aciklama": "Sahne. Müzisyenlerin çaldığı yüksek yer.",
+   "ek": "{{on the stage}}: sahnede.",
+   "akilda": "sahne",
+   "ornek": "I was standing very near the stage, so I saw all of the band members really clearly.",
+   "ornekTr": "Sahneye çok yakın duruyordum, bu yüzden grubun bütün üyelerini çok net gördüm. (SB s. 86)",
+   "soru": {
+    "soru": "Şarkıcı nerede durup şarkı söyler?",
+    "secenekler": [
+     "on the track",
+     "on the tent",
+     "on the stage"
+    ],
+    "dogru": 2,
+    "ipucu": "Herkesin baktığı yüksek yer.",
+    "aciklama": "{{on the stage}}: sahnede. (SB s. 86; örnek bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "headliner",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 90) scale(1)'><g transform='translate(0 0) scale(1.9)'><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M10,-20 L14,-27' stroke='#c9d3f2' stroke-width='3'/><circle cx='15' cy='-29' r='3.6' fill='#1b2340' stroke='#c9d3f2'/></g></g><g transform='translate(24 34) scale(1.3)'><path d='M0,-10 L3,-3 L10,-3 L4,2 L6,9 L0,5 L-6,9 L-4,2 L-10,-3 L-3,-3 Z' fill='#ffd166'/></g><g transform='translate(102 20) scale(1.2)'><path d='M0,-10 L3,-3 L10,-3 L4,2 L6,9 L0,5 L-6,9 L-4,2 L-10,-3 L-3,-3 Z' fill='#ffd166'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>ana sanatçı</text></svg>",
+   "aciklama": "Festivalin ana sanatçısı ya da ana grubu.",
+   "ek": "Afişte adı en büyük yazılır. (kitap dışı bilgi)",
+   "akilda": "ana sanatçı, ana grup",
+   "ornek": "The headliner on the last night was Blue Wings.",
+   "ornekTr": "Son gecenin ana grubu Blue Wings'ti. (SB s. 86)",
+   "soru": {
+    "soru": "Herkes en ünlü grubu bekliyor, adı afişte en üstte. Bu grup ne?",
+    "secenekler": [
+     "the campsite",
+     "the headliner",
+     "the encore"
+    ],
+    "dogru": 1,
+    "ipucu": "Gecenin en önemli grubu.",
+    "aciklama": "{{headliner}}: ana grup. (SB s. 86; örnek bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "support act",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(28 90) scale(1)'><g transform='translate(0 0) scale(1.15)'><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M10,-20 L14,-27' stroke='#c9d3f2' stroke-width='3'/><circle cx='15' cy='-29' r='3.6' fill='#1b2340' stroke='#c9d3f2'/></g></g><text x='28' y='42' text-anchor='middle' fill='#ffd166' font-size='22' font-weight='700'>1</text><g transform='translate(84 90) scale(1)'><g transform='translate(0 0) scale(1.75)'><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M10,-20 L14,-27' stroke='#c9d3f2' stroke-width='3'/><circle cx='15' cy='-29' r='3.6' fill='#1b2340' stroke='#c9d3f2'/></g></g><text x='50' y='26' text-anchor='middle' fill='#c9d3f2' font-size='22' font-weight='700'>2</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>ön grup</text></svg>",
+   "aciklama": "Ön grup. Ana gruptan önce çıkan, daha az tanınan sanatçı.",
+   "ek": "Seyirciyi ısındırır, sonra ana grup gelir. (kitap dışı bilgi)",
+   "akilda": "ön grup",
+   "ornek": "Sometimes, the support act is better than the main performer.",
+   "ornekTr": "Bazen ön grup ana sanatçıdan daha iyidir. (WB s. 62)",
+   "soru": {
+    "soru": "Ana grup saat 21.00'de çıkacak. Saat 20.00'de az tanınan bir grup çalıyor. O grup ne?",
+    "secenekler": [
+     "the support act",
+     "the headliner",
+     "the venue"
+    ],
+    "dogru": 0,
+    "ipucu": "Ana gruptan önce sahnede olanı ara.",
+    "aciklama": "{{support act}}: ön grup. (SB s. 86; örnek bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "encore",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 64) scale(1)'><g transform='translate(0 0) scale(1.4)'><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M10,-20 L14,-27' stroke='#c9d3f2' stroke-width='3'/><circle cx='15' cy='-29' r='3.6' fill='#1b2340' stroke='#c9d3f2'/></g></g><g transform='translate(18.0 94) scale(0.7)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(39.0 89) scale(0.7)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(60.0 94) scale(0.7)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(81.0 89) scale(0.7)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(102.0 94) scale(0.7)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><text x='24' y='32' text-anchor='middle' fill='#ffd166' font-size='24' font-weight='700'>+1</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>ek şarkı</text></svg>",
+   "aciklama": "Konserin sonunda seyirci isteyince çalınan ek şarkı.",
+   "ek": "Türkçede “bis” deriz.",
+   "akilda": "ek şarkı, bis",
+   "ornek": "They were so popular that they had to play an encore.",
+   "ornekTr": "O kadar sevildiler ki bir şarkı daha çalmak zorunda kaldılar. (SB s. 86)",
+   "soru": {
+    "soru": "Konser bitti ama herkes “Bir daha!” diye bağırıyor. Grup dönüp bir şarkı daha çalıyor. Bu ne?",
+    "secenekler": [
+     "a gig",
+     "a stage",
+     "an encore"
+    ],
+    "dogru": 2,
+    "ipucu": "Bu şarkı programın sonunda, fazladan geldi.",
+    "aciklama": "{{encore}}: ek şarkı. (SB s. 86; örnek bizim)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "track",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 50) scale(1)'><circle r='33' fill='#14182b' stroke='#7b8296' stroke-width='2'/><circle r='25' fill='none' stroke='#5c6a8c'/><circle r='18' fill='none' stroke='#5c6a8c'/><circle r='11' fill='#e0565b'/><circle r='2.5' fill='#fff'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>şarkı, parça</text></svg>",
+   "aciklama": "Şarkı, müzik parçası. Albümdeki her şarkı bir {{track}}.",
+   "ek": "{{their latest track}}: en yeni şarkıları.",
+   "akilda": "şarkı, parça",
+   "ornek": "When they played their latest track, the crowd were so happy.",
+   "ornekTr": "En yeni şarkılarını çaldıklarında kalabalık çok mutlu oldu. (SB s. 86)",
+   "soru": {
+    "soru": "Albümde 12 şarkı var, sen en çok üçüncüyü seviyorsun. Üçüncü şarkı ne?",
+    "secenekler": [
+     "the third stage",
+     "the third track",
+     "the third venue"
+    ],
+    "dogru": 1,
+    "ipucu": "Albümün içindeki her parçanın adı.",
+    "aciklama": "{{track}}: şarkı, parça. (SB s. 86; örnek bizim)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "band member",
+   "tr": "grup üyesi"
+  },
+  {
+   "en": "tent",
+   "tr": "çadır"
+  },
+  {
+   "en": "campsite",
+   "tr": "kamp yeri"
+  },
+  {
+   "en": "fan",
+   "tr": "hayran"
+  },
+  {
+   "en": "live music",
+   "tr": "canlı müzik"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "The headliner on the last night was Blue Wings.",
+   "tr": "Son gecenin ana grubu Blue Wings'ti. (SB s. 86)"
+  },
+  {
+   "en": "They were so popular that they had to play an encore.",
+   "tr": "O kadar sevildiler ki bir şarkı daha çalmak zorunda kaldılar. (SB s. 86)"
+  },
+  {
+   "en": "The venue was great, too – an old castle.",
+   "tr": "Etkinliğin yapıldığı yer de harikaydı; eski bir kale. (SB s. 86)"
+  },
+  {
+   "en": "Sometimes, the support act is better than the main performer.",
+   "tr": "Bazen ön grup ana sanatçıdan daha iyidir. (WB s. 62)"
+  },
+  {
+   "en": "I couldn't see the stage because it was really far away.",
+   "tr": "Sahneyi göremedim, çünkü çok uzaktaydı. (WB s. 62)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{gig}} konser · {{track}} şarkı.",
+  "{{venue}} etkinlik yeri · {{stage}} sahne.",
+  "{{headliner}}: ana grup ya da sanatçı.",
+  "{{support act}}: ön grup.",
+  "{{encore}}: sonda çalınan ek şarkı."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "venue",
+    "tent",
+    "gig"
+   ],
+   "dogru": 0,
+   "ipucu": "Kelime iki heceli mi, tek heceli mi?",
+   "aciklama": "Duyduğun kelime {{venue}}: etkinlik yeri.",
+   "kavram": "venue",
+   "dinle": "venue"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "The headliner was brilliant.",
+    "The support act was brilliant.",
+    "The support act was boring."
+   ],
+   "dogru": 1,
+   "ipucu": "İki yere dikkat et: kimden söz ediyor, nasıldı?",
+   "aciklama": "Duyduğun cümle {{The support act was brilliant.}} Ön grup harikaydı. (cümle bizim)",
+   "kavram": "support act",
+   "dinle": "The support act was brilliant."
+  },
+  {
+   "soru": "{{Our seats were at the back, so we couldn't see the ____.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "track",
+    "encore",
+    "stage"
+   ],
+   "dogru": 2,
+   "ipucu": "{{seats}} koltuklar, {{at the back}} arkada demek. Arkadan nereyi göremeyiz?",
+   "aciklama": "Arkadan sahne iyi görünmez: {{stage}}. (SB s. 86; cümle bizim)",
+   "kavram": "stage"
+  },
+  {
+   "soru": "Bir festival gecesinde sahneye hangi sırayla çıkılır?",
+   "secenekler": [
+    "support act → headliner → encore",
+    "encore → headliner → support act",
+    "headliner → encore → support act"
+   ],
+   "dogru": 0,
+   "ipucu": "Kim ısındırır? En sonda ne çalınır?",
+   "aciklama": "Önce ön grup, sonra ana grup, en sonda ek şarkı. (SB s. 86; örnek bizim)",
+   "kavram": "support act"
+  },
+  {
+   "soru": "{{The ____ for the concert is the sports hall next to our school.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "track",
+    "venue",
+    "headliner"
+   ],
+   "dogru": 1,
+   "ipucu": "{{sports hall}} spor salonu demek. Salon bu konserin nesi?",
+   "aciklama": "Konserin yapılacağı yer: {{venue}}. (SB s. 86; cümle bizim)",
+   "kavram": "venue"
+  },
+  {
+   "soru": "{{This album is short. It has only got six ____.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "gigs",
+    "stages",
+    "tracks"
+   ],
+   "dogru": 2,
+   "ipucu": "{{album}} neyden oluşur?",
+   "aciklama": "Albümde şarkılar vardır: {{tracks}}. (SB s. 86; cümle bizim)",
+   "kavram": "track"
+  },
+  {
+   "soru": "Ana sanatçı nereliydi?",
+   "secenekler": [
+    "İzmirli",
+    "Ankaralı",
+    "Bursalı"
+   ],
+   "dogru": 0,
+   "ipucu": "Bir şehir adı ara.",
+   "aciklama": "{{a singer from Izmir}}: İzmirli bir şarkıcı. (metin bizim)",
+   "kavram": "headliner",
+   "metinBaslik": "My First Concert",
+   "metin": [
+    "{{The show started at eight o'clock.}}",
+    "{{The headliner was a singer from Izmir.}}",
+    "{{She sang for two hours.}}",
+    "{{At the end, she gave her hat to a little boy.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Şarkıcının nereli olduğunu söyleyen cümleyi ara.",
+   "serit": "Ana sanatçının geldiği şehir",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Ana sanatçının şehrini istiyor.",
+     "Anahtar kelime: {{headliner}}, ana sanatçı.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metinde bu şehir var mı?"
+    ]
+   }
+  },
+  {
+   "soru": "Grup ek şarkı olarak ne çaldı?",
+   "secenekler": [
+    "yeni bir şarkı",
+    "eski bir Türk şarkısı",
+    "onuncu şarkı"
+   ],
+   "dogru": 1,
+   "ipucu": "{{encore}} kelimesinden sonrasını oku.",
+   "aciklama": "{{an old Turkish song}}: eski bir Türk şarkısı. (metin bizim)",
+   "kavram": "encore",
+   "metinBaslik": "One More Song",
+   "metin": [
+    "{{The band played ten songs.}}",
+    "{{People didn't want to go home.}}",
+    "{{For the encore, they played an old Turkish song.}}",
+    "{{Everybody sang with them.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Ek şarkıyı anlatan cümleyi ara.",
+   "serit": "Konserin sonundaki ek şarkı",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Ek şarkının hangisi olduğunu istiyor.",
+     "Anahtar kelime: {{encore}}, ek şarkı.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin ek şarkı için bunu mu söylüyor?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "gig": {
+    "ek": "Günlük dilde söylenir. Çoğu zaman küçük konserler için kullanılır.",
+    "ornekTr": "Dün gece küçük bir konsere gittik; gittiğim en iyi canlı etkinliklerden biriydi."
+   },
+   "headliner": {
+    "ek": "Afişte adı en büyük yazılır.",
+    "ornekTr": "Son gecenin ana grubu Blue Wings'ti."
+   },
+   "support act": {
+    "ek": "Seyirciyi ısındırır, sonra ana grup gelir.",
+    "ornekTr": "Bazen ön grup ana sanatçıdan daha iyidir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Ana gruptan önce kim çalıyor? Dokun.",
+     "cumle": "{+Two young brothers} play first, then {the famous band} comes, and {the fans} go wild."
+    }
+   },
+   "venue": {
+    "ornekTr": "Glastonbury Festivali'nin yapıldığı yer İngiltere'de bir çiftliktir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Etkinliğin yerini hangi parça söylüyor? Dokun.",
+     "cumle": "{My favourite singer} is playing {+in the old theatre} {on Friday}."
+    }
+   },
+   "stage": {
+    "ornekTr": "Sahneye çok yakın duruyordum, bu yüzden grubun bütün üyelerini çok net gördüm."
+   },
+   "encore": {
+    "ornekTr": "O kadar sevildiler ki bir şarkı daha çalmak zorunda kaldılar.",
+    "ara": {
+     "yer": "a",
+     "soru": "Fazladan çalınan şarkı hangi cümlede? Dokun.",
+     "cumle": "{The first song is very slow.} {The drummer drinks some water.} {+They come back and sing one more.}"
+    }
+   },
+   "track": {
+    "ornekTr": "En yeni şarkılarını çaldıklarında kalabalık çok mutlu oldu."
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "{{venue}} {etkinlik yeri|ön grup} · {{stage}} sahne."
+   },
+   {
+    "i": 4,
+    "c": "{{encore}}: sonda çalınan {ek|ilk} şarkı."
+   }
+  ]
+ }
+}
