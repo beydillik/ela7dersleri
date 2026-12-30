@@ -9174,7 +9174,8 @@
         $$(".gl.open", k).forEach(x => x.classList.remove("open"));
         if (ac) { g.classList.add("open"); tts.sayEn(g.textContent); }
         if (g) return;
-        const b = e.target.closest("[data-ck]"); if (b) yzKagitSec(b.dataset.ck); });
+        const b = e.target.closest("[data-ck]"); if (!b) return;
+        const pr = /^prova:(.+)$/.exec(b.dataset.ck); if (pr) yzYazdir(YZ.d.provalar.find(p => p.id === pr[1]), false); else yzKagitSec(b.dataset.ck); });
       const ac = $(".yz-menu-ac", k);
       ac.onclick = () => { const a = !k.classList.contains("menu-acik"); k.classList.toggle("menu-acik", a); ac.setAttribute("aria-expanded", a); };
       $("#yzMenu", k).onclick = e => {
@@ -9881,13 +9882,13 @@
     YZ.yer = ["prova"];
     const D = YZ.d, k = yzKayit.get();
     root.innerHTML = `${yzUst("Prova Yazılıları")}<div class="stage">
-      ${robotDer(`Her prova gerçek yazılı gibi: <b>${yzSoruSay()} soru, ${D.sure || 40} dakika</b>, açık uçlu. Ekranda çözebilir ya da kâğıda yazdırıp elle yazabilirsin. Yazılıdan önceki son 1–2 provayı <b>kâğıtta</b> yap: gerçek sınav kâğıtta.`, "kucuk")}
+      ${robotDer(`Her prova gerçek yazılı gibi: <b>${yzSoruSay()} soru, ${D.sure || 40} dakika</b>, açık uçlu. Ekranda çözebilir ya da “Çalışma kâğıdı” ile yazdırıp elle yazabilirsin. Yazılıdan önceki son 1–2 provayı <b>kâğıtta</b> yap: gerçek sınav kâğıtta.`, "kucuk")}
       <div class="yz-liste">${D.provalar.map(p => { const l = k.prova[p.id] || [], son = l[l.length - 1], en = l.length ? Math.max(...l.map(x => x.puan)) : null, taslak = store.get(yzTaslakKey(p), null);
         return `<div class="yz-li yz-prova-li">${yzHalka(son ? son.puan / 100 : null)}<div class="yz-li-m"><b>${esc(p.ad)}</b><small>${l.length ? `${l.length} kez · son ${son.puan} · en iyi ${en}` : "henüz çözülmedi"}${taslak ? " · yarım kaldı" : ""}</small></div>
-          <div class="yz-li-b"><button class="btn primary" data-ekran="${esc(p.id)}">${taslak ? "Devam et" : "Ekranda çöz"}</button><button class="btn" data-kagit="${esc(p.id)}">${ICON.yazdir}Kâğıda yazdır</button>
+          <div class="yz-li-b"><button class="btn primary" data-ekran="${esc(p.id)}">${taslak ? "Devam et" : "Ekranda çöz"}</button><button class="btn" data-kagit="${esc(p.id)}">${ICON.yazdir}Çalışma kâğıdı</button>
           <button class="btn ghost" data-puanla="${esc(p.id)}">Kâğıdı puanla</button><button class="btn ghost" data-anahtar="${esc(p.id)}">Cevap anahtarı</button></div></div>`; }).join("")}</div>
       <label class="yz-sinav-modu"><input type="checkbox" data-sinavmodu ${k.sinavModu ? "checked" : ""}><span><b>Sınav modu</b> (ekranda çözerken): menü kapanır, geri dönülmez, süre bitince kâğıt kendiliğinden toplanır ve puanlamaya geçilir.</span></label>
-      <p class="ek">${esc(D.puanNotu || "")} Kâğıtta çözünce “Kâğıdı puanla” ile puanını gir; cevap anahtarını yetişkin biri yazdırıp kontrol edebilir.</p>
+      <p class="ek">${esc(D.puanNotu || "")} <b>Çalışma kâğıdı</b>nda yalnız sorular ve boş alan var; cevaplar ayrı düğmede (<b>Cevap anahtarı</b>, yetişkin için). Yazdırma penceresinde <b>Hedef: “PDF olarak kaydet”</b> seçersen PDF iner. Kâğıtta çözünce “Kâğıdı puanla” ile puanını gir.</p>
       <div class="stage-nav"><button class="btn ghost" data-yz-ana>← Harita</button><span></span></div></div>`;
     yzAnaBagla(root);
     const bul = id => D.provalar.find(p => p.id === id);
@@ -9902,7 +9903,7 @@
     const tk = yzTaslakKey(p), t = store.get(tk, null) || { bas: Date.now(), c: {} }; store.set(tk, t);
     const sure = YZ.d.sure || 40, sm = !!yzKayit.get().sinavModu;
     document.body.classList.toggle("yz-sinav", sm);
-    root.innerHTML = `${yzUst(p.ad + (sm ? " · Sınav modu" : ""))}<div class="stage yz-prova">
+    root.innerHTML = `${yzUst(p.ad + (sm ? " · Sınav modu" : ""), sm ? "" : "prova:" + p.id)}<div class="stage yz-prova">
       <div class="yz-prova-bas"><div><b>${esc(S.ders.ders)} · ${esc(YZ.d.baslik)} · ${esc(p.ad)}</b><small>${yzSoruSay()} soru · toplam 100 puan · cevaplar açık uçlu</small></div><div class="yz-saat" aria-live="off"></div></div>
       ${p.sorular.map((q, n) => `<section class="yz-p-soru"><div class="yz-p-no"><b>${n + 1}.</b><span class="pill">${q.puan} puan</span></div>${yzMetin(q, true)}${yzGorsel(q)}${sm ? "" : yzBenzerHTML(q)}
         ${q.maddeler.map(m => `<div class="yz-p-madde"><p class="q-text"><span class="qn">${m.harf})</span><span>${esc(m.soru)} <small class="yz-mp">(${m.puan} puan)</small></span></p>
@@ -9993,6 +9994,7 @@
   const yzK = s => fx(esc(s));
   const YZ_KESIR_CSS = `.kesir-w{display:inline-flex;align-items:center;gap:1px;vertical-align:middle;white-space:nowrap}.kesir{display:inline-grid;text-align:center;font-size:.82em;line-height:1.05;margin:0 2px;vertical-align:middle}.kesir>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px 1px}.kesir>span:last-child{padding:1px 3px 0}sup.us{font-size:.68em;font-weight:800;vertical-align:super;line-height:0}.devir{text-decoration:overline;text-decoration-thickness:1.5px}`;
   const YZ_CK = { hatirla: "Hatırla ve Tekrarla", meb: null, tekrar: "Konu Tekrarı · Benzer Sorular", kuark: null };
+  const yzKareli = () => (YZ.d.kagit || (/^mat/.test(S.ders.kod || "") ? "kareli" : "cizgili")) === "kareli";
   function yzKagitSec(bolum) {
     const D = YZ.d, eski = $("#yzCk"); if (eski) eski.remove();
     const ad = bolum === "meb" ? yzSoruB() : bolum === "kuark" ? yzKuarkAd() : YZ_CK[bolum];
@@ -10017,7 +10019,7 @@
     $("[data-ck-yap]", d).focus();
   }
   function yzKagit(bolum, o, ad) {
-    const D = YZ.d, ip = o.surum === "ipuclu", kareli = (D.kagit || (/^mat/.test(S.ders.kod || "") ? "kareli" : "cizgili")) === "kareli";
+    const D = YZ.d, ip = o.surum === "ipuclu", kareli = yzKareli();
     const secK = z => !o.konu || z === o.konu, kaz = kod => yzKaz(kod).kisa;
     const gun = D.tarih ? Math.round((new Date(D.tarih + "T00:00") - new Date(new Date().toDateString())) / 864e5) : null;
     const alan = (n, sinif = "") => `<div class="alan ${kareli ? "kareli" : "cizgili"} ${sinif}" style="height:${n * 9}mm"></div>`;
@@ -10088,28 +10090,63 @@
     KAYIT.olay("yazili-yazdir", { mod: "ck-" + bolum, surum: o.surum, konu: o.konu || "hepsi" });
   }
 
-  // Yazdır: soru kâğıdı (cevap satırlarıyla) ya da cevap anahtarı (örnek cevap + puanlama listesi)
+  // Koyu zemin için çizilmiş SVG'yi beyaz kâğıda çevirir (siyah-beyaz yazıcıda da okunsun): yazı ve çizgi koyu, geniş dolgular açık tonda,
+  // küçük dolgular (nokta, ok ucu) koyu. Zaten açık bir kâğıt/kutu üstünde duran parçalara (ör. çizimdeki defter sayfası) dokunmaz.
+  function yzSvgKagit(svg) {
+    const win = svg.ownerDocument.defaultView, renk = v => { const m = /rgba?\(([^)]+)\)/.exec(v || ""); return m ? m[1].split(/[ ,/]+/).map(Number) : null; };
+    const isik = c => (Math.max(c[0], c[1], c[2]) + Math.min(c[0], c[1], c[2])) / 510;
+    const kutu = el => { try { return el.getBBox(); } catch (e) { return null; } };
+    const en = (svg.viewBox.baseVal && svg.viewBox.baseVal.width) || 340, acik = [];
+    const is = [...svg.querySelectorAll("rect,circle,ellipse,polygon,polyline,path,line,text,tspan")].map(el => { const c = win.getComputedStyle(el);
+      return { el, yazi: /^t/.test(el.tagName), f: renk(c.fill), s: renk(c.stroke), fo: parseFloat(c.fillOpacity) * parseFloat(c.opacity), b: kutu(el) }; });
+    is.forEach(({ el, yazi, f, s, fo, b }) => {
+      const icinde = b && acik.some(k => b.x + b.width / 2 >= k.x && b.x + b.width / 2 <= k.x + k.width && b.y + b.height / 2 >= k.y && b.y + b.height / 2 <= k.y + k.height);
+      if (icinde) return;
+      if (yazi) { el.style.fill = "#111"; return; }
+      const buyuk = b && Math.min(b.width, b.height) > en * 0.045, cerceve = () => { if (!s) { el.style.stroke = "#555"; el.style.strokeWidth = "1"; } };
+      if (f && f[3] !== 0 && fo >= 0.6) {
+        if (!buyuk) el.style.fill = "#222";
+        else if (isik(f) > 0.88) { acik.push(b); cerceve(); return; }
+        else { el.style.fill = `rgb(${f.slice(0, 3).map(x => Math.round(255 - (255 - x) * 0.13)).join(",")})`; cerceve(); }
+      }
+      if (s) el.style.stroke = isik(s) < 0.5 ? "#666" : "#1a1a1a";
+    });
+  }
+
+  // Provanın çalışma kâğıdı (yalnız soru + yazma alanı, cevap yok) ya da cevap anahtarı (örnek cevap + puanlama listesi). Bütün derslerde ortak.
+  // Yazma alanı: sayısal derste 5 mm kareli, diğerlerinde çizgili; yüksekliği cevabın adım sayısına ve uzunluğuna göre.
   function yzYazdir(p, anahtar) {
     const w = open("", "_blank");
     if (!w) { alert("Yazdırma penceresi açılamadı. Tarayıcının açılır pencere engelini kapatıp tekrar dene."); return; }
-    const satir = n => `<div class="sat"></div>`.repeat(n);
     const esc = yzK;   // kesir/devirli yazımı kâğıtta da ([[7/4]] → alt alta)
-    const govde = p.sorular.map((q, n) => `<section class="s"><h3>${n + 1}. <small>(${q.puan} puan)</small></h3>${(q.metin || []).map(x => `<p>${esc(x)}</p>`).join("")}
-      ${q.svg ? `<div class="g">${q.svg}</div>` : ""}
-      ${q.maddeler.map(m => `<div class="m"><p><b>${m.harf})</b> ${esc(m.soru)} <small>(${m.puan} puan)</small></p>
-        ${anahtar ? `<div class="cv"><b>Örnek cevap:</b> ${esc(m.cevap)}</div><ul class="rb">${(m.anahtarlar || []).map(a => `<li>☐ ${esc(a.ad)} <small>(${Math.round(m.puan / m.anahtarlar.length * 10) / 10} puan)</small></li>`).join("")}</ul>` : satir(4)}</div>`).join("")}</section>`).join("");
-    w.document.write(`<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>${esc(p.ad)}${anahtar ? " · Cevap Anahtarı" : ""}</title><style>
-      body{font-family:Nunito,Segoe UI,Arial,sans-serif;color:#111;margin:18mm 16mm;font-size:13pt;line-height:1.45}
-      header{display:flex;justify-content:space-between;gap:12px;border-bottom:2px solid #111;padding-bottom:8px;margin-bottom:14px} header small{display:block;color:#444}
-      h1{font-size:16pt;margin:0} h3{margin:14px 0 6px} .s{break-inside:avoid-page;margin-bottom:10px} .m{margin:6px 0 12px} .sat{border-bottom:1px solid #999;height:28px}
-      .g{background:#1b2340;border-radius:10px;padding:6px;max-width:440px;-webkit-print-color-adjust:exact;print-color-adjust:exact} .g svg{width:100%;height:auto;display:block}
-      .cv{background:#f1f3f8;border-radius:8px;padding:6px 10px;-webkit-print-color-adjust:exact;print-color-adjust:exact} .rb{margin:4px 0 0;padding-left:18px;list-style:none} .not{color:#444;font-size:10pt;margin-top:16px}
+    const kareli = yzKareli(), sinir = (x, a, b) => Math.max(a, Math.min(b, x));
+    const alan = m => { const boy = (m.cevap || "").length, parca = (m.anahtarlar || []).length;
+      if (!kareli) return `<div class="alan">${`<div class="sat"></div>`.repeat(sinir(Math.ceil(boy / 45) + 1, 3, 8))}</div>`;
+      const h = 20 + 10 * sinir(Math.max(parca, Math.ceil(boy / 28)), 2, 6);   // kareler gerçek çizgi (arka plan değil): yazıcı ayarından etkilenmez
+      const yol = Array.from({ length: h / 5 - 1 }, (x, i) => `M0 ${5 * (i + 1)}H180`).join("") + Array.from({ length: 35 }, (x, i) => `M${5 * (i + 1)} 0V${h}`).join("");
+      return `<svg class="alan kareli" viewBox="0 0 180 ${h}" style="width:180mm;height:${h}mm"><path d="${yol}" fill="none" stroke="#bdbdbd" stroke-width=".2"/><rect x=".15" y=".15" width="179.7" height="${h - 0.3}" fill="none" stroke="#777" stroke-width=".3"/></svg>`; };
+    const genis = q => +((/viewBox=['"]\S+ \S+ ([\d.]+)/.exec(q.svg || "") || [])[1] || 0) > 380;   // geniş şema metnin yanına sığmaz (yazısı okunmaz): altına, büyük
+    const ad = anahtar ? "Cevap anahtarı" : "Çalışma kâğıdı";
+    const govde = p.sorular.map((q, n) => `<section class="s"><div class="ust${q.svg ? genis(q) ? " genis" : " iki" : ""}"><div><h3>${n + 1}. <small>(${q.puan} puan)</small></h3>${(q.metin || []).map(x => `<p>${esc(x)}</p>`).join("")}</div>
+      ${q.svg ? `<div class="g">${q.svg}</div>` : ""}</div>
+      ${q.maddeler.map(m => `<div class="m"><p><b>${m.harf})</b> ${esc(m.soru)}${q.maddeler.length > 1 ? ` <small>(${m.puan} puan)</small>` : ""}</p>
+        ${anahtar ? `<div class="cv"><b>Örnek cevap:</b> ${esc(m.cevap)}</div><ul class="rb">${(m.anahtarlar || []).map(a => `<li>☐ ${esc(a.ad)} <small>(${Math.round(m.puan / m.anahtarlar.length * 10) / 10} puan)</small></li>`).join("")}</ul>` : alan(m)}</div>`).join("")}</section>`).join("");
+    w.document.write(`<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>${esc(S.ders.ders)} · ${esc(YZ.d.baslik)} · ${esc(p.ad)} · ${ad}</title><style>
+      @page{size:A4;margin:13mm 14mm}
+      body{font-family:Nunito,Segoe UI,Arial,sans-serif;color:#111;margin:13mm auto;width:182mm;max-width:94vw;font-size:13pt;line-height:1.4}
+      header{display:flex;justify-content:space-between;gap:12px;border-bottom:2px solid #111;padding-bottom:8px;margin-bottom:8px} header small{display:block;color:#333} header .bilgi{white-space:nowrap;font-size:11.5pt;line-height:1.7}
+      h1{font-size:15pt;margin:0} h3{margin:8px 0 4px} p{margin:4px 0} .s{break-inside:avoid;margin-bottom:6mm} .ust{break-inside:avoid;break-after:avoid} .m{break-inside:avoid;margin:4px 0 8px}
+      .ust.iki{display:grid;grid-template-columns:1fr 96mm;gap:6mm;align-items:start} .g svg{width:100%;height:auto;display:block}
+      .ust.genis .g{width:150mm;margin:2mm 0} small{white-space:nowrap} header small{white-space:normal}
+      .alan{margin-top:4px;max-width:100%;display:block} .sat{box-sizing:border-box;height:10mm;border-bottom:1px solid #888}
+      .cv{background:#f1f3f8;border-radius:8px;padding:6px 10px;-webkit-print-color-adjust:exact;print-color-adjust:exact} .rb{margin:4px 0 0;padding-left:18px;list-style:none} .not{color:#444;font-size:10pt;margin-top:12px}
       ${YZ_KESIR_CSS}
-      @media print{body{margin:12mm}}</style></head><body>
-      <header><div><h1>${esc(S.ders.ders)} · ${esc(YZ.d.baslik)} · ${esc(p.ad)}${anahtar ? " · CEVAP ANAHTARI" : ""}</h1><small>${yzSoruSay()} soru · ${YZ.d.sure || 40} dakika · toplam 100 puan</small></div>${anahtar ? "" : "<div>Ad Soyad: ____________________<br>Puan: ______</div>"}</header>
-      ${govde}<p class="not">${esc(YZ.d.puanNotu || "")} ${anahtar ? "Her işaretli parça, maddenin puanının eşit bir payını alır." : ""}</p>
-      <script>window.onload=()=>setTimeout(()=>print(),300)<\/script></body></html>`);
+      @media print{body{margin:0;width:auto;max-width:none}}</style></head><body>
+      <header><div><h1>${esc(S.ders.ders)} · ${esc(YZ.d.baslik)} · ${esc(p.ad)}${anahtar ? " · CEVAP ANAHTARI" : ""}</h1><small>${yzSoruSay()} soru · ${YZ.d.sure || 40} dakika · toplam 100 puan</small></div>${anahtar ? "" : `<div class="bilgi">Ad Soyad: ____________________<br>Tarih: ____ / ____ &nbsp; Puan: ______</div>`}</header>
+      ${govde}${anahtar ? `<p class="not">${esc(YZ.d.puanNotu || "")} Her işaretli parça, maddenin puanının eşit bir payını alır.</p>` : ""}
+      <script>window.onload=()=>setTimeout(()=>print(),400)<\/script></body></html>`);
     w.document.close();
+    [...w.document.querySelectorAll(".g svg")].forEach(yzSvgKagit);
     KAYIT.olay("yazili-yazdir", { prova: p.id, mod: anahtar ? "anahtar" : "kagit" });
   }
 

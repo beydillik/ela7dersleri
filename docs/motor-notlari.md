@@ -145,3 +145,9 @@ Kemal taslakta Fen u3k1 testini denedi: son 2 soru (metinli) hâlâ "sorunun kal
 - **`cevapSvg`** (madde): çizim isteyen soruda örnek çizim; kontrol ekranında ve çalışma kâğıdının cevap anahtarında.
 - **Anahtar kökünde `#`** = sayı sınırı: `"#20"` 200'de, `"#2"` 2,5'te bulunmaz (`yzKok` = `kok_bul`). Eşleştirme artık kıvrık kesmeyi (’) ve ondalık noktayı (0.5) da tanır. Karar kökleri yalın ad olmasın ("2. oda" değil "2. odaya", "2. oda, ç"): öğrenci satırları etiketlerken kendiliğinden puan alıyordu.
 - **Ek soru:** `mebSorular` içinde `ek: True` + `etiket: "Ek Soru 1"` (`no` yok) = MEB'de olmayan, bizim yazdığımız soru; MEB kapsamı sayısına girmez, notta "biz yazdık" denir (`yzAdi`). d1y2: Ek Soru 1 kaplama problemi (MAT.7.4.6), Ek Soru 2 evren ve örneklem (MAT.7.6.1; küçük kart + 18 sn'lik animasyon).
+
+### Prova çalışma kâğıdı (30 Aralık 2026, Kemal; skill'e taşınacak)
+- Provalar listesindeki "Kâğıda yazdır" → **"Çalışma kâğıdı"**; açık provanın başlığında da aynı düğme (`data-ck="prova:<id>"`; sınav modunda yok). Bütün derslerde ortak, veri gerekmez. Cevaplar kâğıtta yok; ayrı "Cevap anahtarı" düğmesi.
+- `yzYazdir`: `@page` A4; yazma alanı sayısal derste 5 mm kareli (`yzKareli()`; SVG çizgi, arka plan değil), diğerlerinde 10 mm aralıklı satır; yükseklik cevabın adım sayısı ve uzunluğundan. Soru sayfa sonunda bölünmez. Görsel metnin yanında 96 mm; viewBox genişliği > 380 ise altında 150 mm.
+- `yzSvgKagit(svg)`: koyu zemin için çizilmiş SVG'yi yazdırma sekmesinde beyaz kâğıda çevirir (yazı/çizgi koyu, geniş dolgu açık, küçük dolgu koyu; açık kutu üstündeki parçaya dokunmaz). Yalnız prova kâğıdı ve anahtarında; öbür çalışma kâğıtları (Hatırla, MEB, Konu Tekrarı, Kuark) koyu zeminli kaldı.
+- Bilinen: bil1 Hatırla'da `tekrar` yok, o bölümün çalışma kâğıdı "basılacak soru yok" der.
