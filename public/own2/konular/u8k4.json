@@ -1,0 +1,353 @@
+{
+ "id": "u8k4",
+ "unite": "Unit 8: Back to school",
+ "baslik": "Attitude and behaviour (careful / careless…)",
+ "sayfalar": "SB s. 98, 125, 135 · WB s. 67, 70",
+ "giris": "Kibar mı, kaba mı? Düzenli mi, dağınık mı? İnsanların davranışını anlatan zıt kelimeleri ikişer ikişer öğreneceğiz. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "careful / careless",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(32 74) scale(1.1)'><path d='M-14,-38 H14 L11,0 H-11 Z' fill='#e8f3ff' fill-opacity='.35' stroke='#e8eefc' stroke-width='2.5'/><path d='M-12.6,-22 H12.6 L10,-2 H-10 Z' fill='#8fd0ff'/></g><g transform='translate(32 92) scale(1)'><circle cx='0' cy='0' r='10' fill='#2f9e6e' stroke='#fff' stroke-width='1.5'/><path d='M-4.5,0 l3.5,4.0 l6.0,-7.5' stroke='#fff' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(74 66) scale(1.05)'><g transform='rotate(78)'><path d='M-14,-38 H14 L11,0 H-11 Z' fill='#e8f3ff' fill-opacity='.35' stroke='#e8eefc' stroke-width='2.5'/><path d='M-11.5,-7 H11.5 L10,-2 H-10 Z' fill='#8fd0ff'/></g></g><ellipse cx='98' cy='78' rx='16' ry='5' fill='#8fd0ff'/><g transform='translate(88 94) scale(1)'><path d='M-8,-8 L8,8 M8,-8 L-8,8' stroke='#ff5c5c' stroke-width='6' stroke-linecap='round'/></g></svg>",
+   "aciklama": "{{careful}}: dikkatli. {{careless}}: dikkatsiz.",
+   "ek": "Sonuna bak: {{-ful}} “var”, {{-less}} “yok” anlamı katar. (kitap dışı bilgi)",
+   "akilda": "dikkatli, dikkatsiz",
+   "ornek": "Please be careful when you cycle in the rain.",
+   "ornekTr": "Yağmurda bisiklet sürerken lütfen dikkatli ol. (WB s. 67)",
+   "soru": {
+    "soru": "Ece ödevini hiç kontrol etmedi, beş basit hata yaptı. Ece nasıl çalıştı?",
+    "secenekler": [
+     "She was careful.",
+     "She was polite.",
+     "She was careless."
+    ],
+    "dogru": 2,
+    "ipucu": "Kontrol etseydi hataları görür müydü?",
+    "aciklama": "{{careless}}: dikkatsiz. (SB s. 98; örnek bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "mature / childish",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(36 92) scale(1)'><g transform='translate(0 0) scale(2)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#3b6fc4' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(86 54) scale(1)'><g transform='translate(0 0) scale(1.15)'><circle r='17' fill='#f0c79a' stroke='#1b2340' stroke-width='1.6'/><circle cx='-6' cy='-3' r='2.4' fill='#1b2340'/><circle cx='6' cy='-3' r='2.4' fill='#1b2340'/><path d='M-6,5 H6' stroke='#1b2340' stroke-width='2.4'/><path d='M-3,6 h6 v5 q-3,4 -6,0 Z' fill='#e0565b'/><path d='M-20,36 Q-20,18 0,18 Q20,18 20,36 Z' fill='#ff9f5a' stroke='#1b2340' stroke-width='1.6'/></g></g></svg>",
+   "aciklama": "{{mature}}: olgun. {{childish}}: çocukça davranan.",
+   "ek": "{{childish}} kelimesinin içinde {{child}}, yani çocuk var.",
+   "akilda": "olgun, çocukça",
+   "ornek": "Childish people behave like someone a lot younger.",
+   "ornekTr": "Çocukça davranan kişiler, kendilerinden çok küçük biri gibi davranır. (WB s. 70)",
+   "soru": {
+    "soru": "15 yaşındaki Arda oyunu kaybedince yere oturup bağırmaya başladı. Arda nasıl davrandı?",
+    "secenekler": [
+     "childish",
+     "mature",
+     "organised"
+    ],
+    "dogru": 0,
+    "ipucu": "Bu davranışı kaç yaşında birinden beklersin?",
+    "aciklama": "{{childish}}: çocukça. (SB s. 98; örnek bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "organised / disorganised",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(22 58) scale(1)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#e0565b' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(40 58) scale(1)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#ffd166' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(58 58) scale(1)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#57d68d' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><path d='M6,62 H72' stroke='#a9743f' stroke-width='6'/><g transform='translate(96 46) scale(1)'><circle cx='0' cy='0' r='9' fill='#2f9e6e' stroke='#fff' stroke-width='1.5'/><path d='M-4.0,0 l3.1,3.6 l5.4,-6.8' stroke='#fff' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(24 104) rotate(-20)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#e0565b' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(48 98) rotate(35)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#5aa9ff' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(76 108) rotate(-65)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#ffd166' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(102 92) scale(1)'><path d='M-8,-8 L8,8 M8,-8 L-8,8' stroke='#ff5c5c' stroke-width='6' stroke-linecap='round'/></g></svg>",
+   "aciklama": "{{organised}}: düzenli. {{disorganised}}: düzensiz, dağınık.",
+   "ek": "Baştaki {{dis-}} kelimeyi tersine çevirir.",
+   "akilda": "düzenli, dağınık",
+   "ornek": "Bella's pens and pencils are all over the floor. She's so disorganised with her things!",
+   "ornekTr": "Bella'nın kalemleri yerlere saçılmış. Eşyaları konusunda çok dağınık! (WB s. 67)",
+   "soru": {
+    "soru": "Selin'in defterleri sırada, kalemleri kutusunda. Aradığını hemen bulur. Selin nasıl biri?",
+    "secenekler": [
+     "rude",
+     "organised",
+     "childish"
+    ],
+    "dogru": 1,
+    "ipucu": "Her şeyin yeri belli.",
+    "aciklama": "{{organised}}: düzenli. (SB s. 98; örnek bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "polite / rude",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(32 60) scale(1.02)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#fff' stroke='#1b2340' stroke-width='1.2'/><text x='0' y='-17' text-anchor='middle' fill='#1b2340' font-size='11' font-weight='700'>Thanks!</text></g><g transform='translate(32 78) scale(1)'><g transform='translate(0 0) scale(0.8)'><circle r='17' fill='#f0c79a' stroke='#1b2340' stroke-width='1.6'/><circle cx='-6' cy='-3' r='2.4' fill='#1b2340'/><circle cx='6' cy='-3' r='2.4' fill='#1b2340'/><path d='M-7,5 Q0,12 7,5' stroke='#1b2340' stroke-width='2.4' fill='none' stroke-linecap='round'/><path d='M-20,36 Q-20,18 0,18 Q20,18 20,36 Z' fill='#2f7a5a' stroke='#1b2340' stroke-width='1.6'/></g></g><g transform='translate(88 60) scale(1.02)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1.2'/><text x='0' y='-17' text-anchor='middle' fill='#fff' font-size='9.5' font-weight='700'>Go away!</text></g><g transform='translate(92 78) scale(1)'><g transform='translate(0 0) scale(0.8)'><circle r='17' fill='#f0c79a' stroke='#1b2340' stroke-width='1.6'/><circle cx='-6' cy='-3' r='2.4' fill='#1b2340'/><circle cx='6' cy='-3' r='2.4' fill='#1b2340'/><path d='M-7,10 Q0,3 7,10 M-11,-10 L-3,-7 M11,-10 L3,-7' stroke='#1b2340' stroke-width='2.4' fill='none' stroke-linecap='round'/><path d='M-20,36 Q-20,18 0,18 Q20,18 20,36 Z' fill='#b8434e' stroke='#1b2340' stroke-width='1.6'/></g></g></svg>",
+   "aciklama": "{{polite}}: kibar. {{rude}}: kaba.",
+   "ek": "Kibar biri {{please}} ve {{thank you}} der.",
+   "akilda": "kibar, kaba",
+   "ornek": "He's very polite: he always says ‘please’ and ‘thank you’.",
+   "ornekTr": "Çok kibardır; her zaman “lütfen” ve “teşekkür ederim” der. (WB s. 70)",
+   "soru": {
+    "soru": "Adam sıradakileri iterek öne geçti, özür de dilemedi. Adam nasıl davrandı?",
+    "secenekler": [
+     "He was polite.",
+     "He was careful.",
+     "He was rude."
+    ],
+    "dogru": 2,
+    "ipucu": "Bu davranış hoşuna gider miydi?",
+    "aciklama": "{{rude}}: kaba. (SB s. 98; örnek bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "well-behaved / naughty",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(32 82) scale(1.15)'><path d='M-14,0 Q-18,-26 0,-28 Q18,-26 14,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1.6'/><circle cy='-36' r='13' fill='#e08a3a' stroke='#1b2340' stroke-width='1.6'/><path d='M-12,-41 L-12,-56 L-2,-47 Z M12,-41 L12,-56 L2,-47 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1.6'/><circle cx='-5' cy='-37' r='2' fill='#1b2340'/><circle cx='5' cy='-37' r='2' fill='#1b2340'/><path d='M-3,-31 q3,3 6,0' stroke='#1b2340' stroke-width='1.6' fill='none'/><path d='M13,-4 q18,0 12,-18' stroke='#e08a3a' stroke-width='6' fill='none' stroke-linecap='round'/></g><g transform='translate(32 99) scale(1)'><circle cx='0' cy='0' r='9' fill='#2f9e6e' stroke='#fff' stroke-width='1.5'/><path d='M-4.0,0 l3.1,3.6 l5.4,-6.8' stroke='#fff' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(84 66) scale(1.05)'><path d='M-14,0 Q-18,-26 0,-28 Q18,-26 14,0 Z' fill='#7b8296' stroke='#1b2340' stroke-width='1.6'/><circle cy='-36' r='13' fill='#7b8296' stroke='#1b2340' stroke-width='1.6'/><path d='M-12,-41 L-12,-56 L-2,-47 Z M12,-41 L12,-56 L2,-47 Z' fill='#7b8296' stroke='#1b2340' stroke-width='1.6'/><circle cx='-5' cy='-37' r='2' fill='#1b2340'/><circle cx='5' cy='-37' r='2' fill='#1b2340'/><path d='M-3,-31 q3,3 6,0' stroke='#1b2340' stroke-width='1.6' fill='none'/><path d='M13,-4 q18,0 12,-18' stroke='#7b8296' stroke-width='6' fill='none' stroke-linecap='round'/></g><path d='M66,72 H102' stroke='#a9743f' stroke-width='6'/><g transform='translate(97 88) scale(0.45)'><g transform='rotate(120)'><path d='M-14,-38 H14 L11,0 H-11 Z' fill='#e8f3ff' fill-opacity='.35' stroke='#e8eefc' stroke-width='2.5'/><path d='M-11.5,-7 H11.5 L10,-2 H-10 Z' fill='#8fd0ff'/></g></g><g transform='translate(66 97) scale(1)'><path d='M-8,-8 L8,8 M8,-8 L-8,8' stroke='#ff5c5c' stroke-width='6' stroke-linecap='round'/></g></svg>",
+   "aciklama": "{{well-behaved}}: uslu. {{naughty}}: yaramaz.",
+   "ek": "{{naughty}} daha çok çocuklar ve hayvanlar için söylenir. (kitap dışı bilgi)",
+   "akilda": "uslu, yaramaz",
+   "ornek": "Rohan is a very well-behaved student: the teachers never need to tell him off.",
+   "ornekTr": "Rohan çok uslu bir öğrencidir; öğretmenlerin ona hiç kızması gerekmez. (WB s. 67)",
+   "soru": {
+    "soru": "Yavru köpek terliği çiğnedi, çiçekleri devirdi, çağırınca da kaçtı. Köpek nasıl?",
+    "secenekler": [
+     "naughty",
+     "well-behaved",
+     "organised"
+    ],
+    "dogru": 0,
+    "ipucu": "Söz dinliyor mu?",
+    "aciklama": "{{naughty}}: yaramaz. (SB s. 98; örnek bizim)"
+   },
+   "renk": "#d9822b"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "attitude",
+   "tr": "tutum"
+  },
+  {
+   "en": "behave",
+   "tr": "davranmak"
+  },
+  {
+   "en": "mistake",
+   "tr": "hata"
+  },
+  {
+   "en": "silly",
+   "tr": "saçma, komik"
+  },
+  {
+   "en": "sensible",
+   "tr": "aklı başında"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "Please be careful when you cycle in the rain.",
+   "tr": "Yağmurda bisiklet sürerken lütfen dikkatli ol. (WB s. 67)"
+  },
+  {
+   "en": "He hardly ever does anything childish.",
+   "tr": "Neredeyse hiç çocukça bir şey yapmaz. (WB s. 67)"
+  },
+  {
+   "en": "Very organised people plan everything they do.",
+   "tr": "Çok düzenli kişiler yaptıkları her şeyi planlar. (WB s. 70)"
+  },
+  {
+   "en": "It's so rude not to say thank you.",
+   "tr": "Teşekkür etmemek çok kabadır. (WB s. 67)"
+  },
+  {
+   "en": "Ben's a naughty boy at home. But he's well-behaved at school.",
+   "tr": "Ben evde yaramaz bir çocuktur. Ama okulda usludur. (WB s. 67)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{careful}} dikkatli · {{careless}} dikkatsiz.",
+  "{{mature}} olgun · {{childish}} çocukça.",
+  "{{organised}} düzenli · {{disorganised}} dağınık.",
+  "{{polite}} kibar · {{rude}} kaba.",
+  "{{well-behaved}} uslu · {{naughty}} yaramaz."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "organised",
+    "disorganised",
+    "disappointed"
+   ],
+   "dogru": 1,
+   "ipucu": "Kelimenin başını da sonunu da dinle.",
+   "aciklama": "Duyduğun kelime {{disorganised}}: dağınık.",
+   "kavram": "organised / disorganised",
+   "dinle": "disorganised"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "He was good to the waiter.",
+    "He was kind to the waiter.",
+    "He was rude to the waiter."
+   ],
+   "dogru": 2,
+   "ipucu": "{{was}} kelimesinden hemen sonrasını dinle.",
+   "aciklama": "Duyduğun cümle {{He was rude to the waiter.}} Garsona kaba davrandı. (cümle bizim)",
+   "kavram": "polite / rude",
+   "dinle": "He was rude to the waiter."
+  },
+  {
+   "soru": "{{The soup is very hot. Be ____!}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "careful",
+    "careless",
+    "childish"
+   ],
+   "dogru": 0,
+   "ipucu": "{{hot}}, sıcak demek. Arkadaşını nasıl uyarırsın?",
+   "aciklama": "Çorba sıcak: {{Be careful!}} Dikkatli ol! (SB s. 98; cümle bizim)",
+   "kavram": "careful / careless"
+  },
+  {
+   "soru": "Hangi iki kelime birbirinin zıttı?",
+   "secenekler": [
+    "rude – naughty",
+    "childish – mature",
+    "careful – polite"
+   ],
+   "dogru": 1,
+   "ipucu": "İkisinden biri övgü, öteki eleştiri olmalı.",
+   "aciklama": "{{childish}} çocukça, {{mature}} olgun. (SB s. 98)",
+   "kavram": "mature / childish"
+  },
+  {
+   "soru": "{{Defne is only eleven, but she always thinks before she speaks and never acts like a baby. She's very ____.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "childish",
+    "careless",
+    "mature"
+   ],
+   "dogru": 2,
+   "ipucu": "{{never acts like a baby}}: hiç bebek gibi davranmaz.",
+   "aciklama": "Yaşından büyük davranıyor: {{mature}}. (SB s. 98; cümle bizim)",
+   "kavram": "mature / childish"
+  },
+  {
+   "soru": "{{I can never find my keys or my homework. I'm so ____!}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "disorganised",
+    "polite",
+    "well-behaved"
+   ],
+   "dogru": 0,
+   "ipucu": "{{can never find}}: hiç bulamıyorum. Eşyaların yeri belli mi?",
+   "aciklama": "Eşyalarını bulamıyor: {{disorganised}}. (SB s. 98; cümle bizim)",
+   "kavram": "organised / disorganised"
+  },
+  {
+   "soru": "Otobüsteki çocuk nasıl davrandı?",
+   "secenekler": [
+    "dikkatsiz",
+    "kibar",
+    "yaramaz"
+   ],
+   "dogru": 1,
+   "ipucu": "{{gave his seat}}: yerini verdi. Bu nasıl bir davranış?",
+   "aciklama": "{{gave his seat to an old man}}: yerini yaşlı bir adama verdi; bu kibar bir davranış. (metin bizim)",
+   "kavram": "polite / rude",
+   "metinBaslik": "On the Bus",
+   "metin": [
+    "{{The bus was full this morning.}}",
+    "{{A boy stood up and gave his seat to an old man.}}",
+    "{{The old man smiled.}}",
+    "{{I read my book until school.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "{{A boy}} geçen cümleyi ara.",
+   "serit": "Çocuğun yaptığı davranış",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Çocuğun davranışına uygun sıfatı istiyor.",
+     "Anahtar kelime: {{A boy}}, bir çocuk.",
+     "Kanıt: Çocuğun ne yaptığını anlatan cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Yer veren biri böyle midir?"
+    ]
+   }
+  },
+  {
+   "soru": "Düzenli olan kuzen ne yapıyor?",
+   "secenekler": [
+    "Oyuncaklarını kutuya koyuyor.",
+    "Oyuncaklarını merdivende bırakıyor.",
+    "Kutuyu merdivene taşıyor."
+   ],
+   "dogru": 0,
+   "ipucu": "İki kuzenden hangisi eşyasını yerine koyuyor?",
+   "aciklama": "{{puts his toys back in the box}}: oyuncaklarını kutuya geri koyuyor. (metin bizim)",
+   "kavram": "organised / disorganised",
+   "metinBaslik": "My Cousins",
+   "metin": [
+    "{{I have two cousins, Emre and Yusuf.}}",
+    "{{Emre always puts his toys back in the box.}}",
+    "{{Yusuf leaves his toys on the stairs.}}",
+    "{{They are both very funny.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "{{always}} geçen cümleyi ara.",
+   "serit": "Düzenli kuzenin yaptığı",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Düzenli kişinin davranışını istiyor.",
+     "Anahtar kelime: {{always}}, her zaman.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu düzenli bir davranış mı ve metinde var mı?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "careful / careless": {
+    "ek": "Sonuna bak: {{-ful}} “var”, {{-less}} “yok” anlamı katar.",
+    "ornekTr": "Yağmurda bisiklet sürerken lütfen dikkatli ol.",
+    "ara": {
+     "yer": "a",
+     "soru": "Dikkatsiz olan kim? Dokun.",
+     "cumle": "{Ali} checks his answers twice, {+Selin} forgets to write her name, and {Ece} reads the question slowly."
+    }
+   },
+   "well-behaved / naughty": {
+    "ek": "{{naughty}} daha çok çocuklar ve hayvanlar için söylenir.",
+    "ornekTr": "Rohan çok uslu bir öğrencidir; öğretmenlerin ona hiç kızması gerekmez."
+   },
+   "mature / childish": {
+    "ornekTr": "Çocukça davranan kişiler, kendilerinden çok küçük biri gibi davranır."
+   },
+   "organised / disorganised": {
+    "ornekTr": "Bella'nın kalemleri yerlere saçılmış. Eşyaları konusunda çok dağınık!",
+    "ara": {
+     "yer": "a",
+     "soru": "Dağınık olan yer hangisi? Dokun.",
+     "cumle": "{The kitchen} is clean, {the garden} is tidy, but {+the bedroom} has clothes everywhere."
+    }
+   },
+   "polite / rude": {
+    "ornekTr": "Çok kibardır; her zaman “lütfen” ve “teşekkür ederim” der.",
+    "ara": {
+     "yer": "a",
+     "soru": "Kibar cümle hangisi? Dokun.",
+     "cumle": "{Give me the salt!} {+Could I have the salt, please?} {I want the salt now!}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "{{mature}} {olgun|uslu} · {{childish}} çocukça."
+   },
+   {
+    "i": 3,
+    "c": "{{polite}} {kibar|düzenli} · {{rude}} kaba."
+   }
+  ]
+ }
+}

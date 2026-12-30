@@ -1,0 +1,376 @@
+{
+ "id": "u8k1",
+ "unite": "Unit 8: Back to school",
+ "baslik": "School 1 (take, pass, fail an exam…)",
+ "sayfalar": "SB s. 95, 125, 135 · WB s. 64, 70",
+ "giris": "Sınav haftası geldi! Çalışmak, sınava girmek, sonucu öğrenmek… Sınavla ilgili 6 söz öğreneceğiz. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "take an exam",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(44 92) scale(1.1)'><rect x='-26' y='-70' width='52' height='70' rx='4' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M-18,-12 H18' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-22 H10' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-32 H18' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-42 H10' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/></g><g transform='translate(84 84) scale(1)'><g transform='translate(0 0) scale(0.9)'><g transform='rotate(35)'><rect x='-4.5' y='-50' width='9' height='40' fill='#ffb03a' stroke='#1b2340' stroke-width='1.6'/><path d='M-4.5,-10 L0,2 L4.5,-10 Z' fill='#f0d3a8' stroke='#1b2340' stroke-width='1.6'/><rect x='-4.5' y='-57' width='9' height='8' rx='2' fill='#ff7a9a' stroke='#1b2340' stroke-width='1.6'/></g></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>sınava girmek</text></svg>",
+   "aciklama": "Sınava girmek, sınav olmak.",
+   "ek": "Geçmişi: {{took an exam}}. “Girmek” deriz ama {{enter}} kullanmayız.",
+   "akilda": "sınava girmek",
+   "ornek": "I took an exam last week but I'm not sure how well I did.",
+   "ornekTr": "Geçen hafta bir sınava girdim ama ne kadar iyi yaptığımdan emin değilim. (WB s. 64)",
+   "soru": {
+    "soru": "Yarın saat onda sınıfta oturup matematik sorularını çözeceksin. Notunu haftaya öğreneceksin. Yarın ne yapacaksın?",
+    "secenekler": [
+     "fail an exam",
+     "get good grades",
+     "take an exam"
+    ],
+    "dogru": 2,
+    "ipucu": "Yarın sonuç günü değil, soruları çözme günü.",
+    "aciklama": "{{take an exam}}: sınava girmek. (SB s. 95; örnek bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "pass an exam",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1.15)'><rect x='-26' y='-70' width='52' height='70' rx='4' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M-18,-12 H18' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-22 H10' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-32 H18' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-42 H10' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><circle cx='12' cy='-58' r='14' fill='#fff' stroke='#2f9e6e' stroke-width='3'/><text x='12' y='-53' text-anchor='middle' fill='#2f9e6e' font-size='14' font-weight='700'>✓</text></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>sınavı geçmek</text></svg>",
+   "aciklama": "Sınavı geçmek, başarmak.",
+   "ek": "Geçmişi: {{passed}}.",
+   "akilda": "sınavı geçmek",
+   "ornek": "She passed her exams.",
+   "ornekTr": "O, sınavlarını geçti. (SB s. 135)",
+   "soru": {
+    "soru": "Ablan ehliyet sınavından döndü. Artık araba kullanabilir! Ne oldu?",
+    "secenekler": [
+     "She failed the exam.",
+     "She passed the exam.",
+     "She missed the exam."
+    ],
+    "dogru": 1,
+    "ipucu": "Haber iyi mi, kötü mü?",
+    "aciklama": "{{She passed the exam.}} Sınavı geçti. (SB s. 95; örnek bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "fail an exam",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1.15)'><rect x='-26' y='-70' width='52' height='70' rx='4' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M-18,-12 H18' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-22 H10' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-32 H18' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-42 H10' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><circle cx='12' cy='-58' r='14' fill='#fff' stroke='#e0565b' stroke-width='3'/><text x='12' y='-53' text-anchor='middle' fill='#e0565b' font-size='14' font-weight='700'>✗</text></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>sınavdan kalmak</text></svg>",
+   "aciklama": "Sınavdan kalmak, geçememek.",
+   "ek": "{{pass}} kelimesinin zıttıdır. Geçmişi: {{failed}}.",
+   "akilda": "sınavdan kalmak",
+   "ornek": "If you work, you won't fail the exam.",
+   "ornekTr": "Çalışırsan sınavdan kalmazsın. (WB s. 70; kısaltıldı)",
+   "soru": {
+    "soru": "Geçme notu 50. Mert 35 aldı, sınava yeniden girecek. Ne oldu?",
+    "secenekler": [
+     "Mert failed.",
+     "Mert passed.",
+     "Mert revised."
+    ],
+    "dogru": 0,
+    "ipucu": "Notu geçme notunun üstünde mi, altında mı?",
+    "aciklama": "{{Mert failed.}} Mert sınavdan kaldı. (SB s. 95; örnek bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "revise for a test",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 86) scale(1.15)'><path d='M0,-8 Q-20,-22 -44,-12 V-52 Q-20,-62 0,-46 Q20,-62 44,-52 V-12 Q20,-22 0,-8 Z' fill='#fff7e0' stroke='#1b2340' stroke-width='1.8'/><path d='M0,-46 V-8' stroke='#1b2340' stroke-width='1.5'/><path d='M-36,-44 Q-20,-50 -8,-42 M-36,-34 Q-20,-40 -8,-32 M-36,-24 Q-20,-30 -8,-22 M36,-44 Q20,-50 8,-42 M36,-34 Q20,-40 8,-32 M36,-24 Q20,-30 8,-22' stroke='#8a93ad' stroke-width='2.4' fill='none'/></g><g transform='translate(98 24) scale(1)'><circle r='17' fill='#fff' stroke='#1b2340' stroke-width='3'/><circle cx='0.0' cy='-13.6' r='1.8' fill='#1b2340'/><circle cx='6.8' cy='-11.8' r='1.8' fill='#1b2340'/><circle cx='11.8' cy='-6.8' r='1.8' fill='#1b2340'/><circle cx='13.6' cy='-0.0' r='1.8' fill='#1b2340'/><circle cx='11.8' cy='6.8' r='1.8' fill='#1b2340'/><circle cx='6.8' cy='11.8' r='1.8' fill='#1b2340'/><circle cx='0.0' cy='13.6' r='1.8' fill='#1b2340'/><circle cx='-6.8' cy='11.8' r='1.8' fill='#1b2340'/><circle cx='-11.8' cy='6.8' r='1.8' fill='#1b2340'/><circle cx='-13.6' cy='0.0' r='1.8' fill='#1b2340'/><circle cx='-11.8' cy='-6.8' r='1.8' fill='#1b2340'/><circle cx='-6.8' cy='-11.8' r='1.8' fill='#1b2340'/><path d='M0,0 L-7.4,4.3' stroke='#c0392b' stroke-width='4.5' stroke-linecap='round'/><path d='M0,0 L0.0,-11.9' stroke='#1b2340' stroke-width='3.5' stroke-linecap='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>teste çalışmak</text></svg>",
+   "aciklama": "Teste çalışmak. Öğrendiklerini testten önce tekrar etmek.",
+   "ek": "Amerikan İngilizcesinde daha çok {{study for a test}} denir. (kitap dışı bilgi)",
+   "akilda": "teste çalışmak",
+   "ornek": "If you revise well for a test, you'll get a good grade.",
+   "ornekTr": "Teste iyi çalışırsan iyi bir not alırsın. (WB s. 70)",
+   "soru": {
+    "soru": "Cuma günü test var. Bu akşam notlarını yeniden okuyorsun. Ne yapıyorsun?",
+    "secenekler": [
+     "I'm revising for a test.",
+     "I'm taking a test.",
+     "I'm passing a test."
+    ],
+    "dogru": 0,
+    "ipucu": "Test daha başlamadı.",
+    "aciklama": "{{revise for a test}}: teste çalışmak. (SB s. 95; örnek bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "get good grades",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(36 92) scale(0.95)'><rect x='-26' y='-70' width='52' height='70' rx='4' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M-18,-12 H18' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-22 H10' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-32 H18' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-42 H10' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><circle cx='12' cy='-58' r='14' fill='#fff' stroke='#2f9e6e' stroke-width='3'/><text x='12' y='-53' text-anchor='middle' fill='#2f9e6e' font-size='14' font-weight='700'>A</text></g><g transform='translate(84 92) scale(0.95)'><rect x='-26' y='-70' width='52' height='70' rx='4' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M-18,-12 H18' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-22 H10' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-32 H18' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-42 H10' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><circle cx='12' cy='-58' r='14' fill='#fff' stroke='#2f9e6e' stroke-width='3'/><text x='12' y='-53' text-anchor='middle' fill='#2f9e6e' font-size='14' font-weight='700'>A</text></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>iyi not almak</text></svg>",
+   "aciklama": "İyi notlar almak.",
+   "ek": "{{grade}}: not. Geçmişi: {{got good grades}}.",
+   "akilda": "iyi not almak",
+   "ornek": "Careless work doesn't usually get good grades.",
+   "ornekTr": "Dikkatsiz yapılan iş genellikle iyi not almaz. (WB s. 70)",
+   "soru": {
+    "soru": "Karnende matematik 95, fen 92 yazıyor. Annene ne dersin?",
+    "secenekler": [
+     "I failed my exams!",
+     "I got good grades!",
+     "I wrote an essay!"
+    ],
+    "dogru": 1,
+    "ipucu": "Karnede ne yazar?",
+    "aciklama": "{{get good grades}}: iyi notlar almak. (SB s. 95; örnek bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "write an essay",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(44 92) scale(1.1)'><rect x='-26' y='-70' width='52' height='70' rx='4' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M-18,-12 H18' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-22 H10' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-32 H18' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-42 H10' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-52 H18' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-62 H10' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/></g><g transform='translate(84 62) scale(1)'><g transform='translate(0 0) scale(0.9)'><g transform='rotate(35)'><rect x='-4.5' y='-50' width='9' height='40' fill='#ffb03a' stroke='#1b2340' stroke-width='1.6'/><path d='M-4.5,-10 L0,2 L4.5,-10 Z' fill='#f0d3a8' stroke='#1b2340' stroke-width='1.6'/><rect x='-4.5' y='-57' width='9' height='8' rx='2' fill='#ff7a9a' stroke='#1b2340' stroke-width='1.6'/></g></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kompozisyon</text></svg>",
+   "aciklama": "Kompozisyon yazmak. Bir konuda düşüncelerini uzunca anlatmak.",
+   "ek": "Geçmişi: {{wrote an essay}}.",
+   "akilda": "kompozisyon yazmak",
+   "ornek": "We usually have to write an essay when we take an English exam.",
+   "ornekTr": "İngilizce sınavına girdiğimizde genellikle kompozisyon yazmamız gerekir. (WB s. 70)",
+   "soru": {
+    "soru": "Öğretmen “Neden okuyoruz?” konusunda iki sayfalık bir yazı istedi. Ne yazacaksın?",
+    "secenekler": [
+     "a test",
+     "a grade",
+     "an essay"
+    ],
+    "dogru": 2,
+    "ipucu": "Konusu var, uzun bir yazı ve düşüncelerini anlatıyorsun.",
+    "aciklama": "{{essay}}: kompozisyon. (SB s. 95; örnek bizim)"
+   },
+   "renk": "#c2487f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "exam",
+   "tr": "sınav"
+  },
+  {
+   "en": "grade",
+   "tr": "not"
+  },
+  {
+   "en": "result",
+   "tr": "sonuç"
+  },
+  {
+   "en": "subject",
+   "tr": "ders"
+  },
+  {
+   "en": "well",
+   "tr": "iyi, iyi biçimde"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "She passed her exams.",
+   "tr": "O, sınavlarını geçti. (SB s. 135)"
+  },
+  {
+   "en": "She revised for a test.",
+   "tr": "O, bir teste çalıştı. (SB s. 135)"
+  },
+  {
+   "en": "I took an exam last week but I'm not sure how well I did.",
+   "tr": "Geçen hafta bir sınava girdim ama ne kadar iyi yaptığımdan emin değilim. (WB s. 64)"
+  },
+  {
+   "en": "If you revise well for a test, you'll get a good grade.",
+   "tr": "Teste iyi çalışırsan iyi bir not alırsın. (WB s. 70)"
+  },
+  {
+   "en": "We usually have to write an essay when we take an English exam.",
+   "tr": "İngilizce sınavına girdiğimizde genellikle kompozisyon yazmamız gerekir. (WB s. 70)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{take an exam}}: sınava girmek.",
+  "{{pass}} geçmek · {{fail}} kalmak.",
+  "{{revise for a test}}: teste çalışmak.",
+  "{{get good grades}}: iyi notlar almak.",
+  "{{write an essay}}: kompozisyon yazmak."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "easy",
+    "exam",
+    "essay"
+   ],
+   "dogru": 2,
+   "ipucu": "Kelimenin ortasındaki sese dikkat et.",
+   "aciklama": "Duyduğun kelime {{essay}}: kompozisyon.",
+   "kavram": "write an essay",
+   "dinle": "essay"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "Did you pass the exam?",
+    "Did you fail the exam?",
+    "Did you take the exam?"
+   ],
+   "dogru": 0,
+   "ipucu": "{{Did you}} sözünden hemen sonrasını dinle.",
+   "aciklama": "Duyduğun cümle {{Did you pass the exam?}} Sınavı geçtin mi? (cümle bizim)",
+   "kavram": "pass an exam",
+   "dinle": "Did you pass the exam?"
+  },
+  {
+   "soru": "{{Ozan is sad. He only got 20 out of 100, so he ____ the test.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "passed",
+    "failed",
+    "revised"
+   ],
+   "dogru": 1,
+   "ipucu": "{{sad}}, üzgün demek. 100 üzerinden 20 nasıl bir sonuç?",
+   "aciklama": "20 düşük bir not: {{failed}}. (SB s. 95; cümle bizim)",
+   "kavram": "fail an exam"
+  },
+  {
+   "soru": "{{Turn off the TV! Your test is tomorrow, so you need to ____.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "fail",
+    "revise",
+    "pass a grade"
+   ],
+   "dogru": 1,
+   "ipucu": "{{tomorrow}}, yarın demek. Testten önceki akşam ne yaparız?",
+   "aciklama": "Testten önce tekrar yapılır: {{revise}}. (SB s. 95; cümle bizim)",
+   "kavram": "revise for a test"
+  },
+  {
+   "soru": "Sınav haftasında işler hangi sırayla olur?",
+   "secenekler": [
+    "revise → take the exam → get a grade",
+    "get a grade → revise → take the exam",
+    "take the exam → get a grade → revise"
+   ],
+   "dogru": 0,
+   "ipucu": "Hazırlık nerede? Sonuç nerede?",
+   "aciklama": "Önce çalışırsın, sonra sınava girersin, en sonda notunu öğrenirsin. (SB s. 95; örnek bizim)",
+   "kavram": "take an exam"
+  },
+  {
+   "soru": "“Ablam her zaman iyi notlar alır” demek istiyorsun. Hangisi doğru?",
+   "secenekler": [
+    "My sister always gets good grades.",
+    "My sister always writes good essays.",
+    "My sister always takes easy exams."
+   ],
+   "dogru": 0,
+   "ipucu": "Ortadaki fiili değil, cümlenin sonundaki kelimeyi incele.",
+   "aciklama": "{{gets good grades}}: iyi notlar alır. (SB s. 95; cümle bizim)",
+   "kavram": "get good grades"
+  },
+  {
+   "soru": "Öğrenciler hangi konuda yazdı?",
+   "secenekler": [
+    "okul",
+    "deniz",
+    "arkadaşlık"
+   ],
+   "dogru": 1,
+   "ipucu": "{{about}}, hakkında demek. Ardından gelen kelimeye bak.",
+   "aciklama": "{{an essay about the sea}}: denizle ilgili bir kompozisyon. (metin bizim)",
+   "kavram": "write an essay",
+   "metinBaslik": "Our Homework",
+   "metin": [
+    "{{On Monday, our teacher gave us a topic.}}",
+    "{{We wrote an essay about the sea.}}",
+    "{{Mine was two pages long.}}",
+    "{{My friend Nil read hers to the class.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "{{about}} geçen cümleyi ara.",
+   "serit": "Kompozisyonun konusu",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Yazının konusunu istiyor.",
+     "Anahtar kelime: {{about}}, hakkında.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin bu konuyu söylüyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "Derya sınava nasıl hazırlandı?",
+   "secenekler": [
+    "Oyun oynadı.",
+    "Yalnız cuma günü çalıştı.",
+    "Bir hafta boyunca tekrar yaptı."
+   ],
+   "dogru": 2,
+   "ipucu": "Derya'nın yaptığı işi ve ne sıklıkla yaptığını oku.",
+   "aciklama": "{{revised every evening last week}}: geçen hafta her akşam tekrar yaptı. (metin bizim)",
+   "kavram": "revise for a test",
+   "metinBaslik": "Two Friends",
+   "metin": [
+    "{{Burak and Derya are in the same class.}}",
+    "{{Derya revised every evening last week.}}",
+    "{{Burak played computer games.}}",
+    "{{On Friday, they took a history exam.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "{{every evening}} geçen cümleyi ara.",
+   "serit": "Derya'nın sınavdan önce yaptığı şey",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Derya'nın hazırlığını istiyor, Burak'ınkini değil.",
+     "Anahtar kelime: {{every evening}}, her akşam.",
+     "Kanıt: Derya'nın tek başına geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bunu Derya mı yaptı?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "revise for a test": {
+    "ek": "Amerikan İngilizcesinde daha çok {{study for a test}} denir.",
+    "ornekTr": "Teste iyi çalışırsan iyi bir not alırsın.",
+    "ara": {
+     "yer": "a",
+     "soru": "Sınava hazırlanan kim? Dokun.",
+     "cumle": "{Mert} is watching a film, {+Ece} is learning her history notes, and {Ali} is asleep."
+    }
+   },
+   "take an exam": {
+    "ornekTr": "Geçen hafta bir sınava girdim ama ne kadar iyi yaptığımdan emin değilim."
+   },
+   "pass an exam": {
+    "ornekTr": "O, sınavlarını geçti.",
+    "ara": {
+     "yer": "a",
+     "soru": "Sınavı geçen kim? Dokun.",
+     "cumle": "{Ali} has to take the exam again, {+Ece} is celebrating her result, and {Mert} didn't go to the exam."
+    }
+   },
+   "fail an exam": {
+    "ornekTr": "Çalışırsan sınavdan kalmazsın."
+   },
+   "get good grades": {
+    "ornekTr": "Dikkatsiz yapılan iş genellikle iyi not almaz.",
+    "ara": {
+     "yer": "a",
+     "soru": "Güzel haber hangi cümlede? Dokun.",
+     "cumle": "{I left my maths book at home.} {+I got 100 in science.} {We've got a test on Monday.}"
+    }
+   },
+   "write an essay": {
+    "ornekTr": "İngilizce sınavına girdiğimizde genellikle kompozisyon yazmamız gerekir."
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "{{pass}} {geçmek|çalışmak} · {{fail}} kalmak."
+   },
+   {
+    "i": 2,
+    "c": "{{revise for a test}}: teste {çalışmak|girmek}."
+   }
+  ]
+ }
+}

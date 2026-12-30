@@ -1,0 +1,424 @@
+{
+ "id": "u8k3",
+ "unite": "Unit 8: Back to school",
+ "baslik": "can / can't, be allowed to",
+ "sayfalar": "SB s. 97 · WB s. 66, 70, 102, 103",
+ "giris": "Okula telefon getirebilir misin? Sınavda sözlük kullanabilir misin? Bugün izin ve yasak anlatmayı öğreneceğiz: {{can}}, {{can't}} ve {{be allowed to}}. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "can: permission",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='27.0' y='23' width='66' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='44' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>can</text><g transform='translate(60 74) scale(1)'><circle cx='0' cy='0' r='17' fill='#2f9e6e' stroke='#fff' stroke-width='1.5'/><path d='M-7.7,0 l5.9,6.8 l10.2,-12.8' stroke='#fff' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>izin var</text></svg>",
+   "aciklama": "{{can}} izin anlatır: yapabilirsin, serbest.",
+   "ek": "{{can}} kelimesinden sonra fiil yalın gelir: {{can borrow}}, {{can use}}.",
+   "akilda": "izin var",
+   "ornek": "Students can borrow two books from the library.",
+   "ornekTr": "Öğrenciler kütüphaneden iki kitap ödünç alabilir. (SB s. 97)",
+   "soru": {
+    "soru": "{{You can use my pen.}} Bu cümle ne anlatıyor?",
+    "secenekler": [
+     "izin",
+     "yasak",
+     "yetenek"
+    ],
+    "dogru": 0,
+    "ipucu": "Kalem kimin? Sahibi sana ne söylüyor?",
+    "aciklama": "Kalemi kullanmana izin veriyor. (SB s. 97; cümle bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "can't: prohibition",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='23.0' y='23' width='74' height='30' rx='8' fill='#b8434e'/><text x='60' y='44' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>can't</text><g transform='translate(60 74) scale(1)'><circle r='17' fill='#fff' stroke='#e0565b' stroke-width='7'/><path d='M-12,-12 L12,12' stroke='#e0565b' stroke-width='7'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>yasak</text></svg>",
+   "aciklama": "{{can't}} yasak anlatır: yapamazsın, izin yok.",
+   "ek": "Uzun yazılışı {{cannot}}.",
+   "akilda": "yasak",
+   "ornek": "Marcus can't leave yet because he's got detention.",
+   "ornekTr": "Marcus daha çıkamaz, çünkü cezaya kaldı. (WB s. 66)",
+   "soru": {
+    "soru": "Müzenin kapısında {{You can't take photos}} yazıyor. Bu ne demek?",
+    "secenekler": [
+     "Fotoğraf çekebilirsin.",
+     "Fotoğraf çekemezsin.",
+     "Fotoğraf çekmelisin."
+    ],
+    "dogru": 1,
+    "ipucu": "Cümle olumlu mu, olumsuz mu?",
+    "aciklama": "{{can't take photos}}: fotoğraf çekmek yasak. (SB s. 97; cümle bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "can: ability",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 54) scale(1)'><g transform='translate(0 0) scale(0.85)'><g transform='rotate(35)'><rect x='-3.5' y='-54' width='7' height='40' fill='#6b4a2b' stroke='#1b2340' stroke-width='1.6'/><rect x='-7' y='-62' width='14' height='11' rx='2' fill='#8a5a2e' stroke='#1b2340' stroke-width='1.6'/><path d='M0,-18 Q14,-18 12,-6 Q10,0 17,8 Q18,24 0,24 Q-18,24 -17,8 Q-10,0 -12,-6 Q-14,-18 0,-18 Z' fill='#e0913a' stroke='#1b2340' stroke-width='1.6'/><circle cy='2' r='5' fill='#1b2340'/></g></g></g><g transform='translate(88 52) scale(1.1)'><g transform='translate(0 0) scale(1)'><path d='M-7,0 V-24 L9,-28 V-4' stroke='#ffd166' stroke-width='3.5' fill='none'/><ellipse cx='-11' cy='1' rx='5.5' ry='4' fill='#ffd166'/><ellipse cx='5' cy='-3' rx='5.5' ry='4' fill='#ffd166'/></g></g><rect x='30.0' y='75' width='60' height='30' rx='8' fill='#3b6fc4'/><text x='60' y='96' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>can</text></svg>",
+   "aciklama": "{{can}} yetenek de anlatır: yapmayı bilmek.",
+   "ek": "Olumsuzu {{can't}}: {{I can't swim}}, yüzme bilmiyorum.",
+   "akilda": "yetenek",
+   "ornek": "Sonia can play two instruments and she's a great singer, too.",
+   "ornekTr": "Sonia iki enstrüman çalabilir, ayrıca harika bir şarkıcıdır. (WB s. 66)",
+   "soru": {
+    "soru": "{{My sister can speak three languages.}} Bu cümle ne anlatıyor?",
+    "secenekler": [
+     "yasak",
+     "izin",
+     "yetenek"
+    ],
+    "dogru": 2,
+    "ipucu": "Ona biri mi izin verdi, yoksa kendisi mi öğrendi?",
+    "aciklama": "Üç dil konuşmayı biliyor: yetenek. (SB s. 97; cümle bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "be allowed to",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='8.0' y='13' width='104' height='30' rx='8' fill='#b8661a'/><text x='60' y='34' text-anchor='middle' fill='#fff' font-size='17' font-weight='700'>am, is, are</text><text x='60' y='60' text-anchor='middle' fill='#ffd166' font-size='18' font-weight='700'>+</text><rect x='8.0' y='67' width='104' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='88' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>allowed to</text></svg>",
+   "aciklama": "İzni var demek. Kalıp: {{am, is, are}} + {{allowed to}} + yalın fiil.",
+   "ek": "{{can}} ile aynı izni anlatır.",
+   "akilda": "izni var",
+   "ornek": "The student is allowed to hand in homework by email.",
+   "ornekTr": "Öğrencinin ödevini e-postayla teslim etmesine izin var. (SB s. 97)",
+   "formul": [
+    [
+     {
+      "t": "The student",
+      "r": "ozne",
+      "alt": "kim"
+     },
+     {
+      "t": "is",
+      "r": "yard"
+     },
+     {
+      "t": "allowed to",
+      "r": "kelime",
+      "alt": "izni var"
+     },
+     {
+      "t": "hand in …",
+      "r": "fiil",
+      "alt": "yalın"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "{{We ____ allowed to play in the garden.}} Hangisi gelir?",
+    "secenekler": [
+     "are",
+     "do",
+     "have"
+    ],
+    "dogru": 0,
+    "ipucu": "Kalıbın ilk parçası neydi? {{We}} ile hangisi olur?",
+    "aciklama": "{{We are allowed to …}} İznimiz var. (SB s. 97; cümle bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "not allowed to",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='6.0' y='13' width='108' height='30' rx='8' fill='#b8434e'/><text x='60' y='34' text-anchor='middle' fill='#fff' font-size='17' font-weight='700'>isn't, aren't</text><text x='60' y='60' text-anchor='middle' fill='#ffd166' font-size='18' font-weight='700'>+</text><rect x='8.0' y='67' width='104' height='30' rx='8' fill='#46527e'/><text x='60' y='88' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>allowed to</text></svg>",
+   "aciklama": "İzni yok, yasak. {{not}} hep {{allowed}} kelimesinden önce gelir.",
+   "ek": "{{I'm not}}, {{he isn't}}, {{they aren't allowed to}}.",
+   "akilda": "izni yok",
+   "ornek": "They aren't allowed to have phones in class.",
+   "ornekTr": "Sınıfta telefon bulundurmalarına izin yok. (WB s. 102)",
+   "soru": {
+    "soru": "“Kedimin yatağa çıkması yasak” demek istiyorsun. Hangisi doğru?",
+    "secenekler": [
+     "My cat doesn't allowed to get on the bed.",
+     "My cat isn't allowed to get on the bed.",
+     "My cat is allowed to get on the bed."
+    ],
+    "dogru": 1,
+    "ipucu": "Kalıp {{am, is, are}} ile kuruluyordu. Olumsuzunu ara.",
+    "aciklama": "{{isn't allowed to}}: izni yok. (SB s. 97; cümle bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Are you allowed to …?",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='30.0' y='13' width='60' height='30' rx='8' fill='#b8661a'/><text x='60' y='34' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>Are</text><text x='60' y='74' text-anchor='middle' fill='#fff' font-size='15.5' font-weight='700'>you allowed to</text><text x='60' y='104' text-anchor='middle' fill='#ffd166' font-size='30' font-weight='700'>?</text></svg>",
+   "aciklama": "İznin var mı? Soruda {{am, is, are}} başa geçer.",
+   "ek": "Kısa cevap: {{Yes, I am.}} Ya da: {{No, I'm not.}}",
+   "akilda": "iznin var mı?",
+   "ornek": "Are you allowed to take your phone to school?",
+   "ornekTr": "Telefonunu okula götürmene izin var mı? (SB s. 97)",
+   "formul": [
+    [
+     {
+      "t": "Are",
+      "r": "yard"
+     },
+     {
+      "t": "you",
+      "r": "ozne",
+      "alt": "kim"
+     },
+     {
+      "t": "allowed to",
+      "r": "kelime"
+     },
+     {
+      "t": "take …",
+      "r": "fiil",
+      "alt": "yalın"
+     },
+     {
+      "t": "?",
+      "r": "diger"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "{{____ Ece allowed to stay up late?}} Hangisi gelir?",
+    "secenekler": [
+     "Does",
+     "Has",
+     "Is"
+    ],
+    "dogru": 2,
+    "ipucu": "Düz cümleyi kur: {{Ece ____ allowed to}}. Oradaki yardımcı kelime başa geçer.",
+    "aciklama": "{{Is Ece allowed to …?}} Ece'nin izni var mı? (SB s. 97; cümle bizim)"
+   },
+   "renk": "#c2487f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "borrow",
+   "tr": "ödünç almak"
+  },
+  {
+   "en": "permission",
+   "tr": "izin"
+  },
+  {
+   "en": "prohibition",
+   "tr": "yasak"
+  },
+  {
+   "en": "ability",
+   "tr": "yetenek"
+  },
+  {
+   "en": "jewellery",
+   "tr": "takı"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "Students can borrow two books from the library.",
+   "tr": "Öğrenciler kütüphaneden iki kitap ödünç alabilir. (SB s. 97)"
+  },
+  {
+   "en": "Are you allowed to take your phone to school?",
+   "tr": "Telefonunu okula götürmene izin var mı? (SB s. 97)"
+  },
+  {
+   "en": "They aren't allowed to have phones in class.",
+   "tr": "Sınıfta telefon bulundurmalarına izin yok. (WB s. 102)"
+  },
+  {
+   "en": "We're allowed to use a calculator in the exam.",
+   "tr": "Sınavda hesap makinesi kullanmamıza izin var. (SB s. 97)"
+  },
+  {
+   "en": "He isn't allowed to go to the party.",
+   "tr": "Partiye gitmesine izin yok. (WB s. 102)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{can}}: izin var ya da yapabiliyor.",
+  "{{can't}}: yasak ya da yapamıyor.",
+  "{{is allowed to}}: izni var.",
+  "{{isn't allowed to}}: izni yok.",
+  "Soruda {{are}} başa geçer: {{Are you allowed to go?}}"
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "We aren't allowed to talk.",
+    "We're allowed to talk.",
+    "We're allowed to walk."
+   ],
+   "dogru": 1,
+   "ipucu": "Cümle olumlu mu, olumsuz mu? Son kelimeyi de dinle.",
+   "aciklama": "Duyduğun cümle {{We're allowed to talk.}} Konuşmamıza izin var. (cümle bizim)",
+   "kavram": "be allowed to",
+   "dinle": "We're allowed to talk."
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "You can park here.",
+    "You can play here.",
+    "You can't park here."
+   ],
+   "dogru": 2,
+   "ipucu": "İki yere dikkat et: {{You}} kelimesinden sonrası ve fiil.",
+   "aciklama": "Duyduğun cümle {{You can't park here.}} Buraya park edemezsin. (cümle bizim)",
+   "kavram": "can't: prohibition",
+   "dinle": "You can't park here."
+  },
+  {
+   "soru": "{{Is your brother allowed to drive?}} Olumsuz kısa cevap hangisi?",
+   "secenekler": [
+    "No, he isn't.",
+    "No, he doesn't.",
+    "No, he hasn't."
+   ],
+   "dogru": 0,
+   "ipucu": "Soru hangi yardımcı kelimeyle başladı? Cevapta da o olur.",
+   "aciklama": "{{Is he …?}} sorusunun cevabı {{No, he isn't.}} (SB s. 97; cümle bizim)",
+   "kavram": "Are you allowed to …?"
+  },
+  {
+   "soru": "{{I can't ride a bike. I never learned.}} Bu cümle ne anlatıyor?",
+   "secenekler": [
+    "Bisiklete binmek yasak.",
+    "Bisiklete binmeyi bilmiyor.",
+    "Bisiklete binmesine izin var."
+   ],
+   "dogru": 1,
+   "ipucu": "{{I never learned}}, hiç öğrenmedim demek.",
+   "aciklama": "Öğrenmediği için yapamıyor; bu yasak değil, yetenekle ilgili. (SB s. 97; cümle bizim)",
+   "kavram": "can: ability"
+  },
+  {
+   "soru": "{{Visitors can sit on the grass.}} Aynı anlama gelen hangisi?",
+   "secenekler": [
+    "Visitors aren't allowed to sit on the grass.",
+    "Visitors allowed sit on the grass.",
+    "Visitors are allowed to sit on the grass."
+   ],
+   "dogru": 2,
+   "ipucu": "Cümle izin mi veriyor, yasaklıyor mu? Kalıbın üç parçası da var mı?",
+   "aciklama": "{{can sit}} ile {{are allowed to sit}} aynı izni anlatır. (SB s. 97; cümle bizim)",
+   "kavram": "be allowed to"
+  },
+  {
+   "soru": "{{My friends aren't allowed to ____ computer games at night.}} Hangisi gelir?",
+   "secenekler": [
+    "play",
+    "playing",
+    "played"
+   ],
+   "dogru": 0,
+   "ipucu": "{{to}} kelimesinden sonra fiil hangi biçimdeydi?",
+   "aciklama": "{{allowed to}} sözünden sonra fiil yalın gelir: {{play}}. (SB s. 97; cümle bizim)",
+   "kavram": "not allowed to"
+  },
+  {
+   "soru": "Kütüphanede ne yasak?",
+   "secenekler": [
+    "Evcil hayvan getirmek",
+    "Bilgisayar kullanmak",
+    "Bahçeye çıkmak"
+   ],
+   "dogru": 0,
+   "ipucu": "{{aren't allowed to}} sözünden sonrasını oku.",
+   "aciklama": "{{You aren't allowed to bring pets.}} Evcil hayvan getirmek yasak. (metin bizim)",
+   "kavram": "not allowed to",
+   "metinBaslik": "Our Library",
+   "metin": [
+    "{{Our new library opens at nine.}}",
+    "{{You can use the computers for free.}}",
+    "{{You aren't allowed to bring pets.}}",
+    "{{There is a small café in the garden.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Olumsuz olan cümleyi ara.",
+   "serit": "Kütüphanedeki yasak",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Yasak olanı istiyor, serbest olanı değil.",
+     "Anahtar kelime: {{aren't allowed to}}, izin yok.",
+     "Kanıt: Bu sözün geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin buna izin yok mu diyor?"
+    ]
+   }
+  },
+  {
+   "soru": "Anlatan kişinin cumartesi öğleden sonra neye izni var?",
+   "secenekler": [
+    "Kart oynamaya",
+    "Arkadaşlarıyla buluşmaya",
+    "Eve geç gelmeye"
+   ],
+   "dogru": 1,
+   "ipucu": "{{allowed to}} sözünden hemen sonraki fiili oku.",
+   "aciklama": "{{I'm allowed to meet my friends}}: arkadaşlarımla buluşmama izin var. (metin bizim)",
+   "kavram": "be allowed to",
+   "metinBaslik": "Saturday Rules",
+   "metin": [
+    "{{On Saturday morning, I tidy my room.}}",
+    "{{I'm allowed to meet my friends in the afternoon.}}",
+    "{{I have to be home before seven.}}",
+    "{{In the evening, we play cards.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "{{afternoon}} geçen cümleyi ara.",
+   "serit": "Öğleden sonra için verilen izin",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Öğleden sonraki izni istiyor, akşamı değil.",
+     "Anahtar kelime: {{afternoon}}, öğleden sonra.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin bunu öğleden sonra için mi söylüyor?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "can: permission": {
+    "ornekTr": "Öğrenciler kütüphaneden iki kitap ödünç alabilir."
+   },
+   "can't: prohibition": {
+    "ornekTr": "Marcus daha çıkamaz, çünkü cezaya kaldı."
+   },
+   "can: ability": {
+    "ornekTr": "Sonia iki enstrüman çalabilir, ayrıca harika bir şarkıcıdır.",
+    "ara": {
+     "yer": "a",
+     "soru": "Yetenek anlatan cümle hangisi? Dokun.",
+     "cumle": "{You can open the window now.} {+My brother can run very fast.} {You can't sit here.}"
+    }
+   },
+   "be allowed to": {
+    "ornekTr": "Öğrencinin ödevini e-postayla teslim etmesine izin var.",
+    "ara": {
+     "yer": "a",
+     "soru": "“İzni var” anlamını hangi parça veriyor? Dokun.",
+     "cumle": "{Selin} {+is allowed to} {ride her bike} {to school}."
+    }
+   },
+   "not allowed to": {
+    "ornekTr": "Sınıfta telefon bulundurmalarına izin yok.",
+    "ara": {
+     "yer": "a",
+     "soru": "Yasak olan hangi cümlede? Dokun.",
+     "cumle": "{We're allowed to swim in the lake.} {+We aren't allowed to climb the trees.} {We can feed the birds.}"
+    }
+   },
+   "Are you allowed to …?": {
+    "ornekTr": "Telefonunu okula götürmene izin var mı?"
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "{{is allowed to}}: {izni var|izni yok}."
+   },
+   {
+    "i": 4,
+    "c": "Soruda {{are}} {başa|sona} geçer: {{Are you allowed to go?}}"
+   }
+  ]
+ }
+}

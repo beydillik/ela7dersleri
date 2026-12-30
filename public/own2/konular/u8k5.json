@@ -1,0 +1,380 @@
+{
+ "id": "u8k5",
+ "unite": "Unit 8: Back to school",
+ "baslik": "have to, must, need to",
+ "sayfalar": "SB s. 99 · WB s. 71, 102, 103",
+ "giris": "Yapmak zorunda mıyım? Yasak mı? Yoksa gerek mi yok? Bunları {{have to}}, {{must}} ve {{need to}} ile söyleriz. Önce animasyonu izle, sonra birlikte cümle kuralım.",
+ "kavramlar": [
+  {
+   "ad": "have to",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12.0' y='23' width='96' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='44' text-anchor='middle' fill='#fff' font-size='20' font-weight='700'>have to</text><rect x='18.0' y='63' width='84' height='30' rx='8' fill='#b8661a'/><text x='60' y='84' text-anchor='middle' fill='#fff' font-size='20' font-weight='700'>has to</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>zorunda</text></svg>",
+   "aciklama": "Yapmak gerekiyor, zorunlu: “… zorunda”.",
+   "ek": "{{I, you, we, they}} ile {{have to}}; {{he, she, it}} ile {{has to}}.",
+   "akilda": "zorunda",
+   "ornek": "He has to wear a uniform at school.",
+   "ornekTr": "Okulda üniforma giymek zorunda. (WB s. 102)",
+   "formul": [
+    [
+     {
+      "t": "He",
+      "r": "ozne",
+      "alt": "kim"
+     },
+     {
+      "t": "has to",
+      "r": "yard",
+      "alt": "zorunda"
+     },
+     {
+      "t": "wear",
+      "r": "fiil",
+      "alt": "yalın"
+     },
+     {
+      "t": "a uniform",
+      "r": "diger",
+      "alt": "ne"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "{{My brother ____ wear a tie at work.}} Hangisi gelir?",
+    "secenekler": [
+     "have to",
+     "has to",
+     "having to"
+    ],
+    "dogru": 1,
+    "ipucu": "Özne tek kişi: {{My brother}}. Onun yerine {{he}} de diyebilirsin.",
+    "aciklama": "{{he has to}}: zorunda. (WB s. 102; cümle bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "must",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='20.0' y='39' width='80' height='30' rx='8' fill='#3b6fc4'/><text x='60' y='60' text-anchor='middle' fill='#fff' font-size='22' font-weight='700'>must</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>-meli, -malı</text></svg>",
+   "aciklama": "Çok gerekli gördüğümüz şeyi anlatır: “-meli, -malı”.",
+   "ek": "Herkes için aynıdır. Arkasından {{to}} gelmez: {{must go}}.",
+   "akilda": "-meli, -malı",
+   "ornek": "I must get ready for school.",
+   "ornekTr": "Okul için hazırlanmalıyım. (SB s. 99)",
+   "soru": {
+    "soru": "{{It's Dad's birthday tomorrow. I ____ buy a present today!}} Hangisi gelir?",
+    "secenekler": [
+     "must",
+     "must to",
+     "mustn't"
+    ],
+    "dogru": 0,
+    "ipucu": "Bunu yapmak gerekli mi, yasak mı? Bir de arkasından {{to}} gelir miydi?",
+    "aciklama": "{{must buy}}: almalıyım. (WB s. 102; cümle bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "need to",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12.0' y='39' width='96' height='30' rx='8' fill='#7a5ce0'/><text x='60' y='60' text-anchor='middle' fill='#fff' font-size='20' font-weight='700'>need to</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>gerekiyor</text></svg>",
+   "aciklama": "Bir şeyi yapmamız gerektiğini söyler: “gerekiyor”.",
+   "ek": "{{he, she, it}} ile {{needs to}} olur.",
+   "akilda": "gerekiyor",
+   "ornek": "I need to go home after class.",
+   "ornekTr": "Dersten sonra eve gitmem gerekiyor. (WB s. 102)",
+   "soru": {
+    "soru": "{{My shoes are too small. I ____ get new ones.}} Hangisi gelir?",
+    "secenekler": [
+     "mustn't",
+     "don't need to",
+     "need to"
+    ],
+    "dogru": 2,
+    "ipucu": "Ayakkabılar küçük geliyor. Yenisi gerekli mi?",
+    "aciklama": "{{need to get}}: almam gerekiyor. (WB s. 102; cümle bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "mustn't",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 46) scale(1)'><circle r='30' fill='#fff' stroke='#e0565b' stroke-width='7'/><g transform='translate(0 21) scale(0.8)'><rect x='-14' y='-52' width='28' height='52' rx='5' fill='#1b2340' stroke='#4fb8a8' stroke-width='3'/><circle cy='-6' r='2.5' fill='#fff'/><path d='M-6,-36 q-2,12 10,16 l3,-5 l-5,-3 l-3,2 q-3,-3 -3,-6 l3,-2 l-2,-6 Z' fill='#57d68d'/></g><path d='M-20,-20 L20,20' stroke='#e0565b' stroke-width='7'/></g><rect x='16.0' y='80' width='88' height='30' rx='8' fill='#b8434e'/><text x='60' y='101' text-anchor='middle' fill='#fff' font-size='20' font-weight='700'>mustn't</text></svg>",
+   "aciklama": "Yasak! Yapma! Çok güçlü bir “hayır”dır.",
+   "ek": "{{must not}} sözünün kısasıdır.",
+   "akilda": "yasak, yapma",
+   "ornek": "You mustn't use your phone in the cinema.",
+   "ornekTr": "Sinemada telefonunu kullanmamalısın. (SB s. 99)",
+   "soru": {
+    "soru": "Müzede {{You mustn't touch the paintings}} yazıyor. Bu ne demek?",
+    "secenekler": [
+     "Tablolara dokunman gerekmez.",
+     "Tablolara dokunmak yasak.",
+     "Tablolara dokunabilirsin."
+    ],
+    "dogru": 1,
+    "ipucu": "Görevli dokunan birini görse ne yapar?",
+    "aciklama": "{{mustn't touch}}: dokunmak yasak. (SB s. 99; cümle bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "don't have to",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='6.0' y='23' width='108' height='30' rx='8' fill='#46527e'/><text x='60' y='44' text-anchor='middle' fill='#fff' font-size='16' font-weight='700'>don't have to</text><rect x='6.0' y='61' width='108' height='30' rx='8' fill='#46527e'/><text x='60' y='82' text-anchor='middle' fill='#fff' font-size='16' font-weight='700'>don't need to</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>gerek yok</text></svg>",
+   "aciklama": "Gerek yok, zorunlu değil. Ama istersen yapabilirsin.",
+   "ek": "{{don't need to}} de aynı anlama gelir. {{he, she}} ile {{doesn't have to}} olur.",
+   "akilda": "gerek yok",
+   "ornek": "You don't have to help me with my homework.",
+   "ornekTr": "Ödevimde bana yardım etmek zorunda değilsin. (WB s. 102)",
+   "soru": {
+    "soru": "{{The museum is free today. You ____ pay.}} Hangisi gelir?",
+    "secenekler": [
+     "don't have to",
+     "have to",
+     "must"
+    ],
+    "dogru": 0,
+    "ipucu": "{{free}}, burada ücretsiz demek. Para vermek gerekli mi?",
+    "aciklama": "{{don't have to pay}}: ödemen gerekmez. (SB s. 99; cümle bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Do I have to …?",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='34.0' y='13' width='52' height='30' rx='8' fill='#b8661a'/><text x='60' y='34' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>Do</text><text x='60' y='74' text-anchor='middle' fill='#fff' font-size='17' font-weight='700'>I have to go</text><text x='60' y='104' text-anchor='middle' fill='#ffd166' font-size='30' font-weight='700'>?</text></svg>",
+   "aciklama": "Zorunda mıyım? Soruda başa {{do}} ya da {{does}} gelir.",
+   "ek": "Soruda {{have to}} değişmez: {{Does she have to go?}}",
+   "akilda": "zorunda mıyım?",
+   "ornek": "How much homework do you have to do every day?",
+   "ornekTr": "Her gün ne kadar ödev yapmak zorundasın? (WB s. 102)",
+   "formul": [
+    [
+     {
+      "t": "Do",
+      "r": "yard"
+     },
+     {
+      "t": "you",
+      "r": "ozne",
+      "alt": "kim"
+     },
+     {
+      "t": "have to",
+      "r": "yard",
+      "alt": "zorunda"
+     },
+     {
+      "t": "study",
+      "r": "fiil",
+      "alt": "yalın"
+     },
+     {
+      "t": "?",
+      "r": "diger"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "{{____ we have to bring our books tomorrow?}} Hangisi gelir?",
+    "secenekler": [
+     "Are",
+     "Does",
+     "Do"
+    ],
+    "dogru": 2,
+    "ipucu": "Fiil {{have}}. Soruda başına ne gelir? Özne {{we}}.",
+    "aciklama": "{{Do we have to …?}} Zorunda mıyız? (WB s. 102; cümle bizim)"
+   },
+   "renk": "#c2487f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "uniform",
+   "tr": "üniforma"
+  },
+  {
+   "en": "necessary",
+   "tr": "gerekli"
+  },
+  {
+   "en": "rule",
+   "tr": "kural"
+  },
+  {
+   "en": "present",
+   "tr": "hediye"
+  },
+  {
+   "en": "sign",
+   "tr": "levha, tabela"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "I must get ready for school.",
+   "tr": "Okul için hazırlanmalıyım. (SB s. 99)"
+  },
+  {
+   "en": "The students have to wear a uniform.",
+   "tr": "Öğrenciler üniforma giymek zorunda. (SB s. 99)"
+  },
+  {
+   "en": "You need to make mistakes.",
+   "tr": "Hata yapman gerekir. (SB s. 99)"
+  },
+  {
+   "en": "We mustn't forget to buy her a present.",
+   "tr": "Ona hediye almayı unutmamalıyız. (WB s. 102)"
+  },
+  {
+   "en": "I don't need to take the bus. I can walk.",
+   "tr": "Otobüse binmem gerekmiyor. Yürüyebilirim. (WB s. 102)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{have to}}, {{must}}, {{need to}}: yapmak gerekiyor.",
+  "{{must}} kelimesinden sonra {{to}} gelmez.",
+  "{{mustn't}}: yasak, yapma.",
+  "{{don't have to}}: gerek yok.",
+  "Soru: {{Do I have to go?}}"
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "You must open the window.",
+    "You must close the window.",
+    "You mustn't open the window."
+   ],
+   "dogru": 2,
+   "ipucu": "Cümle olumlu mu, olumsuz mu? Fiili de dinle.",
+   "aciklama": "Duyduğun cümle {{You mustn't open the window.}} Pencereyi açmamalısın. (cümle bizim)",
+   "kavram": "mustn't",
+   "dinle": "You mustn't open the window."
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "She needs to sleep.",
+    "She doesn't need to sleep.",
+    "She needs to speak."
+   ],
+   "dogru": 0,
+   "ipucu": "Olumsuzluk duydun mu? Son kelime ne?",
+   "aciklama": "Duyduğun cümle {{She needs to sleep.}} Uyuması gerekiyor. (cümle bizim)",
+   "kavram": "need to",
+   "dinle": "She needs to sleep."
+  },
+  {
+   "soru": "“Bu akşam ödev yapmam gerekmiyor” demek istiyorsun. Hangisi doğru?",
+   "secenekler": [
+    "I mustn't do homework tonight.",
+    "I don't have to do homework tonight.",
+    "I have to do homework tonight."
+   ],
+   "dogru": 1,
+   "ipucu": "Ödev yapmak yasak mı, yoksa zorunlu mu değil?",
+   "aciklama": "{{don't have to}}: gerek yok. {{mustn't}} olsaydı yasak demek olurdu. (SB s. 99; cümle bizim)",
+   "kavram": "don't have to"
+  },
+  {
+   "soru": "{{It's a secret! You ____ tell anyone.}} Hangisi gelir?",
+   "secenekler": [
+    "don't have to",
+    "need to",
+    "mustn't"
+   ],
+   "dogru": 2,
+   "ipucu": "{{secret}}, sır demek. Sır anlatılır mı?",
+   "aciklama": "Sırrı söylemek yok: {{mustn't tell}}. (SB s. 99; cümle bizim)",
+   "kavram": "mustn't"
+  },
+  {
+   "soru": "{{A pilot ____ check the plane before every flight.}} Hangisi gelir?",
+   "secenekler": [
+    "has to",
+    "have to",
+    "must to"
+   ],
+   "dogru": 0,
+   "ipucu": "Özne tek kişi. Bir de hangisinden sonra {{to}} gelmiyordu?",
+   "aciklama": "{{A pilot has to check}}: kontrol etmek zorunda. (WB s. 102; cümle bizim)",
+   "kavram": "have to"
+  },
+  {
+   "soru": "{{Does your sister have to ____ early?}} Hangisi gelir?",
+   "secenekler": [
+    "gets up",
+    "get up",
+    "getting up"
+   ],
+   "dogru": 1,
+   "ipucu": "{{have to}} sözünden sonra fiil hangi biçimdeydi?",
+   "aciklama": "{{have to}} sözünden sonra fiil yalın gelir: {{get up}}. (WB s. 102; cümle bizim)",
+   "kavram": "Do I have to …?"
+  },
+  {
+   "soru": "Öğrencilerin ne getirmesine gerek yok?",
+   "secenekler": [
+    "öğle yemeği",
+    "su şişesi",
+    "çiftlik çizmesi"
+   ],
+   "dogru": 0,
+   "ipucu": "{{bring}}, getirmek demek. Ardından gelen kelimeye bak.",
+   "aciklama": "{{We don't need to bring lunch.}} Öğle yemeği getirmemize gerek yok. (metin bizim)",
+   "kavram": "don't have to",
+   "metinBaslik": "The Farm Trip",
+   "metin": [
+    "{{We're going to a farm tomorrow.}}",
+    "{{We have to be at school at seven o'clock.}}",
+    "{{We don't need to bring lunch.}}",
+    "{{The farmer's family is cooking for us.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{don't need to}} geçen cümleyi ara.",
+   "serit": "Getirilmesine gerek olmayan şey",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Gerekli olmayan şeyi istiyor.",
+     "Anahtar kelime: {{don't need to}}, gerek yok.",
+     "Kanıt: Bu sözün geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin bunun adını söylüyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "Okuma odasında hangisi zorunlu?",
+   "secenekler": [
+    "İngilizce kitap okumak",
+    "Ayakkabıları çıkarmak",
+    "Mindere oturmak"
+   ],
+   "dogru": 1,
+   "ipucu": "Üç cümle bir kural söylüyor. Hangisi “-meli” diyor?",
+   "aciklama": "{{You must take off your shoes.}} Ayakkabılarını çıkarmalısın. (metin bizim)",
+   "kavram": "must",
+   "metinBaslik": "The Reading Room",
+   "metin": [
+    "{{This is our new reading room.}}",
+    "{{You must take off your shoes.}}",
+    "{{You can sit on the big cushions.}}",
+    "{{You don't have to read English books.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "{{must}} geçen cümleyi ara.",
+   "serit": "Okuma odasının zorunlu kuralı",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Zorunlu olanı istiyor; izin ya da “gerek yok” değil.",
+     "Anahtar kelime: {{must}}, -meli.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Zorunlu mu, serbest mi, gereksiz mi?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

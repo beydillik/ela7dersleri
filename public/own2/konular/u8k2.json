@@ -1,0 +1,351 @@
+{
+ "id": "u8k2",
+ "unite": "Unit 8: Back to school",
+ "baslik": "School 2 (get detention, hand in, tell off…)",
+ "sayfalar": "SB s. 95, 125, 135 · WB s. 64, 70",
+ "giris": "Derste neler olur? Ödev teslim ederiz, öğretmeni dinleriz, bazen de ceza alırız! Bugün 5 söz öğreneceğiz. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "hand in homework",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(38 66) scale(0.8)'><rect x='-26' y='-70' width='52' height='70' rx='4' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M-18,-12 H18' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-22 H10' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-32 H18' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-42 H10' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/></g><g transform='translate(74 44) scale(1)'><g transform='rotate(0) scale(1)'><path d='M-16,0 H4' stroke='#ffd166' stroke-width='6' stroke-linecap='round'/><path d='M16,0 L2,-10 V10 Z' fill='#ffd166'/></g></g><g transform='translate(100 92) scale(1)'><g transform='translate(0 0) scale(1.5)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f7a5a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(38 92) scale(1.2)'><rect x='-28.0' y='-18' width='56' height='6' rx='2' fill='#a9743f' stroke='#1b2340' stroke-width='1.6'/><path d='M-23.0,-12 V0 M23.0,-12 V0' stroke='#8a5a2e' stroke-width='4'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>teslim etmek</text></svg>",
+   "aciklama": "Ödev teslim etmek, öğretmene vermek.",
+   "ek": "{{homework}} araya da girer: {{hand my homework in}}. Geçmişi: {{handed in}}.",
+   "akilda": "ödev teslim etmek",
+   "ornek": "I always hand my homework in on time.",
+   "ornekTr": "Ödevimi her zaman zamanında teslim ederim. (SB s. 95)",
+   "soru": {
+    "soru": "Kitap özetin bitti. Sabah onu öğretmeninin masasına bıraktın. Ne yaptın?",
+    "secenekler": [
+     "I handed in my summary.",
+     "I failed my summary.",
+     "I lost my summary."
+    ],
+    "dogru": 0,
+    "ipucu": "Özet artık sende değil, öğretmende.",
+    "aciklama": "{{hand in}}: teslim etmek. (SB s. 95; örnek bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "pay attention",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 66) scale(0.95)'><rect x='-46' y='-58' width='92' height='54' rx='4' fill='#2f6b52' stroke='#a9743f' stroke-width='5'/><text x='0' y='-24' text-anchor='middle' fill='#fff' font-size='20' font-weight='700'>2 + 2</text></g><g transform='translate(42 96) scale(1)'><g transform='translate(0 0) scale(1.1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(78 96) scale(1)'><g transform='translate(0 0) scale(1.1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>dikkatini vermek</text></svg>",
+   "aciklama": "Dikkatini vermek, dikkatle dinlemek.",
+   "ek": "{{pay attention to the teacher}}: öğretmeni dikkatle dinlemek. Geçmişi: {{paid attention}}.",
+   "akilda": "dikkatini vermek",
+   "ornek": "If students don't pay attention, they won't know what to do.",
+   "ornekTr": "Öğrenciler dikkatini vermezse ne yapacaklarını bilemezler. (WB s. 70)",
+   "soru": {
+    "soru": "Öğretmen deneyi anlatıyor. Sen ona bakıyor, her adımı dinliyorsun. Ne yapıyorsun?",
+    "secenekler": [
+     "I'm handing in homework.",
+     "I'm paying attention.",
+     "I'm getting detention."
+    ],
+    "dogru": 1,
+    "ipucu": "Gözün ve kulağın öğretmende.",
+    "aciklama": "{{pay attention}}: dikkatini vermek. (SB s. 95; örnek bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "cheat in a test",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(32 74) scale(1)'><g transform='translate(0 0) scale(1.5)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(88 74) scale(1)'><g transform='translate(0 0) scale(1.5)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(88 96) scale(0.5)'><rect x='-26' y='-70' width='52' height='70' rx='4' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M-18,-12 H18' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-22 H10' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/><path d='M-18,-32 H18' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/></g><g transform='translate(32 96) scale(0.5)'><rect x='-26' y='-70' width='52' height='70' rx='4' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M-18,-12 H18' stroke='#9aa4b8' stroke-width='3.5' stroke-linecap='round'/></g><path d='M42,36 H72' stroke='#ff7a9a' stroke-width='3.5' stroke-dasharray='5 4'/><path d='M80,36 L70,30 V42 Z' fill='#ff7a9a'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kopya çekmek</text></svg>",
+   "aciklama": "Testte kopya çekmek.",
+   "ek": "Geçmişi: {{cheated}}.",
+   "akilda": "kopya çekmek",
+   "ornek": "It's always wrong to cheat in a test.",
+   "ornekTr": "Testte kopya çekmek her zaman yanlıştır. (WB s. 70)",
+   "soru": {
+    "soru": "Bir öğrenci sınavda yanındakinin kâğıdına bakıp cevapları yazdı. Ne yaptı?",
+    "secenekler": [
+     "He paid attention.",
+     "He told him off.",
+     "He cheated."
+    ],
+    "dogru": 2,
+    "ipucu": "Cevaplar onun kendi cevapları değil.",
+    "aciklama": "{{cheat in a test}}: testte kopya çekmek. (SB s. 95; örnek bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "get detention",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(32 38) scale(1)'><circle r='22' fill='#fff' stroke='#1b2340' stroke-width='3'/><circle cx='0.0' cy='-17.6' r='1.8' fill='#1b2340'/><circle cx='8.8' cy='-15.2' r='1.8' fill='#1b2340'/><circle cx='15.2' cy='-8.8' r='1.8' fill='#1b2340'/><circle cx='17.6' cy='-0.0' r='1.8' fill='#1b2340'/><circle cx='15.2' cy='8.8' r='1.8' fill='#1b2340'/><circle cx='8.8' cy='15.2' r='1.8' fill='#1b2340'/><circle cx='0.0' cy='17.6' r='1.8' fill='#1b2340'/><circle cx='-8.8' cy='15.2' r='1.8' fill='#1b2340'/><circle cx='-15.2' cy='8.8' r='1.8' fill='#1b2340'/><circle cx='-17.6' cy='0.0' r='1.8' fill='#1b2340'/><circle cx='-15.2' cy='-8.8' r='1.8' fill='#1b2340'/><circle cx='-8.8' cy='-15.2' r='1.8' fill='#1b2340'/><path d='M0,0 L9.5,5.5' stroke='#c0392b' stroke-width='4.5' stroke-linecap='round'/><path d='M0,0 L0.0,-15.4' stroke='#1b2340' stroke-width='3.5' stroke-linecap='round'/></g><g transform='translate(82 74) scale(1)'><g transform='translate(0 0) scale(1.4)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(82 94) scale(1.1)'><rect x='-29.0' y='-18' width='58' height='6' rx='2' fill='#a9743f' stroke='#1b2340' stroke-width='1.6'/><path d='M-24.0,-12 V0 M24.0,-12 V0' stroke='#8a5a2e' stroke-width='4'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>cezaya kalmak</text></svg>",
+   "aciklama": "Okulda cezaya kalmak. Herkes giderken sınıfta kalmak.",
+   "ek": "Geçmişi: {{got detention}}.",
+   "akilda": "cezaya kalmak",
+   "ornek": "If you get detention for bad behaviour, you won't be able to go to rugby practice after school!",
+   "ornekTr": "Kötü davranış yüzünden cezaya kalırsan okuldan sonra rugbi antrenmanına gidemezsin! (WB s. 64)",
+   "soru": {
+    "soru": "Derste sürekli bağırdın. Bugün okul bitince bir saat daha sınıfta kalacaksın. Bunun adı ne?",
+    "secenekler": [
+     "detention",
+     "homework",
+     "attention"
+    ],
+    "dogru": 0,
+    "ipucu": "Bu bir ders değil, kötü davranışın sonucu.",
+    "aciklama": "{{get detention}}: cezaya kalmak. (SB s. 95; örnek bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "tell somebody off",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(38 42) scale(0.95)'><g transform='translate(0 0) scale(1.5)'><circle r='17' fill='#f0c79a' stroke='#1b2340' stroke-width='1.6'/><circle cx='-6' cy='-3' r='2.4' fill='#1b2340'/><circle cx='6' cy='-3' r='2.4' fill='#1b2340'/><path d='M-7,10 Q0,3 7,10 M-11,-10 L-3,-7 M11,-10 L3,-7' stroke='#1b2340' stroke-width='2.4' fill='none' stroke-linecap='round'/><path d='M-20,36 Q-20,18 0,18 Q20,18 20,36 Z' fill='#7a5ce0' stroke='#1b2340' stroke-width='1.6'/></g></g><g transform='translate(94 94) scale(1)'><g transform='translate(0 0) scale(1.2)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#ffb03a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><path d='M68,34 l12,-6 M70,46 h13 M68,58 l12,6' stroke='#ff7a9a' stroke-width='4.5' stroke-linecap='round'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>azarlamak</text></svg>",
+   "aciklama": "Birine kızmak, onu azarlamak.",
+   "ek": "Kişi araya girer: {{tell me off}}, {{tell him off}}. Geçmişi: {{told off}}.",
+   "akilda": "azarlamak, kızmak",
+   "ornek": "The teacher will tell you off if you don't hand in homework on time.",
+   "ornekTr": "Ödevini zamanında teslim etmezsen öğretmen sana kızar. (WB s. 70)",
+   "soru": {
+    "soru": "Topla oynarken camı kırdın. Komşu sana çok kızdı, uzun uzun söylendi. Komşu ne yaptı?",
+    "secenekler": [
+     "She handed me in.",
+     "She told me off.",
+     "She paid attention."
+    ],
+    "dogru": 1,
+    "ipucu": "Komşu mutlu mu konuştu?",
+    "aciklama": "{{tell me off}}: beni azarlamak, bana kızmak. (SB s. 95; örnek bizim)"
+   },
+   "renk": "#d9822b"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "on time",
+   "tr": "zamanında"
+  },
+  {
+   "en": "behaviour",
+   "tr": "davranış"
+  },
+  {
+   "en": "wrong",
+   "tr": "yanlış"
+  },
+  {
+   "en": "angry",
+   "tr": "kızgın"
+  },
+  {
+   "en": "late",
+   "tr": "geç"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "I always hand my homework in on time.",
+   "tr": "Ödevimi her zaman zamanında teslim ederim. (SB s. 95)"
+  },
+  {
+   "en": "She paid attention to the teacher.",
+   "tr": "Dikkatini öğretmene verdi. (SB s. 135)"
+  },
+  {
+   "en": "It's always wrong to cheat in a test.",
+   "tr": "Testte kopya çekmek her zaman yanlıştır. (WB s. 70)"
+  },
+  {
+   "en": "She handed in her homework.",
+   "tr": "Ödevini teslim etti. (SB s. 135)"
+  },
+  {
+   "en": "If students don't pay attention, they won't know what to do.",
+   "tr": "Öğrenciler dikkatini vermezse ne yapacaklarını bilemezler. (WB s. 70)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{hand in homework}}: ödev teslim etmek.",
+  "{{pay attention}}: dikkatini vermek.",
+  "{{cheat in a test}}: kopya çekmek.",
+  "{{get detention}}: cezaya kalmak.",
+  "{{tell me off}}: bana kızmak, beni azarlamak."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "attention",
+    "detention",
+    "dictionary"
+   ],
+   "dogru": 1,
+   "ipucu": "Kelimenin başını da sonunu da dinle.",
+   "aciklama": "Duyduğun kelime {{detention}}: okulda ceza.",
+   "kavram": "get detention",
+   "dinle": "detention"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "The teacher told us a story.",
+    "The teacher took us out.",
+    "The teacher told us off."
+   ],
+   "dogru": 2,
+   "ipucu": "Cümlenin sonunu dinle.",
+   "aciklama": "Duyduğun cümle {{The teacher told us off.}} Öğretmen bize kızdı. (cümle bizim)",
+   "kavram": "tell somebody off",
+   "dinle": "The teacher told us off."
+  },
+  {
+   "soru": "{{Please ____ your essays before Friday.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "pay attention",
+    "hand in",
+    "get detention"
+   ],
+   "dogru": 1,
+   "ipucu": "{{before Friday}}, cumadan önce demek. Kompozisyonlar bitince ne yaparız?",
+   "aciklama": "Kompozisyonlar öğretmene teslim edilir: {{hand in}}. (SB s. 95; cümle bizim)",
+   "kavram": "hand in homework"
+  },
+  {
+   "soru": "{{This is important, so stop talking and pay ____.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "attention",
+    "detention",
+    "homework"
+   ],
+   "dogru": 0,
+   "ipucu": "{{important}}, önemli demek. {{pay}} kelimesi kartta hangi kelimeyle birlikteydi?",
+   "aciklama": "{{pay attention}}: dikkatini vermek. (SB s. 95; cümle bizim)",
+   "kavram": "pay attention"
+  },
+  {
+   "soru": "{{He found the answers on his phone during the test. He ____!}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "revised",
+    "cheated",
+    "handed in"
+   ],
+   "dogru": 1,
+   "ipucu": "{{during the test}}, test sırasında demek. Buna izin var mı?",
+   "aciklama": "Test sırasında telefona bakmak kopya çekmektir: {{cheated}}. (SB s. 95; cümle bizim)",
+   "kavram": "cheat in a test"
+  },
+  {
+   "soru": "“Annem dün beni azarladı” demek istiyorsun. Hangisi doğru?",
+   "secenekler": [
+    "My mum told me off yesterday.",
+    "My mum told me a joke yesterday.",
+    "My mum told off yesterday."
+   ],
+   "dogru": 0,
+   "ipucu": "Cümlede “beni” de olmalı. Hangi iki parça birlikte kalıp oluyordu?",
+   "aciklama": "{{told me off}}: beni azarladı. (SB s. 95; cümle bizim)",
+   "kavram": "tell somebody off"
+  },
+  {
+   "soru": "Kaan hangi gün cezaya kaldı?",
+   "secenekler": [
+    "salı",
+    "çarşamba",
+    "perşembe"
+   ],
+   "dogru": 2,
+   "ipucu": "{{on}} kelimesinden sonrasını oku. Günleri sırayla say.",
+   "aciklama": "{{He got detention on Thursday.}} Perşembe günü cezaya kaldı. (metin bizim)",
+   "kavram": "get detention",
+   "metinBaslik": "A Long Day",
+   "metin": [
+    "{{Kaan threw paper planes in class.}}",
+    "{{He got detention on Thursday.}}",
+    "{{He sat in the classroom until half past four.}}",
+    "{{His sister waited for him outside.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Gün adı geçen cümleyi ara.",
+   "serit": "Kaan'ın cezaya kaldığı gün",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Cezanın gününü istiyor.",
+     "Anahtar kelime: {{got detention}}, cezaya kaldı.",
+     "Kanıt: Gün adının geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metindeki gün bu mu?"
+    ]
+   }
+  },
+  {
+   "soru": "Projeyi ne zaman teslim ettiler?",
+   "secenekler": [
+    "mayısın ilk günü",
+    "mayısın son günü",
+    "üç hafta önce"
+   ],
+   "dogru": 1,
+   "ipucu": "{{handed it in}} sözünden sonrasını oku.",
+   "aciklama": "{{on the last day of May}}: mayısın son günü. (metin bizim)",
+   "kavram": "hand in homework",
+   "metinBaslik": "The Science Project",
+   "metin": [
+    "{{Nil and I made a model of a volcano.}}",
+    "{{It took three weeks.}}",
+    "{{We handed it in on the last day of May.}}",
+    "{{Now it is in the school hall.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Ay adı geçen cümleyi ara.",
+   "serit": "Projenin teslim zamanı",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Teslim gününü istiyor, yapım süresini değil.",
+     "Anahtar kelime: {{handed in}}, teslim etti.",
+     "Kanıt: Bu sözün geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin teslim için bunu mu söylüyor?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "hand in homework": {
+    "ornekTr": "Ödevimi her zaman zamanında teslim ederim.",
+    "ara": {
+     "yer": "a",
+     "soru": "Ödevini teslim eden kim? Dokun.",
+     "cumle": "{Ali} left his homework at home, {+Nil} gave hers to the teacher, and {Kaan} didn't do it."
+    }
+   },
+   "pay attention": {
+    "ornekTr": "Öğrenciler dikkatini vermezse ne yapacaklarını bilemezler.",
+    "ara": {
+     "yer": "a",
+     "soru": "Dersi dikkatle dinleyen kim? Dokun.",
+     "cumle": "{Ece} is drawing cats, {+Mert} is listening to the teacher, and {Selin} is looking out of the window."
+    }
+   },
+   "cheat in a test": {
+    "ornekTr": "Testte kopya çekmek her zaman yanlıştır."
+   },
+   "get detention": {
+    "ornekTr": "Kötü davranış yüzünden cezaya kalırsan okuldan sonra rugbi antrenmanına gidemezsin!"
+   },
+   "tell somebody off": {
+    "ornekTr": "Ödevini zamanında teslim etmezsen öğretmen sana kızar.",
+    "ara": {
+     "yer": "a",
+     "soru": "Kızgın olan kim? Dokun.",
+     "cumle": "{+Mum} is shouting at our dog, {Dad} is laughing, and {Grandpa} is reading."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "{{pay attention}}: {dikkatini vermek|ceza vermek}."
+   },
+   {
+    "i": 3,
+    "c": "{{get detention}}: {cezaya kalmak|ödev yapmak}."
+   }
+  ]
+ }
+}
