@@ -1,0 +1,451 @@
+{
+ "id": "u5k3",
+ "unite": "Unit 5: Save our planet!",
+ "baslik": "First conditional: if, unless",
+ "sayfalar": "SB s. 60–61 · WB s. 42, 96–97",
+ "giris": "“Yağmur yağarsa evde kalırız.” İngilizcede böyle cümlelere {{first conditional}} denir. Önce animasyonu izle; şartı ve sonucu bulmayı öğreneceksin.",
+ "kavramlar": [
+  {
+   "ad": "if",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12' y='30' width='44' height='34' rx='8' fill='#b8661a'/><text x='34' y='53' text-anchor='middle' fill='#fff' font-size='21' font-weight='700'>if</text><path d='M60,47 H74' stroke='#ffd166' stroke-width='5'/><path d='M84,47 L72,39 V55 Z' fill='#ffd166'/><rect x='88' y='30' width='22' height='34' rx='8' fill='#3b6fc4'/><text x='60' y='92' text-anchor='middle' fill='#fff' font-size='15' font-weight='700'>şart → sonuç</text></svg>",
+   "aciklama": "{{if}}: eğer. Türkçedeki “-sa, -se” ekinin işini görür.",
+   "ek": "Cümlede iki parça vardır: şart ve sonuç. Şart gerçekleşirse sonuç olur.",
+   "akilda": "eğer, -sa, -se",
+   "ornek": "We'll pass the exam if we work hard.",
+   "ornekTr": "Çok çalışırsak sınavı geçeriz. (WB s. 96)",
+   "formul": [
+    [
+     {
+      "t": "If",
+      "r": "kelime",
+      "alt": "eğer"
+     },
+     {
+      "t": "we work hard",
+      "r": "fiil",
+      "alt": "şart"
+     },
+     {
+      "t": ",",
+      "r": "diger"
+     },
+     {
+      "t": "we'll pass the exam",
+      "r": "sonuc",
+      "alt": "sonuç"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "{{If it snows, we'll make a snowman.}} Şart hangisi?",
+    "secenekler": [
+     "If it snows",
+     "we'll make",
+     "a snowman"
+    ],
+    "dogru": 0,
+    "ipucu": "{{if}} kelimesinin olduğu parçaya bak.",
+    "aciklama": "Şart, {{if}} ile başlar: {{If it snows}}, kar yağarsa. (WB s. 96; cümle bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "comma (,)",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='34' y='52' text-anchor='middle' fill='#fff' font-size='21' font-weight='700'>If …</text><text x='60' y='62' text-anchor='middle' fill='#ffd166' font-size='54' font-weight='700'>,</text><text x='88' y='52' text-anchor='middle' fill='#fff' font-size='19' font-weight='700'>we'll</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>araya virgül</text></svg>",
+   "aciklama": "Virgül. Cümle {{if}} ile başlarsa iki parçanın arasına virgül koyarız.",
+   "ek": "Sonuç başta ise virgül konmaz: {{We'll swim if it's hot.}}",
+   "akilda": "if başta ise virgül",
+   "ornek": "If I've got enough money, I'll go on holiday.",
+   "ornekTr": "Yeterince param olursa tatile gideceğim. (WB s. 96)",
+   "soru": {
+    "soru": "Virgül hangi cümlede doğru yerde?",
+    "secenekler": [
+     "If it's hot we'll, swim.",
+     "If it's, hot we'll swim.",
+     "If it's hot, we'll swim."
+    ],
+    "dogru": 2,
+    "ipucu": "Şart parçası nerede bitiyor?",
+    "aciklama": "Virgül iki parçanın arasındadır: {{If it's hot, we'll swim.}} (WB s. 96; cümle bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "if + present simple",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14' y='22' width='92' height='32' rx='8' fill='#b8661a'/><text x='60' y='44' text-anchor='middle' fill='#fff' font-size='15' font-weight='700'>if she calls</text><rect x='14' y='62' width='92' height='30' rx='8' fill='#46527e'/><text x='60' y='83' text-anchor='middle' fill='#c9d3f2' font-size='13' font-weight='700'>if she will call</text><g transform='translate(60 77) scale(1)'><path d='M-11,-11 L11,11 M11,-11 L-11,11' stroke='#ff5c5c' stroke-width='6' stroke-linecap='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>will yok</text></svg>",
+   "aciklama": "Şart tarafında {{present simple}}, yani geniş zaman kullanırız. Bu tarafta {{will}} olmaz.",
+   "ek": "{{he}}, {{she}}, {{it}} gelince fiil {{-s}} alır: {{If she calls …}}",
+   "akilda": "if tarafında will yok",
+   "ornek": "If you leave your computer on all night, it will waste energy.",
+   "ornekTr": "Bilgisayarını bütün gece açık bırakırsan enerjiyi boşa harcar. (WB s. 42)",
+   "formul": [
+    [
+     {
+      "t": "If",
+      "r": "kelime"
+     },
+     {
+      "t": "she",
+      "r": "ozne"
+     },
+     {
+      "t": "calls",
+      "r": "fiil",
+      "alt": "geniş zaman"
+     },
+     {
+      "t": ",",
+      "r": "diger"
+     },
+     {
+      "t": "I'll answer",
+      "r": "sonuc",
+      "alt": "sonuç"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "{{If our team ____ tomorrow, we'll go out for pizza.}} Hangisi gelir?",
+    "secenekler": [
+     "will win",
+     "wins",
+     "won"
+    ],
+    "dogru": 1,
+    "ipucu": "Boşluk şart tarafında mı, sonuç tarafında mı?",
+    "aciklama": "Şart tarafında geniş zaman: {{If our team wins}}. (WB s. 96; cümle bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "will / won't",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='22' y='20' width='76' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='41' text-anchor='middle' fill='#fff' font-size='19' font-weight='700'>will</text><rect x='22' y='58' width='76' height='30' rx='8' fill='#b8434e'/><text x='60' y='79' text-anchor='middle' fill='#fff' font-size='19' font-weight='700'>won't</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>sonuç tarafı</text></svg>",
+   "aciklama": "Sonuç tarafında {{will}} ve yalın fiil vardır. Bu sonuçtan eminiz.",
+   "ek": "Olumsuzu {{won't}}, yani {{will not}}: “-meyecek, -mayacak”.",
+   "akilda": "sonuç tarafında",
+   "ornek": "If we don't leave now, we won't catch the 8:30 bus.",
+   "ornekTr": "Şimdi çıkmazsak 8.30 otobüsüne yetişemeyiz. (WB s. 96)",
+   "formul": [
+    [
+     {
+      "t": "If we don't leave now",
+      "r": "diger",
+      "alt": "şart"
+     },
+     {
+      "t": ",",
+      "r": "diger"
+     },
+     {
+      "t": "we",
+      "r": "ozne"
+     },
+     {
+      "t": "won't",
+      "r": "olumsuz",
+      "alt": "will not"
+     },
+     {
+      "t": "catch",
+      "r": "fiil",
+      "alt": "yalın"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "{{If you run, you ____ the bus.}} Hangisi gelir?",
+    "secenekler": [
+     "caught",
+     "catching",
+     "will catch"
+    ],
+    "dogru": 2,
+    "ipucu": "Boşluk sonuç tarafında.",
+    "aciklama": "Sonuç tarafında {{will}} + fiil: {{you will catch}}. (WB s. 96; cümle bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "unless",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='16' y='18' width='88' height='32' rx='8' fill='#7a5ce0'/><text x='60' y='40' text-anchor='middle' fill='#fff' font-size='20' font-weight='700'>unless</text><text x='60' y='68' text-anchor='middle' fill='#ffd166' font-size='22' font-weight='700'>=</text><text x='60' y='92' text-anchor='middle' fill='#fff' font-size='19' font-weight='700'>if … not</text></svg>",
+   "aciklama": "{{unless}}: “-mezse, -mazsa”. {{if … not}} ile aynı anlama gelir.",
+   "ek": "{{unless}} zaten olumsuzdur; yanına bir daha {{don't}} koymayız.",
+   "akilda": "-mezse, -mazsa",
+   "ornek": "Unless we hurry up, we'll miss the train.",
+   "ornekTr": "Acele etmezsek treni kaçıracağız. (WB s. 96)",
+   "formul": [
+    [
+     {
+      "t": "Unless",
+      "r": "olumsuz",
+      "alt": "if … not"
+     },
+     {
+      "t": "we hurry up",
+      "r": "fiil",
+      "alt": "şart"
+     },
+     {
+      "t": ",",
+      "r": "diger"
+     },
+     {
+      "t": "we'll miss the train",
+      "r": "sonuc",
+      "alt": "sonuç"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "{{Unless you study}} ne demek?",
+    "secenekler": [
+     "çalışırsan",
+     "çalışmazsan",
+     "çalıştığın için"
+    ],
+    "dogru": 1,
+    "ipucu": "{{unless}} olumlu mu, olumsuz mu?",
+    "aciklama": "{{Unless you study}} = {{If you don't study}}: çalışmazsan. (WB s. 96; cümle bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "may / might / could",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60' y='72' text-anchor='middle' fill='#ffd166' font-size='46' font-weight='700'>?</text><text x='60' y='26' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>may</text><text x='26' y='84' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>might</text><text x='95' y='84' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>could</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>belki</text></svg>",
+   "aciklama": "Sonuçtan emin değilsek {{will}} yerine {{may}}, {{might}} ya da {{could}} kullanırız.",
+   "ek": "Anlamları “belki, -ebilir” demek. Bunlardan sonra da fiil yalın gelir.",
+   "akilda": "belki",
+   "ornek": "If I have enough money, I might buy a new phone.",
+   "ornekTr": "Yeterince param olursa belki yeni bir telefon alırım. (WB s. 97)",
+   "formul": [
+    [
+     {
+      "t": "If I have enough money",
+      "r": "diger",
+      "alt": "şart"
+     },
+     {
+      "t": ",",
+      "r": "diger"
+     },
+     {
+      "t": "I",
+      "r": "ozne"
+     },
+     {
+      "t": "might",
+      "r": "yard",
+      "alt": "belki"
+     },
+     {
+      "t": "buy",
+      "r": "fiil",
+      "alt": "yalın"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "{{If I finish early, I might call you.}} Bu kişi seni arayacak mı?",
+    "secenekler": [
+     "Belki arar.",
+     "Kesin arar.",
+     "Aramayacak."
+    ],
+    "dogru": 0,
+    "ipucu": "{{might}} ne kadar emin olduğumuzu gösterir.",
+    "aciklama": "{{might}}: belki. Arayabilir de, aramayabilir de. (WB s. 96; cümle bizim)"
+   },
+   "renk": "#c2487f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "hurry up",
+   "tr": "acele etmek"
+  },
+  {
+   "en": "miss",
+   "tr": "kaçırmak"
+  },
+  {
+   "en": "catch",
+   "tr": "yakalamak, yetişmek"
+  },
+  {
+   "en": "enough",
+   "tr": "yeterince"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "We'll pass the exam if we work hard.",
+   "tr": "Çok çalışırsak sınavı geçeriz. (WB s. 96)"
+  },
+  {
+   "en": "Unless we hurry up, we'll miss the train.",
+   "tr": "Acele etmezsek treni kaçıracağız. (WB s. 96)"
+  },
+  {
+   "en": "If I've got enough money, I'll go on holiday.",
+   "tr": "Yeterince param olursa tatile gideceğim. (WB s. 96)"
+  },
+  {
+   "en": "If I have enough money, I might buy a new phone.",
+   "tr": "Yeterince param olursa belki yeni bir telefon alırım. (WB s. 97)"
+  },
+  {
+   "en": "If we don't leave now, we won't catch the 8:30 bus.",
+   "tr": "Şimdi çıkmazsak 8.30 otobüsüne yetişemeyiz. (WB s. 96)"
+  }
+ ],
+ "akildaKalsin": [
+  "Şart tarafı: {{if}} + geniş zaman. Bu tarafta {{will}} yok.",
+  "Sonuç tarafı: {{will}} ya da {{won't}} + yalın fiil.",
+  "{{unless}} = {{if … not}}: -mezse, -mazsa.",
+  "Emin değilsek: {{may}}, {{might}}, {{could}}.",
+  "Cümle {{if}} ile başlarsa araya virgül koyarız."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "If we're late, we won't take a taxi.",
+    "If we're late, we'll take a taxi.",
+    "If we're early, we'll take a taxi."
+   ],
+   "dogru": 1,
+   "ipucu": "{{we'll}} mi, {{we won't}} mı? {{late}} mi, {{early}} mi?",
+   "aciklama": "Duyduğun cümle {{If we're late, we'll take a taxi.}} Geç kalırsak taksiye bineriz. (cümle bizim)",
+   "kavram": "will / won't",
+   "dinle": "If we're late, we'll take a taxi."
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "Unless you ask, you won't know.",
+    "If you ask, you'll know.",
+    "Unless you ask, you might know."
+   ],
+   "dogru": 0,
+   "ipucu": "İlk kelimeyi ve ikinci parçadaki yardımcı fiili yakala.",
+   "aciklama": "Duyduğun cümle {{Unless you ask, you won't know.}} Sormazsan bilemezsin. (cümle bizim)",
+   "kavram": "unless",
+   "dinle": "Unless you ask, you won't know."
+  },
+  {
+   "soru": "{{If Mert ____ to the party, we'll be very happy.}} Hangisi gelir?",
+   "secenekler": [
+    "will come",
+    "came",
+    "comes"
+   ],
+   "dogru": 2,
+   "ipucu": "Boşluk hangi tarafta? Mert, {{he}} demek.",
+   "aciklama": "Şart tarafında geniş zaman ve {{-s}}: {{If Mert comes}}. (WB s. 96; cümle bizim)",
+   "kavram": "if + present simple"
+  },
+  {
+   "soru": "{{If you don't eat, you'll be hungry.}} Aynı anlama gelen cümle hangisi?",
+   "secenekler": [
+    "Unless you don't eat, you'll be hungry.",
+    "Unless you eat, you'll be hungry.",
+    "Unless you eat, you won't be hungry."
+   ],
+   "dogru": 1,
+   "ipucu": "{{unless}} kendi başına olumsuzdur.",
+   "aciklama": "{{If you don't eat}} = {{Unless you eat}}. Sonuç aynı kalır. (WB s. 96; cümle bizim)",
+   "kavram": "unless"
+  },
+  {
+   "soru": "Ece sinemaya gidip gitmeyeceğinden emin değil. Hangisini söyler?",
+   "secenekler": [
+    "If I finish my homework, I might go to the cinema.",
+    "If I finish my homework, I'll go to the cinema.",
+    "If I finish my homework, I won't go to the cinema."
+   ],
+   "dogru": 0,
+   "ipucu": "“Belki” anlamını veren kelimeyi ara.",
+   "aciklama": "{{might}}: belki. Emin olsaydı {{will}} ya da {{won't}} derdi. (WB s. 96; cümle bizim)",
+   "kavram": "may / might / could"
+  },
+  {
+   "soru": "Hangi cümleye virgül koymalıyız?",
+   "secenekler": [
+    "I'll say hello if I see Ece.",
+    "I'll call you if I'm late.",
+    "If I see Ece I'll say hello."
+   ],
+   "dogru": 2,
+   "ipucu": "Şart parçası başta mı, sonda mı?",
+   "aciklama": "Cümle {{if}} ile başlıyor: {{If I see Ece, I'll say hello.}} (WB s. 96; cümle bizim)",
+   "kavram": "comma (,)"
+  },
+  {
+   "soru": "Yarın yağmur yağarsa aile nereye gidecek?",
+   "secenekler": [
+    "the park",
+    "the museum",
+    "the cinema"
+   ],
+   "dogru": 1,
+   "ipucu": "İki şart var. Yağmurlu olanın sonucuna bak.",
+   "aciklama": "{{If it rains, we'll go to the museum.}} Yağmur yağarsa müzeye gidecekler. (metin bizim)",
+   "kavram": "if",
+   "metinBaslik": "Saturday Plans",
+   "metin": [
+    "{{Tomorrow is Saturday.}}",
+    "{{If the weather is good, we'll have a picnic in the park.}}",
+    "{{If it rains, we'll go to the museum.}}",
+    "{{My cousin might come with us.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Yağmur, {{rain}} demek. Bu kelimeyi ara.",
+   "serit": "Yağmur yağarsa yapılacak şey",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Yağmur yağarsa ne olacağını istiyor.",
+     "Anahtar kelime: {{rain}}, yağmur.",
+     "Kanıt: Yağmur şartının geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu, hangi havanın sonucu?"
+    ]
+   }
+  },
+  {
+   "soru": "Mert zamanında gelmezse ne olacak?",
+   "secenekler": [
+    "Otobüs onu bekleyecek.",
+    "Maç başka güne kalacak.",
+    "Takım onsuz gidecek."
+   ],
+   "dogru": 2,
+   "ipucu": "{{unless}} geçen cümlede virgülden sonrasını oku.",
+   "aciklama": "{{we'll go without you}}: sensiz gideceğiz. (metin bizim)",
+   "kavram": "unless",
+   "metinBaslik": "A Message from Ali",
+   "metin": [
+    "{{Hi Mert! Are you ready for the match?}}",
+    "{{The bus leaves at three o'clock.}}",
+    "{{Unless you come on time, we'll go without you.}}",
+    "{{Please bring your water.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{unless}} geçen cümleyi ara.",
+   "serit": "Mert geç kalırsa olacak şey",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Mert geç kalınca olacak şeyi istiyor.",
+     "Anahtar kelime: {{on time}}, zamanında.",
+     "Kanıt: Gelmezsen anlamını veren cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bunu mesajda okudum mu?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

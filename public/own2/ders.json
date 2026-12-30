@@ -1,0 +1,521 @@
+{
+ "kod": "own2",
+ "ders": "İngilizce (Own It)",
+ "sinif": "7. Sınıf",
+ "donem": "2. Dönem",
+ "animasyon": true,
+ "gorunum": "hizli",
+ "dil": "en",
+ "okuPilot": true,
+ "kaynak": "Own it! 3 Student's Book ve Workbook (Cambridge University Press)",
+ "tema": {
+  "ad": "own",
+  "desen": "kelime",
+  "font": "Fredoka:wght@400;500;600;700"
+ },
+ "bot": {
+  "ad": "Hoot",
+  "dugme": "Hoot'a sor",
+  "svg": "<svg viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Hoot'><circle cx='32' cy='32' r='32' fill='#6c4bd8'/><path d='M18 20 L14 8 L25 15z M46 20 L50 8 L39 15z' fill='#4b2fa8'/><ellipse cx='32' cy='36' rx='17' ry='19' fill='#8a6cf0'/><ellipse cx='32' cy='42' rx='10' ry='11' fill='#e9e0ff'/><path d='M27 39 q2 2 4 0 M33 43 q2 2 4 0 M27 47 q2 2 4 0' stroke='#b9a6f5' stroke-width='1.4' fill='none' stroke-linecap='round'/><circle cx='24.5' cy='27' r='7.5' fill='#fff'/><circle cx='39.5' cy='27' r='7.5' fill='#fff'/><circle cx='25.5' cy='27.5' r='3.6' fill='#251b3d'/><circle cx='38.5' cy='27.5' r='3.6' fill='#251b3d'/><circle cx='26.6' cy='26.2' r='1.2' fill='#fff'/><circle cx='39.6' cy='26.2' r='1.2' fill='#fff'/><path d='M29.5 32 L32 36.5 L34.5 32z' fill='#ffb84d'/><path d='M15 36 q-5 8 1 14 q3-7 3-14z M49 36 q5 8 -1 14 q-3-7 -3-14z' fill='#5a3cc4'/><path d='M26 55 v3 M30 55 v3 M34 55 v3 M38 55 v3' stroke='#ffb84d' stroke-width='2' stroke-linecap='round'/><path d='M18 16 h28 l-2 -5 h-24z' fill='#251b3d'/><path d='M32 11 l13 -3 -13 -3 -13 3z' fill='#251b3d'/><path d='M44 8 v6' stroke='#ffd166' stroke-width='1.6'/></svg>",
+  "karsilama": "Hello! Ben Hoot, Own It İngilizce robotuyum. Şu an \"{konu}\" konusundayız. Kelime, kalıp ya da cümle sorabilirsin.",
+  "oneriler": [
+   "Bu kelimeyle bir cümle kur",
+   "Bu kuralı basitçe anlat",
+   "Bana kolay bir soru sor",
+   "Bu cümle Türkçede ne demek?"
+  ],
+  "ekTalimat": "Bu bir İngilizce dersi (Own it! 3). Açıklamaları Türkçe yap; İngilizce kelime ve cümleleri İngilizce yaz ve yanına parantez içinde Türkçe anlamını ekle. Dilbilgisi sorularında kuralı kısa bir örnek cümleyle göster. Sayfa 1000 ve üstü Workbook sayfasıdır (1009 = Workbook s. 9); sayfa verirken 'SB s. N' ya da 'WB s. N' yaz. Öğrenci İngilizce yazarsa küçük hatalarını nazikçe düzelt."
+ },
+ "uniteler": [
+  {
+   "ad": "Unit 5: Save our planet!",
+   "no": 5,
+   "konular": [
+    {
+     "id": "u5k1",
+     "baslik": "Planet Earth 1: pollution, waste, energy",
+     "sayfalar": "SB s. 59, 61, 63, 132 · WB s. 40, 46",
+     "kaynakSayfalar": [
+      [
+       59,
+       59
+      ],
+      [
+       61,
+       61
+      ],
+      [
+       63,
+       63
+      ],
+      [
+       132,
+       132
+      ],
+      [
+       1040,
+       1040
+      ],
+      [
+       1046,
+       1046
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u5k2",
+     "baslik": "Planet Earth 2: wildlife, oxygen, solar power",
+     "sayfalar": "SB s. 59, 65, 132 · WB s. 40",
+     "kaynakSayfalar": [
+      [
+       59,
+       59
+      ],
+      [
+       65,
+       65
+      ],
+      [
+       132,
+       132
+      ],
+      [
+       1040,
+       1040
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u5k3",
+     "baslik": "First conditional: if, unless",
+     "sayfalar": "SB s. 60–61 · WB s. 42, 96–97",
+     "kaynakSayfalar": [
+      [
+       60,
+       61
+      ],
+      [
+       1042,
+       1042
+      ],
+      [
+       1096,
+       1097
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u5k4",
+     "baslik": "Natural environments: coast, cave, valley",
+     "sayfalar": "SB s. 62, 122, 132 · WB s. 43, 46–47",
+     "kaynakSayfalar": [
+      [
+       62,
+       62
+      ],
+      [
+       122,
+       122
+      ],
+      [
+       132,
+       132
+      ],
+      [
+       1043,
+       1043
+      ],
+      [
+       1046,
+       1047
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u5k5",
+     "baslik": "Second conditional: If I had …, I would …",
+     "sayfalar": "SB s. 63 · WB s. 44, 96–97",
+     "kaynakSayfalar": [
+      [
+       63,
+       63
+      ],
+      [
+       1044,
+       1044
+      ],
+      [
+       1096,
+       1097
+      ]
+     ],
+     "hazir": true
+    }
+   ]
+  },
+  {
+   "ad": "Unit 6: Think outside the box",
+   "no": 6,
+   "konular": [
+    {
+     "id": "u6k1",
+     "baslik": "Making things 1 (add, boil, pour, stir…)",
+     "sayfalar": "SB s. 71, 133",
+     "kaynakSayfalar": [
+      [
+       71,
+       71
+      ],
+      [
+       133,
+       133
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u6k2",
+     "baslik": "Making things 2 (press, pull, reduce, remove…)",
+     "sayfalar": "SB s. 71, 133",
+     "kaynakSayfalar": [
+      [
+       71,
+       71
+      ],
+      [
+       133,
+       133
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u6k3",
+     "baslik": "Present simple passive (is made, are recycled)",
+     "sayfalar": "SB s. 72–73 · WB s. 98–99",
+     "kaynakSayfalar": [
+      [
+       72,
+       73
+      ],
+      [
+       1098,
+       1099
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u6k4",
+     "baslik": "Materials and containers (leather, jar, tube…)",
+     "sayfalar": "SB s. 74, 133",
+     "kaynakSayfalar": [
+      [
+       74,
+       74
+      ],
+      [
+       133,
+       133
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u6k5",
+     "baslik": "Past simple passive ve by",
+     "sayfalar": "SB s. 75 · WB s. 98–99",
+     "kaynakSayfalar": [
+      [
+       75,
+       75
+      ],
+      [
+       1098,
+       1099
+      ]
+     ],
+     "hazir": false
+    }
+   ]
+  },
+  {
+   "ad": "Unit 7: A world of celebration",
+   "no": 7,
+   "konular": [
+    {
+     "id": "u7k1",
+     "baslik": "Festivals 1 (carnival, parade, costume…)",
+     "sayfalar": "SB s. 83, 134",
+     "kaynakSayfalar": [
+      [
+       83,
+       83
+      ],
+      [
+       134,
+       134
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u7k2",
+     "baslik": "Festivals 2 (stall, float, lantern…)",
+     "sayfalar": "SB s. 83, 134",
+     "kaynakSayfalar": [
+      [
+       83,
+       83
+      ],
+      [
+       134,
+       134
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u7k3",
+     "baslik": "Past perfect (had + V3)",
+     "sayfalar": "SB s. 84–85 · WB s. 100–101",
+     "kaynakSayfalar": [
+      [
+       84,
+       85
+      ],
+      [
+       1100,
+       1101
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u7k4",
+     "baslik": "Music festivals and live music (gig, stage, encore…)",
+     "sayfalar": "SB s. 86, 134",
+     "kaynakSayfalar": [
+      [
+       86,
+       86
+      ],
+      [
+       134,
+       134
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u7k5",
+     "baslik": "Reported statements (He said…, She told me…)",
+     "sayfalar": "SB s. 87 · WB s. 100–101",
+     "kaynakSayfalar": [
+      [
+       87,
+       87
+      ],
+      [
+       1100,
+       1101
+      ]
+     ],
+     "hazir": false
+    }
+   ]
+  },
+  {
+   "ad": "Unit 8: Back to school",
+   "no": 8,
+   "konular": [
+    {
+     "id": "u8k1",
+     "baslik": "School 1 (take, pass, fail an exam…)",
+     "sayfalar": "SB s. 95, 135",
+     "kaynakSayfalar": [
+      [
+       95,
+       95
+      ],
+      [
+       135,
+       135
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u8k2",
+     "baslik": "School 2 (get detention, hand in, tell off…)",
+     "sayfalar": "SB s. 95, 135",
+     "kaynakSayfalar": [
+      [
+       95,
+       95
+      ],
+      [
+       135,
+       135
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u8k3",
+     "baslik": "can / can't, be allowed to",
+     "sayfalar": "SB s. 97 · WB s. 102–103",
+     "kaynakSayfalar": [
+      [
+       97,
+       97
+      ],
+      [
+       1102,
+       1103
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u8k4",
+     "baslik": "Attitude and behaviour (careful / careless…)",
+     "sayfalar": "SB s. 98, 135",
+     "kaynakSayfalar": [
+      [
+       98,
+       98
+      ],
+      [
+       135,
+       135
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u8k5",
+     "baslik": "have to, must, need to",
+     "sayfalar": "SB s. 99 · WB s. 102–103",
+     "kaynakSayfalar": [
+      [
+       99,
+       99
+      ],
+      [
+       1102,
+       1103
+      ]
+     ],
+     "hazir": false
+    }
+   ]
+  },
+  {
+   "ad": "Unit 9: A holiday on the moon",
+   "no": 9,
+   "konular": [
+    {
+     "id": "u9k1",
+     "baslik": "Travel 1 (journey, trip, tour…)",
+     "sayfalar": "SB s. 107, 136",
+     "kaynakSayfalar": [
+      [
+       107,
+       107
+      ],
+      [
+       136,
+       136
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u9k2",
+     "baslik": "Travel 2 (accommodation, destination, booking…)",
+     "sayfalar": "SB s. 107, 136",
+     "kaynakSayfalar": [
+      [
+       107,
+       107
+      ],
+      [
+       136,
+       136
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u9k3",
+     "baslik": "be going to ve present continuous (gelecek)",
+     "sayfalar": "SB s. 109 · WB s. 104–105",
+     "kaynakSayfalar": [
+      [
+       109,
+       109
+      ],
+      [
+       1104,
+       1105
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u9k4",
+     "baslik": "Future continuous (will be + -ing)",
+     "sayfalar": "SB s. 108–109 · WB s. 104–105",
+     "kaynakSayfalar": [
+      [
+       108,
+       109
+      ],
+      [
+       1104,
+       1105
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u9k5",
+     "baslik": "Travel phrasal verbs (check in, set off, take off…)",
+     "sayfalar": "SB s. 110, 136",
+     "kaynakSayfalar": [
+      [
+       110,
+       110
+      ],
+      [
+       136,
+       136
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u9k6",
+     "baslik": "Relative pronouns (who, which, where, whose…)",
+     "sayfalar": "SB s. 111 · WB s. 104–105",
+     "kaynakSayfalar": [
+      [
+       111,
+       111
+      ],
+      [
+       1104,
+       1105
+      ]
+     ],
+     "hazir": false
+    }
+   ]
+  }
+ ]
+}

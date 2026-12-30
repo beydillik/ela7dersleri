@@ -1,0 +1,382 @@
+{
+ "id": "u5k5",
+ "unite": "Unit 5: Save our planet!",
+ "baslik": "Second conditional: If I had …, I would …",
+ "sayfalar": "SB s. 63 · WB s. 44, 96–97",
+ "giris": "“Kanatlarım olsaydı uçardım.” Böyle hayalleri İngilizcede {{second conditional}} ile anlatırız. Önce animasyonu izle, sonra hayal cümlelerini birlikte çözelim.",
+ "kavramlar": [
+  {
+   "ad": "second conditional",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(64 44) scale(1.05)'><path d='M-34,14 Q-52,12 -47,-4 Q-44,-17 -28,-14 Q-20,-33 2,-28 Q19,-31 25,-14 Q46,-16 46,1 Q46,14 31,14 Z' fill='#f4f7ff' stroke='#9fb0d8' stroke-width='1.5'/></g><g transform='translate(62 56) scale(1)'><g transform='translate(0 0) scale(0.36)'><path d='M-70,0 L-52,-52 L-20,-78 L22,-72 L56,-44 L72,0 Z' fill='#8a7a6a' stroke='#1b2340' stroke-width='1.6'/><path d='M-28,0 V-20 Q-24,-48 2,-48 Q28,-46 30,-18 V0 Z' fill='#231d2b'/><path d='M-48,-40 l12,-10 M30,-58 l12,12' stroke='#6e6054' stroke-width='4' stroke-linecap='round'/></g></g><g transform='translate(24 94) scale(1)'><g transform='translate(0 0) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#7a5ce0' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><circle cx='34' cy='68' r='4' fill='#fff'/><text x='76' y='104' text-anchor='middle' fill='#ffd166' font-size='14' font-weight='700'>hayal</text></svg>",
+   "aciklama": "Hayal cümlesi. Şu an gerçek olmayan bir durumu anlatır.",
+   "ek": "Türkçesi “olsaydı, yapardım” gibidir.",
+   "akilda": "hayal: olsaydı",
+   "ornek": "If we lived in caves, we would reduce the energy we use.",
+   "ornekTr": "Mağaralarda yaşasaydık kullandığımız enerjiyi azaltırdık. (SB s. 63)",
+   "soru": {
+    "soru": "{{If I lived by the sea, I'd swim every day.}} Türkçesi hangisi?",
+    "secenekler": [
+     "Deniz kenarında yaşasaydım her gün yüzerdim.",
+     "Deniz kenarında yaşarsam her gün yüzeceğim.",
+     "Deniz kenarında yaşarken her gün yüzdüm."
+    ],
+    "dogru": 0,
+    "ipucu": "{{lived}} ile {{I'd}} birlikte ne anlatır?",
+    "aciklama": "Deniz kenarında yaşamıyor, hayal kuruyor. (WB s. 96; cümle bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "if + past simple",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='10' y='34' width='42' height='32' rx='8' fill='#46527e'/><text x='31' y='56' text-anchor='middle' fill='#fff' font-size='15' font-weight='700'>have</text><path d='M55,50 H64' stroke='#ffd166' stroke-width='5'/><path d='M74,50 L62,42 V58 Z' fill='#ffd166'/><rect x='76' y='34' width='38' height='32' rx='8' fill='#b8661a'/><text x='95' y='56' text-anchor='middle' fill='#fff' font-size='16' font-weight='700'>had</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>if tarafı</text></svg>",
+   "aciklama": "Şart tarafında fiil {{past simple}}, yani geçmiş zaman biçimindedir: {{had}}, {{lived}}.",
+   "ek": "Ama anlamı geçmiş değildir. Şu an için hayal kurarız.",
+   "akilda": "biçim geçmiş, anlam şimdi",
+   "ornek": "We wouldn't use so much water if we had shorter showers.",
+   "ornekTr": "Daha kısa duş alsaydık bu kadar çok su kullanmazdık. (SB s. 63)",
+   "formul": [
+    [
+     {
+      "t": "If",
+      "r": "kelime"
+     },
+     {
+      "t": "I",
+      "r": "ozne"
+     },
+     {
+      "t": "had",
+      "r": "fiil",
+      "alt": "geçmiş biçim"
+     },
+     {
+      "t": "a bike",
+      "r": "diger"
+     },
+     {
+      "t": ",",
+      "r": "diger"
+     },
+     {
+      "t": "I would ride it",
+      "r": "sonuc",
+      "alt": "sonuç"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "{{If I ____ a robot, it would clean my room.}} Hangisi gelir?",
+    "secenekler": [
+     "have",
+     "had",
+     "will have"
+    ],
+    "dogru": 1,
+    "ipucu": "Boşluk şart tarafında, cümle ise hayal.",
+    "aciklama": "Hayalde şart tarafı geçmiş biçimdedir: {{If I had}}. (WB s. 96; cümle bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "would / wouldn't",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='16' y='20' width='88' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='41' text-anchor='middle' fill='#fff' font-size='19' font-weight='700'>would</text><rect x='16' y='58' width='88' height='30' rx='8' fill='#b8434e'/><text x='60' y='79' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>wouldn't</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>sonuç tarafı</text></svg>",
+   "aciklama": "Sonuç tarafında {{would}} ve yalın fiil vardır.",
+   "ek": "{{I would}} kısaca {{I'd}} olur. Olumsuzu {{wouldn't}}.",
+   "akilda": "sonuç: yapardım",
+   "ornek": "If he didn't like you, he wouldn't talk to you.",
+   "ornekTr": "Senden hoşlanmasaydı seninle konuşmazdı. (WB s. 96)",
+   "formul": [
+    [
+     {
+      "t": "If he didn't like you",
+      "r": "diger",
+      "alt": "şart"
+     },
+     {
+      "t": ",",
+      "r": "diger"
+     },
+     {
+      "t": "he",
+      "r": "ozne"
+     },
+     {
+      "t": "wouldn't",
+      "r": "olumsuz",
+      "alt": "would not"
+     },
+     {
+      "t": "talk",
+      "r": "fiil",
+      "alt": "yalın"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "{{If we had a boat, we ____ to that island.}} Hangisi gelir?",
+    "secenekler": [
+     "went",
+     "will go",
+     "would go"
+    ],
+    "dogru": 2,
+    "ipucu": "Hayalin sonuç tarafında hangi yardımcı fiil vardı?",
+    "aciklama": "Sonuç tarafında {{would}} + yalın fiil: {{we would go}}. (WB s. 96; cümle bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "could / might",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 48) scale(1)'><g transform='translate(0 0) scale(0.95)'><path d='M0,24 L-24,-18 Q0,-30 24,-18 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><path d='M-24,-18 Q0,-30 24,-18' stroke='#c98f4a' stroke-width='7' fill='none' stroke-linecap='round'/><circle cx='-6' cy='-9' r='4.5' fill='#d8433a'/><circle cx='8' cy='-7' r='4.5' fill='#d8433a'/><circle cx='0' cy='6' r='4.5' fill='#d8433a'/></g></g><g transform='translate(86 56) scale(1)'><g transform='translate(0 0) scale(0.8)'><g transform='rotate(35)'><rect x='-3.5' y='-54' width='7' height='40' fill='#6b4a2b' stroke='#1b2340' stroke-width='1.6'/><rect x='-7' y='-62' width='14' height='11' rx='2' fill='#8a5a2e' stroke='#1b2340' stroke-width='1.6'/><path d='M0,-18 Q14,-18 12,-6 Q10,0 17,8 Q18,24 0,24 Q-18,24 -17,8 Q-10,0 -12,-6 Q-14,-18 0,-18 Z' fill='#e0913a' stroke='#1b2340' stroke-width='1.6'/><circle cy='2' r='5' fill='#1b2340'/></g></g></g><text x='34' y='96' text-anchor='middle' fill='#ffd166' font-size='15' font-weight='700'>could</text><text x='86' y='96' text-anchor='middle' fill='#ffd166' font-size='15' font-weight='700'>might</text></svg>",
+   "aciklama": "{{could}}: “-ebilirdi”. {{might}}: “belki -erdi”.",
+   "ek": "İkisi de sonuç tarafında, {{would}} yerine gelir.",
+   "akilda": "-ebilirdi, belki",
+   "ornek": "If it was Saturday, we could go out for pizza.",
+   "ornekTr": "Bugün cumartesi olsaydı pizza yemeye çıkabilirdik. (WB s. 96)",
+   "soru": {
+    "soru": "{{If I had more time, I might learn chess.}} Bu kişi ne diyor?",
+    "secenekler": [
+     "Satranç öğrendim.",
+     "Belki satranç öğrenirdim.",
+     "Satranç öğreneceğim."
+    ],
+    "dogru": 1,
+    "ipucu": "{{might}} “belki” anlamı katar.",
+    "aciklama": "{{I might learn}}: belki öğrenirdim. (WB s. 96; cümle bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "If I were you",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(32 88) scale(1)'><g transform='translate(0 0) scale(1.3)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(88 88) scale(1)'><g transform='translate(0 0) scale(1.3)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><path d='M40,30 Q60,12 78,26' stroke='#ffd166' stroke-width='4.5' fill='none'/><path d='M86,32 L73,31 L81,20 Z' fill='#ffd166'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>yerinde olsam</text></svg>",
+   "aciklama": "Senin yerinde olsam. Tavsiye verirken söyleriz.",
+   "ek": "{{I, he, she, it}} ile {{was}} da {{were}} de olur. {{you, we, they}} ile yalnız {{were}} olur. (WB s. 96)",
+   "akilda": "senin yerinde olsam",
+   "ornek": "If I were you, I'd find out more information.",
+   "ornekTr": "Senin yerinde olsam daha çok bilgi toplardım. (WB s. 44)",
+   "soru": {
+    "soru": "Arkadaşın çok yorgun. Ona hangi tavsiyeyi verirsin?",
+    "secenekler": [
+     "If I were you, I'd go to bed.",
+     "If I were you, I'd run a race.",
+     "If I were you, I'd play all night."
+    ],
+    "dogru": 0,
+    "ipucu": "Yorgun birine ne iyi gelir?",
+    "aciklama": "{{I'd go to bed}}: gidip yatardım. (WB s. 44; cümle bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "first or second?",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M60,14 V92' stroke='#ffd166' stroke-width='2.5' stroke-dasharray='6 5'/><g transform='translate(32 44) scale(1)'><g transform='translate(0 0) scale(0.55)'><path d='M-34,14 Q-52,12 -47,-4 Q-44,-17 -28,-14 Q-20,-33 2,-28 Q19,-31 25,-14 Q46,-16 46,1 Q46,14 31,14 Z' fill='#c9d3f2' stroke='#9fb0d8' stroke-width='1.5'/><path d='M-28,24 l-6,16 M-8,24 l-6,16 M12,24 l-6,16 M32,24 l-6,16' stroke='#7cc7ff' stroke-width='4.5' stroke-linecap='round'/></g></g><g transform='translate(90 78) scale(0.74)'><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M-6,-24 Q-34,-44 -36,-14 Q-24,-18 -22,-8 Q-14,-14 -6,-10 Z M6,-24 Q34,-44 36,-14 Q24,-18 22,-8 Q14,-14 6,-10 Z' fill='#fff' stroke='#9fb0d8' stroke-width='1.5'/></g><text x='31' y='104' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>olabilir</text><text x='90' y='104' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>hayal</text></svg>",
+   "aciklama": "Olabilecek bir şeyse {{first conditional}}: {{if}} ve {{will}}. Hayalse {{second conditional}}: {{if}} ve {{would}}.",
+   "ek": "Kendine sor: Bu gerçekten olabilir mi?",
+   "akilda": "olabilir mi, hayal mi",
+   "ornek": "If people didn't use so much plastic, there wouldn't be so much waste.",
+   "ornekTr": "İnsanlar bu kadar çok plastik kullanmasaydı bu kadar çok atık olmazdı. (WB s. 44)",
+   "soru": {
+    "soru": "Hangi cümle hayal anlatıyor?",
+    "secenekler": [
+     "If I see Ece, I'll say hello.",
+     "If it's sunny, we'll swim.",
+     "If I were a bird, I'd fly home."
+    ],
+    "dogru": 2,
+    "ipucu": "Hangisi gerçekten olamaz?",
+    "aciklama": "İnsan kuş olamaz; bu bir hayal: {{If I were a bird}}. (WB s. 96; cümle bizim)"
+   },
+   "renk": "#c2487f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "imaginary",
+   "tr": "hayalî"
+  },
+  {
+   "en": "spend time",
+   "tr": "zaman geçirmek"
+  },
+  {
+   "en": "invisible",
+   "tr": "görünmez"
+  },
+  {
+   "en": "spicy",
+   "tr": "acı, baharatlı"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "If it was Saturday, we could go out for pizza.",
+   "tr": "Bugün cumartesi olsaydı pizza yemeye çıkabilirdik. (WB s. 96)"
+  },
+  {
+   "en": "If he didn't like you, he wouldn't talk to you.",
+   "tr": "Senden hoşlanmasaydı seninle konuşmazdı. (WB s. 96)"
+  },
+  {
+   "en": "If I were you, I'd find out more information.",
+   "tr": "Senin yerinde olsam daha çok bilgi toplardım. (WB s. 44)"
+  },
+  {
+   "en": "If we lived in caves, we would reduce the energy we use.",
+   "tr": "Mağaralarda yaşasaydık kullandığımız enerjiyi azaltırdık. (SB s. 63)"
+  },
+  {
+   "en": "Madison might lend you her laptop if you asked her.",
+   "tr": "İstesen Madison sana dizüstü bilgisayarını belki ödünç verirdi. (WB s. 96)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{second conditional}}: şu an gerçek olmayan bir hayal.",
+  "Şart tarafı: {{if}} + geçmiş zaman biçimi.",
+  "Sonuç tarafı: {{would}} ya da {{wouldn't}} + yalın fiil.",
+  "{{could}}: -ebilirdi · {{might}}: belki -erdi.",
+  "{{If I were you}}: senin yerinde olsam."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "If I have a dog, I'll be happy.",
+    "If I had a dog, I'd be happy.",
+    "If I had a dog, I'd be busy."
+   ],
+   "dogru": 1,
+   "ipucu": "{{have}} mi, {{had}} mi? Son kelime ne?",
+   "aciklama": "Duyduğun cümle {{If I had a dog, I'd be happy.}} Köpeğim olsaydı mutlu olurdum. (cümle bizim)",
+   "kavram": "if + past simple",
+   "dinle": "If I had a dog, I'd be happy."
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "If I were you, I'd wait.",
+    "If I were late, I wouldn't wait.",
+    "If I were you, I wouldn't wait."
+   ],
+   "dogru": 2,
+   "ipucu": "{{I'd}} mi, {{I wouldn't}} mı?",
+   "aciklama": "Duyduğun cümle {{If I were you, I wouldn't wait.}} Senin yerinde olsam beklemezdim. (cümle bizim)",
+   "kavram": "If I were you",
+   "dinle": "If I were you, I wouldn't wait."
+  },
+  {
+   "soru": "{{If my cousin ____ near us, we would play every day.}} Hangisi gelir?",
+   "secenekler": [
+    "lived",
+    "lives",
+    "will live"
+   ],
+   "dogru": 0,
+   "ipucu": "Sonuç tarafında {{would}} var. Şart tarafı nasıl olmalı?",
+   "aciklama": "{{would}} varsa bu bir hayaldir; şart tarafı geçmiş biçimdedir: {{lived}}. (WB s. 96; cümle bizim)",
+   "kavram": "if + past simple"
+  },
+  {
+   "soru": "{{We ____ more fish if we lived near the sea.}} Hangisi gelir?",
+   "secenekler": [
+    "will eat",
+    "would eat",
+    "ate"
+   ],
+   "dogru": 1,
+   "ipucu": "Boşluk sonuç tarafında. Şart tarafındaki fiile bak.",
+   "aciklama": "{{lived}} hayali gösteriyor; sonuç {{would eat}}. (WB s. 96; cümle bizim)",
+   "kavram": "would / wouldn't"
+  },
+  {
+   "soru": "{{If Ece knew the answer, she could help us.}} Bu cümleden ne anlarız?",
+   "secenekler": [
+    "Ece bize yardım etti.",
+    "Ece cevabı biliyor.",
+    "Ece cevabı bilmiyor."
+   ],
+   "dogru": 2,
+   "ipucu": "Cümle gerçeği mi anlatıyor, hayali mi?",
+   "aciklama": "Bilseydi yardım edebilirdi; demek ki şu an bilmiyor. (WB s. 96; cümle bizim)",
+   "kavram": "could / might"
+  },
+  {
+   "soru": "Yarın hava soğuk olabilir. Hangi cümle uygun?",
+   "secenekler": [
+    "If it's cold, I'll wear my coat.",
+    "If it was cold, I'd wear my coat.",
+    "If it was cold, I wore my coat."
+   ],
+   "dogru": 0,
+   "ipucu": "Bu hayal mi, olabilecek bir şey mi?",
+   "aciklama": "Olabilecek bir şey için {{first conditional}}: {{If it's cold, I'll …}} (WB s. 96; cümle bizim)",
+   "kavram": "first or second?"
+  },
+  {
+   "soru": "Yazan kişi şu an nerede yaşıyor?",
+   "secenekler": [
+    "büyük bir evde",
+    "küçük bir dairede",
+    "bahçeli bir köy evinde"
+   ],
+   "dogru": 1,
+   "ipucu": "Hangi cümle gerçeği, hangileri hayali anlatıyor?",
+   "aciklama": "{{I live in a small flat}}: küçük bir dairede yaşıyorum. Büyük ev ve bahçe yalnız hayal. (metin bizim)",
+   "kavram": "second conditional",
+   "metinBaslik": "My Dream House",
+   "metin": [
+    "{{I live in a small flat in the city.}}",
+    "{{If I had a big house, I would have a garden.}}",
+    "{{I would grow tomatoes there.}}",
+    "{{My dog would love it.}}"
+   ],
+   "kanit": [
+    0
+   ],
+   "kanitIpucu": "İçinde {{would}} geçmeyen cümleyi ara.",
+   "serit": "Yazanın şu an yaşadığı yer",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Şu an yaşadığı yeri istiyor, hayalini değil.",
+     "Anahtar kelime: şu an.",
+     "Kanıt: Gerçeği anlatan cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu gerçek mi, hayal mi?"
+    ]
+   }
+  },
+  {
+   "soru": "Erkek kardeşi ne yapmasını öneriyor?",
+   "secenekler": [
+    "yeni bir kitap almasını",
+    "kitabı evde aramasını",
+    "arkadaşından saklamasını"
+   ],
+   "dogru": 0,
+   "ipucu": "{{If I were you}} sözünden sonra ne diyor?",
+   "aciklama": "{{I'd buy a new one}}: yenisini alırdım. Bu bir tavsiye. (metin bizim)",
+   "kavram": "If I were you",
+   "metinBaslik": "The Lost Book",
+   "metin": [
+    "{{I lost my friend's book yesterday.}}",
+    "{{I don't know what to do.}}",
+    "{{My brother says, “If I were you, I'd buy a new one.”}}",
+    "{{I think he's right.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Tavsiye kalıbının geçtiği cümleyi ara.",
+   "serit": "Kardeşinin tavsiyesi",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Kardeşinin tavsiyesini istiyor.",
+     "Anahtar kelime: {{My brother says}}, kardeşim diyor.",
+     "Kanıt: Kardeşinin sözünü bul.",
+     "Şıkları ele: Her şık için sor: Kardeşi bunu söyledi mi?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

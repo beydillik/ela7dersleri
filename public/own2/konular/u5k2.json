@@ -1,0 +1,378 @@
+{
+ "id": "u5k2",
+ "unite": "Unit 5: Save our planet!",
+ "baslik": "Planet Earth 2: wildlife, oxygen, solar power",
+ "sayfalar": "SB s. 59, 65, 132 · WB s. 40",
+ "giris": "Bu konuda gezegenimizi, canlıları ve temiz enerjiyi anlatan 6 söz öğreneceğiz. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "the planet",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 52) scale(1)'><g transform='scale(1.2)'><circle r='30' fill='#4aa3e0' stroke='#1b2340' stroke-width='1.6'/><path d='M-22,-16 Q-8,-28 0,-18 Q2,-8 -8,-6 Q-6,4 -14,8 Q-24,2 -22,-16 Z M8,-22 Q22,-18 26,-6 Q18,2 10,-4 Q4,-12 8,-22 Z M4,8 Q16,4 18,14 Q12,26 4,24 Q-2,16 4,8 Z' fill='#4fb06a'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>gezegen</text></svg>",
+   "aciklama": "Gezegen. {{the planet}} deyince çoğu zaman Dünya'yı anlarız.",
+   "ek": "{{destroy the planet}}: gezegeni yok etmek. {{protect the planet}}: gezegeni korumak.",
+   "akilda": "gezegen, Dünya",
+   "ornek": "We all live on the planet Earth.",
+   "ornekTr": "Hepimiz Dünya gezegeninde yaşıyoruz. (WB s. 40)",
+   "soru": {
+    "soru": "Hepimizin üzerinde yaşadığı yer hangisi?",
+    "secenekler": [
+     "the planet Earth",
+     "solar power",
+     "marine life"
+    ],
+    "dogru": 0,
+    "ipucu": "Dünya'yı anlatan sözü ara.",
+    "aciklama": "{{the planet Earth}}: Dünya gezegeni. (SB s. 132)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "wildlife",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(26 90) scale(1)'><g transform='translate(0 0) scale(0.95)'><rect x='-5' y='-26' width='10' height='26' fill='#8a5a2e'/><circle cy='-42' r='22' fill='#3fa35f' stroke='#1b2340' stroke-width='1.6'/><circle cx='-14' cy='-32' r='12' fill='#3fa35f'/><circle cx='14' cy='-32' r='12' fill='#3fa35f'/></g></g><g transform='translate(68 90) scale(1)'><g transform='translate(0 0) scale(1.05)'><path d='M-20,0 V-20 M-10,0 V-20 M10,0 V-20 M18,0 V-20' stroke='#8a5a2e' stroke-width='4.5' stroke-linecap='round'/><ellipse cy='-26' rx='24' ry='11' fill='#b8783e' stroke='#1b2340' stroke-width='1.6'/><path d='M16,-30 L24,-48 L32,-46 L26,-26 Z' fill='#b8783e' stroke='#1b2340' stroke-width='1.6'/><ellipse cx='32' cy='-49' rx='9' ry='6' fill='#b8783e' stroke='#1b2340' stroke-width='1.6'/><path d='M27,-54 L22,-68 M25,-61 L17,-64 M32,-54 L36,-68 M34,-61 L41,-64' stroke='#6b4a2b' stroke-width='3' stroke-linecap='round'/><circle cx='34' cy='-50' r='1.6' fill='#1b2340'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>yaban hayatı</text></svg>",
+   "aciklama": "Yaban hayatı. Doğada kendi başına yaşayan hayvanlar ve bitkiler.",
+   "ek": "{{wild}} yabani demek. {{protect wildlife}}: yaban hayatını korumak.",
+   "akilda": "yaban hayatı",
+   "ornek": "There used to be a lot of wildlife near here, like birds and butterflies, but not now.",
+   "ornekTr": "Eskiden buralarda kuşlar, kelebekler gibi pek çok yabani canlı vardı ama şimdi yok. (WB s. 40)",
+   "soru": {
+    "soru": "Hangisi {{wildlife}} örneğidir?",
+    "secenekler": [
+     "evdeki kedi",
+     "ormandaki geyik",
+     "çiftlikteki inek"
+    ],
+    "dogru": 1,
+    "ipucu": "Doğada kendi başına yaşayanı ara.",
+    "aciklama": "Ormandaki geyik doğada yaşar: {{wildlife}}. (SB s. 59; örnek bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "endangered species",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 52) scale(1)'><g transform='translate(0 0) scale(1.25)'><circle cx='-17' cy='-18' r='8' fill='#f0963a' stroke='#1b2340' stroke-width='1.6'/><circle cx='17' cy='-18' r='8' fill='#f0963a' stroke='#1b2340' stroke-width='1.6'/><circle r='25' fill='#f0963a' stroke='#1b2340' stroke-width='1.6'/><ellipse cy='10' rx='12' ry='9' fill='#fff'/><path d='M-4,-24 V-13 M4,-24 V-13 M-24,-2 H-14 M-22,7 H-14 M24,-2 H14 M22,7 H14' stroke='#1b2340' stroke-width='3.5' stroke-linecap='round'/><circle cx='-9' cy='-4' r='3' fill='#1b2340'/><circle cx='9' cy='-4' r='3' fill='#1b2340'/><path d='M-4,5 H4 L0,9 Z' fill='#c0563a'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>nesli tehlikede</text></svg>",
+   "aciklama": "Nesli tehlikede olan tür. Sayısı çok azalmış canlılar.",
+   "ek": "{{danger}} tehlike, {{species}} tür demek.",
+   "akilda": "nesli tehlikede olan tür",
+   "ornek": "Tigers are an endangered species.",
+   "ornekTr": "Kaplanlar, nesli tehlikede olan bir türdür. (WB s. 40)",
+   "soru": {
+    "soru": "Bir hayvandan dünyada çok az kaldı. Ona ne deriz?",
+    "secenekler": [
+     "solar power",
+     "oxygen",
+     "an endangered species"
+    ],
+    "dogru": 2,
+    "ipucu": "İçinde {{danger}}, yani tehlike geçen sözü ara.",
+    "aciklama": "{{an endangered species}}: nesli tehlikede olan bir tür. (SB s. 132)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "marine life",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M8,26 q9,-7 18,0 t18,0 t18,0 t18,0 t18,0 t14,0 V92 H8 Z' fill='#3f8fd0'/><g transform='translate(64 54) scale(1)'><g transform='translate(0 0) scale(0.95)'><path d='M-34,2 Q-30,-22 4,-22 Q34,-20 36,2 Q30,14 0,14 Q-24,14 -34,2 Z M-32,0 L-50,-14 L-48,2 L-54,10 L-34,8 Z' fill='#5a86c9' stroke='#1b2340' stroke-width='1.6'/><path d='M34,4 Q14,14 -6,13 Q14,2 34,4 Z' fill='#dbe8fa'/><circle cx='22' cy='-6' r='2.6' fill='#1b2340'/><path d='M4,-24 q-8,-10 -12,-6 M4,-24 q8,-10 12,-6' stroke='#8fd0ff' stroke-width='3' fill='none' stroke-linecap='round'/></g></g><g transform='translate(34 80) scale(1)'><g transform='translate(0 0) scale(0.7)'><path d='M-14,0 Q0,-14 16,0 Q0,14 -14,0 Z M-12,0 L-24,-9 V9 Z' fill='#ff9f5a' stroke='#1b2340' stroke-width='1.6'/><circle cx='8' cy='-2' r='2' fill='#1b2340'/></g></g><g transform='translate(90 82) scale(1)'><g transform='translate(0 0) scale(0.6)'><path d='M-14,0 Q0,-14 16,0 Q0,14 -14,0 Z M-12,0 L-24,-9 V9 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><circle cx='8' cy='-2' r='2' fill='#1b2340'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>deniz canlıları</text></svg>",
+   "aciklama": "Deniz canlıları. Balıklar, yunuslar, balinalar.",
+   "ek": "{{marine}} denizle ilgili, {{life}} yaşam demek.",
+   "akilda": "deniz canlıları",
+   "ornek": "Plastic in the sea is bad for all marine life, from large whales to small fish.",
+   "ornekTr": "Denizdeki plastik, büyük balinalardan küçük balıklara kadar bütün deniz canlıları için kötüdür. (WB s. 40)",
+   "soru": {
+    "soru": "Hangisi {{marine life}} örneğidir?",
+    "secenekler": [
+     "ahtapot",
+     "kartal",
+     "deve"
+    ],
+    "dogru": 0,
+    "ipucu": "Hangisi denizde yaşar?",
+    "aciklama": "Ahtapot denizde yaşar: {{marine life}}. (SB s. 132; örnek bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "oxygen",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(40 92) scale(1)'><g transform='translate(0 0) scale(1.15)'><rect x='-5' y='-26' width='10' height='26' fill='#8a5a2e'/><circle cy='-42' r='22' fill='#3fa35f' stroke='#1b2340' stroke-width='1.6'/><circle cx='-14' cy='-32' r='12' fill='#3fa35f'/><circle cx='14' cy='-32' r='12' fill='#3fa35f'/></g></g><circle cx='88' cy='46' r='20' fill='#8fd0ff' stroke='#fff' stroke-width='2'/><text x='88' y='53' text-anchor='middle' fill='#1b2340' font-size='20' font-weight='700'>O₂</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>oksijen</text></svg>",
+   "aciklama": "Oksijen. Nefes alırken kullandığımız gaz.",
+   "ek": "Havanın yüzde 21'i oksijendir. (SB s. 132) Ağaçlar oksijen üretir. (WB s. 40)",
+   "akilda": "nefes aldığımız gaz",
+   "ornek": "Trees produce oxygen for us to breathe.",
+   "ornekTr": "Ağaçlar, nefes almamız için oksijen üretir. (WB s. 40)",
+   "soru": {
+    "soru": "Ağaçlar bizim için ne üretir?",
+    "secenekler": [
+     "plastic waste",
+     "oxygen",
+     "pollution"
+    ],
+    "dogru": 1,
+    "ipucu": "Nefes alırken ona ihtiyacımız var.",
+    "aciklama": "{{Trees produce oxygen.}} Ağaçlar oksijen üretir. (WB s. 40)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "solar power",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(90 30) scale(1)'><path d='M0,-18 V-26' transform='rotate(0)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-18 V-26' transform='rotate(45)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-18 V-26' transform='rotate(90)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-18 V-26' transform='rotate(135)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-18 V-26' transform='rotate(180)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-18 V-26' transform='rotate(225)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-18 V-26' transform='rotate(270)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-18 V-26' transform='rotate(315)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><circle r='13' fill='#ffd166' stroke='#e0a52a' stroke-width='1.5'/></g><g transform='translate(52 90) scale(1)'><g transform='translate(0 0) scale(1.15)'><path d='M0,0 V-14' stroke='#c9d3f2' stroke-width='5'/><path d='M-34,-14 L-22,-44 H36 L26,-14 Z' fill='#2a5fb8' stroke='#c9d3f2' stroke-width='2.5'/><path d='M-28,-29 H31 M-8,-14 L-2,-44 M10,-14 L18,-44' stroke='#c9d3f2' stroke-width='2'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>güneş enerjisi</text></svg>",
+   "aciklama": "Güneş enerjisi. Güneş ışığından elde edilen enerji.",
+   "ek": "{{solar}} güneşle ilgili demek. {{solar panel}}: güneş paneli. (SB s. 65)",
+   "akilda": "güneş enerjisi",
+   "ornek": "Solar power from the sun produces a lot of electricity in hot countries.",
+   "ornekTr": "Güneş enerjisi, sıcak ülkelerde bol miktarda elektrik üretir. (WB s. 40)",
+   "soru": {
+    "soru": "Hesap makinesi güneş ışığıyla çalışıyor. Neyi kullanıyor?",
+    "secenekler": [
+     "carbon dioxide",
+     "wildlife",
+     "solar power"
+    ],
+    "dogru": 2,
+    "ipucu": "Güneşle ilgili olan sözü ara.",
+    "aciklama": "{{solar power}}: güneş enerjisi. (SB s. 132; örnek bizim)"
+   },
+   "renk": "#c2487f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "protect",
+   "tr": "korumak"
+  },
+  {
+   "en": "destroy",
+   "tr": "yok etmek"
+  },
+  {
+   "en": "breathe",
+   "tr": "nefes almak"
+  },
+  {
+   "en": "whale",
+   "tr": "balina"
+  },
+  {
+   "en": "butterfly",
+   "tr": "kelebek"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "Trees produce oxygen for us to breathe.",
+   "tr": "Ağaçlar, nefes almamız için oksijen üretir. (WB s. 40)"
+  },
+  {
+   "en": "Tigers are an endangered species.",
+   "tr": "Kaplanlar, nesli tehlikede olan bir türdür. (WB s. 40)"
+  },
+  {
+   "en": "We all live on the planet Earth.",
+   "tr": "Hepimiz Dünya gezegeninde yaşıyoruz. (WB s. 40)"
+  },
+  {
+   "en": "Plastic in the sea is bad for all marine life, from large whales to small fish.",
+   "tr": "Denizdeki plastik, büyük balinalardan küçük balıklara kadar bütün deniz canlıları için kötüdür. (WB s. 40)"
+  },
+  {
+   "en": "Solar power from the sun produces a lot of electricity in hot countries.",
+   "tr": "Güneş enerjisi, sıcak ülkelerde bol miktarda elektrik üretir. (WB s. 40)"
+  }
+ ],
+ "resimEslestir": true,
+ "akildaKalsin": [
+  "{{wildlife}} yaban hayatı · {{marine life}} deniz canlıları.",
+  "{{endangered species}}: nesli tehlikede olan tür.",
+  "Ağaçlar {{oxygen}} üretir.",
+  "{{solar power}}: güneş enerjisi.",
+  "{{protect}} korumak · {{destroy}} yok etmek."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "solar power",
+    "marine life",
+    "wildlife"
+   ],
+   "dogru": 0,
+   "ipucu": "Kaç kelime duydun? İlk kelimeye dikkat et. Yavaş dinle düğmesini dene.",
+   "aciklama": "Duyduğun kelime {{solar power}}: güneş enerjisi.",
+   "kavram": "solar power",
+   "dinle": "solar power"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "They protect wildlife.",
+    "They destroy marine life.",
+    "They protect marine life."
+   ],
+   "dogru": 2,
+   "ipucu": "Önce fiili yakala: {{protect}} mi, {{destroy}} mi?",
+   "aciklama": "Duyduğun cümle {{They protect marine life.}} Deniz canlılarını koruyorlar. (cümle bizim)",
+   "kavram": "marine life",
+   "dinle": "They protect marine life."
+  },
+  {
+   "soru": "{{There aren't many gorillas now. We must protect them.}} Goriller için hangisini söyleriz?",
+   "secenekler": [
+    "They're marine life.",
+    "They're an endangered species.",
+    "They're solar power."
+   ],
+   "dogru": 1,
+   "ipucu": "Sayıları az mı, çok mu?",
+   "aciklama": "Sayıları çok azaldı: {{an endangered species}}. (WB s. 40; cümle bizim)",
+   "kavram": "endangered species"
+  },
+  {
+   "soru": "Okul, elektriğini güneşten almak istiyor. Çatıya ne koymalı?",
+   "secenekler": [
+    "plastic bags",
+    "a big fire",
+    "solar panels"
+   ],
+   "dogru": 2,
+   "ipucu": "Güneşle ilgili olan kelimeyi ara.",
+   "aciklama": "{{solar panels}}, güneş ışığından elektrik üretir. (SB s. 65; örnek bizim)",
+   "kavram": "solar power"
+  },
+  {
+   "soru": "{{We need ____ to breathe, and fish need it too.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "oxygen",
+    "waste",
+    "pollution"
+   ],
+   "dogru": 0,
+   "ipucu": "{{breathe}} nefes almak demek.",
+   "aciklama": "Nefes almak için oksijen gerekir: {{oxygen}}. (WB s. 40; cümle bizim)",
+   "kavram": "oxygen"
+  },
+  {
+   "soru": "“Gezegenimizi yok ediyoruz” demek istiyorsun. Hangisi doğru?",
+   "secenekler": [
+    "We're protecting our planet.",
+    "We're destroying our planet.",
+    "We're reducing our planet."
+   ],
+   "dogru": 1,
+   "ipucu": "“Yok etmek” fiilini ara.",
+   "aciklama": "{{destroy}}: yok etmek. {{protect}} korumak, {{reduce}} azaltmak demek. (SB s. 59; cümle bizim)",
+   "kavram": "the planet"
+  },
+  {
+   "soru": "Selin'in gördüğü hayvanlar hangi gruba girer?",
+   "secenekler": [
+    "farm animals",
+    "pets",
+    "marine life"
+   ],
+   "dogru": 2,
+   "ipucu": "Yunuslar nerede yaşar?",
+   "aciklama": "{{dolphins}}, yani yunuslar denizde yaşar: {{marine life}}. (metin bizim)",
+   "kavram": "marine life",
+   "metinBaslik": "On the Boat",
+   "metin": [
+    "{{Selin is on a boat with her dad.}}",
+    "{{They can see three dolphins in the water.}}",
+    "{{Then Selin finds a plastic bag near the boat.}}",
+    "{{Her dad takes the bag out of the sea.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Hayvan adı geçen cümleyi ara.",
+   "serit": "Selin'in gördüğü hayvanlar",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Görülen hayvanların grubunu istiyor.",
+     "Anahtar kelime: {{see}}, görmek.",
+     "Kanıt: Hangi hayvanı gördüğünü söyleyen cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu hayvan orada mı yaşar?"
+    ]
+   }
+  },
+  {
+   "soru": "Yazan kişi neyi korumak istiyor?",
+   "secenekler": [
+    "the wildlife in the forest",
+    "the new road",
+    "the houses in the village"
+   ],
+   "dogru": 0,
+   "ipucu": "Hayır demesinin sebebi ne?",
+   "aciklama": "Hayvanların yuvası orman: {{wildlife}}, yaban hayatı. (metin bizim)",
+   "kavram": "wildlife",
+   "metinBaslik": "The Old Forest",
+   "metin": [
+    "{{There is a very old forest near our village.}}",
+    "{{Foxes, owls and deer live there.}}",
+    "{{Some people want to build a road in the forest.}}",
+    "{{We say no, because the animals need their home.}}"
+   ],
+   "kanit": [
+    3
+   ],
+   "kanitIpucu": "{{We say no}}, yani hayır diyoruz. Sebebini söyleyen cümleyi ara.",
+   "serit": "Yazanın karşı çıkma sebebi",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Yazanın korumak istediği şeyi istiyor.",
+     "Anahtar kelime: korumak.",
+     "Kanıt: Yola neden hayır dediğini anlatan cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Yazan kişi bunun için mi hayır diyor?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "the planet": {
+    "ornekTr": "Hepimiz Dünya gezegeninde yaşıyoruz."
+   },
+   "wildlife": {
+    "ornekTr": "Eskiden buralarda kuşlar, kelebekler gibi pek çok yabani canlı vardı ama şimdi yok.",
+    "ara": {
+     "yer": "a",
+     "soru": "Yaban hayatına kim yardım ediyor? Dokun.",
+     "cumle": "{Mert} walks his dog, {+Ece} puts out water for the wild birds, and {Ali} cleans his room."
+    }
+   },
+   "endangered species": {
+    "ornekTr": "Kaplanlar, nesli tehlikede olan bir türdür.",
+    "ara": {
+     "yer": "a",
+     "soru": "Sayısı çok azalan hayvan hangi cümlede? Dokun.",
+     "cumle": "{There are cats in every street.} {+There are only sixty of these birds in the world.} {My uncle has two hundred chickens.}"
+    }
+   },
+   "marine life": {
+    "ornekTr": "Denizdeki plastik, büyük balinalardan küçük balıklara kadar bütün deniz canlıları için kötüdür."
+   },
+   "oxygen": {
+    "ek": "Havanın yüzde 21'i oksijendir. Ağaçlar oksijen üretir.",
+    "ornekTr": "Ağaçlar, nefes almamız için oksijen üretir."
+   },
+   "solar power": {
+    "ek": "{{solar}} güneşle ilgili demek. {{solar panel}}: güneş paneli.",
+    "ornekTr": "Güneş enerjisi, sıcak ülkelerde bol miktarda elektrik üretir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Güneş enerjisini hangi cümle anlatıyor? Dokun.",
+     "cumle": "{+The sun heats our water at home.} {We put wood on the fire.} {My torch needs two batteries.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "{{wildlife}} yaban hayatı · {{marine life}} {deniz canlıları|güneş enerjisi}."
+   },
+   {
+    "i": 4,
+    "c": "{{protect}} {korumak|azaltmak} · {{destroy}} yok etmek."
+   }
+  ]
+ }
+}

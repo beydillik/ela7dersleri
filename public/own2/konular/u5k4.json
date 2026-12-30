@@ -1,0 +1,405 @@
+{
+ "id": "u5k4",
+ "unite": "Unit 5: Save our planet!",
+ "baslik": "Natural environments: coast, cave, valley",
+ "sayfalar": "SB s. 62, 122, 132 · WB s. 43, 46–47",
+ "giris": "Doğadaki yerlerin İngilizce adlarını öğreneceğiz: kıyı, mağara, vadi, şelale… Önce kartı dinle, resme bak, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "coast",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M8,52 q9,-7 18,0 t18,0 t18,0 t18,0 t18,0 t14,0 V92 H8 Z' fill='#3f8fd0'/><path d='M8,92 V44 Q36,40 50,60 Q62,78 66,92 Z' fill='#e8cf94'/><g transform='translate(90 28) scale(1)'><path d='M0,-15 V-23' transform='rotate(0)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-15 V-23' transform='rotate(45)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-15 V-23' transform='rotate(90)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-15 V-23' transform='rotate(135)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-15 V-23' transform='rotate(180)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-15 V-23' transform='rotate(225)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-15 V-23' transform='rotate(270)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-15 V-23' transform='rotate(315)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><circle r='10' fill='#ffd166' stroke='#e0a52a' stroke-width='1.5'/></g><path d='M58,64 q10,-6 18,0 M64,76 q10,-6 18,0' stroke='#fff' stroke-width='3' fill='none'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kıyı</text></svg>",
+   "aciklama": "Kıyı, sahil. Karanın denizle buluştuğu yer.",
+   "ek": "{{on the coast}}: kıyıda. (SB s. 122) {{along the coast}}: kıyı boyunca. (WB s. 46)",
+   "akilda": "kıyı, sahil",
+   "ornek": "You can find seabirds, seals and crabs on the coast.",
+   "ornekTr": "Kıyıda deniz kuşları, foklar ve yengeçler bulabilirsin. (SB s. 122)",
+   "soru": {
+    "soru": "Ayağımız kumda, önümüz deniz. Neredeyiz?",
+    "secenekler": [
+     "in the mountains",
+     "on the coast",
+     "in a forest"
+    ],
+    "dogru": 1,
+    "ipucu": "Karanın denizle buluştuğu yeri ara.",
+    "aciklama": "{{on the coast}}: kıyıda. (SB s. 122; örnek bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "bay",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='8' y='16' width='104' height='76' fill='#6bab6a'/><path d='M8,92 V72 H26 Q28,34 60,34 Q92,34 94,72 H112 V92 Z' fill='#3f8fd0'/><path d='M26,72 Q28,34 60,34 Q92,34 94,72' stroke='#e8cf94' stroke-width='6' fill='none'/><path d='M52,66 h18 l-4,7 h-10 Z' fill='#fff'/><path d='M60,64 V48 L70,62 Z' fill='#ffd166'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>koy</text></svg>",
+   "aciklama": "Koy, körfez. Denizin karanın içine girdiği yer.",
+   "ek": "Yukarıdan bakınca yarım aya benzer. (kitap dışı tanım)",
+   "akilda": "koy, körfez",
+   "ornek": "If I had time, I would take a trip to the bay.",
+   "ornekTr": "Zamanım olsaydı koya bir gezi yapardım. (WB s. 47)",
+   "soru": {
+    "soru": "Haritada denizin karaya yarım ay gibi girdiği yer hangisi?",
+    "secenekler": [
+     "a bay",
+     "a cliff",
+     "a cave"
+    ],
+    "dogru": 0,
+    "ipucu": "Deniz, karanın içine girmiş.",
+    "aciklama": "{{bay}}: koy, körfez. (SB s. 62; tanım kitap dışı)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "cliff",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M8,74 q9,-7 18,0 t18,0 t18,0 t18,0 t18,0 t14,0 V92 H8 Z' fill='#3f8fd0'/><path d='M8,92 V26 H60 L66,40 L60,56 L68,74 L64,92 Z' fill='#a9825a' stroke='#6b4a2b' stroke-width='1.5'/><path d='M8,20 H62 V28 H8 Z' fill='#5ea35a'/><path d='M74,30 V64' stroke='#ff5c5c' stroke-width='4'/><path d='M74,72 L67,60 H81 Z' fill='#ff5c5c'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>uçurum</text></svg>",
+   "aciklama": "Uçurum, yar. Dik ve yüksek kaya.",
+   "ek": "Çoğu zaman denizin yanındadır. (WB s. 43) Kenarında durmak tehlikelidir. (WB s. 46)",
+   "akilda": "dik ve yüksek kaya",
+   "ornek": "A cliff is a high area of vertical rock, usually near the sea.",
+   "ornekTr": "{{cliff}}, dik ve yüksek bir kayalıktır; genellikle denize yakındır. (WB s. 43)",
+   "soru": {
+    "soru": "Tabelada “Kenara yaklaşma, düşersin!” yazıyor. Neredeyiz?",
+    "secenekler": [
+     "in a stream",
+     "in a valley",
+     "on a cliff"
+    ],
+    "dogru": 2,
+    "ipucu": "Yüksek ve dik olan yeri ara.",
+    "aciklama": "{{on a cliff}}: uçurumun üstünde. (WB s. 43; örnek bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "cave",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1)'><g transform='translate(0 0) scale(0.78)'><path d='M-70,0 L-52,-52 L-20,-78 L22,-72 L56,-44 L72,0 Z' fill='#8a7a6a' stroke='#1b2340' stroke-width='1.6'/><path d='M-28,0 V-20 Q-24,-48 2,-48 Q28,-46 30,-18 V0 Z' fill='#231d2b'/><path d='M-48,-40 l12,-10 M30,-58 l12,12' stroke='#6e6054' stroke-width='4' stroke-linecap='round'/></g></g><g transform='translate(100 26) scale(1)'><path d='M0,-12 V-20' transform='rotate(0)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-12 V-20' transform='rotate(45)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-12 V-20' transform='rotate(90)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-12 V-20' transform='rotate(135)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-12 V-20' transform='rotate(180)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-12 V-20' transform='rotate(225)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-12 V-20' transform='rotate(270)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-12 V-20' transform='rotate(315)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><circle r='7' fill='#ffd166' stroke='#e0a52a' stroke-width='1.5'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>mağara</text></svg>",
+   "aciklama": "Mağara. Dağın içindeki ya da yerin altındaki büyük boşluk.",
+   "ek": "İçi karanlıktır. {{in a cave}}: mağarada.",
+   "akilda": "mağara",
+   "ornek": "Bears sometimes live in a cave.",
+   "ornekTr": "Ayılar bazen mağarada yaşar. (SB s. 122)",
+   "soru": {
+    "soru": "Dağın içine girdik, güneş görünmüyor. Neredeyiz?",
+    "secenekler": [
+     "on the coast",
+     "in a cave",
+     "on a cliff"
+    ],
+    "dogru": 1,
+    "ipucu": "İçi karanlık olan yeri ara.",
+    "aciklama": "{{in a cave}}: mağarada. (WB s. 43; örnek bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "valley",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,92 V60 L26,26 L46,58 L52,70 Z' fill='#5c8a5a'/><path d='M120,92 V54 L92,22 L72,58 L66,70 Z' fill='#4a7a55'/><path d='M0,92 L46,66 H72 L120,92 Z' fill='#8fce7a'/><path d='M60,66 q-8,8 0,14 q8,6 -4,12' stroke='#3f8fd0' stroke-width='6' fill='none'/><g transform='translate(60 26) scale(1)'><path d='M0,-13 V-21' transform='rotate(0)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-13 V-21' transform='rotate(45)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-13 V-21' transform='rotate(90)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-13 V-21' transform='rotate(135)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-13 V-21' transform='rotate(180)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-13 V-21' transform='rotate(225)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-13 V-21' transform='rotate(270)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-13 V-21' transform='rotate(315)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><circle r='8' fill='#ffd166' stroke='#e0a52a' stroke-width='1.5'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>vadi</text></svg>",
+   "aciklama": "Vadi. Dağların ya da tepelerin arasındaki alçak yer.",
+   "ek": "Çoğu zaman dibinden bir nehir geçer. (WB s. 43)",
+   "akilda": "dağların arası",
+   "ornek": "There are butterflies living in the valley near where I live.",
+   "ornekTr": "Yaşadığım yerin yakınındaki vadide kelebekler var. (SB s. 122)",
+   "soru": {
+    "soru": "İki tepenin arasındaki alçak yere ne denir?",
+    "secenekler": [
+     "a valley",
+     "a cliff",
+     "a bay"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "{{valley}}: vadi. (WB s. 43)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "stream",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='8' y='16' width='104' height='76' fill='#6bab6a'/><path d='M22,16 Q56,34 48,54 Q42,72 86,92' stroke='#3f8fd0' stroke-width='13' fill='none'/><path d='M30,24 Q52,38 48,52' stroke='#bfe3ff' stroke-width='3' fill='none'/><circle cx='64' cy='58' r='6' fill='#c9d3f2'/><circle cx='34' cy='66' r='5' fill='#c9d3f2'/><g transform='translate(92 54) scale(1)'><g transform='translate(0 0) scale(0.5)'><rect x='-5' y='-26' width='10' height='26' fill='#8a5a2e'/><circle cy='-42' r='22' fill='#3fa35f' stroke='#1b2340' stroke-width='1.6'/><circle cx='-14' cy='-32' r='12' fill='#3fa35f'/><circle cx='14' cy='-32' r='12' fill='#3fa35f'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>dere</text></svg>",
+   "aciklama": "Dere. Küçük akarsu.",
+   "ek": "{{river}} nehir demek. {{stream}} ondan daha küçüktür. (WB s. 43)",
+   "akilda": "dere",
+   "ornek": "You can find fish in a stream.",
+   "ornekTr": "Derede balık bulabilirsin. (SB s. 122)",
+   "soru": {
+    "soru": "Nehirden küçük akarsu hangisi?",
+    "secenekler": [
+     "a volcano",
+     "a bay",
+     "a stream"
+    ],
+    "dogru": 2,
+    "ipucu": "Küçük bir nehir arıyoruz.",
+    "aciklama": "{{A stream is a small river.}} Dere, küçük bir nehirdir. (WB s. 43)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "waterfall",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M8,92 V24 H46 V92 Z M112,92 V24 H78 V92 Z' fill='#8a7a6a'/><path d='M8,18 H46 V27 H8 Z M78,18 H112 V27 H78 Z' fill='#5ea35a'/><rect x='46' y='22' width='32' height='62' fill='#5cb3ef'/><path d='M53,26 V78 M62,24 V74 M71,26 V80' stroke='#e6f5ff' stroke-width='3.5' stroke-linecap='round'/><ellipse cx='62' cy='86' rx='38' ry='8' fill='#bfe3ff'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>şelale</text></svg>",
+   "aciklama": "Şelale. Suyun yüksekten aşağı döküldüğü yer.",
+   "ek": "{{water}} su, {{fall}} düşmek demek.",
+   "akilda": "şelale",
+   "ornek": "A waterfall is where a river falls from a high point to a lower point.",
+   "ornekTr": "Şelale, nehrin yüksek bir yerden daha alçak bir yere döküldüğü yerdir. (WB s. 43)",
+   "soru": {
+    "soru": "“Düşen su” sözünden hangi kelimeyi kurarız?",
+    "secenekler": [
+     "rainforest",
+     "waterfall",
+     "iceberg"
+    ],
+    "dogru": 1,
+    "ipucu": "Su, {{water}} demek.",
+    "aciklama": "{{water}} + {{fall}} = {{waterfall}}: şelale. (WB s. 43)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "iceberg",
+   "tr": "buzdağı",
+   "ornek": "You only find icebergs in very cold places like the Arctic.",
+   "ornekTr": "Buzdağlarını yalnızca Arktik gibi çok soğuk yerlerde bulursun. (WB s. 43)"
+  },
+  {
+   "en": "rainforest",
+   "tr": "yağmur ormanı",
+   "ornek": "A rainforest is a hot place with trees and lots of animals.",
+   "ornekTr": "Yağmur ormanı, ağaçları ve çok sayıda hayvanı olan sıcak bir yerdir. (WB s. 43)"
+  },
+  {
+   "en": "volcano",
+   "tr": "yanardağ",
+   "ornek": "A volcano is a mountain with a hole at the top.",
+   "ornekTr": "Yanardağ, tepesinde delik olan bir dağdır. (WB s. 43)"
+  },
+  {
+   "en": "river",
+   "tr": "nehir"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "Bears sometimes live in a cave.",
+   "tr": "Ayılar bazen mağarada yaşar. (SB s. 122)"
+  },
+  {
+   "en": "You can find fish in a stream.",
+   "tr": "Derede balık bulabilirsin. (SB s. 122)"
+  },
+  {
+   "en": "A volcano is a mountain with a hole at the top.",
+   "tr": "Yanardağ, tepesinde delik olan bir dağdır. (WB s. 43)"
+  },
+  {
+   "en": "A rainforest is a hot place with trees and lots of animals.",
+   "tr": "Yağmur ormanı, ağaçları ve çok sayıda hayvanı olan sıcak bir yerdir. (WB s. 43)"
+  },
+  {
+   "en": "You can find seabirds, seals and crabs on the coast.",
+   "tr": "Kıyıda deniz kuşları, foklar ve yengeçler bulabilirsin. (SB s. 122)"
+  }
+ ],
+ "resimEslestir": true,
+ "akildaKalsin": [
+  "{{coast}} kıyı · {{bay}} koy, körfez.",
+  "{{cliff}} uçurum · {{cave}} mağara.",
+  "{{valley}}: dağların arasındaki alçak yer.",
+  "{{stream}} dere · {{waterfall}} şelale.",
+  "{{iceberg}} buzdağı · {{rainforest}} yağmur ormanı.",
+  "{{volcano}}: yanardağ."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "volcano",
+    "bay",
+    "valley"
+   ],
+   "dogru": 2,
+   "ipucu": "İki kelime aynı harfle başlıyor; sonlarını dinle. Yavaş dinle düğmesini dene.",
+   "aciklama": "Duyduğun kelime {{valley}}: vadi.",
+   "kavram": "valley",
+   "dinle": "valley"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "We walked along the coast.",
+    "We walked along the stream.",
+    "We walked to the cave."
+   ],
+   "dogru": 0,
+   "ipucu": "Son kelimeye dikkat et.",
+   "aciklama": "Duyduğun cümle {{We walked along the coast.}} Kıyı boyunca yürüdük. (cümle bizim)",
+   "kavram": "coast",
+   "dinle": "We walked along the coast."
+  },
+  {
+   "soru": "Hep sıcak, çok yağmurlu, hayvanlarla dolu bir orman. Bu hangisi?",
+   "secenekler": [
+    "iceberg",
+    "rainforest",
+    "valley"
+   ],
+   "dogru": 1,
+   "ipucu": "Kelimeyi ikiye böl. İkinci parçası “orman” demek mi?",
+   "aciklama": "{{rain}} yağmur, {{forest}} orman: {{rainforest}}. (WB s. 43)"
+  },
+  {
+   "soru": "Kaptan soğuk denizde yavaş gidiyor. Suda dev buz parçaları var. Neye çarpmak istemiyor?",
+   "secenekler": [
+    "a waterfall",
+    "a volcano",
+    "an iceberg"
+   ],
+   "dogru": 2,
+   "ipucu": "Hangisi denizde yüzer?",
+   "aciklama": "{{iceberg}}: denizde yüzen büyük buz parçası. (SB s. 132; örnek bizim)"
+  },
+  {
+   "soru": "{{The ____ is very small. We can jump over it.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "stream",
+    "bay",
+    "valley"
+   ],
+   "dogru": 0,
+   "ipucu": "Hangisinin üstünden atlayabilirsin?",
+   "aciklama": "{{stream}}, küçük bir akarsudur; üstünden atlanabilir. (WB s. 43; cümle bizim)",
+   "kavram": "stream"
+  },
+  {
+   "soru": "{{There is smoke at the top of the mountain, and it's very hot.}} Bu dağ hangisi?",
+   "secenekler": [
+    "a cliff",
+    "a volcano",
+    "a cave"
+   ],
+   "dogru": 1,
+   "ipucu": "Dağın tepesinden ne çıkıyor?",
+   "aciklama": "{{volcano}}: yanardağ. Tepesinden bazen gaz ve sıcak sıvılar çıkar. (WB s. 43; cümle bizim)"
+  },
+  {
+   "soru": "Bu köy nerede?",
+   "secenekler": [
+    "on an island",
+    "on the coast",
+    "in a valley"
+   ],
+   "dogru": 2,
+   "ipucu": "Köyün sağında ve solunda ne var?",
+   "aciklama": "Köy iki dağın arasında: {{in a valley}}, vadide. (metin bizim)",
+   "kavram": "valley",
+   "metinBaslik": "Our Holiday",
+   "metin": [
+    "{{We are on holiday in a small village.}}",
+    "{{There is a high mountain on the left and another one on the right.}}",
+    "{{A river goes through the village.}}",
+    "{{We swim there every morning.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "{{mountain}} dağ demek. Bu kelimeyi ara.",
+   "serit": "Köyün etrafında olan şey",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Köyün bulunduğu yeri istiyor.",
+     "Anahtar kelime: nerede.",
+     "Kanıt: Köyün sağını ve solunu anlatan cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Orada iki yanda dağ olur mu?"
+    ]
+   }
+  },
+  {
+   "soru": "Yağmur başlayınca Mert nereye sığındı?",
+   "secenekler": [
+    "in a cave",
+    "on the beach",
+    "on a cliff"
+   ],
+   "dogru": 0,
+   "ipucu": "{{hole}} delik, {{rocks}} kayalar demek.",
+   "aciklama": "Kayaların içindeki büyük, karanlık boşluk mağaradır: {{cave}}. (metin bizim)",
+   "kavram": "cave",
+   "metinBaslik": "Mert and the Rain",
+   "metin": [
+    "{{Mert was on the beach.}}",
+    "{{Suddenly, it started to rain.}}",
+    "{{He saw a big, dark hole in the rocks and went in.}}",
+    "{{After an hour, the rain stopped.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Mert'in içeri girdiğini söyleyen cümleyi ara.",
+   "serit": "Mert'in yağmurda girdiği yer",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Mert'in sığındığı yeri istiyor, ilk bulunduğu yeri değil.",
+     "Anahtar kelime: {{went in}}, içeri girdi.",
+     "Kanıt: Yağmur başlayınca nereye girdiğini söyleyen cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Burası karanlık ve kapalı mı?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "bay": {
+    "ek": "Yukarıdan bakınca yarım aya benzer.",
+    "ornekTr": "Zamanım olsaydı koya bir gezi yapardım."
+   },
+   "coast": {
+    "ek": "{{on the coast}}: kıyıda. {{along the coast}}: kıyı boyunca.",
+    "ornekTr": "Kıyıda deniz kuşları, foklar ve yengeçler bulabilirsin."
+   },
+   "cliff": {
+    "ek": "Çoğu zaman denizin yanındadır. Kenarında durmak tehlikelidir.",
+    "ornekTr": "{{cliff}}, dik ve yüksek bir kayalıktır; genellikle denize yakındır.",
+    "ara": {
+     "yer": "a",
+     "soru": "Hangi cümlede dik bir yerden söz ediliyor? Dokun.",
+     "cumle": "{The garden is flat and green.} {+Don't fall, the sea is far below us!} {The sand is warm.}"
+    }
+   },
+   "cave": {
+    "ornekTr": "Ayılar bazen mağarada yaşar.",
+    "ara": {
+     "yer": "a",
+     "soru": "Mağarada olan hangisi? Dokun.",
+     "cumle": "{The fish} is in the river, {the bird} is in a tree, and {+the bear} is deep inside the mountain."
+    }
+   },
+   "valley": {
+    "ek": "Çoğu zaman dibinden bir nehir geçer.",
+    "ornekTr": "Yaşadığım yerin yakınındaki vadide kelebekler var."
+   },
+   "stream": {
+    "ek": "{{river}} nehir demek. {{stream}} ondan daha küçüktür.",
+    "ornekTr": "Derede balık bulabilirsin."
+   },
+   "waterfall": {
+    "ornekTr": "Şelale, nehrin yüksek bir yerden daha alçak bir yere döküldüğü yerdir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Yüksekten dökülen su hangi cümlede? Dokun.",
+     "cumle": "{The lake is very quiet.} {+The river drops from the high rocks.} {The boat is small.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "{{cliff}} {uçurum|vadi} · {{cave}} mağara."
+   },
+   {
+    "i": 3,
+    "c": "{{stream}} {dere|kıyı} · {{waterfall}} şelale."
+   }
+  ]
+ }
+}

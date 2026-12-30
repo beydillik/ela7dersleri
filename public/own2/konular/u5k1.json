@@ -1,0 +1,378 @@
+{
+ "id": "u5k1",
+ "unite": "Unit 5: Save our planet!",
+ "baslik": "Planet Earth 1: pollution, waste, energy",
+ "sayfalar": "SB s. 59, 61, 63, 132 · WB s. 40, 46",
+ "giris": "Dünyamızın sorunlarını anlatan 6 söz öğreneceğiz. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "the environment",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(26 28) scale(0.9)'><path d='M0,-14 V-22' transform='rotate(0)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(45)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(90)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(135)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(180)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(225)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(270)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(315)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><circle r='9' fill='#ffd166' stroke='#e0a52a' stroke-width='1.5'/></g><g transform='translate(38 88) scale(1)'><g transform='translate(0 0) scale(0.95)'><rect x='-5' y='-26' width='10' height='26' fill='#8a5a2e'/><circle cy='-42' r='22' fill='#3fa35f' stroke='#1b2340' stroke-width='1.6'/><circle cx='-14' cy='-32' r='12' fill='#3fa35f'/><circle cx='14' cy='-32' r='12' fill='#3fa35f'/></g></g><g transform='translate(66 88) scale(1)'><g transform='translate(0 0) scale(0.7)'><rect x='-5' y='-26' width='10' height='26' fill='#8a5a2e'/><circle cy='-42' r='22' fill='#3fa35f' stroke='#1b2340' stroke-width='1.6'/><circle cx='-14' cy='-32' r='12' fill='#3fa35f'/><circle cx='14' cy='-32' r='12' fill='#3fa35f'/></g></g><path d='M8,84 q9,-7 18,0 t18,0 t18,0 t18,0 t18,0 t14,0 V92 H8 Z' fill='#3f8fd0'/><g transform='translate(94 90) scale(1)'><g transform='translate(0 0) scale(0.6)'><path d='M-14,0 Q0,-14 16,0 Q0,14 -14,0 Z M-12,0 L-24,-9 V9 Z' fill='#ff9f5a' stroke='#1b2340' stroke-width='1.6'/><circle cx='8' cy='-2' r='2' fill='#1b2340'/></g></g><g transform='translate(84 30) scale(0.5)'><path d='M-34,14 Q-52,12 -47,-4 Q-44,-17 -28,-14 Q-20,-33 2,-28 Q19,-31 25,-14 Q46,-16 46,1 Q46,14 31,14 Z' fill='#f4f7ff' stroke='#9fb0d8' stroke-width='1.5'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>çevre</text></svg>",
+   "aciklama": "Çevre. Etrafımızdaki hava, su, toprak ve canlılar, hepsi birden.",
+   "ek": "{{protect the environment}}: çevreyi korumak.",
+   "akilda": "çevre",
+   "ornek": "Cycling or walking is better for the environment than travelling by car.",
+   "ornekTr": "Bisiklete binmek ya da yürümek, çevre için arabayla gitmekten daha iyidir. (WB s. 40)",
+   "soru": {
+    "soru": "Hava, su, toprak ve canlılar. Hepsine birden ne denir?",
+    "secenekler": [
+     "waste",
+     "the environment",
+     "energy"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "{{the environment}}: çevre. (SB s. 59)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "pollution",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(58 92) scale(1)'><path d='M-34,0 V-28 L-18,-40 V-28 L-2,-40 V-28 H34 V0 Z' fill='#9aa4b8' stroke='#1b2340' stroke-width='1.6'/><rect x='16' y='-58' width='11' height='32' fill='#b8434e' stroke='#1b2340' stroke-width='1.6'/><path d='M22,-62 q-12,-8 0,-16 q14,-4 6,-16' stroke='#7b8296' stroke-width='9' fill='none' stroke-linecap='round'/><rect x='-22' y='-16' width='10' height='9' fill='#ffd166'/><rect x='0' y='-16' width='10' height='9' fill='#ffd166'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kirlilik</text></svg>",
+   "aciklama": "Kirlilik. Havanın, suyun ya da toprağın kirlenmesi.",
+   "ek": "{{air pollution}}: hava kirliliği. {{reduce pollution}}: kirliliği azaltmak.",
+   "akilda": "kirlilik",
+   "ornek": "Traffic causes a lot of air pollution in cities.",
+   "ornekTr": "Trafik, şehirlerde çok fazla hava kirliliğine yol açar. (WB s. 40)",
+   "soru": {
+    "soru": "Bacadan çıkan kara duman havayı kirletiyor. Buna ne denir?",
+    "secenekler": [
+     "air pollution",
+     "energy",
+     "the environment"
+    ],
+    "dogru": 0,
+    "ipucu": "Havanın kirlenmesini anlatan sözü ara.",
+    "aciklama": "{{air pollution}}: hava kirliliği. (WB s. 40)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "waste",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 90) scale(1.25)'><path d='M-20,-34 H20 L16,0 H-16 Z' fill='#5c6aa0' stroke='#1b2340' stroke-width='1.6'/><path d='M-24,-36 H24' stroke='#c9d3f2' stroke-width='5' stroke-linecap='round'/><path d='M-8,-28 L-6,-6 M8,-28 L6,-6' stroke='#c9d3f2' stroke-width='3'/><path d='M-12,-40 l-4,-14 h9 l2,14 Z' fill='#8fd0ff' stroke='#1b2340' stroke-width='1.6'/><path d='M2,-40 l3,-13 l13,4 l-3,9 Z' fill='#fff' stroke='#1b2340' stroke-width='1.6'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>atık, çöp</text></svg>",
+   "aciklama": "Atık, çöp. Kullanıp attığımız şeyler.",
+   "ek": "{{produce waste}}: atık üretmek. {{plastic waste}}: plastik atık.",
+   "akilda": "atık, çöp",
+   "ornek": "Every year, we put lots of plastic waste into our seas and oceans.",
+   "ornekTr": "Her yıl denizlerimize ve okyanuslarımıza çok fazla plastik atık bırakıyoruz. (WB s. 40)",
+   "soru": {
+    "soru": "Boş şişe, eski kâğıt, yemek artığı. Hepsine ne denir?",
+    "secenekler": [
+     "energy",
+     "carbon dioxide",
+     "waste"
+    ],
+    "dogru": 2,
+    "ipucu": "Bunları çöp kutusuna atarız.",
+    "aciklama": "{{waste}}: atık, çöp. (SB s. 59)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "climate change",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(46 54) scale(1)'><g transform='scale(0.9)'><circle r='30' fill='#4aa3e0' stroke='#1b2340' stroke-width='1.6'/><path d='M-22,-16 Q-8,-28 0,-18 Q2,-8 -8,-6 Q-6,4 -14,8 Q-24,2 -22,-16 Z M8,-22 Q22,-18 26,-6 Q18,2 10,-4 Q4,-12 8,-22 Z M4,8 Q16,4 18,14 Q12,26 4,24 Q-2,16 4,8 Z' fill='#4fb06a'/></g></g><rect x='86' y='18' width='13' height='56' rx='6.5' fill='#fff'/><circle cx='92.5' cy='80' r='11' fill='#e0565b'/><path d='M92.5,78 V34' stroke='#e0565b' stroke-width='7' stroke-linecap='round'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>iklim değişikliği</text></svg>",
+   "aciklama": "İklim değişikliği. Dünya'daki havanın yıllar içinde değişmesi.",
+   "ek": "{{climate}} iklim, {{change}} değişiklik demek. Kutuplardaki buzlar bu yüzden eriyor. (SB s. 61)",
+   "akilda": "iklim değişikliği",
+   "ornek": "Climate change causes hotter weather around the world.",
+   "ornekTr": "İklim değişikliği, dünyanın her yerinde havanın daha sıcak olmasına yol açar. (WB s. 40)",
+   "soru": {
+    "soru": "Kutuplardaki buzların erimesine ne yol açıyor?",
+    "secenekler": [
+     "the environment",
+     "climate change",
+     "waste"
+    ],
+    "dogru": 1,
+    "ipucu": "Buzlardan söz eden cümleyi hatırla.",
+    "aciklama": "{{climate change}}: iklim değişikliği. (SB s. 61)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "carbon dioxide",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(46 86) scale(1.05)'><path d='M-34,-8 V-18 Q-34,-21 -30,-21 L-22,-22 L-14,-34 H10 L20,-22 L31,-19 Q34,-18 34,-14 V-8 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1.3'/><path d='M-17,-22 L-11,-31 H-2 V-22 Z M2,-22 V-31 H8 L15,-22 Z' fill='#cfe6ff' stroke='#1b2340' stroke-width='.8'/><circle cx='-19' cy='-7' r='7' fill='#2d2d3a'/><circle cx='-19' cy='-7' r='3' fill='#c9d3f2'/><circle cx='19' cy='-7' r='7' fill='#2d2d3a'/><circle cx='19' cy='-7' r='3' fill='#c9d3f2'/></g><g transform='translate(84 40) scale(0.78)'><path d='M-34,14 Q-52,12 -47,-4 Q-44,-17 -28,-14 Q-20,-33 2,-28 Q19,-31 25,-14 Q46,-16 46,1 Q46,14 31,14 Z' fill='#aab3c8' stroke='#9fb0d8' stroke-width='1.5'/></g><text x='84' y='45' text-anchor='middle' fill='#1b2340' font-size='19' font-weight='700'>CO₂</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>karbondioksit</text></svg>",
+   "aciklama": "Karbondioksit. Arabalar çok üretir; bir gazdır.",
+   "ek": "Fazlası, dünyanın ısınmasına yol açar. (WB s. 46)",
+   "akilda": "karbondioksit gazı",
+   "ornek": "Too much carbon dioxide causes global warming.",
+   "ornekTr": "Çok fazla karbondioksit, küresel ısınmaya yol açar. (WB s. 46)",
+   "soru": {
+    "soru": "Arabanın egzozundan hangisi çıkar?",
+    "secenekler": [
+     "carbon dioxide",
+     "climate change",
+     "the environment"
+    ],
+    "dogru": 0,
+    "ipucu": "Bir gazın adını ara.",
+    "aciklama": "Arabalar {{carbon dioxide}} üretir. (SB s. 63)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "energy",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 88) scale(1.4)'><circle cy='-26' r='26' fill='#ffe58a' fill-opacity='.35'/><path d='M-8,-10 Q-17,-18 -16,-28 A16,16 0 0 1 16,-28 Q17,-18 8,-10 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><rect x='-8' y='-10' width='16' height='10' rx='3' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.6'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>enerji</text></svg>",
+   "aciklama": "Enerji. Lambayı, telefonu, arabayı çalıştıran güç.",
+   "ek": "{{save energy}}: enerji tasarrufu yapmak. {{use energy}}: enerji kullanmak.",
+   "akilda": "enerji",
+   "ornek": "I try to save energy at home.",
+   "ornekTr": "Evde enerji tasarrufu yapmaya çalışırım. (WB s. 40)",
+   "soru": {
+    "soru": "Televizyon çalışırken neyi kullanır?",
+    "secenekler": [
+     "waste",
+     "pollution",
+     "energy"
+    ],
+    "dogru": 2,
+    "ipucu": "Lambayı ve telefonu çalıştıran gücü hatırla.",
+    "aciklama": "{{use energy}}: enerji kullanmak. (WB s. 40)"
+   },
+   "renk": "#c2487f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "reduce",
+   "tr": "azaltmak"
+  },
+  {
+   "en": "produce",
+   "tr": "üretmek"
+  },
+  {
+   "en": "cause",
+   "tr": "yol açmak"
+  },
+  {
+   "en": "recycle",
+   "tr": "geri dönüştürmek"
+  },
+  {
+   "en": "global warming",
+   "tr": "küresel ısınma"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "Traffic causes a lot of air pollution in cities.",
+   "tr": "Trafik, şehirlerde çok fazla hava kirliliğine yol açar. (WB s. 40)"
+  },
+  {
+   "en": "Climate change causes hotter weather around the world.",
+   "tr": "İklim değişikliği, dünyanın her yerinde havanın daha sıcak olmasına yol açar. (WB s. 40)"
+  },
+  {
+   "en": "Too much carbon dioxide causes global warming.",
+   "tr": "Çok fazla karbondioksit, küresel ısınmaya yol açar. (WB s. 46)"
+  },
+  {
+   "en": "I try to save energy at home.",
+   "tr": "Evde enerji tasarrufu yapmaya çalışırım. (WB s. 40)"
+  },
+  {
+   "en": "Cars are the main cause of air pollution in cities.",
+   "tr": "Şehirlerde hava kirliliğinin ana sebebi arabalardır. (WB s. 46)"
+  }
+ ],
+ "resimEslestir": true,
+ "akildaKalsin": [
+  "{{pollution}} kirlilik · {{waste}} atık, çöp.",
+  "{{climate change}}: iklim değişikliği.",
+  "{{reduce pollution}}: kirliliği azaltmak.",
+  "{{produce waste}}: atık üretmek.",
+  "{{save energy}}: enerji tasarrufu yapmak."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "carbon dioxide",
+    "climate change",
+    "the environment"
+   ],
+   "dogru": 1,
+   "ipucu": "İki kelimenin de baş harfi aynı. Yavaş dinle düğmesini dene.",
+   "aciklama": "Duyduğun kelime {{climate change}}: iklim değişikliği.",
+   "kavram": "climate change",
+   "dinle": "climate change"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "We want to reduce waste.",
+    "We want to produce energy.",
+    "We want to reduce pollution."
+   ],
+   "dogru": 2,
+   "ipucu": "Hem fiile hem son kelimeye dikkat et.",
+   "aciklama": "Duyduğun cümle {{We want to reduce pollution.}} Kirliliği azaltmak istiyoruz. (cümle bizim)",
+   "kavram": "pollution",
+   "dinle": "We want to reduce pollution."
+  },
+  {
+   "soru": "Bir fabrikanın kirli suyu göle akıyor. Bu, hangisine örnek?",
+   "secenekler": [
+    "climate change",
+    "pollution",
+    "energy"
+   ],
+   "dogru": 1,
+   "ipucu": "Gölün suyuna ne olduğunu düşün.",
+   "aciklama": "Suyun kirlenmesi de kirliliktir: {{water pollution}}. (SB s. 59; örnek bizim)",
+   "kavram": "pollution"
+  },
+  {
+   "soru": "“Çok çöp üretiyoruz” demek istiyorsun. Hangisi doğru?",
+   "secenekler": [
+    "We produce a lot of waste.",
+    "We reduce a lot of waste.",
+    "We produce a lot of energy."
+   ],
+   "dogru": 0,
+   "ipucu": "Önce fiili seç: üretmek mi, azaltmak mı?",
+   "aciklama": "{{produce waste}}: atık üretmek. {{reduce}} azaltmak demek. (SB s. 59; cümle bizim)",
+   "kavram": "waste"
+  },
+  {
+   "soru": "{{Turn off the lights, please. We need to save ____.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "waste",
+    "pollution",
+    "energy"
+   ],
+   "dogru": 2,
+   "ipucu": "Lambalar kapanınca neyi daha az kullanırız?",
+   "aciklama": "Işıkları kapatınca enerji tasarrufu yaparız: {{save energy}}. (WB s. 40; cümle bizim)",
+   "kavram": "energy"
+  },
+  {
+   "soru": "Okula nasıl gidersek en az karbondioksit çıkar?",
+   "secenekler": [
+    "by bike",
+    "by car",
+    "by bus"
+   ],
+   "dogru": 0,
+   "ipucu": "Hangisinin motoru yok?",
+   "aciklama": "Bisikletin motoru yoktur, {{carbon dioxide}} çıkarmaz. (WB s. 40; örnek bizim)",
+   "kavram": "carbon dioxide"
+  },
+  {
+   "soru": "Kulüp pazartesi günleri bahçeden ne topluyor?",
+   "secenekler": [
+    "flowers",
+    "energy",
+    "waste"
+   ],
+   "dogru": 2,
+   "ipucu": "Pazartesi ve cuma işlerini karıştırma. Pazartesi ne topluyorlar?",
+   "aciklama": "{{old paper and plastic}}, yani eski kâğıt ve plastik, atıktır: {{waste}}. (metin bizim)",
+   "kavram": "waste",
+   "metinBaslik": "The Green Club",
+   "metin": [
+    "{{We have a green club at school.}}",
+    "{{On Mondays, we pick up old paper and plastic in the garden.}}",
+    "{{On Fridays, we plant flowers.}}",
+    "{{Everyone in the school can join us.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Pazartesi gününün geçtiği cümleyi ara.",
+   "serit": "Pazartesi günü toplanan şey",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Bahçeden toplanan şeyi istiyor.",
+     "Anahtar kelime: {{Mondays}}, pazartesi günleri.",
+     "Kanıt: Pazartesi yapılan işi anlatan cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu, kâğıt ve plastik için söylenir mi?"
+    ]
+   }
+  },
+  {
+   "soru": "Mert'in yaşadığı yerdeki sorun hangisi?",
+   "secenekler": [
+    "air pollution",
+    "plastic waste",
+    "cold weather"
+   ],
+   "dogru": 0,
+   "ipucu": "Mert'in şehrinde hava nasıl?",
+   "aciklama": "Mert'in şehrinde hava kirli: {{air pollution}}. (metin bizim)",
+   "kavram": "pollution",
+   "metinBaslik": "The City and the Village",
+   "metin": [
+    "{{Mert lives in a big city.}}",
+    "{{There are a lot of cars there, and the air is dirty.}}",
+    "{{His cousin lives in a small village.}}",
+    "{{People walk to work there, and the air is clean.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "{{dirty}} kirli demek. Bu kelimeyi ara.",
+   "serit": "Mert'in yaşadığı yerdeki sorun",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Mert'in şehrindeki sorunu istiyor, köydekini değil.",
+     "Anahtar kelime: {{big city}}, büyük şehir.",
+     "Kanıt: Şehrin havasını anlatan cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin bundan söz ediyor mu?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "the environment": {
+    "ornekTr": "Bisiklete binmek ya da yürümek, çevre için arabayla gitmekten daha iyidir."
+   },
+   "pollution": {
+    "ornekTr": "Trafik, şehirlerde çok fazla hava kirliliğine yol açar.",
+    "ara": {
+     "yer": "a",
+     "soru": "Kirlilik hangi cümlede anlatılıyor? Dokun.",
+     "cumle": "{The sky is blue today.} {+There is oil all over the river.} {We walk to school.}"
+    }
+   },
+   "waste": {
+    "ornekTr": "Her yıl denizlerimize ve okyanuslarımıza çok fazla plastik atık bırakıyoruz."
+   },
+   "climate change": {
+    "ek": "{{climate}} iklim, {{change}} değişiklik demek. Kutuplardaki buzlar bu yüzden eriyor.",
+    "ornekTr": "İklim değişikliği, dünyanın her yerinde havanın daha sıcak olmasına yol açar.",
+    "ara": {
+     "yer": "a",
+     "soru": "İklimin değiştiğini hangi cümle gösteriyor? Dokun.",
+     "cumle": "{+Our winters are warmer than thirty years ago.} {It's raining in the park now.} {I like cold drinks in summer.}"
+    }
+   },
+   "carbon dioxide": {
+    "ek": "Fazlası, dünyanın ısınmasına yol açar.",
+    "ornekTr": "Çok fazla karbondioksit, küresel ısınmaya yol açar."
+   },
+   "energy": {
+    "ornekTr": "Evde enerji tasarrufu yapmaya çalışırım.",
+    "ara": {
+     "yer": "a",
+     "soru": "En az enerjiyi kim harcıyor? Dokun.",
+     "cumle": "{Mert} watches TV all day, {Ece} never turns off the lights, and {+Selin} reads by the window."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "{{pollution}} {kirlilik|çevre} · {{waste}} atık, çöp."
+   },
+   {
+    "i": 4,
+    "c": "{{{save|cause} energy}}: enerji tasarrufu yapmak."
+   }
+  ]
+ }
+}
