@@ -436,3 +436,13 @@ def h_ortanca():
     s += yazi(228, 130, "9 − 2 = 7", 11, C["kirmizi"], 600) + yazi(228, 146, "açıklık = 7", 13, C["kirmizi"], 700)
     s += f"<rect x='300' y='30' width='130' height='108' rx='10' fill='{C['neg']}' fill-opacity='.18' stroke='{C['neg']}' stroke-width='1.5'/>" + "".join(yazi(365, 54 + i * 19, t, 12, r, 700) for i, (t, r) in enumerate((("Ortada iki sayı", C["neg"]), ("varsa:", C["neg"]), ("topla, 2'ye böl", C["yazi"]), ("3 ve 4 →", C["soluk"]), ("7 : 2 = 3,5", C["yazi"]))))
     return svg(440, 158, s, "Sırala, ortadaki ortanca, en çok tekrar eden tepe değer, en büyük eksi en küçük açıklık")
+
+
+def h_evren():
+    kisi = lambda x, y, r: f"<circle cx='{x}' cy='{y - 9}' r='5.5' fill='{r}'/><path d='M{x - 8} {y + 9} q0 -12 8 -12 q8 0 8 12 z' fill='{r}'/>"
+    s = f"<rect x='16' y='14' width='236' height='116' rx='14' fill='{C['mor']}' fill-opacity='.16' stroke='{C['mor']}' stroke-width='2.5'/>"
+    for i in range(24):
+        x, y = 42 + (i % 8) * 26, 42 + (i // 8) * 34; sec = i in (2, 13, 19)
+        s += kisi(x, y, C["pos"] if sec else C["soluk"]) + (f"<circle cx='{x}' cy='{y - 1}' r='15' fill='none' stroke='{C['pos']}' stroke-width='2.5'/>" if sec else "")
+    s += yazi(346, 46, "Evren: hepsi", 16, C["mor"], 700) + yazi(346, 66, "24 kişi", 12) + yazi(346, 100, "Örneklem: seçilenler", 15, C["pos"], 700) + yazi(346, 120, "3 kişi", 12)
+    return svg(440, 144, s, "24 kişilik grubun hepsi evren, seçilen 3 kişi örneklem")

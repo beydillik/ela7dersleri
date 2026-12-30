@@ -144,3 +144,4 @@ Kemal taslakta Fen u3k1 testini denedi: son 2 soru (metinli) hâlâ "sorunun kal
 - İkiz yalnız `oncelik: 3` (ya da önceliksiz) soruda zorunlu.
 - **`cevapSvg`** (madde): çizim isteyen soruda örnek çizim; kontrol ekranında ve çalışma kâğıdının cevap anahtarında.
 - **Anahtar kökünde `#`** = sayı sınırı: `"#20"` 200'de, `"#2"` 2,5'te bulunmaz (`yzKok` = `kok_bul`). Eşleştirme artık kıvrık kesmeyi (’) ve ondalık noktayı (0.5) da tanır. Karar kökleri yalın ad olmasın ("2. oda" değil "2. odaya", "2. oda, ç"): öğrenci satırları etiketlerken kendiliğinden puan alıyordu.
+- **Ek soru:** `mebSorular` içinde `ek: True` + `etiket: "Ek Soru 1"` (`no` yok) = MEB'de olmayan, bizim yazdığımız soru; MEB kapsamı sayısına girmez, notta "biz yazdık" denir (`yzAdi`). d1y2: Ek Soru 1 kaplama problemi (MAT.7.4.6), Ek Soru 2 evren ve örneklem (MAT.7.6.1; küçük kart + 18 sn'lik animasyon).

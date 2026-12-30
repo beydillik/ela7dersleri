@@ -273,5 +273,25 @@ G2.de("Şimdi sıra sende.", kapa=["y-cevap", "y-ms", "y-ns", "y-sap", "y-mu", "
 G2 = G2.bitir("İki koşucunun ortalama süreleri aynı. Birincinin açıklığı 12, ikincinin açıklığı 3. Hangisi daha istikrarlı?", ["Birinci koşucu", "İkinci koşucu"], 1, "Az dağılan mı, çok dağılan mı istikrarlıydı? O cümleyi hatırla.",
               ara={"sonra": 2, "soru": "Sayıları daha dağınık olan kim? Dokun.", "hedef": "naz", "dokun": ["naz", "mert"], "gizle": ["y-mu", "y-nu"]})
 
+# ================= H. Evren ve örneklem (küçük ek kart) =================
+def kisi(x, y, renk, k=1.0):
+    return f"<g transform='translate({x:.0f} {y:.0f}) scale({k})'><circle cx='0' cy='-13' r='6.5' fill='#ffd7b0'/><path d='M-9 9 q0 -14 9 -14 q9 0 9 14 z' fill='{renk}'/></g>"
+SINIF = [("5", "#8fc1ff"), ("6", "#7be0b0"), ("7", "#ffb3c7"), ("8", "#d6b6ff")]
+SEC = {0: (1, 5), 1: (3, 6), 2: (0, 4), 3: (2, 7)}
+okul = "".join(yazi(None, 40, 118 + r * 44, f"{n}. sınıf", c, 13) + "".join(kisi(86 + i * 34, 118 + r * 44, c) for i in range(8)) for r, (n, c) in enumerate(SINIF))
+halka = "".join(f"<circle cx='{86 + i * 34}' cy='{112 + r * 44}' r='19' fill='none' stroke='{SARI}' stroke-width='3.5'/>" for r in SEC for i in SEC[r])
+H1 = Sahne("Hepsi mi, seçilenler mi?", "Evren bütün grup, örneklem seçilen küçük grup",
+           grup("okul", okul, cls="")
+           + f"<rect id='evren' class='iz-gizli' x='10' y='84' width='332' height='190' rx='16' fill='#ffffff' fill-opacity='0' stroke='{YESIL}' stroke-width='4'/>"
+           + grup("ornek", halka, cls="iz-gizli")
+           + kutucuk("y-ev", 30, 22, 292, 40, "Evren: hepsi", YESIL, 19) + kutucuk("y-or", 30, 22, 292, 40, "Örneklem: seçilenler", SARI, 19))
+H1.de("Okuldaki öğrencilerin en sevdiği oyunu merak ediyorum.", git=(366, 60), vurgu=["okul"])
+H1.de("Merak ettiğim grubun hepsine evren denir.", ac=["evren", "y-ev"], git=(366, 150), vurgu=["y-ev"])
+H1.de("Herkese sormak zor. Her sınıftan birkaç kişi seçiyorum. Seçtiklerime örneklem denir.", kapa=["y-ev"], ac=["ornek", "y-or"], zip=[(366, 118), (366, 162), (366, 206), (366, 250)], vurgu=["ornek", "y-or"])
+H1.de("Akılda kalsın: Evren hepsi, örneklem seçilenler.", git=(366, 90), vurgu=["evren", "ornek"])
+H1.de("Şimdi sıra sende.", kapa=["evren", "ornek", "y-or"], git=PB)
+H1 = H1.bitir("Bir sitede 90 aile var. 12 aile seçip onlara sorduk. Seçtiğimiz 12 aileye ne denir?", ["Evren", "Örneklem"], 1, "Herkese sormak zor olduğunda ne yaptığımı söyleyen cümleyi hatırla.",
+              ara={"sonra": 2, "soru": "Evreni gösteren çizgi hangisi? Dokun.", "hedef": "evren", "dokun": ["evren", "ornek"], "gizle": ["y-or"], "yanlis": "Evren grubun hepsidir: yeşil çerçevenin içi."})
+
 IZLE = {"baslik": "Pisi ile yazılıya hatırla", "yazili": True,
-        "bolumler": [A1, A2, C1, E1s, D1, D2, E2s, F1, F2, G1, G2]}
+        "bolumler": [A1, A2, C1, E1s, D1, D2, E2s, F1, F2, G1, G2, H1]}

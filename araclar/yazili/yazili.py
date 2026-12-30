@@ -160,6 +160,7 @@ class Yazili:
                 if c not in konular: h.append(f"{k['kod']}: konu yok {c}")
         ids = set()
         for q in d["mebSorular"]:
+            if bool(q.get("ek")) != bool(q.get("etiket")) or (not q.get("ek") and not q.get("no")): h.append(q["id"] + ": no ya da (ek + etiket) gerekli")   # ek: MEB dışı, bizim yazdığımız soru
             if q["id"] in ids: h.append("id tekrar " + q["id"])
             ids.add(q["id"]); self._soru(q, q["id"], h)
             if len(q.get("ikizler", [])) < 1 and not d.get("ikizsiz") and q.get("oncelik", 3) == 3: h.append(q["id"] + ": ikiz yok")
@@ -195,7 +196,7 @@ class Yazili:
         if d.get("dagilim") and not d.get("soruBaslik"):
             if not isinstance(d.get("mebToplam"), int): h.append("mebToplam yok (MEB dokümanındaki soru sayısı) ve mebHaric listesi")
             else:
-                dahil = [q.get("no") for q in d["mebSorular"]]; haric = [x.get("no") for x in d.get("mebHaric", [])]
+                dahil = [q.get("no") for q in d["mebSorular"] if not q.get("ek")]; haric = [x.get("no") for x in d.get("mebHaric", [])]
                 # mebAyrilan (Kemal, 30 Aralık 2026: "az ama öz"): senaryoya giren ama bilerek konmayan sorular [{no, kazanim, neden}]; sitede numarası ve nedeniyle görünür
                 ayr = [x.get("no") for x in d.get("mebAyrilan", [])]
                 if any(not x.get("kazanim") or not x.get("neden") for x in d.get("mebAyrilan", [])): h.append("mebAyrilan: kazanim ve neden gerekli")
@@ -235,7 +236,7 @@ class Yazili:
         print(f"basamaklı madde {len(bm)} | parça {sum(len(m['basamak']['parcalar']) for m in bm)} | kısa cevap ort. {round(sum(len(m['kisaCevap']) for m in bm) / max(1, len(bm)))} harf (örnek cevap ort. {round(sum(len(m['cevap']) for m in bm) / max(1, len(bm)))})")
         print("Kuark doğru şık dağılımı (motor karıştırır):", [dag.count(i) for i in range(3)])
         if d.get("mebToplam"):
-            print(f"MEB kapsamı: {d['mebToplam']} soru → sitede {len(d['mebSorular'])}, kenara ayrılan {[x['no'] for x in d.get('mebAyrilan', [])]}, hariç {len(d.get('mebHaric', []))} "
+            print(f"MEB kapsamı: {d['mebToplam']} soru → sitede {sum(1 for q in d['mebSorular'] if not q.get('ek'))} (+{sum(1 for q in d['mebSorular'] if q.get('ek'))} ek), kenara ayrılan {[x['no'] for x in d.get('mebAyrilan', [])]}, hariç {len(d.get('mebHaric', []))} "
                   f"{[(x['no'], x['kazanim']) for x in d.get('mebHaric', [])] if d.get('mebHaric') else ''}".rstrip())
         if h:
             print("HATA:", *h, sep="\n"); raise SystemExit(1)

@@ -46,6 +46,7 @@ def Q(m, tetik, notu, kisa, sec=None, *parcalar):
 
 K2, K4, K5, V = "MAT.7.4.2", "MAT.7.4.4-6", "MAT.7.4.5", "MAT.7.6.1"      # K4: MAT.7.4.4 (1 soru) + MAT.7.4.6 (1 soru) tek konu: ikisi de "taban alanı · yükseklik"
 KA, KH, KD, KO, KG = K2, K4, K5, "MAT.7.6.1-O", "MAT.7.6.1-K"
+KE = "MAT.7.6.1-E"      # küçük ek kart: evren ve örneklem (Kemal, 30 Aralık 2026: MEB dosyasında yok ama kazanımda var)
 AD2 = "Dikdörtgenler prizmasının yüzey alanını yorumlayabilme"
 AD4 = "Dikdörtgenler prizmasının hacim bağıntısını değerlendirebilme (MAT.7.4.4); günlük hayatta yüzey alanı ve hacim problemleri çözebilme (MAT.7.4.6)"
 AD5 = "Hacim ölçme birimleri arasındaki ilişkileri değerlendirebilme"
@@ -54,7 +55,7 @@ ADV = "Kategorik veya nicel (sürekli) veri ile çalışabilme ve veriye dayalı
 Y = Yazili("mat1", "d1y2",
     baslik="1. Dönem 2. Yazılı", ders="Matematik", senaryo="Senaryo 3", sure=40, tarih="2027-01-04", anim="d1y2",
     dagilim={K2: 2, K4: 2, K5: 1, V: 2}, kazanimAd="konu",
-    soruGiris="Bunlar <b>MEB'in yazılıya hazırlık soruları</b>. Önce <b>★★★ Banko</b> olan 5 soruyu öğren: yazılıdaki 7 sorunun 5'i bunlara benzeyebilir. Takılırsan <b>formülü ya da ilk işlemi yaz</b>: o satır da puan getirebilir.",
+    soruGiris="Bunlar <b>MEB'in yazılıya hazırlık soruları</b>; 2 “Ek Soru”yu biz yazdık. Önce <b>★★★ Banko</b> olan 5 soruyu öğren: yazılıdaki 7 sorunun 5'i bunlara benzeyebilir. Takılırsan <b>formülü ya da ilk işlemi yaz</b>: o satır da puan getirebilir.",
     giris="Yazılıda <b>7 soru</b> var: yüzey alanı 2, hacim 2, birimler 1, veri 2. Az ama öz çalışıyoruz: önce <b>5 Banko soru</b>. Onlar tamamsa ★★ olanlara geç. Yazılıda <b>hiçbir soruyu boş bırakma</b>: formülü ya da ilk işlemi yaz.",
     mebToplam=19,
     mebHaric=[{"no": 1, "kazanim": "MAT.7.1.4", "ad": "rasyonel sayılarla işlem problemleri"}, {"no": 2, "kazanim": "MAT.7.1.4", "ad": "rasyonel sayılarla işlem problemleri"},
@@ -64,7 +65,7 @@ Y = Yazili("mat1", "d1y2",
                 {"no": 14, "kazanim": "MAT.7.4.6", "neden": "uzun ve zor; önce buradaki soruları sağlamla."}, {"no": 15, "kazanim": "MAT.7.4.6", "neden": "uzun ve zor; önce buradaki soruları sağlamla."}],
     kapsamDisi=["1. yazılının konuları"],
     puanNotu="Puanlar tahminidir: MEB'in sorularında puan yazmıyor, okul farklı dağıtabilir. Toplam 100.",
-    kaynakNotu="MEB soruları: MEBİ “Yazılıya Hazırlanıyorum”, 1. Dönem 2. Yazılı. Uzun sorular küçük maddelere bölündü, çizimler yeniden yapıldı; cevaplar MEB'in çözümleriyle karşılaştırıldı. Benzer sorular ve prova bizim yazdıklarımız. Kitap sayfaları kartlarda.")
+    kaynakNotu="MEB soruları: MEBİ “Yazılıya Hazırlanıyorum”, 1. Dönem 2. Yazılı. Uzun sorular küçük maddelere bölündü, çizimler yeniden yapıldı; cevaplar MEB'in çözümleriyle karşılaştırıldı. Ek sorular, benzer sorular ve prova bizim yazdıklarımız. Kitap sayfaları kartlarda.")
 
 
 def YUZ(a, b): return [f"{x}{s}{y}" for x, y in ((a, b), (b, a)) for s in ("'e ", "'a ", "'ye ", " ve ", " ile ", " cm ve ", "cm ve ", " cm ile ", "cm x ", "cmx", " cm, ", " · ", "·", " x ", "x", " × ", "×", " e ", " a ", ".", " cm · ", " cm x ", " cm × ", "*")]
@@ -72,7 +73,7 @@ def YUZ(a, b): return [f"{x}{s}{y}" for x, y in ((a, b), (b, a)) for s in ("'e "
 def DEG(ad, v): return [f"#{a}{j}{v}" for a in (ad, ad + "i") for j in (" ", ": ", " = ", "=", ":", " : ")] + ([f"#tepe{j}{v}" for j in (" ", ": ", " = ", "=")] if ad == "tepe değer" else [])   # "tepe değer 2": sayı adın hemen yanında olmalı
 
 # =====================================================================
-# KONULAR (5): Hatırla kartları + boşluklu tekrar
+# KONULAR (5 + küçük ek kart): Hatırla kartları + boşluklu tekrar
 # =====================================================================
 Y.kazanim(kod=KA, ust=K2, ad=AD2, kisa="Yüzey Alanı", soru=2, renk="#d9480f",
     konular=["u2k2", "u2k3"], sayfa="s. 127–131", anim=[0, 1], svg=Z.h_acinim(), izle=[{"konu": "u2k2", "ad": "Prizma ve Açınımı"}],
@@ -163,6 +164,18 @@ Y.kazanim(kod=KG, ust=V, ad=ADV, kisa="Hangisini Seçmeli? Ortalama ve Sapma", s
             {"c": "Sapması büyükse değerler bir çok, bir az olur: {dalgalıdır|istikrarlıdır}.", "s": "s. 182"},
             {"c": "Sınır verilmişse sınırı {geçen|yazan} gün var mı diye bakarım.", "s": "MEB soru 18"},
             {"c": "Cevabım: “B, {çünkü|ama|belki} sapması daha küçük.”", "s": "cevap kalıbı"}])
+
+Y.kazanim(kod=KE, ust=V, ad=ADV, kisa="Evren ve Örneklem", soru=1, soruNot="Kısa ek konu", renk="#0c8599",
+    konular=["u3k2"], sayfa="s. 165", anim=[11], svg=Z.h_evren(), izle=[],
+    maddeler=["<b>Evren:</b> merak ettiğimiz grubun <b>hepsi</b>. (s. 165)",
+              "<b>Örneklem:</b> evreni temsil etsin diye <b>seçtiğimiz</b> küçük grup. (s. 165)",
+              "<b>Takılırsan bunu yaz:</b> “Evren: hepsi. Örneklem: seçilenler.” Sonra sorudaki sayıları ekle."],
+    kelimeler=["evren: hepsi", "örneklem: seçilenler"],
+    hatalar=[{"yanlis": "Örnekleme bütün grubu yazmak.", "dogru": "Bütün grup evrendir. Örneklem yalnız seçilenlerdir."}],
+    tekrar=[{"c": "Merak ettiğimiz grubun hepsine {evren|örneklem} denir.", "s": "s. 165"},
+            {"c": "Seçtiğimiz küçük gruba {örneklem|evren} denir.", "s": "s. 165"},
+            {"c": "Evren örneklemden daha {geniştir|dardır}.", "s": "s. 165"},
+            {"c": "Örneklem evreni {temsil etmelidir|gizlemelidir}.", "s": "s. 165"}])
 
 # =====================================================================
 # CEVAP KALIPLARI
@@ -341,6 +354,30 @@ Y.meb(id="m5", no=5, kazanim=KA, oncelik=1, svg=Z.alti_acinim_svg(),
           ["neden oluşmadığını", "yüzlerin harflerini"], "Harf + neden: uymuyor, üst üste geliyor ya da yan yana.", "1: E yüzü uymaz. 3: A ve F üst üste gelir. 5: B ve D yan yana.",
           ("1, 3 ve 5 olmaz.", "Kareleri az olduğu için olmaz.", "Harfleri kullandın mı? Neden olmadığını yazdın mı?", "MEB her çizim için yüzün harfini ve nedenini istiyor. (MEB çözümü)"),
           P("1. açınımda E yüzünün ölçüsü kutuya", "uymaz", ["renk verir", "eklenir"], k=["uymaz", "uymuyor", "uymad"]), P("3. açınımda A ve F katlanınca", "üst üste gelir", ["ayrı durur", "kaybolur"], k=["üst üste", "aynı yer", "çakış"]), P("5. açınımda eş olan B ve D", "yan yana", ["çok uzak", "çok küçük"], k=["yan yana"]))])
+
+# EK SORULAR (2; bizim yazdıklarımız, MEB sorusu değil): Kemal'in isteği, 30 Aralık 2026. Kısa ve kolay; yüzey alanı problemi (MAT.7.4.6) + evren ve örneklem (MAT.7.6.1).
+Y.meb(id="ek1", ek=True, etiket="Ek Soru 1", kazanim=KA, oncelik=2, svg=Z.kutu_svg("4 dm", "3 dm", "2 dm", g=140, h=70, d=94, etiket="Ayrıtları 4, 3 ve 2 dm olan hediye kutusu"),
+    metin=["Ela, ayrıtları 4 dm, 3 dm ve 2 dm olan bir hediye kutusunun bütün yüzlerini kâğıtla kaplayacak. Kâğıdın 1 dm²si 2 TL'dir."],
+    maddeler=[
+        Q(M("a", "Kutuyu kaplamak için kaç dm² kâğıt gerekir? İşlemlerinizi gösteriniz.", "Kaplama olduğu için yüzey alanı bulunur. 4 · 3 = 12, 4 · 2 = 8, 3 · 2 = 6. Toplam 26. 2 · 26 = 52 dm².", [A("Yüzlerin alanları: 12, 8, 6", "#26", ARTI(12, 8, 6), ARTI(24, 16, 12), "12 + 12", "12+12", "#16", ARTI("4 · 3", "4 · 2", "3 · 2"), ARTI("4·3", "4·2", "3·2"), ARTI("4x3", "4x2", "3x2")), A("Sonuç: 52 dm²", "#52")], "yuzey"),
+          ["kaplamak için"], "Kaplama → yüzey alanı: üç yüzü topla, 2 ile çarp.", "2 · 26 = 52 dm²",
+          ("12 + 8 + 6 = 26 dm²", "4 · 3 · 2 = 24 dm³", "Kutunun kaç yüzü var? Kaçını topladın?", "Kaplama yüzey alanıdır; her yüzden iki tane var: 2 · 26 = 52 dm². (s. 129, 153)"),
+          P("Üç farklı yüz 12, 8 ve 6 dm². Toplamları:", "26", ["20", "18"], k=["#26"]), P("Her yüzden iki tane var. Gereken kâğıt:", "52 dm²", ["28 dm²", "24 dm²"], k=["#52"])),
+        Q(M("b", "Kâğıt için kaç TL ödenir?", "52 · 2 = 104 TL.", [A("Kâğıdı fiyatla çarpma", CARP(52, 2), ARTI(52, 52), "#104"), A("Sonuç: 104 TL", "#104")], "yuzey"),
+          ["kaç TL"], "Bulduğun alanı fiyatla çarp.", "52 · 2 = 104 TL",
+          ("52 TL", "52 + 2 = 54 TL", "1 dm² kâğıt 2 TL. 52 dm² için ne yaparsın?", "Ücret = alan · 1 dm²nin fiyatı. (s. 153)"),
+          P("Kâğıdın alanını 2 TL ile çarpınca:", "104 TL", ["54 TL", "26 TL"], k=["#104"]))])
+
+def GRUP(ad, v): return [f"#{a}{j}{x}" for a in (ad, ad + "i", ad + " ise") for j in (" ", ": ", ":", " : ", " = ", "=", ", ", " - ", "-", "\n", ":\n", ": \n") for x in v]
+Y.meb(id="ek2", ek=True, etiket="Ek Soru 2", kazanim=KE, oncelik=2,
+    metin=["Bir kütüphanenin 800 üyesi var. Üyelerin en sevdiği kitap türü araştırılacak. 800 kişiye sormak zor olduğu için her yaştan toplam 60 üye seçiliyor ve onlara soruluyor."],
+    maddeler=[
+        Q(M("a", "Bu araştırmanın evrenini ve örneklemini yazınız.", "Evren: kütüphanenin 800 üyesinin hepsi. Örneklem: seçilen 60 üye.",
+            [A("Evren: 800 üye", GRUP("evren", ["800", "toplam 800", "bütün", "tüm", "hepsi", "üyelerin hepsi", "üyelerin tama"] + [f"{k} {x}" for k in ("kütüphanenin", "kütüphanedeki", "kütüphaneye", "kütüphane") for x in ("800", "bütün", "tüm", "üye")]), "#800 üye evren", "#800 kişi evren", "#800 üyenin hepsi evren", "hepsi evren"),
+             A("Örneklem: seçilen 60 üye", GRUP("örneklem", ["60", "toplam 60", "seçil", "üyelerden seçil", "her yaştan"]), "#60 üye örneklem", "#60 kişi örneklem", "seçilenler örneklem")]),
+          ["evrenini ve örneklemini"], "Evren: hepsi. Örneklem: seçilenler.", "Evren: 800 üye. Örneklem: seçilen 60 üye.",
+          ("Evren: 800 üye.", "Evren: 60 üye. Örneklem: 800 üye.", "Soru kaç şey istiyor? Hepsi kaç kişi, seçilen kaç kişi?", "Evren merak edilen grubun hepsi, örneklem seçilen küçük gruptur. (s. 165)"),
+          P("Merak edilen grubun hepsi, yani evren =", "800 üye", ["60 üye", "kitaplar"], k=["#800", "bütün", "tüm", "hepsi"]), P("Seçilen küçük grup, yani örneklem =", "60 üye", ["800 üye", "kitap türü"], k=["#60"]))])
 
 # =====================================================================
 # PİSİ'NİN CEVABINI DÜZELT (5; konu başına 1)

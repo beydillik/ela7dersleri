@@ -9097,7 +9097,7 @@
     if (tur === "prova") { const p = D.provalar.find(x => x.id === id), q = p && p.sorular[+a], m = q && q.maddeler.find(x => x.harf === b); return m && { q, m, baslik: `${p.ad} · Soru ${+a + 1}${b}` }; }
     for (const ana of D.mebSorular) {
       const q = tur === "meb" ? (ana.id === id ? ana : null) : (ana.ikizler || []).find(z => z.id === id);
-      if (q) { const m = q.maddeler.find(x => x.harf === a); return m && { q: { ...q, kazanim: q.kazanim || ana.kazanim }, m, ana, baslik: tur === "meb" ? `${yzSoruE()} ${ana.no}${a}` : `${yzSoruE()} ${ana.no} benzeri · ${a}` }; }
+      if (q) { const m = q.maddeler.find(x => x.harf === a); return m && { q: { ...q, kazanim: q.kazanim || ana.kazanim }, m, ana, baslik: tur === "meb" ? `${yzAdi(ana)}${a}` : `${yzAdi(ana)} benzeri · ${a}` }; }
     }
     return null;
   }
@@ -9137,6 +9137,7 @@
   const yzKalipNot = m => m.kalipNot ? `<p class="yz-kalip-not"><b>Soru kelimesi → cevap kalıbı:</b> ${esc(m.kalipNot)}</p>` : "";
   const yzSoruKucuk = () => YZ.d.soruBaslik ? YZ.d.soruBaslik.toLocaleLowerCase("tr") : "MEB soruları";   // cümle içinde
   const yzSoruB = () => YZ.d.soruBaslik || "MEB Soruları", yzSoruE = () => YZ.d.soruEtiket || "MEB Soru";
+  const yzAdi = q => q.etiket || `${yzSoruE()} ${q.no}`;   // ek: true + etiket ("Ek Soru 1"): MEB dokümanında olmayan, bizim sorumuz; MEB kapsamı sayısına girmez
   const yzKazAd = () => YZ.d.kazanimAd || "kazanım";   // Hatırla kartlarının adı (Teknoloji ve Tasarım: "konu")
   const yzIkizVar = () => YZ.d.mebSorular.some(q => (q.ikizler || []).length);
   const yzDefteraDon = () => { const r = allTopics().filter(k => k.hazir && !isDurak(k)), son = store.get(key("son")), t = r.find(k => k.id === son) || r[r.length - 1]; if (t) { S.donus = null; openKonu(t.id, true); } };
@@ -9217,7 +9218,7 @@
       <nav aria-label="Yazılıya Hazırlık"><ol>
         ${mi("ana", "⌂", "Başlangıç", false)}
         ${mi("hatirla", "1", yzHTVar() ? "Hatırla ve Tekrarla" : "Hatırla", D.kazanimlar.every(z => k.hatirla[z.kod] && (!(z.tekrar || []).length || (k.htekrar || {})[z.kod])), D.kazanimlar.map((z, i) => al(`hatirla:${i}`, z.kisa, mini((z.tekrar || []).length ? ((k.htekrar || {})[z.kod] || {}).r ?? null : yzHazir(z.kod)), alt === i)).join(""))}
-        ${mi("meb", String(++no), yzSoruB(), D.mebSorular.every(q => k.meb[q.id]), D.mebSorular.map(q => al(`meb:${q.id}`, `${q.oncelik ? YZ_ONC[q.oncelik][0] + " " : ""}Soru ${q.no} · ${yzKaz(q.kazanim).kisa}`, mini(k.meb[q.id] ? k.meb[q.id].r : null), alt === q.id)).join(""))}
+        ${mi("meb", String(++no), yzSoruB(), D.mebSorular.every(q => k.meb[q.id]), D.mebSorular.map(q => al(`meb:${q.id}`, `${q.oncelik ? YZ_ONC[q.oncelik][0] + " " : ""}${q.etiket || `Soru ${q.no}`} · ${yzKaz(q.kazanim).kisa}`, mini(k.meb[q.id] ? k.meb[q.id].r : null), alt === q.id)).join(""))}
         ${yzTekrarVar() ? mi("tekrar", String(++no), "Konu Tekrarı", D.kazanimlar.every(z => (k.tekrar || {})[z.kod] || !yzTekrarSira(z.kod).length), D.kazanimlar.filter(z => yzTekrarSira(z.kod).length).map(z => al(`tekrar:${z.kod}`, z.kisa, mini(((k.tekrar || {})[z.kod] || {}).r ?? null), alt === z.kod)).join("")) : ""}
         ${mi("kuark", String(++no), yzKuarkAd(), !!k.kuark)}
       </ol>
@@ -9245,8 +9246,8 @@
   // mebAyrilan [{no, kazanim, neden}]: senaryoya giren ama bilerek konmayan (uzun, zor) sorular (Kemal, 30 Aralık 2026: az ama öz).
   const yzAyrilanGrup = () => { const g = {}; (YZ.d.mebAyrilan || []).forEach(x => (g[x.neden] = g[x.neden] || []).push(x.no)); return Object.entries(g).map(([n, l]) => `${yzAralik(l)}. ${l.length > 1 ? "sorular" : "soru"}: ${esc(n)}`); };
   const yzKapsamNot = () => { const D = YZ.d; if (!D.mebToplam) return "";
-    const n = D.mebSorular.length, g = yzHaricGrup(), ay = (D.mebAyrilan || []).length;
-    return `<p class="yz-not yz-kapsam">${n === D.mebToplam ? `MEB örneğindeki <b>${n} sorunun hepsi</b> burada; hepsi bu senaryoya giriyor.` : `MEB örneğinde ${D.mebToplam} soru var; ${ay ? `bu senaryoya giren ${n + ay} sorudan <b>${n} tanesi</b> burada. Kenara ayrılanlar: ${yzAyrilanGrup().join(" ")}` : `bu senaryoya giren <b>${n} tanesi</b> burada.`} ${Object.entries(g).map(([k, x]) => `${yzAralik(x.no)}. ${x.no.length > 1 ? "sorular" : "soru"} ${esc(k)} kazanımından, o kazanım senaryoda yok${x.sinir.length ? ` (${yzAralik(x.sinir)}. sorular sınırda: bağlamı benzer)` : ""}.`).join(" ")}`}</p>`; };
+    const n = D.mebSorular.filter(q => !q.ek).length, g = yzHaricGrup(), ay = (D.mebAyrilan || []).length;
+    return `<p class="yz-not yz-kapsam">${n === D.mebToplam ? `MEB örneğindeki <b>${n} sorunun hepsi</b> burada; hepsi bu senaryoya giriyor.` : `MEB örneğinde ${D.mebToplam} soru var; ${ay ? `bu senaryoya giren ${n + ay} sorudan <b>${n} tanesi</b> burada. Kenara ayrılanlar: ${yzAyrilanGrup().join(" ")}` : `bu senaryoya giren <b>${n} tanesi</b> burada.`} ${Object.entries(g).map(([k, x]) => `${yzAralik(x.no)}. ${x.no.length > 1 ? "sorular" : "soru"} ${esc(k)} kazanımından, o kazanım senaryoda yok${x.sinir.length ? ` (${yzAralik(x.sinir)}. sorular sınırda: bağlamı benzer)` : ""}.`).join(" ")}`}${D.mebSorular.some(q => q.ek) ? " “Ek Soru” olanları biz yazdık." : ""}</p>`; };
 
   // ---------- Harita ----------
   function yzAna(root) {
@@ -9269,7 +9270,7 @@
       ${gun !== null && gun >= 0 ? `<div class="yz-sayac"><b>${gun === 0 ? "Yazılı bugün!" : gun === 1 ? "Yazılı yarın!" : gun + " gün kaldı"}</b><span>Her gün 1–2 adım yeter.</span></div>` : ""}
       <section class="yz-yol">${adim.map(([id, ad, alt, ok], i) => { const sira = i === sirada;
         return `<button class="yz-adim${ok ? " bitti" : ""}${sira ? " sirada" : ""}" data-yz="${id}"><span class="yz-no">${ok ? "✓" : i + 1}</span><span class="yz-adim-m"><b>${esc(ad)}${sira ? ` <span class="yz-sirada">Sıradaki</span>` : ""}</b><small>${esc(alt)}</small></span><span class="yz-ok" aria-hidden="true">→</span></button>`; }).join("")}</section>
-      ${yzOncVar() ? `<section class="yz-onc-kart"><b>Önce hangi sorular?</b>${[3, 2, 1].map(o => { const l = D.mebSorular.filter(q => q.oncelik === o); return l.length ? `<div class="yz-onc-satir">${yzOncRozet({ oncelik: o })}<span>${l.map(q => `<button class="yz-onc-no" data-onc-meb="${esc(q.id)}">${esc(yzSoruE())} ${q.no}${k.meb[q.id] ? ` ${k.meb[q.id].r >= .8 ? "✓" : "~"}` : ""}</button>`).join("")}</span><small>${YZ_ONC[o][2]}</small></div>` : ""; }).join("")}</section>` : ""}
+      ${yzOncVar() ? `<section class="yz-onc-kart"><b>Önce hangi sorular?</b>${[3, 2, 1].map(o => { const l = D.mebSorular.filter(q => q.oncelik === o); return l.length ? `<div class="yz-onc-satir">${yzOncRozet({ oncelik: o })}<span>${l.map(q => `<button class="yz-onc-no" data-onc-meb="${esc(q.id)}">${esc(yzAdi(q))}${k.meb[q.id] ? ` ${k.meb[q.id].r >= .8 ? "✓" : "~"}` : ""}</button>`).join("")}</span><small>${YZ_ONC[o][2]}</small></div>` : ""; }).join("")}</section>` : ""}
       ${yzTekrarVar() ? `<div class="yz-araclar"><button class="btn ghost" data-yz="kart">Sınav Sabahı Kartları</button><button class="btn ghost" data-yz="prova">Prova Yazılıları (isteğe bağlı)</button><button class="btn ghost" data-yz="ozet">Sınav Öncesi Özet</button></div>` : ""}
       ${yzEksikSay() ? `<button class="yz-adim yz-eksik-k" data-yz="eksik"><span class="yz-no">✎</span><span class="yz-adim-m"><b>Yanlış Defterim</b><small>${yzEksikSay()} madde tam puan bekliyor · yeniden yaz</small></span><span class="yz-ok" aria-hidden="true">→</span></button>` : ""}
       <details class="yz-disi"><summary>Bu yazılıda olmayanlar: bunlara çalışma</summary><ul>${(D.kapsamDisi || []).map(x => `<li>${esc(x)}</li>`).join("")}${yzHaricLi()}${yzAyrilanGrup().map(x => `<li>MEB örneğinin ${x}</li>`).join("")}</ul></details>`;
@@ -9297,7 +9298,7 @@
       <div class="stage-nav"><button class="btn ghost" data-onceki ${i ? "" : "disabled"}>← Önceki</button><button class="btn primary" data-ileri hidden></button></div>
       <details class="yz-anim-d"><summary>📖 Yazılı kart (okumak istersen)</summary><p class="ek yz-kazad">${esc(z.kod)} · ${esc(z.soruNot || `Yazılıda ${z.soru} soru`)} · ${esc(z.sayfa || "")}<br>${esc(z.ad)}</p>${yzHatirlaIc(z)}
         ${(z.izle || []).length ? `<div class="row yz-izle">${z.izle.map(a => `<a class="btn ghost" href="#${esc(a.konu)}/hizli" target="_blank" rel="noopener">🎬 Konunun uzun animasyonu: ${esc(a.ad)}</a>`).join("")}</div>` : ""}
-        ${meb ? `<button class="btn ghost" data-meb>${D.soruBaslik ? `Bu konunun sorusu: Soru ${meb.no}` : "Bu kazanımın MEB sorusu"}</button>` : ""}</details></div>`;
+        ${meb ? `<button class="btn ghost" data-meb>${D.soruBaslik ? `Bu konunun sorusu: Soru ${meb.no}` : meb.etiket ? `Bu konunun sorusu: ${meb.etiket}` : "Bu kazanımın MEB sorusu"}</button>` : ""}</details></div>`;
     yzAnaBagla(root);
     const kutu = $(".yz-anim-k", root), serit = $(".yz-anim-b", root), alt = $(".yz-anim-s", root), ileri = $("[data-ileri]", root);
     const htVar = (z.tekrar || []).length;
@@ -9338,7 +9339,7 @@
       ${(z.izle || []).length ? `<div class="row yz-izle">${z.izle.map(a => `<a class="btn" href="#${esc(a.konu)}/hizli" target="_blank" rel="noopener">🎬 Önce izle: ${esc(a.ad)}</a>`).join("")}</div>` : ""}
       ${yzHatirlaIc(z)}
       <div class="row">${listenBtn(oku)}</div>
-      <div class="stage-nav"><button class="btn ghost" data-onceki ${i ? "" : "disabled"}>← Önceki</button>${meb ? `<button class="btn" data-meb="${esc(meb.id)}">${YZ.d.soruBaslik ? `Bu konunun sorusu: Soru ${meb.no}` : "Bu kazanımın MEB sorusu"}</button>` : ""}${(z.tekrar || []).length ? `<button class="btn primary" data-ht>Okudum, şimdi tekrarla →</button>` : `<button class="btn primary" data-sonraki>${son ? `${esc(yzSoruB())} →` : `Sonraki ${yzKazAd()} →`}</button>`}</div></div>`;
+      <div class="stage-nav"><button class="btn ghost" data-onceki ${i ? "" : "disabled"}>← Önceki</button>${meb ? `<button class="btn" data-meb="${esc(meb.id)}">${YZ.d.soruBaslik ? `Bu konunun sorusu: Soru ${meb.no}` : meb.etiket ? `Bu konunun sorusu: ${meb.etiket}` : "Bu kazanımın MEB sorusu"}</button>` : ""}${(z.tekrar || []).length ? `<button class="btn primary" data-ht>Okudum, şimdi tekrarla →</button>` : `<button class="btn primary" data-sonraki>${son ? `${esc(yzSoruB())} →` : `Sonraki ${yzKazAd()} →`}</button>`}</div></div>`;
     yzAnaBagla(root);
     $("[data-onceki]", root).onclick = () => yzGit(root, "hatirla", i - 1);
     const sb = $("[data-sonraki]", root); if (sb) sb.onclick = () => son ? yzGit(root, "meb") : yzGit(root, "hatirla", i + 1);
@@ -9413,7 +9414,7 @@
     root.innerHTML = `${yzUst(yzSoruB(), "meb")}<div class="stage">
       ${robotDer(yzHtml(D.soruGiris || "Bunlar MEB'in yayımladığı örnek sorular. Yazılıda <b>benzerleri</b> çıkacak. Önce ısınma sorusunu çöz, sonra cevabı <b>yazarak</b> ver. Eksik kalırsa “Benzerini çöz” ile aynı kalıpta yeni bir soru gelir."), "kucuk")}
       <div class="yz-liste">${(yzOncVar() ? [3, 2, 1, 0].flatMap(o => D.mebSorular.filter(q => (q.oncelik || 0) === o)) : D.mebSorular).map((q, j, l) => { const s = k.meb[q.id], z = yzKaz(q.kazanim), kalan = (q.ikizler || []).filter(x => !k.ikizGor[x.id]).length;
-        return `${yzOncVar() && (q.oncelik || 0) !== ((l[j - 1] || {}).oncelik || 0) ? `<div class="yz-onc-baslik">${q.oncelik ? `${yzOncRozet(q)} <span>${YZ_ONC[q.oncelik][2]}</span>` : "Diğer sorular"}</div>` : ""}<div class="yz-li" style="--kr:${esc(z.renk || "#5a6280")}">${yzHalka(s ? s.r : null)}<div class="yz-li-m"><b>${esc(yzSoruE())} ${q.no} ${yzOncRozet(q)}</b><small>${esc(z.kisa)} · ${q.maddeler.length} madde</small></div>
+        return `${yzOncVar() && (q.oncelik || 0) !== ((l[j - 1] || {}).oncelik || 0) ? `<div class="yz-onc-baslik">${q.oncelik ? `${yzOncRozet(q)} <span>${YZ_ONC[q.oncelik][2]}</span>` : "Diğer sorular"}</div>` : ""}<div class="yz-li" style="--kr:${esc(z.renk || "#5a6280")}">${yzHalka(s ? s.r : null)}<div class="yz-li-m"><b>${esc(yzAdi(q))} ${yzOncRozet(q)}</b><small>${esc(z.kisa)} · ${q.maddeler.length} madde</small></div>
           <div class="yz-li-b"><button class="btn${s ? " ghost" : " primary"}" data-coz="${esc(q.id)}">${s ? "Tekrar çöz" : "Çöz"}</button>${s && (q.ikizler || []).length ? `<button class="btn" data-ikiz="${esc(q.id)}">Benzerini çöz${kalan ? ` (${kalan} yeni)` : ""}</button>` : ""}</div></div>`; }).join("")}</div>
       ${yzKapsamNot()}
       <div class="stage-nav"><button class="btn ghost" data-yz-ana>← Harita</button><button class="btn primary" data-kuark>${esc(yzTekrarVar() ? "Konu Tekrarı" : yzKartVar() ? "Kısa Cevap Kartları" : yzKuarkAd())} →</button></div></div>`;
@@ -9447,8 +9448,8 @@
     const D = YZ.d, k = yzKayit.get(), tk = k.tekrar || {};
     root.innerHTML = `${yzUst("Konu Tekrarı", "tekrar")}<div class="stage">
       ${robotDer(`Her konuda önce kısa bir <b>ısınma</b>: soruyu oku, doğru kısa cevabı seç. Sonra <b>${esc(yzSoruKucuk())}</b> adım adım, ardından <b>benzer sorular</b>: hikâye değişir, cevap kalıbı aynı kalır.`, "kucuk")}
-      <div class="yz-liste">${D.kazanimlar.map((z, i) => { const t = tk[z.kod], l = yzTekrarSira(z.kod), n = l.length; if (!n) return ""; const nm = l.filter(x => x.tur === "meb").length;
-        return `<div class="yz-li" style="--kr:${esc(z.renk || "#5a6280")}">${yzHalka(t ? t.r : null)}<div class="yz-li-m"><b>${esc(z.kisa)}</b><small>Isınma · ${nm} ${esc(yzSoruE() === "Soru" ? "soru" : /Soru$/.test(yzSoruE()) ? yzSoruE().replace(/Soru$/, "sorusu") : yzSoruE())} + ${n - nm} benzer soru${t ? ` · ${t.n} kez tekrar edildi` : ""}</small></div>
+      <div class="yz-liste">${D.kazanimlar.map((z, i) => { const t = tk[z.kod], l = yzTekrarSira(z.kod), n = l.length; if (!n) return ""; const nm = l.filter(x => x.tur === "meb" && !x.q.ek).length, ne = l.filter(x => x.tur === "meb" && x.q.ek).length, nb = n - nm - ne;
+        return `<div class="yz-li" style="--kr:${esc(z.renk || "#5a6280")}">${yzHalka(t ? t.r : null)}<div class="yz-li-m"><b>${esc(z.kisa)}</b><small>Isınma · ${[nm ? `${nm} ${esc(yzSoruE() === "Soru" ? "soru" : /Soru$/.test(yzSoruE()) ? yzSoruE().replace(/Soru$/, "sorusu") : yzSoruE())}` : "", ne ? `${ne} ek soru` : "", nb ? `${nb} benzer soru` : ""].filter(Boolean).join(" + ")}${t ? ` · ${t.n} kez tekrar edildi` : ""}</small></div>
           <div class="yz-li-b"><button class="btn${t ? " ghost" : " primary"}" data-tk="${i}">${t ? "Yeniden tekrar et" : "Başla"}</button></div></div>`; }).join("")}</div>
       <div class="stage-nav"><button class="btn ghost" data-yz-ana>← Harita</button><button class="btn primary" data-sonra>${esc(yzKuarkAd())} →</button></div></div>`;
     yzAnaBagla(root);
@@ -9459,7 +9460,7 @@
     SES.dur(); clearInterval(YZ.saat);
     const D = YZ.d, z = D.kazanimlar[i], sira = yzTekrarSira(z.kod), sonuc = [];
     const adim = j => {
-      const x = sira[j], ad = x.tur === "meb" ? `${yzSoruE()} ${x.q.no}` : `${yzSoruE()} ${x.ana.no} benzeri`;
+      const x = sira[j], ad = x.tur === "meb" ? `${yzAdi(x.q)}` : `${yzAdi(x.ana)} benzeri`;
       yzSoruCoz(root, x.q, { tur: x.tur, ana: x.ana, yer: ["tekrar", z.kod], baslik: `Konu Tekrarı ${j + 1}/${sira.length} · ${ad}`,
         sonra: r => { sonuc.push(r); j + 1 < sira.length ? ara(j + 1, r) : son(); } });
       scrollTo(0, 0);
@@ -9468,8 +9469,8 @@
       const x = sira[j], ilk = x.tur === "ikiz" && !sira.slice(0, j).some(y => y.tur === "ikiz");
       root.innerHTML = `${yzUst("Konu Tekrarı")}<div class="stage"><div class="kicker">${esc(z.kisa)} · ${j} / ${sira.length} bitti</div>
         <div class="progress"><span>Soru ${j + 1} / ${sira.length}</span><div class="bar"><i style="width:${j / sira.length * 100}%"></i></div></div>
-        ${robotDer((r >= .75 ? "Güzel yazdın! " : "Eksik parçaları gördün. ") + (x.tur === "meb" ? `Sıradaki <b>${esc(yzSoruE())} ${x.q.no}</b>: adım adım çözeceğiz.` : ilk ? `Şimdi <b>benzer soru</b> (${esc(yzSoruE())} ${x.ana.no} benzeri): hikâye değişiyor, cevap kalıbı aynı. Bu sefer basamak yok; doğrudan sınavdaki gibi yaz.` : `Bir benzer soru daha (${esc(yzSoruE())} ${x.ana.no} benzeri). Kalıbı hatırla, doğrudan yaz.`))}
-        <div class="stage-nav"><button class="btn ghost" data-liste>Konu listesine dön</button><button class="btn primary" data-devam>${x.tur === "meb" ? `${esc(yzSoruE())} ${x.q.no}'e geç →` : "Benzer soruya geç →"}</button></div></div>`;
+        ${robotDer((r >= .75 ? "Güzel yazdın! " : "Eksik parçaları gördün. ") + (x.tur === "meb" ? `Sıradaki <b>${esc(yzAdi(x.q))}</b>: adım adım çözeceğiz.` : ilk ? `Şimdi <b>benzer soru</b> (${esc(yzAdi(x.ana))} benzeri): hikâye değişiyor, cevap kalıbı aynı. Bu sefer basamak yok; doğrudan sınavdaki gibi yaz.` : `Bir benzer soru daha (${esc(yzAdi(x.ana))} benzeri). Kalıbı hatırla, doğrudan yaz.`))}
+        <div class="stage-nav"><button class="btn ghost" data-liste>Konu listesine dön</button><button class="btn primary" data-devam>${x.tur === "meb" ? `${esc(yzAdi(x.q))}'e geç →` : "Benzer soruya geç →"}</button></div></div>`;
       yzAnaBagla(root);
       $("[data-devam]", root).onclick = () => adim(j);
       $("[data-liste]", root).onclick = () => yzGit(root, "tekrar");
@@ -9482,7 +9483,7 @@
       const sonraki = D.kazanimlar.slice(i + 1).findIndex(x => yzTekrarSira(x.kod).length), si = sonraki < 0 ? -1 : i + 1 + sonraki;
       const mesaj = r >= .8 ? "Bu konunun kalıbı oturdu. Yazılıda benzer bir soru gelirse ne yazacağını biliyorsun." : r >= .5 ? "İyi gidiyor. Eksik parçalar Yanlış Defterim'e gitti; yarın bir kez daha yazarsan kalıcı olur." : "Bu konu biraz daha tekrar istiyor. Hatırla kartına bak, sonra konuyu yeniden tekrar et.";
       root.innerHTML = `${yzUst("Konu Tekrarı")}<div class="stage"><div class="kicker">${esc(z.kisa)} · Sonuç</div><h3>${r >= .8 ? "Konu tamam!" : "Konu tekrarı bitti!"}</h3>${robotDer(mesaj)}
-        <div class="yz-sonuc">${sira.map((x, j) => `<div class="yz-sonuc-s">${yzHalka(sonuc[j] ?? 0)}<span><b>${x.tur === "meb" ? `${esc(yzSoruE())} ${x.q.no}` : `${esc(yzSoruE())} ${x.ana.no} benzeri`}</b> ${esc(kisa(x.q.maddeler[0].soru, 60))}</span></div>`).join("")}</div>
+        <div class="yz-sonuc">${sira.map((x, j) => `<div class="yz-sonuc-s">${yzHalka(sonuc[j] ?? 0)}<span><b>${x.tur === "meb" ? `${esc(yzAdi(x.q))}` : `${esc(yzAdi(x.ana))} benzeri`}</b> ${esc(kisa(x.q.maddeler[0].soru, 60))}</span></div>`).join("")}</div>
         <div class="row">${si >= 0 ? `<button class="btn primary" data-sonraki>Sıradaki konu: ${esc(D.kazanimlar[si].kisa)} →</button>` : ""}${r < .5 ? `<button class="btn" data-hatirla>Hatırla: ${esc(z.kisa)}</button>` : ""}<button class="btn ghost" data-liste>Konu listesi</button></div></div>`;
       yzAnaBagla(root);
       const b = (s, f) => { const e = $(s, root); if (e) e.onclick = f; };
@@ -9564,7 +9565,7 @@
     const ipucuMax = () => st.faz === "yaz" ? 2 : 1;
     const merdiven = m => { if (!m.basamak || !m.basamak.sec) return ""; const c = { b1: 0, b2: 1, b3: 2, deg3: 2, yaz: 3, deg: 3 }[st.faz];
       return `<ol class="yz-merdiven" aria-label="Basamaklar">${BAS_AD.map((a, j) => `<li class="${j < c ? "gecti" : j === c ? "simdi" : ""}"><b>${j + 1}</b><span>${a}</span></li>`).join("")}</ol>`; };
-    const baslik = ctx.baslik || (ctx.tur === "meb" ? `${yzSoruE()} ${q.no}` : `Benzer soru · ${yzSoruE()} ${ctx.ana.no} benzeri`);
+    const baslik = ctx.baslik || (ctx.tur === "meb" ? `${yzAdi(q)}` : `Benzer soru · ${yzAdi(ctx.ana)} benzeri`);
     // Önce soruyu okut (Kemal, 1 Kasım 2026: Ela soruyu okumadan cevap alanına geçiyordu). "Bu soru senden ne istiyor?" 3 kalıp notundan biri;
     // şıklar okuma süresinden sonra açılır, yanlışta kaybolur ("Soruyu tekrar dikkatle oku"), 10–15 sn sonra karışık döner; 2. yanlışta soru kelimesi yanıp söner.
     const okuGerek = m => !!m.kalipNot && !st.okundu;
@@ -9714,7 +9715,7 @@
       root.innerHTML = `${yzUst(baslik)}<div class="stage"><div class="kicker">${esc(baslik)} · Sonuç</div><h3>${r === 1 ? "Tam puan!" : "Soru bitti!"}</h3>${robotDer(mesaj)}
         <div class="yz-sonuc">${q.maddeler.map((m, j) => `<div class="yz-sonuc-s">${yzHalka(st.sonuc[j] ?? 0)}<span><b>${m.harf})</b> ${esc(kisa(m.soru, 70))}</span></div>`).join("")}</div>
         <div class="row">${(ctx.ana.ikizler || []).length ? `<button class="btn${r < 1 ? " primary" : ""}" data-ikiz>Benzerini çöz</button>` : ""}<button class="btn${r < 1 && !ikizli ? " primary" : " ghost"}" data-tekrar>Bu soruyu tekrar çöz</button>
-          ${r < .6 ? `<button class="btn ghost" data-hatirla>Hatırla: ${esc(z.kisa)}</button>` : ""}${sonraki ? `<button class="btn${r >= 1 || !ikizli ? " primary" : ""}" data-sonraki>Sıradaki: ${esc(yzSoruE())} ${sonraki.no} →</button>` : ""}<button class="btn ghost" data-liste>${esc(yzSoruB())} listesine dön</button></div></div>`;
+          ${r < .6 ? `<button class="btn ghost" data-hatirla>Hatırla: ${esc(z.kisa)}</button>` : ""}${sonraki ? `<button class="btn${r >= 1 || !ikizli ? " primary" : ""}" data-sonraki>Sıradaki: ${esc(yzAdi(sonraki))} →</button>` : ""}<button class="btn ghost" data-liste>${esc(yzSoruB())} listesine dön</button></div></div>`;
       yzAnaBagla(root);
       const b = (s, f) => { const e = $(s, root); if (e) e.onclick = f; };
       b("[data-ikiz]", () => yzIkizAc(root, ctx.ana));
@@ -9799,7 +9800,7 @@
       c.o = c.o || siklar(c); c.s = c.s || { wrong: [], result: undefined };
       root.innerHTML = `${yzUst(yzTekrarVar() ? "Sınav Sabahı Kartları" : "Kısa Cevap Kartları")}<div class="stage yz-kart" style="--kr:${esc(z.renk || "#5a6280")}">
         <div class="progress"><span>Kart ${st.i + 1} / ${kuyruk.length}${c.tekrar ? " · tekrar" : ""}</span><div class="bar"><i style="width:${(st.i + 1) / kuyruk.length * 100}%"></i></div></div>
-        <div class="kicker">${esc(z.kisa)} · ${esc(yzSoruE())} ${c.q.no}${c.m.harf} · <span class="yz-kutu">${"●".repeat(kutu.kutu)}${"○".repeat(3 - kutu.kutu)}</span></div>
+        <div class="kicker">${esc(z.kisa)} · ${esc(yzAdi(c.q))}${c.m.harf} · <span class="yz-kutu">${"●".repeat(kutu.kutu)}${"○".repeat(3 - kutu.kutu)}</span></div>
         ${yzMetin(c.q)}${yzGorsel(c.q)}
         <p class="q-text yz-madde-soru"><span>${esc(c.m.soru)}</span></p>
         <div id="yzKQ">${questionHTML(c.o)}</div>
@@ -9865,7 +9866,7 @@
     const D = YZ.d;
     root.innerHTML = `${yzUst("Sınav Öncesi Özet")}
       <div class="row yz-yazdirma"><button class="btn primary" data-yazdir>${ICON.yazdir}Yazdır</button><span class="ek">Sınav sabahı 10 dakikalık son bakış. Bilmediğin bir şey kalmadıysa yeterli.</span></div>
-      <div class="yz-ozet">${D.kazanimlar.map(z => `<section class="yz-ozet-k" style="--kr:${esc(z.renk || "#5a6280")}"><h3>${esc(z.kisa)} <small>${esc(z.kod)} · ${z.soru} soru</small></h3>
+      <div class="yz-ozet">${D.kazanimlar.map(z => `<section class="yz-ozet-k" style="--kr:${esc(z.renk || "#5a6280")}"><h3>${esc(z.kisa)} <small>${esc(z.kod)} · ${esc(z.soruNot || `${z.soru} soru`)}</small></h3>
         <ul>${z.maddeler.map(m => `<li>${yzHtml(m)}</li>`).join("")}</ul>
         <p class="yz-ozet-kel"><b>Puan getiren:</b> ${(z.kelimeler || []).map(esc).join(" · ")}</p>
         <p class="yz-ozet-hata"><b>Dikkat:</b> ${(z.hatalar || []).map(h => esc(h.dogru)).join(" ")}</p></section>`).join("")}
@@ -9927,7 +9928,7 @@
   function yzBenzerHTML(q) {
     const b = yzBenzerMeb(q); if (!b) return "";
     const notlar = b.maddeler.filter(m => m.kalipNot).map(m => `<li><b>${m.harf})</b> ${esc(m.kalipNot)}</li>`).join("");
-    return `<details class="yz-benzer"><summary>${ICON.ampul}Hangi ${esc(yzSoruE() === "Soru" ? "soruya" : /Soru$/.test(yzSoruE()) ? yzSoruE().replace(/Soru$/, "sorusuna") : yzSoruE() + " sorusuna")} benziyor?</summary><p><b>${esc(yzSoruE())} ${b.no}</b> (${esc(yzKaz(b.kazanim).kisa)}) ile aynı kalıpta. O soruda nasıl cevap vermiştin, hatırla:</p>${notlar ? `<ul>${notlar}</ul>` : ""}</details>`;
+    return `<details class="yz-benzer"><summary>${ICON.ampul}Hangi ${esc(yzSoruE() === "Soru" ? "soruya" : /Soru$/.test(yzSoruE()) ? yzSoruE().replace(/Soru$/, "sorusuna") : yzSoruE() + " sorusuna")} benziyor?</summary><p><b>${esc(yzAdi(b))}</b> (${esc(yzKaz(b.kazanim).kisa)}) ile aynı kalıpta. O soruda nasıl cevap vermiştin, hatırla:</p>${notlar ? `<ul>${notlar}</ul>` : ""}</details>`;
   }
   // cevaplar: {"n-harf": metin} (ekran) ya da null (kâğıt: kutular boş gelir, puanı yetişkin ya da Ela işaretler)
   function yzProvaPuanla(root, p, cevaplar, mod, sureDk) {
@@ -9976,7 +9977,7 @@
       <div class="yz-kaz-bar">${sira.map(x => `<div class="yz-kb"><span>${esc(x.z.kisa)}</span><div class="bar"><i style="width:${Math.round(x.r * 100)}%;background:${esc(x.z.renk || "var(--accent)")}"></i></div><b>${x.a} / ${x.b}</b></div>`).join("")}</div>
       ${(() => { const l = (h.sor || []).map(([a, b], n) => ({ n, r: b ? a / b : 1, m: yzBenzerMeb(p.sorular[n]) })).filter(x => x.r < .8 && x.m);
         const g = []; l.forEach(x => { const o = g.find(y => y.m === x.m); o ? o.n.push(x.n + 1) : g.push({ m: x.m, n: [x.n + 1] }); });
-        return g.length ? `<div class="yz-kopru"><b>Eksik kalan sorular ve benzedikleri ${esc(yzSoruB())}</b><br><small>Benzediği soruyu adım adım çözmek, provadaki eksiği kapatmanın en kısa yolu.</small><div class="row">${g.map(x => `<button class="btn" data-kopru="${esc(x.m.id)}">${x.n.join(" ve ")}. soru → ${esc(yzSoruE())} ${x.m.no}</button>`).join("")}</div></div>` : ""; })()}
+        return g.length ? `<div class="yz-kopru"><b>Eksik kalan sorular ve benzedikleri ${esc(yzSoruB())}</b><br><small>Benzediği soruyu adım adım çözmek, provadaki eksiği kapatmanın en kısa yolu.</small><div class="row">${g.map(x => `<button class="btn" data-kopru="${esc(x.m.id)}">${x.n.join(" ve ")}. soru → ${esc(yzAdi(x.m))}</button>`).join("")}</div></div>` : ""; })()}
       <p class="ek">${esc(YZ.d.puanNotu || "")}</p>
       <div class="row">${zayif ? `<button class="btn primary" data-hatirla>Hatırla: ${esc(zayif.z.kisa)}</button>` : ""}<button class="btn${zayif ? "" : " primary"}" data-prova>Provalara dön</button><button class="btn ghost" data-yz-ana>Harita</button></div></div>`;
     yzAnaBagla(root);
@@ -10042,8 +10043,8 @@
     } else if (bolum === "meb" || bolum === "tekrar") {
       const mebler = (yzOncVar() ? [3, 2, 1, 0].flatMap(x => D.mebSorular.filter(q => (q.oncelik || 0) === x)) : D.mebSorular).filter(q => secK(q.kazanim));
       mebler.forEach(q => {
-        if (bolum === "meb") { say++; govde += soruBlok(q, `${esc(yzSoruE())} ${q.no}`); anahtar += anahtarBlok(q, `${esc(yzSoruE())} ${q.no}`); return; }
-        (q.ikizler || []).forEach((z, j) => { say++; const b = `Benzer soru ${say} <small>(${esc(yzSoruE())} ${q.no} benzeri)</small>`;
+        if (bolum === "meb") { say++; govde += soruBlok(q, `${esc(yzAdi(q))}`); anahtar += anahtarBlok(q, `${esc(yzAdi(q))}`); return; }
+        (q.ikizler || []).forEach((z, j) => { say++; const b = `Benzer soru ${say} <small>(${esc(yzAdi(q))} benzeri)</small>`;
           govde += soruBlok({ ...z, kazanim: z.kazanim || q.kazanim }, b, q); anahtar += anahtarBlok(z, `Benzer soru ${say}`); }); });
     } else {
       D.kuarkHata.filter(h => secK(h.kazanim)).forEach(h => { say++;
