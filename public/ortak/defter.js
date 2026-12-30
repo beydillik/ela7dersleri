@@ -9068,13 +9068,16 @@
   const yzHtml = s => esc(s).replace(/&lt;(\/?)b&gt;/g, "<$1b>");          // veri metninde yalnız <b> izinli
   const yzDuz = s => String(s ?? "").replace(/<[^>]+>/g, "");
   const YZ_HARF = { ı: "i", ç: "c", ğ: "g", ö: "o", ş: "s", ü: "u", â: "a", î: "i", û: "u" };
-  const yzSade = s => String(s ?? "").replace(/[−–]/g, "-").replace(/-\s+(?=\d)/g, "-").replace(/\s*\/\s*/g, "/").replace(/I/g, "ı").replace(/İ/g, "i").toLocaleLowerCase("tr").replace(/[ıçğöşüâîû]/g, c => YZ_HARF[c]).normalize("NFD").replace(/[̀-ͯ]/g, "");
+  const yzSade = s => String(s ?? "").replace(/[’‘´`]/g, "'").replace(/(\d)\.(?=\d)/g, "$1,").replace(/[−–]/g, "-").replace(/-\s+(?=\d)/g, "-").replace(/\s*\/\s*/g, "/").replace(/I/g, "ı").replace(/İ/g, "i").toLocaleLowerCase("tr").replace(/[ıçğöşüâîû]/g, c => YZ_HARF[c]).normalize("NFD").replace(/[̀-ͯ]/g, "");
   // Sıra anahtarı: her öğe (alternatif kökler) bir öncekinden sonra geçmeli (araclar/yazili/yazili.py sira_tamam ile aynı)
-  const yzSira = (t, sira) => { let i = 0; for (const alt of sira) { const y = alt.map(x => t.indexOf(yzSade(x), i)).filter(v => v >= 0); if (!y.length) return false; i = Math.min(...y) + 1; } return true; };
+  // Kökün metindeki yeri (-1 yok). "#" ile başlayan kök sayı sınırı ister: "#20" 200'de, "#2" 2,5'te bulunmaz (yazili.py kok_bul ile aynı).
+  const yzKok = (t, x, i = 0) => { x = yzSade(x); if (x[0] !== "#") return t.indexOf(x, i); x = x.slice(1); const rk = c => c >= "0" && c <= "9";
+    for (let y = t.indexOf(x, i); y >= 0; y = t.indexOf(x, y + 1)) { const s = y + x.length; if (!(y && (rk(t[y - 1]) || (t[y - 1] === "," && y > 1 && rk(t[y - 2]))) && rk(x[0])) && !(rk(t[s]) || (t[s] === "," && rk(t[s + 1])))) return y; } return -1; };
+  const yzSira = (t, sira) => { let i = 0; for (const alt of sira) { const y = alt.map(x => yzKok(t, x, i)).filter(v => v >= 0); if (!y.length) return false; i = Math.min(...y) + 1; } return true; };
   // Basamak 2 parça kontrolü (araclar/yazili/yazili.py parca_ok ile aynı): k kökü / hepsi (bütün gruplar) / sira / serbest (boş olmasın)
   const yzParcaOk = (p, v) => { const t = yzSade(v).trim(); if (!t) return false; if (p.serbest) return t.length >= 3;
-    if (p.hepsi) return p.hepsi.every(g => g.some(x => t.includes(yzSade(x)))); if (p.sira) return yzSira(t, p.sira); return (p.k || []).some(x => t.includes(yzSade(x))); };
-  const yzVar = (metin, a) => { const t = yzSade(metin); return a.sira ? yzSira(t, a.sira) : (a.k || []).some(x => t.includes(yzSade(x))); };
+    if (p.hepsi) return p.hepsi.every(g => g.some(x => yzKok(t, x) >= 0)); if (p.sira) return yzSira(t, p.sira); return (p.k || []).some(x => yzKok(t, x) >= 0); };
+  const yzVar = (metin, a) => { const t = yzSade(metin); return a.sira ? yzSira(t, a.sira) : (a.k || []).some(x => yzKok(t, x) >= 0); };
   const yzKayit = {
     get() { const v = store.get(key("yazili:" + YZ.id), null) || {}; return { kaz: {}, meb: {}, ikizGor: {}, prova: {}, hatirla: {}, ...v }; },
     set(v) { store.set(key("yazili:" + YZ.id), v); }
@@ -9238,10 +9241,12 @@
   // Veri: mebToplam, mebHaric [{no, kazanim, ad, sinir?}]; sinir = bağlamı senaryodaki konulara benzeyen hariç soru.
   const yzAralik = l => { const s = [...l].sort((a, b) => a - b), p = []; for (let i = 0; i < s.length; i++) { let j = i; while (j + 1 < s.length && s[j + 1] === s[j] + 1) j++; if (j - i >= 2) p.push(`${s[i]}–${s[j]}`); else p.push(...s.slice(i, j + 1)); i = j; } return p.length > 1 ? `${p.slice(0, -1).join(", ")} ve ${p[p.length - 1]}` : p.join(""); };
   const yzHaricGrup = () => { const g = {}; (YZ.d.mebHaric || []).forEach(x => (g[x.kazanim] = g[x.kazanim] || { ad: x.ad, no: [], sinir: [] }).no.push(x.no) && x.sinir && g[x.kazanim].sinir.push(x.no)); return g; };
-  const yzHaricLi = () => Object.entries(yzHaricGrup()).map(([k, x]) => `<li>MEB örneğinin ${yzAralik(x.no)}. soruları (${esc(k)} · ${esc(x.ad)}): bu kazanım senaryoda yok.${x.sinir.length ? ` <b>${yzAralik(x.sinir)}. sorular sınırda</b>: bağlamı senaryodaki konulara benziyor; vaktin olursa kâğıtta bak.` : ""}</li>`).join("");
+  const yzHaricLi = () => Object.entries(yzHaricGrup()).map(([k, x]) => `<li>MEB örneğinin ${yzAralik(x.no)}. ${x.no.length > 1 ? "soruları" : "sorusu"} (${esc(k)} · ${esc(x.ad)}): bu kazanım senaryoda yok.${x.sinir.length ? ` <b>${yzAralik(x.sinir)}. sorular sınırda</b>: bağlamı senaryodaki konulara benziyor; vaktin olursa kâğıtta bak.` : ""}</li>`).join("");
+  // mebAyrilan [{no, kazanim, neden}]: senaryoya giren ama bilerek konmayan (uzun, zor) sorular (Kemal, 30 Aralık 2026: az ama öz).
+  const yzAyrilanGrup = () => { const g = {}; (YZ.d.mebAyrilan || []).forEach(x => (g[x.neden] = g[x.neden] || []).push(x.no)); return Object.entries(g).map(([n, l]) => `${yzAralik(l)}. ${l.length > 1 ? "sorular" : "soru"}: ${esc(n)}`); };
   const yzKapsamNot = () => { const D = YZ.d; if (!D.mebToplam) return "";
-    const n = D.mebSorular.length, g = yzHaricGrup();
-    return `<p class="yz-not yz-kapsam">${n === D.mebToplam ? `MEB örneğindeki <b>${n} sorunun hepsi</b> burada; hepsi bu senaryoya giriyor.` : `MEB örneğinde ${D.mebToplam} soru var; bu senaryoya giren <b>${n} tanesi</b> burada. ${Object.entries(g).map(([k, x]) => `${yzAralik(x.no)}. sorular ${esc(k)} kazanımından, o kazanım senaryoda yok${x.sinir.length ? ` (${yzAralik(x.sinir)}. sorular sınırda: bağlamı benzer)` : ""}.`).join(" ")}`}</p>`; };
+    const n = D.mebSorular.length, g = yzHaricGrup(), ay = (D.mebAyrilan || []).length;
+    return `<p class="yz-not yz-kapsam">${n === D.mebToplam ? `MEB örneğindeki <b>${n} sorunun hepsi</b> burada; hepsi bu senaryoya giriyor.` : `MEB örneğinde ${D.mebToplam} soru var; ${ay ? `bu senaryoya giren ${n + ay} sorudan <b>${n} tanesi</b> burada. Kenara ayrılanlar: ${yzAyrilanGrup().join(" ")}` : `bu senaryoya giren <b>${n} tanesi</b> burada.`} ${Object.entries(g).map(([k, x]) => `${yzAralik(x.no)}. ${x.no.length > 1 ? "sorular" : "soru"} ${esc(k)} kazanımından, o kazanım senaryoda yok${x.sinir.length ? ` (${yzAralik(x.sinir)}. sorular sınırda: bağlamı benzer)` : ""}.`).join(" ")}`}</p>`; };
 
   // ---------- Harita ----------
   function yzAna(root) {
@@ -9267,7 +9272,7 @@
       ${yzOncVar() ? `<section class="yz-onc-kart"><b>Önce hangi sorular?</b>${[3, 2, 1].map(o => { const l = D.mebSorular.filter(q => q.oncelik === o); return l.length ? `<div class="yz-onc-satir">${yzOncRozet({ oncelik: o })}<span>${l.map(q => `<button class="yz-onc-no" data-onc-meb="${esc(q.id)}">${esc(yzSoruE())} ${q.no}${k.meb[q.id] ? ` ${k.meb[q.id].r >= .8 ? "✓" : "~"}` : ""}</button>`).join("")}</span><small>${YZ_ONC[o][2]}</small></div>` : ""; }).join("")}</section>` : ""}
       ${yzTekrarVar() ? `<div class="yz-araclar"><button class="btn ghost" data-yz="kart">Sınav Sabahı Kartları</button><button class="btn ghost" data-yz="prova">Prova Yazılıları (isteğe bağlı)</button><button class="btn ghost" data-yz="ozet">Sınav Öncesi Özet</button></div>` : ""}
       ${yzEksikSay() ? `<button class="yz-adim yz-eksik-k" data-yz="eksik"><span class="yz-no">✎</span><span class="yz-adim-m"><b>Yanlış Defterim</b><small>${yzEksikSay()} madde tam puan bekliyor · yeniden yaz</small></span><span class="yz-ok" aria-hidden="true">→</span></button>` : ""}
-      <details class="yz-disi"><summary>Bu yazılıda olmayanlar: bunlara çalışma</summary><ul>${(D.kapsamDisi || []).map(x => `<li>${esc(x)}</li>`).join("")}${yzHaricLi()}</ul></details>`;
+      <details class="yz-disi"><summary>Bu yazılıda olmayanlar: bunlara çalışma</summary><ul>${(D.kapsamDisi || []).map(x => `<li>${esc(x)}</li>`).join("")}${yzHaricLi()}${yzAyrilanGrup().map(x => `<li>MEB örneğinin ${x}</li>`).join("")}</ul></details>`;
     $$("[data-yz]", root).forEach(b => b.onclick = () => yzGit(root, b.dataset.yz));
     $$("[data-onc-meb]", root).forEach(b => b.onclick = () => { const q = D.mebSorular.find(x => x.id === b.dataset.oncMeb); yzSoruCoz(root, q, { tur: "meb", ana: q }); scrollTo(0, 0); });
     yzAnaBagla(root);
@@ -9683,7 +9688,7 @@
         <p class="yz-not">Puan getiren parçalar aşağıda. Cevabında bulduklarımı işaretledim; sen de kontrol et. <b>Dürüst ol</b>: yazmadığını işaretleme.</p>
         ${yzDegHTML(m, metin, "m")}
         <div class="yz-oran" aria-live="polite"></div>
-        ${m.kisaCevap ? robotDer(`<b>Bu kadarı yeter:</b> ${esc(m.kisaCevap)}`, "kucuk") + `<details class="yz-ornek"><summary>Uzun örnek cevap</summary><p>${esc(m.cevap)}</p></details>` : robotDer(`<b>Örnek cevap:</b> ${esc(m.cevap)}`, "kucuk")}
+        ${m.kisaCevap ? robotDer(`<b>Bu kadarı yeter:</b> ${esc(m.kisaCevap)}`, "kucuk") + `<details class="yz-ornek"><summary>Uzun örnek cevap</summary><p>${esc(m.cevap)}</p></details>${m.cevapSvg ? `<div class="q-gorsel">${m.cevapSvg}</div>` : ""}` : robotDer(`<b>Örnek cevap:</b> ${esc(m.cevap)}`, "kucuk")}
         <details class="yz-mini"><summary>Anlamadıysan: Hatırla kartına bak (${esc(yzKaz(q.kazanim).kisa)})</summary>${yzHatirlaIc(yzKaz(q.kazanim))}${yzDefterLink(yzKaz(q.kazanim))}</details>
         <div class="stage-nav"><button class="btn ghost" data-tekrar-yaz>${ara ? "Kalıpla yeniden yaz" : "Cevabımı düzelt"}</button><button class="btn primary" data-kaydet>${ara ? "Şimdi kalıpsız yaz →" : st.i < q.maddeler.length - 1 ? "Kaydet, sonraki madde →" : "Kaydet, sonucu gör"}</button></div></div>`;
       const oranCiz = () => { const r = yzOran(kutu, "m", n); $(".yz-oran", kutu).innerHTML = `<b>${Math.round(r * n)} / ${n}</b> parça · ${r === 1 ? "Tam puanlık cevap!" : r >= .5 ? "Yarısından fazlası tamam, eksik parçayı örnek cevapta gör." : ctx.sonra ? "Örnek cevabı oku; sıradaki benzer soruda aynı kalıbı yeniden yazacaksın." : (ctx.ana.ikizler || []).length ? "Örnek cevabı oku, sonra Benzerini çöz ile tekrar dene." : "Örnek cevabı oku, sonra Cevabımı düzelt ile yeniden yaz."}`; };
@@ -10025,7 +10030,7 @@
         ${ip && m.kalipNot ? `<p class="kn">💡 ${yzK(m.kalipNot)}</p>` : ""}
         ${ip && ps.length ? `<div class="ps">${ps.map(p => `<div class="p"><span>${yzK(p.bas)}</span><i></i></div>`).join("")}</div>${alan(2)}` : alan(Math.min(8, 3 + Math.max(ps.length, 1)))}</div>`; }).join("")}${deg()}</section>`;
     const anahtarBlok = (q, baslik) => `<div class="ak"><h4>${baslik}</h4>${q.maddeler.map(m => `<p><b>${m.harf})</b> ${m.kisaCevap ? `<b>Bu kadarı yeter:</b> ${yzK(m.kisaCevap)}` : yzK(m.cevap || "")}</p>
-      ${m.kisaCevap && m.cevap ? `<p class="uz">Uzun örnek: ${yzK(m.cevap)}</p>` : ""}${(m.anahtarlar || []).length ? `<p class="uz">Puan getiren parçalar: ${m.anahtarlar.map(a => "☐ " + yzK(a.ad)).join(" &nbsp; ")}</p>` : ""}`).join("")}</div>`;
+      ${m.kisaCevap && m.cevap ? `<p class="uz">Uzun örnek: ${yzK(m.cevap)}</p>` : ""}${m.cevapSvg ? `<div class="g">${m.cevapSvg}</div>` : ""}${(m.anahtarlar || []).length ? `<p class="uz">Puan getiren parçalar: ${m.anahtarlar.map(a => "☐ " + yzK(a.ad)).join(" &nbsp; ")}</p>` : ""}`).join("")}</div>`;
     let govde = "", anahtar = "", say = 0;
     if (bolum === "hatirla") {
       D.kazanimlar.filter(z => secK(z.kod) && (z.tekrar || []).length).forEach(z => { say++;

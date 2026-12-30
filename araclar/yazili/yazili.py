@@ -18,17 +18,33 @@ ISKELE_TUR = {"secim", "dy", "dytablo", "bosluk", "eslestir", "kisa", "grupla", 
 
 def sade(s):
     # sayı yazımı (Matematik): gerçek eksi/tire → "-", eksiden sonraki ve bölü çevresindeki boşluk atılır (motordaki yzSade ile aynı)
+    # kıvrık kesme → düz kesme; rakam arasındaki nokta → virgül (0.5 = 0,5)
+    s = re.sub(r"(\d)\.(?=\d)", r"\1,", re.sub("[’‘´`]", "'", str(s)))
     s = re.sub(r"\s*/\s*", "/", re.sub(r"-\s+(?=\d)", "-", str(s).replace("−", "-").replace("–", "-")))
     s = s.replace("I", "ı").replace("İ", "i").lower()
     s = s.translate(str.maketrans("ıçğöşüâîû", "icgosuaiu"))
     return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
 
 
+def kok_bul(t, x, i=0):
+    """Kökün sade metindeki yeri (-1 yok). "#" ile başlayan kök sayı sınırı ister: "#20" 200'de, "#2" 2,5'te bulunmaz (motordaki yzKok ile aynı)."""
+    x = sade(x)
+    if not x.startswith("#"): return t.find(x, i)
+    x = x[1:]; rk = lambda j: 0 <= j < len(t) and t[j] in "0123456789"
+    y = t.find(x, i)
+    while y >= 0:
+        s = y + len(x)
+        once = x[0] in "0123456789" and (rk(y - 1) or (y > 0 and t[y - 1] == "," and rk(y - 2)))
+        if not once and not rk(s) and not (s < len(t) and t[s] == "," and rk(s + 1)): return y
+        y = t.find(x, y + 1)
+    return -1
+
+
 def sira_tamam(metin, sira):
     """Sıra anahtarı: her öğe (alternatif kökler) bir öncekinden SONRA geçmeli (açgözlü arama; motordaki yzSira ile aynı)."""
     t, i = sade(metin), 0
     for alt in sira:
-        yer = [t.find(sade(x), i) for x in alt]; yer = [y for y in yer if y >= 0]
+        yer = [kok_bul(t, x, i) for x in alt]; yer = [y for y in yer if y >= 0]
         if not yer: return False
         i = min(yer) + 1
     return True
@@ -39,9 +55,9 @@ def parca_ok(p, metin):
     t = sade(metin).strip()
     if not t: return False
     if p.get("serbest"): return len(t) >= 3
-    if p.get("hepsi"): return all(any(sade(x) in t for x in g) for g in p["hepsi"])
+    if p.get("hepsi"): return all(any(kok_bul(t, x) >= 0 for x in g) for g in p["hepsi"])
     if p.get("sira"): return sira_tamam(metin, p["sira"])
-    return any(sade(x) in t for x in p.get("k", []))
+    return any(kok_bul(t, x) >= 0 for x in p.get("k", []))
 
 
 class Yazili:
@@ -99,7 +115,7 @@ class Yazili:
                 if not a.get("ad") or not (a.get("k") or a.get("sira")): h.append(f"{yer}: anahtar eksik {a}")
                 # örnek cevap kendi anahtarlarını karşılamalı (motorun otomatik işaretlemesiyle aynı mantık)
                 cv = sade(m["cevap"])
-                if a.get("k") and not any(sade(x) in cv for x in a["k"]): h.append(f"{yer}: örnek cevap '{a['ad']}' anahtarını karşılamıyor")
+                if a.get("k") and not any(kok_bul(cv, x) >= 0 for x in a["k"]): h.append(f"{yer}: örnek cevap '{a['ad']}' anahtarını karşılamıyor")
                 if a.get("sira") and not sira_tamam(cv, a["sira"]): h.append(f"{yer}: örnek cevap sıra anahtarını karşılamıyor")
         if prova and not isinstance(m.get("puan"), int): h.append(f"{yer}: puan yok")
         if m.get("basamak"): self._basamak(m, yer, h)
@@ -115,12 +131,12 @@ class Yazili:
             if not p.get("serbest") and any(parca_ok(p, x) for x in p.get("havuz", [])): h.append(f"{yer} parça {j + 1}: çeldirici doğru sayılıyor")
         sablon = " ".join(p.get("bas", "") for p in b.get("parcalar", []))
         for a in an:
-            if (a.get("k") and any(sade(x) in sade(sablon) for x in a["k"])) or (a.get("sira") and sira_tamam(sablon, a["sira"])):
+            if (a.get("k") and any(kok_bul(sade(sablon), x) >= 0 for x in a["k"])) or (a.get("sira") and sira_tamam(sablon, a["sira"])):
                 h.append(f"{yer}: cümle başları '{a['ad']}' anahtarını kendiliğinden karşılıyor")
         kc = m.get("kisaCevap", "")
         if not kc: h.append(f"{yer}: kısa cevap yok")
         elif an:
-            r = sum(1 for a in an if (a.get("k") and any(sade(x) in sade(kc) for x in a["k"])) or (a.get("sira") and sira_tamam(kc, a["sira"]))) / len(an)
+            r = sum(1 for a in an if (a.get("k") and any(kok_bul(sade(kc), x) >= 0 for x in a["k"])) or (a.get("sira") and sira_tamam(kc, a["sira"]))) / len(an)
             if r < .7: h.append(f"{yer}: kısa cevap anahtarların %{round(r * 100)}'ini karşılıyor (en az %70)")
         if len(kc) > len(m.get("cevap", "")) and len(m.get("cevap", "")) > 40: h.append(f"{yer}: kısa cevap örnek cevaptan uzun")
 
@@ -146,7 +162,7 @@ class Yazili:
         for q in d["mebSorular"]:
             if q["id"] in ids: h.append("id tekrar " + q["id"])
             ids.add(q["id"]); self._soru(q, q["id"], h)
-            if len(q.get("ikizler", [])) < 1 and not d.get("ikizsiz"): h.append(q["id"] + ": ikiz yok")
+            if len(q.get("ikizler", [])) < 1 and not d.get("ikizsiz") and q.get("oncelik", 3) == 3: h.append(q["id"] + ": ikiz yok")
             for i, z in enumerate(q.get("ikizler", [])):
                 z.setdefault("kazanim", q["kazanim"]); z.setdefault("id", f"{q['id']}i{i + 1}")
                 if z["id"] in ids: h.append("id tekrar " + z["id"])
@@ -180,7 +196,10 @@ class Yazili:
             if not isinstance(d.get("mebToplam"), int): h.append("mebToplam yok (MEB dokümanındaki soru sayısı) ve mebHaric listesi")
             else:
                 dahil = [q.get("no") for q in d["mebSorular"]]; haric = [x.get("no") for x in d.get("mebHaric", [])]
-                if sorted(dahil + haric) != list(range(1, d["mebToplam"] + 1)): h.append(f"MEB kapsamı: dahil {sorted(dahil)} + hariç {sorted(haric)} ≠ 1–{d['mebToplam']} (eksik ya da çift soru)")
+                # mebAyrilan (Kemal, 30 Aralık 2026: "az ama öz"): senaryoya giren ama bilerek konmayan sorular [{no, kazanim, neden}]; sitede numarası ve nedeniyle görünür
+                ayr = [x.get("no") for x in d.get("mebAyrilan", [])]
+                if any(not x.get("kazanim") or not x.get("neden") for x in d.get("mebAyrilan", [])): h.append("mebAyrilan: kazanim ve neden gerekli")
+                if sorted(dahil + haric + ayr) != list(range(1, d["mebToplam"] + 1)): h.append(f"MEB kapsamı: dahil {sorted(dahil)} + ayrılan {sorted(ayr)} + hariç {sorted(haric)} ≠ 1–{d['mebToplam']} (eksik ya da çift soru)")
                 senaryo = set(d["dagilim"])
                 for x in d.get("mebHaric", []):
                     if not x.get("kazanim") or not x.get("ad"): h.append(f"MEB hariç {x.get('no')}: kazanim ve ad gerekli")
@@ -216,7 +235,7 @@ class Yazili:
         print(f"basamaklı madde {len(bm)} | parça {sum(len(m['basamak']['parcalar']) for m in bm)} | kısa cevap ort. {round(sum(len(m['kisaCevap']) for m in bm) / max(1, len(bm)))} harf (örnek cevap ort. {round(sum(len(m['cevap']) for m in bm) / max(1, len(bm)))})")
         print("Kuark doğru şık dağılımı (motor karıştırır):", [dag.count(i) for i in range(3)])
         if d.get("mebToplam"):
-            print(f"MEB kapsamı: {d['mebToplam']} soru → sitede {len(d['mebSorular'])}, hariç {len(d.get('mebHaric', []))} "
+            print(f"MEB kapsamı: {d['mebToplam']} soru → sitede {len(d['mebSorular'])}, kenara ayrılan {[x['no'] for x in d.get('mebAyrilan', [])]}, hariç {len(d.get('mebHaric', []))} "
                   f"{[(x['no'], x['kazanim']) for x in d.get('mebHaric', [])] if d.get('mebHaric') else ''}".rstrip())
         if h:
             print("HATA:", *h, sep="\n"); raise SystemExit(1)

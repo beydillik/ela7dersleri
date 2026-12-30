@@ -372,3 +372,67 @@ def h_yayilim():
         s += yazi(X(vs[0]) - (0 if ad == "Selma" else 4), y - 12, vs[0], 11) + yazi(X(vs[-1]) + (0 if ad == "Selma" else 4), y - 12, vs[-1], 11) + yazi(238, y + 26, t, 12, r, 700, "start")
     s += f"<line x1='228' y1='20' x2='228' y2='112' stroke='{C['sifir']}' stroke-width='2' stroke-dasharray='5 4'/>" + yazi(228, 14, "ikisinin de ortalaması 17", 12, C["sifir"], 700)
     return svg(440, 142, s, "Ortalamalar aynı, yayılımlar farklı")
+
+
+# ---------- MEB örnek soruları (d1y2, "Yazılıya Hazırlanıyorum" 2. yazılı): kareli açınımlar, sütun grafikleri ----------
+def _kareli(x, y, sut, sat, k, yuzler, ad=None):
+    """Kareli zeminde açınım. yuzler: {harf: (sütun, satır, genişlik, yükseklik)} (kare sayısı)."""
+    s = yazi(x + sut * k / 2, y - 6, ad, 12, C["sifir"], 700) if ad else ""
+    s += "".join(f"<path d='M{x + i * k} {y} v{sat * k}' stroke='{C['cizgi']}' stroke-width='.7'/>" for i in range(sut + 1)) + "".join(f"<path d='M{x} {y + i * k} h{sut * k}' stroke='{C['cizgi']}' stroke-width='.7'/>" for i in range(sat + 1))
+    for h, (a, b, g, yk) in yuzler.items():
+        s += f"<rect x='{x + a * k}' y='{y + b * k}' width='{g * k}' height='{yk * k}' fill='{C['pos']}' fill-opacity='.55' stroke='{C['yazi']}' stroke-width='1.4'/>" + (yazi(x + (a + g / 2) * k, round(y + (b + yk / 2) * k + 4, 1), h, 11, C["yazi"], 700) if h.strip() else "")
+    return s
+
+
+ACINIM_MEB5 = [   # MEB 5. sorudaki altı çizim, kare kare aynı
+    {"C": (2, 1, 1, 3), "A": (3, 1, 5, 3), "B": (3, 4, 5, 1), "D": (3, 5, 5, 3), "E": (8, 5, 2, 3), "F": (3, 8, 5, 1)},
+    {"A": (4, 1, 5, 3), "B": (4, 4, 5, 1), "C": (3, 5, 1, 3), "D": (4, 5, 5, 3), "E": (9, 5, 1, 3), "F": (4, 8, 5, 1)},
+    {"A": (2, 3, 5, 1), "B": (1, 4, 1, 3), "C": (2, 4, 5, 3), "D": (7, 4, 1, 3), "E": (8, 4, 5, 3), "F": (8, 3, 5, 1)},
+    {"A": (5, 1, 5, 3), "B": (5, 4, 5, 1), "C": (10, 4, 3, 1), "D": (5, 5, 5, 3), "E": (2, 8, 3, 1), "F": (5, 8, 5, 1)},
+    {"A": (4, 1, 5, 1), "B": (4, 2, 5, 3), "C": (3, 5, 1, 3), "D": (4, 5, 5, 3), "E": (9, 5, 1, 3), "F": (4, 8, 5, 1)},
+    {"A": (8, 2, 5, 1), "B": (1, 3, 1, 3), "C": (2, 3, 5, 3), "D": (7, 3, 1, 3), "E": (8, 3, 5, 3), "F": (2, 6, 5, 1)}]
+
+
+def alti_acinim_svg(k=10):
+    s = "".join(_kareli(10 + (i % 2) * (14 * k + 12), 22 + (i // 2) * (10 * k + 26), 14, 10, k, a, f"{i + 1}. açınım") for i, a in enumerate(ACINIM_MEB5))
+    return svg(340, 22 + 3 * (10 * k + 26), s, "Zımba teli kutusu için altı açınım çizimi")
+
+
+def kareli_acinim_svg(a, b, c, k=12, etiket="Kareli zeminde açınım"):
+    """Örnek çözüm: a·b·c kutusunun haç açınımı; yüzlerin içinde kenarları yazar (b: derinlik, c: yükseklik)."""
+    y = {f"{a}·{c}": (c + 1, 1, a, c), f"{a}·{b}": (c + 1, 1 + c, a, b), f"{a}·{c} ": (c + 1, 1 + c + b, a, c), f"{a}·{b} ": (c + 1, 1 + 2 * c + b, a, b), f"{b}·{c}": (1, 1 + c, c, b), f"{b}·{c} ": (1 + c + a, 1 + c, c, b)}
+    w, h = a + 2 * c + 2, 2 * (b + c) + 2
+    return svg(340, h * k + 12, _kareli((340 - w * k) / 2, 6, w, h, k, y), etiket)
+
+
+def _sutun(xs, ys, ust, adim, baslik, y_ad, x_ad="", ort=None, sapma=None, w=340, renk=None):
+    """Sütun grafiği (iç çizim, yükseklik 214). ort/sapma: ortalama çizgisi ve mavi sapma bölgesi; değerleri üstte yazar."""
+    x0, x1, y0, y1 = 40, w - 14, 184, 62; Yy = lambda v: round(y0 - (y0 - y1) * v / ust, 1); n = len(xs); adimx = (x1 - x0) / n
+    s = yazi(w / 2, 16, baslik, 12, C["yazi"], 700) + yazi(8, 50 if ort else 40, y_ad, 11, C["soluk"], 500, "start")
+    if ort is not None: s += yazi(w / 2, 34, f"Aritmetik ortalama = {str(ort).replace('.', ',')}   ·   Ortalama mutlak sapma = {str(sapma).replace('.', ',')}", 11.5, C["sifir"], 700)
+    for v in range(0, ust + 1, adim): s += f"<path d='M{x0} {Yy(v)} H{x1}' stroke='{C['cizgi']}' stroke-width='.8'/>" + yazi(x0 - 5, Yy(v) + 4, v, 11, C["soluk"], 500, "end")
+    for i, v in enumerate(ys):
+        x = x0 + adimx * i + adimx * .2
+        s += f"<rect x='{x:.1f}' y='{Yy(v)}' width='{adimx * .6:.1f}' height='{round(y0 - Yy(v), 1)}' fill='{renk or C['pos']}' fill-opacity='.75' stroke='{C['yazi']}' stroke-width='1'/>"
+        s += yazi(round(x + adimx * .3, 1), (y0 - 7) if v * 3 > ust else Yy(v) - 5, str(v).replace(".", ","), 12.5, C["yazi"], 700) + yazi(round(x + adimx * .3, 1), y0 + 15, xs[i], 11)
+    if ort is not None:
+        s += f"<rect x='{x0}' y='{Yy(ort + sapma)}' width='{x1 - x0}' height='{round(Yy(ort - sapma) - Yy(ort + sapma), 1)}' fill='{C['neg']}' fill-opacity='.35'/><path d='M{x0} {Yy(ort)} H{x1}' stroke='{C['neg']}' stroke-width='2.4'/>"
+    return s + f"<path d='M{x0} {y1 - 8} V{y0} H{x1}' fill='none' stroke='{C['yazi']}' stroke-width='1.6'/>" + (yazi(x1, y0 + 30, x_ad, 11, C["soluk"], 500, "end") if x_ad else "")
+
+
+def sutun_svg(*a, etiket="Sütun grafiği", **k): return svg(340, 222, _sutun(*a, **k), etiket)
+def iki_sutun_svg(g1, g2, etiket="İki sütun grafiği", alt=None):
+    return svg(340, 436 if alt else 420, _sutun(**g1) + f"<g transform='translate(0 212)'>{_sutun(**g2)}</g>" + (yazi(170, 426, alt, 10.5, C["soluk"], 500) if alt else ""), etiket)
+
+
+def h_ortanca():
+    s, L = "", (2, 2, 3, 5, 9)
+    s += yazi(150, 22, "1) Küçükten büyüğe sırala", 13, C["sifir"], 700)
+    for i, v in enumerate(L):
+        x = 26 + i * 52; r = C["yesil"] if i == 2 else "#2b3560"
+        s += f"<rect x='{x}' y='36' width='42' height='38' rx='8' fill='{r}' fill-opacity='{.9 if i == 2 else 1}' stroke='{C['yazi']}' stroke-width='1.4'/>" + yazi(x + 21, 61, v, 18, "#10162b" if i == 2 else C["yazi"], 700)
+    s += yazi(151, 96, "↑ ortadaki: ortanca = 3", 13, C["yesil"], 700)
+    s += f"<path d='M26 112 H120' stroke='{C['pos']}' stroke-width='3'/>" + yazi(73, 130, "2 iki kez", 11, C["pos"], 600) + yazi(73, 146, "tepe değer = 2", 13, C["pos"], 700)
+    s += yazi(228, 130, "9 − 2 = 7", 11, C["kirmizi"], 600) + yazi(228, 146, "açıklık = 7", 13, C["kirmizi"], 700)
+    s += f"<rect x='300' y='30' width='130' height='108' rx='10' fill='{C['neg']}' fill-opacity='.18' stroke='{C['neg']}' stroke-width='1.5'/>" + "".join(yazi(365, 54 + i * 19, t, 12, r, 700) for i, (t, r) in enumerate((("Ortada iki sayı", C["neg"]), ("varsa:", C["neg"]), ("topla, 2'ye böl", C["yazi"]), ("3 ve 4 →", C["soluk"]), ("7 : 2 = 3,5", C["yazi"]))))
+    return svg(440, 158, s, "Sırala, ortadaki ortanca, en çok tekrar eden tepe değer, en büyük eksi en küçük açıklık")

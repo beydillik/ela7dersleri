@@ -132,8 +132,15 @@ Kemal taslakta Fen u3k1 testini denedi: son 2 soru (metinli) hâlâ "sorunun kal
 - Test'te `ne` verisi olmayan sorularda sorunun kalbine dokunma adımı sürüyor; `ne` + ikiz verisi ünite ünite yazılıyor (fen1 u3k1–u3k2 `pilot.py`; fen1 u3k3–u3k10 `pilot_u3.py`, 12 Kasım 2026: 105 soruda `ne`, 29 ikiz çift, 30 yeni soru; üretici klasördeki bütün `.py` dosyalarını birleştirir). İkiz eşinin cevabı çeldiricilerden birinde bulunsun (yoksa ayırt etme ölçülmez); ipucu eşin cevabını söylemesin (ikizler karışık sırayla gelir).
 
 ## Yazılıya Hazırlık · Matematik 2. yazılı (30 Aralık 2026; skill'e taşınacak)
-- `mat1` d1y2 (`#yazili2`, Senaryo 3, 7 soru): MEB örnek sorusu yok → `soruBaslik: "Örnek Sorular"`, `soruEtiket: "Soru"`; sorular kitaptaki soru kalıplarından yeni sayılarla. Senaryo: MAT.7.4.2 (2), 7.4.4 (1), 7.4.5 (1), 7.4.6 (1), 7.6.1 (2).
+- (ESKİ, aşağıdaki sadeleştirmeyle değişti) `mat1` d1y2 (`#yazili2`, Senaryo 3, 7 soru): MEB örnek sorusu yok → `soruBaslik: "Örnek Sorular"`, `soruEtiket: "Soru"`; sorular kitaptaki soru kalıplarından yeni sayılarla. Senaryo: MAT.7.4.2 (2), 7.4.4 (1), 7.4.5 (1), 7.4.6 (1), 7.6.1 (2).
 - Kemal'in amacı: Ela önce denesin, bir şey yazsın, çözemezse de puan alsın → her Hatırla kartının son maddesi **"Takılırsan bunu yaz"**; anahtarların ilki çoğunlukla formül ya da ilk işlem.
 - Kazanımda isteğe bağlı `izle: [{konu, ad}]` → Hatırla kartının başında "🎬 Önce izle: …" (yeni sekmede `#<konu>/hizli`). Yeni animasyon üretmeden var olan İzle kullanılır.
 - `soruBaslik` varsa Konu Tekrarı ve prova köprüsü metinleri "MEB" demez (`yzSoruKucuk`).
 - Çizimler `cizim_mat.py`: `kutu_svg`, `acinim_svg`, `iki_kup_svg`, `cizgi_grafik`, `dereceli_svg`, `h_*`.
+
+### d1y2 sadeleştirme: "az ama öz" (30 Aralık 2026, Kemal; skill'e taşınacak)
+- MEBİ "Yazılıya Hazırlanıyorum" (19 soru) geldi: 13'ü Senaryo 3'ün kazanımlarında. Sitede 9 MEB sorusu (★★★ 6, 9, 11, 16, 18 · ★★ 8, 13, 17 · ★ 5), 5 benzer (yalnız ★★★), 5 konu, 1 prova, 11 animasyon bölümü. Önce geçer not, sonra ek; uzun ve zor olanlar kenarda.
+- **`mebAyrilan`** [{no, kazanim, neden}]: senaryoya giren ama bilerek konmayan MEB soruları. Kapsam notunda ve "Bu yazılıda olmayanlar"da numarası ve nedeniyle görünür; doğrulayıcı dahil + ayrılan + hariç = 1…mebToplam ister.
+- İkiz yalnız `oncelik: 3` (ya da önceliksiz) soruda zorunlu.
+- **`cevapSvg`** (madde): çizim isteyen soruda örnek çizim; kontrol ekranında ve çalışma kâğıdının cevap anahtarında.
+- **Anahtar kökünde `#`** = sayı sınırı: `"#20"` 200'de, `"#2"` 2,5'te bulunmaz (`yzKok` = `kok_bul`). Eşleştirme artık kıvrık kesmeyi (’) ve ondalık noktayı (0.5) da tanır. Karar kökleri yalın ad olmasın ("2. oda" değil "2. odaya", "2. oda, ç"): öğrenci satırları etiketlerken kendiliğinden puan alıyordu.
