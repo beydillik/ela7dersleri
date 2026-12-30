@@ -1,0 +1,376 @@
+{
+ "id": "u9k2",
+ "unite": "Unit 9: A holiday on the moon",
+ "baslik": "Travel 2 (accommodation, destination, booking…)",
+ "sayfalar": "SB s. 107, 126, 136 · WB s. 72, 78",
+ "giris": "Nereye gidiyoruz? Nerede kalacağız? Yer ayırttık mı? Tatil planı yaparken gereken 6 kelimeyi öğreneceğiz. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "accommodation",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(38 92) scale(1.05)'><rect x='-28' y='-66' width='56' height='66' fill='#ffe0b0' stroke='#1b2340' stroke-width='1.6'/><rect x='-21' y='-46' width='10' height='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='-5' y='-46' width='10' height='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='11' y='-46' width='10' height='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='-21' y='-30' width='10' height='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='-5' y='-30' width='10' height='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='11' y='-30' width='10' height='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='-7' y='-15' width='14' height='15' fill='#8a5a2e' stroke='#1b2340' stroke-width='1.6'/><rect x='-22' y='-64' width='44' height='13' rx='3' fill='#c0563a'/><text x='0' y='-54' text-anchor='middle' fill='#fff' font-size='11' font-weight='700'>HOTEL</text></g><g transform='translate(92 92) scale(0.62)'><path d='M-36,0 L0,-46 L36,0 Z' fill='#ff9f5a' stroke='#1b2340' stroke-width='1.6'/><path d='M-11,0 L0,-34 L11,0 Z' fill='#1b2340'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kalacak yer</text></svg>",
+   "aciklama": "Tatilde kalınan yer: otel, pansiyon, çadır…",
+   "ek": "Yazarken dikkat: iki {{c}} ve iki {{m}} var. Önüne {{an}} gelmez.",
+   "akilda": "kalacak yer",
+   "ornek": "Hotels, hostels or villas: any accommodation is OK for me.",
+   "ornekTr": "Otel, pansiyon ya da villa; her türlü kalacak yer bana uyar. (WB s. 78)",
+   "soru": {
+    "soru": "Gece uyuyacak yer lazım. Otellere ve pansiyonlara bakıyorsun. Ne arıyorsun?",
+    "secenekler": [
+     "a destination",
+     "accommodation",
+     "a tourist attraction"
+    ],
+    "dogru": 1,
+    "ipucu": "Otelin de pansiyonun da ortak adı.",
+    "aciklama": "{{accommodation}}: kalacak yer. (WB s. 72; örnek bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "destination",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M18,88 q24,4 34,-20 q10,-20 38,-16' stroke='#c9d3f2' stroke-width='4.5' stroke-dasharray='7 6' fill='none'/><g transform='translate(90 52) scale(1.05)'><path d='M0,0 q-15,-16 -15,-27 a15,15 0 0 1 30,0 q0,11 -15,27 Z' fill='#e0565b' stroke='#fff' stroke-width='1.8'/><circle cy='-27' r='5.5' fill='#fff'/></g><circle cx='18' cy='88' r='5' fill='#fff'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>varılacak yer</text></svg>",
+   "aciklama": "Varılacak yer. Yolculuğun bittiği nokta.",
+   "ek": "{{holiday destination}}: tatil için gidilen yer.",
+   "akilda": "varılacak yer",
+   "ornek": "We arrived at our final destination on time.",
+   "ornekTr": "Son varış noktamıza zamanında ulaştık. (WB s. 78)",
+   "soru": {
+    "soru": "Uçak biletinde “Nereye: Antalya” yazıyor. Antalya senin için ne?",
+    "secenekler": [
+     "my destination",
+     "my booking",
+     "my accommodation"
+    ],
+    "dogru": 0,
+    "ipucu": "Yolculuk orada bitecek.",
+    "aciklama": "{{destination}}: varılacak yer. (WB s. 72; örnek bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "booking",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(42 88) scale(1.35)'><rect x='-14' y='-52' width='28' height='52' rx='5' fill='#1b2340' stroke='#ffd166' stroke-width='3'/><circle cy='-6' r='2.5' fill='#fff'/><path d='M-6,-36 q-2,12 10,16 l3,-5 l-5,-3 l-3,2 q-3,-3 -3,-6 l3,-2 l-2,-6 Z' fill='#57d68d'/></g><g transform='translate(90 82) scale(0.8)'><rect x='-22' y='-40' width='44' height='40' rx='4' fill='#fff' stroke='#1b2340'/><path d='M-22,-36 q0,-4 4,-4 H18 q4,0 4,4 V-29 H-22 Z' fill='#e0565b'/><path d='M-11,-44 V-36 M11,-44 V-36' stroke='#1b2340' stroke-width='2.5' stroke-linecap='round'/><rect x='-17' y='-25' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-17' y='-17' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-17' y='-9' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-8' y='-25' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-8' y='-17' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-8' y='-9' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='1' y='-25' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='1' y='-17' width='6' height='5' rx='1' fill='#ffd166'/><rect x='1' y='-9' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='10' y='-25' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='10' y='-17' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='10' y='-9' width='6' height='5' rx='1' fill='#c9d3f2'/></g><g transform='translate(60 30) scale(1)'><circle cx='0' cy='0' r='12' fill='#2f9e6e' stroke='#fff' stroke-width='1.5'/><path d='M-5.4,0 l4.2,4.8 l7.2,-9.0' stroke='#fff' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>yer ayırtma</text></svg>",
+   "aciklama": "Rezervasyon. Oda, koltuk ya da bilet için önceden yer ayırtmak.",
+   "ek": "{{make a booking}}: yer ayırtmak. Fiili {{book}}.",
+   "akilda": "yer ayırtma",
+   "ornek": "I went online and made all the bookings for my trip next week.",
+   "ornekTr": "İnternete girip gelecek haftaki gezim için bütün rezervasyonları yaptım. (WB s. 78)",
+   "soru": {
+    "soru": "Tatilden bir ay önce oteldeki odanı ayırttın, onay mesajı geldi. Ne yaptın?",
+    "secenekler": [
+     "I arrived at the hotel.",
+     "I went abroad.",
+     "I made a booking."
+    ],
+    "dogru": 2,
+    "ipucu": "Daha otele gitmedin. Yalnız yerini garantiledin.",
+    "aciklama": "{{make a booking}}: yer ayırtmak. (WB s. 72; örnek bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "abroad",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 58) scale(1)'><g transform='scale(1.1333333333333333)'><circle r='30' fill='#4aa3e0' stroke='#1b2340' stroke-width='1.6'/><path d='M-22,-16 Q-8,-28 0,-18 Q2,-8 -8,-6 Q-6,4 -14,8 Q-24,2 -22,-16 Z M8,-22 Q22,-18 26,-6 Q18,2 10,-4 Q4,-12 8,-22 Z M4,8 Q16,4 18,14 Q12,26 4,24 Q-2,16 4,8 Z' fill='#4fb06a'/></g></g><g transform='translate(82 32) scale(1)'><g transform='translate(0 0) scale(0.75)'><path d='M-34,2 Q-34,-6 -24,-6 H22 Q38,-5 38,2 Q38,8 24,8 H-24 Q-34,8 -34,2 Z' fill='#f4f7ff' stroke='#1b2340' stroke-width='1.6'/><path d='M-30,-5 L-38,-22 H-29 L-18,-6 Z M-6,4 L-20,24 H-10 L12,4 Z' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><path d='M-2,-6 L-10,-18 H-3 L10,-6 Z' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><circle cx='-14' cy='0' r='2.2' fill='#3b6fc4'/><circle cx='-4' cy='0' r='2.2' fill='#3b6fc4'/><circle cx='6' cy='0' r='2.2' fill='#3b6fc4'/><circle cx='16' cy='0' r='2.2' fill='#3b6fc4'/><path d='M28,-3 H34' stroke='#3b6fc4' stroke-width='3'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>yurt dışı</text></svg>",
+   "aciklama": "Yurt dışına, yurt dışında. Kendi ülkenden başka bir ülkede.",
+   "ek": "{{go abroad}} deriz, {{go to abroad}} demeyiz.",
+   "akilda": "yurt dışı",
+   "ornek": "I didn't stay in my own country for my last holiday; I went abroad.",
+   "ornekTr": "Son tatilimde kendi ülkemde kalmadım, yurt dışına çıktım. (WB s. 78)",
+   "soru": {
+    "soru": "Teyzen pasaportunu aldı ve Japonya'ya uçtu. Teyzen ne yaptı?",
+    "secenekler": [
+     "She stayed at home.",
+     "She went abroad.",
+     "She made a booking."
+    ],
+    "dogru": 1,
+    "ipucu": "Kendi ülkesinde mi kaldı?",
+    "aciklama": "{{go abroad}}: yurt dışına çıkmak. (SB s. 107; örnek bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "holiday resort",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 96) scale(1)'><rect x='-50.0' y='-34' width='100' height='20' fill='#4aa3e0'/><path d='M-50.0,-14 Q0,-22 50.0,-14 V0 H-50.0 Z' fill='#f0d79a'/></g><g transform='translate(44 70) scale(0.72)'><rect x='-28' y='-66' width='56' height='66' fill='#ffe0b0' stroke='#1b2340' stroke-width='1.6'/><rect x='-21' y='-46' width='10' height='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='-5' y='-46' width='10' height='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='11' y='-46' width='10' height='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='-21' y='-30' width='10' height='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='-5' y='-30' width='10' height='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='11' y='-30' width='10' height='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='-7' y='-15' width='14' height='15' fill='#8a5a2e' stroke='#1b2340' stroke-width='1.6'/><rect x='-22' y='-64' width='44' height='13' rx='3' fill='#c0563a'/><text x='0' y='-54' text-anchor='middle' fill='#fff' font-size='11' font-weight='700'>HOTEL</text></g><g transform='translate(90 82) scale(1)'><g transform='translate(0 0) scale(0.85)'><path d='M0,0 Q6,-22 0,-42' stroke='#a9743f' stroke-width='6' fill='none'/><path d='M0,-42 Q-20,-54 -28,-34 Q-14,-40 0,-42 Q-16,-30 -14,-18 Q-6,-32 0,-42 Q14,-30 14,-18 Q22,-34 0,-42 Q18,-54 28,-36 Q14,-42 0,-42 Z' fill='#3fa35f' stroke='#1b2340' stroke-width='1.4'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>tatil köyü</text></svg>",
+   "aciklama": "Tatil köyü. Oteli, havuzları ve restoranları olan büyük tatil yeri.",
+   "ek": "Çoğu zaman deniz kıyısında olur. (kitap dışı bilgi)",
+   "akilda": "tatil köyü",
+   "ornek": "I stayed in a big holiday resort and my room looked out over the beach.",
+   "ornekTr": "Büyük bir tatil köyünde kaldım, odam plaja bakıyordu. (WB s. 78)",
+   "soru": {
+    "soru": "Otel, üç havuz, restoranlar, oyun alanı… Hepsi aynı yerde, bir hafta oradaydınız. Neresi burası?",
+    "secenekler": [
+     "a holiday resort",
+     "a tourist attraction",
+     "a booking"
+    ],
+    "dogru": 0,
+    "ipucu": "Hem kaldın hem yüzdün hem yemek yedin.",
+    "aciklama": "{{holiday resort}}: tatil köyü. (WB s. 72; örnek bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "tourist attraction",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(40 92) scale(0.9)'><path d='M-24,0 L-14,-62 H14 L24,0 Z' fill='#d8c19a' stroke='#1b2340' stroke-width='1.6'/><rect x='-19' y='-72' width='38' height='11' fill='#c9ab78' stroke='#1b2340' stroke-width='1.6'/><path d='M-17,-72 L0,-94 L17,-72 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1.6'/><path d='M-6,0 V-13 Q-6,-20 0,-20 Q6,-20 6,-13 V0 Z' fill='#5a3a26'/><rect x='-4' y='-50' width='8' height='13' rx='4' fill='#5a3a26'/></g><g transform='translate(71.0 92) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(88.0 87) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(105.0 92) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(88 44) scale(0.7)'><rect x='-22' y='-24' width='44' height='28' rx='5' fill='#1b2340' stroke='#c9d3f2' stroke-width='2.5'/><circle cy='-9' r='9' fill='#5aa9ff' stroke='#fff' stroke-width='2.5'/><rect x='-14' y='-30' width='12' height='7' rx='2' fill='#c9d3f2'/><circle cx='15' cy='-18' r='2.4' fill='#ffd166'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>turistik yer</text></svg>",
+   "aciklama": "Turistlerin görmeye geldiği yer.",
+   "ek": "Müze, kale, doğal bir güzellik… Hepsi olabilir.",
+   "akilda": "turistik yer",
+   "ornek": "People like to visit the old market in my city – it's a popular tourist attraction.",
+   "ornekTr": "İnsanlar şehrimdeki eski çarşıyı gezmeyi sever; sevilen bir turistik yerdir. (WB s. 78)",
+   "soru": {
+    "soru": "Eski kaleyi görmek için her gün yüzlerce gezgin geliyor. Kale ne?",
+    "secenekler": [
+     "a holiday resort",
+     "accommodation",
+     "a tourist attraction"
+    ],
+    "dogru": 2,
+    "ipucu": "Gelenler orada uyumuyor, yalnız gezip bakıyor.",
+    "aciklama": "{{tourist attraction}}: turistik yer. (SB s. 107; örnek bizim)"
+   },
+   "renk": "#c2487f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "hostel",
+   "tr": "pansiyon, hostel"
+  },
+  {
+   "en": "beach",
+   "tr": "plaj"
+  },
+  {
+   "en": "popular",
+   "tr": "sevilen, yaygın"
+  },
+  {
+   "en": "passport",
+   "tr": "pasaport"
+  },
+  {
+   "en": "market",
+   "tr": "çarşı, pazar"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "We arrived at our final destination on time.",
+   "tr": "Son varış noktamıza zamanında ulaştık. (WB s. 78)"
+  },
+  {
+   "en": "Any accommodation is OK for me.",
+   "tr": "Her türlü kalacak yer bana uyar. (WB s. 78; kısaltıldı)"
+  },
+  {
+   "en": "I went online and made all the bookings for my trip next week.",
+   "tr": "İnternete girip gelecek haftaki gezim için bütün rezervasyonları yaptım. (WB s. 78)"
+  },
+  {
+   "en": "I usually book my accommodation online.",
+   "tr": "Kalacak yerimi genellikle internetten ayırtırım. (SB s. 136)"
+  },
+  {
+   "en": "I stayed in a big holiday resort.",
+   "tr": "Büyük bir tatil köyünde kaldım. (WB s. 78; kısaltıldı)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{accommodation}}: kalacak yer.",
+  "{{destination}}: varılacak yer.",
+  "{{make a booking}}: yer ayırtmak.",
+  "{{go abroad}}: yurt dışına çıkmak.",
+  "{{holiday resort}} tatil köyü · {{tourist attraction}} turistik yer."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "decoration",
+    "destination",
+    "station"
+   ],
+   "dogru": 1,
+   "ipucu": "Kelimenin başını da ortasını da dinle.",
+   "aciklama": "Duyduğun kelime {{destination}}: varılacak yer.",
+   "kavram": "destination",
+   "dinle": "destination"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "I've never been bored.",
+    "I've never been alone.",
+    "I've never been abroad."
+   ],
+   "dogru": 2,
+   "ipucu": "Son kelimenin ilk ve son sesini dinle.",
+   "aciklama": "Duyduğun cümle {{I've never been abroad.}} Hiç yurt dışına çıkmadım. (cümle bizim)",
+   "kavram": "abroad",
+   "dinle": "I've never been abroad."
+  },
+  {
+   "soru": "{{The hotel is always full in July, so make a ____ now.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "booking",
+    "destination",
+    "tourist attraction"
+   ],
+   "dogru": 0,
+   "ipucu": "{{full}}, dolu demek. Yer kalmadan ne yapmalısın?",
+   "aciklama": "{{make a booking}}: yer ayırtmak. (SB s. 107; cümle bizim)",
+   "kavram": "booking"
+  },
+  {
+   "soru": "{{This town has different types of ____: two hotels, a hostel and a campsite.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "booking",
+    "accommodation",
+    "destination"
+   ],
+   "dogru": 1,
+   "ipucu": "Sayılan üç yerde ne yapılır?",
+   "aciklama": "Hepsi kalınan yer: {{accommodation}}. (WB s. 72; cümle bizim)",
+   "kavram": "accommodation"
+  },
+  {
+   "soru": "{{The train stops in Eskişehir, but our final ____ is Ankara.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "accommodation",
+    "booking",
+    "destination"
+   ],
+   "dogru": 2,
+   "ipucu": "{{final}}, son demek. Trenden nerede inecekler?",
+   "aciklama": "Yolculuk Ankara'da bitiyor: {{destination}}. (WB s. 78; cümle bizim)",
+   "kavram": "destination"
+  },
+  {
+   "soru": "Hangisi bir {{tourist attraction}} olabilir?",
+   "secenekler": [
+    "a famous waterfall",
+    "a plane ticket",
+    "your bedroom"
+   ],
+   "dogru": 0,
+   "ipucu": "Başka şehirlerden insanlar bunu görmeye gelir mi?",
+   "aciklama": "{{a famous waterfall}}: ünlü bir şelale. (SB s. 107; örnek bizim)",
+   "kavram": "tourist attraction"
+  },
+  {
+   "soru": "Tatil köyünde havuzların yanında ne vardı?",
+   "secenekler": [
+    "su kaydırağı",
+    "mini golf alanı",
+    "sinema"
+   ],
+   "dogru": 1,
+   "ipucu": "{{and}} kelimesinden sonrasını oku.",
+   "aciklama": "{{two pools and a mini-golf course}}: iki havuz ve bir mini golf alanı. (metin bizim)",
+   "kavram": "holiday resort",
+   "metinBaslik": "Our Summer",
+   "metin": [
+    "{{We stayed at a holiday resort this summer.}}",
+    "{{It had two pools and a mini-golf course.}}",
+    "{{My brother learned to swim there.}}",
+    "{{We want to go back next year.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "{{pools}} geçen cümleyi ara.",
+   "serit": "Tatil köyünde havuzdan başka olan şey",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Havuzdan başka olan şeyi istiyor.",
+     "Anahtar kelime: {{pools}}, havuzlar.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin bunu yazıyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "Yazan kişi dün ne yaptı?",
+   "secenekler": [
+    "Almanya'ya gitti.",
+    "Kartpostal gönderdi.",
+    "Uçakta yer ayırttı."
+   ],
+   "dogru": 2,
+   "ipucu": "{{flight}}, uçuş demek. Yanındaki kelimeyi hatırla.",
+   "aciklama": "{{I made my flight booking yesterday.}} Dün uçakta yerimi ayırttım. (metin bizim)",
+   "kavram": "booking",
+   "metinBaslik": "An Email to Nil",
+   "metin": [
+    "{{Hi Nil! I'm going abroad in July.}}",
+    "{{I'm going to stay with my aunt in Germany.}}",
+    "{{I made my flight booking yesterday.}}",
+    "{{Send me your address and I'll write you a postcard.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{yesterday}} geçen cümleyi ara.",
+   "serit": "E-postayı yazanın dün yaptığı iş",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Dün yapılan işi istiyor, temmuzda yapılacağı değil.",
+     "Anahtar kelime: {{yesterday}}, dün.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu iş oldu mu, yoksa olacak mı?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "holiday resort": {
+    "ek": "Çoğu zaman deniz kıyısında olur.",
+    "ornekTr": "Büyük bir tatil köyünde kaldım, odam plaja bakıyordu."
+   },
+   "accommodation": {
+    "ornekTr": "Otel, pansiyon ya da villa; her türlü kalacak yer bana uyar.",
+    "ara": {
+     "yer": "a",
+     "soru": "Nerede uyuyacaklarını hangi cümle söylüyor? Dokun.",
+     "cumle": "{Our plane leaves at six.} {+We've got a room in a small guest house.} {The weather is great.}"
+    }
+   },
+   "destination": {
+    "ornekTr": "Son varış noktamıza zamanında ulaştık."
+   },
+   "booking": {
+    "ornekTr": "İnternete girip gelecek haftaki gezim için bütün rezervasyonları yaptım."
+   },
+   "abroad": {
+    "ornekTr": "Son tatilimde kendi ülkemde kalmadım, yurt dışına çıktım.",
+    "ara": {
+     "yer": "a",
+     "soru": "Ülkesinden çıkan kim? Dokun.",
+     "cumle": "{Ali} from Izmir is in Bodrum, {+Ece} from Ankara is in Spain, and {Mert} from Bursa is in Van."
+    }
+   },
+   "tourist attraction": {
+    "ornekTr": "İnsanlar şehrimdeki eski çarşıyı gezmeyi sever; sevilen bir turistik yerdir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Gezginlerin görmek istediği yer hangisi? Dokun.",
+     "cumle": "Our town has got {a car park}, {a bank} and {+a beautiful old palace}."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "{{accommodation}}: {kalacak|varılacak} yer."
+   },
+   {
+    "i": 2,
+    "c": "{{make a booking}}: {yer ayırtmak|yola çıkmak}."
+   }
+  ]
+ }
+}

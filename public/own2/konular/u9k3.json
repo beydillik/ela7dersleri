@@ -1,0 +1,399 @@
+{
+ "id": "u9k3",
+ "unite": "Unit 9: A holiday on the moon",
+ "baslik": "be going to ve present continuous (gelecek)",
+ "sayfalar": "SB s. 109 · WB s. 74, 104, 105",
+ "giris": "Hafta sonu ne yapacaksın? Yağmur yağacak mı? Geleceği anlatmak için iki yol öğreneceğiz: {{be going to}} ve {{present continuous}}. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "be going to: plan",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12.0' y='25' width='96' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='46' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>going to</text><g transform='translate(60 80) scale(1)'><g transform='translate(0 0) scale(0.8)'><path d='M-34,2 Q-34,-6 -24,-6 H22 Q38,-5 38,2 Q38,8 24,8 H-24 Q-34,8 -34,2 Z' fill='#f4f7ff' stroke='#1b2340' stroke-width='1.6'/><path d='M-30,-5 L-38,-22 H-29 L-18,-6 Z M-6,4 L-20,24 H-10 L12,4 Z' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><path d='M-2,-6 L-10,-18 H-3 L10,-6 Z' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><circle cx='-14' cy='0' r='2.2' fill='#3b6fc4'/><circle cx='-4' cy='0' r='2.2' fill='#3b6fc4'/><circle cx='6' cy='0' r='2.2' fill='#3b6fc4'/><circle cx='16' cy='0' r='2.2' fill='#3b6fc4'/><path d='M28,-3 H34' stroke='#3b6fc4' stroke-width='3'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>karar verdim</text></svg>",
+   "aciklama": "Yapmaya karar verdiğimiz şeyi anlatır.",
+   "ek": "Kalıp: {{am, is, are}} + {{going to}} + yalın fiil.",
+   "akilda": "karar: yapacağım",
+   "ornek": "After we finish school, I'm going to travel to Australia.",
+   "ornekTr": "Okulu bitirdikten sonra Avustralya'ya seyahat edeceğim. (WB s. 104)",
+   "formul": [
+    [
+     {
+      "t": "I",
+      "r": "ozne",
+      "alt": "kim"
+     },
+     {
+      "t": "'m",
+      "r": "yard"
+     },
+     {
+      "t": "going to",
+      "r": "kelime",
+      "alt": "-ecek"
+     },
+     {
+      "t": "travel",
+      "r": "fiil",
+      "alt": "yalın"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "“Karar verdim, yazın gitar öğreneceğim” demek istiyorsun. Hangisi doğru?",
+    "secenekler": [
+     "I'm going to learn the guitar.",
+     "I going to learn the guitar.",
+     "I'm going to learning the guitar."
+    ],
+    "dogru": 0,
+    "ipucu": "Üç parçayı da ara: yardımcı kelime, {{going to}}, yalın fiil.",
+    "aciklama": "{{I'm going to learn}}: öğreneceğim. (WB s. 104; cümle bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "be going to: prediction",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 40) scale(1)'><g transform='translate(0 0) scale(0.85)'><path d='M-34,14 Q-52,12 -47,-4 Q-44,-17 -28,-14 Q-20,-33 2,-28 Q19,-31 25,-14 Q46,-16 46,1 Q46,14 31,14 Z' fill='#c9d3f2' stroke='#9fb0d8' stroke-width='1.5'/><path d='M-28,24 l-6,16 M-8,24 l-6,16 M12,24 l-6,16 M32,24 l-6,16' stroke='#7cc7ff' stroke-width='4.5' stroke-linecap='round'/></g></g><rect x='12.0' y='73' width='96' height='30' rx='8' fill='#3b6fc4'/><text x='60' y='94' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>going to</text></svg>",
+   "aciklama": "Tahmin de anlatır: Böyle olacak gibi görünüyor.",
+   "ek": "Tahmin için çoğu zaman bir ipucu vardır. Gördüğüne bakıp ne olacağını söylersin. (kitap dışı bilgi)",
+   "akilda": "tahmin",
+   "ornek": "The whole flying experience is going to change.",
+   "ornekTr": "Bütün uçuş deneyimi değişecek. (SB s. 109)",
+   "soru": {
+    "soru": "{{Look at those dark clouds! It's going to rain.}} Konuşan kişi ne yapıyor?",
+    "secenekler": [
+     "Randevu veriyor.",
+     "Tahmin yapıyor.",
+     "Geçmişi anlatıyor."
+    ],
+    "dogru": 1,
+    "ipucu": "Yağmur başladı mı? Bunu nereden anlıyor?",
+    "aciklama": "Kara bulutlara bakıp yağmur yağacağını tahmin ediyor. (SB s. 109; cümle bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "present continuous: arrangement",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 72) scale(1.3)'><rect x='-22' y='-40' width='44' height='40' rx='4' fill='#fff' stroke='#1b2340'/><path d='M-22,-36 q0,-4 4,-4 H18 q4,0 4,4 V-29 H-22 Z' fill='#e0565b'/><path d='M-11,-44 V-36 M11,-44 V-36' stroke='#1b2340' stroke-width='2.5' stroke-linecap='round'/><rect x='-17' y='-25' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-17' y='-17' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-17' y='-9' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-8' y='-25' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-8' y='-17' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-8' y='-9' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='1' y='-25' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='1' y='-17' width='6' height='5' rx='1' fill='#ffd166'/><rect x='1' y='-9' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='10' y='-25' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='10' y='-17' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='10' y='-9' width='6' height='5' rx='1' fill='#c9d3f2'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>günü belli plan</text></svg>",
+   "aciklama": "Günü ya da saati belli, ayarlanmış planı anlatır: {{am, is, are}} + {{-ing}}.",
+   "ek": "Zaman sözüne bak: {{next week}} varsa şu anı değil, geleceği anlatır.",
+   "akilda": "ayarlanmış plan",
+   "ornek": "Next week I'm travelling from Beijing to Shanghai.",
+   "ornekTr": "Gelecek hafta Pekin'den Şanghay'a gidiyorum. (SB s. 109)",
+   "soru": {
+    "soru": "{{I'm meeting Ece at five o'clock tomorrow.}} Bu cümle neyi anlatıyor?",
+    "secenekler": [
+     "Şu anda yaptığım işi",
+     "Her gün yaptığım işi",
+     "Saati belli bir planı"
+    ],
+    "dogru": 2,
+    "ipucu": "Cümlenin sonundaki zaman sözüne bak.",
+    "aciklama": "{{at five o'clock tomorrow}}: yarın saat beşte. Buluşma ayarlanmış. (SB s. 109; cümle bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "isn't going to",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='25.0' y='19' width='70' height='30' rx='8' fill='#b8434e'/><text x='60' y='40' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>isn't</text><text x='60' y='64' text-anchor='middle' fill='#ffd166' font-size='18' font-weight='700'>+</text><rect x='12.0' y='71' width='96' height='30' rx='8' fill='#46527e'/><text x='60' y='92' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>going to</text></svg>",
+   "aciklama": "Olumsuzu: yapmayacak. {{not}} hep {{going to}} sözünden önce gelir.",
+   "ek": "{{I'm not}}, {{she isn't}}, {{we aren't going to}}.",
+   "akilda": "yapmayacak",
+   "ornek": "We're not going to take the bus.",
+   "ornekTr": "Otobüse binmeyeceğiz. (WB s. 104)",
+   "soru": {
+    "soru": "{{This bag is too expensive. She ____ going to buy it.}} Hangisi gelir?",
+    "secenekler": [
+     "isn't",
+     "doesn't",
+     "don't"
+    ],
+    "dogru": 0,
+    "ipucu": "Kalıp {{am, is, are}} ile kuruluyor. Olumsuzunu ara.",
+    "aciklama": "{{She isn't going to buy it.}} Onu almayacak. (WB s. 104; cümle bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Are you going to …?",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='30.0' y='13' width='60' height='30' rx='8' fill='#b8661a'/><text x='60' y='34' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>Are</text><text x='60' y='74' text-anchor='middle' fill='#fff' font-size='17' font-weight='700'>you going to</text><text x='60' y='104' text-anchor='middle' fill='#ffd166' font-size='30' font-weight='700'>?</text></svg>",
+   "aciklama": "Yapacak mısın? Soruda {{am, is, are}} başa geçer.",
+   "ek": "Soru kelimesi varsa en başa o gelir: {{When are you going to …?}}",
+   "akilda": "yapacak mısın?",
+   "ornek": "When are you going to start studying for the exams?",
+   "ornekTr": "Sınavlara ne zaman çalışmaya başlayacaksın? (WB s. 104)",
+   "soru": {
+    "soru": "{{____ they going to play outside?}} Hangisi gelir?",
+    "secenekler": [
+     "Do",
+     "Are",
+     "Is"
+    ],
+    "dogru": 1,
+    "ipucu": "{{going to}} hangi yardımcı kelimeyle kuruluyordu? Özne de {{they}}.",
+    "aciklama": "{{Are they going to …?}} (WB s. 104; cümle bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "tomorrow / next / on",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='8.0' y='13' width='104' height='30' rx='8' fill='#7a5ce0'/><text x='60' y='34' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>tomorrow</text><rect x='8.0' y='46' width='104' height='30' rx='8' fill='#3b6fc4'/><text x='60' y='67' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>next week</text><rect x='8.0' y='79' width='104' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='100' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>on Friday</text></svg>",
+   "aciklama": "Zaman sözleri cümlenin geleceği anlattığını gösterir.",
+   "ek": "{{tomorrow}} yarın, {{next week}} gelecek hafta, {{on Friday}} cuma günü.",
+   "akilda": "zaman sözleri",
+   "ornek": "I'm having lunch with my friends on Saturday.",
+   "ornekTr": "Cumartesi arkadaşlarımla öğle yemeği yiyeceğim. (SB s. 109)",
+   "soru": {
+    "soru": "{{We're flying to Rome ____.}} Hangisi gelir?",
+    "secenekler": [
+     "yesterday",
+     "last week",
+     "next Friday"
+    ],
+    "dogru": 2,
+    "ipucu": "Uçuş oldu mu, olacak mı? Fiilin biçimine bak.",
+    "aciklama": "{{next Friday}}: gelecek cuma. (SB s. 109; cümle bizim)"
+   },
+   "renk": "#c2487f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "arrangement",
+   "tr": "ayarlanmış plan"
+  },
+  {
+   "en": "prediction",
+   "tr": "tahmin"
+  },
+  {
+   "en": "get married",
+   "tr": "evlenmek"
+  },
+  {
+   "en": "technology",
+   "tr": "teknoloji"
+  },
+  {
+   "en": "leave",
+   "tr": "ayrılmak"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "I'm having lunch with my friends on Saturday.",
+   "tr": "Cumartesi arkadaşlarımla öğle yemeği yiyeceğim. (SB s. 109)"
+  },
+  {
+   "en": "They're getting married this summer.",
+   "tr": "Bu yaz evleniyorlar. (WB s. 104)"
+  },
+  {
+   "en": "We're not going to take the bus.",
+   "tr": "Otobüse binmeyeceğiz. (WB s. 104)"
+  },
+  {
+   "en": "My grandparents are going to stay with us this summer.",
+   "tr": "Büyükannemle büyükbabam bu yaz bizde kalacak. (WB s. 104)"
+  },
+  {
+   "en": "Is she going to get here before nine o'clock?",
+   "tr": "Saat dokuzdan önce buraya varacak mı? (WB s. 104)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{be going to}}: karar verdim, yapacağım.",
+  "{{be going to}} tahmin de anlatır.",
+  "{{present continuous}}: günü saati belli plan.",
+  "Olumsuzu {{isn't going to}}: yapmayacak.",
+  "Soruda {{are}} başa geçer: {{Are you going to come?}}"
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "I'm going to wait.",
+    "I'm not going to wait.",
+    "I'm not going to work."
+   ],
+   "dogru": 1,
+   "ipucu": "Cümle olumlu mu, olumsuz mu? Son kelimeyi de dinle.",
+   "aciklama": "Duyduğun cümle {{I'm not going to wait.}} Beklemeyeceğim. (cümle bizim)",
+   "kavram": "isn't going to",
+   "dinle": "I'm not going to wait."
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "She's leaving tomorrow.",
+    "She's leaving now.",
+    "She isn't leaving tomorrow."
+   ],
+   "dogru": 0,
+   "ipucu": "Olumsuzluk duydun mu? Zaman sözü neydi?",
+   "aciklama": "Duyduğun cümle {{She's leaving tomorrow.}} Yarın ayrılıyor. (cümle bizim)",
+   "kavram": "present continuous: arrangement",
+   "dinle": "She's leaving tomorrow."
+  },
+  {
+   "soru": "{{My parents are going to ____ a new car.}} Hangisi gelir?",
+   "secenekler": [
+    "buying",
+    "bought",
+    "buy"
+   ],
+   "dogru": 2,
+   "ipucu": "{{to}} kelimesinden sonra fiil hangi biçimdeydi?",
+   "aciklama": "{{going to}} sözünden sonra fiil yalın gelir: {{buy}}. (WB s. 104; cümle bizim)",
+   "kavram": "be going to: plan"
+  },
+  {
+   "soru": "Hangi cümle gelecekteki bir planı anlatıyor?",
+   "secenekler": [
+    "I'm reading a book now.",
+    "We're visiting Grandma on Sunday.",
+    "She visits us every week."
+   ],
+   "dogru": 1,
+   "ipucu": "Her cümlenin zaman sözünü bul.",
+   "aciklama": "{{on Sunday}} pazar günü demek; ziyaret ayarlanmış. (SB s. 109; cümle bizim)",
+   "kavram": "present continuous: arrangement"
+  },
+  {
+   "soru": "{{Look! That boy is running with five glasses. He's going to ____ them!}} Hangisi gelir?",
+   "secenekler": [
+    "drop",
+    "dropping",
+    "dropped"
+   ],
+   "dogru": 0,
+   "ipucu": "Bu bir tahmin. Fiilin yalın hâlini ara.",
+   "aciklama": "{{He's going to drop them!}} Onları düşürecek! (SB s. 109; cümle bizim)",
+   "kavram": "be going to: prediction"
+  },
+  {
+   "soru": "“Bu akşam televizyon izlemeyeceğim” demek istiyorsun. Hangisi doğru?",
+   "secenekler": [
+    "I don't going to watch TV tonight.",
+    "I'm not going to watching TV tonight.",
+    "I'm not going to watch TV tonight."
+   ],
+   "dogru": 2,
+   "ipucu": "Yardımcı kelimeye ve fiilin biçimine bak.",
+   "aciklama": "{{I'm not going to watch}}: izlemeyeceğim. (WB s. 104; cümle bizim)",
+   "kavram": "isn't going to"
+  },
+  {
+   "soru": "Selin cuma günü ne yapacak?",
+   "secenekler": [
+    "Piyano dersine girecek.",
+    "Tenis oynayacak.",
+    "Diş hekimine gidecek."
+   ],
+   "dogru": 1,
+   "ipucu": "{{Friday}} kelimesinin geçtiği cümlenin başını oku.",
+   "aciklama": "{{I'm playing tennis with Mert on Friday.}} Cuma günü Mert'le tenis oynuyorum. (metin bizim)",
+   "kavram": "present continuous: arrangement",
+   "metinBaslik": "Selin's Week",
+   "metin": [
+    "{{I'm having a piano lesson on Tuesday.}}",
+    "{{I'm seeing the dentist on Wednesday afternoon.}}",
+    "{{I'm playing tennis with Mert on Friday.}}",
+    "{{I'm going to stay in bed on Saturday!}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{Friday}} geçen cümleyi ara.",
+   "serit": "Selin'in cuma planı",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Cuma planını istiyor, öteki günleri değil.",
+     "Anahtar kelime: {{Friday}}, cuma.",
+     "Kanıt: Bu günün geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu cuma günü mü?"
+    ]
+   }
+  },
+  {
+   "soru": "Robotlar hangi işi yapmayacak?",
+   "secenekler": [
+    "Ders vermek",
+    "Sınıfları temizlemek",
+    "Bilgisayar kullanmak"
+   ],
+   "dogru": 0,
+   "ipucu": "{{aren't going to}} sözünden sonraki fiili oku.",
+   "aciklama": "{{robots aren't going to teach us}}: robotlar bize ders vermeyecek. (metin bizim)",
+   "kavram": "isn't going to",
+   "metinBaslik": "New Things at School",
+   "metin": [
+    "{{Our school is going to get new computers.}}",
+    "{{Robots are going to clean the classrooms.}}",
+    "{{But robots aren't going to teach us.}}",
+    "{{I'm happy, because I love my teachers.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Olumsuz olan cümleyi ara.",
+   "serit": "Robotların yapmayacağı iş",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Yapılmayacak işi istiyor.",
+     "Anahtar kelime: {{aren't going to}}, yapmayacak.",
+     "Kanıt: Bu sözün geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin bunun olmayacağını mı söylüyor?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "be going to: prediction": {
+    "ek": "Tahmin için çoğu zaman bir ipucu vardır. Gördüğüne bakıp ne olacağını söylersin.",
+    "ornekTr": "Bütün uçuş deneyimi değişecek."
+   },
+   "be going to: plan": {
+    "ornekTr": "Okulu bitirdikten sonra Avustralya'ya seyahat edeceğim.",
+    "ara": {
+     "yer": "a",
+     "soru": "Gelecekten söz eden cümle hangisi? Dokun.",
+     "cumle": "{I played chess with my grandad.} {+I'm going to plant a lemon tree.} {I like oranges and apples.}"
+    }
+   },
+   "present continuous: arrangement": {
+    "ornekTr": "Gelecek hafta Pekin'den Şanghay'a gidiyorum.",
+    "ara": {
+     "yer": "a",
+     "soru": "Buluşma saatini hangi parça söylüyor? Dokun.",
+     "cumle": "{I'm meeting} {my cousin} {outside the cinema} {+at half past six}."
+    }
+   },
+   "isn't going to": {
+    "ornekTr": "Otobüse binmeyeceğiz.",
+    "ara": {
+     "yer": "a",
+     "soru": "Bizimle gelmeyecek olan kim? Dokun.",
+     "cumle": "{Ali} is going to come with us, {+Nil} isn't going to come, and {Ece} is going to bring cake."
+    }
+   },
+   "Are you going to …?": {
+    "ornekTr": "Sınavlara ne zaman çalışmaya başlayacaksın?"
+   },
+   "tomorrow / next / on": {
+    "ornekTr": "Cumartesi arkadaşlarımla öğle yemeği yiyeceğim."
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "{{be going to}} {tahmin|geçmiş} de anlatır."
+   },
+   {
+    "i": 2,
+    "c": "{{present continuous}}: günü saati {belli|belirsiz} plan."
+   }
+  ]
+ }
+}

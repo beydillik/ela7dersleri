@@ -1,0 +1,400 @@
+{
+ "id": "u9k5",
+ "unite": "Unit 9: A holiday on the moon",
+ "baslik": "Travel phrasal verbs (check in, set off, take off…)",
+ "sayfalar": "SB s. 110, 126, 136 · WB s. 75, 78",
+ "giris": "Yola çıkmak, otele giriş yapmak, uçağın havalanması… İngilizcede bunların hepsi iki kelimelik fiillerle söylenir: {{phrasal verbs}}. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "check in / check out",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 74) scale(0.9)'><rect x='-28' y='-66' width='56' height='66' fill='#ffe0b0' stroke='#1b2340' stroke-width='1.6'/><rect x='-21' y='-46' width='10' height='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='-5' y='-46' width='10' height='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='11' y='-46' width='10' height='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='-21' y='-30' width='10' height='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='-5' y='-30' width='10' height='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='11' y='-30' width='10' height='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='-7' y='-15' width='14' height='15' fill='#8a5a2e' stroke='#1b2340' stroke-width='1.6'/><rect x='-22' y='-64' width='44' height='13' rx='3' fill='#c0563a'/><text x='0' y='-54' text-anchor='middle' fill='#fff' font-size='11' font-weight='700'>HOTEL</text></g><g transform='translate(20 62) scale(0.8)'><g transform='rotate(0) scale(1)'><path d='M-16,0 H4' stroke='#ffd166' stroke-width='6' stroke-linecap='round'/><path d='M16,0 L2,-10 V10 Z' fill='#ffd166'/></g></g><g transform='translate(104 62) scale(0.8)'><g transform='rotate(0) scale(1)'><path d='M-16,0 H4' stroke='#ff9f5a' stroke-width='6' stroke-linecap='round'/><path d='M16,0 L2,-10 V10 Z' fill='#ff9f5a'/></g></g><text x='24' y='98' text-anchor='middle' fill='#ffd166' font-size='17' font-weight='700'>in</text><text x='98' y='98' text-anchor='middle' fill='#ff9f5a' font-size='17' font-weight='700'>out</text></svg>",
+   "aciklama": "{{check in}}: otele giriş yapmak. {{check out}}: otelden çıkış yapmak.",
+   "ek": "Havaalanında da {{check in}} yaparız.",
+   "akilda": "giriş ve çıkış yapmak",
+   "ornek": "After we've checked in to our hotel, I want to rest and then have some lunch.",
+   "ornekTr": "Otelimize giriş yaptıktan sonra dinlenmek, sonra da öğle yemeği yemek istiyorum. (WB s. 75)",
+   "soru": {
+    "soru": "Otele vardın. Adını söyledin, odanın anahtarını aldın. Ne yaptın?",
+    "secenekler": [
+     "I checked in.",
+     "I checked out.",
+     "I set off."
+    ],
+    "dogru": 0,
+    "ipucu": "Otele yeni mi geldin, gidiyor musun?",
+    "aciklama": "{{check in}}: giriş yapmak. (SB s. 110; örnek bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "set off",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(26 84) scale(1)'><rect x='-20' y='-28' width='40' height='28' fill='#f4ecd4' stroke='#1b2340'/><path d='M-25.0,-28 L0,-46 L25.0,-28 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-5' y='-16' width='10' height='16' fill='#6b4a2b'/><rect x='8' y='-22' width='8' height='8' fill='#7fb3e0' stroke='#1b2340' stroke-width='.6'/></g><g transform='translate(80 86) scale(0.75)'><path d='M-34,-8 V-18 Q-34,-21 -30,-21 L-22,-22 L-14,-34 H10 L20,-22 L31,-19 Q34,-18 34,-14 V-8 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1.3'/><path d='M-17,-22 L-11,-31 H-2 V-22 Z M2,-22 V-31 H8 L15,-22 Z' fill='#cfe6ff' stroke='#1b2340' stroke-width='.8'/><circle cx='-19' cy='-7' r='7' fill='#2d2d3a'/><circle cx='-19' cy='-7' r='3' fill='#c9d3f2'/><circle cx='19' cy='-7' r='7' fill='#2d2d3a'/><circle cx='19' cy='-7' r='3' fill='#c9d3f2'/></g><g transform='translate(88 42) scale(1)'><g transform='rotate(0) scale(1)'><path d='M-16,0 H4' stroke='#ffd166' stroke-width='6' stroke-linecap='round'/><path d='M16,0 L2,-10 V10 Z' fill='#ffd166'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>yola çıkmak</text></svg>",
+   "aciklama": "Yola çıkmak, yolculuğa başlamak.",
+   "ek": "Geçmişi de aynı: {{we set off yesterday}}.",
+   "akilda": "yola çıkmak",
+   "ornek": "Our plane is at 2 pm, so we need to set off for the airport at around 11 am.",
+   "ornekTr": "Uçağımız öğleden sonra ikide, bu yüzden on bir gibi havaalanına yola çıkmamız gerek. (WB s. 75)",
+   "soru": {
+    "soru": "Bavulları arabaya koydunuz. Saat altıda evden ayrıldınız. Saat altıda ne yaptınız?",
+    "secenekler": [
+     "We got back.",
+     "We set off.",
+     "We checked out."
+    ],
+    "dogru": 1,
+    "ipucu": "Yolculuk saat altıda bitti mi, başladı mı?",
+    "aciklama": "{{set off}}: yola çıkmak. (SB s. 110; örnek bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "take off",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='rotate(-24 60 52)'><g transform='translate(62 52) scale(1)'><g transform='translate(0 0) scale(1.15)'><path d='M-34,2 Q-34,-6 -24,-6 H22 Q38,-5 38,2 Q38,8 24,8 H-24 Q-34,8 -34,2 Z' fill='#f4f7ff' stroke='#1b2340' stroke-width='1.6'/><path d='M-30,-5 L-38,-22 H-29 L-18,-6 Z M-6,4 L-20,24 H-10 L12,4 Z' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><path d='M-2,-6 L-10,-18 H-3 L10,-6 Z' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><circle cx='-14' cy='0' r='2.2' fill='#3b6fc4'/><circle cx='-4' cy='0' r='2.2' fill='#3b6fc4'/><circle cx='6' cy='0' r='2.2' fill='#3b6fc4'/><circle cx='16' cy='0' r='2.2' fill='#3b6fc4'/><path d='M28,-3 H34' stroke='#3b6fc4' stroke-width='3'/></g></g></g><path d='M12,92 H108' stroke='#9aa4b8' stroke-width='5'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>havalanmak</text></svg>",
+   "aciklama": "Uçağın yerden havalanması.",
+   "ek": "Kıyafet için de kullanılır: {{take off your shoes}}, ayakkabını çıkar. (kitap dışı bilgi)",
+   "akilda": "havalanmak",
+   "ornek": "I always feel nervous when the plane is taking off.",
+   "ornekTr": "Uçak havalanırken hep gerilirim. (WB s. 75)",
+   "soru": {
+    "soru": "Uçak pistte hızlandı, tekerlekleri yerden kesildi. Uçak ne yapıyor?",
+    "secenekler": [
+     "It's checking in.",
+     "It's getting back.",
+     "It's taking off."
+    ],
+    "dogru": 2,
+    "ipucu": "Uçak yere mi iniyor, yükseliyor mu?",
+    "aciklama": "{{take off}}: havalanmak. (SB s. 110; örnek bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "get in",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(42 66) scale(1)'><g transform='translate(0 0) scale(0.47)'><circle cx='-62' cy='-5' r='6' fill='#1b2340' stroke='#c9d3f2' stroke-width='2'/><circle cx='-34' cy='-5' r='6' fill='#1b2340' stroke='#c9d3f2' stroke-width='2'/><circle cx='8' cy='-5' r='6' fill='#1b2340' stroke='#c9d3f2' stroke-width='2'/><circle cx='36' cy='-5' r='6' fill='#1b2340' stroke='#c9d3f2' stroke-width='2'/><circle cx='72' cy='-5' r='6' fill='#1b2340' stroke='#c9d3f2' stroke-width='2'/><circle cx='100' cy='-5' r='6' fill='#1b2340' stroke='#c9d3f2' stroke-width='2'/><rect x='-74' y='-52' width='92' height='42' rx='8' fill='#c0563a' stroke='#1b2340' stroke-width='1.6'/><rect x='22' y='-52' width='92' height='42' rx='8' fill='#c0563a' stroke='#1b2340' stroke-width='1.6'/><path d='M114,-52 q26,8 26,42 h-26 Z' fill='#a3432b' stroke='#1b2340' stroke-width='1.6'/><rect x='-66' y='-44' width='18' height='16' rx='3' fill='#cfe9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='-40' y='-44' width='18' height='16' rx='3' fill='#cfe9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='-14' y='-44' width='18' height='16' rx='3' fill='#cfe9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='32' y='-44' width='18' height='16' rx='3' fill='#cfe9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='58' y='-44' width='18' height='16' rx='3' fill='#cfe9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='84' y='-44' width='18' height='16' rx='3' fill='#cfe9ff' stroke='#1b2340' stroke-width='1.6'/></g></g><path d='M8,72 H112' stroke='#9aa4b8' stroke-width='4'/><g transform='translate(100 40) scale(0.8)'><path d='M0,0 q-15,-16 -15,-27 a15,15 0 0 1 30,0 q0,11 -15,27 Z' fill='#e0565b' stroke='#fff' stroke-width='1.8'/><circle cy='-27' r='5.5' fill='#fff'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>varmak</text></svg>",
+   "aciklama": "Varmak. Tren, uçak ya da insan için söylenir.",
+   "ek": "Geçmişi: {{got in}}.",
+   "akilda": "varmak",
+   "ornek": "My plane gets in at five o'clock in the morning.",
+   "ornekTr": "Uçağım sabahın beşinde varıyor. (WB s. 78)",
+   "soru": {
+    "soru": "{{Our train gets in at 9.15.}} Saat 9.15'te ne olacak?",
+    "secenekler": [
+     "Tren kalkacak.",
+     "Tren varacak.",
+     "Tren bozulacak."
+    ],
+    "dogru": 1,
+    "ipucu": "Yolculuğun başı mı, sonu mu?",
+    "aciklama": "{{get in}}: varmak. (SB s. 110; cümle bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "get back",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(86 88) scale(1.1)'><rect x='-20' y='-28' width='40' height='28' fill='#f4ecd4' stroke='#1b2340'/><path d='M-25.0,-28 L0,-46 L25.0,-28 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-5' y='-16' width='10' height='16' fill='#6b4a2b'/><rect x='8' y='-22' width='8' height='8' fill='#7fb3e0' stroke='#1b2340' stroke-width='.6'/></g><g transform='translate(26 88) scale(1)'><g transform='translate(0 0) scale(1.3)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(48 86) scale(0.5)'><path d='M-8,-46 V-60 H8 V-46' stroke='#c9d3f2' stroke-width='4' fill='none'/><rect x='-20' y='-46' width='40' height='44' rx='6' fill='#7a5ce0' stroke='#1b2340' stroke-width='1.6'/><path d='M-9,-40 V-8 M0,-40 V-8 M9,-40 V-8' stroke='#fff' stroke-opacity='.5' stroke-width='3'/><circle cx='-12' cy='1' r='4' fill='#1b2340' stroke='#c9d3f2'/><circle cx='12' cy='1' r='4' fill='#1b2340' stroke='#c9d3f2'/></g><path d='M22,36 q34,-26 58,2' stroke='#ffd166' stroke-width='5' fill='none'/><path d='M86,46 L72,42 L84,32 Z' fill='#ffd166'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>geri dönmek</text></svg>",
+   "aciklama": "Geri dönmek.",
+   "ek": "Geçmişi: {{got back}}. {{get back from holiday}}: tatilden dönmek.",
+   "akilda": "geri dönmek",
+   "ornek": "When you get back from your holiday, let's have dinner.",
+   "ornekTr": "Tatilinden döndüğünde birlikte yemek yiyelim. (SB s. 126)",
+   "soru": {
+    "soru": "Bir hafta Bodrum'daydın. Dün gece yeniden evindeydin. Ne dersin?",
+    "secenekler": [
+     "I got back last night.",
+     "I set off last night.",
+     "I checked in last night."
+    ],
+    "dogru": 0,
+    "ipucu": "Tatil bitti, yine evdesin.",
+    "aciklama": "{{get back}}: geri dönmek. (SB s. 110; örnek bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "go away / get away",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(84 90) scale(1)'><g transform='translate(0 0) scale(1.1)'><path d='M0,0 Q6,-22 0,-42' stroke='#a9743f' stroke-width='6' fill='none'/><path d='M0,-42 Q-20,-54 -28,-34 Q-14,-40 0,-42 Q-16,-30 -14,-18 Q-6,-32 0,-42 Q14,-30 14,-18 Q22,-34 0,-42 Q18,-54 28,-36 Q14,-42 0,-42 Z' fill='#3fa35f' stroke='#1b2340' stroke-width='1.4'/></g></g><g transform='translate(34 88) scale(1)'><path d='M-8,-46 V-60 H8 V-46' stroke='#c9d3f2' stroke-width='4' fill='none'/><rect x='-20' y='-46' width='40' height='44' rx='6' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><path d='M-9,-40 V-8 M0,-40 V-8 M9,-40 V-8' stroke='#fff' stroke-opacity='.5' stroke-width='3'/><circle cx='-12' cy='1' r='4' fill='#1b2340' stroke='#c9d3f2'/><circle cx='12' cy='1' r='4' fill='#1b2340' stroke='#c9d3f2'/></g><circle cx='66' cy='20' r='9' fill='#ffd166'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>tatile gitmek</text></svg>",
+   "aciklama": "Evden uzağa, tatile gitmek.",
+   "ek": "{{get away}} ayrıca “kaçıp kurtulmak” demek: {{get away from the city}}.",
+   "akilda": "tatile gitmek, uzaklaşmak",
+   "ornek": "It's nice to get away on holiday once a year and see a new place.",
+   "ornekTr": "Yılda bir kez tatile gidip yeni bir yer görmek güzeldir. (WB s. 75)",
+   "soru": {
+    "soru": "“Bu yaz bir yere gitmedik, evdeydik” demek istiyorsun. Hangisi doğru?",
+    "secenekler": [
+     "We didn't get back this summer.",
+     "We didn't check out this summer.",
+     "We didn't go away this summer."
+    ],
+    "dogru": 2,
+    "ipucu": "Tatile gitmek neydi? Onun olumsuzunu ara.",
+    "aciklama": "{{go away}}: tatile gitmek. (WB s. 75)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "look around",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(88 90) scale(0.75)'><path d='M-24,0 L-14,-62 H14 L24,0 Z' fill='#d8c19a' stroke='#1b2340' stroke-width='1.6'/><rect x='-19' y='-72' width='38' height='11' fill='#c9ab78' stroke='#1b2340' stroke-width='1.6'/><path d='M-17,-72 L0,-94 L17,-72 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1.6'/><path d='M-6,0 V-13 Q-6,-20 0,-20 Q6,-20 6,-13 V0 Z' fill='#5a3a26'/><rect x='-4' y='-50' width='8' height='13' rx='4' fill='#5a3a26'/></g><g transform='translate(42 90) scale(1)'><g transform='translate(0 0) scale(1.5)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(26 32) scale(0.7)'><circle r='15' fill='#cfe6ff' fill-opacity='.45' stroke='#ffd166' stroke-width='4.5'/><path d='M11,11 L23,23' stroke='#ffd166' stroke-width='7' stroke-linecap='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>gezip bakmak</text></svg>",
+   "aciklama": "Bir yeri dolaşıp bakmak.",
+   "ek": "{{look around the city}}: şehri dolaşmak.",
+   "akilda": "dolaşıp bakmak",
+   "ornek": "We all looked around the tourist attractions.",
+   "ornekTr": "Hepimiz turistik yerleri dolaştık. (SB s. 136)",
+   "soru": {
+    "soru": "Yeni şehirde boş vaktin var. Sokaklarda dolaşıp dükkânlara bakıyorsun. Ne yapıyorsun?",
+    "secenekler": [
+     "I'm taking off.",
+     "I'm looking around.",
+     "I'm getting back."
+    ],
+    "dogru": 1,
+    "ipucu": "Acele yok; geziyor ve bakıyorsun.",
+    "aciklama": "{{look around}}: dolaşıp bakmak. (SB s. 110; örnek bizim)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "reception",
+   "tr": "resepsiyon"
+  },
+  {
+   "en": "airport",
+   "tr": "havaalanı"
+  },
+  {
+   "en": "delayed",
+   "tr": "rötarlı, gecikmiş"
+  },
+  {
+   "en": "luggage",
+   "tr": "bavul, bagaj"
+  },
+  {
+   "en": "nervous",
+   "tr": "gergin"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "I always feel nervous when the plane is taking off.",
+   "tr": "Uçak havalanırken hep gerilirim. (WB s. 75)"
+  },
+  {
+   "en": "It's nice to get away on holiday once a year.",
+   "tr": "Yılda bir kez tatile gitmek güzeldir. (WB s. 75; kısaltıldı)"
+  },
+  {
+   "en": "My plane gets in at five o'clock in the morning.",
+   "tr": "Uçağım sabahın beşinde varıyor. (WB s. 78)"
+  },
+  {
+   "en": "When you get back from your holiday, let's have dinner.",
+   "tr": "Tatilinden döndüğünde birlikte yemek yiyelim. (SB s. 126)"
+  },
+  {
+   "en": "What time are you setting off for the airport tomorrow morning?",
+   "tr": "Yarın sabah havaalanına kaçta yola çıkıyorsun? (WB s. 78)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{check in}} giriş yapmak · {{check out}} çıkış yapmak.",
+  "{{set off}} yola çıkmak · {{take off}} havalanmak.",
+  "{{get in}} varmak · {{get back}} geri dönmek.",
+  "{{go away}}, {{get away}}: tatile gitmek.",
+  "{{look around}}: dolaşıp bakmak."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi sözü duydun?",
+   "secenekler": [
+    "take off",
+    "set off",
+    "check out"
+   ],
+   "dogru": 0,
+   "ipucu": "İki kelimeyi de ayrı ayrı dinle.",
+   "aciklama": "Duyduğun söz {{take off}}: havalanmak.",
+   "kavram": "take off",
+   "dinle": "take off"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "When did you get up?",
+    "When did you get in?",
+    "When did you get back?"
+   ],
+   "dogru": 2,
+   "ipucu": "Cümlenin son kelimesini dinle.",
+   "aciklama": "Duyduğun cümle {{When did you get back?}} Ne zaman döndün? (cümle bizim)",
+   "kavram": "get back",
+   "dinle": "When did you get back?"
+  },
+  {
+   "soru": "{{It's our last day. We have to ____ of the hotel before noon.}} Hangisi gelir?",
+   "secenekler": [
+    "check out",
+    "check in",
+    "look around"
+   ],
+   "dogru": 0,
+   "ipucu": "{{last day}}, son gün demek. {{of}} kelimesine de bak.",
+   "aciklama": "Son gün otelden çıkış yapılır: {{check out of the hotel}}. (WB s. 75; cümle bizim)",
+   "kavram": "check in / check out"
+  },
+  {
+   "soru": "{{Put on your seat belts, please. The plane is going to ____ in five minutes.}} Hangisi gelir?",
+   "secenekler": [
+    "get back",
+    "take off",
+    "check in"
+   ],
+   "dogru": 1,
+   "ipucu": "{{seat belt}}, emniyet kemeri demek. Uçakta kemerler ne zaman bağlanır?",
+   "aciklama": "Uçak beş dakika sonra havalanacak: {{take off}}. (SB s. 110; cümle bizim)",
+   "kavram": "take off"
+  },
+  {
+   "soru": "{{The train left Ankara at one and ____ at five.}} Hangisi gelir?",
+   "secenekler": [
+    "took off",
+    "checked out",
+    "got in"
+   ],
+   "dogru": 2,
+   "ipucu": "{{left}}, ayrıldı demek. Saat beşte yolculuk ne oldu?",
+   "aciklama": "Tren saat beşte vardı: {{got in}}. (SB s. 110; cümle bizim)",
+   "kavram": "get in"
+  },
+  {
+   "soru": "Evdesin. Arabayla bir otele gidecek, tatil bitince eve döneceksin. Hangi sıra doğru?",
+   "secenekler": [
+    "check in → set off → get back",
+    "set off → check in → get back",
+    "get back → check in → set off"
+   ],
+   "dogru": 1,
+   "ipucu": "Önce evden ayrılıyorsun. En sonda neredesin?",
+   "aciklama": "Yola çıkarsın, otele giriş yaparsın, sonunda eve dönersin. (SB s. 110; örnek bizim)",
+   "kavram": "set off"
+  },
+  {
+   "soru": "Dede neden şehirden uzaklaşmak istiyor?",
+   "secenekler": [
+    "Şehir gürültülü.",
+    "Şehir çok sıcak.",
+    "Şehir çok pahalı."
+   ],
+   "dogru": 0,
+   "ipucu": "{{city}} kelimesinin hemen önünde şehri anlatan bir sıfat var.",
+   "aciklama": "{{the noisy city}}: gürültülü şehir. (metin bizim)",
+   "kavram": "go away / get away",
+   "metinBaslik": "Grandpa's Plan",
+   "metin": [
+    "{{Grandpa wants to get away from the noisy city.}}",
+    "{{He's going to rent a small house by a lake.}}",
+    "{{I'm going with him on Sunday.}}",
+    "{{I'm taking my fishing rod.}}"
+   ],
+   "kanit": [
+    0
+   ],
+   "kanitIpucu": "{{city}} geçen cümleyi ara.",
+   "serit": "Dedenin şehirden uzaklaşma nedeni",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Şehirle ilgili nedeni istiyor.",
+     "Anahtar kelime: {{city}}, şehir.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin şehir için bunu mu söylüyor?"
+    ]
+   }
+  },
+  {
+   "soru": "Öğle yemeğine kadar ne yaptılar?",
+   "secenekler": [
+    "Otelde dinlendiler.",
+    "Sabun aldılar.",
+    "Eski sokakları dolaştılar."
+   ],
+   "dogru": 2,
+   "ipucu": "{{until lunch}} sözünden önceki kısmı oku.",
+   "aciklama": "{{We looked around the old streets until lunch.}} Öğle yemeğine kadar eski sokakları dolaştık. (metin bizim)",
+   "kavram": "look around",
+   "metinBaslik": "One Day in Mardin",
+   "metin": [
+    "{{Our bus got in at ten in the morning.}}",
+    "{{We looked around the old streets until lunch.}}",
+    "{{Then we ate kebab on a roof.}}",
+    "{{In the evening, we bought some soap.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "{{until lunch}} geçen cümleyi ara.",
+   "serit": "Öğle yemeğinden önce yapılan iş",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Öğleden önceki işi istiyor, akşamı değil.",
+     "Anahtar kelime: {{until lunch}}, öğle yemeğine kadar.",
+     "Kanıt: Bu sözün geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu öğleden önce mi oldu?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "take off": {
+    "ek": "Kıyafet için de kullanılır: {{take off your shoes}}, ayakkabını çıkar.",
+    "ornekTr": "Uçak havalanırken hep gerilirim."
+   },
+   "check in / check out": {
+    "ornekTr": "Otelimize giriş yaptıktan sonra dinlenmek, sonra da öğle yemeği yemek istiyorum."
+   },
+   "set off": {
+    "ornekTr": "Uçağımız öğleden sonra ikide, bu yüzden on bir gibi havaalanına yola çıkmamız gerek.",
+    "ara": {
+     "yer": "a",
+     "soru": "Yola çıkan kim? Dokun.",
+     "cumle": "{Ali} is still packing his bag, {+Ece} is leaving the house with her suitcase, and {Mert} is asleep."
+    }
+   },
+   "get in": {
+    "ornekTr": "Uçağım sabahın beşinde varıyor."
+   },
+   "get back": {
+    "ornekTr": "Tatilinden döndüğünde birlikte yemek yiyelim.",
+    "ara": {
+     "yer": "a",
+     "soru": "Eve dönmüş olan kim? Dokun.",
+     "cumle": "{Selin} is still in Italy, {+Arda} came home from London last night, and {Nil} is at the airport."
+    }
+   },
+   "go away / get away": {
+    "ornekTr": "Yılda bir kez tatile gidip yeni bir yer görmek güzeldir."
+   },
+   "look around": {
+    "ornekTr": "Hepimiz turistik yerleri dolaştık.",
+    "ara": {
+     "yer": "a",
+     "soru": "Şehri dolaşan kim? Dokun.",
+     "cumle": "{Mum} is sleeping at the hotel, {+Dad} is walking through the old town, and {Ece} is swimming."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "{{set off}} {yola çıkmak|geri dönmek} · {{take off}} havalanmak."
+   },
+   {
+    "i": 2,
+    "c": "{{get in}} {varmak|ayrılmak} · {{get back}} geri dönmek."
+   }
+  ]
+ }
+}

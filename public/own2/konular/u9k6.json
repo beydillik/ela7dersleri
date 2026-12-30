@@ -1,0 +1,418 @@
+{
+ "id": "u9k6",
+ "unite": "Unit 9: A holiday on the moon",
+ "baslik": "Relative pronouns (who, which, where, whose…)",
+ "sayfalar": "SB s. 111 · WB s. 76, 104, 105",
+ "giris": "“Yan evde oturan çocuk”, “kitap aldığım dükkân”… Türkçede ekle söylediğimizi İngilizcede küçük bir kelimeyle söyleriz: {{who, which, where}}… Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "who",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='23.5' y='17' width='73' height='30' rx='8' fill='#3b6fc4'/><text x='60' y='38' text-anchor='middle' fill='#fff' font-size='21' font-weight='700'>who</text><g transform='translate(60 96) scale(1)'><g transform='translate(0 0) scale(1.3)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#ffb03a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kişi</text></svg>",
+   "aciklama": "Kişiyi anlatır: “… olan, … yapan kişi”.",
+   "ek": "Kişiden hemen sonra gelir: {{the man who …}}",
+   "akilda": "kişi için",
+   "ornek": "My aunt has a friend who makes beautiful bags.",
+   "ornekTr": "Halamın güzel çantalar yapan bir arkadaşı var. (WB s. 104)",
+   "formul": [
+    [
+     {
+      "t": "a friend",
+      "r": "ozne",
+      "alt": "kim"
+     },
+     {
+      "t": "who",
+      "r": "kelime",
+      "alt": "kişi"
+     },
+     {
+      "t": "makes bags",
+      "r": "fiil",
+      "alt": "ne yapıyor"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "{{The boy ____ sits next to me is from Rize.}} Hangisi gelir?",
+    "secenekler": [
+     "which",
+     "who",
+     "where"
+    ],
+    "dogru": 1,
+    "ipucu": "Boşluktan önceki kelimeye bak: kişi mi, nesne mi, yer mi?",
+    "aciklama": "{{The boy}} bir kişi: {{who}}. (WB s. 104; cümle bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "which",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='10.5' y='17' width='99' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='38' text-anchor='middle' fill='#fff' font-size='21' font-weight='700'>which</text><g transform='translate(60 92) scale(1.4)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#ffd166' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>nesne, hayvan</text></svg>",
+   "aciklama": "Nesneyi ya da hayvanı anlatır.",
+   "ek": "Kişi için kullanılmaz.",
+   "akilda": "nesne için",
+   "ornek": "I don't like books which have sad endings.",
+   "ornekTr": "Üzücü biten kitapları sevmem. (WB s. 104)",
+   "soru": {
+    "soru": "{{I've got a watch ____ can take photos.}} Hangisi gelir?",
+    "secenekler": [
+     "which",
+     "who",
+     "whose"
+    ],
+    "dogru": 0,
+    "ipucu": "{{watch}}, kol saati demek. Kişi mi, nesne mi?",
+    "aciklama": "{{a watch}} bir nesne: {{which}}. (WB s. 104; cümle bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "that",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='17.0' y='17' width='86' height='30' rx='8' fill='#7a5ce0'/><text x='60' y='38' text-anchor='middle' fill='#fff' font-size='21' font-weight='700'>that</text><g transform='translate(42 94) scale(1)'><g transform='translate(0 0) scale(1.2)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#ffb03a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(80 92) scale(1.3)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#ffd166' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kişi ya da nesne</text></svg>",
+   "aciklama": "Hem kişi hem nesne için kullanılır.",
+   "ek": "{{who}} ya da {{which}} yerine geçer. {{where}} yerine geçmez.",
+   "akilda": "kişi ve nesne için",
+   "ornek": "This is the song that I told you about.",
+   "ornekTr": "Bu, sana sözünü ettiğim şarkı. (WB s. 104)",
+   "soru": {
+    "soru": "{{The cake that you made was great.}} Buradaki {{that}} yerine hangisi gelebilir?",
+    "secenekler": [
+     "who",
+     "where",
+     "which"
+    ],
+    "dogru": 2,
+    "ipucu": "{{cake}} bir kişi mi, yer mi, nesne mi?",
+    "aciklama": "{{cake}} bir nesne: {{the cake which you made}}. (WB s. 104; cümle bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "where",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='10.5' y='17' width='99' height='30' rx='8' fill='#b8661a'/><text x='60' y='38' text-anchor='middle' fill='#fff' font-size='21' font-weight='700'>where</text><g transform='translate(60 96) scale(0.95)'><rect x='-20' y='-28' width='40' height='28' fill='#f4ecd4' stroke='#1b2340'/><path d='M-25.0,-28 L0,-46 L25.0,-28 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-5' y='-16' width='10' height='16' fill='#6b4a2b'/><rect x='8' y='-22' width='8' height='8' fill='#7fb3e0' stroke='#1b2340' stroke-width='.6'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>yer</text></svg>",
+   "aciklama": "Yeri anlatır: “… yaptığım yer”.",
+   "ek": "Yer adından sonra gelir: {{the office where …}}",
+   "akilda": "yer için",
+   "ornek": "That's the office where my uncle works.",
+   "ornekTr": "Orası amcamın çalıştığı ofis. (WB s. 104)",
+   "soru": {
+    "soru": "{{This is the park ____ we play basketball.}} Hangisi gelir?",
+    "secenekler": [
+     "who",
+     "where",
+     "whose"
+    ],
+    "dogru": 1,
+    "ipucu": "Parkın içinde bir şey yapıyoruz. Park ne?",
+    "aciklama": "{{the park}} bir yer: {{where}}. (WB s. 104; cümle bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "when",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='17.0' y='17' width='86' height='30' rx='8' fill='#4a7fa8'/><text x='60' y='38' text-anchor='middle' fill='#fff' font-size='21' font-weight='700'>when</text><g transform='translate(60 77) scale(1)'><circle r='20' fill='#fff' stroke='#1b2340' stroke-width='3'/><circle cx='0.0' cy='-16.0' r='1.8' fill='#1b2340'/><circle cx='8.0' cy='-13.9' r='1.8' fill='#1b2340'/><circle cx='13.9' cy='-8.0' r='1.8' fill='#1b2340'/><circle cx='16.0' cy='-0.0' r='1.8' fill='#1b2340'/><circle cx='13.9' cy='8.0' r='1.8' fill='#1b2340'/><circle cx='8.0' cy='13.9' r='1.8' fill='#1b2340'/><circle cx='0.0' cy='16.0' r='1.8' fill='#1b2340'/><circle cx='-8.0' cy='13.9' r='1.8' fill='#1b2340'/><circle cx='-13.9' cy='8.0' r='1.8' fill='#1b2340'/><circle cx='-16.0' cy='0.0' r='1.8' fill='#1b2340'/><circle cx='-13.9' cy='-8.0' r='1.8' fill='#1b2340'/><circle cx='-8.0' cy='-13.9' r='1.8' fill='#1b2340'/><path d='M0,0 L10.0,-0.0' stroke='#c0392b' stroke-width='4.5' stroke-linecap='round'/><path d='M0,0 L0.0,-14.0' stroke='#1b2340' stroke-width='3.5' stroke-linecap='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>zaman</text></svg>",
+   "aciklama": "Zamanı anlatır: “… olduğu gün, ay, yıl”.",
+   "ek": "{{the day when}}, {{the month when}}.",
+   "akilda": "zaman için",
+   "ornek": "That was the day when we were late for school.",
+   "ornekTr": "O, okula geç kaldığımız gündü. (WB s. 104)",
+   "soru": {
+    "soru": "{{Winter is the season ____ we make snowmen.}} Hangisi gelir?",
+    "secenekler": [
+     "who",
+     "whose",
+     "when"
+    ],
+    "dogru": 2,
+    "ipucu": "{{season}}, mevsim demek. Mevsim neyi anlatır?",
+    "aciklama": "Mevsim bir zaman: {{when}}. (WB s. 104; cümle bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "whose",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='10.5' y='17' width='99' height='30' rx='8' fill='#b8434e'/><text x='60' y='38' text-anchor='middle' fill='#fff' font-size='21' font-weight='700'>whose</text><g transform='translate(42 96) scale(1)'><g transform='translate(0 0) scale(1.25)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#57d68d' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(84 96) scale(0.7)'><path d='M-14,0 Q-18,-26 0,-28 Q18,-26 14,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1.6'/><circle cy='-36' r='13' fill='#e08a3a' stroke='#1b2340' stroke-width='1.6'/><path d='M-12,-41 L-12,-56 L-2,-47 Z M12,-41 L12,-56 L2,-47 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1.6'/><circle cx='-5' cy='-37' r='2' fill='#1b2340'/><circle cx='5' cy='-37' r='2' fill='#1b2340'/><path d='M-3,-31 q3,3 6,0' stroke='#1b2340' stroke-width='1.6' fill='none'/><path d='M13,-4 q18,0 12,-18' stroke='#e08a3a' stroke-width='6' fill='none' stroke-linecap='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kimin</text></svg>",
+   "aciklama": "Kime ait olduğunu anlatır: “kedisi … olan kişi”.",
+   "ek": "Arkasından hemen ait olan şey gelir: {{whose cat}}, {{whose dad}}.",
+   "akilda": "kimin olduğu",
+   "ornek": "That's the boy whose grandparents went on holiday to Greece.",
+   "ornekTr": "O, büyükannesiyle büyükbabası Yunanistan'a tatile giden çocuk. (SB s. 111)",
+   "soru": {
+    "soru": "{{That's the girl ____ dog won the race.}} Hangisi gelir?",
+    "secenekler": [
+     "whose",
+     "who",
+     "when"
+    ],
+    "dogru": 0,
+    "ipucu": "Boşluktan sonraki kelime {{dog}}. Köpek kimin?",
+    "aciklama": "Kızın köpeği: {{the girl whose dog …}} (WB s. 104; cümle bizim)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "why",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='23.5' y='17' width='73' height='30' rx='8' fill='#5c6a8c'/><text x='60' y='38' text-anchor='middle' fill='#fff' font-size='21' font-weight='700'>why</text><text x='60' y='88' text-anchor='middle' fill='#ffd166' font-size='44' font-weight='700'>?</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>neden</text></svg>",
+   "aciklama": "Nedeni anlatır. En çok {{That's why …}} kalıbıyla: “bu yüzden”.",
+   "ek": "{{the reason why}}: -in nedeni.",
+   "akilda": "neden için",
+   "ornek": "I lost my passport. That's why I'm so sad.",
+   "ornekTr": "Pasaportumu kaybettim. Bu yüzden çok üzgünüm. (WB s. 104)",
+   "soru": {
+    "soru": "{{I missed breakfast. That's ____ I'm hungry.}} Hangisi gelir?",
+    "secenekler": [
+     "who",
+     "why",
+     "whose"
+    ],
+    "dogru": 1,
+    "ipucu": "İlk cümle açlığın nesi?",
+    "aciklama": "{{That's why}}: bu yüzden. (WB s. 104; cümle bizim)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "reason",
+   "tr": "neden, sebep"
+  },
+  {
+   "en": "season",
+   "tr": "mevsim"
+  },
+  {
+   "en": "neighbour",
+   "tr": "komşu"
+  },
+  {
+   "en": "office",
+   "tr": "ofis"
+  },
+  {
+   "en": "possession",
+   "tr": "aitlik"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "My aunt has a friend who makes beautiful bags.",
+   "tr": "Halamın güzel çantalar yapan bir arkadaşı var. (WB s. 104)"
+  },
+  {
+   "en": "That's the office where my uncle works.",
+   "tr": "Orası amcamın çalıştığı ofis. (WB s. 104)"
+  },
+  {
+   "en": "That was the day when we were late for school.",
+   "tr": "O, okula geç kaldığımız gündü. (WB s. 104)"
+  },
+  {
+   "en": "This is the song that I told you about.",
+   "tr": "Bu, sana sözünü ettiğim şarkı. (WB s. 104)"
+  },
+  {
+   "en": "We know a lot of people who live in the village.",
+   "tr": "Köyde yaşayan birçok kişi tanıyoruz. (WB s. 104)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{who}} kişi için · {{which}} nesne için.",
+  "{{that}}: hem kişi hem nesne için.",
+  "{{where}} yer için · {{when}} zaman için.",
+  "{{whose}}: kimin olduğunu söyler.",
+  "{{That's why}}: bu yüzden."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "That's when I'm late.",
+    "That's where I am.",
+    "That's why I'm late."
+   ],
+   "dogru": 2,
+   "ipucu": "{{That's}} kelimesinden hemen sonrasını dinle.",
+   "aciklama": "Duyduğun cümle {{That's why I'm late.}} Bu yüzden geç kaldım. (cümle bizim)",
+   "kavram": "why",
+   "dinle": "That's why I'm late."
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "She's the teacher who helped me.",
+    "She's the teacher who called me.",
+    "She's the doctor who helped me."
+   ],
+   "dogru": 0,
+   "ipucu": "İki yere dikkat et: kim, ne yaptı?",
+   "aciklama": "Duyduğun cümle {{She's the teacher who helped me.}} O, bana yardım eden öğretmen. (cümle bizim)",
+   "kavram": "who",
+   "dinle": "She's the teacher who helped me."
+  },
+  {
+   "soru": "{{The café ____ we had lunch was very noisy.}} Hangisi gelir?",
+   "secenekler": [
+    "which",
+    "where",
+    "whose"
+   ],
+   "dogru": 1,
+   "ipucu": "Orada öğle yemeği yedik. {{café}} burada nesne mi, yer mi?",
+   "aciklama": "Yemeği o yerde yedik: {{the café where we had lunch}}. (WB s. 104; cümle bizim)",
+   "kavram": "where"
+  },
+  {
+   "soru": "{{I know a man ____ car is fifty years old.}} Hangisi gelir?",
+   "secenekler": [
+    "whose",
+    "who",
+    "where"
+   ],
+   "dogru": 0,
+   "ipucu": "Elli yaşında olan adam mı, arabası mı?",
+   "aciklama": "Adamın arabası: {{a man whose car …}} (SB s. 111; cümle bizim)",
+   "kavram": "whose"
+  },
+  {
+   "soru": "{{Do you remember the year ____ we moved here?}} Hangisi gelir?",
+   "secenekler": [
+    "who",
+    "whose",
+    "when"
+   ],
+   "dogru": 2,
+   "ipucu": "{{year}}, yıl demek. Yıl neyi anlatır?",
+   "aciklama": "Yıl bir zaman: {{the year when …}} (WB s. 104; cümle bizim)",
+   "kavram": "when"
+  },
+  {
+   "soru": "“Kırmızı olan çanta benim” demek istiyorsun. Hangisi doğru?",
+   "secenekler": [
+    "The bag that it is red is mine.",
+    "The bag that is red is mine.",
+    "The bag who is red is mine."
+   ],
+   "dogru": 1,
+   "ipucu": "{{that}} zaten çantanın yerini tutuyor. Fazladan kelime var mı?",
+   "aciklama": "{{that}} geldiyse ayrıca {{it}} demeyiz. (SB s. 111; cümle bizim)",
+   "kavram": "that"
+  },
+  {
+   "soru": "Komşunun çalıştığı oda neyle dolu?",
+   "secenekler": [
+    "kamera",
+    "böcek",
+    "kitap"
+   ],
+   "dogru": 0,
+   "ipucu": "{{full of}}, ile dolu demek. Ardından gelen kelimeyi oku.",
+   "aciklama": "{{The room where he works is full of cameras.}} Çalıştığı oda kameralarla dolu. (metin bizim)",
+   "kavram": "where",
+   "metinBaslik": "My Neighbour",
+   "metin": [
+    "{{I have a neighbour who makes films about insects.}}",
+    "{{He travels a lot in the summer.}}",
+    "{{The room where he works is full of cameras.}}",
+    "{{I want to help him one day.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{room}} geçen cümleyi ara.",
+   "serit": "Komşunun çalışma odasındakiler",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Odanın içindekini istiyor, filmlerin konusunu değil.",
+     "Anahtar kelime: {{room}}, oda.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin oda için bunu mu söylüyor?"
+    ]
+   }
+  },
+  {
+   "soru": "Baba 1990'da ne dikmişti?",
+   "secenekler": [
+    "çiçek",
+    "üzüm",
+    "ağaç"
+   ],
+   "dogru": 2,
+   "ipucu": "{{which}} hangi nesneyi anlatıyor? Hemen önündeki kelimeye bak.",
+   "aciklama": "{{the tree which Dad planted in 1990}}: babamın 1990'da diktiği ağaç. (metin bizim)",
+   "kavram": "which",
+   "metinBaslik": "Dad's Village",
+   "metin": [
+    "{{We visited the village where my dad was born.}}",
+    "{{The woman who lives in his old house gave us apple pie.}}",
+    "{{I saw the tree which Dad planted in 1990.}}",
+    "{{It's taller than the house now.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{1990}} geçen cümleyi ara.",
+   "serit": "Babanın 1990'da diktiği şey",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Dikilen şeyi istiyor.",
+     "Anahtar kelime: {{1990}}, dikildiği yıl.",
+     "Kanıt: Yılın geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin bunun dikildiğini söylüyor mu?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "who": {
+    "ornekTr": "Halamın güzel çantalar yapan bir arkadaşı var.",
+    "ara": {
+     "yer": "a",
+     "soru": "Öğretmenin ne yaptığını hangi parça söylüyor? Dokun.",
+     "cumle": "{I like} {the teacher} {+who tells funny stories} {in class}."
+    }
+   },
+   "which": {
+    "ornekTr": "Üzücü biten kitapları sevmem."
+   },
+   "that": {
+    "ornekTr": "Bu, sana sözünü ettiğim şarkı."
+   },
+   "where": {
+    "ornekTr": "Orası amcamın çalıştığı ofis.",
+    "ara": {
+     "yer": "a",
+     "soru": "O dükkânda ne yaptığımızı hangi parça söylüyor? Dokun.",
+     "cumle": "{This is} {the shop} {+where we buy bread} {on Sundays}."
+    }
+   },
+   "when": {
+    "ornekTr": "O, okula geç kaldığımız gündü."
+   },
+   "whose": {
+    "ornekTr": "O, büyükannesiyle büyükbabası Yunanistan'a tatile giden çocuk.",
+    "ara": {
+     "yer": "a",
+     "soru": "“Bisikleti kırmızı olan” anlamını hangi parça veriyor? Dokun.",
+     "cumle": "{My friend} {+whose bike is red} {lives} {in Ankara}."
+    }
+   },
+   "why": {
+    "ornekTr": "Pasaportumu kaybettim. Bu yüzden çok üzgünüm."
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "{{who}} {kişi|yer} için · {{which}} nesne için."
+   },
+   {
+    "i": 2,
+    "c": "{{where}} {yer|kişi} için · {{when}} zaman için."
+   }
+  ]
+ }
+}

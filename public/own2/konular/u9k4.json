@@ -1,0 +1,331 @@
+{
+ "id": "u9k4",
+ "unite": "Unit 9: A holiday on the moon",
+ "baslik": "Future continuous (will be + -ing)",
+ "sayfalar": "SB s. 108, 109 · WB s. 74, 104, 105",
+ "giris": "Gözünü kapat, 2040 yılına git! Orada insanlar ne yapıyor olacak? Gelecekte bir anda süren işi {{future continuous}} ile anlatırız. Önce animasyonu izle, sonra birlikte cümle kuralım.",
+ "kavramlar": [
+  {
+   "ad": "will be + -ing",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='15.0' y='19' width='90' height='30' rx='8' fill='#3b6fc4'/><text x='60' y='40' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>will be</text><text x='60' y='65' text-anchor='middle' fill='#ffd166' font-size='20' font-weight='700'>+</text><rect x='18.0' y='71' width='84' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='92' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>living</text></svg>",
+   "aciklama": "Gelecekte bir anda sürüyor olacak işi anlatır: “yapıyor olacak”.",
+   "ek": "{{will be}} herkes için aynıdır. Fiil {{-ing}} takısı alır.",
+   "akilda": "yapıyor olacak",
+   "ornek": "My sister will be living in London next year.",
+   "ornekTr": "Kız kardeşim gelecek yıl Londra'da yaşıyor olacak. (WB s. 104)",
+   "formul": [
+    [
+     {
+      "t": "My sister",
+      "r": "ozne",
+      "alt": "kim"
+     },
+     {
+      "t": "will be",
+      "r": "yard",
+      "alt": "herkeste aynı"
+     },
+     {
+      "t": "living",
+      "r": "fiil",
+      "alt": "-ing"
+     },
+     {
+      "t": "in London",
+      "r": "diger"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "{{In 2050, people ____ in flying cars.}} Hangisi gelir?",
+    "secenekler": [
+     "will be travelling",
+     "will travelling",
+     "will be travel"
+    ],
+    "dogru": 0,
+    "ipucu": "Kalıp üç parçalıydı. Hiçbiri eksik olmamalı.",
+    "aciklama": "{{will be travelling}}: seyahat ediyor olacak. (WB s. 104; cümle bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "this time next week",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(36 70) scale(1)'><rect x='-22' y='-40' width='44' height='40' rx='4' fill='#fff' stroke='#1b2340'/><path d='M-22,-36 q0,-4 4,-4 H18 q4,0 4,4 V-29 H-22 Z' fill='#e0565b'/><path d='M-11,-44 V-36 M11,-44 V-36' stroke='#1b2340' stroke-width='2.5' stroke-linecap='round'/><rect x='-17' y='-25' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-17' y='-17' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-17' y='-9' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-8' y='-25' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-8' y='-17' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-8' y='-9' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='1' y='-25' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='1' y='-17' width='6' height='5' rx='1' fill='#ffd166'/><rect x='1' y='-9' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='10' y='-25' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='10' y='-17' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='10' y='-9' width='6' height='5' rx='1' fill='#c9d3f2'/></g><g transform='translate(88 56) scale(1)'><circle r='22' fill='#fff' stroke='#1b2340' stroke-width='3'/><circle cx='0.0' cy='-17.6' r='1.8' fill='#1b2340'/><circle cx='8.8' cy='-15.2' r='1.8' fill='#1b2340'/><circle cx='15.2' cy='-8.8' r='1.8' fill='#1b2340'/><circle cx='17.6' cy='-0.0' r='1.8' fill='#1b2340'/><circle cx='15.2' cy='8.8' r='1.8' fill='#1b2340'/><circle cx='8.8' cy='15.2' r='1.8' fill='#1b2340'/><circle cx='0.0' cy='17.6' r='1.8' fill='#1b2340'/><circle cx='-8.8' cy='15.2' r='1.8' fill='#1b2340'/><circle cx='-15.2' cy='8.8' r='1.8' fill='#1b2340'/><circle cx='-17.6' cy='0.0' r='1.8' fill='#1b2340'/><circle cx='-15.2' cy='-8.8' r='1.8' fill='#1b2340'/><circle cx='-8.8' cy='-15.2' r='1.8' fill='#1b2340'/><path d='M0,0 L-9.5,-5.5' stroke='#c0392b' stroke-width='4.5' stroke-linecap='round'/><path d='M0,0 L0.0,-15.4' stroke='#1b2340' stroke-width='3.5' stroke-linecap='round'/></g><g transform='translate(60 96) scale(0.9)'><g transform='rotate(0) scale(1)'><path d='M-16,0 H4' stroke='#ffd166' stroke-width='6' stroke-linecap='round'/><path d='M16,0 L2,-10 V10 Z' fill='#ffd166'/></g></g></svg>",
+   "aciklama": "Gelecekteki o anı söyleyen zaman sözü: haftaya bu saatte.",
+   "ek": "{{at seven o'clock tomorrow}}, {{in 2040}} de olur.",
+   "akilda": "haftaya bu saatte",
+   "ornek": "By this time next week I'll be camping in Greece.",
+   "ornekTr": "Haftaya bu saatte Yunanistan'da kamp yapıyor olacağım. (SB s. 109)",
+   "soru": {
+    "soru": "{{At six o'clock tomorrow, I'll be doing my homework.}} Yarın saat altıda ne olacak?",
+    "secenekler": [
+     "Ödevim bitmiş olacak.",
+     "Ödev yapıyor olacağım.",
+     "Ödeve hiç başlamamış olacağım."
+    ],
+    "dogru": 1,
+    "ipucu": "{{doing}} bitmiş bir iş mi, süren bir iş mi?",
+    "aciklama": "Saat altıda ödev sürüyor olacak. (WB s. 104; cümle bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "won't be + -ing",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='10.0' y='19' width='100' height='30' rx='8' fill='#b8434e'/><text x='60' y='40' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>won't be</text><text x='60' y='65' text-anchor='middle' fill='#ffd166' font-size='20' font-weight='700'>+</text><rect x='15.0' y='71' width='90' height='30' rx='8' fill='#46527e'/><text x='60' y='92' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>staying</text></svg>",
+   "aciklama": "Olumsuzu: yapıyor olmayacak.",
+   "ek": "{{won't}}, {{will not}} sözünün kısasıdır.",
+   "akilda": "yapıyor olmayacak",
+   "ornek": "In 2030, we won't be staying at campsites.",
+   "ornekTr": "2030'da kamp yerlerinde kalıyor olmayacağız. (SB s. 108; kısaltıldı)",
+   "soru": {
+    "soru": "{{It's a holiday on Monday, so I ____ be working.}} Hangisi gelir?",
+    "secenekler": [
+     "don't",
+     "am not",
+     "won't"
+    ],
+    "dogru": 2,
+    "ipucu": "{{holiday}}, tatil demek. Boşluktan sonra {{be}} var; hangi yardımcı kelime uyar?",
+    "aciklama": "{{I won't be working}}: çalışıyor olmayacağım. (SB s. 109; cümle bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Will … be + -ing?",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='29.0' y='13' width='62' height='30' rx='8' fill='#3b6fc4'/><text x='60' y='34' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>Will</text><text x='60' y='74' text-anchor='middle' fill='#fff' font-size='17' font-weight='700'>you be flying</text><text x='60' y='104' text-anchor='middle' fill='#ffd166' font-size='30' font-weight='700'>?</text></svg>",
+   "aciklama": "Soruda {{will}} öznenin önüne geçer: yapıyor olacak mı?",
+   "ek": "Kısa cevap: {{Yes, they will.}} Ya da: {{No, they won't.}}",
+   "akilda": "yapıyor olacak mı?",
+   "ornek": "In 2030 will tourists still be travelling to the same holiday destinations as now?",
+   "ornekTr": "2030'da turistler hâlâ şimdiki tatil yerlerine mi gidiyor olacak? (SB s. 108)",
+   "soru": {
+    "soru": "{{____ you be using the computer tonight?}} Hangisi gelir?",
+    "secenekler": [
+     "Will",
+     "Do",
+     "Are"
+    ],
+    "dogru": 0,
+    "ipucu": "Cümlede {{be using}} var. Başa hangi yardımcı kelime gelir?",
+    "aciklama": "{{Will you be using …?}} Kullanıyor olacak mısın? (WB s. 104; cümle bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "may / might be + -ing",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='10.0' y='19' width='100' height='30' rx='8' fill='#7a5ce0'/><text x='60' y='40' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>might be</text><text x='60' y='65' text-anchor='middle' fill='#ffd166' font-size='20' font-weight='700'>+</text><rect x='16.0' y='71' width='88' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='92' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>having</text></svg>",
+   "aciklama": "Emin değilsek {{will}} yerine {{may}} ya da {{might}} deriz: belki.",
+   "ek": "Olumsuzu: {{may not be}}, {{might not be}}.",
+   "akilda": "belki yapıyor olacak",
+   "ornek": "We might be having dinner at 9 pm.",
+   "ornekTr": "Akşam dokuzda belki yemek yiyor olacağız. (WB s. 104)",
+   "soru": {
+    "soru": "{{We might be moving to Izmir next year.}} Konuşan kişi ne kadar emin?",
+    "secenekler": [
+     "Çok emin.",
+     "Emin değil.",
+     "Olmayacağından emin."
+    ],
+    "dogru": 1,
+    "ipucu": "Yardımcı kelime {{will}} mi, başka bir şey mi?",
+    "aciklama": "{{might}} “belki” demek. (WB s. 104; cümle bizim)"
+   },
+   "renk": "#d9822b"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "future",
+   "tr": "gelecek"
+  },
+  {
+   "en": "robot",
+   "tr": "robot"
+  },
+  {
+   "en": "moon",
+   "tr": "Ay"
+  },
+  {
+   "en": "campsite",
+   "tr": "kamp yeri"
+  },
+  {
+   "en": "still",
+   "tr": "hâlâ"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "My sister will be living in London next year.",
+   "tr": "Kız kardeşim gelecek yıl Londra'da yaşıyor olacak. (WB s. 104)"
+  },
+  {
+   "en": "In the future, tourists will be staying on the moon.",
+   "tr": "Gelecekte turistler Ay'da kalıyor olacak. (SB s. 109)"
+  },
+  {
+   "en": "We might be having dinner at 9 pm.",
+   "tr": "Akşam dokuzda belki yemek yiyor olacağız. (WB s. 104)"
+  },
+  {
+   "en": "Next Saturday, we'll be sitting on the beach.",
+   "tr": "Gelecek cumartesi plajda oturuyor olacağız. (WB s. 104)"
+  },
+  {
+   "en": "I will be living abroad in 20 years.",
+   "tr": "20 yıl sonra yurt dışında yaşıyor olacağım. (WB s. 74)"
+  }
+ ],
+ "akildaKalsin": [
+  "Kalıp: {{will be}} + {{-ing}} takılı fiil.",
+  "Gelecekte o anda sürüyor olacak işi anlatır.",
+  "Olumsuzu {{won't be}} ile kurulur.",
+  "Soruda başa {{will}} geçer.",
+  "Emin değilsek {{might be}} deriz."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "They'll be working for us.",
+    "They were waiting for us.",
+    "They'll be waiting for us."
+   ],
+   "dogru": 2,
+   "ipucu": "İki yere dikkat et: {{They}} kelimesinden sonrası ve fiil.",
+   "aciklama": "Duyduğun cümle {{They'll be waiting for us.}} Bizi bekliyor olacaklar. (cümle bizim)",
+   "kavram": "will be + -ing",
+   "dinle": "They'll be waiting for us."
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "I won't be sleeping.",
+    "I'll be sleeping.",
+    "I won't be singing."
+   ],
+   "dogru": 0,
+   "ipucu": "Cümle olumlu mu, olumsuz mu? Son kelimeyi de dinle.",
+   "aciklama": "Duyduğun cümle {{I won't be sleeping.}} Uyuyor olmayacağım. (cümle bizim)",
+   "kavram": "won't be + -ing",
+   "dinle": "I won't be sleeping."
+  },
+  {
+   "soru": "{{Don't phone us at seven tomorrow. We ____ dinner then.}} Hangisi gelir?",
+   "secenekler": [
+    "were having",
+    "'ll be having",
+    "had"
+   ],
+   "dogru": 1,
+   "ipucu": "{{tomorrow}}, yarın demek. O anda iş sürüyor olacak.",
+   "aciklama": "{{We'll be having dinner}}: yemek yiyor olacağız. (WB s. 104; cümle bizim)",
+   "kavram": "this time next week"
+  },
+  {
+   "soru": "{{Will Nil be coming to the party?}} Olumsuz kısa cevap hangisi?",
+   "secenekler": [
+    "No, she isn't.",
+    "No, she doesn't.",
+    "No, she won't."
+   ],
+   "dogru": 2,
+   "ipucu": "Soru hangi yardımcı kelimeyle başladı?",
+   "aciklama": "{{Will …?}} sorusunun olumsuz cevabı {{No, she won't.}} (WB s. 104; cümle bizim)",
+   "kavram": "Will … be + -ing?"
+  },
+  {
+   "soru": "“Yarın bu saatte İstanbul'a uçuyor olacağız” demek istiyorsun. Hangisi doğru?",
+   "secenekler": [
+    "This time tomorrow, we'll be flying to Istanbul.",
+    "This time tomorrow, we flew to Istanbul.",
+    "This time tomorrow, we'll flying to Istanbul."
+   ],
+   "dogru": 0,
+   "ipucu": "Kalıbın bütün parçaları var mı, tek tek say.",
+   "aciklama": "{{we'll be flying}}: uçuyor olacağız. (WB s. 104; cümle bizim)",
+   "kavram": "will be + -ing"
+  },
+  {
+   "soru": "{{In 2100, people won't be ____ petrol cars.}} Hangisi gelir?",
+   "secenekler": [
+    "drive",
+    "driving",
+    "drove"
+   ],
+   "dogru": 1,
+   "ipucu": "{{be}} kelimesinden sonra fiil hangi takıyı alıyordu?",
+   "aciklama": "{{won't be driving}}: sürüyor olmayacak. (SB s. 109; cümle bizim)",
+   "kavram": "won't be + -ing"
+  },
+  {
+   "soru": "Ada cam evde ne yetiştiriyor olacak?",
+   "secenekler": [
+    "çiçek",
+    "meyve",
+    "sebze"
+   ],
+   "dogru": 2,
+   "ipucu": "{{growing}} kelimesinden hemen sonrasını oku.",
+   "aciklama": "{{She'll be growing vegetables}}: sebze yetiştiriyor olacak. (metin bizim)",
+   "kavram": "will be + -ing",
+   "metinBaslik": "A Story about 2090",
+   "metin": [
+    "{{My hero, Ada, will be living on Mars.}}",
+    "{{She won't be eating pizza or burgers.}}",
+    "{{She'll be growing vegetables in a glass house.}}",
+    "{{Her best friend will be a robot cat.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{glass house}}, cam ev geçen cümleyi ara.",
+   "serit": "Ada'nın cam evde yetiştirdiği",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Cam evde yetişen şeyi istiyor.",
+     "Anahtar kelime: {{glass house}}, cam ev.",
+     "Kanıt: Cam evin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin bunun yetiştiğini söylüyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "Yarın saat onda babaya kim yardım ediyor olacak?",
+   "secenekler": [
+    "Anlatan kişi",
+    "Kız kardeşi",
+    "Annesi"
+   ],
+   "dogru": 0,
+   "ipucu": "Cümle hangi kişiyle başlıyor?",
+   "aciklama": "{{I'll be helping him.}} Ona yardım ediyor olacağım. (metin bizim)",
+   "kavram": "will be + -ing",
+   "metinBaslik": "Tomorrow at Ten",
+   "metin": [
+    "{{Tomorrow at ten, Mum will be driving to work.}}",
+    "{{Dad will be painting the kitchen.}}",
+    "{{I'll be helping him.}}",
+    "{{My sister might be playing outside.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{helping}} geçen cümleyi ara.",
+   "serit": "Babaya yardım eden kişi",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Yardım eden kişiyi istiyor.",
+     "Anahtar kelime: {{helping}}, yardım ederken.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu kişi o saatte başka bir iş mi yapıyor?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
