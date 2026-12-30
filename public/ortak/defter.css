@@ -1587,6 +1587,18 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) { mark.yz-tetik-yanip { animation: none; outline: 3px solid #e9b800; } }
 .yz-araclar { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
 /* Hatırladığını Tekrarla */
+/* Animasyonlu Hatırla (30 Aralık 2026) */
+.yz-anim-b { display: flex; gap: 8px; flex-wrap: wrap; margin: 6px 0 12px; }
+.yz-anim-c { flex: 1 1 180px; display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 12px; border: 2px solid var(--line); border-radius: 12px; background: var(--surface); color: inherit; font: inherit; font-size: 15px; font-weight: 700; text-align: left; cursor: pointer; }
+.yz-anim-c b { flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--kr, #5a6280); color: #fff; font-size: 13px; line-height: 24px; text-align: center; }
+.yz-anim-c[aria-current] { border-color: var(--kr, #5a6280); box-shadow: 0 0 0 2px var(--kr, #5a6280); }
+.yz-anim-c.bitti b { background: #2f9e6e; }
+.yz-anim-c:disabled { opacity: .55; cursor: default; }
+.yz-anim-d { margin-top: 14px; border-top: 1px dashed var(--line); padding-top: 10px; }
+.yz-anim-d > summary { cursor: pointer; font-weight: 700; min-height: 32px; }
+.yz-anim .iz-kontrol .btn { padding: 6px 12px; font-size: .88rem; min-height: 42px; }
+@media (max-width: 600px) { .yz-anim-c { flex-basis: 120px; padding: 6px 8px; gap: 6px; font-size: 13px; line-height: 1.25; } .yz-anim .iz-kontrol { gap: 5px; } .yz-anim .iz-kontrol .btn { padding: 6px 8px; font-size: .78rem; } }
+.yz-ht-ses { justify-content: flex-end; }
 .yz-ht-l { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 12px; counter-reset: ht; }
 .yz-ht-l li { counter-increment: ht; position: relative; padding: 10px 12px 10px 40px; border-radius: 12px; background: rgba(0,0,0,.03); font-size: 18px; line-height: 2; }
 .yz-ht-l li::before { content: counter(ht); position: absolute; left: 10px; top: 12px; width: 22px; height: 22px; border-radius: 50%; background: var(--kr, #5a6280); color: #fff; font: 700 13px/22px "Nunito", sans-serif; text-align: center; }

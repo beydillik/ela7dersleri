@@ -21,7 +21,7 @@ def denetle(kod, konu, V):
     h = []
     if not V.get("baslik"): h.append("baslik yok")
     bl = V.get("bolumler") or []
-    if not 2 <= len(bl) <= 7: h.append(f"bölüm sayısı {len(bl)} (2–7 olmalı)")
+    if not 2 <= len(bl) <= (20 if V.get("yazili") else 7): h.append(f"bölüm sayısı {len(bl)} (2–7 olmalı)")
     for i, b in enumerate(bl, 1):
         yer = f"bölüm {i}"
         sv = b.get("sahne", "")
@@ -79,6 +79,7 @@ def denetle(kod, konu, V):
                 if ar["soru"] == q.get("soru"): h.append(f"{yer} ara: bölüm sorusuyla aynı")
                 b["_ara"] = [round(sum(max(1.8, kelime(x["s"]) * .43 + .3) + .45 for x in ads[k:m])) for k, m in ((0, ar["sonra"] + 1), (ar["sonra"] + 1, len(ads)))]
         b["_sn"] = round(sn)
+    if V.get("yazili"): return h   # Yazılıya Hazırlık animasyonu (yazılı verisindeki kazanım "anim" ile bağlanır): konu dosyası, kart ve hap yok
     # kavram kartı kareleri: her kavramın karesi olmalı (kavram adı birebir), adım ve ögeler var olmalı
     kd = json.load(open(os.path.join(KOK, "public", kod, "konular", konu + ".json"), encoding="utf-8"))
     adlar = [k["ad"] for k in kd["kavramlar"]]
@@ -115,6 +116,7 @@ def main():
         print(f"{konu}: {len(V['bolumler'])} bölüm | adım {[len(b['adimlar']) for b in V['bolumler']]} | tahmini sn {[b['_sn'] for b in V['bolumler']]} (toplam ≈{sum(b['_sn'] for b in V['bolumler'])}) | soru türü {['dokun' if 'hedef' in b['sor'] else 'seçmeli' for b in V['bolumler']]}")
         if any("ara" in b for b in V["bolumler"]): print(f"   ara soru: {[b.get('_ara') for b in V['bolumler']]} (tahmini sn: ara sorudan önce, sonra) | boşluklu hap {len(V.get('hap') or [])}")
         for b in V["bolumler"]: b.pop("_sn", None); b.pop("_ara", None)
+        if V.get("yazili"): yaz.append((os.path.join(KOK, "public", kod, "izle", konu + ".json"), V, None)); continue
         kd = os.path.join(KOK, "public", kod, "konular", konu + ".json")
         d = json.load(open(kd, encoding="utf-8")); d["izle"] = len(V["bolumler"])
         if V.pop("sesHazir", False): d["sesHazir"] = True   # veri dosyasında onay (üretilen konularda, ör. gen_mat1.py, konu JSON'u yeniden yazılınca kaybolmasın)

@@ -226,3 +226,11 @@ Gerekçe: bölüm sorusu yalnız sonda geliyordu, hap bilgide hiç soru yoktu; E
 - **Test:** `python3 araclar/izle/test_ara.py <kod> <konu> --resim /tmp/ara`.
 - Test: `python3 araclar/izle/test_hizli_konu.py <kod> <konu> [--resim /tmp/hk]`.
 - **Film:** konuda `film: {yerine: [...]}` varsa o İzle bölümlerinin yerine sitede çizilen film gelir (ilk örnek fen1 u3k3); ayrıntı `docs/film.md`.
+
+## Yazılıya Hazırlık'ta animasyonlu Hatırla (30 Aralık 2026, Kemal'in isteği; ilk örnek mat1 d1y2)
+Gerekçe: Ela "Hatırla" kartını okumadan geçiyor. Kartın yerini, robotun sahnenin **içinde** anlattığı kısa sesli bölümler aldı.
+- **Akış:** konu → 2 bölüm (30–45 sn; ortada "dur, göster", sonda bölüm sorusu) → boşluklu cümleler (robot cümleyi boşluğa kadar okur, tamamlanınca bütününü okur; 🔊 anahtarı `ela7:kartSes`). İlk izleyişte ileri düğmesi bölüm sorusundan sonra açılır. Eski kart altta katlı ("Yazılı kart").
+- **Veri:** `araclar/izle/<kod>/<yazılı id>.py` → `IZLE["yazili"] = True` (konu dosyası, kart karesi, hap aranmaz; en çok 20 bölüm); `python3 -I araclar/izle/uret.py mat1 d1y2`. Yazılı verisinde üst alan `anim="d1y2"`, kazanımda `anim=[0, 1]` (bölüm sıraları). `anim` yoksa eski kart çalışır (öteki derslerin yazılıları değişmedi).
+- **Yazım:** `Sahne(...).de(söz, git=(x, y) | zip=[…])` Pisi'yi her adımda anlattığı yere sıçratır (yol kendiliğinden çizilir). Her konunun bir bölümünde "Takılırsan önce bunu yaz" cümlesi geçer (puan toplama hedefi). Örnek sorulardaki sayılar kullanılmaz.
+- **Ses:** Matematik'te tarayıcı sesi (Ahmet), ücretsiz. Kayıt: `yazili-izle`, yazılı kaydında `anim[kod]`.
+- **Test:** `python3 araclar/yazili/test_anim.py mat1 '#yazili2' d1y2 [--resim /tmp/an] [--genis 1280]`.

@@ -3,7 +3,8 @@ Kapsam: senaryo tablosu, Senaryo 3 (okulun seçtiği; Kemal, 30 Aralık 2026): M
 MAT.7.4.1 (görünümler), MAT.7.4.3 (hacmi eş nesnelerle yorumlama), MAT.7.1.4 ve MAT.7.6.2 bu senaryoda YOK.
 MEB'in bu yazılı için hazır örnek sorusu yok: sorular ders kitabındaki soru kalıplarından yeni sayılarla yazıldı (soruBaslik = "Örnek Sorular"); bağlamların çoğu kitap dışıdır.
 Kemal'in amacı: Ela önce soruyu kendisi denesin ve bir şey yazsın; çözemezse de puan alsın. Bu yüzden her Hatırla kartının son maddesi "Takılırsan bunu yaz",
-anahtarların ilki çoğunlukla formül ya da ilk işlemdir. Animasyon: yeni üretilmedi, konuların İzle'si karttan açılır ("izle" alanı).
+anahtarların ilki çoğunlukla formül ya da ilk işlemdir. Animasyon (30 Aralık 2026): her konunun Hatırla adımı 2 kısa sesli bölüm ("anim" = araclar/izle/mat1/d1y2.py'deki bölüm sıraları);
+"izle" = konunun uzun animasyonu, katlı yazılı karttan açılır.
 Çalıştır: python3 araclar/yazili/mat1_d1y2.py"""
 import os, sys
 from itertools import permutations
@@ -51,7 +52,7 @@ AD6 = "Günlük hayat durumlarında dikdörtgenler prizmaları ile modellenen ci
 ADV = "Kategorik veya nicel (sürekli) veri ile çalışabilme ve veriye dayalı karar verebilme"
 
 Y = Yazili("mat1", "d1y2",
-    baslik="1. Dönem 2. Yazılı", ders="Matematik", senaryo="Senaryo 3", sure=40, tarih="2027-01-04",
+    baslik="1. Dönem 2. Yazılı", ders="Matematik", senaryo="Senaryo 3", sure=40, tarih="2027-01-04", anim="d1y2",
     dagilim={K2: 2, K4: 1, K5: 1, K6: 1, V: 2},
     soruBaslik="Örnek Sorular", soruEtiket="Soru", kazanimAd="konu",
     soruGiris="Bu sorular ders kitabındaki soru kalıplarıyla hazırlandı; yazılıda <b>benzerleri</b> çıkabilir. <b>★★★ Banko</b> olanlarla başla. Önce kendin dene. Takılırsan <b>formülü ya da ilk işlemi yaz</b>: o satır da puan getirir.",
@@ -64,7 +65,7 @@ Y = Yazili("mat1", "d1y2",
 # KONULAR (Hatırla kartları + boşluklu tekrar). "ust" = senaryodaki kazanım. "izle" = karttan açılan hazır animasyonlar.
 # =====================================================================
 Y.kazanim(kod=KA, ust=K2, ad=AD2, kisa="Yüzey Alanı Bulma", soru=1, soruNot="Yüzey alanından 2 soru (2 konudan)", renk="#d9480f",
-    konular=["u2k2", "u2k3"], sayfa="s. 128–132", svg=Z.h_acinim(), izle=[{"konu": "u2k2", "ad": "Prizma ve Açınımı"}],
+    konular=["u2k2", "u2k3"], sayfa="s. 128–132", anim=[0, 1], svg=Z.h_acinim(), izle=[{"konu": "u2k2", "ad": "Prizma ve Açınımı"}],
     maddeler=["Dikdörtgenler prizmasının <b>6 yüzü</b> vardır. Karşılıklı yüzler eştir: <b>3 çift eş yüz</b>. (s. 128)",
               "<b>Yüzey alanı</b> = bütün yüzlerin alanlarının toplamı. (s. 129)",
               "Formül: <b>A = 2 · (a · b + a · c + b · c)</b>. Önce 3 farklı yüzü bul, topla, 2 ile çarp. (s. 129)",
@@ -84,7 +85,7 @@ Y.kazanim(kod=KA, ust=K2, ad=AD2, kisa="Yüzey Alanı Bulma", soru=1, soruNot="Y
             {"c": "Takılırsam boş bırakmam: önce {formülü|okul numaramı|tarihi} yazarım, sonra sayıları yerine koyarım.", "s": "cevap kalıbı"}])
 
 Y.kazanim(kod=KB, ust=K2, ad=AD2, kisa="Yüzey Alanını Yorumlama", soru=1, soruNot="Yüzey alanından 2 soru (2 konudan)", renk="#1f9e8f",
-    konular=["u2k3"], sayfa="s. 131–133", svg=Z.h_kesme(), izle=[{"konu": "u2k2", "ad": "Prizma ve Açınımı"}],
+    konular=["u2k3"], sayfa="s. 131–133", anim=[2, 3], svg=Z.h_kesme(), izle=[{"konu": "u2k2", "ad": "Prizma ve Açınımı"}],
     maddeler=["Bir blok <b>kesilince</b> kesilen yerde <b>2 yeni yüz</b> açılır: yüzey alanı <b>artar</b>. (s. 133'teki sorudan)",
               "İki blok <b>yapıştırılınca</b> değen 2 yüz içeride kalır: yüzey alanı <b>azalır</b>. (kesmenin tersi)",
               "Farkı bul: iki alanı ayrı ayrı hesapla, <b>büyükten küçüğü çıkar</b>. (s. 133'teki sorudan)",
@@ -103,7 +104,7 @@ Y.kazanim(kod=KB, ust=K2, ad=AD2, kisa="Yüzey Alanını Yorumlama", soru=1, sor
             {"c": "“Eşit midir?” sorusunda cevabın yanına {çünkü ile nedenini|yalnız evet ya da hayır} yazarım.", "s": "cevap kalıbı"}])
 
 Y.kazanim(kod=KC, ust=K4, ad=AD4, kisa="Hacim Bağıntısı", soru=1, soruNot="Hacim bağıntısından 1 soru", renk="#6741d9",
-    konular=["u2k5"], sayfa="s. 139–143", svg=Z.h_katman(), izle=[{"konu": "u2k5", "ad": "Dikdörtgenler Prizmasının Hacmi"}],
+    konular=["u2k5"], sayfa="s. 139–143", anim=[4, 5], svg=Z.h_katman(), izle=[{"konu": "u2k5", "ad": "Dikdörtgenler Prizmasının Hacmi"}],
     maddeler=["Bir katmandaki küp sayısı × katman sayısı = <b>birim küp sayısı</b>. (s. 139)",
               "<b>Hacim = taban alanı · yükseklik = a · b · c</b>. (s. 140)",
               "Hangi yüzü taban seçersen seç hacim <b>aynı</b> çıkar. (s. 140)",
@@ -122,7 +123,7 @@ Y.kazanim(kod=KC, ust=K4, ad=AD4, kisa="Hacim Bağıntısı", soru=1, soruNot="H
             {"c": "Üç ayrıtın hepsi 2 katına çıkarsa hacim {8|2|6} katına çıkar.", "s": "s. 143"}])
 
 Y.kazanim(kod=KD, ust=K5, ad=AD5, kisa="Hacim ve Sıvı Birimleri", soru=1, soruNot="Birimlerden 1 soru", renk="#1971c2",
-    konular=["u2k6", "u2k7"], sayfa="s. 145–151", svg=Z.h_birim(), izle=[{"konu": "u2k6", "ad": "Hacim Ölçme Birimleri"}, {"konu": "u2k7", "ad": "Sıvı Ölçme Birimleri"}],
+    konular=["u2k6", "u2k7"], sayfa="s. 145–151", anim=[6, 7], svg=Z.h_birim(), izle=[{"konu": "u2k6", "ad": "Hacim Ölçme Birimleri"}, {"konu": "u2k7", "ad": "Sıvı Ölçme Birimleri"}],
     maddeler=["Hacimde her basamak <b>1000</b>: 1 m³ = 1000 dm³, 1 dm³ = 1000 cm³, 1 cm³ = 1000 mm³. (s. 146)",
               "Küçük birime geçerken <b>1000 ile çarp</b>, büyük birime geçerken <b>1000'e böl</b>. (s. 146)",
               "Köprü: <b>1 dm³ = 1 L</b>. Bu yüzden 1000 cm³ = 1 L ve 1 cm³ = 1 mL. (s. 147–148)",
@@ -142,7 +143,7 @@ Y.kazanim(kod=KD, ust=K5, ad=AD5, kisa="Hacim ve Sıvı Birimleri", soru=1, soru
             {"c": "Ayrıtların birimleri farklıysa önce hepsini {aynı birime çeviririm|toplarım}.", "s": "s. 146"}])
 
 Y.kazanim(kod=KE, ust=K6, ad=AD6, kisa="Kapla mı, Doldur mu? Problemler", soru=1, soruNot="Problemlerden 1 soru", renk="#e8590c",
-    konular=["u2k8"], sayfa="s. 146, 152–156", svg=Z.h_problem(), izle=[],
+    konular=["u2k8"], sayfa="s. 146, 152–156", anim=[8, 9], svg=Z.h_problem(), izle=[],
     maddeler=["Önce sor: <b>Kaplamak mı</b> (kumaş, boya, kâğıt → yüzey alanı), <b>doldurmak mı</b> (su, kum, kutu → hacim)? (s. 152–156)",
               "Kaç kutu, kaç paket? <b>Büyük hacim : küçük hacim</b>. Önce birimleri eşitle. (s. 146, 152)",
               "Kaplama maliyeti = <b>yüzey alanı · 1 birim karenin fiyatı</b>. (s. 153)",
@@ -161,7 +162,7 @@ Y.kazanim(kod=KE, ust=K6, ad=AD6, kisa="Kapla mı, Doldur mu? Problemler", soru=
             {"c": "12 L = {12 000|120|12} cm³", "s": "s. 146–147"}])
 
 Y.kazanim(kod=KF, ust=V, ad=ADV, kisa="Araştırma Sorusu, Veri Türü, Grafik", soru=1, soruNot="Veriden 2 soru (2 konudan)", renk="#2f9e44",
-    konular=["u3k1", "u3k2", "u3k4", "u3k5"], sayfa="s. 163–174", svg=Z.h_veri(), izle=[],
+    konular=["u3k1", "u3k2", "u3k4", "u3k5"], sayfa="s. 163–174", anim=[10, 11], svg=Z.h_veri(), izle=[],
     maddeler=["Araştırmanın 4 adımı: <b>soruyu belirle, veri topla, analiz et, yorumla</b>. (s. 164)",
               "Araştırma sorusu bir <b>grubu</b> sorar: “… öğrencilerinin … süresinin <b>eğilimi nasıldır?</b>” (s. 165)",
               "<b>Evren:</b> veri toplanabilecek en geniş grup. <b>Örneklem:</b> evreni temsil eden daha küçük grup. (s. 165)",
@@ -181,7 +182,7 @@ Y.kazanim(kod=KF, ust=V, ad=ADV, kisa="Araştırma Sorusu, Veri Türü, Grafik",
             {"c": "Tahminimi grafikteki {eğilime|renge} dayandırırım; tahmin {kesin değildir|hep doğru çıkar}.", "s": "s. 174"}])
 
 Y.kazanim(kod=KG, ust=V, ad=ADV, kisa="Ortalama, Açıklık, Sapma ile Karar", soru=1, soruNot="Veriden 2 soru (2 konudan)", renk="#c2255c",
-    konular=["u3k5", "u3k6", "u3k7"], sayfa="s. 176, 180–185", svg=Z.h_yayilim(), izle=[],
+    konular=["u3k5", "u3k6", "u3k7"], sayfa="s. 176, 180–185", anim=[12, 13], svg=Z.h_yayilim(), izle=[],
     maddeler=["<b>Aritmetik ortalama</b> = verilerin toplamı : veri sayısı. (s. 180'deki tablodan)",
               "<b>Açıklık</b> = en büyük veri − en küçük veri. (s. 181)",
               "<b>Ortalama mutlak sapma:</b> ortalamayı bul → her verinin ortalamaya uzaklığını bul → topla → veri sayısına böl. (s. 181)",
