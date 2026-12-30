@@ -114,7 +114,8 @@
         if (!en) part = mathSay(part);
         part = part.trim(); if (!part || !/[\p{L}\p{N}]/u.test(part)) return;
         const v = en ? (tts.en || tts.voice) : (tts.voice || tts.en);
-        tts.utter(part, v, en ? .85 : .95);
+        // Uzun metin (paragraf) cümle cümle sıraya girer: Chrome tek parça uzun okumayı yarıda kesebiliyor
+        (part.length > 220 ? part.match(/[^.!?…]+[.!?…]*["”’)]*\s*/g) || [part] : [part]).forEach(x => /[\p{L}\p{N}]/u.test(x) && tts.utter(x.trim(), v, en ? .85 : .95));
       }));
     },
     // Yalnızca İngilizce metin (kelime, örnek cümle). slow: yavaş okuma.
@@ -9073,7 +9074,9 @@
   const yzSade = s => String(s ?? "").replace(/[’‘´`]/g, "'").replace(/(\d)\.(?=\d)/g, "$1,").replace(/[−–]/g, "-").replace(/-\s+(?=\d)/g, "-").replace(/\s*\/\s*/g, "/").replace(/I/g, "ı").replace(/İ/g, "i").toLocaleLowerCase("tr").replace(/[ıçğöşüâîû]/g, c => YZ_HARF[c]).normalize("NFD").replace(/[̀-ͯ]/g, "");
   // Sıra anahtarı: her öğe (alternatif kökler) bir öncekinden sonra geçmeli (araclar/yazili/yazili.py sira_tamam ile aynı)
   // Kökün metindeki yeri (-1 yok). "#" ile başlayan kök sayı sınırı ister: "#20" 200'de, "#2" 2,5'te bulunmaz (yazili.py kok_bul ile aynı).
-  const yzKok = (t, x, i = 0) => { x = yzSade(x); if (x[0] !== "#") return t.indexOf(x, i); x = x.slice(1); const rk = c => c >= "0" && c <= "9";
+  const yzKok = (t, x, i = 0) => { x = yzSade(x);
+    if (x[0] === "^") { x = x.slice(1); let y = t.indexOf(x, i); while (y > 0 && /[a-z0-9]/.test(t[y - 1])) y = t.indexOf(x, y + 1); return y; }   // "^arı": yalnız kelime başında ("onların" içinde bulunmaz)
+    if (x[0] !== "#") return t.indexOf(x, i); x = x.slice(1); const rk = c => c >= "0" && c <= "9";
     for (let y = t.indexOf(x, i); y >= 0; y = t.indexOf(x, y + 1)) { const s = y + x.length; if (!(y && (rk(t[y - 1]) || (t[y - 1] === "," && y > 1 && rk(t[y - 2]))) && rk(x[0])) && !(rk(t[s]) || (t[s] === "," && rk(t[s + 1])))) return y; } return -1; };
   const yzSira = (t, sira) => { let i = 0; for (const alt of sira) { const y = alt.map(x => yzKok(t, x, i)).filter(v => v >= 0); if (!y.length) return false; i = Math.min(...y) + 1; } return true; };
   // Basamak 2 parça kontrolü (araclar/yazili/yazili.py parca_ok ile aynı): k kökü / hepsi (bütün gruplar) / sira / serbest (boş olmasın)
@@ -9112,8 +9115,10 @@
   // İngilizce yazılı (veride sozluk varsa): altı noktalı kelimeye dokununca Türkçesi çıkar (glossify, Oku ve Dinle ile aynı), metin İngilizce sesle dinlenir.
   // Prova sınav gibi kalsın diye orada ikisi de kapalı (yzMetin(q, true)).
   const yzEnMetin = q => q.metin.map((p, i) => (i ? p : p.replace(/\s*\([^()]*\)/g, "")).replace(/_{2,}/g, ", ")).join(" ");   // ilk satırdaki Türkçe yönerge parantezi okunmaz
+  // Altı çizili kelimeler: soruda `alt: ["silüeti", …]` (metinde birebir; ilk geçtiği yer). `metinDinle: true` (yazılı verisi): metnin altında 🔊 Dinle; provada yok.
+  const yzAlti = (q, h) => (q.alt || []).reduce((t, w) => { const i = t.indexOf(esc(w)); return i < 0 ? t : `${t.slice(0, i)}<u class="yz-alt">${esc(w)}</u>${t.slice(i + esc(w).length)}`; }, h);
   const yzMetin = (q, sade) => { if (!(q.metin || []).length) return ""; const soz = !sade && isEn() && YZ.d.sozluk;
-    return `<div class="pasaj${soz ? " yz-sozluklu" : ""}">${q.metin.map(p => `<p class="pasaj-p">${soz ? glossify(p, soz) : esc(p)}</p>`).join("")}${soz ? `<div class="q-listen"><button class="say-en big" type="button" data-say-en="${esc(yzEnMetin(q))}" ${tts.en ? "" : "hidden"}>${ICON.ses}<span>Dinle</span></button><button class="say-en slow" type="button" data-say-en="${esc(yzEnMetin(q))}" data-slow ${tts.en ? "" : "hidden"}>${ICON.yavas}<span>Yavaş</span></button></div>` : ""}</div>`; };
+    return `<div class="pasaj${soz ? " yz-sozluklu" : ""}">${q.metin.map(p => `<p class="pasaj-p">${soz ? glossify(p, soz) : yzAlti(q, esc(p))}</p>`).join("")}${!sade && YZ.d.metinDinle ? listenBtn(q.metin.join(" ")) : ""}${soz ? `<div class="q-listen"><button class="say-en big" type="button" data-say-en="${esc(yzEnMetin(q))}" ${tts.en ? "" : "hidden"}>${ICON.ses}<span>Dinle</span></button><button class="say-en slow" type="button" data-say-en="${esc(yzEnMetin(q))}" data-slow ${tts.en ? "" : "hidden"}>${ICON.yavas}<span>Yavaş</span></button></div>` : ""}</div>`; };
   // İngilizce derste Hatırla kartını okurken İngilizce parçalar (kalın ve tırnaklı, Türkçe harfsiz) İngilizce sesle okunur.
   const yzEnParca = x => /[çğıöşüÇĞİÖŞÜ]/.test(x) ? x : `{{${x.replace(/\s*(?:\/|→|\+)\s*/g, ", ")}}}`;
   const yzOkuSes = s => isEn() ? yzDuz(String(s).replace(/<b>(.*?)<\/b>/g, (m, x) => yzEnParca(x)).replace(/“([^”]+)”/g, (m, x) => x.includes("{{") ? m : yzEnParca(x))) : yzDuz(s);
@@ -9249,6 +9254,7 @@
   // mebAyrilan [{no, kazanim, neden}]: senaryoya giren ama bilerek konmayan (uzun, zor) sorular (Kemal, 30 Aralık 2026: az ama öz).
   const yzAyrilanGrup = () => { const g = {}; (YZ.d.mebAyrilan || []).forEach(x => (g[x.neden] = g[x.neden] || []).push(x.no)); return Object.entries(g).map(([n, l]) => `${yzAralik(l)}. ${l.length > 1 ? "sorular" : "soru"}: ${esc(n)}`); };
   const yzKapsamNot = () => { const D = YZ.d; if (!D.mebToplam) return "";
+    if (D.kapsamNot) return `<p class="yz-not yz-kapsam">${yzHtml(D.kapsamNot)}</p>`;   // ülke geneli ortak sınav gibi, senaryosuz ama kapsamı belli yazılı
     const n = D.mebSorular.filter(q => !q.ek).length, g = yzHaricGrup(), ay = (D.mebAyrilan || []).length;
     return `<p class="yz-not yz-kapsam">${n === D.mebToplam ? `MEB örneğindeki <b>${n} sorunun hepsi</b> burada; hepsi bu senaryoya giriyor.` : `MEB örneğinde ${D.mebToplam} soru var; ${ay ? `bu senaryoya giren ${n + ay} sorudan <b>${n} tanesi</b> burada. Kenara ayrılanlar: ${yzAyrilanGrup().join(" ")}` : `bu senaryoya giren <b>${n} tanesi</b> burada.`} ${Object.entries(g).map(([k, x]) => `${yzAralik(x.no)}. ${x.no.length > 1 ? "sorular" : "soru"} ${esc(k)} kazanımından, o kazanım senaryoda yok${x.sinir.length ? ` (${yzAralik(x.sinir)}. sorular sınırda: bağlamı benzer)` : ""}.`).join(" ")}`}${D.mebSorular.some(q => q.ek) ? " “Ek Soru” olanları biz yazdık." : ""}</p>`; };
 
@@ -10029,7 +10035,7 @@
     const tetikli = m => { let h = yzK(m.soru); if (ip) (m.tetik || []).forEach(t => { h = h.replace(yzK(t), `<u><b>${yzK(t)}</b></u>`); }); return h; };
     const onc = q => q.oncelik && YZ_ONC[q.oncelik] ? ` <span class="onc o${q.oncelik}">${YZ_ONC[q.oncelik][0]} ${YZ_ONC[q.oncelik][1]}</span>` : "";
     const soruBlok = (q, baslik, ana) => `<section class="s sq"><div class="ust"><h3>${baslik}${onc(ana || q)} <small>${esc(kaz(q.kazanim || (ana || {}).kazanim))}</small></h3>
-      ${(q.metin || []).map(x => `<p>${yzK(x)}</p>`).join("")}${q.svg ? `<div class="g">${q.svg}</div>` : ""}</div>
+      ${(q.metin || []).map(x => `<p>${yzAlti(q, yzK(x))}</p>`).join("")}${q.svg ? `<div class="g">${q.svg}</div>` : ""}</div>
       ${q.maddeler.map(m => { const ps = (m.basamak || {}).parcalar || [];
         return `<div class="m"><p class="ms"><b>${m.harf})</b> ${tetikli(m)}</p>
         ${ip && m.kalipNot ? `<p class="kn">💡 ${yzK(m.kalipNot)}</p>` : ""}
@@ -10129,7 +10135,7 @@
       return `<svg class="alan kareli" viewBox="0 0 180 ${h}" style="width:180mm;height:${h}mm"><path d="${yol}" fill="none" stroke="#bdbdbd" stroke-width=".2"/><rect x=".15" y=".15" width="179.7" height="${h - 0.3}" fill="none" stroke="#777" stroke-width=".3"/></svg>`; };
     const genis = q => +((/viewBox=['"]\S+ \S+ ([\d.]+)/.exec(q.svg || "") || [])[1] || 0) > 380;   // geniş şema metnin yanına sığmaz (yazısı okunmaz): altına, büyük
     const ad = anahtar ? "Cevap anahtarı" : "Çalışma kâğıdı";
-    const govde = p.sorular.map((q, n) => `<section class="s"><div class="ust${q.svg ? genis(q) ? " genis" : " iki" : ""}"><div><h3>${n + 1}. <small>(${q.puan} puan)</small></h3>${(q.metin || []).map(x => `<p>${esc(x)}</p>`).join("")}</div>
+    const govde = p.sorular.map((q, n) => `<section class="s"><div class="ust${q.svg ? genis(q) ? " genis" : " iki" : ""}"><div><h3>${n + 1}. <small>(${q.puan} puan)</small></h3>${(q.metin || []).map(x => `<p>${yzAlti(q, esc(x))}</p>`).join("")}</div>
       ${q.svg ? `<div class="g">${q.svg}</div>` : ""}</div>
       ${q.maddeler.map(m => `<div class="m"><p><b>${m.harf})</b> ${esc(m.soru)}${q.maddeler.length > 1 ? ` <small>(${m.puan} puan)</small>` : ""}</p>
         ${anahtar ? `<div class="cv"><b>Örnek cevap:</b> ${esc(m.cevap)}</div><ul class="rb">${(m.anahtarlar || []).map(a => `<li>☐ ${esc(a.ad)} <small>(${Math.round(m.puan / m.anahtarlar.length * 10) / 10} puan)</small></li>`).join("")}</ul>` : alan(m)}</div>`).join("")}</section>`).join("");

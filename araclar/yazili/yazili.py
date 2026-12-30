@@ -29,6 +29,10 @@ def sade(s):
 def kok_bul(t, x, i=0):
     """Kökün sade metindeki yeri (-1 yok). "#" ile başlayan kök sayı sınırı ister: "#20" 200'de, "#2" 2,5'te bulunmaz (motordaki yzKok ile aynı)."""
     x = sade(x)
+    if x.startswith("^"):   # "^arı": yalnız kelime başında ("onların" içinde bulunmaz)
+        y = t.find(x[1:], i)
+        while y > 0 and t[y - 1].isalnum(): y = t.find(x[1:], y + 1)
+        return y
     if not x.startswith("#"): return t.find(x, i)
     x = x[1:]; rk = lambda j: 0 <= j < len(t) and t[j] in "0123456789"
     y = t.find(x, i)

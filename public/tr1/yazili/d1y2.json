@@ -1,0 +1,4593 @@
+{
+ "id": "d1y2",
+ "baslik": "1. Dönem 2. Yazılı",
+ "ders": "Türkçe",
+ "senaryo": "Ülke geneli ortak sınav",
+ "sure": 40,
+ "tarih": "2027-01-05",
+ "anim": "d1y2",
+ "metinDinle": true,
+ "dagilim": {
+  "T.O.7.4": 1,
+  "T.O.7.8": 1,
+  "T.O.7.15": 1,
+  "T.O.7.18": 1,
+  "T.O.7.19": 1,
+  "T.O.7.20": 1,
+  "T.Y.7.1": 1
+ },
+ "kazanimAd": "konu",
+ "mebToplam": 7,
+ "mebHaric": [],
+ "kapsamNot": "MEB'in hazırlık dosyasındaki <b>7 sorunun hepsi</b> burada. Yazılıda da <b>bu 7 konudan 1'er soru</b> çıkacak.",
+ "soruGiris": "Bunlar <b>MEB'in yazılıya hazırlık soruları</b>. Yazılıda metinler <b>farklı olacak</b>, soruların biçimi de biraz değişebilir ama <b>konular aynı</b>. Önce <b>★★★</b> olanları yap. Metin uzunsa 🔊 ile dinleyebilirsin; önce soruyu oku, sonra metne dön.",
+ "giris": "Yazılıda <b>7 soru</b> var ve hangi konulardan çıkacağı belli: burada 7 konu, 7 MEB sorusu var. Cevapların <b>uzun olması gerekmiyor</b>: çoğu soruda <b>2–3 kısa cümle</b> yeter. Üç sorunun b bölümü <b>aynı hazır kalıpla</b> yazılıyor, onu öğren. <b>Hiçbir soruyu boş bırakma</b>: bildiğin bir parçayı yaz.",
+ "kapsamDisi": [
+  "İkilemeler, noktalı virgül, üç nokta (1. yazılının konusuydu)",
+  "İsim ve fiil çekim ekleri",
+  "Taslak yazma (Giriş – Gelişme – Sonuç)",
+  "Kafiye, hece ölçüsü"
+ ],
+ "puanNotu": "Provadaki puanlar tahminidir. MEB kılavuzuna göre 1 soru 10, 2 soru 12, 3 soru 14, 1 soru 24 puan; hangi sorunun kaç puan olacağı yazmıyor. Biz 24 puanı yazma sorusuna verdik.",
+ "kaynakNotu": "Kapsam: MEB Ülke Geneli 1. Dönem 2. Ortak Yazılı Sınavlar Kılavuzu (25 Aralık 2026). Sorular: MEB “Yazılıya Hazırlanıyorum” Türkçe 7, 1. Dönem 2. Yazılı; metinler olduğu gibi, uzun sorular küçük maddelere bölündü (4. soruda her kelime ayrı madde). 5. soruda şiirin yalnız dört mısrası var; tamamı MEB dosyasının 4. sayfasında. Benzer sorular ve prova bizim yazdıklarımız.",
+ "kazanimlar": [
+  {
+   "kod": "T.O.7.4",
+   "ad": "Metinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme",
+   "kisa": "Kelimenin Anlamını Tahmin Etme",
+   "soru": 1,
+   "renk": "#2f9e44",
+   "konular": [
+    "u1k1"
+   ],
+   "sayfa": "s. 30, 32",
+   "anim": [
+    0
+   ],
+   "svg": "<svg viewBox='0 0 340 126' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Tahmin ve ipucu' font-family='Nunito, sans-serif'><text x='170' y='24' text-anchor='middle' font-size='15' font-weight='800' fill='#f5f6fa'>TAHMİN + İPUCU</text><rect x='10' y='36' width='320' height='36' rx='12' fill='#f2c14e' fill-opacity='0.14' stroke='#f2c14e' stroke-width='2'/><text x='22' y='59' text-anchor='start' font-size='13' font-weight='800' fill='#f2c14e'>Tahminim</text><text x='322' y='59' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>kelime … demek</text><rect x='10' y='78' width='320' height='36' rx='12' fill='#6fb3ff' fill-opacity='0.14' stroke='#6fb3ff' stroke-width='2'/><text x='22' y='101' text-anchor='start' font-size='13' font-weight='800' fill='#6fb3ff'>İpucum</text><text x='322' y='101' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>metinde “…” yazıyor</text></svg>",
+   "maddeler": [
+    "Bu soru <b>iki parça</b> ister: 1) <b>tahminin</b>, 2) metindeki <b>ipucu</b>. İkisini de yaz. (MEB soru 4)",
+    "Kelimeyi atla, <b>yanındaki cümleleri</b> oku. Anlamı onlar söyler. (s. 30, 32)",
+    "Tahminini <b>başka kelimelerle</b> yaz. Tam sözlük anlamı şart değil: yakın bir anlam da kabul edilir. (MEB soru 4)",
+    "İpucu <b>metinden</b> alınır, kendi fikrin değildir.",
+    "<b>Takılırsan bunu yaz:</b> kelimenin hemen yanındaki cümleyi ipucu olarak yaz."
+   ],
+   "kelimeler": [
+    "tahminim: …",
+    "ipucum: metinde “…”",
+    "yanındaki cümle"
+   ],
+   "hatalar": [
+    {
+     "yanlis": "Yalnız tahmini yazıp ipucunu unutmak.",
+     "dogru": "İki satırı da doldur: tahmin + ipucu."
+    },
+    {
+     "yanlis": "İpucuna “Bence öyle.” yazmak.",
+     "dogru": "İpucu metindeki cümledir."
+    }
+   ],
+   "tekrar": [
+    {
+     "c": "Bu soru iki parça ister: tahmin ve {ipucu|başlık}.",
+     "s": "MEB soru 4"
+    },
+    {
+     "c": "Kelimenin anlamını {yanındaki cümleler|metnin uzunluğu} söyler.",
+     "s": "s. 30"
+    },
+    {
+     "c": "İpucunu {metinden|kendi fikrimden} alırım.",
+     "s": "MEB soru 4"
+    },
+    {
+     "c": "Tam anlamını bilmesem de {tahminimi yazarım|boş bırakırım}.",
+     "s": "cevap kalıbı"
+    }
+   ]
+  },
+  {
+   "kod": "T.O.7.8",
+   "ad": "Metnin derin anlamını belirlemeye yönelik üst düzey çıkarımlar yapabilme",
+   "kisa": "Hikâyenin Gizli Anlamı",
+   "soru": 1,
+   "renk": "#7048e8",
+   "konular": [
+    "u2k2",
+    "u1k3"
+   ],
+   "sayfa": "s. 105, 116",
+   "anim": [
+    1,
+    2
+   ],
+   "svg": "<svg viewBox='0 0 340 168' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Davranış, duygu, ana fikir' font-family='Nunito, sans-serif'><text x='170' y='24' text-anchor='middle' font-size='15' font-weight='800' fill='#f5f6fa'>GİZLİ ANLAM</text><rect x='10' y='36' width='320' height='36' rx='12' fill='#f2c14e' fill-opacity='0.14' stroke='#f2c14e' stroke-width='2'/><text x='22' y='59' text-anchor='start' font-size='13' font-weight='800' fill='#f2c14e'>Ne yaptı?</text><text x='322' y='59' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>davranışı bul</text><rect x='10' y='78' width='320' height='36' rx='12' fill='#6fb3ff' fill-opacity='0.14' stroke='#6fb3ff' stroke-width='2'/><text x='22' y='101' text-anchor='start' font-size='13' font-weight='800' fill='#6fb3ff'>Ne hissetti?</text><text x='322' y='101' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>duyguyu yaz</text><rect x='10' y='120' width='320' height='36' rx='12' fill='#5fd08f' fill-opacity='0.14' stroke='#5fd08f' stroke-width='2'/><text x='22' y='143' text-anchor='start' font-size='13' font-weight='800' fill='#5fd08f'>Yazar ne diyor?</text><text x='322' y='143' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>… -meliyiz</text></svg>",
+   "maddeler": [
+    "Yazar duyguyu her zaman yazmaz. Kişinin <b>ne yaptığına</b> bak, <b>ne hissettiğini</b> bul. (s. 105)",
+    "“Metinden kanıtla destekleyiniz” derse kişinin yaptığını yaz: <b>“Kanıt: … yaptı.”</b> (MEB soru 3)",
+    "“Değişim” sorulursa <b>eskiden</b> nasıldı, <b>şimdi</b> nasıl, ikisini yaz.",
+    "<b>Ana fikir</b> bir cümledir ve ders verir: <b>“… -meliyiz / -malıyız.”</b> (s. 116, 126)",
+    "<b>Takılırsan bunu yaz:</b> metindeki en önemli davranışı kanıt diye yaz. Ana fikri “-meliyiz” ile bitir."
+   ],
+   "kelimeler": [
+    "ne yaptı → ne hissetti",
+    "kanıt: …",
+    "eskiden … şimdi …",
+    "-meliyiz / -malıyız"
+   ],
+   "hatalar": [
+    {
+     "yanlis": "Olayı baştan anlatmak.",
+     "dogru": "Olayın ne anlama geldiğini yaz: “Eskiden … , artık … .”"
+    },
+    {
+     "yanlis": "Kanıtı unutmak.",
+     "dogru": "Metinden bir davranış ekle."
+    },
+    {
+     "yanlis": "Ana fikre tek kelime yazmak: “Çiçek.”",
+     "dogru": "Ana fikir bir cümledir, ders verir."
+    }
+   ],
+   "tekrar": [
+    {
+     "c": "Kişinin duygusunu {yaptıklarından|adından} anlarım.",
+     "s": "s. 105"
+    },
+    {
+     "c": "Kanıt, metindeki bir {davranış ya da cümledir|resimdir}.",
+     "s": "s. 105"
+    },
+    {
+     "c": "Değişim sorusunda {eskisini ve şimdisini|yalnız adını} yazarım.",
+     "s": "MEB soru 3"
+    },
+    {
+     "c": "Ana fikir bir {cümledir|kelimedir}.",
+     "s": "s. 116"
+    },
+    {
+     "c": "Ana fikri “{-meliyiz|-mişti}” ile bitirebilirim.",
+     "s": "cevap kalıbı"
+    }
+   ]
+  },
+  {
+   "kod": "T.O.7.15",
+   "ad": "Bilgilendirici metinde anahtar kelimeleri belirlemeye yönelik çözümleme yapabilme",
+   "kisa": "Anahtar Kelimeler",
+   "soru": 1,
+   "renk": "#e67700",
+   "konular": [
+    "u2k3",
+    "u1k1"
+   ],
+   "sayfa": "s. 16, 88",
+   "anim": [
+    3
+   ],
+   "svg": "<svg viewBox='0 0 340 168' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Anahtar kelime bulma soruları' font-family='Nunito, sans-serif'><text x='170' y='24' text-anchor='middle' font-size='15' font-weight='800' fill='#f5f6fa'>ANAHTAR KELİME</text><rect x='10' y='36' width='320' height='36' rx='12' fill='#f2c14e' fill-opacity='0.14' stroke='#f2c14e' stroke-width='2'/><text x='22' y='59' text-anchor='start' font-size='13' font-weight='800' fill='#f2c14e'>Kimi anlatıyor?</text><text x='322' y='59' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>penguen</text><rect x='10' y='78' width='320' height='36' rx='12' fill='#6fb3ff' fill-opacity='0.14' stroke='#6fb3ff' stroke-width='2'/><text x='22' y='101' text-anchor='start' font-size='13' font-weight='800' fill='#6fb3ff'>Ne yapıyor?</text><text x='322' y='101' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>sokulma</text><rect x='10' y='120' width='320' height='36' rx='12' fill='#5fd08f' fill-opacity='0.14' stroke='#5fd08f' stroke-width='2'/><text x='22' y='143' text-anchor='start' font-size='13' font-weight='800' fill='#5fd08f'>Ne oluyor?</text><text x='322' y='143' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>ısınma</text></svg>",
+   "maddeler": [
+    "Anahtar kelime <b>metnin konusunu taşır</b> ve çoğu zaman <b>sık geçer</b>. (s. 88)",
+    "Üç soru sor: <b>Kimi anlatıyor? Ne yapıyor? Ne oluyor?</b> Cevaplar anahtar kelimedir.",
+    "“çok, önemli, büyük, olay” anahtar kelime değildir: her metinde geçebilir.",
+    "“İlişkisini açıklayınız” derse: <b>“Metnin konusu … . Bu kelimeler … gösterir.”</b> (MEB soru 2)",
+    "<b>Takılırsan bunu yaz:</b> metinde en çok geçen isimleri yaz."
+   ],
+   "kelimeler": [
+    "konuyu taşır",
+    "sık geçer",
+    "kimi? ne yapıyor? ne oluyor?",
+    "Metnin konusu …"
+   ],
+   "hatalar": [
+    {
+     "yanlis": "“çok, önemli” gibi kelimeler seçmek.",
+     "dogru": "Konuyla ilgili isimleri seç: penguen, ısınma."
+    },
+    {
+     "yanlis": "b bölümünde yalnız kelimeleri tekrar yazmak.",
+     "dogru": "Konuyla bağını söyle: “Metnin konusu …”"
+    }
+   ],
+   "tekrar": [
+    {
+     "c": "Anahtar kelime metnin {konusunu|harf sayısını} taşır.",
+     "s": "s. 88"
+    },
+    {
+     "c": "Anahtar kelimeler metinde {sık|hiç} geçer.",
+     "s": "MEB soru 2"
+    },
+    {
+     "c": "“Penguenler sokulup ısınır.” Anahtar kelime: {penguen|oldukça}.",
+     "s": "MEB soru 2"
+    },
+    {
+     "c": "İlişkiyi anlatırken “Metnin {konusu|yazarı} …” diye başlarım.",
+     "s": "cevap kalıbı"
+    }
+   ]
+  },
+  {
+   "kod": "T.O.7.18",
+   "ad": "Bilgilendirici metinde düşünceyi geliştirme yollarını belirlemeye yönelik çözümleme yapabilme",
+   "kisa": "Düşünceyi Geliştirme Yolları",
+   "soru": 1,
+   "renk": "#1971c2",
+   "konular": [
+    "u1k6",
+    "u3k3"
+   ],
+   "sayfa": "s. 32, 137, 168",
+   "anim": [
+    4,
+    5
+   ],
+   "svg": "<svg viewBox='0 0 340 168' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Düşünceyi geliştirme yolları' font-family='Nunito, sans-serif'><text x='170' y='24' text-anchor='middle' font-size='15' font-weight='800' fill='#f5f6fa'>YOLU BUL</text><rect x='10' y='36' width='320' height='36' rx='12' fill='#f2c14e' fill-opacity='0.14' stroke='#f2c14e' stroke-width='2'/><text x='22' y='59' text-anchor='start' font-size='13' font-weight='800' fill='#f2c14e'>Tanımlama</text><text x='322' y='59' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>… nedir? sorusuna cevap</text><rect x='10' y='78' width='320' height='36' rx='12' fill='#6fb3ff' fill-opacity='0.14' stroke='#6fb3ff' stroke-width='2'/><text x='22' y='101' text-anchor='start' font-size='13' font-weight='800' fill='#6fb3ff'>Örneklendirme</text><text x='322' y='101' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>örneğin, mesela</text><rect x='10' y='120' width='320' height='36' rx='12' fill='#5fd08f' fill-opacity='0.14' stroke='#5fd08f' stroke-width='2'/><text x='22' y='143' text-anchor='start' font-size='13' font-weight='800' fill='#5fd08f'>Karşılaştırma</text><text x='322' y='143' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>daha, ise, göre</text></svg>",
+   "maddeler": [
+    "<b>Tanımlama:</b> <b>“… nedir?”</b> sorusuna cevap verir. Sonu “-dır” ya da “denir” olur ama her “-dır” tanım değildir. (s. 32, MEB soru 1)",
+    "<b>Örneklendirme:</b> örnek verir. İpucu: <b>“örneğin, mesela”</b>. (s. 32, MEB soru 1)",
+    "<b>Karşılaştırma:</b> iki şeyin farkını söyler. İpucu: <b>“daha, ise, -e göre”</b>. (s. 32, MEB soru 1)",
+    "Ayrıca: <b>tanık gösterme</b> (ünlü birinin sözü), <b>benzetme</b> (gibi), <b>sayısal veri</b> (sayılar). “Araştırmalar gösteriyor” tek başına <b>tanık gösterme değildir</b>: kişi adı ve sözü olmalı. (MEB soru 1)",
+    "<b>b bölümünün hazır cümlesi:</b> “Bu yollar <b>birbirini tamamlar</b>. Tanımlama konuyu <b>açıklar</b>, örnek <b>somutlaştırır</b>, karşılaştırma <b>farkı gösterir</b>. Böylece anlatım <b>daha açık ve etkili</b> olur.” (MEB soru 1)",
+    "<b>Takılırsan bunu yaz:</b> “Örneğin” ile başlayan cümleyi bul, yanına “örneklendirme” yaz."
+   ],
+   "kelimeler": [
+    "tanımlama: nedir?",
+    "örneklendirme: örneğin",
+    "karşılaştırma: daha, ise",
+    "birbirini tamamlar",
+    "daha açık ve etkili"
+   ],
+   "hatalar": [
+    {
+     "yanlis": "Yolun adını yazıp cümleyi yazmamak.",
+     "dogru": "Yolun adı + metindeki cümle."
+    },
+    {
+     "yanlis": "“Bilim insanlarının araştırmaları” cümlesine tanık gösterme demek.",
+     "dogru": "Tanık göstermede kişinin adı ve sözü olur."
+    }
+   ],
+   "tekrar": [
+    {
+     "c": "“… nedir?” sorusuna cevap veren yol {tanımlamadır|karşılaştırmadır}.",
+     "s": "MEB soru 1"
+    },
+    {
+     "c": "“Örneğin” kelimesi {örneklendirmeyi|tanımlamayı} gösterir.",
+     "s": "MEB soru 1"
+    },
+    {
+     "c": "“daha, ise” kelimeleri {karşılaştırmayı|tanık göstermeyi} gösterir.",
+     "s": "MEB soru 1"
+    },
+    {
+     "c": "Tanık göstermede kişinin adı ve {sözü|yaşı} olur.",
+     "s": "MEB soru 1"
+    },
+    {
+     "c": "Bu yollar birbirini {tamamlar|bozar}.",
+     "s": "MEB soru 1"
+    },
+    {
+     "c": "Böylece anlatım daha açık ve {etkili|uzun} olur.",
+     "s": "MEB soru 1"
+    }
+   ]
+  },
+  {
+   "kod": "T.O.7.19",
+   "ad": "Metindeki söz sanatlarını belirlemeye yönelik çözümleme yapabilme",
+   "kisa": "Şiirde Söz Sanatları",
+   "soru": 1,
+   "renk": "#c2255c",
+   "konular": [
+    "u1k8",
+    "u3k8"
+   ],
+   "sayfa": "s. 47, 160",
+   "anim": [
+    6,
+    7
+   ],
+   "svg": "<svg viewBox='0 0 340 168' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Söz sanatları' font-family='Nunito, sans-serif'><text x='170' y='24' text-anchor='middle' font-size='15' font-weight='800' fill='#f5f6fa'>SÖZ SANATI</text><rect x='10' y='36' width='320' height='36' rx='12' fill='#f2c14e' fill-opacity='0.14' stroke='#f2c14e' stroke-width='2'/><text x='22' y='59' text-anchor='start' font-size='13' font-weight='800' fill='#f2c14e'>Kişileştirme</text><text x='322' y='59' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>insan gibi davranır</text><rect x='10' y='78' width='320' height='36' rx='12' fill='#6fb3ff' fill-opacity='0.14' stroke='#6fb3ff' stroke-width='2'/><text x='22' y='101' text-anchor='start' font-size='13' font-weight='800' fill='#6fb3ff'>Benzetme</text><text x='322' y='101' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>gibi, sanki</text><rect x='10' y='120' width='320' height='36' rx='12' fill='#5fd08f' fill-opacity='0.14' stroke='#5fd08f' stroke-width='2'/><text x='22' y='143' text-anchor='start' font-size='13' font-weight='800' fill='#5fd08f'>Abartma</text><text x='322' y='143' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>gerçekte olamaz</text></svg>",
+   "maddeler": [
+    "<b>Kişileştirme:</b> insan olmayan bir şey <b>insan gibi</b> davranır ya da hisseder. (MEB soru 5)",
+    "<b>Benzetme:</b> bir şey başka bir şeye benzetilir. İpucu: <b>“gibi, sanki”</b>. Bazen “gibi” yoktur: “inci dişler”. (MEB soru 5)",
+    "<b>Abartma:</b> gerçekte olamayacak kadar büyütme: “Sesini dünya duydu.”",
+    "a bölümü: <b>sanatın adı + mısra</b>. İki <b>farklı</b> sanat seç. (MEB soru 5)",
+    "<b>b bölümünün hazır cümlesi:</b> “Kişileştirme … <b>insan özelliği verir</b>. Benzetme … <b>gözümüzde canlandırır</b>. Böylece anlatım <b>daha etkili</b> olur.”",
+    "<b>Takılırsan bunu yaz:</b> “gibi” ya da “sanki” geçen mısrayı bul, “benzetme” yaz."
+   ],
+   "kelimeler": [
+    "kişileştirme: insan gibi",
+    "benzetme: gibi, sanki",
+    "sanatın adı + mısra",
+    "gözümüzde canlandırır",
+    "daha etkili"
+   ],
+   "hatalar": [
+    {
+     "yanlis": "İki tane benzetme yazmak.",
+     "dogru": "Soru iki farklı sanat ister: kişileştirme ve benzetme."
+    },
+    {
+     "yanlis": "Mısrayı yazmamak.",
+     "dogru": "Adını yaz, yanına mısrayı ekle."
+    }
+   ],
+   "tekrar": [
+    {
+     "c": "Ağacın insan gibi el sallaması {kişileştirmedir|abartmadır}.",
+     "s": "MEB soru 5"
+    },
+    {
+     "c": "“Gibi” ve “sanki” kelimeleri {benzetmeyi|kişileştirmeyi} gösterir.",
+     "s": "MEB soru 5"
+    },
+    {
+     "c": "Sanatın adının yanına {mısrayı|şairin yaşını} yazarım.",
+     "s": "MEB soru 5"
+    },
+    {
+     "c": "Kişileştirme, varlığa {insan özelliği|renk} verir.",
+     "s": "MEB soru 5"
+    },
+    {
+     "c": "Benzetme, anlatılanı {gözümüzde canlandırır|gözden saklar}.",
+     "s": "MEB soru 5"
+    }
+   ]
+  },
+  {
+   "kod": "T.O.7.20",
+   "ad": "Metinde kullanılan ikna etme tekniklerini belirlemeye yönelik çözümleme yapabilme",
+   "kisa": "İkna Etme Teknikleri",
+   "soru": 1,
+   "renk": "#0c8599",
+   "konular": [
+    "u2k5",
+    "u2k6"
+   ],
+   "sayfa": "s. 99",
+   "anim": [
+    8,
+    9
+   ],
+   "svg": "<svg viewBox='0 0 340 168' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='İkna teknikleri' font-family='Nunito, sans-serif'><text x='170' y='24' text-anchor='middle' font-size='15' font-weight='800' fill='#f5f6fa'>İKNA TEKNİĞİ</text><rect x='10' y='36' width='320' height='36' rx='12' fill='#f2c14e' fill-opacity='0.14' stroke='#f2c14e' stroke-width='2'/><text x='22' y='59' text-anchor='start' font-size='13' font-weight='800' fill='#f2c14e'>Toplumsal kanıt</text><text x='322' y='59' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>çok kişi yapıyor</text><rect x='10' y='78' width='320' height='36' rx='12' fill='#6fb3ff' fill-opacity='0.14' stroke='#6fb3ff' stroke-width='2'/><text x='22' y='101' text-anchor='start' font-size='13' font-weight='800' fill='#6fb3ff'>Otorite</text><text x='322' y='101' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>uzman, resmî kurum</text><rect x='10' y='120' width='320' height='36' rx='12' fill='#5fd08f' fill-opacity='0.14' stroke='#5fd08f' stroke-width='2'/><text x='22' y='143' text-anchor='start' font-size='13' font-weight='800' fill='#5fd08f'>Kıtlık</text><text x='322' y='143' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>az kaldı, son gün</text></svg>",
+   "maddeler": [
+    "<b>Toplumsal kanıt:</b> “Çok kişi yapıyor.” İpucu: <b>büyük sayılar, herkes</b>. (s. 99)",
+    "<b>Otorite:</b> uzman bir kişi ya da <b>güvenilir kurum</b> söylüyor. (s. 99)",
+    "<b>Kıtlık:</b> az kaldı, süre bitiyor. Okuru <b>acele ettirir</b>. Yalnız bir <b>tarih</b> yazması kıtlık değildir. (s. 99, MEB soru 6)",
+    "Ötekiler: <b>karşılıkta bulunma</b> (iyiliğe karşılık), <b>sevgi</b> (sevdiğin istiyor), <b>tutarlılık</b> (sözü ve işi aynı), <b>karşıtlık</b> (zıtlar yan yana), <b>uzlaşma</b> (ortak çözüm). (s. 99)",
+    "<b>b bölümünün hazır cümlesi:</b> “Bu teknikler <b>birbirini tamamlar</b>. Toplumsal kanıt <b>merak</b>, otorite <b>güven</b> uyandırır. Böylece okur … <b>ikna olur</b>.” (MEB soru 6)",
+    "<b>Takılırsan bunu yaz:</b> metinde büyük bir sayı ara, yanına “toplumsal kanıt” yaz."
+   ],
+   "kelimeler": [
+    "toplumsal kanıt: çok kişi",
+    "otorite: uzman, kurum",
+    "kıtlık: az kaldı",
+    "merak + güven",
+    "ikna olur"
+   ],
+   "hatalar": [
+    {
+     "yanlis": "Açılış tarihine “kıtlık” demek.",
+     "dogru": "Kıtlıkta “son gün, az kaldı” gibi bir sınır olur."
+    },
+    {
+     "yanlis": "Tekniğin adını yazıp metindeki ifadeyi boş bırakmak.",
+     "dogru": "Tablonun iki sütununu da doldur."
+    }
+   ],
+   "tekrar": [
+    {
+     "c": "“Binlerce kişi kullanıyor” sözü {toplumsal kanıttır|kıtlıktır}.",
+     "s": "s. 99"
+    },
+    {
+     "c": "Uzmanın ya da resmî kurumun sözüne dayanmak {otoritedir|sevgidir}.",
+     "s": "s. 99"
+    },
+    {
+     "c": "“Son 5 yer kaldı” sözü {kıtlıktır|otoritedir}.",
+     "s": "s. 99"
+    },
+    {
+     "c": "Otorite okurda {güven|korku} uyandırır.",
+     "s": "MEB soru 6"
+    },
+    {
+     "c": "Tekniğin adının yanına metindeki {ifadeyi|resmi} yazarım.",
+     "s": "MEB soru 6"
+    }
+   ]
+  },
+  {
+   "kod": "T.Y.7.1",
+   "ad": "Yazma sürecini yönetebilme",
+   "kisa": "E-posta ve Dilekçe Yazma",
+   "soru": 1,
+   "renk": "#5f3dc4",
+   "konular": [
+    "u1k9"
+   ],
+   "sayfa": "s. 27, 60",
+   "anim": [
+    10,
+    11
+   ],
+   "svg": "<svg viewBox='0 0 340 210' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='E-posta kalıbı' font-family='Nunito, sans-serif'><text x='170' y='24' text-anchor='middle' font-size='15' font-weight='800' fill='#f5f6fa'>E-POSTA KALIBI</text><rect x='10' y='36' width='320' height='36' rx='12' fill='#f2c14e' fill-opacity='0.14' stroke='#f2c14e' stroke-width='2'/><text x='22' y='59' text-anchor='start' font-size='13' font-weight='800' fill='#f2c14e'>1. Hitap</text><text x='322' y='59' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>Sayın Müdürüm, merhaba.</text><rect x='10' y='78' width='320' height='36' rx='12' fill='#6fb3ff' fill-opacity='0.14' stroke='#6fb3ff' stroke-width='2'/><text x='22' y='101' text-anchor='start' font-size='13' font-weight='800' fill='#6fb3ff'>2. Sorun</text><text x='322' y='101' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>… olduğu için üzülüyorum.</text><rect x='10' y='120' width='320' height='36' rx='12' fill='#5fd08f' fill-opacity='0.14' stroke='#5fd08f' stroke-width='2'/><text x='22' y='143' text-anchor='start' font-size='13' font-weight='800' fill='#5fd08f'>3. İstek</text><text x='322' y='143' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>… istiyorum.</text><rect x='10' y='162' width='320' height='36' rx='12' fill='#b197fc' fill-opacity='0.14' stroke='#b197fc' stroke-width='2'/><text x='22' y='185' text-anchor='start' font-size='13' font-weight='800' fill='#b197fc'>4. Bitiş</text><text x='322' y='185' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>Saygılarımla. Ad, 7/A</text></svg>",
+   "maddeler": [
+    "Araç seçme sorusunda üçü de kabul edilir; önemli olan <b>nedeni</b>. Biz <b>e-postayı</b> seçelim: “<b>Hızlı ve yazılı</b> ulaşır.” (MEB soru 7)",
+    "E-posta 4 parça: <b>Hitap → Sorun ve duygum → İsteğim → Bitiş</b>. (s. 27, MEB soru 7)",
+    "Hitap: <b>“Sayın Müdürüm, merhaba.”</b> Bitiş: <b>“Saygılarımla.”</b> + adın ve sınıfın.",
+    "Dilekçe istenirse: hitap <b>“… Ortaokulu Müdürlüğüne”</b>, bitiş <b>“Gereğinin yapılmasını saygılarımla arz ederim.”</b>; tarih, ad ve imza sağ altta. (MEB soru 7)",
+    "Araya <b>3 cümle</b> yaz: seviyorum + üzülüyorum + istiyorum. Hitap ve bitiş bu sayıya <b>girmez</b>. Emoji ve “slm” gibi kısaltma yok. (MEB soru 7)",
+    "<b>Takılırsan bunu yaz:</b> hitabı ve bitişi yaz. Araya “… istiyorum, çünkü …” koy."
+   ],
+   "kelimeler": [
+    "Sayın Müdürüm, merhaba.",
+    "… olduğu için üzülüyorum",
+    "… istiyorum",
+    "Saygılarımla.",
+    "ad, sınıf"
+   ],
+   "hatalar": [
+    {
+     "yanlis": "“Kolay olduğu için seçtim.” deyip bırakmak.",
+     "dogru": "Açıkla: “İsteğimi hızlı ve yazılı ulaştırır.”"
+    },
+    {
+     "yanlis": "Hitabı ya da bitişi unutmak.",
+     "dogru": "İlk satır “Sayın …”, son satır “Saygılarımla.”"
+    },
+    {
+     "yanlis": "İsteğin nedenini yazmamak.",
+     "dogru": "“… olduğu için” ya da “çünkü …” ekle."
+    }
+   ],
+   "tekrar": [
+    {
+     "c": "E-postaya “{Sayın Müdürüm|Selam kanka}, merhaba.” diye başlarım.",
+     "s": "MEB soru 7"
+    },
+    {
+     "c": "Sorunu söylerim, sonra {isteğimi|fıkra} yazarım.",
+     "s": "s. 27"
+    },
+    {
+     "c": "İsteğimin {nedenini|rengini} de yazarım.",
+     "s": "MEB soru 7"
+    },
+    {
+     "c": "Yazıyı “{Saygılarımla|Hadi bay bay}” ile bitiririm.",
+     "s": "MEB soru 7"
+    },
+    {
+     "c": "Dilekçede “Gereğinin yapılmasını saygılarımla {arz ederim|bekliyorum bak}.” yazılır.",
+     "s": "MEB soru 7"
+    }
+   ]
+  }
+ ],
+ "formuller": [
+  {
+   "id": "tahmin",
+   "ad": "Tahmin + ipucu",
+   "kalip": "Tahminim: … · İpucum: Metinde “…”",
+   "ne": "“Anlamını tahmin ediniz, ipucunu yazınız” sorularında",
+   "ornek": "Bitkin: çok yorgun. İpucu: Metinde “dizleri titriyordu”."
+  },
+  {
+   "id": "gizli",
+   "ad": "Ne yaptı → ne hissetti",
+   "kalip": "Eskiden … · Artık … · Kanıt: … yaptı.",
+   "ne": "“Nasıl bir değişime işaret eder, kanıtlayınız” sorularında",
+   "ornek": "Eskiden ders çalışmazdı, artık derslerini önemsiyor. Kanıt: Masasını topladı, kitabını açtı."
+  },
+  {
+   "id": "anafikir",
+   "ad": "Ana fikir",
+   "kalip": "Bir cümle: “… -meliyiz / -malıyız.”",
+   "ne": "“Ana fikrini yazınız” sorularında",
+   "ornek": "Sabırla çalışmalıyız."
+  },
+  {
+   "id": "anahtar",
+   "ad": "Anahtar kelimeler",
+   "kalip": "Kimi anlatıyor? Ne yapıyor? Ne oluyor?",
+   "ne": "“Anahtar kelimelerini yazınız” sorularında",
+   "ornek": "penguen, soğuk, sokulma, ısınma"
+  },
+  {
+   "id": "iliski",
+   "ad": "Kelimelerin metinle ilişkisi",
+   "kalip": "Metnin konusu … . Bu kelimeler … gösterir.",
+   "ne": "“İlişkisini açıklayınız” (anahtar kelime) sorularında",
+   "ornek": "Metnin konusu penguenlerin ısınması. Bu kelimeler nasıl ısındıklarını gösterir."
+  },
+  {
+   "id": "bulyaz",
+   "ad": "Adı + metindeki cümle",
+   "kalip": "Yolun / sanatın / tekniğin adı: “metindeki cümle”",
+   "ne": "“İkisini belirleyip yazınız” sorularında",
+   "ornek": "Örneklendirme: “Örneğin düğünlerde davul çalınır.”"
+  },
+  {
+   "id": "tamamlar",
+   "ad": "Hazır cümle: birbirini tamamlar",
+   "kalip": "Birbirini tamamlar. Biri …, öbürü … . Böylece anlatım daha etkili olur. (İknada: Böylece okur … ister.)",
+   "ne": "“İlişkisini ve katkısını açıklayınız” sorularında: düşünceyi geliştirme, söz sanatı, ikna",
+   "ornek": "Tanımlama açıklar, örnek somutlaştırır. Böylece anlatım daha etkili olur."
+  },
+  {
+   "id": "arac",
+   "ad": "Araç seçme",
+   "kalip": "E-posta; çünkü hızlı ve yazılı ulaşır.",
+   "ne": "“Birini seçiniz, nedenini yazınız” sorularında",
+   "ornek": "E-posta. İsteğimi müdüre hızlı ve yazılı ulaştırır."
+  },
+  {
+   "id": "eposta",
+   "ad": "E-posta",
+   "kalip": "Sayın …, merhaba. → sorun + duygu → istek → Saygılarımla. Ad, sınıf",
+   "ne": "“3–4 cümlelik bir metin yazınız” sorularında",
+   "ornek": "Sayın Müdürüm, merhaba. … istiyorum. Saygılarımla. Elif, 7/A"
+  }
+ ],
+ "mebSorular": [
+  {
+   "id": "m1",
+   "no": 1,
+   "kazanim": "T.O.7.18",
+   "oncelik": 3,
+   "metin": [
+    "Her yıl pek çok kuş, üreme ve beslenme alanlarına ulaşmak için uzun mesafeler katederek göç eder. Bu yolculukların bir bölümü gece gerçekleşir. Kuşlar yönlerini bulurken yıldızlardan, Ay'dan ve Dünya'nın manyetik alanından yararlanır ancak hızla büyüyen şehirler, bu yolculuğu zorlaştıran ışık kirliliği sorununu ortaya çıkarmıştır. Işık kirliliği; ışık kaynağının konumu, yeri, yönü, zamanı ve yoğunluğu bakımından yanlış ve uygunsuz biçimde kullanılmasıdır.",
+    "Şehirlerdeki birçok ışık kaynağı, kuşların yön bulma becerilerini olumsuz etkiler. Örneğin binaların dış cephelerindeki aydınlatmalar, reklam panoları ve sokak lambaları kuşların yönlerini şaşırmasına neden olur. Kuşlar, ışıkların az olduğu kırsal bölgelerde yönlerini daha kolay bulurken ışıkların yoğun olduğu şehirlerde daha çok zorlanır. Göç dönemlerinde parlak ışıkların bulunduğu bölgelerden geçerken rotalarından uzaklaşan kuşlar, binaların camlarına çarpabilir.",
+    "Bilim insanlarının araştırmaları, gereksiz yapay aydınlatmanın azaltılmasının -enerji tasarrufu sağlamak açısından da önemli olan bu uygulamanın- ışık kirliliğinin kuşlar üzerindeki olumsuz etkilerini hafifletebileceğini göstermektedir. Dış aydınlatma araçlarının yalnızca ihtiyaç duyulan alanları aydınlatacak biçimde düzenlenmesi ve göç dönemlerinde binalardaki gereksiz ışıkların kapatılması, alınabilecek önlemler arasındadır."
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "Metinde kullanılan düşünceyi geliştirme yollarından ikisini belirleyerek bu yolların kullanıldığı cümleleri yazınız.",
+     "cevap": "Tanımlama: “Işık kirliliği; ışık kaynağının konumu, yeri, yönü, zamanı ve yoğunluğu bakımından yanlış ve uygunsuz biçimde kullanılmasıdır.” Örneklendirme: “Örneğin binaların dış cephelerindeki aydınlatmalar, reklam panoları ve sokak lambaları kuşların yönlerini şaşırmasına neden olur.” (Karşılaştırma da olur: “… kırsal bölgelerde yönlerini daha kolay bulurken …”)",
+     "anahtarlar": [
+      {
+       "ad": "1. yolun adı",
+       "k": [
+        "tanım",
+        "örnek",
+        "karşılaştır"
+       ]
+      },
+      {
+       "ad": "2. yolun adı",
+       "sira": [
+        [
+         "tanım",
+         "örnek",
+         "karşılaştır"
+        ],
+        [
+         "tanım",
+         "örnek",
+         "karşılaştır"
+        ]
+       ]
+      },
+      {
+       "ad": "1. cümle",
+       "k": [
+        "uygunsuz",
+        "örneğin bina",
+        "reklam pano",
+        "ihtiyaç duyulan",
+        "manyetik",
+        "kırsal"
+       ]
+      },
+      {
+       "ad": "2. cümle",
+       "sira": [
+        [
+         "uygunsuz",
+         "örneğin bina",
+         "ihtiyaç duyulan",
+         "manyetik",
+         "kırsal"
+        ],
+        [
+         "uygunsuz",
+         "örneğin bina",
+         "ihtiyaç duyulan",
+         "manyetik",
+         "kırsal"
+        ]
+       ]
+      }
+     ],
+     "formul": "bulyaz",
+     "kisaCevap": "Tanımlama: “Işık kirliliği; … yanlış ve uygunsuz biçimde kullanılmasıdır.” Örneklendirme: “Örneğin binaların dış cephelerindeki aydınlatmalar …”",
+     "tetik": [
+      "ikisini belirleyerek",
+      "cümleleri yazınız"
+     ],
+     "kalipNot": "Yol + cümle → “nedir?” tanımlama, “örneğin” örneklendirme, “daha” karşılaştırma. İki yol yaz.",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Tanımlama: “Işık kirliliği; … yanlış ve uygunsuz biçimde kullanılmasıdır.” Örneklendirme: “Örneğin binaların dış cephelerindeki aydınlatmalar …”",
+        "Tanımlama ve örneklendirme.",
+        "Tanık gösterme: “Bilim insanlarının araştırmaları …” Benzetme: “Kuşlar göç eder.”"
+       ],
+       "dogru": 0,
+       "ipucu": "Soru iki şey istiyor: yolun adı ve cümlesi. Tanık göstermede kişi adı olur.",
+       "aciklama": "İki yolun adı da cümlesi de yazılmış. MEB “tanık gösterme” cevabını kabul etmiyor: adı verilen bir kişi ve sözü yok. (MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "1. paragrafın son cümlesi “nedir?” sorusuna cevap veriyor. Yolun adı:",
+        "ornek": "tanımlama",
+        "havuz": [
+         "benzetme",
+         "abartma"
+        ],
+        "k": [
+         "tanım"
+        ]
+       },
+       {
+        "bas": "Onun cümlesi: “Işık kirliliği; …",
+        "ornek": "yanlış ve uygunsuz biçimde kullanılmasıdır”",
+        "havuz": [
+         "kuşlar göç eder”",
+         "yıldızlar parlaktır”"
+        ],
+        "k": [
+         "uygunsuz"
+        ]
+       },
+       {
+        "bas": "2. paragrafta lambalar, panolar sıralanıyor. Yolun adı:",
+        "ornek": "örneklendirme",
+        "havuz": [
+         "tanık gösterme",
+         "abartma"
+        ],
+        "k": [
+         "örnek"
+        ]
+       },
+       {
+        "bas": "Onun cümlesinin başı:",
+        "ornek": "“Örneğin binaların dış cephelerindeki aydınlatmalar …”",
+        "havuz": [
+         "“Göç dönemlerinde …”",
+         "“Bilim insanları …”"
+        ],
+        "k": [
+         "örneğin bina"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "harf": "b",
+     "soru": "Belirlediğiniz düşünceyi geliştirme yollarının birbiriyle ilişkisini ve anlatıma katkısını açıklayınız.",
+     "cevap": "Bu yollar birbirini tamamlar. Tanımlama ışık kirliliğinin ne olduğunu açıklar, örneklendirme bunu somutlaştırır. Böylece metnin anlatımı daha açık, anlaşılır ve etkili olur.",
+     "anahtarlar": [
+      {
+       "ad": "İlişkisi: birbirini tamamlar",
+       "k": [
+        "tamamla",
+        "destekle",
+        "birbirini açıkla",
+        "birbirini somut"
+       ]
+      },
+      {
+       "ad": "Ne yaptıkları: açıklar, somutlaştırır",
+       "k": [
+        "açıkla",
+        "somut",
+        "anlamamız",
+        "öğren",
+        "fark"
+       ]
+      },
+      {
+       "ad": "Katkısı: daha açık, etkili",
+       "k": [
+        "etkili",
+        "anlaşılır",
+        "daha açık",
+        "açık ol",
+        "açık hâle",
+        "somut hâle",
+        "somut ol",
+        "daha somut",
+        "daha güzel",
+        "inandırıcı"
+       ]
+      }
+     ],
+     "formul": "tamamlar",
+     "kisaCevap": "Birbirini tamamlarlar. Tanımlama konuyu açıklar, örnek somutlaştırır. Böylece anlatım daha açık ve etkili olur.",
+     "tetik": [
+      "birbiriyle ilişkisini",
+      "anlatıma katkısını"
+     ],
+     "kalipNot": "Hazır cümle → “Birbirini tamamlar. Biri açıklar, öbürü somutlaştırır. Böylece anlatım daha etkili olur.”",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Birbirini tamamlarlar. Tanımlama konuyu açıklar, örnek somutlaştırır. Böylece anlatım daha açık ve etkili olur.",
+        "Birbirini tamamlarlar.",
+        "Metni uzatırlar, okumayı zorlaştırırlar."
+       ],
+       "dogru": 0,
+       "ipucu": "Soru iki şey soruyor: ilişkisi ve katkısı.",
+       "aciklama": "İlişkisi: tamamlar. Katkısı: anlatımı açık ve etkili yapar. Bu cümle üç soruda işine yarar. (MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "İlişkisi: Bu yollar birbirini",
+        "ornek": "tamamlar",
+        "havuz": [
+         "bozar",
+         "siler"
+        ],
+        "k": [
+         "tamamla",
+         "destekle"
+        ]
+       },
+       {
+        "bas": "Tanım konuyu tanıtır, örnek ise konuyu",
+        "ornek": "somutlaştırır",
+        "havuz": [
+         "gizler",
+         "bitirir"
+        ],
+        "k": [
+         "somut",
+         "açıkla",
+         "anlat"
+        ]
+       },
+       {
+        "bas": "Katkısı: Böylece anlatım",
+        "ornek": "daha açık ve etkili olur",
+        "havuz": [
+         "çok uzun olur",
+         "karışık olur"
+        ],
+        "k": [
+         "etkili",
+         "anlaşılır",
+         "açık"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "ikizler": [
+    {
+     "metin": [
+      "Geri dönüşüm, kullanılmış maddelerin işlenerek yeniden kullanılır hâle getirilmesidir. Bu iş evimizde başlar. Örneğin cam şişeler, eski gazeteler ve plastik kutular ayrı kutularda biriktirilebilir.",
+      "Ayrı biriktirilen atıklar daha kolay işlenir. Karışık çöpün ayıklanması ise daha çok zaman ve emek ister. Bu yüzden çöpü atarken bir an durup doğru kutuyu seçmek önemlidir."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Metinde kullanılan düşünceyi geliştirme yollarından ikisini belirleyerek bu yolların kullanıldığı cümleleri yazınız.",
+       "cevap": "Tanımlama: “Geri dönüşüm, kullanılmış maddelerin işlenerek yeniden kullanılır hâle getirilmesidir.” Örneklendirme: “Örneğin cam şişeler, eski gazeteler ve plastik kutular ayrı kutularda biriktirilebilir.” (Karşılaştırma da olur: “… daha kolay işlenir.”)",
+       "anahtarlar": [
+        {
+         "ad": "1. yolun adı",
+         "k": [
+          "tanım",
+          "örnek",
+          "karşılaştır"
+         ]
+        },
+        {
+         "ad": "2. yolun adı",
+         "sira": [
+          [
+           "tanım",
+           "örnek",
+           "karşılaştır"
+          ],
+          [
+           "tanım",
+           "örnek",
+           "karşılaştır"
+          ]
+         ]
+        },
+        {
+         "ad": "1. cümle",
+         "k": [
+          "yeniden kullanıl",
+          "örneğin cam",
+          "daha kolay işlen",
+          "karışık çöp"
+         ]
+        },
+        {
+         "ad": "2. cümle",
+         "sira": [
+          [
+           "yeniden kullanıl",
+           "örneğin cam",
+           "daha kolay işlen",
+           "karışık çöp"
+          ],
+          [
+           "yeniden kullanıl",
+           "örneğin cam",
+           "daha kolay işlen",
+           "karışık çöp"
+          ]
+         ]
+        }
+       ],
+       "formul": "bulyaz",
+       "kisaCevap": "Tanımlama: “Geri dönüşüm … yeniden kullanılır hâle getirilmesidir.” Örneklendirme: “Örneğin cam şişeler, eski gazeteler …”",
+       "tetik": [
+        "ikisini belirleyerek",
+        "cümleleri yazınız"
+       ],
+       "kalipNot": "Yol + cümle → “nedir?” tanımlama, “örneğin” örneklendirme, “daha” karşılaştırma. İki yol yaz.",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "İlk cümle “nedir?” sorusuna cevap veriyor. Yolun adı:",
+          "ornek": "tanımlama",
+          "havuz": [
+           "benzetme",
+           "abartma"
+          ],
+          "k": [
+           "tanım"
+          ]
+         },
+         {
+          "bas": "Onun cümlesi: “Geri dönüşüm …",
+          "ornek": "yeniden kullanılır hâle getirilmesidir”",
+          "havuz": [
+           "evde başlar”",
+           "önemlidir”"
+          ],
+          "k": [
+           "yeniden kullanıl"
+          ]
+         },
+         {
+          "bas": "Şişe, gazete, kutu sıralanıyor. Yolun adı:",
+          "ornek": "örneklendirme",
+          "havuz": [
+           "tanık gösterme",
+           "abartma"
+          ],
+          "k": [
+           "örnek"
+          ]
+         },
+         {
+          "bas": "Onun cümlesinin başı:",
+          "ornek": "“Örneğin cam şişeler …”",
+          "havuz": [
+           "“Bu yüzden çöpü …”",
+           "“Bu iş evimizde …”"
+          ],
+          "k": [
+           "örneğin cam"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "harf": "b",
+       "soru": "Belirlediğiniz düşünceyi geliştirme yollarının birbiriyle ilişkisini ve anlatıma katkısını açıklayınız.",
+       "cevap": "Bu yollar birbirini tamamlar. Tanımlama geri dönüşümün ne olduğunu açıklar, örnek onu somutlaştırır. Böylece anlatım daha açık ve etkili olur.",
+       "anahtarlar": [
+        {
+         "ad": "İlişkisi: birbirini tamamlar",
+         "k": [
+          "tamamla",
+          "destekle",
+          "birbirini açıkla",
+          "birbirini somut"
+         ]
+        },
+        {
+         "ad": "Ne yaptıkları: açıklar, somutlaştırır",
+         "k": [
+          "açıkla",
+          "somut",
+          "anlamamız",
+          "öğren",
+          "fark"
+         ]
+        },
+        {
+         "ad": "Katkısı: daha açık, etkili",
+         "k": [
+          "etkili",
+          "anlaşılır",
+          "daha açık",
+          "açık ol",
+          "açık hâle",
+          "somut hâle",
+          "somut ol",
+          "daha somut",
+          "daha güzel",
+          "inandırıcı"
+         ]
+        }
+       ],
+       "formul": "tamamlar",
+       "kisaCevap": "Birbirini tamamlarlar. Tanımlama konuyu açıklar, örnek somutlaştırır. Böylece anlatım daha açık ve etkili olur.",
+       "tetik": [
+        "birbiriyle ilişkisini",
+        "anlatıma katkısını"
+       ],
+       "kalipNot": "Hazır cümle → “Birbirini tamamlar. Biri açıklar, öbürü somutlaştırır. Böylece anlatım daha etkili olur.”",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "İlişkisi: Bu yollar birbirini",
+          "ornek": "tamamlar",
+          "havuz": [
+           "bozar",
+           "siler"
+          ],
+          "k": [
+           "tamamla",
+           "destekle"
+          ]
+         },
+         {
+          "bas": "Tanım konuyu tanıtır, örnek ise konuyu",
+          "ornek": "somutlaştırır",
+          "havuz": [
+           "gizler",
+           "bitirir"
+          ],
+          "k": [
+           "somut",
+           "açıkla",
+           "anlat"
+          ]
+         },
+         {
+          "bas": "Katkısı: Böylece anlatım",
+          "ornek": "daha açık ve etkili olur",
+          "havuz": [
+           "çok uzun olur",
+           "karışık olur"
+          ],
+          "k": [
+           "etkili",
+           "anlaşılır",
+           "açık"
+          ]
+         }
+        ]
+       }
+      }
+     ],
+     "kazanim": "T.O.7.18",
+     "id": "m1i1"
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "no": 2,
+   "kazanim": "T.O.7.15",
+   "oncelik": 3,
+   "metin": [
+    "Arılar doğadaki bitkilerin çoğalmasında önemli bir rol oynar. Bir arı, çiçeklerden bal özü toplarken vücuduna çiçek tozları yapışır. Arı başka bir çiçeğe konduğunda bu tozların bir kısmı yeni çiçeğe taşınır. Böylece arı, bitkilerin döllenmesine ve tohum oluşmasına yardımcı olur. Bu olay, bitkilerin çoğalmasına ve doğadaki canlı çeşitliliğinin devam etmesine katkıda bulunur. Arılar ise çiçeklerden topladıkları bal özünü besin üretiminde kullanır. Arıların ve bitkilerin bu karşılıklı ilişkisi, doğal yaşamın devamlılığı açısından oldukça önemlidir."
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "Metnin anahtar kelimelerinden dördünü yazınız.",
+     "cevap": "arı, çiçek tozu, çoğalma, canlı çeşitliliği (bitki, bal özü, döllenme, tohum, doğal yaşam da olur)",
+     "anahtarlar": [
+      {
+       "ad": "1. kelime",
+       "k": [
+        "^arı",
+        "bitki",
+        "çiçek",
+        "bal öz",
+        "döllen",
+        "tohum",
+        "çoğal",
+        "çeşit",
+        "doğa",
+        "polen",
+        "^bal"
+       ]
+      },
+      {
+       "ad": "2. kelime",
+       "sira": [
+        [
+         "^arı",
+         "bitki",
+         "çiçek",
+         "bal öz",
+         "döllen",
+         "tohum",
+         "çoğal",
+         "çeşit",
+         "doğa",
+         "polen",
+         "^bal"
+        ],
+        [
+         "^arı",
+         "bitki",
+         "çiçek",
+         "bal öz",
+         "döllen",
+         "tohum",
+         "çoğal",
+         "çeşit",
+         "doğa",
+         "polen",
+         "^bal"
+        ]
+       ]
+      },
+      {
+       "ad": "3. kelime",
+       "sira": [
+        [
+         "^arı",
+         "bitki",
+         "çiçek",
+         "bal öz",
+         "döllen",
+         "tohum",
+         "çoğal",
+         "çeşit",
+         "doğa",
+         "polen",
+         "^bal"
+        ],
+        [
+         "^arı",
+         "bitki",
+         "çiçek",
+         "bal öz",
+         "döllen",
+         "tohum",
+         "çoğal",
+         "çeşit",
+         "doğa",
+         "polen",
+         "^bal"
+        ],
+        [
+         "^arı",
+         "bitki",
+         "çiçek",
+         "bal öz",
+         "döllen",
+         "tohum",
+         "çoğal",
+         "çeşit",
+         "doğa",
+         "polen",
+         "^bal"
+        ]
+       ]
+      },
+      {
+       "ad": "4. kelime",
+       "sira": [
+        [
+         "^arı",
+         "bitki",
+         "çiçek",
+         "bal öz",
+         "döllen",
+         "tohum",
+         "çoğal",
+         "çeşit",
+         "doğa",
+         "polen",
+         "^bal"
+        ],
+        [
+         "^arı",
+         "bitki",
+         "çiçek",
+         "bal öz",
+         "döllen",
+         "tohum",
+         "çoğal",
+         "çeşit",
+         "doğa",
+         "polen",
+         "^bal"
+        ],
+        [
+         "^arı",
+         "bitki",
+         "çiçek",
+         "bal öz",
+         "döllen",
+         "tohum",
+         "çoğal",
+         "çeşit",
+         "doğa",
+         "polen",
+         "^bal"
+        ],
+        [
+         "^arı",
+         "bitki",
+         "çiçek",
+         "bal öz",
+         "döllen",
+         "tohum",
+         "çoğal",
+         "çeşit",
+         "doğa",
+         "polen",
+         "^bal"
+        ]
+       ]
+      }
+     ],
+     "formul": "anahtar",
+     "kisaCevap": "arı, çiçek tozu, çoğalma, canlı çeşitliliği",
+     "tetik": [
+      "anahtar kelimelerinden dördünü"
+     ],
+     "kalipNot": "Anahtar kelime → Kimi anlatıyor? Ne yapıyor? Ne oluyor? Konuyla ilgili 4 isim yaz.",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "arı, çiçek tozu, çoğalma, canlı çeşitliliği",
+        "arı, çiçek",
+        "önemli, oldukça, böylece, başka"
+       ],
+       "dogru": 0,
+       "ipucu": "Soru dört kelime istiyor. Hepsi konuyla ilgili mi?",
+       "aciklama": "Dördü de arıların doğadaki işini anlatıyor. “önemli, oldukça” her metinde geçebilir; anahtar değildir. (MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "Metin hangi canlıyı anlatıyor?",
+        "ornek": "arı",
+        "havuz": [
+         "balina",
+         "kedi"
+        ],
+        "k": [
+         "^arı"
+        ]
+       },
+       {
+        "bas": "Vücuduna ne yapışıyor?",
+        "ornek": "çiçek tozu",
+        "havuz": [
+         "yağmur suyu",
+         "kum"
+        ],
+        "k": [
+         "çiçek",
+         "toz",
+         "polen"
+        ]
+       },
+       {
+        "bas": "Tozlar taşınınca ne artıyor? Buna ne denir?",
+        "ornek": "çoğalma",
+        "havuz": [
+         "kuruma",
+         "donma"
+        ],
+        "k": [
+         "çoğal",
+         "döllen",
+         "tohum"
+        ]
+       },
+       {
+        "bas": "Sonuçta ne sürüyor? Canlı …",
+        "ornek": "çeşitliliği",
+        "havuz": [
+         "sesleri",
+         "rengi"
+        ],
+        "k": [
+         "çeşit"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "harf": "b",
+     "soru": "Yazdığınız anahtar kelimelerin metnin içeriğiyle ilişkisini açıklayınız.",
+     "cevap": "Metnin konusu arıların doğadaki önemidir. “Arı” konunun kendisidir. “Çiçek tozu” ve “çoğalma”, arıların bitkilere nasıl yardım ettiğini gösterir. “Canlı çeşitliliği” ise bunun doğadaki sonucudur.",
+     "anahtarlar": [
+      {
+       "ad": "Metnin konusuyla bağı",
+       "k": [
+        "konu",
+        "arıların önemi",
+        "doğadaki önem"
+       ]
+      },
+      {
+       "ad": "Kelimelerin ne gösterdiği",
+       "k": [
+        "göster",
+        "anlat",
+        "açıkla",
+        "yardım",
+        "yarar"
+       ]
+      },
+      {
+       "ad": "Yazdığın kelimeleri kullanma",
+       "sira": [
+        [
+         "^arı",
+         "bitki",
+         "çiçek",
+         "bal öz",
+         "döllen",
+         "tohum",
+         "çoğal",
+         "çeşit",
+         "doğa",
+         "polen",
+         "^bal"
+        ],
+        [
+         "^arı",
+         "bitki",
+         "çiçek",
+         "bal öz",
+         "döllen",
+         "tohum",
+         "çoğal",
+         "çeşit",
+         "doğa",
+         "polen",
+         "^bal"
+        ]
+       ]
+      }
+     ],
+     "formul": "iliski",
+     "kisaCevap": "Metnin konusu arıların önemidir. Çiçek tozu ve çoğalma, arıların bitkilere yardımını gösterir.",
+     "tetik": [
+      "ilişkisini açıklayınız"
+     ],
+     "kalipNot": "İlişki → “Metnin konusu … . Bu kelimeler … gösterir.”",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Metnin konusu arıların önemidir. Çiçek tozu ve çoğalma, arıların bitkilere yardımını gösterir.",
+        "Bu kelimeler metinde geçiyor.",
+        "Kelimeler alfabetik sıraya göre yazılmıştır."
+       ],
+       "dogru": 0,
+       "ipucu": "Kelimeler metnin konusuna nasıl bağlanıyor?",
+       "aciklama": "Önce konu söylenmiş, sonra kelimelerin ne gösterdiği. (MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "Metnin",
+        "ornek": "konusu arıların doğadaki önemidir",
+        "havuz": [
+         "başlığı yoktur",
+         "yazarı bellidir"
+        ],
+        "k": [
+         "konu",
+         "önem"
+        ]
+       },
+       {
+        "bas": "Seçtiğim kelimeler, onların",
+        "ornek": "bitkilere nasıl yardım ettiğini gösterir",
+        "havuz": [
+         "kaç yaşında olduğunu söyler",
+         "rengini söyler"
+        ],
+        "k": [
+         "yardım",
+         "göster",
+         "yarar"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "ikizler": [
+    {
+     "metin": [
+      "Ağaçların kökleri toprağın derinlerine uzanır ve toprağı bir ağ gibi tutar. Yağmur yağdığında bu toprak kolay kolay akıp gitmez. Ağaçsız yamaçlarda ise yağmur suyu verimli toprağı sürükler. Toprağın su ve rüzgârla taşınmasına erozyon denir. Erozyonu önlemenin en etkili yollarından biri, yamaçlara fidan dikmektir."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Metnin anahtar kelimelerinden dördünü yazınız.",
+       "cevap": "ağaç, kök, toprak, erozyon (yağmur, fidan, yamaç da olur)",
+       "anahtarlar": [
+        {
+         "ad": "1. kelime",
+         "k": [
+          "ağaç",
+          "^kök",
+          "toprak",
+          "toprağ",
+          "erozyon",
+          "yağmur",
+          "fidan",
+          "yamaç",
+          "rüzgâr",
+          "^su ",
+          "^su,"
+         ]
+        },
+        {
+         "ad": "2. kelime",
+         "sira": [
+          [
+           "ağaç",
+           "^kök",
+           "toprak",
+           "toprağ",
+           "erozyon",
+           "yağmur",
+           "fidan",
+           "yamaç",
+           "rüzgâr",
+           "^su ",
+           "^su,"
+          ],
+          [
+           "ağaç",
+           "^kök",
+           "toprak",
+           "toprağ",
+           "erozyon",
+           "yağmur",
+           "fidan",
+           "yamaç",
+           "rüzgâr",
+           "^su ",
+           "^su,"
+          ]
+         ]
+        },
+        {
+         "ad": "3. kelime",
+         "sira": [
+          [
+           "ağaç",
+           "^kök",
+           "toprak",
+           "toprağ",
+           "erozyon",
+           "yağmur",
+           "fidan",
+           "yamaç",
+           "rüzgâr",
+           "^su ",
+           "^su,"
+          ],
+          [
+           "ağaç",
+           "^kök",
+           "toprak",
+           "toprağ",
+           "erozyon",
+           "yağmur",
+           "fidan",
+           "yamaç",
+           "rüzgâr",
+           "^su ",
+           "^su,"
+          ],
+          [
+           "ağaç",
+           "^kök",
+           "toprak",
+           "toprağ",
+           "erozyon",
+           "yağmur",
+           "fidan",
+           "yamaç",
+           "rüzgâr",
+           "^su ",
+           "^su,"
+          ]
+         ]
+        },
+        {
+         "ad": "4. kelime",
+         "sira": [
+          [
+           "ağaç",
+           "^kök",
+           "toprak",
+           "toprağ",
+           "erozyon",
+           "yağmur",
+           "fidan",
+           "yamaç",
+           "rüzgâr",
+           "^su ",
+           "^su,"
+          ],
+          [
+           "ağaç",
+           "^kök",
+           "toprak",
+           "toprağ",
+           "erozyon",
+           "yağmur",
+           "fidan",
+           "yamaç",
+           "rüzgâr",
+           "^su ",
+           "^su,"
+          ],
+          [
+           "ağaç",
+           "^kök",
+           "toprak",
+           "toprağ",
+           "erozyon",
+           "yağmur",
+           "fidan",
+           "yamaç",
+           "rüzgâr",
+           "^su ",
+           "^su,"
+          ],
+          [
+           "ağaç",
+           "^kök",
+           "toprak",
+           "toprağ",
+           "erozyon",
+           "yağmur",
+           "fidan",
+           "yamaç",
+           "rüzgâr",
+           "^su ",
+           "^su,"
+          ]
+         ]
+        }
+       ],
+       "formul": "anahtar",
+       "kisaCevap": "ağaç, kök, toprak, erozyon",
+       "tetik": [
+        "anahtar kelimelerinden dördünü"
+       ],
+       "kalipNot": "Anahtar kelime → Kimi anlatıyor? Ne yapıyor? Ne oluyor? Konuyla ilgili 4 isim yaz.",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "Metin hangi bitkiyi anlatıyor?",
+          "ornek": "ağaç",
+          "havuz": [
+           "gül",
+           "yosun"
+          ],
+          "k": [
+           "ağaç"
+          ]
+         },
+         {
+          "bas": "Onun yerin altındaki bölümü:",
+          "ornek": "kök",
+          "havuz": [
+           "yaprak",
+           "çiçek"
+          ],
+          "k": [
+           "kök"
+          ]
+         },
+         {
+          "bas": "Neyi tutuyor?",
+          "ornek": "toprak",
+          "havuz": [
+           "bulut",
+           "kuş"
+          ],
+          "k": [
+           "toprak",
+           "toprağ"
+          ]
+         },
+         {
+          "bas": "Yerdeki verimli katmanın suyla akıp gitmesine ne denir?",
+          "ornek": "erozyon",
+          "havuz": [
+           "deprem",
+           "gölge"
+          ],
+          "k": [
+           "erozyon"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "harf": "b",
+       "soru": "Yazdığınız anahtar kelimelerin metnin içeriğiyle ilişkisini açıklayınız.",
+       "cevap": "Metnin konusu ağaçların toprağı korumasıdır. Kök ve toprak, ağacın toprağı nasıl tuttuğunu gösterir. Erozyon ise ağaç olmayınca ne olduğunu anlatır.",
+       "anahtarlar": [
+        {
+         "ad": "Metnin konusuyla bağı",
+         "k": [
+          "konu",
+          "korunma",
+          "korumas"
+         ]
+        },
+        {
+         "ad": "Kelimelerin ne gösterdiği",
+         "k": [
+          "göster",
+          "anlat",
+          "açıkla",
+          "yarar",
+          "önle"
+         ]
+        },
+        {
+         "ad": "Yazdığın kelimeleri kullanma",
+         "sira": [
+          [
+           "ağaç",
+           "^kök",
+           "toprak",
+           "toprağ",
+           "erozyon",
+           "yağmur",
+           "fidan"
+          ],
+          [
+           "ağaç",
+           "^kök",
+           "toprak",
+           "toprağ",
+           "erozyon",
+           "yağmur",
+           "fidan"
+          ]
+         ]
+        }
+       ],
+       "formul": "iliski",
+       "kisaCevap": "Metnin konusu ağaçların toprağı korumasıdır. Kök ve erozyon, bunun nasıl olduğunu gösterir.",
+       "tetik": [
+        "ilişkisini açıklayınız"
+       ],
+       "kalipNot": "İlişki → “Metnin konusu … . Bu kelimeler … gösterir.”",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "Metnin",
+          "ornek": "konusu ağaçların toprağı korumasıdır",
+          "havuz": [
+           "başlığı yoktur",
+           "yazarı bellidir"
+          ],
+          "k": [
+           "konu",
+           "koru"
+          ]
+         },
+         {
+          "bas": "Seçtiğim kelimeler, bunun nasıl olduğunu",
+          "ornek": "gösterir",
+          "havuz": [
+           "saklar",
+           "unutturur"
+          ],
+          "k": [
+           "göster",
+           "anlat",
+           "açıkla"
+          ]
+         }
+        ]
+       }
+      }
+     ],
+     "kazanim": "T.O.7.15",
+     "id": "m2i1"
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "no": 3,
+   "kazanim": "T.O.7.8",
+   "oncelik": 1,
+   "metin": [
+    "Zamanın su gibi akıp gittiği bu büyük şehirde insanlar gökyüzüne bakmayı çoktan unutmuştu. Dev binaların camlarına yansıyan sadece kendi telaşlı yüzleriydi. Ali Bey de her sabah aynı saatte evden çıkar, aynı otobüse biner, aynı gri binadaki masasına otururdu. Ta ki bir sabah otobüs durağının hemen yanındaki beton çatlağından inatla boy veren cılız ama parlak sarı renkteki karahindibayı görene kadar... Ali Bey duraksadı, saatine baktı. Otobüs durakta durdu ama Ali Bey ilk defa o sabah otobüse binmedi. Eğilip o küçük çiçeğe uzun uzun gülümsedi."
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "Ali Bey'in her gün bindiği otobüse binmek yerine beton çatlağından çıkan karahindibayla ilgilenmesi, onun iç dünyasında ve hayata bakış açısında nasıl bir değişime işaret etmektedir? Cevabınızı metinden kanıtlarla destekleyiniz.",
+     "cevap": "Ali Bey'in içindeki telaş gitmiş, yerine huzur ve sevinç gelmiştir. Artık küçük güzellikleri fark ediyor, onlara değer veriyor. Kanıt: Saatine baktığı hâlde otobüse binmedi, çiçeğe uzun uzun gülümsedi.",
+     "anahtarlar": [
+      {
+       "ad": "İç dünyası: telaş yerine huzur, sevinç",
+       "k": [
+        "huzur",
+        "sevin",
+        "mutlu",
+        "dingin",
+        "sakin",
+        "rahatla",
+        "telaşı"
+       ]
+      },
+      {
+       "ad": "Bakışı: küçük güzelliklere değer verme",
+       "k": [
+        "fark ed",
+        "fark et",
+        "değer",
+        "önem ver",
+        "güzellik",
+        "uyan"
+       ]
+      },
+      {
+       "ad": "Kanıt: davranışı",
+       "k": [
+        "binmedi",
+        "gülümse"
+       ]
+      }
+     ],
+     "formul": "gizli",
+     "kisaCevap": "Eskiden telaşlıydı, artık huzurlu ve küçük güzellikleri fark ediyor. Kanıt: Otobüse binmedi, çiçeğe gülümsedi.",
+     "tetik": [
+      "nasıl bir değişime",
+      "kanıtlarla destekleyiniz"
+     ],
+     "kalipNot": "Değişim → “Eskiden … , artık …” + “Kanıt: … yaptı.”",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Eskiden telaşlıydı, artık huzurlu ve küçük güzellikleri fark ediyor. Kanıt: Otobüse binmedi, çiçeğe gülümsedi.",
+        "Otobüse binmedi, çiçeğe baktı.",
+        "Ali Bey işten atıldığı için üzgündür."
+       ],
+       "dogru": 0,
+       "ipucu": "Olayı anlatmak yetmez: Ali Bey'in içinde ne değişti?",
+       "aciklama": "Hem değişim (huzur, fark etme) hem kanıt (binmedi, gülümsedi) var. (MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "İç dünyası: Eskiden telaşlıydı, artık",
+        "ornek": "huzurlu ve mutlu",
+        "havuz": [
+         "kızgın",
+         "korkak"
+        ],
+        "k": [
+         "huzur",
+         "mutlu",
+         "sevin",
+         "sakin"
+        ]
+       },
+       {
+        "bas": "Hayata bakışı: Artık küçük",
+        "ornek": "güzellikleri fark ediyor",
+        "havuz": [
+         "paraları sayıyor",
+         "hataları arıyor"
+        ],
+        "k": [
+         "güzellik",
+         "fark ed"
+        ]
+       },
+       {
+        "bas": "Kanıt: Ali Bey",
+        "ornek": "otobüse binmedi, çiçeğe gülümsedi",
+        "havuz": [
+         "evden çıktı",
+         "masasına oturdu"
+        ],
+        "k": [
+         "binmedi",
+         "gülümse"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "harf": "b",
+     "soru": "Metinde betimlenen büyük şehir ile karahindibanın temsil ettiği özellikleri karşılaştırarak metnin ana fikrini yazınız.",
+     "cevap": "Büyük şehir telaşı ve hep aynı geçen günleri temsil eder. Karahindiba ise zorluklara rağmen yaşama tutunmayı temsil eder. Ana fikir: Telaş içinde bile küçük ve doğal güzellikleri fark etmeliyiz.",
+     "anahtarlar": [
+      {
+       "ad": "Büyük şehir: telaş, tekdüzelik",
+       "k": [
+        "telaş",
+        "tekdüze",
+        "hızlı",
+        "rutin",
+        "hep aynı",
+        "yabancılaş"
+       ]
+      },
+      {
+       "ad": "Karahindiba: yaşama tutunma, umut",
+       "k": [
+        "tutun",
+        "umut",
+        "yaşama",
+        "direnç",
+        "dayan",
+        "doğallı",
+        "zorluk"
+       ]
+      },
+      {
+       "ad": "Ana fikir cümlesi",
+       "k": [
+        "fark etmeli",
+        "fark edebil",
+        "meliyiz",
+        "malıyız",
+        "melidir",
+        "gerekir",
+        "özgür"
+       ]
+      }
+     ],
+     "formul": "anafikir",
+     "kisaCevap": "Şehir telaşı, karahindiba yaşama tutunmayı temsil eder. Ana fikir: Küçük güzellikleri fark etmeliyiz.",
+     "tetik": [
+      "karşılaştırarak",
+      "ana fikrini yazınız"
+     ],
+     "kalipNot": "Karşılaştır + ana fikir → “Biri … , öbürü … temsil eder.” + “… -meliyiz.”",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Şehir telaşı, karahindiba yaşama tutunmayı temsil eder. Ana fikir: Küçük güzellikleri fark etmeliyiz.",
+        "Şehir büyük, karahindiba küçüktür.",
+        "Ana fikir: Otobüse geç kalmamalıyız."
+       ],
+       "dogru": 0,
+       "ipucu": "Ana fikir yazarın verdiği derstir: “… -meliyiz.”",
+       "aciklama": "Şehrin ve çiçeğin neyi temsil ettiği, sonra ana fikir cümlesi var. (MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "Büyük şehir neyi temsil eder?",
+        "ornek": "telaşı ve hep aynı geçen günleri",
+        "havuz": [
+         "tatili",
+         "denizi"
+        ],
+        "k": [
+         "telaş",
+         "tekdüze",
+         "aynı",
+         "hız"
+        ]
+       },
+       {
+        "bas": "Karahindiba neyi temsil eder?",
+        "ornek": "yaşama tutunmayı, umudu",
+        "havuz": [
+         "yorgunluğu",
+         "trafiği"
+        ],
+        "k": [
+         "tutun",
+         "umu",
+         "yaşa"
+        ]
+       },
+       {
+        "bas": "Ana fikir: Küçük güzellikleri",
+        "ornek": "fark etmeliyiz",
+        "havuz": [
+         "koparıyoruz",
+         "satıyoruz"
+        ],
+        "k": [
+         "meliyiz",
+         "malıyız",
+         "melidir"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "ikizler": [
+    {
+     "metin": [
+      "Zeynep akşam yemeklerinde hep telefonuna bakardı. Annesi bir şey sorunca “Hı hı” der, başını bile kaldırmazdı. Bir akşam elektrikler kesildi. Dedesi bir mum yaktı ve çocukken yaşadığı komik bir olayı anlatmaya başladı. Herkes gülüyordu. Zeynep de elini çenesine dayamış, dedesini dinliyordu. Işıklar geri geldi. Telefonu masada titredi ama Zeynep ona uzanmadı. “Sonra ne oldu dede?” dedi."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Zeynep'in ışıklar gelince telefonuna uzanmaması, onda nasıl bir değişime işaret etmektedir? Cevabınızı metinden kanıtlarla destekleyiniz.",
+       "cevap": "Zeynep eskiden ailesiyle ilgilenmiyordu. Artık onlarla konuşmaktan mutlu oluyor, sohbete değer veriyor. Kanıt: Telefonuna uzanmadı, “Sonra ne oldu dede?” diye sordu.",
+       "anahtarlar": [
+        {
+         "ad": "Duygusu: mutlu, ilgili",
+         "k": [
+          "mutlu",
+          "ilgi",
+          "sevin",
+          "merak",
+          "keyif",
+          "hoşuna"
+         ]
+        },
+        {
+         "ad": "Bakışı: aileye, sohbete değer verme",
+         "k": [
+          "değer",
+          "önem",
+          "sohbet",
+          "ailesi",
+          "fark et",
+          "fark ed"
+         ]
+        },
+        {
+         "ad": "Kanıt: davranışı",
+         "k": [
+          "uzanmadı",
+          "sonra ne oldu",
+          "sordu",
+          "almadı"
+         ]
+        }
+       ],
+       "formul": "gizli",
+       "kisaCevap": "Eskiden dinlemiyordu, artık sohbete değer veriyor, mutlu. Kanıt: Telefona uzanmadı, dedesine soru sordu.",
+       "tetik": [
+        "nasıl bir değişime",
+        "kanıtlarla destekleyiniz"
+       ],
+       "kalipNot": "Değişim → “Eskiden … , artık …” + “Kanıt: … yaptı.”",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "Duygusu: Artık",
+          "ornek": "mutlu ve ilgili",
+          "havuz": [
+           "kızgın",
+           "uykulu"
+          ],
+          "k": [
+           "mutlu",
+           "ilgi",
+           "sevin"
+          ]
+         },
+         {
+          "bas": "Bakışı: Artık",
+          "ornek": "ailesiyle sohbete değer veriyor",
+          "havuz": [
+           "mumları topluyor",
+           "erken yatıyor"
+          ],
+          "k": [
+           "değer",
+           "önem",
+           "sohbet"
+          ]
+         },
+         {
+          "bas": "Kanıt: Zeynep",
+          "ornek": "telefonuna uzanmadı",
+          "havuz": [
+           "yemek yedi",
+           "başını eğdi"
+          ],
+          "k": [
+           "uzanmadı",
+           "sordu",
+           "almadı"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "harf": "b",
+       "soru": "Metindeki telefon ile mum ışığındaki sohbeti karşılaştırarak metnin ana fikrini yazınız.",
+       "cevap": "Telefon insanları birbirinden uzaklaştırır. Mum ışığındaki sohbet ise aileyi yakınlaştırır. Ana fikir: Sevdiklerimize zaman ayırmalıyız.",
+       "anahtarlar": [
+        {
+         "ad": "Telefon: uzaklaştırır",
+         "k": [
+          "uzaklaş",
+          "ayır",
+          "yalnız",
+          "kopar",
+          "ilgisiz"
+         ]
+        },
+        {
+         "ad": "Sohbet: yakınlaştırır",
+         "k": [
+          "yakınlaş",
+          "birleştir",
+          "bir araya",
+          "mutlu",
+          "paylaş"
+         ]
+        },
+        {
+         "ad": "Ana fikir cümlesi",
+         "k": [
+          "malıyız",
+          "meliyiz",
+          "melidir",
+          "malıdır",
+          "gerekir"
+         ]
+        }
+       ],
+       "formul": "anafikir",
+       "kisaCevap": "Telefon uzaklaştırır, sohbet yakınlaştırır. Ana fikir: Ailemize zaman ayırmalıyız.",
+       "tetik": [
+        "karşılaştırarak",
+        "ana fikrini yazınız"
+       ],
+       "kalipNot": "Karşılaştır + ana fikir → “Biri … , öbürü … temsil eder.” + “… -meliyiz.”",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "Telefon insanları",
+          "ornek": "birbirinden uzaklaştırır",
+          "havuz": [
+           "doyurur",
+           "ısıtır"
+          ],
+          "k": [
+           "uzaklaş",
+           "ayır"
+          ]
+         },
+         {
+          "bas": "Sohbet ise aileyi",
+          "ornek": "yakınlaştırır",
+          "havuz": [
+           "uyutur",
+           "yorar"
+          ],
+          "k": [
+           "yakınlaş",
+           "bir araya",
+           "birleştir"
+          ]
+         },
+         {
+          "bas": "Ana fikir: Sevdiklerimize",
+          "ornek": "zaman ayırmalıyız",
+          "havuz": [
+           "mum alıyoruz",
+           "telefon alıyoruz"
+          ],
+          "k": [
+           "malıyız",
+           "meliyiz"
+          ]
+         }
+        ]
+       }
+      }
+     ],
+     "kazanim": "T.O.7.8",
+     "id": "m3i1"
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "no": 4,
+   "kazanim": "T.O.7.4",
+   "oncelik": 3,
+   "alt": [
+    "silüeti",
+    "cılız",
+    "doğaçlama"
+   ],
+   "metin": [
+    "Ay Nereye Gitti?",
+    "Gölge oyunu başlamak üzereydi. Tuğçe, ışıkla perde arasına kartondan yaptığı tilkiyi yerleştirdi. Perdede tilkinin silüeti belirdi. Seyirciler onun sivri kulaklarını ve uzun kuyruğunu seçebiliyor ancak gözlerini ve ağzını göremiyordu.",
+    "Tuğçe'nin ilk sözü, “Bu gece ay ne kadar parlak!” olacaktı. Sesi öyle cılız çıktı ki ön sıradaki öğrenciler bile ne dediğini duyamadı. Tuğçe derin bir nefes alıp sözünü daha yüksek sesle tekrarladı. Tam o sırada Alper'in tuttuğu kartondan yapılmış ay, çubuğundan ayrılıp yere düştü. Perdede tilkinin gölgesi kaldı.",
+    "Tuğçe bir an durdu, doğaçlama konuşmaya başladı. “Ay nereye gitti? Yoksa bulutlar onu sakladı mı?” dedi. Bu sözler oyunun metninde yoktu. Alper, Tuğçe'nin ne yapmak istediğini anlayınca masadaki karton bulutu perdenin arkasına tuttu. Oyun böyle devam etti."
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "silüet: Anlamını tahmin ediniz ve metinden yararlandığınız ipucunu yazınız.",
+     "cevap": "Tahminim: Bir şeyin yalnız dış çizgileriyle görünen gölgesi. İpucum: Seyirciler tilkinin kulaklarını ve kuyruğunu görüyor ama gözlerini ve ağzını göremiyor.",
+     "anahtarlar": [
+      {
+       "ad": "Tahmin",
+       "k": [
+        "gölge",
+        "karaltı",
+        "dış çizgi",
+        "dış hat",
+        "kenar",
+        "görüntü"
+       ]
+      },
+      {
+       "ad": "Metindeki ipucu",
+       "k": [
+        "kulak",
+        "kuyru",
+        "göz",
+        "ağz",
+        "gölgesi kal"
+       ]
+      }
+     ],
+     "formul": "tahmin",
+     "kisaCevap": "Tahminim: gölgesi, dış çizgileri. İpucum: Kulaklarını görüyorlar, gözlerini göremiyorlar.",
+     "tetik": [
+      "Anlamını tahmin ediniz",
+      "ipucunu yazınız"
+     ],
+     "kalipNot": "İki satır → “Tahminim: … demek.” + “İpucum: Metinde … yazıyor.”",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Tahminim: gölgesi, dış çizgileri. İpucum: Kulaklarını görüyorlar, gözlerini göremiyorlar.",
+        "Gölge demek.",
+        "Tilkinin adı demek."
+       ],
+       "dogru": 0,
+       "ipucu": "Soru iki satır istiyor: tahmin ve ipucu.",
+       "aciklama": "Tahmin de ipucu da yazılmış. MEB “gölge, karaltı” cevabını kabul ediyor. (MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "Tahminim:",
+        "ornek": "gölge gibi, yalnız dış çizgileri görünen şekil",
+        "havuz": [
+         "tilkinin sesi",
+         "oyunun adı"
+        ],
+        "k": [
+         "gölge",
+         "karaltı",
+         "dış"
+        ]
+       },
+       {
+        "bas": "Metindeki ipucum:",
+        "ornek": "Kulakları görünüyor, gözleri görünmüyor.",
+        "havuz": [
+         "Oyun başlamak üzere.",
+         "Tuğçe derin nefes aldı."
+        ],
+        "k": [
+         "kulak",
+         "kuyru",
+         "göz"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "harf": "b",
+     "soru": "cılız: Anlamını tahmin ediniz ve metinden yararlandığınız ipucunu yazınız.",
+     "cevap": "Tahminim: Zayıf, güçsüz, zor duyulan. İpucum: Ön sıradaki öğrenciler bile ne dediğini duyamadı.",
+     "anahtarlar": [
+      {
+       "ad": "Tahmin",
+       "k": [
+        "zayıf",
+        "güçsüz",
+        "kısık",
+        "zor duy",
+        "az duy",
+        "hafif",
+        "alçak ses",
+        "belli belirsiz",
+        "sessiz",
+        "az çık",
+        "^ince"
+       ]
+      },
+      {
+       "ad": "Metindeki ipucu",
+       "k": [
+        "ön sıra",
+        "duyama",
+        "yüksek sesle tekrar"
+       ]
+      }
+     ],
+     "formul": "tahmin",
+     "kisaCevap": "Tahminim: kısık, zayıf. İpucum: Ön sıradakiler bile duyamadı.",
+     "tetik": [
+      "Anlamını tahmin ediniz",
+      "ipucunu yazınız"
+     ],
+     "kalipNot": "İki satır → “Tahminim: … demek.” + “İpucum: Metinde … yazıyor.”",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Tahminim: kısık, zayıf. İpucum: Ön sıradakiler bile duyamadı.",
+        "Kısık demek.",
+        "Çok yüksek demek."
+       ],
+       "dogru": 0,
+       "ipucu": "Ön sıradakiler sesi duyabildi mi?",
+       "aciklama": "Ses duyulmadıysa kısık ve zayıftır. İpucu da metinden. (MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "Tahminim:",
+        "ornek": "kısık, zayıf",
+        "havuz": [
+         "çok yüksek",
+         "neşeli"
+        ],
+        "k": [
+         "kısık",
+         "zayıf",
+         "güçsüz",
+         "zor duy"
+        ]
+       },
+       {
+        "bas": "Metindeki ipucum:",
+        "ornek": "Ön sıradakiler bile duyamadı.",
+        "havuz": [
+         "Ay parlaktı.",
+         "Tilki kartondandı."
+        ],
+        "k": [
+         "ön sıra",
+         "duyama"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "harf": "c",
+     "soru": "doğaçlama: Anlamını tahmin ediniz ve metinden yararlandığınız ipucunu yazınız.",
+     "cevap": "Tahminim: Hazırlıksız, o anda aklına geldiği gibi. İpucum: Bu sözler oyunun metninde yoktu.",
+     "anahtarlar": [
+      {
+       "ad": "Tahmin",
+       "k": [
+        "hazırlıksız",
+        "o anda",
+        "o an",
+        "aklına gel",
+        "içinden gel",
+        "içine doğ",
+        "uydur",
+        "hazırlanmadan",
+        "ezbersiz",
+        "ezberlemeden",
+        "ezbere değil"
+       ]
+      },
+      {
+       "ad": "Metindeki ipucu",
+       "k": [
+        "metninde yok",
+        "metinde yok",
+        "yere düş"
+       ]
+      }
+     ],
+     "formul": "tahmin",
+     "kisaCevap": "Tahminim: o anda aklına geldiği gibi. İpucum: Sözler oyunun metninde yoktu.",
+     "tetik": [
+      "Anlamını tahmin ediniz",
+      "ipucunu yazınız"
+     ],
+     "kalipNot": "İki satır → “Tahminim: … demek.” + “İpucum: Metinde … yazıyor.”",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Tahminim: o anda aklına geldiği gibi. İpucum: Sözler oyunun metninde yoktu.",
+        "Hazırlıksız demek.",
+        "Ezberleyerek demek."
+       ],
+       "dogru": 0,
+       "ipucu": "Ay düşünce Tuğçe ne yaptı? Sözleri nereden buldu?",
+       "aciklama": "Sözler metinde yoksa Tuğçe onları o anda bulmuştur. (MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "Tahminim:",
+        "ornek": "hazırlıksız, o anda aklına geldiği gibi",
+        "havuz": [
+         "yüksek sesle",
+         "çok yavaş"
+        ],
+        "k": [
+         "hazırlıksız",
+         "o an",
+         "aklına gel"
+        ]
+       },
+       {
+        "bas": "Metindeki ipucum:",
+        "ornek": "Sözler oyunun metninde yoktu.",
+        "havuz": [
+         "Alper bulutu tuttu.",
+         "Perde kapandı."
+        ],
+        "k": [
+         "metninde yok",
+         "metinde yok",
+         "yere düş"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "ikizler": [
+    {
+     "alt": [
+      "bitkin",
+      "tedirgin"
+     ],
+     "metin": [
+      "Kardeşim üst kata üçüncü koliyi de taşıyınca bitkin düştü. Dizleri titriyor, zorla nefes alıyordu. Bir bardak su içip hemen koltuğa uzandı.",
+      "Annem ise yeni okulumuzun ilk gününü düşünüyordu. O gün çok tedirgin görünüyordu. Ellerini ovuşturuyor, ikide bir saate bakıyordu."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "bitkin: Anlamını tahmin ediniz ve metinden yararlandığınız ipucunu yazınız.",
+       "cevap": "Tahminim: Çok yorgun. İpucum: Dizleri titriyor, zorla nefes alıyordu.",
+       "anahtarlar": [
+        {
+         "ad": "Tahmin",
+         "k": [
+          "yorgun",
+          "yorul",
+          "güçsüz",
+          "hâlsiz",
+          "gücü kalma"
+         ]
+        },
+        {
+         "ad": "Metindeki ipucu",
+         "k": [
+          "titri",
+          "nefes",
+          "koltuğa"
+         ]
+        }
+       ],
+       "formul": "tahmin",
+       "kisaCevap": "Tahminim: çok yorgun. İpucum: Dizleri titriyordu.",
+       "tetik": [
+        "Anlamını tahmin ediniz",
+        "ipucunu yazınız"
+       ],
+       "kalipNot": "İki satır → “Tahminim: … demek.” + “İpucum: Metinde … yazıyor.”",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "Tahminim:",
+          "ornek": "çok yorgun, gücü kalmamış",
+          "havuz": [
+           "çok neşeli",
+           "aç"
+          ],
+          "k": [
+           "yorgun",
+           "gücü",
+           "hâlsiz"
+          ]
+         },
+         {
+          "bas": "Metindeki ipucum:",
+          "ornek": "Dizleri titriyor, zorla nefes alıyordu.",
+          "havuz": [
+           "Annem saate baktı.",
+           "Yeni okulumuz var."
+          ],
+          "k": [
+           "titri",
+           "nefes",
+           "koltuğa"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "harf": "b",
+       "soru": "tedirgin: Anlamını tahmin ediniz ve metinden yararlandığınız ipucunu yazınız.",
+       "cevap": "Tahminim: Huzursuz, endişeli. İpucum: Ellerini ovuşturuyor, ikide bir saate bakıyordu.",
+       "anahtarlar": [
+        {
+         "ad": "Tahmin",
+         "k": [
+          "huzursuz",
+          "endişe",
+          "kaygı",
+          "merak",
+          "heyecan",
+          "gergin",
+          "rahat değil",
+          "stres",
+          "kork",
+          "telaş"
+         ]
+        },
+        {
+         "ad": "Metindeki ipucu",
+         "k": [
+          "ovuştur",
+          "saate bak"
+         ]
+        }
+       ],
+       "formul": "tahmin",
+       "kisaCevap": "Tahminim: endişeli. İpucum: Ellerini ovuşturuyordu.",
+       "tetik": [
+        "Anlamını tahmin ediniz",
+        "ipucunu yazınız"
+       ],
+       "kalipNot": "İki satır → “Tahminim: … demek.” + “İpucum: Metinde … yazıyor.”",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "Tahminim:",
+          "ornek": "huzursuz, endişeli",
+          "havuz": [
+           "çok sakin",
+           "uykulu"
+          ],
+          "k": [
+           "huzursuz",
+           "endişe",
+           "kaygı"
+          ]
+         },
+         {
+          "bas": "Metindeki ipucum:",
+          "ornek": "Ellerini ovuşturuyor, saate bakıyordu.",
+          "havuz": [
+           "Kardeşim su içti.",
+           "Koliler ağırdı."
+          ],
+          "k": [
+           "ovuştur",
+           "saate"
+          ]
+         }
+        ]
+       }
+      }
+     ],
+     "kazanim": "T.O.7.4",
+     "id": "m4i1"
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "no": 5,
+   "kazanim": "T.O.7.19",
+   "oncelik": 2,
+   "metin": [
+    "Ahmet Muhip Dıranas, “Şehrin Üstünden Geçen Bulutlar” şiirinde bulutlara bakar ve onlarla gitmek ister. Şiirden dört mısra:",
+    "1) “Onların hevesine uyaraktan”",
+    "2) “Yer alsaydık şu bulut kervanında”",
+    "3) “Uzansaydık yağarak iplik iplik”",
+    "4) “Tohumları susamış tarlalara”",
+    "(Şiirin tamamı MEB'in hazırlık dosyasında, 4. sayfada. 1. mısradaki “onlar” bulutlardır.)"
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "Şiirde kullanılan iki farklı söz sanatını belirleyerek bu söz sanatlarının kullanıldığı mısraları yazınız.",
+     "cevap": "Kişileştirme: “Onların hevesine uyaraktan” (bulutlar insan gibi heves duyuyor). Benzetme: “Yer alsaydık şu bulut kervanında” (bulutlar kervana benzetilmiş).",
+     "anahtarlar": [
+      {
+       "ad": "Kişileştirme",
+       "k": [
+        "kişileştir"
+       ]
+      },
+      {
+       "ad": "Kişileştirme mısrası",
+       "k": [
+        "heves",
+        "susamış",
+        "koşan",
+        "kervan"
+       ]
+      },
+      {
+       "ad": "Benzetme",
+       "k": [
+        "benzetme",
+        "teşbih"
+       ]
+      },
+      {
+       "ad": "Benzetme mısrası",
+       "k": [
+        "kervan",
+        "iplik",
+        "sanki",
+        "akıyoruz"
+       ]
+      }
+     ],
+     "formul": "bulyaz",
+     "kisaCevap": "Kişileştirme: “Onların hevesine uyaraktan”. Benzetme: “Yer alsaydık şu bulut kervanında”.",
+     "tetik": [
+      "iki farklı söz sanatını",
+      "mısraları yazınız"
+     ],
+     "kalipNot": "Sanat + mısra → insan gibi davranıyorsa kişileştirme, “gibi/sanki” ya da benzetilen varsa benzetme.",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Kişileştirme: “Onların hevesine uyaraktan”. Benzetme: “Yer alsaydık şu bulut kervanında”.",
+        "Benzetme: “bulut kervanı” ve “iplik iplik”.",
+        "Abartma: “Tohumları susamış”. Konuşturma: “iplik iplik”."
+       ],
+       "dogru": 0,
+       "ipucu": "Soru iki FARKLI sanat istiyor.",
+       "aciklama": "Heves duymak insana özgüdür: kişileştirme. Bulutlar kervana benzetilmiş: benzetme. (MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "Bulutlar insan gibi istek duyuyor. Sanatın adı:",
+        "ornek": "kişileştirme",
+        "havuz": [
+         "abartma",
+         "benzetme"
+        ],
+        "k": [
+         "kişileştir"
+        ]
+       },
+       {
+        "bas": "Onun mısrası:",
+        "ornek": "“Onların hevesine uyaraktan”",
+        "havuz": [
+         "“iplik iplik”",
+         "“yağarak”"
+        ],
+        "k": [
+         "heves",
+         "susamış"
+        ]
+       },
+       {
+        "bas": "Bulutlar yola çıkmış bir kafile gibi. Sanatın adı:",
+        "ornek": "benzetme",
+        "havuz": [
+         "abartma",
+         "konuşturma"
+        ],
+        "k": [
+         "benzetme"
+        ]
+       },
+       {
+        "bas": "Bunun mısrası:",
+        "ornek": "“Yer alsaydık şu bulut kervanında”",
+        "havuz": [
+         "“Onların hevesine”",
+         "“susamış tarlalara”"
+        ],
+        "k": [
+         "kervan",
+         "iplik"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "harf": "b",
+     "soru": "Belirlediğiniz söz sanatları, şiirin anlatımına nasıl katkı sağlamaktadır? Gerekçelendirerek açıklayınız.",
+     "cevap": "Kişileştirme bulutlara insan özelliği verir ve şiire hareket katar. Benzetme, bulutların gökyüzündeki yolculuğunu gözümüzde canlandırır. Böylece şiirin anlatımı daha etkili olur.",
+     "anahtarlar": [
+      {
+       "ad": "Kişileştirme: insan özelliği, hareket",
+       "k": [
+        "insan",
+        "hareket kat",
+        "canlıymış"
+       ]
+      },
+      {
+       "ad": "Benzetme: gözümüzde canlanır",
+       "k": [
+        "gözümüz",
+        "gözünde",
+        "canlandır",
+        "hayal"
+       ]
+      },
+      {
+       "ad": "Anlatım: daha etkili, güzel",
+       "k": [
+        "etkili",
+        "güzel",
+        "duygu",
+        "güçlü",
+        "tekdüze"
+       ]
+      }
+     ],
+     "formul": "tamamlar",
+     "kisaCevap": "Kişileştirme bulutlara insan özelliği verir. Benzetme onları gözümüzde canlandırır. Böylece anlatım daha etkili olur.",
+     "tetik": [
+      "nasıl katkı sağlamaktadır"
+     ],
+     "kalipNot": "Hazır cümle → “Kişileştirme insan özelliği verir. Benzetme gözümüzde canlandırır. Böylece anlatım daha etkili olur.”",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Kişileştirme bulutlara insan özelliği verir. Benzetme onları gözümüzde canlandırır. Böylece anlatım daha etkili olur.",
+        "Şiiri güzelleştirir.",
+        "Şiiri kısaltır ve kafiye yapar."
+       ],
+       "dogru": 0,
+       "ipucu": "“Gerekçelendirerek” diyor: her sanat ne yapıyor?",
+       "aciklama": "İki sanatın ne yaptığı ve sonucu yazılmış. (MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "Kişileştirme bulutlara",
+        "ornek": "insan özelliği verir",
+        "havuz": [
+         "renk verir",
+         "isim verir"
+        ],
+        "k": [
+         "insan"
+        ]
+       },
+       {
+        "bas": "Benzetme onların yolculuğunu",
+        "ornek": "gözümüzde canlandırır",
+        "havuz": [
+         "durdurur",
+         "bitirir"
+        ],
+        "k": [
+         "gözümüz",
+         "canlan",
+         "hayal"
+        ]
+       },
+       {
+        "bas": "Böylece şiirin anlatımı daha",
+        "ornek": "etkili olur",
+        "havuz": [
+         "sessiz olur",
+         "kısa olur"
+        ],
+        "k": [
+         "etkili",
+         "güzel"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "ikizler": [
+    {
+     "metin": [
+      "Rüzgâr kapımı çaldı bu sabah,",
+      "Yapraklar fısıldaştı dallarda.",
+      "Altın bir tepsi gibi güneş",
+      "Yükseldi yavaşça dağlarda."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Dörtlükte kullanılan iki farklı söz sanatını belirleyerek bu söz sanatlarının kullanıldığı mısraları yazınız.",
+       "cevap": "Kişileştirme: “Rüzgâr kapımı çaldı bu sabah” (kapı çalmak insana özgüdür). Benzetme: “Altın bir tepsi gibi güneş” (güneş tepsiye benzetilmiş).",
+       "anahtarlar": [
+        {
+         "ad": "Kişileştirme",
+         "k": [
+          "kişileştir"
+         ]
+        },
+        {
+         "ad": "Kişileştirme mısrası",
+         "k": [
+          "kapımı çal",
+          "fısılda"
+         ]
+        },
+        {
+         "ad": "Benzetme",
+         "k": [
+          "benzetme",
+          "teşbih"
+         ]
+        },
+        {
+         "ad": "Benzetme mısrası",
+         "k": [
+          "tepsi"
+         ]
+        }
+       ],
+       "formul": "bulyaz",
+       "kisaCevap": "Kişileştirme: “Rüzgâr kapımı çaldı”. Benzetme: “Altın bir tepsi gibi güneş”.",
+       "tetik": [
+        "iki farklı söz sanatını",
+        "mısraları yazınız"
+       ],
+       "kalipNot": "Sanat + mısra → insan gibi davranıyorsa kişileştirme, “gibi/sanki” ya da benzetilen varsa benzetme.",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "Rüzgâr insan gibi davranıyor. Sanatın adı:",
+          "ornek": "kişileştirme",
+          "havuz": [
+           "abartma",
+           "benzetme"
+          ],
+          "k": [
+           "kişileştir"
+          ]
+         },
+         {
+          "bas": "Onun mısrası:",
+          "ornek": "“Rüzgâr kapımı çaldı bu sabah”",
+          "havuz": [
+           "“Yükseldi yavaşça”",
+           "“bir tepsi gibi”"
+          ],
+          "k": [
+           "kapımı çal",
+           "fısılda"
+          ]
+         },
+         {
+          "bas": "Mısrada “gibi” var. Sanatın adı:",
+          "ornek": "benzetme",
+          "havuz": [
+           "abartma",
+           "konuşturma"
+          ],
+          "k": [
+           "benzetme"
+          ]
+         },
+         {
+          "bas": "Bunun mısrası:",
+          "ornek": "“Altın bir tepsi gibi güneş”",
+          "havuz": [
+           "“Rüzgâr kapımı çaldı”",
+           "“Yükseldi yavaşça”"
+          ],
+          "k": [
+           "tepsi"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "harf": "b",
+       "soru": "Belirlediğiniz söz sanatları, dörtlüğün anlatımına nasıl katkı sağlamaktadır? Gerekçelendirerek açıklayınız.",
+       "cevap": "Kişileştirme rüzgâra insan özelliği verir ve dörtlüğe hareket katar. Benzetme güneşi gözümüzde canlandırır. Böylece anlatım daha etkili olur.",
+       "anahtarlar": [
+        {
+         "ad": "Kişileştirme: insan özelliği, hareket",
+         "k": [
+          "insan",
+          "hareket kat",
+          "canlıymış"
+         ]
+        },
+        {
+         "ad": "Benzetme: gözümüzde canlanır",
+         "k": [
+          "gözümüz",
+          "gözünde",
+          "canlandır",
+          "hayal"
+         ]
+        },
+        {
+         "ad": "Anlatım: daha etkili, güzel",
+         "k": [
+          "etkili",
+          "güzel",
+          "duygu",
+          "güçlü",
+          "tekdüze"
+         ]
+        }
+       ],
+       "formul": "tamamlar",
+       "kisaCevap": "Kişileştirme rüzgâra insan özelliği verir. Benzetme güneşi gözümüzde canlandırır. Böylece anlatım daha etkili olur.",
+       "tetik": [
+        "nasıl katkı sağlamaktadır"
+       ],
+       "kalipNot": "Hazır cümle → “Kişileştirme insan özelliği verir. Benzetme gözümüzde canlandırır. Böylece anlatım daha etkili olur.”",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "Kişileştirme rüzgâra",
+          "ornek": "insan özelliği verir",
+          "havuz": [
+           "renk verir",
+           "isim verir"
+          ],
+          "k": [
+           "insan"
+          ]
+         },
+         {
+          "bas": "Benzetme güneşi",
+          "ornek": "gözümüzde canlandırır",
+          "havuz": [
+           "söndürür",
+           "saklar"
+          ],
+          "k": [
+           "gözümüz",
+           "canlan",
+           "hayal"
+          ]
+         },
+         {
+          "bas": "Böylece anlatım daha",
+          "ornek": "etkili olur",
+          "havuz": [
+           "sessiz olur",
+           "kısa olur"
+          ],
+          "k": [
+           "etkili",
+           "güzel"
+          ]
+         }
+        ]
+       }
+      }
+     ],
+     "kazanim": "T.O.7.19",
+     "id": "m5i1"
+    }
+   ]
+  },
+  {
+   "id": "m6",
+   "no": 6,
+   "kazanim": "T.O.7.20",
+   "oncelik": 2,
+   "metin": [
+    "Millî Eğitim Bakanlığının “Eğitimde Yapay Zekâ Politika Belgesi ve Eylem Planı (2025-2029)” kapsamında öğrencilerin yanı sıra öğretmenler, veliler, gençler ve yaşam boyu öğrenmeye devam eden tüm bireylere yönelik tasarlanan Yabancı Dil Öğrenme Platformu (DİLİM), 16 Haziran'da erişime açıldı.",
+    "Yabancı dil öğrenme süreçlerini dijital teknolojilerle desteklemek amacıyla geliştirilen “DİLİM”; kullanıcıların konuşma, yazma, okuma ve dinleme becerilerini geliştirmesine katkı sağlıyor.",
+    "Yapay zekâ destekli değerlendirme mekanizmalarıyla kullanıcılara kişiselleştirilmiş geri bildirimler sunan platformda, bireylerin eksiklerini fark ederek kendi öğrenme hızlarına uygun şekilde ilerlemeleri amaçlanıyor.",
+    "Kullanıma sunulduğu tarihten bu yana 453 bin 222 kullanıcıya ulaşan platformda, 9 milyon 909 bin 174 işlem gerçekleştirildi.",
+    "(...)",
+    "Ayrıca öğretim programlarıyla uyumlu soru havuzunun oluşturulması ve platformdaki yapay zekâ asistanının yeteneklerinin geliştirilmesi de Bakanlığın 2027 yılı hedefleri arasında yer alıyor.",
+    "(meb.gov.tr, 23.12.2026)"
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "Metinde kullanılan iki ikna etme tekniğini belirleyerek bu tekniklerin kullanıldığı bölümleri yazınız.",
+     "cevap": "Toplumsal kanıt: “453 bin 222 kullanıcıya ulaşan platformda, 9 milyon 909 bin 174 işlem gerçekleştirildi.” Otorite: “Millî Eğitim Bakanlığının … kapsamında” (yetkili bir kurumun çalışması).",
+     "anahtarlar": [
+      {
+       "ad": "Toplumsal kanıt",
+       "k": [
+        "toplumsal kanıt"
+       ]
+      },
+      {
+       "ad": "İfadesi: çok sayıda kullanıcı",
+       "k": [
+        "453",
+        "9 milyon",
+        "kullanıcıya ulaş"
+       ]
+      },
+      {
+       "ad": "Otorite",
+       "k": [
+        "otorite"
+       ]
+      },
+      {
+       "ad": "İfadesi: Bakanlık",
+       "k": [
+        "bakanlı"
+       ]
+      }
+     ],
+     "formul": "bulyaz",
+     "kisaCevap": "Toplumsal kanıt: “453 bin 222 kullanıcıya ulaşan”. Otorite: “Millî Eğitim Bakanlığının … kapsamında”.",
+     "tetik": [
+      "iki ikna etme tekniğini",
+      "bölümleri yazınız"
+     ],
+     "kalipNot": "Teknik + ifade → büyük sayı: toplumsal kanıt · uzman/kurum: otorite · az kaldı: kıtlık.",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Toplumsal kanıt: “453 bin 222 kullanıcıya ulaşan”. Otorite: “Millî Eğitim Bakanlığının … kapsamında”.",
+        "Toplumsal kanıt ve otorite.",
+        "Kıtlık: “16 Haziran'da açıldı”. Sevgi: “kişiselleştirilmiş”."
+       ],
+       "dogru": 0,
+       "ipucu": "Tekniğin yanına metindeki ifadeyi de yaz. 16 Haziran bir süre sınırı mı?",
+       "aciklama": "Sayılar çok kişinin kullandığını gösterir; Bakanlık yetkili kurumdur. MEB “kıtlık” cevabını kabul etmiyor: 16 Haziran açılış tarihi. (MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "Çok kişinin kullandığı söyleniyor. Tekniğin adı:",
+        "ornek": "toplumsal kanıt",
+        "havuz": [
+         "kıtlık",
+         "sevgi"
+        ],
+        "k": [
+         "toplumsal kanıt"
+        ]
+       },
+       {
+        "bas": "Metindeki sayı:",
+        "ornek": "“453 bin 222 kullanıcıya ulaşan”",
+        "havuz": [
+         "“16 Haziran'da”",
+         "“2025-2029”"
+        ],
+        "k": [
+         "453",
+         "9 milyon"
+        ]
+       },
+       {
+        "bas": "Yetkili bir kurumun çalışması. Tekniğin adı:",
+        "ornek": "otorite",
+        "havuz": [
+         "karşıtlık",
+         "uzlaşma"
+        ],
+        "k": [
+         "otorite"
+        ]
+       },
+       {
+        "bas": "Metindeki kurum:",
+        "ornek": "“Millî Eğitim Bakanlığının … kapsamında”",
+        "havuz": [
+         "“soru havuzu”",
+         "“kullanıcılar”"
+        ],
+        "k": [
+         "bakanlı"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "harf": "b",
+     "soru": "Belirlediğiniz ikna etme tekniklerinin birbiriyle ilişkisini ve metnin amacına katkısını açıklayınız.",
+     "cevap": "Metin, okuru platformu kullanmaya özendirir. Toplumsal kanıt okurda merak, otorite ise güven uyandırır. Merak ve güven birbirini tamamlar. Böylece okur platformu kullanmak ister.",
+     "anahtarlar": [
+      {
+       "ad": "İlişkisi: birbirini tamamlar",
+       "k": [
+        "tamamla",
+        "destekle"
+       ]
+      },
+      {
+       "ad": "Okurda ne uyandırır: merak, güven",
+       "k": [
+        "güven",
+        "merak",
+        "ilgi",
+        "acele",
+        "kaçırma"
+       ]
+      },
+      {
+       "ad": "Amaca katkısı: ikna",
+       "k": [
+        "ikna",
+        "kullanmak",
+        "özendir",
+        "tanıt",
+        "denemek",
+        "katılmak",
+        "deneme isteği",
+        "istek",
+        "bilgilendir"
+       ]
+      }
+     ],
+     "formul": "tamamlar",
+     "kisaCevap": "Birbirini tamamlarlar. Biri merak, öbürü güven uyandırır. Böylece okur platformu kullanmak ister.",
+     "tetik": [
+      "birbiriyle ilişkisini",
+      "amacına katkısını"
+     ],
+     "kalipNot": "Hazır cümle → “Birbirini tamamlar. Biri merak, öbürü güven uyandırır. Böylece okur ikna olur.”",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Birbirini tamamlarlar. Biri merak, öbürü güven uyandırır. Böylece okur platformu kullanmak ister.",
+        "Birbirini tamamlarlar.",
+        "Okuru korkutur ve metni uzatır."
+       ],
+       "dogru": 0,
+       "ipucu": "İki şey yaz: ilişkisi ve amaca katkısı.",
+       "aciklama": "Tamamlar + merak ve güven + kullanmak ister. (MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "İlişkisi: Bu iki teknik birbirini",
+        "ornek": "tamamlar",
+        "havuz": [
+         "bozar",
+         "siler"
+        ],
+        "k": [
+         "tamamla",
+         "destekle"
+        ]
+       },
+       {
+        "bas": "Toplumsal kanıt ve otorite okurda ne uyandırır?",
+        "ornek": "merak ve güven",
+        "havuz": [
+         "korku ve kaygı",
+         "uyku"
+        ],
+        "k": [
+         "güven"
+        ]
+       },
+       {
+        "bas": "Böylece okur platformu",
+        "ornek": "kullanmak ister",
+        "havuz": [
+         "kapatır",
+         "unutur"
+        ],
+        "k": [
+         "kullan",
+         "dene"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "ikizler": [
+    {
+     "metin": [
+      "“Her Gün 20 Sayfa” etkinliğimiz başladı! Okulumuzdaki 640 öğrencinin 512'si etkinliğe katıldı bile.",
+      "Çocuk gelişimi uzmanı Dr. Aylin Demir, “Her gün düzenli okumak kelime hazinesini geliştirir.” diyor.",
+      "Sen de okuma günlüğünü al, aramıza katıl. Günlüklerden yalnız 40 tane kaldı!"
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Metinde kullanılan iki ikna etme tekniğini belirleyerek bu tekniklerin kullanıldığı bölümleri yazınız.",
+       "cevap": "Toplumsal kanıt: “640 öğrencinin 512'si etkinliğe katıldı bile.” Otorite: “Çocuk gelişimi uzmanı Dr. Aylin Demir …” (Kıtlık da olur: “yalnız 40 tane kaldı”.)",
+       "anahtarlar": [
+        {
+         "ad": "1. tekniğin adı",
+         "k": [
+          "toplumsal kanıt",
+          "otorite",
+          "kıtlık"
+         ]
+        },
+        {
+         "ad": "2. tekniğin adı",
+         "sira": [
+          [
+           "toplumsal kanıt",
+           "otorite",
+           "kıtlık"
+          ],
+          [
+           "toplumsal kanıt",
+           "otorite",
+           "kıtlık"
+          ]
+         ]
+        },
+        {
+         "ad": "1. ifade",
+         "k": [
+          "512",
+          "uzman",
+          "aylin",
+          "40 tane"
+         ]
+        },
+        {
+         "ad": "2. ifade",
+         "sira": [
+          [
+           "512",
+           "uzman",
+           "aylin",
+           "40 tane"
+          ],
+          [
+           "512",
+           "uzman",
+           "aylin",
+           "40 tane"
+          ]
+         ]
+        }
+       ],
+       "formul": "bulyaz",
+       "kisaCevap": "Toplumsal kanıt: “640 öğrencinin 512'si etkinliğe katıldı bile”. Otorite: “uzmanı Dr. Aylin Demir”.",
+       "tetik": [
+        "iki ikna etme tekniğini",
+        "bölümleri yazınız"
+       ],
+       "kalipNot": "Teknik + ifade → büyük sayı: toplumsal kanıt · uzman/kurum: otorite · az kaldı: kıtlık.",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "Çok kişinin katıldığı söyleniyor. Tekniğin adı:",
+          "ornek": "toplumsal kanıt",
+          "havuz": [
+           "tutarlılık",
+           "sevgi"
+          ],
+          "k": [
+           "toplumsal kanıt"
+          ]
+         },
+         {
+          "bas": "Metindeki sayı:",
+          "ornek": "“640 öğrencinin 512'si etkinliğe katıldı bile”",
+          "havuz": [
+           "“20 Sayfa”",
+           "“her gün”"
+          ],
+          "k": [
+           "512"
+          ]
+         },
+         {
+          "bas": "İşi bilen biri konuşuyor. Tekniğin adı:",
+          "ornek": "otorite",
+          "havuz": [
+           "karşıtlık",
+           "uzlaşma"
+          ],
+          "k": [
+           "otorite"
+          ]
+         },
+         {
+          "bas": "Metindeki kişi:",
+          "ornek": "“Çocuk gelişimi uzmanı Dr. Aylin Demir”",
+          "havuz": [
+           "“öğrenciler”",
+           "“okulumuz”"
+          ],
+          "k": [
+           "uzman",
+           "aylin"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "harf": "b",
+       "soru": "Belirlediğiniz ikna etme tekniklerinin birbiriyle ilişkisini ve metnin amacına katkısını açıklayınız.",
+       "cevap": "Teknikler birbirini tamamlar. Toplumsal kanıt merak, otorite güven uyandırır. Böylece okur etkinliğe katılmak ister.",
+       "anahtarlar": [
+        {
+         "ad": "İlişkisi: birbirini tamamlar",
+         "k": [
+          "tamamla",
+          "destekle"
+         ]
+        },
+        {
+         "ad": "Okurda ne uyandırır: merak, güven",
+         "k": [
+          "güven",
+          "merak",
+          "ilgi",
+          "acele",
+          "kaçırma"
+         ]
+        },
+        {
+         "ad": "Amaca katkısı: ikna",
+         "k": [
+          "ikna",
+          "kullanmak",
+          "özendir",
+          "tanıt",
+          "denemek",
+          "katılmak",
+          "deneme isteği",
+          "istek",
+          "bilgilendir"
+         ]
+        }
+       ],
+       "formul": "tamamlar",
+       "kisaCevap": "Birbirini tamamlarlar. Biri merak, öbürü güven uyandırır. Böylece okur katılmak ister.",
+       "tetik": [
+        "birbiriyle ilişkisini",
+        "amacına katkısını"
+       ],
+       "kalipNot": "Hazır cümle → “Birbirini tamamlar. Biri merak, öbürü güven uyandırır. Böylece okur ikna olur.”",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "İlişkisi: Bu iki teknik birbirini",
+          "ornek": "tamamlar",
+          "havuz": [
+           "bozar",
+           "siler"
+          ],
+          "k": [
+           "tamamla",
+           "destekle"
+          ]
+         },
+         {
+          "bas": "Toplumsal kanıt ve otorite okurda ne uyandırır?",
+          "ornek": "merak ve güven",
+          "havuz": [
+           "korku ve kaygı",
+           "uyku"
+          ],
+          "k": [
+           "güven"
+          ]
+         },
+         {
+          "bas": "Böylece okur etkinliğe",
+          "ornek": "katılmak ister",
+          "havuz": [
+           "kızar",
+           "uyur"
+          ],
+          "k": [
+           "katıl"
+          ]
+         }
+        ]
+       }
+      }
+     ],
+     "kazanim": "T.O.7.20",
+     "id": "m6i1"
+    }
+   ]
+  },
+  {
+   "id": "m7",
+   "no": 7,
+   "kazanim": "T.Y.7.1",
+   "oncelik": 3,
+   "metin": [
+    "Okulunuzun kütüphanesi öğle aralarında kapalıdır. Kitap okumayı sevdiğiniz için bu durumdan rahatsızlık duyuyor ve kütüphanenin öğle aralarında da açık olmasını istiyorsunuz. İsteğinizi okul müdürüne yazılı olarak iletmeye karar veriyorsunuz.",
+    "• Dilekçe   • E-posta   • Sosyal medya mesajı"
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "İsteğinizi iletmek için aşağıdaki yazışma araçlarından birini seçiniz ve seçiminizin nedenini yazınız.",
+     "cevap": "E-posta. Çünkü isteğimi okul müdürüne hızlı, yazılı ve resmî biçimde ulaştırır.",
+     "anahtarlar": [
+      {
+       "ad": "Seçim",
+       "k": [
+        "dilekçe",
+        "e-posta",
+        "eposta",
+        "e posta",
+        "sosyal medya",
+        "elektronik posta"
+       ]
+      },
+      {
+       "ad": "Neden",
+       "k": [
+        "resmî",
+        "hızlı",
+        "yazılı",
+        "kısa süre",
+        "hemen",
+        "çabuk",
+        "uygun"
+       ]
+      }
+     ],
+     "formul": "arac",
+     "kisaCevap": "E-posta; çünkü isteğimi hızlı ve yazılı ulaştırır.",
+     "tetik": [
+      "birini seçiniz",
+      "nedenini yazınız"
+     ],
+     "kalipNot": "Araç + neden → “E-posta; çünkü hızlı ve yazılı ulaşır.”",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "E-posta; çünkü isteğimi hızlı ve yazılı ulaştırır.",
+        "E-posta, çünkü kolay.",
+        "Telefon, çünkü konuşmak daha iyi."
+       ],
+       "dogru": 0,
+       "ipucu": "MEB “kolay olduğu için” cevabını yeterli bulmuyor. Araç üç seçenekten biri olmalı.",
+       "aciklama": "Seçim ve açık bir neden var. Üç araç da kabul edilir; biz hep e-postayı seçelim. (MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "Seçimim:",
+        "ornek": "e-posta",
+        "havuz": [
+         "telefon",
+         "mektup zarfı"
+        ],
+        "k": [
+         "dilekçe",
+         "e-posta",
+         "eposta",
+         "e posta",
+         "sosyal medya",
+         "elektronik posta"
+        ]
+       },
+       {
+        "bas": "Çünkü isteğimi müdüre",
+        "ornek": "hızlı ve yazılı ulaştırır",
+        "havuz": [
+         "unutturur",
+         "saklar"
+        ],
+        "k": [
+         "hızlı",
+         "yazılı",
+         "resmî"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "harf": "b",
+     "soru": "Seçtiğiniz araca uygun, 3-4 cümlelik bir metin yazınız. Metninizde duygu ve düşünceleriniz ile isteğinizin gerekçesine yer veriniz. Araca uygun selam, hitap ve bitiş ifadeleri kullanınız.",
+     "cevap": "Sayın Müdürüm, merhaba. Kitap okumayı çok seviyorum ve öğle aralarını kitap okuyarak değerlendirmek istiyorum. Okul kütüphanemiz öğle aralarında kapalı olduğu için üzülüyorum. Kütüphanemizin öğle aralarında da açık olmasını istiyorum. Saygılarımla. Elif Yılmaz, 7/A",
+     "anahtarlar": [
+      {
+       "ad": "Hitap",
+       "k": [
+        "sayın müdür",
+        "müdürüm",
+        "müdürlüğüne"
+       ]
+      },
+      {
+       "ad": "Duygu ve gerekçe",
+       "k": [
+        "seviyorum",
+        "üzül",
+        "çünkü",
+        "okuyam",
+        "değerlendirmek"
+       ]
+      },
+      {
+       "ad": "İstek: kütüphane açık olsun",
+       "k": [
+        "açık olmas",
+        "açık olsun",
+        "açık kal",
+        "açılmas",
+        "açılsın",
+        "açabil",
+        "açar mı",
+        "açmanız"
+       ]
+      },
+      {
+       "ad": "Bitiş",
+       "k": [
+        "saygılar",
+        "saygıyla",
+        "arz eder",
+        "teşekkür"
+       ]
+      }
+     ],
+     "formul": "eposta",
+     "kisaCevap": "Sayın Müdürüm, merhaba. Kitap okumayı çok seviyorum. Kütüphane kapalı olunca üzülüyorum. Öğle aralarında da açık olmasını istiyorum. Saygılarımla. Elif, 7/A",
+     "tetik": [
+      "isteğinizin gerekçesine",
+      "selam, hitap ve bitiş"
+     ],
+     "kalipNot": "4 parça → Hitap · Sorun ve duygum · İsteğim · Bitiş ve adım.",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Sayın Müdürüm, merhaba. Kitap okumayı çok seviyorum. Kütüphane kapalı olunca üzülüyorum. Öğle aralarında da açık olmasını istiyorum. Saygılarımla. Elif, 7/A",
+        "Kütüphane öğle aralarında açılsın.",
+        "Slm müdürüm 😀 kütüphane niye kapalı, açın artık!"
+       ],
+       "dogru": 0,
+       "ipucu": "Hitap, duygu ve gerekçe, istek, bitiş: dördü de var mı?",
+       "aciklama": "Dört parça da var, dil saygılı. Emoji ve kısaltma yok. (MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "Hitap:",
+        "ornek": "Sayın Müdürüm, merhaba.",
+        "havuz": [
+         "Selam kanka,",
+         "Canım arkadaşım,"
+        ],
+        "k": [
+         "müdür"
+        ]
+       },
+       {
+        "bas": "Duygum: Kitap okumayı",
+        "ornek": "çok seviyorum",
+        "havuz": [
+         "bilmiyorum",
+         "bıraktım"
+        ],
+        "k": [
+         "sev"
+        ]
+       },
+       {
+        "bas": "Sorun: Kütüphane kapalı olunca",
+        "ornek": "üzülüyorum",
+        "havuz": [
+         "uyuyorum",
+         "gülüyorum"
+        ],
+        "k": [
+         "üzül",
+         "okuyam"
+        ]
+       },
+       {
+        "bas": "İsteğim: Kütüphanenin",
+        "ornek": "öğle aralarında da açık olmasını istiyorum",
+        "havuz": [
+         "boyanmasını istiyorum",
+         "taşınmasını istiyorum"
+        ],
+        "k": [
+         "öğle ara",
+         "açık"
+        ]
+       },
+       {
+        "bas": "Bitiş ve adım:",
+        "ornek": "Saygılarımla. Elif Yılmaz, 7/A",
+        "havuz": [
+         "Hadi görüşürüz.",
+         "Bay bay!"
+        ],
+        "k": [
+         "saygı",
+         "teşekkür"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "ikizler": [
+    {
+     "metin": [
+      "Okulunuzun bahçesinde bisiklet park yeri yoktur. Okula bisikletle gelmek istiyor ama bisikletinizi bırakacak güvenli bir yer bulamıyorsunuz. İsteğinizi okul müdürüne yazılı olarak iletmeye karar veriyorsunuz.",
+      "• Dilekçe   • E-posta   • Sosyal medya mesajı"
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "İsteğinizi iletmek için aşağıdaki yazışma araçlarından birini seçiniz ve seçiminizin nedenini yazınız.",
+       "cevap": "E-posta. Çünkü isteğimi okul müdürüne hızlı ve yazılı ulaştırır.",
+       "anahtarlar": [
+        {
+         "ad": "Seçim",
+         "k": [
+          "dilekçe",
+          "e-posta",
+          "eposta",
+          "e posta",
+          "sosyal medya",
+          "elektronik posta"
+         ]
+        },
+        {
+         "ad": "Neden",
+         "k": [
+          "resmî",
+          "hızlı",
+          "yazılı",
+          "kısa süre",
+          "hemen",
+          "çabuk",
+          "uygun"
+         ]
+        }
+       ],
+       "formul": "arac",
+       "kisaCevap": "E-posta; çünkü isteğimi hızlı ve yazılı ulaştırır.",
+       "tetik": [
+        "birini seçiniz",
+        "nedenini yazınız"
+       ],
+       "kalipNot": "Araç + neden → “E-posta; çünkü hızlı ve yazılı ulaşır.”",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "Seçimim:",
+          "ornek": "e-posta",
+          "havuz": [
+           "telefon",
+           "mektup zarfı"
+          ],
+          "k": [
+           "dilekçe",
+           "e-posta",
+           "eposta",
+           "e posta",
+           "sosyal medya",
+           "elektronik posta"
+          ]
+         },
+         {
+          "bas": "Çünkü isteğimi müdüre",
+          "ornek": "hızlı ve yazılı ulaştırır",
+          "havuz": [
+           "unutturur",
+           "saklar"
+          ],
+          "k": [
+           "hızlı",
+           "yazılı",
+           "resmî"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "harf": "b",
+       "soru": "Seçtiğiniz araca uygun, 3-4 cümlelik bir metin yazınız. Metninizde duygu ve düşünceleriniz ile isteğinizin gerekçesine yer veriniz. Araca uygun selam, hitap ve bitiş ifadeleri kullanınız.",
+       "cevap": "Sayın Müdürüm, merhaba. Bisiklete binmeyi çok seviyorum ve okula bisikletle gelmek istiyorum. Okulumuzda park yeri olmadığı için gelemiyorum, buna üzülüyorum. Bahçemize bisiklet park yeri yapılmasını istiyorum. Saygılarımla. Elif Yılmaz, 7/A",
+       "anahtarlar": [
+        {
+         "ad": "Hitap",
+         "k": [
+          "sayın müdür",
+          "müdürüm",
+          "müdürlüğüne"
+         ]
+        },
+        {
+         "ad": "Duygu ve gerekçe",
+         "k": [
+          "seviyorum",
+          "üzül",
+          "çünkü",
+          "gelemi",
+          "çalın"
+         ]
+        },
+        {
+         "ad": "İstek: park yeri",
+         "k": [
+          "park yeri yap",
+          "park yeri aç",
+          "park yeri iste",
+          "park yeri kur",
+          "park yeri olmas",
+          "park yeri koy"
+         ]
+        },
+        {
+         "ad": "Bitiş",
+         "k": [
+          "saygılar",
+          "saygıyla",
+          "arz eder",
+          "teşekkür"
+         ]
+        }
+       ],
+       "formul": "eposta",
+       "kisaCevap": "Sayın Müdürüm, merhaba. Bisiklete binmeyi çok seviyorum. Park yeri olmadığı için okula bisikletle gelemiyorum. Bahçemize bisiklet park yeri yapılmasını istiyorum. Saygılarımla. Elif, 7/A",
+       "tetik": [
+        "isteğinizin gerekçesine",
+        "selam, hitap ve bitiş"
+       ],
+       "kalipNot": "4 parça → Hitap · Sorun ve duygum · İsteğim · Bitiş ve adım.",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "Hitap:",
+          "ornek": "Sayın Müdürüm, merhaba.",
+          "havuz": [
+           "Selam kanka,",
+           "Canım arkadaşım,"
+          ],
+          "k": [
+           "müdür"
+          ]
+         },
+         {
+          "bas": "Duygum: Bisiklete binmeyi",
+          "ornek": "çok seviyorum",
+          "havuz": [
+           "bilmiyorum",
+           "bıraktım"
+          ],
+          "k": [
+           "sev"
+          ]
+         },
+         {
+          "bas": "Sorun: Okula bisikletle",
+          "ornek": "gelemiyorum",
+          "havuz": [
+           "uçuyorum",
+           "yüzüyorum"
+          ],
+          "k": [
+           "gelemi",
+           "üzül"
+          ]
+         },
+         {
+          "bas": "İsteğim: Bahçemize",
+          "ornek": "bisiklet park yeri yapılmasını istiyorum",
+          "havuz": [
+           "havuz yapılmasını istiyorum",
+           "ağaç dikiyorum"
+          ],
+          "k": [
+           "park yeri"
+          ]
+         },
+         {
+          "bas": "Bitiş ve adım:",
+          "ornek": "Saygılarımla. Elif Yılmaz, 7/A",
+          "havuz": [
+           "Hadi görüşürüz.",
+           "Bay bay!"
+          ],
+          "k": [
+           "saygı",
+           "teşekkür"
+          ]
+         }
+        ]
+       }
+      }
+     ],
+     "kazanim": "T.Y.7.1",
+     "id": "m7i1"
+    }
+   ]
+  }
+ ],
+ "kuarkHata": [
+  {
+   "kazanim": "T.O.7.4",
+   "tur": "eksik",
+   "soru": "“Sesi öyle cılız çıktı ki ön sıradakiler bile duyamadı.” cümlesindeki “cılız” kelimesini tahmin ediniz, ipucunu yazınız.",
+   "kuark": "Tahminim: kısık.",
+   "secenekler": [
+    "Eksik: metindeki ipucu yazılmamış.",
+    "Yanlış: “cılız” yüksek demektir.",
+    "Tam, eksik yok."
+   ],
+   "dogru": 0,
+   "ipucu": "Soru kaç şey istiyor?",
+   "aciklama": "Tahmin + ipucu: “Ön sıradakiler bile duyamadı.” (MEB soru 4)",
+   "dogruCevap": "Tahminim: kısık. İpucum: ön sıradakiler bile duyamadı.",
+   "tamamla": {
+    "once": "Tahminim: kısık. İpucum:",
+    "ornek": "ön sıradakiler bile duyamadı",
+    "sonra": ".",
+    "k": [
+     "duyama",
+     "ön sıra"
+    ],
+    "havuz": [
+     "Tuğçe oyuncuydu",
+     "oyun güzeldi"
+    ]
+   }
+  },
+  {
+   "kazanim": "T.O.7.18",
+   "tur": "eksik",
+   "soru": "Düşünceyi geliştirme yollarının ilişkisini ve anlatıma katkısını açıklayınız.",
+   "kuark": "Birbirini tamamlarlar.",
+   "secenekler": [
+    "Eksik: anlatıma katkısı yazılmamış.",
+    "Yanlış: birbirini bozarlar.",
+    "Tam, eksik yok."
+   ],
+   "dogru": 0,
+   "ipucu": "Soruda “katkısını” kelimesi de var.",
+   "aciklama": "İlişkisi: tamamlar. Katkısı: anlatım daha açık ve etkili olur. (MEB soru 1)",
+   "dogruCevap": "Birbirini tamamlarlar. Böylece anlatım daha açık ve etkili olur.",
+   "tamamla": {
+    "once": "Birbirini tamamlarlar. Böylece anlatım",
+    "ornek": "daha açık ve etkili olur",
+    "sonra": ".",
+    "k": [
+     "etkili",
+     "anlaşılır",
+     "açık"
+    ],
+    "havuz": [
+     "çok uzun olur",
+     "karışık olur"
+    ]
+   }
+  },
+  {
+   "kazanim": "T.O.7.20",
+   "tur": "eksik",
+   "soru": "“453 bin 222 kullanıcıya ulaşan platform” ifadesindeki ikna tekniğini ifadesiyle birlikte yazınız.",
+   "kuark": "Toplumsal kanıt.",
+   "secenekler": [
+    "Eksik: metindeki ifade yazılmamış.",
+    "Yanlış: bu kıtlıktır.",
+    "Tam, eksik yok."
+   ],
+   "dogru": 0,
+   "ipucu": "Tablonun iki sütunu vardı.",
+   "aciklama": "Tekniğin adı + metindeki ifade. (MEB soru 6)",
+   "dogruCevap": "Toplumsal kanıt: “453 bin 222 kullanıcıya ulaşan”",
+   "tamamla": {
+    "once": "Toplumsal kanıt:",
+    "ornek": "“453 bin 222 kullanıcıya ulaşan”",
+    "sonra": "",
+    "k": [
+     "453"
+    ],
+    "havuz": [
+     "“16 Haziran'da açıldı”",
+     "“soru havuzu”"
+    ]
+   }
+  },
+  {
+   "kazanim": "T.Y.7.1",
+   "tur": "eksik",
+   "soru": "Okul müdürüne kütüphane için bir e-posta yazınız.",
+   "kuark": "Sayın Müdürüm, merhaba. Kütüphanenin öğle aralarında açık olmasını istiyorum, çünkü okumayı seviyorum.",
+   "secenekler": [
+    "Eksik: bitiş ifadesi ve ad yok.",
+    "Yanlış: müdüre “Sayın” denmez.",
+    "Tam, eksik yok."
+   ],
+   "dogru": 0,
+   "ipucu": "Yazı nasıl biter?",
+   "aciklama": "Son satır: “Saygılarımla.” + ad ve sınıf. (MEB soru 7)",
+   "dogruCevap": "Son satıra “Saygılarımla. Elif, 7/A” yazılır.",
+   "tamamla": {
+    "once": "Son satıra",
+    "ornek": "“Saygılarımla. Elif, 7/A”",
+    "sonra": "yazılır.",
+    "k": [
+     "saygı"
+    ],
+    "havuz": [
+     "“Görüşürüz”",
+     "“Bay bay”"
+    ]
+   }
+  },
+  {
+   "kazanim": "T.O.7.8",
+   "tur": "eksik",
+   "soru": "Ali Bey'in otobüse binmeyip çiçeğe gülümsemesi nasıl bir değişimi gösterir? Kanıtlayınız.",
+   "kuark": "Artık küçük güzellikleri fark ediyor.",
+   "secenekler": [
+    "Eksik: metinden kanıt yok.",
+    "Yanlış: işe geç kaldığını gösterir.",
+    "Tam, eksik yok."
+   ],
+   "dogru": 0,
+   "ipucu": "“Kanıtlayınız” ne istiyor?",
+   "aciklama": "Kanıt, metindeki davranıştır. (MEB soru 3)",
+   "dogruCevap": "Artık küçük güzellikleri fark ediyor. Kanıt: otobüse binmedi, çiçeğe gülümsedi.",
+   "tamamla": {
+    "once": "Artık küçük güzellikleri fark ediyor. Kanıt:",
+    "ornek": "otobüse binmedi, çiçeğe gülümsedi",
+    "sonra": ".",
+    "k": [
+     "binmedi",
+     "gülümse"
+    ],
+    "havuz": [
+     "masasına oturdu",
+     "evden çıktı"
+    ]
+   }
+  },
+  {
+   "kazanim": "T.O.7.18",
+   "tur": "yanilgi",
+   "soru": "“Bilim insanlarının araştırmaları, ışıkların azaltılması gerektiğini gösteriyor.” Bu cümlede tanık gösterme var mı?",
+   "kuark": "Var, çünkü bilim insanlarından söz ediyor.",
+   "secenekler": [
+    "Yanlış: kişinin adı ve sözü yok.",
+    "Yanlış: bu benzetmedir.",
+    "Doğru, hata yok."
+   ],
+   "dogru": 0,
+   "ipucu": "Tanık göstermede ne olmalıydı?",
+   "aciklama": "Adı verilen bir kişi ve onun sözü gerekir. (MEB soru 1)",
+   "dogruCevap": "Tanık gösterme yok, çünkü kişinin adı ve sözü verilmemiş.",
+   "tamamla": {
+    "once": "Tanık gösterme yok, çünkü kişinin",
+    "ornek": "adı ve sözü verilmemiş",
+    "sonra": ".",
+    "k": [
+     "adı",
+     "sözü"
+    ],
+    "havuz": [
+     "yaşı yazılmış",
+     "resmi çizilmiş"
+    ]
+   }
+  },
+  {
+   "kazanim": "T.O.7.20",
+   "tur": "yanilgi",
+   "soru": "“DİLİM, 16 Haziran'da erişime açıldı.” Bu cümlede kıtlık tekniği var mı?",
+   "kuark": "Var, çünkü tarih yazıyor.",
+   "secenekler": [
+    "Yanlış: bu açılış tarihi; süre sınırı yok.",
+    "Yanlış: bu sevgi tekniğidir.",
+    "Doğru, hata yok."
+   ],
+   "dogru": 0,
+   "ipucu": "Kıtlıkta “son gün, az kaldı” gibi bir söz olur.",
+   "aciklama": "Kıtlık, azlığı ya da süre sınırını vurgular. (s. 99, MEB soru 6)",
+   "dogruCevap": "Kıtlık yok, çünkü süre sınırı yok.",
+   "tamamla": {
+    "once": "Kıtlık yok, çünkü",
+    "ornek": "süre sınırı yok",
+    "sonra": ".",
+    "k": [
+     "sınır"
+    ],
+    "havuz": [
+     "sayı büyük",
+     "herkes katılmış"
+    ]
+   }
+  }
+ ],
+ "provalar": [
+  {
+   "id": "p1",
+   "ad": "Prova",
+   "sorular": [
+    {
+     "kazanim": "T.O.7.4",
+     "puan": 10,
+     "benzer": "m4",
+     "alt": [
+      "ıssızdı",
+      "tereddüt"
+     ],
+     "metin": [
+      "Sokak o saatte ıssızdı. Ne bir araba geçiyor ne de bir ses duyuluyordu. Mert, komşusunun kapısının önünde tereddüt etti. Elini zile uzattı, geri çekti. Sonra bir daha uzattı."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "ıssız: Anlamını tahmin ediniz ve metinden yararlandığınız ipucunu yazınız.",
+       "cevap": "Tahminim: Kimsenin olmadığı, sessiz. İpucum: Ne bir araba geçiyor ne de bir ses duyuluyordu.",
+       "anahtarlar": [
+        {
+         "ad": "Tahmin",
+         "k": [
+          "kimse",
+          "sessiz",
+          "boş",
+          "tenha",
+          "terk edil"
+         ]
+        },
+        {
+         "ad": "Metindeki ipucu",
+         "k": [
+          "araba geç",
+          "ses duyul"
+         ]
+        }
+       ],
+       "formul": "tahmin",
+       "puan": 5
+      },
+      {
+       "harf": "b",
+       "soru": "tereddüt etmek: Anlamını tahmin ediniz ve metinden yararlandığınız ipucunu yazınız.",
+       "cevap": "Tahminim: Karar verememek, duraksamak. İpucum: Elini zile uzattı, geri çekti.",
+       "anahtarlar": [
+        {
+         "ad": "Tahmin",
+         "k": [
+          "karar vere",
+          "kararsız",
+          "durakla",
+          "duraksa",
+          "emin olama",
+          "çekin",
+          "ikilem"
+         ]
+        },
+        {
+         "ad": "Metindeki ipucu",
+         "k": [
+          "zile",
+          "geri çek"
+         ]
+        }
+       ],
+       "formul": "tahmin",
+       "puan": 5
+      }
+     ]
+    },
+    {
+     "kazanim": "T.O.7.15",
+     "puan": 12,
+     "benzer": "m2",
+     "metin": [
+      "Yunuslar karanlık sularda yollarını sesle bulur. Çıkardıkları sesler çevredeki cisimlere çarpar ve yankı olarak geri döner. Yunus, yankıyı dinleyerek balığın yerini ve uzaklığını anlar. Buna yankıyla yer bulma denir. Yunus bu sayede bulanık suda bile avlanabilir."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Metnin anahtar kelimelerinden dördünü yazınız.",
+       "cevap": "yunus, ses, yankı, yer bulma (balık, avlanma, su da olur)",
+       "anahtarlar": [
+        {
+         "ad": "1. kelime",
+         "k": [
+          "yunus",
+          "^ses",
+          "yankı",
+          "yer bul",
+          "^balı",
+          "avlan",
+          "uzaklık",
+          "^su ",
+          "^su,",
+          "bulanık"
+         ]
+        },
+        {
+         "ad": "2. kelime",
+         "sira": [
+          [
+           "yunus",
+           "^ses",
+           "yankı",
+           "yer bul",
+           "^balı",
+           "avlan",
+           "uzaklık",
+           "^su ",
+           "^su,",
+           "bulanık"
+          ],
+          [
+           "yunus",
+           "^ses",
+           "yankı",
+           "yer bul",
+           "^balı",
+           "avlan",
+           "uzaklık",
+           "^su ",
+           "^su,",
+           "bulanık"
+          ]
+         ]
+        },
+        {
+         "ad": "3. kelime",
+         "sira": [
+          [
+           "yunus",
+           "^ses",
+           "yankı",
+           "yer bul",
+           "^balı",
+           "avlan",
+           "uzaklık",
+           "^su ",
+           "^su,",
+           "bulanık"
+          ],
+          [
+           "yunus",
+           "^ses",
+           "yankı",
+           "yer bul",
+           "^balı",
+           "avlan",
+           "uzaklık",
+           "^su ",
+           "^su,",
+           "bulanık"
+          ],
+          [
+           "yunus",
+           "^ses",
+           "yankı",
+           "yer bul",
+           "^balı",
+           "avlan",
+           "uzaklık",
+           "^su ",
+           "^su,",
+           "bulanık"
+          ]
+         ]
+        },
+        {
+         "ad": "4. kelime",
+         "sira": [
+          [
+           "yunus",
+           "^ses",
+           "yankı",
+           "yer bul",
+           "^balı",
+           "avlan",
+           "uzaklık",
+           "^su ",
+           "^su,",
+           "bulanık"
+          ],
+          [
+           "yunus",
+           "^ses",
+           "yankı",
+           "yer bul",
+           "^balı",
+           "avlan",
+           "uzaklık",
+           "^su ",
+           "^su,",
+           "bulanık"
+          ],
+          [
+           "yunus",
+           "^ses",
+           "yankı",
+           "yer bul",
+           "^balı",
+           "avlan",
+           "uzaklık",
+           "^su ",
+           "^su,",
+           "bulanık"
+          ],
+          [
+           "yunus",
+           "^ses",
+           "yankı",
+           "yer bul",
+           "^balı",
+           "avlan",
+           "uzaklık",
+           "^su ",
+           "^su,",
+           "bulanık"
+          ]
+         ]
+        }
+       ],
+       "formul": "anahtar",
+       "puan": 6
+      },
+      {
+       "harf": "b",
+       "soru": "Yazdığınız anahtar kelimelerin metnin içeriğiyle ilişkisini açıklayınız.",
+       "cevap": "Metnin konusu yunusların sesle yer bulmasıdır. Ses ve yankı, yunusun balığı nasıl bulduğunu gösterir.",
+       "anahtarlar": [
+        {
+         "ad": "Metnin konusuyla bağı",
+         "k": [
+          "konu",
+          "yer bulması",
+          "yer bulma"
+         ]
+        },
+        {
+         "ad": "Kelimelerin ne gösterdiği",
+         "k": [
+          "göster",
+          "anlat",
+          "açıkla",
+          "yarar"
+         ]
+        },
+        {
+         "ad": "Yazdığın kelimeleri kullanma",
+         "sira": [
+          [
+           "yunus",
+           "^ses",
+           "yankı",
+           "^balı",
+           "avlan"
+          ],
+          [
+           "yunus",
+           "^ses",
+           "yankı",
+           "^balı",
+           "avlan"
+          ]
+         ]
+        }
+       ],
+       "formul": "iliski",
+       "puan": 6
+      }
+     ]
+    },
+    {
+     "kazanim": "T.O.7.8",
+     "puan": 12,
+     "benzer": "m3",
+     "metin": [
+      "Hasan Dede seksen yaşındaydı. Bahçesine incecik bir ceviz fidanı dikiyordu. Komşusu güldü: “Bu ağacın cevizini sen yiyemezsin ki!” Hasan Dede toprağı eliyle bastırdı. Sokakta oynayan çocuklara baktı, gülümsedi. “Ben de başkalarının diktiği ağaçların cevizini yedim.” dedi."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Hasan Dede'nin çocuklara bakıp gülümsemesi, onun nasıl bir insan olduğunu göstermektedir? Cevabınızı metinden kanıtlarla destekleyiniz.",
+       "cevap": "Hasan Dede başkalarını düşünen, cömert bir insandır. Çocuklar için sevinir. Kanıt: Cevizini yiyemeyeceğini bildiği hâlde fidanı dikiyor.",
+       "anahtarlar": [
+        {
+         "ad": "Özelliği: başkalarını düşünür, cömert",
+         "k": [
+          "düşün",
+          "cömert",
+          "iyi kalp",
+          "iyiliksever",
+          "paylaş",
+          "fedakâr",
+          "yardımsever",
+          "bencil değil",
+          "iyi bir insan",
+          "iyi insan"
+         ]
+        },
+        {
+         "ad": "Kanıt: davranışı ya da sözü",
+         "k": [
+          "dik",
+          "fidan",
+          "başkalarının diktiği",
+          "gülümse"
+         ]
+        }
+       ],
+       "formul": "gizli",
+       "puan": 6
+      },
+      {
+       "harf": "b",
+       "soru": "Metnin ana fikrini yazınız.",
+       "cevap": "Yalnız kendimiz için değil, bizden sonrakiler için de çalışmalıyız.",
+       "anahtarlar": [
+        {
+         "ad": "Başkaları, gelecek için",
+         "k": [
+          "başkalar",
+          "sonraki",
+          "gelecek",
+          "çocuklar",
+          "diğer insan"
+         ]
+        },
+        {
+         "ad": "Ders veren cümle",
+         "k": [
+          "malıyız",
+          "meliyiz",
+          "malıdır",
+          "melidir",
+          "gerekir"
+         ]
+        }
+       ],
+       "formul": "anafikir",
+       "puan": 6
+      }
+     ]
+    },
+    {
+     "kazanim": "T.O.7.18",
+     "puan": 14,
+     "benzer": "m1",
+     "metin": [
+      "Bisiklet, pedal çevrilerek ilerleyen iki tekerlekli bir taşıttır. Günlük işlerimizin çoğunda bisiklet kullanabiliriz. Örneğin okula, markete ya da parka bisikletle gidebiliriz.",
+      "Bisiklet, otomobile göre daha az yer kaplar. Otomobil havayı kirletirken bisiklet çevreye zarar vermez."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Metinde kullanılan düşünceyi geliştirme yollarından ikisini belirleyerek bu yolların kullanıldığı cümleleri yazınız.",
+       "cevap": "Tanımlama: “Bisiklet, pedal çevrilerek ilerleyen iki tekerlekli bir taşıttır.” Örneklendirme: “Örneğin okula, markete ya da parka bisikletle gidebiliriz.” (Karşılaştırma da olur: “Bisiklet, otomobile göre daha az yer kaplar.”)",
+       "anahtarlar": [
+        {
+         "ad": "1. yolun adı",
+         "k": [
+          "tanım",
+          "örnek",
+          "karşılaştır"
+         ]
+        },
+        {
+         "ad": "2. yolun adı",
+         "sira": [
+          [
+           "tanım",
+           "örnek",
+           "karşılaştır"
+          ],
+          [
+           "tanım",
+           "örnek",
+           "karşılaştır"
+          ]
+         ]
+        },
+        {
+         "ad": "1. cümle",
+         "k": [
+          "taşıttır",
+          "örneğin okul",
+          "daha az yer",
+          "havayı kirlet"
+         ]
+        },
+        {
+         "ad": "2. cümle",
+         "sira": [
+          [
+           "taşıttır",
+           "örneğin okul",
+           "daha az yer",
+           "havayı kirlet"
+          ],
+          [
+           "taşıttır",
+           "örneğin okul",
+           "daha az yer",
+           "havayı kirlet"
+          ]
+         ]
+        }
+       ],
+       "formul": "bulyaz",
+       "puan": 8
+      },
+      {
+       "harf": "b",
+       "soru": "Belirlediğiniz düşünceyi geliştirme yollarının birbiriyle ilişkisini ve anlatıma katkısını açıklayınız.",
+       "cevap": "Bu yollar birbirini tamamlar. Tanımlama bisikletin ne olduğunu açıklar, örnek bunu somutlaştırır. Böylece anlatım daha açık ve etkili olur.",
+       "anahtarlar": [
+        {
+         "ad": "İlişkisi: birbirini tamamlar",
+         "k": [
+          "tamamla",
+          "destekle",
+          "birbirini açıkla",
+          "birbirini somut"
+         ]
+        },
+        {
+         "ad": "Ne yaptıkları: açıklar, somutlaştırır",
+         "k": [
+          "açıkla",
+          "somut",
+          "anlamamız",
+          "öğren",
+          "fark"
+         ]
+        },
+        {
+         "ad": "Katkısı: daha açık, etkili",
+         "k": [
+          "etkili",
+          "anlaşılır",
+          "daha açık",
+          "açık ol",
+          "açık hâle",
+          "somut hâle",
+          "somut ol",
+          "daha somut",
+          "daha güzel",
+          "inandırıcı"
+         ]
+        }
+       ],
+       "formul": "tamamlar",
+       "puan": 6
+      }
+     ]
+    },
+    {
+     "kazanim": "T.O.7.19",
+     "puan": 14,
+     "benzer": "m5",
+     "metin": [
+      "Deniz bu gece ninni söylüyor,",
+      "Ay, suda gümüş bir kayık gibi.",
+      "Yıldızlar uykuya dalmış çoktan,",
+      "Kıyıda bekliyor eski iskele."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Dörtlükte kullanılan iki farklı söz sanatını belirleyerek bu söz sanatlarının kullanıldığı mısraları yazınız.",
+       "cevap": "Kişileştirme: “Deniz bu gece ninni söylüyor” (ninni söylemek insana özgüdür). Benzetme: “Ay, suda gümüş bir kayık gibi” (Ay kayığa benzetilmiş).",
+       "anahtarlar": [
+        {
+         "ad": "Kişileştirme",
+         "k": [
+          "kişileştir"
+         ]
+        },
+        {
+         "ad": "Kişileştirme mısrası",
+         "k": [
+          "ninni",
+          "uykuya dal",
+          "bekliyor"
+         ]
+        },
+        {
+         "ad": "Benzetme",
+         "k": [
+          "benzetme",
+          "teşbih"
+         ]
+        },
+        {
+         "ad": "Benzetme mısrası",
+         "k": [
+          "kayık"
+         ]
+        }
+       ],
+       "formul": "bulyaz",
+       "puan": 8
+      },
+      {
+       "harf": "b",
+       "soru": "Belirlediğiniz söz sanatları, dörtlüğün anlatımına nasıl katkı sağlamaktadır? Gerekçelendirerek açıklayınız.",
+       "cevap": "Kişileştirme denize insan özelliği verir. Benzetme Ay'ı gözümüzde canlandırır. Böylece anlatım daha etkili olur.",
+       "anahtarlar": [
+        {
+         "ad": "Kişileştirme: insan özelliği, hareket",
+         "k": [
+          "insan",
+          "hareket kat",
+          "canlıymış"
+         ]
+        },
+        {
+         "ad": "Benzetme: gözümüzde canlanır",
+         "k": [
+          "gözümüz",
+          "gözünde",
+          "canlandır",
+          "hayal"
+         ]
+        },
+        {
+         "ad": "Anlatım: daha etkili, güzel",
+         "k": [
+          "etkili",
+          "güzel",
+          "duygu",
+          "güçlü",
+          "tekdüze"
+         ]
+        }
+       ],
+       "formul": "tamamlar",
+       "puan": 6
+      }
+     ]
+    },
+    {
+     "kazanim": "T.O.7.20",
+     "puan": 14,
+     "benzer": "m6",
+     "metin": [
+      "Geçen yıl Fidan Günü'ne şehrimizden 1200 kişi katıldı, bu yıl sen de gel!",
+      "Orman mühendisi Selim Kaya, “Bugün dikilen bir fidan, yıllarca toprağı korur.” diyor.",
+      "Kayıtlar pazar günü bitiyor. Yalnız 50 kişilik yer kaldı."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Metinde kullanılan iki ikna etme tekniğini belirleyerek bu tekniklerin kullanıldığı bölümleri yazınız.",
+       "cevap": "Toplumsal kanıt: “Geçen yıl Fidan Günü'ne şehrimizden 1200 kişi katıldı.” Otorite: “Orman mühendisi Selim Kaya …” (Kıtlık da olur: “Yalnız 50 kişilik yer kaldı.”)",
+       "anahtarlar": [
+        {
+         "ad": "1. tekniğin adı",
+         "k": [
+          "toplumsal kanıt",
+          "otorite",
+          "kıtlık"
+         ]
+        },
+        {
+         "ad": "2. tekniğin adı",
+         "sira": [
+          [
+           "toplumsal kanıt",
+           "otorite",
+           "kıtlık"
+          ],
+          [
+           "toplumsal kanıt",
+           "otorite",
+           "kıtlık"
+          ]
+         ]
+        },
+        {
+         "ad": "1. ifade",
+         "k": [
+          "1200",
+          "mühendis",
+          "selim",
+          "50 kişi",
+          "pazar gün"
+         ]
+        },
+        {
+         "ad": "2. ifade",
+         "sira": [
+          [
+           "1200",
+           "mühendis",
+           "selim",
+           "50 kişi",
+           "pazar gün"
+          ],
+          [
+           "1200",
+           "mühendis",
+           "selim",
+           "50 kişi",
+           "pazar gün"
+          ]
+         ]
+        }
+       ],
+       "formul": "bulyaz",
+       "puan": 8
+      },
+      {
+       "harf": "b",
+       "soru": "Belirlediğiniz ikna etme tekniklerinin birbiriyle ilişkisini ve metnin amacına katkısını açıklayınız.",
+       "cevap": "Bu teknikler birbirini tamamlar. Toplumsal kanıt merak, otorite güven uyandırır. Böylece okur Fidan Günü'ne katılmak ister.",
+       "anahtarlar": [
+        {
+         "ad": "İlişkisi: birbirini tamamlar",
+         "k": [
+          "tamamla",
+          "destekle"
+         ]
+        },
+        {
+         "ad": "Okurda ne uyandırır: merak, güven",
+         "k": [
+          "güven",
+          "merak",
+          "ilgi",
+          "acele",
+          "kaçırma"
+         ]
+        },
+        {
+         "ad": "Amaca katkısı: ikna",
+         "k": [
+          "ikna",
+          "kullanmak",
+          "özendir",
+          "tanıt",
+          "denemek",
+          "katılmak",
+          "deneme isteği",
+          "istek",
+          "bilgilendir"
+         ]
+        }
+       ],
+       "formul": "tamamlar",
+       "puan": 6
+      }
+     ]
+    },
+    {
+     "kazanim": "T.Y.7.1",
+     "puan": 24,
+     "benzer": "m7",
+     "metin": [
+      "Okulunuzun kantininde meyve satılmamaktadır. Teneffüslerde sağlıklı bir şey yemek istiyor ama bulamıyorsunuz. Kantinde meyve de satılmasını istiyor, isteğinizi okul müdürüne yazılı olarak iletmeye karar veriyorsunuz.",
+      "• Dilekçe   • E-posta   • Sosyal medya mesajı"
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "İsteğinizi iletmek için aşağıdaki yazışma araçlarından birini seçiniz ve seçiminizin nedenini yazınız.",
+       "cevap": "E-posta. Çünkü isteğimi okul müdürüne hızlı ve yazılı ulaştırır.",
+       "anahtarlar": [
+        {
+         "ad": "Seçim",
+         "k": [
+          "dilekçe",
+          "e-posta",
+          "eposta",
+          "e posta",
+          "sosyal medya",
+          "elektronik posta"
+         ]
+        },
+        {
+         "ad": "Neden",
+         "k": [
+          "resmî",
+          "hızlı",
+          "yazılı",
+          "kısa süre",
+          "hemen",
+          "çabuk",
+          "uygun"
+         ]
+        }
+       ],
+       "formul": "arac",
+       "puan": 6
+      },
+      {
+       "harf": "b",
+       "soru": "Seçtiğiniz araca uygun, 3-4 cümlelik bir metin yazınız. Metninizde duygu ve düşünceleriniz ile isteğinizin gerekçesine yer veriniz. Araca uygun selam, hitap ve bitiş ifadeleri kullanınız.",
+       "cevap": "Sayın Müdürüm, merhaba. Teneffüslerde sağlıklı bir şey yemek istiyorum ama kantinde meyve bulamadığım için üzülüyorum. Meyve bizi güçlü tutar. Kantinimizde meyve de satılmasını istiyorum. Saygılarımla. Elif Yılmaz, 7/A",
+       "anahtarlar": [
+        {
+         "ad": "Hitap",
+         "k": [
+          "sayın müdür",
+          "müdürüm",
+          "müdürlüğüne"
+         ]
+        },
+        {
+         "ad": "Duygu ve gerekçe",
+         "k": [
+          "üzül",
+          "çünkü",
+          "sağlık",
+          "seviyorum",
+          "bulam"
+         ]
+        },
+        {
+         "ad": "İstek: meyve satılması",
+         "k": [
+          "satılmas",
+          "satılsın",
+          "satmas",
+          "satabil",
+          "meyve olmas",
+          "meyve olsun",
+          "meyve iste",
+          "meyve kon"
+         ]
+        },
+        {
+         "ad": "Bitiş",
+         "k": [
+          "saygılar",
+          "saygıyla",
+          "arz eder",
+          "teşekkür"
+         ]
+        }
+       ],
+       "formul": "eposta",
+       "puan": 18
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

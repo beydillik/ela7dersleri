@@ -151,3 +151,12 @@ Kemal taslakta Fen u3k1 testini denedi: son 2 soru (metinli) hâlâ "sorunun kal
 - `yzYazdir`: `@page` A4; yazma alanı sayısal derste 5 mm kareli (`yzKareli()`; SVG çizgi, arka plan değil), diğerlerinde 10 mm aralıklı satır; yükseklik cevabın adım sayısı ve uzunluğundan. Soru sayfa sonunda bölünmez. Görsel metnin yanında 96 mm; viewBox genişliği > 380 ise altında 150 mm.
 - `yzSvgKagit(svg)`: koyu zemin için çizilmiş SVG'yi yazdırma sekmesinde beyaz kâğıda çevirir (yazı/çizgi koyu, geniş dolgu açık, küçük dolgu koyu; açık kutu üstündeki parçaya dokunmaz). Yalnız prova kâğıdı ve anahtarında; öbür çalışma kâğıtları (Hatırla, MEB, Konu Tekrarı, Kuark) koyu zeminli kaldı.
 - Bilinen: bil1 Hatırla'da `tekrar` yok, o bölümün çalışma kâğıdı "basılacak soru yok" der.
+
+## Yazılıya Hazırlık · Türkçe 2. yazılı, ülke geneli ortak (31 Aralık 2026; skill'e taşınacak)
+- `tr1` d1y2 (`#yazili2`, 5 Ocak 2027 10.30, 40 dk): kapsam MEB "Ülke Geneli 1. Dönem 2. Ortak Yazılı Sınavlar Kılavuzu" (25 Aralık 2026) Ek-1: T.O.7.4, 7.8, 7.15, 7.18, 7.19, 7.20, T.Y.7.1, her birinden 1 soru; puanlar 1×10, 2×12, 3×14, 1×24 (hangi soru kaç puan, yazmıyor). Senaryo yok; `senaryo: "Ülke geneli ortak sınav"`, kapsam cümlesi **`kapsamNot`** ile (doluysa "MEB örneğindeki …" notunun yerine geçer).
+- Sorular: MEB "Yazılıya Hazırlanıyorum" (7 soru = 7 konu, hepsi var), 7 benzer, 7 Hece'nin cevabı, 1 prova. 5. soruda şiirin tamamı yok (telif): dört mısra alıntı, tamamı MEB dosyasında s. 4.
+- **`alt: ["silüeti", …]`** (soru): metinde altı çizili kelime (ekran, prova, kâğıtlar). **`metinDinle: true`** (yazılı verisi): soru metninin altında Dinle (provada yok). `tts.say` uzun metni cümle cümle okur.
+- **Anahtar kökünde `^`** = kelime başı: `"^arı"` "onların" içinde bulunmaz (`yzKok` = `kok_bul`). "İstek" anahtarında sorunun kelimesi (kütüphane, park yeri) tek başına kök olmasın; "açık olmas-", "yapılmas-" gibi istek kökü yaz.
+- Hazır kalıp: "Birbirini tamamlar. Biri …, öbürü … . Böylece anlatım daha etkili olur." (ikna sorusunda sonu "Böylece okur … ister."): 1b, 5b, 6b.
+- Animasyon `araclar/izle/tr1/d1y2.py`: 12 bölüm, sahne içi robot **Hece** (ders.json `bot.svg`'den; `id='hece'`). Türkçede Pisi kullanma. Yazı tipi değişince kayan vurgu yerine metin içi `<tspan>` (`im()`). `uret.py` yalnız yazılı animasyonu olan derse "Animasyonlar" düğmesi eklemez.
+- İkinci yazılı eklenince ders.json `yazili` öğelerine `hash` ve `dugme` yaz (`#yazili`, `#yazili2`).

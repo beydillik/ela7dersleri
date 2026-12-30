@@ -62,3 +62,13 @@ def h_taslak():
          + kutu(324, 14, 100, 92, C["mor"]) + yazi(374, 38, "SONUÇ", 14, C["mor"], 800) + yazi(374, 62, "toparla:", 11, C["yazi"], 600) + yazi(374, 78, "Sonuç olarak…", 11, C["yazi"], 600)
          + yazi(220, 132, "Önce 3 satır taslak, sonra her bölüme 1–2 cümle.", 12, C["soluk"], 600))
     return svg(440, 144, s, "Giriş, gelişme ve sonuç taslağı")
+
+
+def h_liste(baslik, satirlar, etiket):
+    """Başlık + (ad, ipucu) satırları: 2. yazılı konu kartları (d1y2)."""
+    R = [C["altin"], C["mavi"], C["yesil"], C["mor"]]
+    ic = yazi(170, 24, baslik, 15, C["yazi"], 800)
+    for i, (a, b) in enumerate(satirlar):
+        y = 36 + i * 42
+        ic += kutu(10, y, 320, 36, R[i]) + yazi(22, y + 23, a, 13, R[i], 800, "start") + yazi(322, y + 23, b, 12, C["yazi"], 600, "end")
+    return svg(340, 42 + len(satirlar) * 42, ic, etiket)

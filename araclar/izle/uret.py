@@ -128,7 +128,7 @@ def main():
         open(yol, "w", encoding="utf-8").write(json.dumps(d, ensure_ascii=False, indent=ind, separators=None if ind else (",", ":")) + "\n")
     # ders.json "animasyon": true → başlıkta 🎬 Animasyonlar düğmesi (Hızlı Tekrar listesi). Biçim bozulmasın diye satır olarak eklenir.
     dj = os.path.join(KOK, "public", kod, "ders.json"); t = open(dj, encoding="utf-8").read()
-    if '"animasyon"' not in t:
+    if '"animasyon"' not in t and any(ind for *_, ind in yaz):   # yalnız yazılı animasyonu (yazili: True) varsa düğme eklenmez: liste boş olurdu
         t2 = re.sub(r'(\n "donem": [^\n]*,\n)', r'\1 "animasyon": true,\n', t, count=1)
         if t2 != t and json.loads(t2).get("animasyon") is True: open(dj, "w", encoding="utf-8").write(t2); print("ders.json: animasyon: true eklendi")
         else: print("UYARI: ders.json'a \"animasyon\": true elle eklenmeli")
