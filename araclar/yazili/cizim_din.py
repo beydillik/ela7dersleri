@@ -75,3 +75,43 @@ def tablo_ayetler():
         y = 8 + i * 58
         s += kutu(8, y, 252, 52, C["soluk"], .06, 4) + sol(14, y + 21, a, 11) + sol(14, y + 41, b, 11) + kutu(260, y, 72, 52, C["altin"], .12, 4) + yazi(296, y + 31, f"{i + 1}. ?", 13, C["altin"], 800)
     return svg(340, 300, s, "Altı çizili ifadeleri olan beş ayet ve yanlarında boş kutucuklar")
+
+
+def h_hac():
+    """Hac ve umre: 3 farz, umre sırası, yerler (d1y2)."""
+    s = yazi(170, 22, "HACCIN 3 FARZI", 13, C["altin"], 800)
+    for i, a in enumerate(("ihram", "Arafat vakfesi", "tavaf")):
+        x, w = (10, 80, 1)[0] + (0, 90, 220)[i], (80, 120, 100)[i]
+        s += kutu(x, 30, w, 34, C["altin"]) + yazi(x + w / 2, 52, a, 13, C["altin"], 800)
+    s += yazi(170, 86, "UMREDE YAPILANLAR", 13, C["yesil"], 800)
+    for i, a in enumerate(("ihram", "tavaf", "say", "tıraş")):
+        s += kutu(10 + i * 81, 94, 74, 34, C["yesil"]) + yazi(47 + i * 81, 116, a, 13, C["yesil"], 800)
+    for i, (a, b, r) in enumerate((("Arafat, Müzdelife", "vakfe: beklemek", C["mavi"]), ("Mina", "şeytan taşlama, kurban", C["mor"]), ("Safa ile Merve", "say: 7 kez", C["yesil"]))):
+        y = 140 + i * 40
+        s += kutu(10, y, 320, 34, r, .08) + sol(20, y + 22, a, 13, r, 800) + yazi(322, y + 22, b, 12, C["yazi"], 600, "end")
+    return svg(340, 264, s, "Haccın üç farzı, umrede yapılanlar ve hac yerleri")
+
+
+def h_ikili(baslik, satirlar, etiket):
+    """Başlık + (ad, karşılığı) satırları."""
+    R = [C["altin"], C["mavi"], C["yesil"], C["mor"]]
+    s = yazi(170, 24, baslik, 14, C["yazi"], 800)
+    for i, (a, b) in enumerate(satirlar):
+        y = 36 + i * 42
+        s += kutu(10, y, 320, 36, R[i]) + sol(20, y + 23, a, 13, R[i], 800) + yazi(322, y + 23, b, 12, C["yazi"], 600, "end")
+    return svg(340, 42 + len(satirlar) * 42, s, etiket)
+
+
+def tablo_hac():
+    """MEB 2. yazılı 6. soru: boş işaretleme tablosu (9 sütun, 5 satır)."""
+    S = ["İhram", "Say", "Tavaf", "Şaft (şavt)", "Arafat", "Kurban kesme", "Şeytan taşlama", "Müzdelife", "Vakfe"]
+    R = [["1. Haccın", "farzlarıdır."], ["2. Umrede", "yapılanlardır."], ["3. Vakfe yapılan", "yerlerdir."], ["4. Mina'da", "yapılanlardır."], ["5. Kâbe'nin etrafında", "dönüş vardır."]]
+    x0, g, y0, h = 124, 23.6, 112, 38
+    s = sol(12, 100, "AÇIKLAMALAR", 11, C["altin"], 800)
+    for i, a in enumerate(S):
+        x = x0 + i * g
+        s += kutu(round(x, 1), 6, g, y0 - 6, C["altin"], .1, 0) + f"<text transform='translate({x + g / 2 + 4:.1f} {y0 - 6}) rotate(-90)' font-size='11.5' font-weight='700' fill='{C['altin']}'>{a}</text>"
+    for j, (a, b) in enumerate(R):
+        y = y0 + j * h
+        s += kutu(4, y, x0 - 4, h, C["soluk"], .06, 0) + sol(9, y + 16, a, 10.5) + sol(9, y + 30, b, 10.5) + "".join(kutu(round(x0 + i * g, 1), y, g, h, C["soluk"], .03, 0) for i in range(9))
+    return svg(340, y0 + 5 * h + 6, s, "Hac ve umre işaretleme tablosu: beş açıklama satırı, dokuz sütun: ihram, say, tavaf, şavt, Arafat, kurban kesme, şeytan taşlama, Müzdelife, vakfe")

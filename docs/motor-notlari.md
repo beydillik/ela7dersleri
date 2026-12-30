@@ -160,3 +160,10 @@ Kemal taslakta Fen u3k1 testini denedi: son 2 soru (metinli) hâlâ "sorunun kal
 - Hazır kalıp: "Birbirini tamamlar. Biri …, öbürü … . Böylece anlatım daha etkili olur." (ikna sorusunda sonu "Böylece okur … ister."): 1b, 5b, 6b.
 - Animasyon `araclar/izle/tr1/d1y2.py`: 12 bölüm, sahne içi robot **Hece** (ders.json `bot.svg`'den; `id='hece'`). Türkçede Pisi kullanma. Yazı tipi değişince kayan vurgu yerine metin içi `<tspan>` (`im()`). `uret.py` yalnız yazılı animasyonu olan derse "Animasyonlar" düğmesi eklemez.
 - İkinci yazılı eklenince ders.json `yazili` öğelerine `hash` ve `dugme` yaz (`#yazili`, `#yazili2`).
+
+## Yazılıya Hazırlık · Din Kültürü 2. yazılı, Senaryo 5 (31 Aralık 2026; skill'e taşınacak)
+- `din1` d1y2 (`#yazili2`, 6 Ocak 2027): 7.1.3 ×2, 7.2.1, 7.2.2, 7.2.3 ×2. MEB'in 13 sorusundan 4–10 (7 soru) + Ek Soru 1 (kitap s. 35 "İnanıyorum Çünkü"; 7.1.3'ten sınavda 2 soru, MEB'de 1), 5 benzer, 7 Lekle'nin cevabı, 1 prova. ★★★ 4, 5, 7, 8, 10 · ★★ 6, 9, Ek 1.
+- Hazır cümleler: 7.1.3 için d1y1'deki 5 Hazır Cümle; 7.2.3 için 4 Hazır Cümle (paylaşma, akraba ve komşu, ikram, birlik).
+- **"Kaç tane" isteyen soruda anahtar:** sıra anahtarına ayırıcı grubu koy (`SIRA("2. çıkarım", CK, SEP, CK)`; SEP = nokta, satır, virgül). Yoksa "akraba ve komşu" tek çıkarımken iki sayılır. Soru yazdıran maddede ayırıcı "?" ya da nokta.
+- "et için" kökü "ibadet için" içinde bulunur: `^et için`. "göster" kökü kıssadaki "teslimiyet gösterdi"yi de sayar: "gösterir", "gösteriyor".
+- Animasyon `araclar/izle/din1/d1y2.py`: 10 bölüm, sahne içi robot **Lekle**. Peygamber ve melek çizilmez; kıssa sözle ve kurbanlıkla. Kâbe, tepe, çadır, zemzem ve hurma çizimleri orada.

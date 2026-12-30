@@ -1,0 +1,3451 @@
+{
+ "id": "d1y2",
+ "baslik": "1. Dönem 2. Yazılı",
+ "ders": "Din Kültürü ve Ahlak Bilgisi",
+ "senaryo": "Senaryo 5",
+ "sure": 40,
+ "tarih": "2027-01-06",
+ "anim": "d1y2",
+ "metinDinle": true,
+ "dagilim": {
+  "DKAB.7.1.3": 2,
+  "DKAB.7.2.1": 1,
+  "DKAB.7.2.2": 1,
+  "DKAB.7.2.3": 2
+ },
+ "kazanimAd": "konu",
+ "mebToplam": 13,
+ "mebHaric": [
+  {
+   "no": 1,
+   "kazanim": "DKAB.7.1.1",
+   "ad": "Melekleri sınıflandırabilme"
+  },
+  {
+   "no": 2,
+   "kazanim": "DKAB.7.1.2",
+   "ad": "Ahiret hayatının aşamalarını çözümleyebilme"
+  },
+  {
+   "no": 3,
+   "kazanim": "DKAB.7.1.2",
+   "ad": "Ahiret hayatının aşamalarını çözümleyebilme"
+  },
+  {
+   "no": 11,
+   "kazanim": "DKAB.7.2.4",
+   "ad": "Kâfirun suresini ve anlamını yorumlayabilme"
+  },
+  {
+   "no": 12,
+   "kazanim": "DKAB.7.3.1",
+   "ad": "Din anlayışındaki yorum farklılıkları"
+  },
+  {
+   "no": 13,
+   "kazanim": "DKAB.7.3.1",
+   "ad": "Din anlayışındaki yorum farklılıkları"
+  }
+ ],
+ "giris": "Okulun seçtiği senaryoda <b>6 soru</b> var: melek ve ahiret inancının kazandırdıkları 2, hac ve umre 1, kurban 1, hac ve kurbanın kültürümüze yansımaları 2. İlk konuyu <b>1. yazılıdan biliyorsun</b>: aynı 5 Hazır Cümle yine işine yarar. Cevaplar kısa: çoğunda <b>1–3 cümle</b> yeter. <b>Hiçbir soruyu boş bırakma</b>: bildiğin bir parçayı yaz.",
+ "soruGiris": "Bunlar <b>MEB'in yazılıya hazırlık soruları</b>. Yazılıda sorular farklı olabilir ama <b>konular aynı</b>. Önce <b>★★★</b> olanları yap. Metin uzunsa 🔊 ile dinleyebilirsin.",
+ "kapsamDisi": [
+  "Meleklerin adları ve görevleri (1. yazılıda vardı)",
+  "Ahiret hayatının aşamaları; ömür ve ecel",
+  "Kâfirun suresi",
+  "Din anlayışındaki yorum farklılıkları, mezhepler (3. ünite)"
+ ],
+ "puanNotu": "Puanlar tahminidir: okul soruların puanını farklı dağıtabilir. Provada senaryodaki gibi 6 soru var, toplam 100 puan.",
+ "kaynakNotu": "Kapsam: okulun seçtiği Senaryo 5. Sorular: MEB “Yazılıya Hazırlanıyorum” Din Kültürü ve Ahlak Bilgisi 7, 1. Dönem 2. Yazılı; metinler olduğu gibi, 5. ve 6. sorunun tabloları madde madde soruldu, 9. sorunun kökü tabloya göre kısaltıldı (tablodaki “Şaft”ın kitaptaki yazılışı “şavt”). Ayet ve hadisler MEB dosyası ve ders kitabındaki mealle verildi. Ek Soru 1 ders kitabının 35. sayfasındaki etkinlikten; benzer sorular ve prova bizim yazdıklarımız.",
+ "kazanimlar": [
+  {
+   "kod": "DKAB.7.1.3",
+   "ad": "Melek ve ahiret inancının insana kazandırdıkları konusunda analitik düşünebilme",
+   "kisa": "İnancın İnsana Kazandırdıkları",
+   "soru": 2,
+   "renk": "#c2410c",
+   "konular": [
+    "u1k5"
+   ],
+   "sayfa": "s. 32, 34, 35",
+   "anim": [
+    0,
+    1
+   ],
+   "svg": "<svg viewBox='0 0 440 184' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Melek ve ahiret inancı, bilmek ve davranış: beş hazır cümle' font-family='Nunito, sans-serif'><rect x='14' y='10' width='160' height='28' rx='8' fill='#6fb3ff' fill-opacity='0.14' stroke='#6fb3ff' stroke-width='2'/><text x='94' y='29' text-anchor='middle' font-size='12' font-weight='800' fill='#6fb3ff'>Yazılıyor</text><line x1='178' y1='24' x2='206' y2='24' stroke='#a3abc6' stroke-width='2.5' stroke-linecap='round'/><polygon points='206,24 198.8,27.5 198.8,20.5' fill='#a3abc6'/><rect x='210' y='10' width='216' height='28' rx='8' fill='#6fb3ff' fill-opacity='0.08' stroke='#6fb3ff' stroke-width='2'/><text x='318' y='29' text-anchor='middle' font-size='12' font-weight='700' fill='#f5f6fa'>sorumlu olurum</text><rect x='14' y='44' width='160' height='28' rx='8' fill='#f2c14e' fill-opacity='0.14' stroke='#f2c14e' stroke-width='2'/><text x='94' y='63' text-anchor='middle' font-size='12' font-weight='800' fill='#f2c14e'>Hesap var</text><line x1='178' y1='58' x2='206' y2='58' stroke='#a3abc6' stroke-width='2.5' stroke-linecap='round'/><polygon points='206,58 198.8,61.5 198.8,54.5' fill='#a3abc6'/><rect x='210' y='44' width='216' height='28' rx='8' fill='#f2c14e' fill-opacity='0.08' stroke='#f2c14e' stroke-width='2'/><text x='318' y='63' text-anchor='middle' font-size='12' font-weight='700' fill='#f5f6fa'>kötülükten uzak dururum</text><rect x='14' y='78' width='160' height='28' rx='8' fill='#b197fc' fill-opacity='0.14' stroke='#b197fc' stroke-width='2'/><text x='94' y='97' text-anchor='middle' font-size='12' font-weight='800' fill='#b197fc'>Kimse görmese de</text><line x1='178' y1='92' x2='206' y2='92' stroke='#a3abc6' stroke-width='2.5' stroke-linecap='round'/><polygon points='206,92 198.8,95.5 198.8,88.5' fill='#a3abc6'/><rect x='210' y='78' width='216' height='28' rx='8' fill='#b197fc' fill-opacity='0.08' stroke='#b197fc' stroke-width='2'/><text x='318' y='97' text-anchor='middle' font-size='12' font-weight='700' fill='#f5f6fa'>vicdanlı davranırım</text><rect x='14' y='112' width='160' height='28' rx='8' fill='#5fd08f' fill-opacity='0.14' stroke='#5fd08f' stroke-width='2'/><text x='94' y='131' text-anchor='middle' font-size='12' font-weight='800' fill='#5fd08f'>Dünya imtihan</text><line x1='178' y1='126' x2='206' y2='126' stroke='#a3abc6' stroke-width='2.5' stroke-linecap='round'/><polygon points='206,126 198.8,129.5 198.8,122.5' fill='#a3abc6'/><rect x='210' y='112' width='216' height='28' rx='8' fill='#5fd08f' fill-opacity='0.08' stroke='#5fd08f' stroke-width='2'/><text x='318' y='131' text-anchor='middle' font-size='12' font-weight='700' fill='#f5f6fa'>pes etmem, sabrederim</text><rect x='14' y='146' width='160' height='28' rx='8' fill='#6fb3ff' fill-opacity='0.14' stroke='#6fb3ff' stroke-width='2'/><text x='94' y='165' text-anchor='middle' font-size='12' font-weight='800' fill='#6fb3ff'>Karşılığı var</text><line x1='178' y1='160' x2='206' y2='160' stroke='#a3abc6' stroke-width='2.5' stroke-linecap='round'/><polygon points='206,160 198.8,163.5 198.8,156.5' fill='#a3abc6'/><rect x='210' y='146' width='216' height='28' rx='8' fill='#6fb3ff' fill-opacity='0.08' stroke='#6fb3ff' stroke-width='2'/><text x='318' y='165' text-anchor='middle' font-size='12' font-weight='700' fill='#f5f6fa'>iyilik yaparım</text></svg>",
+   "maddeler": [
+    "<b>1:</b> Yaptıklarımın <b>yazıldığını</b> bilirim, <b>sorumlu davranırım</b>. (s. 34)",
+    "<b>2:</b> Ahirette <b>hesap</b> vereceğimi bilirim, <b>kötülükten uzak dururum</b>. (s. 34, 35)",
+    "<b>3:</b> <b>Kimse görmese de</b> yazıldığını bilirim, <b>vicdanlı davranırım</b>. (s. 34, 1. yazılıdan)",
+    "<b>4:</b> Dünyanın <b>imtihan</b> olduğunu bilirim, zorlukta <b>sabrederim</b>. (s. 34)",
+    "<b>5:</b> Güzel davranışın <b>karşılığını</b> ahirette göreceğimi bilirim, <b>iyilik yaparım</b>. (s. 34)",
+    "Hadisteki davranışlar: <b>komşusunu rahatsız etmez, misafirine ikram eder, güzel konuşur</b>. (s. 32, MEB soru 4)",
+    "<b>Takılırsan bunu yaz:</b> hadisteki davranışı yaz, yanına “<b>çünkü</b> hesap vereceğini bilir” ekle."
+   ],
+   "kelimeler": [
+    "yazılıyor → sorumlu",
+    "hesap → kötülükten uzak",
+    "imtihan → sabır",
+    "karşılığı var → iyilik",
+    "değerler: dürüstlük, sorumluluk, yardımseverlik, adalet"
+   ],
+   "hatalar": [
+    {
+     "yanlis": "Yalnız “Sorumlu olur.” yazıp nedenini unutmak.",
+     "dogru": "Nedenini ekle: “… çünkü yaptıklarının yazıldığını bilir.”"
+    },
+    {
+     "yanlis": "Üç tane isteyen soruya bir tane yazmak.",
+     "dogru": "Say: komşu, misafir, güzel söz. Üç tane oldu."
+    }
+   ],
+   "tekrar": [
+    {
+     "c": "Yaptıklarının {yazıldığını|unutulduğunu} bilen insan sorumlu davranır.",
+     "s": "s. 34"
+    },
+    {
+     "c": "Ahirete inanan insan {hesap vereceğini|hiç sorulmayacağını} bilir.",
+     "s": "s. 35"
+    },
+    {
+     "c": "Dünyanın {imtihan|oyun} yeri olduğunu bilen, zorlukta sabreder.",
+     "s": "s. 34"
+    },
+    {
+     "c": "Ahirete inanan kişi komşusunu {rahatsız etmez|rahatsız eder}.",
+     "s": "s. 32"
+    },
+    {
+     "c": "Kazancı yazınca {çünkü|belki} ile nedenini eklerim.",
+     "s": "cevap kalıbı"
+    }
+   ]
+  },
+  {
+   "kod": "DKAB.7.2.1",
+   "ad": "Hac ve umre ibadetlerini çözümleyebilme",
+   "kisa": "Hac ve Umre",
+   "soru": 1,
+   "renk": "#1a7f86",
+   "konular": [
+    "u2k1",
+    "u2k2",
+    "u2k3"
+   ],
+   "sayfa": "s. 51–53, 56, 58",
+   "anim": [
+    2,
+    3,
+    4
+   ],
+   "svg": "<svg viewBox='0 0 340 264' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Haccın üç farzı, umrede yapılanlar ve hac yerleri' font-family='Nunito, sans-serif'><text x='170' y='22' text-anchor='middle' font-size='13' font-weight='800' fill='#f2c14e'>HACCIN 3 FARZI</text><rect x='10' y='30' width='80' height='34' rx='10' fill='#f2c14e' fill-opacity='0.14' stroke='#f2c14e' stroke-width='2'/><text x='50.0' y='52' text-anchor='middle' font-size='13' font-weight='800' fill='#f2c14e'>ihram</text><rect x='100' y='30' width='120' height='34' rx='10' fill='#f2c14e' fill-opacity='0.14' stroke='#f2c14e' stroke-width='2'/><text x='160.0' y='52' text-anchor='middle' font-size='13' font-weight='800' fill='#f2c14e'>Arafat vakfesi</text><rect x='230' y='30' width='100' height='34' rx='10' fill='#f2c14e' fill-opacity='0.14' stroke='#f2c14e' stroke-width='2'/><text x='280.0' y='52' text-anchor='middle' font-size='13' font-weight='800' fill='#f2c14e'>tavaf</text><text x='170' y='86' text-anchor='middle' font-size='13' font-weight='800' fill='#5fd08f'>UMREDE YAPILANLAR</text><rect x='10' y='94' width='74' height='34' rx='10' fill='#5fd08f' fill-opacity='0.14' stroke='#5fd08f' stroke-width='2'/><text x='47' y='116' text-anchor='middle' font-size='13' font-weight='800' fill='#5fd08f'>ihram</text><rect x='91' y='94' width='74' height='34' rx='10' fill='#5fd08f' fill-opacity='0.14' stroke='#5fd08f' stroke-width='2'/><text x='128' y='116' text-anchor='middle' font-size='13' font-weight='800' fill='#5fd08f'>tavaf</text><rect x='172' y='94' width='74' height='34' rx='10' fill='#5fd08f' fill-opacity='0.14' stroke='#5fd08f' stroke-width='2'/><text x='209' y='116' text-anchor='middle' font-size='13' font-weight='800' fill='#5fd08f'>say</text><rect x='253' y='94' width='74' height='34' rx='10' fill='#5fd08f' fill-opacity='0.14' stroke='#5fd08f' stroke-width='2'/><text x='290' y='116' text-anchor='middle' font-size='13' font-weight='800' fill='#5fd08f'>tıraş</text><rect x='10' y='140' width='320' height='34' rx='10' fill='#6fb3ff' fill-opacity='0.08' stroke='#6fb3ff' stroke-width='2'/><text x='20' y='162' font-size='13' font-weight='800' fill='#6fb3ff' font-family='inherit'>Arafat, Müzdelife</text><text x='322' y='162' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>vakfe: beklemek</text><rect x='10' y='180' width='320' height='34' rx='10' fill='#b197fc' fill-opacity='0.08' stroke='#b197fc' stroke-width='2'/><text x='20' y='202' font-size='13' font-weight='800' fill='#b197fc' font-family='inherit'>Mina</text><text x='322' y='202' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>şeytan taşlama, kurban</text><rect x='10' y='220' width='320' height='34' rx='10' fill='#5fd08f' fill-opacity='0.08' stroke='#5fd08f' stroke-width='2'/><text x='20' y='242' font-size='13' font-weight='800' fill='#5fd08f' font-family='inherit'>Safa ile Merve</text><text x='322' y='242' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>say: 7 kez</text></svg>",
+   "maddeler": [
+    "<b>Haccın 3 farzı:</b> <b>ihrama girmek</b>, <b>Arafat'ta vakfe</b>, <b>Kâbe'yi tavaf</b>. (s. 56)",
+    "<b>Tavaf:</b> Kâbe'nin etrafında 7 kez dönmek. Bir tura <b>şavt</b> denir. (s. 52)",
+    "<b>Say:</b> <b>Safa ile Merve</b> arasında 7 kez gidip gelmek. (s. 52)",
+    "<b>Vakfe:</b> beklemek. Yerleri: <b>Arafat</b> ve <b>Müzdelife</b>. (s. 52)",
+    "<b>Mina:</b> şeytan taşlanır, kurban kesilir. (s. 53)",
+    "<b>Umre:</b> ihram → tavaf → say → tıraş. Arafat'a gidilmez. Hac günleri dışında yıl boyunca yapılır. Hac farz, umre sünnettir. (s. 51, 58)",
+    "<b>Takılırsan bunu yaz:</b> soruda “dönmek” varsa tavaf, “Safa” varsa say, “beklemek” varsa vakfe."
+   ],
+   "kelimeler": [
+    "3 farz: ihram, Arafat vakfesi, tavaf",
+    "tavaf: dönmek, tur = şavt",
+    "say: Safa–Merve",
+    "vakfe: beklemek",
+    "Mina: şeytan taşlama, kurban",
+    "umre: ihram, tavaf, say"
+   ],
+   "hatalar": [
+    {
+     "yanlis": "“Umrede Arafat'ta vakfe yapılır.”",
+     "dogru": "Vakfe yalnız hacda var. Umrede ihram, tavaf, say."
+    },
+    {
+     "yanlis": "“Say, haccın farzıdır.”",
+     "dogru": "Say vaciptir. Farzlar: ihram, Arafat vakfesi, tavaf."
+    },
+    {
+     "yanlis": "Tavaf ile say ibadetini karıştırmak.",
+     "dogru": "Tavaf Kâbe'nin çevresinde dönmek, say iki tepe arasında yürümek."
+    }
+   ],
+   "tekrar": [
+    {
+     "c": "Kâbe'nin etrafında yedi kez dönmek: {tavaf|say}",
+     "s": "s. 52"
+    },
+    {
+     "c": "Tavafta bir tura {şavt|mikat} denir.",
+     "s": "s. 52"
+    },
+    {
+     "c": "Safa ile Merve arasında gidip gelmek: {say|vakfe}",
+     "s": "s. 52"
+    },
+    {
+     "c": "Vakfe, {beklemek|koşmak} demektir.",
+     "s": "s. 52"
+    },
+    {
+     "c": "Haccın farzları: ihram, tavaf ve {Arafat'ta vakfe|say}.",
+     "s": "s. 56"
+    },
+    {
+     "c": "Şeytan taşlama {Mina'da|Arafat'ta} yapılır.",
+     "s": "s. 53"
+    },
+    {
+     "c": "Umrede ihram, tavaf ve {say|vakfe} vardır.",
+     "s": "s. 58"
+    }
+   ]
+  },
+  {
+   "kod": "DKAB.7.2.2",
+   "ad": "Kurban ibadetini yapılandırabilme",
+   "kisa": "Kurban İbadeti",
+   "soru": 1,
+   "renk": "#2f9e44",
+   "konular": [
+    "u2k4"
+   ],
+   "sayfa": "s. 61, 62, 64",
+   "anim": [
+    5,
+    6
+   ],
+   "svg": "<svg viewBox='0 0 340 210' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Kurban ibadeti' font-family='Nunito, sans-serif'><text x='170' y='24' text-anchor='middle' font-size='14' font-weight='800' fill='#f5f6fa'>KURBAN</text><rect x='10' y='36' width='320' height='36' rx='10' fill='#f2c14e' fill-opacity='0.14' stroke='#f2c14e' stroke-width='2'/><text x='20' y='59' font-size='13' font-weight='800' fill='#f2c14e' font-family='inherit'>Kıssa</text><text x='322' y='59' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>emre teslim oldular</text><rect x='10' y='78' width='320' height='36' rx='10' fill='#6fb3ff' fill-opacity='0.14' stroke='#6fb3ff' stroke-width='2'/><text x='20' y='101' font-size='13' font-weight='800' fill='#6fb3ff' font-family='inherit'>Niçin?</text><text x='322' y='101' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>Allah'ın rızası</text><rect x='10' y='120' width='320' height='36' rx='10' fill='#5fd08f' fill-opacity='0.14' stroke='#5fd08f' stroke-width='2'/><text x='20' y='143' font-size='13' font-weight='800' fill='#5fd08f' font-family='inherit'>Ayet</text><text x='322' y='143' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>et değil, takva ulaşır</text><rect x='10' y='162' width='320' height='36' rx='10' fill='#b197fc' fill-opacity='0.14' stroke='#b197fc' stroke-width='2'/><text x='20' y='185' font-size='13' font-weight='800' fill='#b197fc' font-family='inherit'>Et</text><text x='322' y='185' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>üçe bölünür</text></svg>",
+   "maddeler": [
+    "<b>Kıssa:</b> Hz. İbrahim ve Hz. İsmail Allah'ın emrine <b>teslim oldular</b>. Allah onlara bir kurbanlık gönderdi. (s. 61)",
+    "<b>Bağı:</b> Müslümanlar kurban keserken bu olayı hatırlar, <b>Allah'a bağlılıklarını</b> gösterir. (s. 62)",
+    "<b>Niçin kesilir?</b> Et ve kan için değil, <b>Allah'ın rızasını</b> kazanmak için. (s. 64, MEB soru 8)",
+    "<b>Takva:</b> Allah'a karşı gelmekten sakınmak. Ayete göre Allah'a ulaşan <b>takvadır</b>. (s. 62)",
+    "Hz. Peygamber etin <b>üçe</b> bölünmesini tavsiye etmiştir: ihtiyaç sahipleri, akraba ve komşular, aile. (s. 64)",
+    "<b>Takılırsan bunu yaz:</b> “Allah'ın rızasını kazanmak ve O'na bağlılığını göstermek için.”"
+   ],
+   "kelimeler": [
+    "teslimiyet",
+    "Allah'ın rızası",
+    "bağlılık",
+    "takva",
+    "et üçe bölünür"
+   ],
+   "hatalar": [
+    {
+     "yanlis": "“Kurban, et dağıtmak için kesilir.”",
+     "dogru": "Asıl amaç Allah'ın rızası. Et dağıtmak onun güzel bir sonucu."
+    },
+    {
+     "yanlis": "Kıssayı baştan sona anlatmak.",
+     "dogru": "Bağını yaz: onlar teslim oldu, Müslümanlar bağlılığını gösterir."
+    }
+   ],
+   "tekrar": [
+    {
+     "c": "Hz. İbrahim ve Hz. İsmail Allah'ın emrine {teslim oldular|karşı çıktılar}.",
+     "s": "s. 61"
+    },
+    {
+     "c": "Kurban, Allah'ın {rızasını|malını} kazanmak için kesilir.",
+     "s": "s. 64"
+    },
+    {
+     "c": "Ayete göre Allah'a ulaşan {takvadır|ettir}.",
+     "s": "s. 62"
+    },
+    {
+     "c": "Kurban kesen kişi Allah'a {bağlılığını|gücünü} gösterir.",
+     "s": "s. 62"
+    },
+    {
+     "c": "Kurban etinin {üçe|ona} bölünmesi tavsiye edilir.",
+     "s": "s. 64"
+    }
+   ]
+  },
+  {
+   "kod": "DKAB.7.2.3",
+   "ad": "Hac ve kurban ibadetinin kültürümüze yansımalarını müşahede edebilme",
+   "kisa": "Kültürümüze Yansımaları",
+   "soru": 2,
+   "renk": "#7048e8",
+   "konular": [
+    "u2k5"
+   ],
+   "sayfa": "s. 69–72",
+   "anim": [
+    7,
+    8,
+    9
+   ],
+   "svg": "<svg viewBox='0 0 340 210' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Hac ve kurbanın kültürümüze katkıları' font-family='Nunito, sans-serif'><text x='170' y='24' text-anchor='middle' font-size='14' font-weight='800' fill='#f5f6fa'>KÜLTÜRÜMÜZE KATKISI</text><rect x='10' y='36' width='320' height='36' rx='10' fill='#f2c14e' fill-opacity='0.14' stroke='#f2c14e' stroke-width='2'/><text x='20' y='59' font-size='13' font-weight='800' fill='#f2c14e' font-family='inherit'>Et dağıtmak</text><text x='322' y='59' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>paylaşma, yardımlaşma</text><rect x='10' y='78' width='320' height='36' rx='10' fill='#6fb3ff' fill-opacity='0.14' stroke='#6fb3ff' stroke-width='2'/><text x='20' y='101' font-size='13' font-weight='800' fill='#6fb3ff' font-family='inherit'>Ziyaret</text><text x='322' y='101' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>akrabalık, komşuluk</text><rect x='10' y='120' width='320' height='36' rx='10' fill='#5fd08f' fill-opacity='0.14' stroke='#5fd08f' stroke-width='2'/><text x='20' y='143' font-size='13' font-weight='800' fill='#5fd08f' font-family='inherit'>Zemzem, hurma</text><text x='322' y='143' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>ikram, misafirperverlik</text><rect x='10' y='162' width='320' height='36' rx='10' fill='#b197fc' fill-opacity='0.14' stroke='#b197fc' stroke-width='2'/><text x='20' y='185' font-size='13' font-weight='800' fill='#b197fc' font-family='inherit'>Bayramlaşma</text><text x='322' y='185' text-anchor='end' font-size='12' font-weight='600' fill='#f5f6fa'>birlik ve beraberlik</text></svg>",
+   "maddeler": [
+    "<b>Hac gelenekleri:</b> helalleşme, <b>hacı uğurlama</b>, hacı kapısı, <b>hacı ziyareti</b>, zemzem ve hurma ikramı. (s. 69)",
+    "<b>Kurban gelenekleri:</b> <b>bayram hazırlığı</b>, bayram namazı, <b>bayram ziyareti</b>, çocuklara harçlık ve şeker, <b>et dağıtma</b>. (s. 70, 71)",
+    "<b>4 Hazır Cümle:</b> <b>Paylaşma ve yardımlaşma</b> artar. <b>Akraba ve komşu ilişkileri</b> güçlenir. <b>Misafire ikram</b> geleneği sürer. <b>Birlik ve beraberlik</b> oluşur. (MEB soru 10)",
+    "“Soru yazınız” derse: geleneği al, <b>nasıl, niçin, kime</b> ekle, soru işareti koy: “Hacılar niçin ziyaret edilir?” (s. 68, MEB soru 9)",
+    "<b>Takılırsan bunu yaz:</b> “Paylaşmayı ve yardımlaşmayı artırır.”"
+   ],
+   "kelimeler": [
+    "paylaşma, yardımlaşma",
+    "akraba, komşu",
+    "ikram, misafir",
+    "birlik, beraberlik",
+    "nasıl? niçin? kime?"
+   ],
+   "hatalar": [
+    {
+     "yanlis": "Metni aynen yazmak: “Kurbanlar kesilir.”",
+     "dogru": "Ne kazandırdığını yaz: “Paylaşmayı artırır.”"
+    },
+    {
+     "yanlis": "“Soru yazınız” deyince gelenek adı yazmak.",
+     "dogru": "Soru cümlesi yaz: “Kurban eti kimlere dağıtılır?”"
+    }
+   ],
+   "tekrar": [
+    {
+     "c": "Kurban etini dağıtmak {paylaşmayı|küslüğü} artırır.",
+     "s": "s. 72"
+    },
+    {
+     "c": "Bayram ziyaretleri akrabalık bağlarını {güçlendirir|zayıflatır}.",
+     "s": "MEB soru 10"
+    },
+    {
+     "c": "Hacılar misafirlerine {zemzem ve hurma|pide ve ayran} ikram eder.",
+     "s": "s. 69"
+    },
+    {
+     "c": "Bayramda birlik ve {beraberlik|yalnızlık} oluşur.",
+     "s": "MEB soru 10"
+    },
+    {
+     "c": "Soru cümlesinin sonuna {soru işareti|nokta} koyarım.",
+     "s": "MEB soru 9"
+    }
+   ]
+  }
+ ],
+ "formuller": [
+  {
+   "id": "kazanc",
+   "ad": "Kazandırdıkları",
+   "kalip": "Davranış + çünkü + neden",
+   "ne": "“İnsana kazandırdıklarını gerekçesiyle yazınız” sorularında",
+   "ornek": "Sabreder, çünkü dünyanın imtihan olduğunu bilir."
+  },
+  {
+   "id": "cunku",
+   "ad": "Çünkü … tamamlama",
+   "kalip": "Çünkü … biliyorum.",
+   "ne": "“Çünkü …” diye yarım bırakılan cümlelerde",
+   "ornek": "Çünkü iyiliğin karşılığını göreceğimi biliyorum."
+  },
+  {
+   "id": "kavram",
+   "ad": "İpucundan kavram",
+   "kalip": "dönmek = tavaf · Safa–Merve = say · beklemek = vakfe · ev = Kâbe",
+   "ne": "“Kavram veya mekân adını yazınız” sorularında",
+   "ornek": "Bir tur dönmek: şavt."
+  },
+  {
+   "id": "grup",
+   "ad": "Hac ve umrede yapılanlar",
+   "kalip": "Farz: ihram, vakfe, tavaf · Umre: ihram, tavaf, say · Mina: şeytan taşlama, kurban",
+   "ne": "Tablo işaretleme sorularında",
+   "ornek": "Umrede vakfe yok."
+  },
+  {
+   "id": "kissa",
+   "ad": "Kıssa ile kurbanın bağı",
+   "kalip": "Onlar teslim oldu + Müslümanlar bağlılığını gösterir",
+   "ne": "“İlişkiyi yazınız” sorusunda",
+   "ornek": "Teslimiyetleri kurban ibadetinin temelidir."
+  },
+  {
+   "id": "nicin",
+   "ad": "Niçin kurban kesilir?",
+   "kalip": "Et için değil, Allah'ın rızası için",
+   "ne": "“Niçin yerine getirir?” sorularında",
+   "ornek": "Allah'ın rızasını kazanmak ve bağlılığını göstermek için."
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültürümüze katkısı (4 Hazır Cümle)",
+   "kalip": "Paylaşma · akraba ve komşu · ikram · birlik",
+   "ne": "“Çıkarımlarınızı yazınız” sorularında",
+   "ornek": "Paylaşmayı artırır. Akrabalık bağlarını güçlendirir."
+  },
+  {
+   "id": "soru",
+   "ad": "Soru yazma",
+   "kalip": "Gelenek + nasıl / niçin / kime + ?",
+   "ne": "“Birer soru yazınız” denince",
+   "ornek": "Hacılar niçin ziyaret edilir?"
+  }
+ ],
+ "mebSorular": [
+  {
+   "id": "m4",
+   "no": 4,
+   "kazanim": "DKAB.7.1.3",
+   "oncelik": 3,
+   "metin": [
+    "“Melek, insanı iyilik işlemeye yönlendirir. Kim içinden iyiliğe yönelten bir ses duyarsa bilsin ki o meleğin sesidir. Hemen o sese uysun…” (Tirmizi, Tefsir, 3)",
+    "“Allah'a ve ahiret gününe iman eden kişi misafirine ikram etsin. Allah'a ve ahiret gününe iman eden kişi komşusunu rahatsız etmesin. Allah'a ve ahiret gününe iman eden kişi ya hayır söylesin ya da sussun.” (Ebu Dâvûd, Edeb, 122-123)"
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "Verilen hadislerden yararlanarak melek ve ahiret inancının insana kazandırdıklarından üçünü, hadislerdeki gerekçeleriyle (bağlantılarıyla) birlikte açıklayınız.",
+     "cevap": "İçindeki iyilik sesinin melekten geldiğini bilen kişi bu sese uyar, iyilik yapar. Ahirette hesap vereceğine inanan kişi komşusunu rahatsız etmez, misafirine ikram eder. Allah'a ve ahirete inanan kişi diline sahip çıkar, faydalı ve güzel konuşur.",
+     "anahtarlar": [
+      {
+       "ad": "1. davranış",
+       "k": [
+        "iyilik",
+        "iyi ses",
+        "kötülükten",
+        "komşu",
+        "misafir",
+        "güzel konuş",
+        "güzel söz",
+        "faydalı konuş",
+        "faydalı söz",
+        "hayırlı söz",
+        "hayır söyle",
+        "diline",
+        "susar"
+       ]
+      },
+      {
+       "ad": "2. davranış",
+       "sira": [
+        [
+         "iyilik",
+         "iyi ses",
+         "kötülükten",
+         "komşu",
+         "misafir",
+         "güzel konuş",
+         "güzel söz",
+         "faydalı konuş",
+         "faydalı söz",
+         "hayırlı söz",
+         "hayır söyle",
+         "diline",
+         "susar"
+        ],
+        [
+         "iyilik",
+         "iyi ses",
+         "kötülükten",
+         "komşu",
+         "misafir",
+         "güzel konuş",
+         "güzel söz",
+         "faydalı konuş",
+         "faydalı söz",
+         "hayırlı söz",
+         "hayır söyle",
+         "diline",
+         "susar"
+        ]
+       ]
+      },
+      {
+       "ad": "3. davranış",
+       "sira": [
+        [
+         "iyilik",
+         "iyi ses",
+         "kötülükten",
+         "komşu",
+         "misafir",
+         "güzel konuş",
+         "güzel söz",
+         "faydalı konuş",
+         "faydalı söz",
+         "hayırlı söz",
+         "hayır söyle",
+         "diline",
+         "susar"
+        ],
+        [
+         "iyilik",
+         "iyi ses",
+         "kötülükten",
+         "komşu",
+         "misafir",
+         "güzel konuş",
+         "güzel söz",
+         "faydalı konuş",
+         "faydalı söz",
+         "hayırlı söz",
+         "hayır söyle",
+         "diline",
+         "susar"
+        ],
+        [
+         "iyilik",
+         "iyi ses",
+         "kötülükten",
+         "komşu",
+         "misafir",
+         "güzel konuş",
+         "güzel söz",
+         "faydalı konuş",
+         "faydalı söz",
+         "hayırlı söz",
+         "hayır söyle",
+         "diline",
+         "susar"
+        ]
+       ]
+      },
+      {
+       "ad": "Gerekçe: melekten, hesap",
+       "k": [
+        "hesap",
+        "hesab",
+        "melekten",
+        "meleğin",
+        "karşılığ",
+        "bildiği için",
+        "bilir",
+        "inandığı için"
+       ]
+      }
+     ],
+     "formul": "kazanc",
+     "kisaCevap": "Meleklere inanan içindeki iyi sese uyar. Ahirete inanan komşusunu rahatsız etmez, güzel konuşur; çünkü hesap vereceğini bilir.",
+     "tetik": [
+      "kazandırdıklarından üçünü",
+      "gerekçeleriyle"
+     ],
+     "kalipNot": "Kazandırdıkları → hadisteki davranışı yaz, “çünkü” ile nedenini ekle. Kaç tane istiyor, say.",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Meleklere inanan içindeki iyi sese uyar. Ahirete inanan komşusunu rahatsız etmez, güzel konuşur; çünkü hesap vereceğini bilir.",
+        "Komşusunu rahatsız etmez.",
+        "Ahirete inanan kişi istediği gibi davranır."
+       ],
+       "dogru": 0,
+       "ipucu": "Soru üç davranış ve gerekçe istiyor.",
+       "aciklama": "Üç davranış hadislerden alınmış, “çünkü” ile gerekçesi eklenmiş. (MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "Meleklere inanan, içindeki o sese uyar ve",
+        "ornek": "iyilik yapar",
+        "havuz": [
+         "herkese kızar",
+         "uykuya dalar"
+        ],
+        "k": [
+         "iyilik",
+         "iyi"
+        ]
+       },
+       {
+        "bas": "Ahirete inanan, yan evde oturanları düşünür:",
+        "ornek": "komşusunu rahatsız etmez",
+        "havuz": [
+         "yüksek sesle müzik açar",
+         "kapıyı çarpar"
+        ],
+        "k": [
+         "komşu"
+        ]
+       },
+       {
+        "bas": "Konuşurken:",
+        "ornek": "güzel konuşur",
+        "havuz": [
+         "kırıcı sözler söyler",
+         "yalan söyler"
+        ],
+        "k": [
+         "güzel",
+         "faydalı",
+         "hayır"
+        ]
+       },
+       {
+        "bas": "Neden? Çünkü ahirette",
+        "ornek": "hesap vereceğini bilir",
+        "havuz": [
+         "uyuyacağını düşünür",
+         "gezeceğini düşünür"
+        ],
+        "k": [
+         "hesap",
+         "hesab"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "ikizler": [
+    {
+     "metin": [
+      "“… İyi ve yararlı işleri en güzel şekilde yapın. Şüphesiz, Allah iyi ve yararlı işleri en güzel şekilde yapanları sever.” (Bakara suresi 195. ayet)",
+      "“… Âdil olun. Bu, Allah'a karşı gelmekten sakınmaya daha yakındır. Allah'a karşı gelmekten sakının. Şüphesiz Allah, yaptıklarınızdan hakkıyla haberdardır.” (Maide suresi 8. ayet)"
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Verilen ayetlerden yararlanarak ahiret inancının insana kazandırdıklarından ikisini gerekçeleriyle yazınız.",
+       "cevap": "Ahirete inanan kişi iyilik yapar, çünkü Allah'ın iyi işler yapanları sevdiğini bilir. Adaletli davranır, haksızlık yapmaz; çünkü Allah'ın yaptıklarından haberdar olduğunu bilir.",
+       "anahtarlar": [
+        {
+         "ad": "İyilik yapar",
+         "k": [
+          "iyilik",
+          "iyi iş",
+          "yararlı iş",
+          "yardım"
+         ]
+        },
+        {
+         "ad": "Adaletli davranır",
+         "k": [
+          "adalet",
+          "adil",
+          "haksızlık yapma"
+         ]
+        },
+        {
+         "ad": "Gerekçe",
+         "k": [
+          "hesap",
+          "hesab",
+          "melekten",
+          "meleğin",
+          "karşılığ",
+          "bildiği için",
+          "bilir",
+          "inandığı için",
+          "haberdar",
+          "sever",
+          "sevdi"
+         ]
+        }
+       ],
+       "formul": "kazanc",
+       "kisaCevap": "İyilik yapar, çünkü Allah iyileri sever. Adaletli davranır, çünkü hesap vereceğini bilir.",
+       "tetik": [
+        "kazandırdıklarından ikisini",
+        "gerekçeleriyle"
+       ],
+       "kalipNot": "Kazandırdıkları → hadisteki davranışı yaz, “çünkü” ile nedenini ekle. Kaç tane istiyor, say.",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "1. ayet: Bu kişi",
+          "ornek": "iyilik yapar",
+          "havuz": [
+           "kimseyle ilgilenmez",
+           "tembellik eder"
+          ],
+          "k": [
+           "iyilik",
+           "iyi",
+           "yardım"
+          ]
+         },
+         {
+          "bas": "2. ayet: Bu kişi",
+          "ornek": "adaletli davranır",
+          "havuz": [
+           "yalan söyler",
+           "hile yapar"
+          ],
+          "k": [
+           "adalet",
+           "adil",
+           "haksızlık yapma"
+          ]
+         },
+         {
+          "bas": "Neden? Çünkü",
+          "ornek": "hesap vereceğini bilir",
+          "havuz": [
+           "çok acelesi vardır",
+           "canı sıkılmıştır"
+          ],
+          "k": [
+           "hesap",
+           "hesab",
+           "haberdar",
+           "sever"
+          ]
+         }
+        ]
+       }
+      }
+     ],
+     "kazanim": "DKAB.7.1.3",
+     "id": "m4i1"
+    }
+   ]
+  },
+  {
+   "id": "ek1",
+   "ek": true,
+   "etiket": "Ek Soru 1",
+   "kazanim": "DKAB.7.1.3",
+   "oncelik": 2,
+   "metin": [
+    "Aşağıdaki cümleleri “çünkü” ile tamamlayınız. (Ders kitabı s. 35, “İnanıyorum Çünkü” etkinliği)"
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "Meleklerin varlığına inanmak davranışlarımı düzeltmemde motivasyon sağlar. Çünkü …",
+     "cevap": "Çünkü bütün davranışlarımın melekler tarafından kaydedildiğini biliyorum.",
+     "anahtarlar": [
+      {
+       "ad": "Davranışlarım yazılıyor",
+       "k": [
+        "yaz",
+        "kayded",
+        "kayıt",
+        "not al",
+        "görüyor",
+        "gördü"
+       ]
+      }
+     ],
+     "formul": "cunku",
+     "kisaCevap": "Çünkü davranışlarımın yazıldığını biliyorum.",
+     "tetik": [
+      "davranışlarımı düzeltmemde",
+      "Çünkü"
+     ],
+     "kalipNot": "Melek geçiyorsa → çünkü yaptıklarım yazılıyor.",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Çünkü davranışlarımın yazıldığını biliyorum.",
+        "Çünkü melekler vardır.",
+        "Çünkü melekler yemek yer."
+       ],
+       "dogru": 0,
+       "ipucu": "Melekler davranışlarımızla ne yapar?",
+       "aciklama": "Yazıldığını bilen insan davranışına dikkat eder. (s. 34)"
+      },
+      "parcalar": [
+       {
+        "bas": "Çünkü davranışlarımın",
+        "ornek": "yazıldığını biliyorum",
+        "havuz": [
+         "unutulduğunu sanıyorum",
+         "önemsiz olduğunu düşünüyorum"
+        ],
+        "k": [
+         "yazıl",
+         "kaydedil"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "harf": "b",
+     "soru": "Ahiret inancı hayatıma anlam katar. Çünkü …",
+     "cevap": "Çünkü hayatın ölümle bitmediğini, her şeyin bir yaratılış amacı olduğunu biliyorum.",
+     "anahtarlar": [
+      {
+       "ad": "Hayat ölümle bitmez, bir amacı var",
+       "k": [
+        "bitme",
+        "son bulma",
+        "devam",
+        "sonsuz",
+        "amaç",
+        "amac",
+        "diril",
+        "ibaret"
+       ]
+      }
+     ],
+     "formul": "cunku",
+     "kisaCevap": "Çünkü hayatın ölümle bitmediğini biliyorum.",
+     "tetik": [
+      "hayatıma anlam katar",
+      "Çünkü"
+     ],
+     "kalipNot": "“Anlam” geçiyorsa → çünkü hayat ölümle bitmez.",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Çünkü hayatın ölümle bitmediğini biliyorum.",
+        "Çünkü ahiret vardır.",
+        "Çünkü hayat çok kısadır, boşa geçer."
+       ],
+       "dogru": 0,
+       "ipucu": "Ahirete inanan için hayat ne zaman biter?",
+       "aciklama": "Hayatın devam ettiğini bilen insan yaşamına anlam verir. (s. 34)"
+      },
+      "parcalar": [
+       {
+        "bas": "Çünkü hayatın",
+        "ornek": "ölümle bitmediğini biliyorum",
+        "havuz": [
+         "çok sıkıcı olduğunu biliyorum",
+         "boşa geçtiğini düşünüyorum"
+        ],
+        "k": [
+         "bitme",
+         "son bulma",
+         "devam",
+         "sonsuz",
+         "amaç",
+         "amac",
+         "diril",
+         "ibaret"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "harf": "c",
+     "soru": "Ahiret inancı bana sorumluluk ve hesap verme bilinci kazandırır. Çünkü …",
+     "cevap": "Çünkü dünyada yaptığım her şeyin karşılığını ahirette göreceğimi biliyorum.",
+     "anahtarlar": [
+      {
+       "ad": "Yaptıklarının karşılığını görecek",
+       "k": [
+        "karşılığ",
+        "sorulaca",
+        "hesabını",
+        "hesaba",
+        "soracak",
+        "hesap verece",
+        "sorgu",
+        "ödül",
+        "mükafat"
+       ]
+      }
+     ],
+     "formul": "cunku",
+     "kisaCevap": "Çünkü yaptıklarımın karşılığını göreceğimi biliyorum.",
+     "tetik": [
+      "sorumluluk ve hesap verme bilinci",
+      "Çünkü"
+     ],
+     "kalipNot": "“Hesap” geçiyorsa → çünkü yaptıklarımın karşılığını göreceğim.",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Çünkü yaptıklarımın karşılığını göreceğimi biliyorum.",
+        "Çünkü sorumluluk önemlidir.",
+        "Çünkü kimse bir şey sormayacak."
+       ],
+       "dogru": 0,
+       "ipucu": "Ahirette yaptıklarımıza ne olur?",
+       "aciklama": "Karşılığını göreceğini bilen insan sorumlu davranır. (s. 34, 35)"
+      },
+      "parcalar": [
+       {
+        "bas": "Çünkü yaptıklarımın",
+        "ornek": "karşılığını göreceğimi biliyorum",
+        "havuz": [
+         "unutulacağını sanıyorum",
+         "önemsiz olduğunu düşünüyorum"
+        ],
+        "k": [
+         "karşılığ",
+         "hesabını"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "no": 5,
+   "kazanim": "DKAB.7.2.1",
+   "oncelik": 3,
+   "metin": [
+    "I. “… Yoluna gücü yetenlerin o evi haccetmesi, Allah'ın insanlar üzerinde bir hakkıdır…” (Al-i İmran suresi 97. ayet)",
+    "İpucu: Ayette geçen evle kastedilen yerdir.",
+    "II. “… hac fiillerini tamamlayıp temizlensinler, adaklarını yerine getirsinler ve o kadîm evi …… etsinler.” (Hac suresi 29. ayet)",
+    "İpucu: Ayetin sonunda işaret edilen mekânın etrafında dönme emridir.",
+    "III. “Hac Arafat (ta bulunmak) tır…” (Tirmizi, Tefsir, 3)",
+    "İpucu: Hadiste geçen mekânda gerçekleştirilen haccın farzıdır.",
+    "IV. “Safa ve Merve Allah'ın nişanelerindendir…” (Bakara suresi 158. ayet)",
+    "İpucu: Ayette belirtilen tepeler arasında toplam yedi defa gidip gelmeyi ifade eder."
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "Verilen ipuçlarını kullanarak I, II, III ve IV için hac ve umre ibadetiyle alakalı olan kavram veya mekân isimlerini yazınız.",
+     "cevap": "I. Kâbe  II. Tavaf  III. Vakfe  IV. Say",
+     "anahtarlar": [
+      {
+       "ad": "I: Kâbe",
+       "k": [
+        "kabe"
+       ]
+      },
+      {
+       "ad": "II: Tavaf",
+       "k": [
+        "tavaf"
+       ]
+      },
+      {
+       "ad": "III: Vakfe",
+       "k": [
+        "vakfe"
+       ]
+      },
+      {
+       "ad": "IV: Say",
+       "k": [
+        "^say",
+        "sa'y"
+       ]
+      }
+     ],
+     "formul": "kavram",
+     "iskele": {
+      "tur": "eslestir",
+      "soru": "İpucunu kavramla eşleştir.",
+      "ciftler": [
+       {
+        "sol": "I. Ayetteki “ev”",
+        "sag": "Kâbe"
+       },
+       {
+        "sol": "II. Evin etrafında dönmek",
+        "sag": "Tavaf"
+       },
+       {
+        "sol": "III. Arafat'ta beklemek",
+        "sag": "Vakfe"
+       },
+       {
+        "sol": "IV. Safa ile Merve arası 7 kez",
+        "sag": "Say"
+       }
+      ],
+      "aciklama": "Ev Kâbe, dönmek tavaf, Arafat'ta beklemek vakfe, tepeler arası say. (s. 52, 53)"
+     },
+     "kisaCevap": "Kâbe, tavaf, vakfe, say",
+     "tetik": [
+      "kavram veya mekân isimlerini"
+     ],
+     "kalipNot": "Kavram → ipucundaki kelimeye bak: dönme = tavaf, tepeler = say, Arafat'ta bekleme = vakfe, ev = Kâbe."
+    }
+   ],
+   "ikizler": [
+    {
+     "metin": [
+      "1. Hac veya umreye niyet eden erkeklerin giydiği iki parçalı, dikişsiz, beyaz örtünün adıdır.",
+      "2. Kâbe'nin etrafında atılan bir turdur.",
+      "3. “Lebbeyk Allahümme lebbeyk…” diye başlayan duadır.",
+      "4. Kurban Bayramı'nda şeytan taşlanan ve kurban kesilen yerdir."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Açıklamaları verilen kavram veya mekân isimlerini sırasıyla yazınız.",
+       "cevap": "1. İhram  2. Şavt  3. Telbiye  4. Mina",
+       "anahtarlar": [
+        {
+         "ad": "1: İhram",
+         "k": [
+          "ihram"
+         ]
+        },
+        {
+         "ad": "2: Şavt",
+         "k": [
+          "şavt",
+          "şaft"
+         ]
+        },
+        {
+         "ad": "3: Telbiye",
+         "k": [
+          "telbiye"
+         ]
+        },
+        {
+         "ad": "4: Mina",
+         "k": [
+          "mina"
+         ]
+        }
+       ],
+       "formul": "kavram",
+       "kisaCevap": "İhram, şavt, telbiye, Mina",
+       "tetik": [
+        "kavram veya mekân isimlerini"
+       ],
+       "kalipNot": "Açıklama → örtü = ihram, tur = şavt, Lebbeyk = telbiye, taşlama = Mina.",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "1. Beyaz örtü:",
+          "ornek": "ihram",
+          "havuz": [
+           "cübbe",
+           "sarık"
+          ],
+          "k": [
+           "ihram"
+          ]
+         },
+         {
+          "bas": "2. Bir tur:",
+          "ornek": "şavt",
+          "havuz": [
+           "mikat",
+           "zemzem"
+          ],
+          "k": [
+           "şavt",
+           "şaft"
+          ]
+         },
+         {
+          "bas": "3. “Lebbeyk” duası:",
+          "ornek": "telbiye",
+          "havuz": [
+           "teşrik",
+           "ezan"
+          ],
+          "k": [
+           "telbiye"
+          ]
+         },
+         {
+          "bas": "4. Taş atılan yer:",
+          "ornek": "Mina",
+          "havuz": [
+           "Medine",
+           "Safa"
+          ],
+          "k": [
+           "mina"
+          ]
+         }
+        ]
+       }
+      }
+     ],
+     "kazanim": "DKAB.7.2.1",
+     "id": "m5i1"
+    }
+   ]
+  },
+  {
+   "id": "m6",
+   "no": 6,
+   "kazanim": "DKAB.7.2.1",
+   "oncelik": 2,
+   "svg": "<svg viewBox='0 0 340 308' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Hac ve umre işaretleme tablosu: beş açıklama satırı, dokuz sütun: ihram, say, tavaf, şavt, Arafat, kurban kesme, şeytan taşlama, Müzdelife, vakfe' font-family='Nunito, sans-serif'><text x='12' y='100' font-size='11' font-weight='800' fill='#f2c14e' font-family='inherit'>AÇIKLAMALAR</text><rect x='124.0' y='6' width='23.6' height='106' rx='0' fill='#f2c14e' fill-opacity='0.1' stroke='#f2c14e' stroke-width='2'/><text transform='translate(139.8 106) rotate(-90)' font-size='11.5' font-weight='700' fill='#f2c14e'>İhram</text><rect x='147.6' y='6' width='23.6' height='106' rx='0' fill='#f2c14e' fill-opacity='0.1' stroke='#f2c14e' stroke-width='2'/><text transform='translate(163.4 106) rotate(-90)' font-size='11.5' font-weight='700' fill='#f2c14e'>Say</text><rect x='171.2' y='6' width='23.6' height='106' rx='0' fill='#f2c14e' fill-opacity='0.1' stroke='#f2c14e' stroke-width='2'/><text transform='translate(187.0 106) rotate(-90)' font-size='11.5' font-weight='700' fill='#f2c14e'>Tavaf</text><rect x='194.8' y='6' width='23.6' height='106' rx='0' fill='#f2c14e' fill-opacity='0.1' stroke='#f2c14e' stroke-width='2'/><text transform='translate(210.6 106) rotate(-90)' font-size='11.5' font-weight='700' fill='#f2c14e'>Şaft (şavt)</text><rect x='218.4' y='6' width='23.6' height='106' rx='0' fill='#f2c14e' fill-opacity='0.1' stroke='#f2c14e' stroke-width='2'/><text transform='translate(234.2 106) rotate(-90)' font-size='11.5' font-weight='700' fill='#f2c14e'>Arafat</text><rect x='242.0' y='6' width='23.6' height='106' rx='0' fill='#f2c14e' fill-opacity='0.1' stroke='#f2c14e' stroke-width='2'/><text transform='translate(257.8 106) rotate(-90)' font-size='11.5' font-weight='700' fill='#f2c14e'>Kurban kesme</text><rect x='265.6' y='6' width='23.6' height='106' rx='0' fill='#f2c14e' fill-opacity='0.1' stroke='#f2c14e' stroke-width='2'/><text transform='translate(281.4 106) rotate(-90)' font-size='11.5' font-weight='700' fill='#f2c14e'>Şeytan taşlama</text><rect x='289.2' y='6' width='23.6' height='106' rx='0' fill='#f2c14e' fill-opacity='0.1' stroke='#f2c14e' stroke-width='2'/><text transform='translate(305.0 106) rotate(-90)' font-size='11.5' font-weight='700' fill='#f2c14e'>Müzdelife</text><rect x='312.8' y='6' width='23.6' height='106' rx='0' fill='#f2c14e' fill-opacity='0.1' stroke='#f2c14e' stroke-width='2'/><text transform='translate(328.6 106) rotate(-90)' font-size='11.5' font-weight='700' fill='#f2c14e'>Vakfe</text><rect x='4' y='112' width='120' height='38' rx='0' fill='#a3abc6' fill-opacity='0.06' stroke='#a3abc6' stroke-width='2'/><text x='9' y='128' font-size='10.5' font-weight='600' fill='#f5f6fa' font-family='inherit'>1. Haccın</text><text x='9' y='142' font-size='10.5' font-weight='600' fill='#f5f6fa' font-family='inherit'>farzlarıdır.</text><rect x='124.0' y='112' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='147.6' y='112' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='171.2' y='112' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='194.8' y='112' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='218.4' y='112' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='242.0' y='112' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='265.6' y='112' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='289.2' y='112' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='312.8' y='112' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='4' y='150' width='120' height='38' rx='0' fill='#a3abc6' fill-opacity='0.06' stroke='#a3abc6' stroke-width='2'/><text x='9' y='166' font-size='10.5' font-weight='600' fill='#f5f6fa' font-family='inherit'>2. Umrede</text><text x='9' y='180' font-size='10.5' font-weight='600' fill='#f5f6fa' font-family='inherit'>yapılanlardır.</text><rect x='124.0' y='150' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='147.6' y='150' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='171.2' y='150' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='194.8' y='150' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='218.4' y='150' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='242.0' y='150' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='265.6' y='150' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='289.2' y='150' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='312.8' y='150' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='4' y='188' width='120' height='38' rx='0' fill='#a3abc6' fill-opacity='0.06' stroke='#a3abc6' stroke-width='2'/><text x='9' y='204' font-size='10.5' font-weight='600' fill='#f5f6fa' font-family='inherit'>3. Vakfe yapılan</text><text x='9' y='218' font-size='10.5' font-weight='600' fill='#f5f6fa' font-family='inherit'>yerlerdir.</text><rect x='124.0' y='188' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='147.6' y='188' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='171.2' y='188' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='194.8' y='188' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='218.4' y='188' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='242.0' y='188' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='265.6' y='188' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='289.2' y='188' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='312.8' y='188' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='4' y='226' width='120' height='38' rx='0' fill='#a3abc6' fill-opacity='0.06' stroke='#a3abc6' stroke-width='2'/><text x='9' y='242' font-size='10.5' font-weight='600' fill='#f5f6fa' font-family='inherit'>4. Mina'da</text><text x='9' y='256' font-size='10.5' font-weight='600' fill='#f5f6fa' font-family='inherit'>yapılanlardır.</text><rect x='124.0' y='226' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='147.6' y='226' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='171.2' y='226' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='194.8' y='226' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='218.4' y='226' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='242.0' y='226' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='265.6' y='226' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='289.2' y='226' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='312.8' y='226' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='4' y='264' width='120' height='38' rx='0' fill='#a3abc6' fill-opacity='0.06' stroke='#a3abc6' stroke-width='2'/><text x='9' y='280' font-size='10.5' font-weight='600' fill='#f5f6fa' font-family='inherit'>5. Kâbe'nin etrafında</text><text x='9' y='294' font-size='10.5' font-weight='600' fill='#f5f6fa' font-family='inherit'>dönüş vardır.</text><rect x='124.0' y='264' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='147.6' y='264' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='171.2' y='264' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='194.8' y='264' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='218.4' y='264' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='242.0' y='264' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='265.6' y='264' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='289.2' y='264' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/><rect x='312.8' y='264' width='23.6' height='38' rx='0' fill='#a3abc6' fill-opacity='0.03' stroke='#a3abc6' stroke-width='2'/></svg>",
+   "metin": [
+    "Tablodaki hac ve umre ibadetleriyle alakalı açıklamaları okuyunuz. Açıklamalarda verilen ortak özelliğe uygun olarak her satırda doğru işaretlemelerde bulununuz."
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "1. satır: “Haccın farzlarıdır.” Hangi üç sütun işaretlenir?",
+     "cevap": "İhram, tavaf, vakfe",
+     "anahtarlar": [
+      {
+       "ad": "İhram",
+       "k": [
+        "ihram"
+       ]
+      },
+      {
+       "ad": "Tavaf",
+       "k": [
+        "tavaf"
+       ]
+      },
+      {
+       "ad": "Vakfe",
+       "k": [
+        "vakfe"
+       ]
+      }
+     ],
+     "formul": "grup",
+     "iskele": {
+      "tur": "eslestir",
+      "soru": "Haccın üç farzını bul.",
+      "ciftler": [
+       {
+        "sol": "Hacca niyet edip yasaklara uymak",
+        "sag": "İhram"
+       },
+       {
+        "sol": "Kâbe'nin etrafında dönmek",
+        "sag": "Tavaf"
+       },
+       {
+        "sol": "Arafat'ta beklemek",
+        "sag": "Vakfe"
+       }
+      ],
+      "aciklama": "Üç farz: ihram, Arafat'ta vakfe, tavaf. (s. 56)"
+     },
+     "kisaCevap": "İhram, tavaf, vakfe",
+     "tetik": [
+      "Haccın farzlarıdır"
+     ],
+     "kalipNot": "Tablo → satırı oku, o gruba giren üç sütunu yaz."
+    },
+    {
+     "harf": "b",
+     "soru": "2. satır: “Umrede yapılanlardır.” Hangi üç sütun işaretlenir?",
+     "cevap": "İhram, say, tavaf",
+     "anahtarlar": [
+      {
+       "ad": "İhram",
+       "k": [
+        "ihram"
+       ]
+      },
+      {
+       "ad": "Tavaf",
+       "k": [
+        "tavaf"
+       ]
+      },
+      {
+       "ad": "Say",
+       "k": [
+        "^say",
+        "sa'y"
+       ]
+      }
+     ],
+     "formul": "grup",
+     "iskele": {
+      "tur": "eslestir",
+      "soru": "Umrede yapılanları sırala.",
+      "ciftler": [
+       {
+        "sol": "Önce",
+        "sag": "İhram"
+       },
+       {
+        "sol": "Kâbe'de",
+        "sag": "Tavaf"
+       },
+       {
+        "sol": "Safa ile Merve'de",
+        "sag": "Say"
+       }
+      ],
+      "aciklama": "Umre: ihram, tavaf, say, sonra tıraş. Vakfe yok. (s. 58)"
+     },
+     "kisaCevap": "İhram, tavaf, say",
+     "tetik": [
+      "Umrede yapılanlardır"
+     ]
+    },
+    {
+     "harf": "c",
+     "soru": "3. satır: “Vakfe yapılan yerlerdir.” 4. satır: “Mina'da yapılanlardır.” Bu iki satırda işaretlenenleri yazınız.",
+     "cevap": "3. satır: Arafat ve Müzdelife. 4. satır: Kurban kesme ve şeytan taşlama.",
+     "anahtarlar": [
+      {
+       "ad": "3: Arafat",
+       "k": [
+        "arafat"
+       ]
+      },
+      {
+       "ad": "3: Müzdelife",
+       "k": [
+        "müzdelife"
+       ]
+      },
+      {
+       "ad": "4: Kurban kesme",
+       "k": [
+        "kurban"
+       ]
+      },
+      {
+       "ad": "4: Şeytan taşlama",
+       "k": [
+        "taşla"
+       ]
+      }
+     ],
+     "formul": "grup",
+     "iskele": {
+      "tur": "eslestir",
+      "soru": "Doğru yere koy.",
+      "ciftler": [
+       {
+        "sol": "Vakfe yeri (farz olan)",
+        "sag": "Arafat"
+       },
+       {
+        "sol": "Vakfe yeri (vacip olan)",
+        "sag": "Müzdelife"
+       },
+       {
+        "sol": "Mina'da hayvan kesilir",
+        "sag": "Kurban kesme"
+       },
+       {
+        "sol": "Mina'da taş atılır",
+        "sag": "Şeytan taşlama"
+       }
+      ],
+      "aciklama": "Arafat ve Müzdelife'de beklenir; Mina'da şeytan taşlanır, kurban kesilir. (s. 52, 53)"
+     },
+     "kisaCevap": "Arafat, Müzdelife; kurban kesme, şeytan taşlama",
+     "tetik": [
+      "Vakfe yapılan yerlerdir",
+      "Mina'da yapılanlardır"
+     ]
+    },
+    {
+     "harf": "d",
+     "soru": "5. satır: “Kâbe'nin etrafında dönüş vardır.” Hangi iki sütun işaretlenir?",
+     "cevap": "Tavaf ve şavt (tabloda “Şaft”)",
+     "anahtarlar": [
+      {
+       "ad": "Tavaf",
+       "k": [
+        "tavaf"
+       ]
+      },
+      {
+       "ad": "Şavt",
+       "k": [
+        "şavt",
+        "şaft"
+       ]
+      }
+     ],
+     "formul": "grup",
+     "iskele": {
+      "tur": "eslestir",
+      "soru": "Dönmeyi bul.",
+      "ciftler": [
+       {
+        "sol": "Yedi kez dönmek",
+        "sag": "Tavaf"
+       },
+       {
+        "sol": "Bir kez dönmek",
+        "sag": "Şavt"
+       },
+       {
+        "sol": "İki tepe arasında gidip gelmek",
+        "sag": "Say"
+       }
+      ],
+      "aciklama": "Yedi şavt bir tavaf eder. (s. 52)"
+     },
+     "kisaCevap": "Tavaf ve şavt",
+     "tetik": [
+      "etrafında dönüş vardır"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m7",
+   "no": 7,
+   "kazanim": "DKAB.7.2.2",
+   "oncelik": 3,
+   "metin": [
+    "Hz. İbrahim, rüyasında Hz. İsmail'i kurban ettiğini gördü ve bunun ilahi bir emir olduğunu anlayınca durumu evladına anlattı. Hz. İsmail, babasına emrolunduğu şeyi yapmasını ve kendisinin bu duruma sabır göstereceğini bildirdi. Hz. İbrahim ve evladının eşsiz teslimiyeti karşısında Allah (cc), onlara bir kurbanlık gönderdi."
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "Buna göre Hz. İsmail kıssasıyla kurban ibadeti arasındaki ilişkiyi kısaca yazınız.",
+     "cevap": "Hz. İbrahim ve Hz. İsmail'in Allah'ın emrine teslimiyetleri, kurban ibadetinin temelini oluşturur. Müslümanlar da kurban keserek Allah'a bağlılıklarını ve teslimiyetlerini gösterirler.",
+     "anahtarlar": [
+      {
+       "ad": "Emre teslim oldular",
+       "k": [
+        "teslim",
+        "itaat",
+        "emrine uy",
+        "emre uy",
+        "boyun eğ",
+        "emrini yerine",
+        "emri yerine",
+        "emrini yap"
+       ]
+      },
+      {
+       "ad": "Müslümanlar kurbanla bağlılığını gösterir, onları hatırlar",
+       "k": [
+        "bağlılı",
+        "hatırla",
+        "temel",
+        "gösterir",
+        "gösteriyor",
+        "örnek al",
+        "itaat eder",
+        "itaate hazır"
+       ]
+      }
+     ],
+     "formul": "kissa",
+     "kisaCevap": "Hz. İbrahim ve Hz. İsmail Allah'ın emrine teslim oldu. Müslümanlar da kurbanla Allah'a bağlılıklarını gösterir.",
+     "tetik": [
+      "ilişkiyi kısaca yazınız"
+     ],
+     "kalipNot": "İlişki → “Onlar Allah'ın emrine teslim oldu. Müslümanlar da kurbanla bağlılığını gösterir.”",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Hz. İbrahim ve Hz. İsmail Allah'ın emrine teslim oldu. Müslümanlar da kurbanla Allah'a bağlılıklarını gösterir.",
+        "Hz. İbrahim ve Hz. İsmail Allah'ın emrine teslim oldu.",
+        "Hz. İbrahim bir kurbanlık satın aldı."
+       ],
+       "dogru": 0,
+       "ipucu": "İlişki iki tarafı bağlar: kıssa ve bugünkü kurban.",
+       "aciklama": "Önce kıssadaki teslimiyet, sonra bugünkü kurbanla bağı yazılmış. (MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "Hz. İbrahim ve Hz. İsmail",
+        "ornek": "Allah'ın emrine teslim oldular",
+        "havuz": [
+         "yola çıkıp gezdiler",
+         "rüyayı unuttular"
+        ],
+        "k": [
+         "teslim",
+         "itaat",
+         "emrine uy",
+         "emre uy",
+         "boyun eğ",
+         "emrini yerine",
+         "emri yerine",
+         "emrini yap"
+        ]
+       },
+       {
+        "bas": "Müslümanlar da kurban keserek",
+        "ornek": "Allah'a bağlılıklarını gösterir",
+        "havuz": [
+         "alışveriş yapar",
+         "tatile çıkar"
+        ],
+        "k": [
+         "bağlılı",
+         "teslim",
+         "hatırla"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "ikizler": [
+    {
+     "metin": [
+      "Hz. İbrahim rüyasını anlatınca Hz. İsmail şöyle dedi: “Babacığım, sana emrolunanı yap. İnşallah beni sabredenlerden bulacaksın.” (Ders kitabı s. 61)"
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Hz. İsmail'in bu sözünden hangi değerler anlaşılmaktadır? İki tanesini yazınız.",
+       "cevap": "Teslimiyet ve sabır. (Allah'a bağlılık, fedakârlık da olur.)",
+       "anahtarlar": [
+        {
+         "ad": "Teslimiyet",
+         "k": [
+          "teslim",
+          "itaat",
+          "emrine uy",
+          "emre uy",
+          "boyun eğ",
+          "emrini yerine",
+          "emri yerine",
+          "emrini yap",
+          "bağlılı",
+          "fedakâr"
+         ]
+        },
+        {
+         "ad": "Sabır",
+         "k": [
+          "sabır",
+          "sabr",
+          "fedakâr",
+          "güven"
+         ]
+        }
+       ],
+       "formul": "kissa",
+       "kisaCevap": "Teslimiyet ve sabır.",
+       "tetik": [
+        "hangi değerler",
+        "İki tanesini"
+       ],
+       "kalipNot": "Değer → “emrolunanı yap” = teslimiyet, “sabredenlerden” = sabır.",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "“Emrolunanı yap” →",
+          "ornek": "teslimiyet",
+          "havuz": [
+           "inat",
+           "kibir"
+          ],
+          "k": [
+           "teslim",
+           "itaat",
+           "emrine uy",
+           "emre uy",
+           "boyun eğ",
+           "emrini yerine",
+           "emri yerine",
+           "emrini yap"
+          ]
+         },
+         {
+          "bas": "Sözünün ikinci cümlesindeki değer:",
+          "ornek": "sabır",
+          "havuz": [
+           "acele",
+           "öfke"
+          ],
+          "k": [
+           "sabır"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "harf": "b",
+       "soru": "Bu olayın kurban ibadetiyle ilişkisini yazınız.",
+       "cevap": "Hz. İbrahim ve Hz. İsmail Allah'ın emrine teslim oldular. Müslümanlar kurban keserken onların bu teslimiyetini hatırlar ve Allah'a bağlılıklarını gösterirler.",
+       "anahtarlar": [
+        {
+         "ad": "Emre teslim oldular",
+         "k": [
+          "teslim",
+          "itaat",
+          "emrine uy",
+          "emre uy",
+          "boyun eğ",
+          "emrini yerine",
+          "emri yerine",
+          "emrini yap"
+         ]
+        },
+        {
+         "ad": "Müslümanlar hatırlar, bağlılığını gösterir",
+         "k": [
+          "bağlılı",
+          "hatırla",
+          "temel",
+          "gösterir",
+          "gösteriyor",
+          "örnek al",
+          "itaat eder",
+          "itaate hazır"
+         ]
+        }
+       ],
+       "formul": "kissa",
+       "kisaCevap": "Onlar Allah'ın emrine teslim oldular. Müslümanlar kurbanla bunu hatırlar, bağlılıklarını gösterir.",
+       "tetik": [
+        "ilişkisini yazınız"
+       ],
+       "kalipNot": "İlişki → “Onlar Allah'ın emrine teslim oldu. Müslümanlar da kurbanla bağlılığını gösterir.”",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "Hz. İbrahim ve Hz. İsmail",
+          "ornek": "Allah'ın emrine teslim oldular",
+          "havuz": [
+           "yola çıkıp gezdiler",
+           "rüyayı unuttular"
+          ],
+          "k": [
+           "teslim",
+           "itaat",
+           "emrine uy",
+           "emre uy",
+           "boyun eğ",
+           "emrini yerine",
+           "emri yerine",
+           "emrini yap"
+          ]
+         },
+         {
+          "bas": "Müslümanlar da kurban keserek",
+          "ornek": "Allah'a bağlılıklarını gösterir",
+          "havuz": [
+           "alışveriş yapar",
+           "tatile çıkar"
+          ],
+          "k": [
+           "bağlılı",
+           "teslim",
+           "hatırla"
+          ]
+         }
+        ]
+       }
+      }
+     ],
+     "kazanim": "DKAB.7.2.2",
+     "id": "m7i1"
+    }
+   ]
+  },
+  {
+   "id": "m8",
+   "no": 8,
+   "kazanim": "DKAB.7.2.2",
+   "oncelik": 3,
+   "metin": [
+    "“Onların etleri ve kanları asla Allah'a ulaşmaz. Fakat ona sizin takvanız (Allah'a karşı gelmekten sakınmanız) ulaşır.” (Hac suresi 37. ayet)"
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "Yukarıdaki ayetten hareketle Müslümanlar kurban ibadetini niçin yerine getirir? Kısaca açıklayınız.",
+     "cevap": "Müslümanlar kurbanı et veya kan gibi maddi şeyler için değil, yalnızca Allah'ın rızasını kazanmak ve O'na bağlılıklarını göstermek için keserler. Asıl amaç insanın içindeki takvayı, yani Allah'a karşı sevgi, saygı ve sorumluluğunu ortaya koymaktır.",
+     "anahtarlar": [
+      {
+       "ad": "Et ve kan için değil",
+       "k": [
+        "et ve kan",
+        "et veya kan",
+        "^et için",
+        "^eti için",
+        "^kan için",
+        "etleri",
+        "maddi"
+       ]
+      },
+      {
+       "ad": "Allah'ın rızası",
+       "k": [
+        "rıza",
+        "hoşnut"
+       ]
+      },
+      {
+       "ad": "Takva, bağlılık",
+       "k": [
+        "takva",
+        "bağlılı",
+        "saygı",
+        "sakın",
+        "teslim"
+       ]
+      }
+     ],
+     "formul": "nicin",
+     "kisaCevap": "Et ve kan için değil, Allah'ın rızasını kazanmak ve bağlılıklarını göstermek için.",
+     "tetik": [
+      "niçin yerine getirir"
+     ],
+     "kalipNot": "Niçin → “Et ve kan için değil, Allah'ın rızasını kazanmak ve bağlılığını göstermek için.”",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Et ve kan için değil, Allah'ın rızasını kazanmak ve bağlılıklarını göstermek için.",
+        "Allah'ın rızasını kazanmak için.",
+        "Çok et yemek için."
+       ],
+       "dogru": 0,
+       "ipucu": "Ayet neyin ulaşmadığını, neyin ulaştığını söylüyor. İkisini de kullan.",
+       "aciklama": "Et değil, rıza ve bağlılık (takva): üç parça da var. (MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "Ayete göre Allah'a ulaşmayan şeyler için değil:",
+        "ornek": "et ve kan için değil",
+        "havuz": [
+         "sevgi için değil",
+         "dua için değil"
+        ],
+        "k": [
+         "et ve kan",
+         "^et için",
+         "^kan için"
+        ]
+       },
+       {
+        "bas": "Asıl amaç:",
+        "ornek": "Allah'ın rızasını kazanmak",
+        "havuz": [
+         "komşuya gösteriş yapmak",
+         "para biriktirmek"
+        ],
+        "k": [
+         "rıza"
+        ]
+       },
+       {
+        "bas": "Bir de Allah'a",
+        "ornek": "bağlılıklarını göstermek",
+        "havuz": [
+         "soru sormak",
+         "mektup yazmak"
+        ],
+        "k": [
+         "bağlılı",
+         "takva",
+         "saygı"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "ikizler": [
+    {
+     "metin": [
+      "“… Artık onlardan siz de yiyin, yoksula fakire de yedirin.” (Hac suresi 28. ayet)"
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Kurban eti kimlerle paylaşılır? Üçünü yazınız.",
+       "cevap": "Etin üçe bölünmesi tavsiye edilir: ihtiyaç sahiplerine verilir, akraba ve komşulara ayrılır, kalanı aile içinde yenir.",
+       "anahtarlar": [
+        {
+         "ad": "İhtiyaç sahipleri",
+         "k": [
+          "ihtiyaç",
+          "yoksul",
+          "fakir"
+         ]
+        },
+        {
+         "ad": "Akraba ve komşular",
+         "k": [
+          "akraba",
+          "komşu"
+         ]
+        },
+        {
+         "ad": "Aile",
+         "k": [
+          "aile",
+          "ev halk",
+          "evde",
+          "kendi"
+         ]
+        }
+       ],
+       "kisaCevap": "İhtiyaç sahipleri, akraba ve komşular, aile.",
+       "tetik": [
+        "kimlerle paylaşılır",
+        "Üçünü"
+       ],
+       "kalipNot": "Et üçe → ihtiyaç sahipleri, akraba ve komşular, aile.",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "1. bölüm:",
+          "ornek": "ihtiyaç sahiplerine",
+          "havuz": [
+           "markete",
+           "lokantaya"
+          ],
+          "k": [
+           "ihtiyaç",
+           "yoksul",
+           "fakir"
+          ]
+         },
+         {
+          "bas": "2. bölüm:",
+          "ornek": "akraba ve komşulara",
+          "havuz": [
+           "turistlere",
+           "müzeye"
+          ],
+          "k": [
+           "akraba",
+           "komşu"
+          ]
+         },
+         {
+          "bas": "3. bölüm:",
+          "ornek": "aile içinde yenir",
+          "havuz": [
+           "çöpe atılır",
+           "satılır"
+          ],
+          "k": [
+           "aile",
+           "evde"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "harf": "b",
+       "soru": "Bu paylaşma topluma ne kazandırır? Bir cümleyle yazınız.",
+       "cevap": "Toplumda yardımlaşma ve dayanışmayı artırır, birlik ve beraberliği güçlendirir.",
+       "anahtarlar": [
+        {
+         "ad": "Yardımlaşma, birlik",
+         "k": [
+          "yardımlaş",
+          "dayanış",
+          "birlik",
+          "paylaş",
+          "kardeş"
+         ]
+        }
+       ],
+       "formul": "kultur",
+       "kisaCevap": "Yardımlaşmayı ve birliği artırır.",
+       "tetik": [
+        "topluma ne kazandırır"
+       ],
+       "kalipNot": "Topluma katkısı → yardımlaşma, birlik.",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "Toplumda",
+          "ornek": "yardımlaşmayı ve birliği artırır",
+          "havuz": [
+           "kavgayı artırır",
+           "trafiği artırır"
+          ],
+          "k": [
+           "yardımlaş",
+           "birlik",
+           "dayanış"
+          ]
+         }
+        ]
+       }
+      }
+     ],
+     "kazanim": "DKAB.7.2.2",
+     "id": "m8i1"
+    }
+   ]
+  },
+  {
+   "id": "m9",
+   "no": 9,
+   "kazanim": "DKAB.7.2.3",
+   "oncelik": 2,
+   "metin": [
+    "Hac ve kurban ibadetinin kültürümüze yansımalarıyla ilgili aşağıdaki soruları cevaplayınız.",
+    "Tablodaki örnek — Hac: Hac hazırlığı"
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "Hac ve kurban ibadetinin kültürümüze yansımalarıyla ilgili merak ettiğiniz konuları belirleyerek tabloya yazınız. (Hac için 2, kurban için 2 konu)",
+     "cevap": "Hac: hacı uğurlama, hacı ziyareti (hacdan dönenlere hacı denmesi de olur). Kurban: bayram hazırlığı, kurban etinin dağıtılması (teşrik tekbiri, bayram ziyareti, çocukları sevindirmek de olur).",
+     "anahtarlar": [
+      {
+       "ad": "Hac: 1. konu",
+       "k": [
+        "uğurla",
+        "hacı ziyaret",
+        "hac ziyaret",
+        "hacıları ziyaret",
+        "hacdan dön",
+        "hacı den",
+        "hacı kapı",
+        "karşıla",
+        "helal",
+        "zemzem",
+        "hurma",
+        "^kura ",
+        "kura çek",
+        "hac eğitim",
+        "hacı eğitim"
+       ]
+      },
+      {
+       "ad": "Hac: 2. konu",
+       "sira": [
+        [
+         "uğurla",
+         "hacı ziyaret",
+         "hac ziyaret",
+         "hacıları ziyaret",
+         "hacdan dön",
+         "hacı den",
+         "hacı kapı",
+         "karşıla",
+         "helal",
+         "zemzem",
+         "hurma",
+         "^kura ",
+         "kura çek",
+         "hac eğitim",
+         "hacı eğitim"
+        ],
+        [
+         "uğurla",
+         "hacı ziyaret",
+         "hac ziyaret",
+         "hacıları ziyaret",
+         "hacdan dön",
+         "hacı den",
+         "hacı kapı",
+         "karşıla",
+         "helal",
+         "zemzem",
+         "hurma",
+         "^kura ",
+         "kura çek",
+         "hac eğitim",
+         "hacı eğitim"
+        ]
+       ]
+      },
+      {
+       "ad": "Kurban: 1. konu",
+       "k": [
+        "bayram hazır",
+        "tekbir",
+        "bayram ziyaret",
+        "bayram namaz",
+        "bayramlaş",
+        "misafirlere ikram",
+        "et ikram",
+        "harçlık",
+        "şeker",
+        "sevindir",
+        "el öp",
+        "elini öp",
+        "dağıt",
+        "paylaş",
+        "bayramlık",
+        "arife"
+       ]
+      },
+      {
+       "ad": "Kurban: 2. konu",
+       "sira": [
+        [
+         "bayram hazır",
+         "tekbir",
+         "bayram ziyaret",
+         "bayram namaz",
+         "bayramlaş",
+         "misafirlere ikram",
+         "et ikram",
+         "harçlık",
+         "şeker",
+         "sevindir",
+         "el öp",
+         "elini öp",
+         "dağıt",
+         "paylaş",
+         "bayramlık",
+         "arife"
+        ],
+        [
+         "bayram hazır",
+         "tekbir",
+         "bayram ziyaret",
+         "bayram namaz",
+         "bayramlaş",
+         "misafirlere ikram",
+         "et ikram",
+         "harçlık",
+         "şeker",
+         "sevindir",
+         "el öp",
+         "elini öp",
+         "dağıt",
+         "paylaş",
+         "bayramlık",
+         "arife"
+        ]
+       ]
+      }
+     ],
+     "formul": "kultur",
+     "kisaCevap": "Hac: hacı uğurlama, hacı ziyareti. Kurban: bayram hazırlığı, et dağıtma.",
+     "tetik": [
+      "merak ettiğiniz konuları",
+      "tabloya yazınız"
+     ],
+     "kalipNot": "Konu → gelenek adı yaz: 2 hac, 2 kurban.",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Hac: hacı uğurlama, hacı ziyareti. Kurban: bayram hazırlığı, et dağıtma.",
+        "Hac: hacı uğurlama. Kurban: et dağıtma.",
+        "Hac: namaz, oruç. Kurban: zekât, abdest."
+       ],
+       "dogru": 0,
+       "ipucu": "Her ibadet için kaç konu gerekiyor?",
+       "aciklama": "İki hac, iki kurban geleneği var; hepsi kitapta geçiyor. (s. 69–71, MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "Hac, yolculuktan önce:",
+        "ornek": "hacı uğurlama",
+        "havuz": [
+         "yılbaşı kutlama",
+         "piknik yapma"
+        ],
+        "k": [
+         "uğurla",
+         "helal",
+         "hazır"
+        ]
+       },
+       {
+        "bas": "Hac, yolculuktan sonra:",
+        "ornek": "hacı ziyareti",
+        "havuz": [
+         "okul gezisi",
+         "maç izleme"
+        ],
+        "k": [
+         "ziyaret",
+         "zemzem",
+         "karşıla"
+        ]
+       },
+       {
+        "bas": "Kurban, bayramdan önce:",
+        "ornek": "bayram hazırlığı",
+        "havuz": [
+         "sınav hazırlığı",
+         "tatil planı"
+        ],
+        "k": [
+         "bayram hazır",
+         "bayramlık",
+         "arife"
+        ]
+       },
+       {
+        "bas": "Kurban kesildikten sonra:",
+        "ornek": "et dağıtma",
+        "havuz": [
+         "et satma",
+         "resim yapma"
+        ],
+        "k": [
+         "dağıt",
+         "paylaş",
+         "ikram"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "harf": "b",
+     "soru": "Belirlediğiniz konularla ilgili örnekteki gibi birer soru yazınız. (Örnek: Hacca gidecek vatandaşlarımız ne gibi hazırlıklar yapmaktadır?)",
+     "cevap": "Hacca gidenler kültürümüzde nasıl uğurlanır? Toplumumuzda hacdan dönenler niçin ziyaret edilir? Kültürümüzde bayram için ne gibi hazırlıklar yapılır? Kurban etleri kimlere dağıtılır?",
+     "anahtarlar": [
+      {
+       "ad": "1. soru",
+       "k": [
+        "nedir",
+        "mı?",
+        "mu?",
+        "nasıl",
+        "niçin",
+        "neden",
+        "^kim",
+        "^ne ",
+        "^neler",
+        "^hangi",
+        "^kaç",
+        "nerede",
+        "ne zaman"
+       ]
+      },
+      {
+       "ad": "2. soru",
+       "sira": [
+        [
+         "nedir",
+         "mı?",
+         "mu?",
+         "nasıl",
+         "niçin",
+         "neden",
+         "^kim",
+         "^ne ",
+         "^neler",
+         "^hangi",
+         "^kaç",
+         "nerede",
+         "ne zaman"
+        ],
+        [
+         "?",
+         ".",
+         "\n"
+        ],
+        [
+         "nedir",
+         "mı?",
+         "mu?",
+         "nasıl",
+         "niçin",
+         "neden",
+         "^kim",
+         "^ne ",
+         "^neler",
+         "^hangi",
+         "^kaç",
+         "nerede",
+         "ne zaman"
+        ]
+       ]
+      },
+      {
+       "ad": "3. soru",
+       "sira": [
+        [
+         "nedir",
+         "mı?",
+         "mu?",
+         "nasıl",
+         "niçin",
+         "neden",
+         "^kim",
+         "^ne ",
+         "^neler",
+         "^hangi",
+         "^kaç",
+         "nerede",
+         "ne zaman"
+        ],
+        [
+         "?",
+         ".",
+         "\n"
+        ],
+        [
+         "nedir",
+         "mı?",
+         "mu?",
+         "nasıl",
+         "niçin",
+         "neden",
+         "^kim",
+         "^ne ",
+         "^neler",
+         "^hangi",
+         "^kaç",
+         "nerede",
+         "ne zaman"
+        ],
+        [
+         "?",
+         ".",
+         "\n"
+        ],
+        [
+         "nedir",
+         "mı?",
+         "mu?",
+         "nasıl",
+         "niçin",
+         "neden",
+         "^kim",
+         "^ne ",
+         "^neler",
+         "^hangi",
+         "^kaç",
+         "nerede",
+         "ne zaman"
+        ]
+       ]
+      },
+      {
+       "ad": "4. soru",
+       "sira": [
+        [
+         "nedir",
+         "mı?",
+         "mu?",
+         "nasıl",
+         "niçin",
+         "neden",
+         "^kim",
+         "^ne ",
+         "^neler",
+         "^hangi",
+         "^kaç",
+         "nerede",
+         "ne zaman"
+        ],
+        [
+         "?",
+         ".",
+         "\n"
+        ],
+        [
+         "nedir",
+         "mı?",
+         "mu?",
+         "nasıl",
+         "niçin",
+         "neden",
+         "^kim",
+         "^ne ",
+         "^neler",
+         "^hangi",
+         "^kaç",
+         "nerede",
+         "ne zaman"
+        ],
+        [
+         "?",
+         ".",
+         "\n"
+        ],
+        [
+         "nedir",
+         "mı?",
+         "mu?",
+         "nasıl",
+         "niçin",
+         "neden",
+         "^kim",
+         "^ne ",
+         "^neler",
+         "^hangi",
+         "^kaç",
+         "nerede",
+         "ne zaman"
+        ],
+        [
+         "?",
+         ".",
+         "\n"
+        ],
+        [
+         "nedir",
+         "mı?",
+         "mu?",
+         "nasıl",
+         "niçin",
+         "neden",
+         "^kim",
+         "^ne ",
+         "^neler",
+         "^hangi",
+         "^kaç",
+         "nerede",
+         "ne zaman"
+        ]
+       ]
+      }
+     ],
+     "formul": "soru",
+     "kisaCevap": "Hacılar nasıl uğurlanır? Hacılar niçin ziyaret edilir? Bayrama nasıl hazırlanılır? Et kimlere dağıtılır?",
+     "tetik": [
+      "birer soru yazınız"
+     ],
+     "kalipNot": "Soru yaz → gelenek + nasıl / niçin / kime + soru işareti.",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Hacılar nasıl uğurlanır? Hacılar niçin ziyaret edilir? Bayrama nasıl hazırlanılır? Et kimlere dağıtılır?",
+        "Hacılar nasıl uğurlanır?",
+        "Hacı uğurlama, hacı ziyareti, bayram hazırlığı, et dağıtma."
+       ],
+       "dogru": 0,
+       "ipucu": "Dört konu var; her biri için bir soru cümlesi gerekiyor.",
+       "aciklama": "Dört soru cümlesi var, her birinde soru kelimesi geçiyor. (MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "Hacı uğurlama → Hacılar",
+        "ornek": "nasıl uğurlanır?",
+        "havuz": [
+         "uğurlanır.",
+         "gitti."
+        ],
+        "k": [
+         "nedir",
+         "mı?",
+         "mu?",
+         "nasıl",
+         "niçin",
+         "neden",
+         "^kim",
+         "^ne ",
+         "^neler",
+         "^hangi",
+         "^kaç",
+         "nerede",
+         "ne zaman"
+        ]
+       },
+       {
+        "bas": "Hacı ziyareti → Hacılar",
+        "ornek": "niçin ziyaret edilir?",
+        "havuz": [
+         "ziyaret edilir.",
+         "geldi."
+        ],
+        "k": [
+         "nedir",
+         "mı?",
+         "mu?",
+         "nasıl",
+         "niçin",
+         "neden",
+         "^kim",
+         "^ne ",
+         "^neler",
+         "^hangi",
+         "^kaç",
+         "nerede",
+         "ne zaman"
+        ]
+       },
+       {
+        "bas": "Bayram hazırlığı → Bayrama",
+        "ornek": "nasıl hazırlanılır?",
+        "havuz": [
+         "hazırlanılır.",
+         "az kaldı."
+        ],
+        "k": [
+         "nedir",
+         "mı?",
+         "mu?",
+         "nasıl",
+         "niçin",
+         "neden",
+         "^kim",
+         "^ne ",
+         "^neler",
+         "^hangi",
+         "^kaç",
+         "nerede",
+         "ne zaman"
+        ]
+       },
+       {
+        "bas": "Et dağıtma → Kurban eti",
+        "ornek": "kimlere dağıtılır?",
+        "havuz": [
+         "dağıtılır.",
+         "pişti."
+        ],
+        "k": [
+         "nedir",
+         "mı?",
+         "mu?",
+         "nasıl",
+         "niçin",
+         "neden",
+         "^kim",
+         "^ne ",
+         "^neler",
+         "^hangi",
+         "^kaç",
+         "nerede",
+         "ne zaman"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m10",
+   "no": 10,
+   "kazanim": "DKAB.7.2.3",
+   "oncelik": 3,
+   "metin": [
+    "Toplumumuzda Kurban Bayramı yaklaşırken, hacı adaylarını kutsal topraklara gidecek olmanın heyecanı sarar. Hazırlıklarını tamamlayan adaylar; eş, dost ve akrabalarıyla helalleşirler. Sevdikleri de onları uğurlamaya gelerek kendilerinden dua talep eder. Arife günü başlayan bayram coşkusu, bayram namazının ardından kesilen kurbanlar ve yapılan ziyaretlerle ibadete dönüşür. Kurban etleri ihtiyaç sahipleriyle paylaşılır, akraba ve komşulara ikram edilir. Bayram sonrasında ise hacdan dönenler ziyaret edilerek tebrik edilir; onlar da misafirlerine kutsal topraklardan getirdikleri zemzem suyu ve hurma ikram ederler."
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "Verilen metni inceleyerek hac ve kurban ibadetlerinin kültürümüze yansımalarıyla ilgili çıkarımlarınızı yazınız.",
+     "cevap": "Hac ve kurban ibadetleri toplumda paylaşma ve yardımlaşmayı artırır. Akrabalık ve komşuluk ilişkilerini canlı tutar. Misafirperverlik ve ikram geleneğinin sürmesini sağlar. Ortak sevinç yaşandığı için birlik ve beraberlik oluşur.",
+     "anahtarlar": [
+      {
+       "ad": "Paylaşma, yardımlaşma",
+       "k": [
+        "paylaş",
+        "yardım",
+        "dayanış",
+        "cömert"
+       ]
+      },
+      {
+       "ad": "Akrabalık, komşuluk",
+       "k": [
+        "akraba",
+        "komşu"
+       ]
+      },
+      {
+       "ad": "Misafirperverlik, ikram",
+       "k": [
+        "misafir",
+        "ikram"
+       ]
+      },
+      {
+       "ad": "Birlik, beraberlik",
+       "k": [
+        "birlik",
+        "beraber",
+        "kardeşlik",
+        "ortak sevinç",
+        "bir araya",
+        "kaynaş"
+       ]
+      }
+     ],
+     "formul": "kultur",
+     "kisaCevap": "Paylaşma ve yardımlaşma artar. Akraba ve komşu ilişkileri güçlenir. Misafire ikram sürer. Birlik ve beraberlik oluşur.",
+     "tetik": [
+      "çıkarımlarınızı yazınız"
+     ],
+     "kalipNot": "Çıkarım → metni yazma, ne kazandırdığını yaz: paylaşma, akraba ve komşu, ikram, birlik.",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Paylaşma ve yardımlaşma artar. Akraba ve komşu ilişkileri güçlenir. Misafire ikram sürer. Birlik ve beraberlik oluşur.",
+        "Paylaşma ve yardımlaşma artar.",
+        "Hacı adayları hazırlık yaptı, kurbanlar kesildi."
+       ],
+       "dogru": 0,
+       "ipucu": "“Çıkarımlarınızı” diyor: birden çok sonuç yaz. Metni yeniden anlatma.",
+       "aciklama": "Dört çıkarım: paylaşma, akrabalık ve komşuluk, ikram, birlik. (MEB çözümü)"
+      },
+      "parcalar": [
+       {
+        "bas": "Kurban etleri dağıtılır → Toplumda",
+        "ornek": "paylaşma ve yardımlaşma artar",
+        "havuz": [
+         "kavga artar",
+         "gürültü artar"
+        ],
+        "k": [
+         "paylaş",
+         "yardım",
+         "dayanış",
+         "cömert"
+        ]
+       },
+       {
+        "bas": "Ziyaretler yapılır →",
+        "ornek": "akraba ve komşu ilişkileri güçlenir",
+        "havuz": [
+         "yollar kapanır",
+         "herkes küser"
+        ],
+        "k": [
+         "akraba",
+         "komşu"
+        ]
+       },
+       {
+        "bas": "Zemzem, hurma verilir →",
+        "ornek": "misafire ikram geleneği sürer",
+        "havuz": [
+         "para kazanılır",
+         "oyun oynanır"
+        ],
+        "k": [
+         "misafir",
+         "ikram"
+        ]
+       },
+       {
+        "bas": "Bayramda herkes sevinir →",
+        "ornek": "birlik ve beraberlik oluşur",
+        "havuz": [
+         "yalnızlık artar",
+         "işler durur"
+        ],
+        "k": [
+         "birlik",
+         "beraber",
+         "kardeşlik",
+         "ortak sevinç",
+         "bir araya",
+         "kaynaş"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "ikizler": [
+    {
+     "metin": [
+      "Bayram sabahı Emir, babasıyla camiye gitti. Namazdan sonra herkes birbirine sarılıp bayramlaştı. Eve dönünce hazırlanan et paketlerini kurban kesemeyen yan evlere götürdü. Öğleden sonra kapı hiç boş kalmadı: teyzeler, dayılar, kuzenler geldi. Annesi hepsine baklava verdi."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Verilen metni inceleyerek kurban ibadetinin kültürümüze yansımalarıyla ilgili üç çıkarım yazınız.",
+       "cevap": "Kurban ibadeti paylaşma ve yardımlaşmayı artırır. Akrabalık ve komşuluk ilişkilerini güçlendirir. Bayramlaşma, toplumda birlik ve beraberlik oluşturur. (Misafire ikram geleneği de olur.)",
+       "anahtarlar": [
+        {
+         "ad": "1. çıkarım",
+         "k": [
+          "paylaş",
+          "yardım",
+          "dayanış",
+          "cömert",
+          "akraba",
+          "komşu",
+          "misafir",
+          "ikram",
+          "birlik",
+          "beraber",
+          "kardeşlik",
+          "ortak sevinç",
+          "bir araya",
+          "kaynaş"
+         ]
+        },
+        {
+         "ad": "2. çıkarım",
+         "sira": [
+          [
+           "paylaş",
+           "yardım",
+           "dayanış",
+           "cömert",
+           "akraba",
+           "komşu",
+           "misafir",
+           "ikram",
+           "birlik",
+           "beraber",
+           "kardeşlik",
+           "ortak sevinç",
+           "bir araya",
+           "kaynaş"
+          ],
+          [
+           ".",
+           "\n",
+           ",",
+           ";"
+          ],
+          [
+           "paylaş",
+           "yardım",
+           "dayanış",
+           "cömert",
+           "akraba",
+           "komşu",
+           "misafir",
+           "ikram",
+           "birlik",
+           "beraber",
+           "kardeşlik",
+           "ortak sevinç",
+           "bir araya",
+           "kaynaş"
+          ]
+         ]
+        },
+        {
+         "ad": "3. çıkarım",
+         "sira": [
+          [
+           "paylaş",
+           "yardım",
+           "dayanış",
+           "cömert",
+           "akraba",
+           "komşu",
+           "misafir",
+           "ikram",
+           "birlik",
+           "beraber",
+           "kardeşlik",
+           "ortak sevinç",
+           "bir araya",
+           "kaynaş"
+          ],
+          [
+           ".",
+           "\n",
+           ",",
+           ";"
+          ],
+          [
+           "paylaş",
+           "yardım",
+           "dayanış",
+           "cömert",
+           "akraba",
+           "komşu",
+           "misafir",
+           "ikram",
+           "birlik",
+           "beraber",
+           "kardeşlik",
+           "ortak sevinç",
+           "bir araya",
+           "kaynaş"
+          ],
+          [
+           ".",
+           "\n",
+           ",",
+           ";"
+          ],
+          [
+           "paylaş",
+           "yardım",
+           "dayanış",
+           "cömert",
+           "akraba",
+           "komşu",
+           "misafir",
+           "ikram",
+           "birlik",
+           "beraber",
+           "kardeşlik",
+           "ortak sevinç",
+           "bir araya",
+           "kaynaş"
+          ]
+         ]
+        }
+       ],
+       "formul": "kultur",
+       "kisaCevap": "Paylaşmayı artırır. Akrabalık bağlarını güçlendirir. Birlik ve beraberlik oluşturur.",
+       "tetik": [
+        "üç çıkarım yazınız"
+       ],
+       "kalipNot": "Çıkarım → metni yazma, ne kazandırdığını yaz: paylaşma, akraba ve komşu, ikram, birlik.",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "Et paketleri dağıtıldı →",
+          "ornek": "paylaşmayı artırır",
+          "havuz": [
+           "yorar",
+           "zaman alır"
+          ],
+          "k": [
+           "paylaş",
+           "yardım",
+           "dayanış",
+           "cömert"
+          ]
+         },
+         {
+          "bas": "Teyzeler, dayılar geldi →",
+          "ornek": "akrabalık bağlarını güçlendirir",
+          "havuz": [
+           "evi dağıtır",
+           "gürültü yapar"
+          ],
+          "k": [
+           "akraba",
+           "komşu"
+          ]
+         },
+         {
+          "bas": "Herkes sarıldı →",
+          "ornek": "birlik ve beraberlik oluşturur",
+          "havuz": [
+           "kalabalık yapar",
+           "sıra oluşturur"
+          ],
+          "k": [
+           "birlik",
+           "beraber",
+           "kardeşlik",
+           "ortak sevinç",
+           "bir araya",
+           "kaynaş"
+          ]
+         }
+        ]
+       }
+      }
+     ],
+     "kazanim": "DKAB.7.2.3",
+     "id": "m10i1"
+    }
+   ]
+  }
+ ],
+ "kuarkHata": [
+  {
+   "kazanim": "DKAB.7.1.3",
+   "tur": "eksik",
+   "soru": "Meleklere inanmanın insana kazandırdıklarından birini gerekçesiyle yazınız.",
+   "kuark": "Sorumlu davranır.",
+   "secenekler": [
+    "Eksik: gerekçesi yazılmamış.",
+    "Yanlış: melek inancı sorumluluk kazandırmaz.",
+    "Tam, eksik yok."
+   ],
+   "dogru": 0,
+   "ipucu": "“Gerekçesiyle” ne istiyor?",
+   "aciklama": "Kazanç + çünkü + neden. (s. 34)",
+   "dogruCevap": "Sorumlu davranır, çünkü yaptıklarının yazıldığını bilir.",
+   "tamamla": {
+    "once": "Sorumlu davranır, çünkü yaptıklarının",
+    "ornek": "yazıldığını bilir",
+    "sonra": ".",
+    "k": [
+     "yazıl",
+     "kaydedil"
+    ],
+    "havuz": [
+     "unutulduğunu sanır",
+     "önemsiz olduğunu düşünür"
+    ]
+   }
+  },
+  {
+   "kazanim": "DKAB.7.2.1",
+   "tur": "eksik",
+   "soru": "Haccın farzlarını yazınız.",
+   "kuark": "İhrama girmek, Kâbe'yi tavaf etmek.",
+   "secenekler": [
+    "Eksik: bir farz daha var.",
+    "Yanlış: tavaf farz değildir.",
+    "Tam, eksik yok."
+   ],
+   "dogru": 0,
+   "ipucu": "Haccın kaç farzı vardı?",
+   "aciklama": "Üç farz: ihram, Arafat'ta vakfe, tavaf. (s. 56)",
+   "dogruCevap": "İhrama girmek, Kâbe'yi tavaf etmek ve Arafat'ta vakfe yapmak.",
+   "tamamla": {
+    "once": "İhrama girmek, Kâbe'yi tavaf etmek ve",
+    "ornek": "Arafat'ta vakfe yapmak",
+    "sonra": ".",
+    "k": [
+     "arafat",
+     "vakfe"
+    ],
+    "havuz": [
+     "saçları tıraş etmek",
+     "say yapmak"
+    ]
+   }
+  },
+  {
+   "kazanim": "DKAB.7.2.1",
+   "tur": "yanilgi",
+   "soru": "Umrede neler yapılır?",
+   "kuark": "İhrama girilir, tavaf ve say yapılır, Arafat'ta vakfe yapılır.",
+   "secenekler": [
+    "Yanlış: umrede vakfe yoktur.",
+    "Yanlış: umrede tavaf yoktur.",
+    "Doğru, hata yok."
+   ],
+   "dogru": 0,
+   "ipucu": "Hangisi yalnız hacda var?",
+   "aciklama": "Umre: ihram, tavaf, say, tıraş. Arafat vakfesi yalnız hacda. (s. 58, 59)",
+   "dogruCevap": "İhrama girilir, tavaf ve say yapılır, sonra tıraş olunur.",
+   "tamamla": {
+    "once": "İhrama girilir, tavaf ve say yapılır, sonra",
+    "ornek": "tıraş olunur",
+    "sonra": ".",
+    "k": [
+     "tıraş",
+     "saç"
+    ],
+    "havuz": [
+     "Arafat'a gidilir",
+     "şeytan taşlanır"
+    ]
+   }
+  },
+  {
+   "kazanim": "DKAB.7.2.2",
+   "tur": "yanilgi",
+   "soru": "Müslümanlar kurbanı niçin keser?",
+   "kuark": "Et dağıtmak için.",
+   "secenekler": [
+    "Yanlış: asıl amaç Allah'ın rızasıdır.",
+    "Yanlış: kurban eti dağıtılmaz.",
+    "Doğru, hata yok."
+   ],
+   "dogru": 0,
+   "ipucu": "Kurban kimin için kesiliyor?",
+   "aciklama": "Kurbanı yalnız et paylaşmak diye anlatmak doğru değildir. (s. 64)",
+   "dogruCevap": "Kurban, Allah'ın rızasını kazanmak için kesilir.",
+   "tamamla": {
+    "once": "Kurban,",
+    "ornek": "Allah'ın rızasını kazanmak",
+    "sonra": "için kesilir.",
+    "k": [
+     "rıza"
+    ],
+    "havuz": [
+     "çok et yemek",
+     "gösteriş yapmak"
+    ]
+   }
+  },
+  {
+   "kazanim": "DKAB.7.2.2",
+   "tur": "eksik",
+   "soru": "Hz. İsmail kıssasıyla kurban ibadeti arasındaki ilişkiyi yazınız.",
+   "kuark": "Hz. İbrahim ve Hz. İsmail Allah'ın emrine teslim oldular.",
+   "secenekler": [
+    "Eksik: bugünkü kurbanla bağı yazılmamış.",
+    "Yanlış: emre karşı çıktılar.",
+    "Tam, eksik yok."
+   ],
+   "dogru": 0,
+   "ipucu": "“İlişki” iki tarafı bağlar.",
+   "aciklama": "Kıssa + bugün: Müslümanlar bağlılığını gösterir. (MEB soru 7)",
+   "dogruCevap": "Onlar teslim oldular. Müslümanlar da kurban keserek Allah'a bağlılıklarını gösterir.",
+   "tamamla": {
+    "once": "Onlar teslim oldular. Müslümanlar da kurban keserek",
+    "ornek": "Allah'a bağlılıklarını gösterir",
+    "sonra": ".",
+    "k": [
+     "bağlılı",
+     "teslim"
+    ],
+    "havuz": [
+     "alışveriş yapar",
+     "yolculuğa çıkar"
+    ]
+   }
+  },
+  {
+   "kazanim": "DKAB.7.2.3",
+   "tur": "eksik",
+   "soru": "Hac ve kurbanın kültürümüze yansımalarıyla ilgili iki çıkarım yazınız.",
+   "kuark": "Paylaşmayı artırır.",
+   "secenekler": [
+    "Eksik: bir çıkarım daha gerekiyor.",
+    "Yanlış: paylaşmayı azaltır.",
+    "Tam, eksik yok."
+   ],
+   "dogru": 0,
+   "ipucu": "Soru kaç çıkarım istiyor?",
+   "aciklama": "4 Hazır Cümle'den ikincisini ekle. (MEB soru 10)",
+   "dogruCevap": "Paylaşmayı artırır. Ayrıca akrabalık bağlarını güçlendirir.",
+   "tamamla": {
+    "once": "Paylaşmayı artırır. Ayrıca",
+    "ornek": "akrabalık bağlarını güçlendirir",
+    "sonra": ".",
+    "k": [
+     "akraba",
+     "komşu",
+     "birlik",
+     "beraber",
+     "kardeşlik",
+     "ortak sevinç",
+     "bir araya",
+     "kaynaş",
+     "misafir",
+     "ikram"
+    ],
+    "havuz": [
+     "yolları kapatır",
+     "gürültü yapar"
+    ]
+   }
+  },
+  {
+   "kazanim": "DKAB.7.2.3",
+   "tur": "eksik",
+   "soru": "“Hacı ziyareti” konusuyla ilgili bir soru yazınız.",
+   "kuark": "Hacı ziyareti.",
+   "secenekler": [
+    "Eksik: bu bir soru cümlesi değil.",
+    "Yanlış: hacılar ziyaret edilmez.",
+    "Tam, eksik yok."
+   ],
+   "dogru": 0,
+   "ipucu": "Soru cümlesinde nasıl, niçin gibi bir kelime olur.",
+   "aciklama": "Gelenek + soru kelimesi + soru işareti. (MEB soru 9)",
+   "dogruCevap": "Hacılar niçin ziyaret edilir?",
+   "tamamla": {
+    "once": "Hacılar",
+    "ornek": "niçin ziyaret edilir?",
+    "sonra": "",
+    "k": [
+     "niçin",
+     "neden",
+     "nasıl"
+    ],
+    "havuz": [
+     "ziyaret edilir.",
+     "evdedir."
+    ]
+   }
+  }
+ ],
+ "provalar": [
+  {
+   "id": "p1",
+   "ad": "Prova",
+   "sorular": [
+    {
+     "kazanim": "DKAB.7.1.3",
+     "puan": 16,
+     "benzer": "m4",
+     "metin": [
+      "Duru, teneffüste boş sınıfta içinde para olan bir cüzdan buldu. Etrafta kimse yoktu. “Kimse görmese de bunu almam doğru olmaz.” diye düşündü ve cüzdanı hemen nöbetçi öğretmene götürdü."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Duru'nun davranışında melek ve ahiret inancının etkisini gerekçesiyle açıklayınız.",
+       "cevap": "Duru, yaptıklarının melekler tarafından yazıldığını ve ahirette hesap vereceğini bilir. Bu yüzden haksızlık yapmaz, cüzdanı teslim eder.",
+       "anahtarlar": [
+        {
+         "ad": "Yazıldığını, hesap vereceğini bilir",
+         "k": [
+          "yazıl",
+          "kaydedil",
+          "hesap",
+          "hesab"
+         ]
+        },
+        {
+         "ad": "Bu yüzden haksızlık yapmaz, teslim eder",
+         "k": [
+          "haksızlık",
+          "teslim",
+          "geri ver",
+          "almadı",
+          "almaz",
+          "kötülükten",
+          "sorumlu",
+          "çalma",
+          "dürüst"
+         ]
+        }
+       ],
+       "formul": "kazanc",
+       "puan": 8
+      },
+      {
+       "harf": "b",
+       "soru": "Bu davranışta görülen iki ahlaki değeri yazınız.",
+       "cevap": "Dürüstlük (doğruluk) ve sorumluluk.",
+       "anahtarlar": [
+        {
+         "ad": "1. değer",
+         "k": [
+          "dürüst",
+          "doğru",
+          "sorumlu",
+          "güven",
+          "emanet",
+          "adalet",
+          "yardım",
+          "vicdan",
+          "merhamet"
+         ]
+        },
+        {
+         "ad": "2. değer",
+         "sira": [
+          [
+           "dürüst",
+           "doğru",
+           "sorumlu",
+           "güven",
+           "emanet",
+           "adalet",
+           "yardım",
+           "vicdan",
+           "merhamet"
+          ],
+          [
+           ",",
+           ".",
+           "\n",
+           " ve "
+          ],
+          [
+           "dürüst",
+           "doğru",
+           "sorumlu",
+           "güven",
+           "emanet",
+           "adalet",
+           "yardım",
+           "vicdan",
+           "merhamet"
+          ]
+         ]
+        }
+       ],
+       "puan": 8
+      }
+     ]
+    },
+    {
+     "kazanim": "DKAB.7.1.3",
+     "puan": 16,
+     "benzer": "ek1",
+     "metin": [
+      "Aşağıdaki cümleleri “çünkü” ile tamamlayınız."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Ahirete inanan insan zorluklar karşısında sabreder. Çünkü …",
+       "cevap": "Çünkü dünyanın bir imtihan yeri olduğunu bilir.",
+       "anahtarlar": [
+        {
+         "ad": "Dünya imtihan yeri",
+         "k": [
+          "imtihan",
+          "sınav",
+          "karşılığ",
+          "ödül",
+          "mükafat"
+         ]
+        }
+       ],
+       "formul": "cunku",
+       "puan": 8
+      },
+      {
+       "harf": "b",
+       "soru": "Meleklere inanan insan yalandan ve haksızlıktan uzak durur. Çünkü …",
+       "cevap": "Çünkü davranışlarının melekler tarafından kaydedildiğini bilir.",
+       "anahtarlar": [
+        {
+         "ad": "Davranışları yazılır",
+         "k": [
+          "yaz",
+          "kayded",
+          "kayıt",
+          "not al",
+          "görüyor",
+          "gördü"
+         ]
+        }
+       ],
+       "formul": "cunku",
+       "puan": 8
+      }
+     ]
+    },
+    {
+     "kazanim": "DKAB.7.2.1",
+     "puan": 18,
+     "benzer": "m6",
+     "metin": [
+      "Hac ve umre ibadetleriyle ilgili aşağıdaki soruları cevaplayınız."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Haccın farzlarını yazınız.",
+       "cevap": "İhrama girmek, Arafat'ta vakfe yapmak, Kâbe'yi tavaf etmek.",
+       "anahtarlar": [
+        {
+         "ad": "İhram",
+         "k": [
+          "ihram"
+         ]
+        },
+        {
+         "ad": "Arafat'ta vakfe",
+         "k": [
+          "vakfe",
+          "arafat"
+         ]
+        },
+        {
+         "ad": "Tavaf",
+         "k": [
+          "tavaf"
+         ]
+        }
+       ],
+       "formul": "grup",
+       "puan": 9
+      },
+      {
+       "harf": "b",
+       "soru": "Hac ile umre arasındaki farklardan ikisini yazınız.",
+       "cevap": "Hac farzdır, umre sünnettir. Haccın belirli bir zamanı vardır, umre hac günleri dışında yıl boyunca yapılabilir. (Hacda vakfe ve şeytan taşlama vardır, umrede yoktur.)",
+       "anahtarlar": [
+        {
+         "ad": "1. fark",
+         "k": [
+          "farz",
+          "sünnet",
+          "zaman",
+          "vakti",
+          "vakit",
+          "vakfe",
+          "taşla",
+          "kurban",
+          "arafat",
+          "belli gün",
+          "istenen",
+          "yıl boyu"
+         ]
+        },
+        {
+         "ad": "2. fark",
+         "sira": [
+          [
+           "farz",
+           "sünnet",
+           "zaman",
+           "vakti",
+           "vakit",
+           "vakfe",
+           "taşla",
+           "kurban",
+           "arafat",
+           "belli gün",
+           "istenen",
+           "yıl boyu"
+          ],
+          [
+           ".",
+           "\n",
+           ";"
+          ],
+          [
+           "farz",
+           "sünnet",
+           "zaman",
+           "vakti",
+           "vakit",
+           "vakfe",
+           "taşla",
+           "kurban",
+           "arafat",
+           "belli gün",
+           "istenen",
+           "yıl boyu"
+          ]
+         ]
+        }
+       ],
+       "formul": "grup",
+       "puan": 9
+      }
+     ]
+    },
+    {
+     "kazanim": "DKAB.7.2.2",
+     "puan": 16,
+     "benzer": "m8",
+     "metin": [
+      "“… Şu hâlde yalnız O'na teslim olun. Alçak gönüllüleri müjdele!” (Hac suresi 34. ayet)",
+      "Müslümanlar kurban keserken Hz. İbrahim ile Hz. İsmail'i hatırlarlar."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Ayetten de yararlanarak Müslümanların kurban keserken Hz. İbrahim ve Hz. İsmail'i hatırlamasının nedenini yazınız.",
+       "cevap": "Çünkü Hz. İbrahim ve Hz. İsmail Allah'ın emrine teslim olmuşlardır. Kurban kesen Müslüman da Allah'a bağlılığını gösterir.",
+       "anahtarlar": [
+        {
+         "ad": "Emre teslim oldular",
+         "k": [
+          "teslim",
+          "itaat",
+          "emrine uy",
+          "emre uy",
+          "boyun eğ",
+          "emrini yerine",
+          "emri yerine",
+          "emrini yap"
+         ]
+        },
+        {
+         "ad": "Müslüman bağlılığını gösterir",
+         "k": [
+          "bağlılı",
+          "hatırla",
+          "temel",
+          "gösterir",
+          "gösteriyor",
+          "örnek al",
+          "itaat eder",
+          "itaate hazır",
+          "rıza"
+         ]
+        }
+       ],
+       "formul": "kissa",
+       "puan": 8
+      },
+      {
+       "harf": "b",
+       "soru": "Kurban ibadetinin bir amacını ve topluma bir kazandırdığını yazınız.",
+       "cevap": "Amacı: Allah'ın rızasını kazanmak. Topluma kazandırdığı: Paylaşmayı ve yardımlaşmayı artırır.",
+       "anahtarlar": [
+        {
+         "ad": "Allah'ın rızası, takva",
+         "k": [
+          "rıza",
+          "takva",
+          "bağlılı",
+          "şükür",
+          "yakınlaş",
+          "yaklaş"
+         ]
+        },
+        {
+         "ad": "Paylaşma, yardımlaşma",
+         "k": [
+          "paylaş",
+          "yardım",
+          "dayanış",
+          "cömert",
+          "birlik"
+         ]
+        }
+       ],
+       "formul": "nicin",
+       "puan": 8
+      }
+     ]
+    },
+    {
+     "kazanim": "DKAB.7.2.3",
+     "puan": 18,
+     "benzer": "m10",
+     "metin": [
+      "Hasan amca hacdan dönmeden önce ailesi evin kapısını süsledi. Kardeşleri, yeğenleri ve alt kattaki aileler onu tebrik etmeye geldi. Hasan amca herkese zemzem ve hurma verdi, çocuklara tesbih dağıttı. O akşam ev şenlendi."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Verilen metni inceleyerek hac ibadetinin kültürümüze yansımalarıyla ilgili üç çıkarım yazınız.",
+       "cevap": "Komşuluk ve akrabalık ilişkilerini güçlendirir. Misafirperverlik ve ikram geleneğini sürdürür. Paylaşmayı artırır, insanlar arasında birlik ve beraberlik oluşturur.",
+       "anahtarlar": [
+        {
+         "ad": "1. çıkarım",
+         "k": [
+          "paylaş",
+          "yardım",
+          "dayanış",
+          "cömert",
+          "akraba",
+          "komşu",
+          "misafir",
+          "ikram",
+          "birlik",
+          "beraber",
+          "kardeşlik",
+          "ortak sevinç",
+          "bir araya",
+          "kaynaş"
+         ]
+        },
+        {
+         "ad": "2. çıkarım",
+         "sira": [
+          [
+           "paylaş",
+           "yardım",
+           "dayanış",
+           "cömert",
+           "akraba",
+           "komşu",
+           "misafir",
+           "ikram",
+           "birlik",
+           "beraber",
+           "kardeşlik",
+           "ortak sevinç",
+           "bir araya",
+           "kaynaş"
+          ],
+          [
+           ".",
+           "\n",
+           ",",
+           ";"
+          ],
+          [
+           "paylaş",
+           "yardım",
+           "dayanış",
+           "cömert",
+           "akraba",
+           "komşu",
+           "misafir",
+           "ikram",
+           "birlik",
+           "beraber",
+           "kardeşlik",
+           "ortak sevinç",
+           "bir araya",
+           "kaynaş"
+          ]
+         ]
+        },
+        {
+         "ad": "3. çıkarım",
+         "sira": [
+          [
+           "paylaş",
+           "yardım",
+           "dayanış",
+           "cömert",
+           "akraba",
+           "komşu",
+           "misafir",
+           "ikram",
+           "birlik",
+           "beraber",
+           "kardeşlik",
+           "ortak sevinç",
+           "bir araya",
+           "kaynaş"
+          ],
+          [
+           ".",
+           "\n",
+           ",",
+           ";"
+          ],
+          [
+           "paylaş",
+           "yardım",
+           "dayanış",
+           "cömert",
+           "akraba",
+           "komşu",
+           "misafir",
+           "ikram",
+           "birlik",
+           "beraber",
+           "kardeşlik",
+           "ortak sevinç",
+           "bir araya",
+           "kaynaş"
+          ],
+          [
+           ".",
+           "\n",
+           ",",
+           ";"
+          ],
+          [
+           "paylaş",
+           "yardım",
+           "dayanış",
+           "cömert",
+           "akraba",
+           "komşu",
+           "misafir",
+           "ikram",
+           "birlik",
+           "beraber",
+           "kardeşlik",
+           "ortak sevinç",
+           "bir araya",
+           "kaynaş"
+          ]
+         ]
+        }
+       ],
+       "formul": "kultur",
+       "puan": 18
+      }
+     ]
+    },
+    {
+     "kazanim": "DKAB.7.2.3",
+     "puan": 16,
+     "benzer": "m9",
+     "metin": [
+      "Kurban Bayramı kültürümüzde birçok geleneğin yaşatılmasını sağlar."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Kurban Bayramı'yla ilgili iki gelenek yazınız.",
+       "cevap": "Bayram ziyareti yapmak, kurban etini dağıtmak. (Bayram namazından sonra bayramlaşmak, çocuklara harçlık vermek de olur.)",
+       "anahtarlar": [
+        {
+         "ad": "1. gelenek",
+         "k": [
+          "bayram hazır",
+          "tekbir",
+          "bayram ziyaret",
+          "bayram namaz",
+          "bayramlaş",
+          "misafirlere ikram",
+          "et ikram",
+          "harçlık",
+          "şeker",
+          "sevindir",
+          "el öp",
+          "elini öp",
+          "dağıt",
+          "paylaş",
+          "bayramlık",
+          "arife",
+          "ziyaret"
+         ]
+        },
+        {
+         "ad": "2. gelenek",
+         "sira": [
+          [
+           "bayram hazır",
+           "tekbir",
+           "bayram ziyaret",
+           "bayram namaz",
+           "bayramlaş",
+           "misafirlere ikram",
+           "et ikram",
+           "harçlık",
+           "şeker",
+           "sevindir",
+           "el öp",
+           "elini öp",
+           "dağıt",
+           "paylaş",
+           "bayramlık",
+           "arife",
+           "ziyaret"
+          ],
+          [
+           ".",
+           "\n",
+           ",",
+           ";",
+           " ve "
+          ],
+          [
+           "bayram hazır",
+           "tekbir",
+           "bayram ziyaret",
+           "bayram namaz",
+           "bayramlaş",
+           "misafirlere ikram",
+           "et ikram",
+           "harçlık",
+           "şeker",
+           "sevindir",
+           "el öp",
+           "elini öp",
+           "dağıt",
+           "paylaş",
+           "bayramlık",
+           "arife",
+           "ziyaret"
+          ]
+         ]
+        }
+       ],
+       "formul": "kultur",
+       "puan": 8
+      },
+      {
+       "harf": "b",
+       "soru": "Yazdığınız geleneklerle ilgili iki soru yazınız.",
+       "cevap": "Bayramda kimler ziyaret edilir? Kurban eti nasıl paylaştırılır?",
+       "anahtarlar": [
+        {
+         "ad": "1. soru",
+         "k": [
+          "nedir",
+          "mı?",
+          "mu?",
+          "nasıl",
+          "niçin",
+          "neden",
+          "^kim",
+          "^ne ",
+          "^neler",
+          "^hangi",
+          "^kaç",
+          "nerede",
+          "ne zaman"
+         ]
+        },
+        {
+         "ad": "2. soru",
+         "sira": [
+          [
+           "nedir",
+           "mı?",
+           "mu?",
+           "nasıl",
+           "niçin",
+           "neden",
+           "^kim",
+           "^ne ",
+           "^neler",
+           "^hangi",
+           "^kaç",
+           "nerede",
+           "ne zaman"
+          ],
+          [
+           "?",
+           ".",
+           "\n"
+          ],
+          [
+           "nedir",
+           "mı?",
+           "mu?",
+           "nasıl",
+           "niçin",
+           "neden",
+           "^kim",
+           "^ne ",
+           "^neler",
+           "^hangi",
+           "^kaç",
+           "nerede",
+           "ne zaman"
+          ]
+         ]
+        }
+       ],
+       "formul": "soru",
+       "puan": 8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
