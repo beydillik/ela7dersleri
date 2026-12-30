@@ -1,0 +1,396 @@
+{
+ "id": "u6k2",
+ "unite": "Unit 6: Think outside the box",
+ "baslik": "Making things 2 (press, pull, reduce, remove…)",
+ "sayfalar": "SB s. 71, 123, 133 · WB s. 48, 54",
+ "giris": "Bu konuda 7 yeni fiil var: basmak, çekmek, koymak, çıkarmak… Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "press",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='22' y='14' width='76' height='34' rx='8' fill='#5c6a8c' stroke='#1b2340' stroke-width='1.6'/><ellipse cx='60' cy='31' rx='20' ry='10' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><g transform='translate(60 42) scale(0.85)'><path d='M-7,0 Q-9,-5 -4,-8 Q0,-10 4,-8 Q9,-5 7,0 V22 H24 Q32,22 32,32 V46 Q32,56 20,56 H0 Q-10,56 -16,46 L-24,32 Q-22,24 -14,27 L-7,33 Z' fill='#f0c79a' stroke='#1b2340' stroke-width='1.6'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>basmak</text></svg>",
+   "aciklama": "Basmak, bastırmak. Parmağınla ya da elinle itmek.",
+   "ek": "{{press the button}}: düğmeye basmak.",
+   "akilda": "basmak, bastırmak",
+   "ornek": "Lara collects flowers - she presses them flat and puts them in a scrapbook.",
+   "ornekTr": "Lara çiçek toplar; onları bastırıp düzleştirir ve bir deftere koyar. (WB s. 48)",
+   "soru": {
+    "soru": "Asansörü çağırmak için düğmeye ne yaparsın?",
+    "secenekler": [
+     "pull",
+     "press",
+     "remove"
+    ],
+    "dogru": 1,
+    "ipucu": "Parmağınla düğmeyi itiyorsun.",
+    "aciklama": "{{press the button}}: düğmeye basmak. (SB s. 123; örnek bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "pull",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(32 92) scale(1)'><g transform='translate(0 0) scale(1.6)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><path d='M46,62 H84' stroke='#d9b27a' stroke-width='5'/><g transform='translate(92 92) scale(0.6)'><rect x='-32' y='-40' width='64' height='40' fill='#c99a62' stroke='#1b2340' stroke-width='1.6'/><path d='M-32,-40 L-46,-52 H-12 L0,-40 Z M32,-40 L46,-52 H12 L0,-40 Z' fill='#dbb27e' stroke='#1b2340' stroke-width='1.6'/><path d='M0,-40 V-16' stroke='#a9743f' stroke-width='6'/></g><path d='M80,32 H52' stroke='#ffd166' stroke-width='6' stroke-linecap='round'/><path d='M40,32 L54,22 V42 Z' fill='#ffd166'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>çekmek</text></svg>",
+   "aciklama": "Çekmek. Bir şeyi kendine doğru getirmek.",
+   "ek": "Tersi {{push}}: itmek. Kapılarda bu iki kelimeyi görürsün.",
+   "akilda": "çekmek",
+   "ornek": "Pull the paper off the ice lollies before the children eat them.",
+   "ornekTr": "Çocuklar yemeden önce meyveli buzların kâğıdını çek. (WB s. 54)",
+   "soru": {
+    "soru": "Halatı kendine doğru getiriyorsun. Hangi fiil?",
+    "secenekler": [
+     "pull",
+     "press",
+     "dip"
+    ],
+    "dogru": 0,
+    "ipucu": "Eşya sana doğru geliyor.",
+    "aciklama": "{{pull}}: çekmek. (SB s. 71; örnek bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "place",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M12,80 H108 M24,80 V96 M96,80 V96' stroke='#a9743f' stroke-width='6' stroke-linecap='round'/><g transform='translate(60 76) scale(0.95)'><path d='M-14,-38 H14 L11,0 H-11 Z' fill='#e8f3ff' fill-opacity='.35' stroke='#e8eefc' stroke-width='2.5'/><path d='M-12.4,-20 H12.4 L10,-2 H-10 Z' fill='#8fd0ff'/></g><g transform='translate(60 20) scale(0.8)'><g transform='rotate(90) scale(1)'><path d='M-16,0 H4' stroke='#ffd166' stroke-width='6' stroke-linecap='round'/><path d='M16,0 L2,-10 V10 Z' fill='#ffd166'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>yerleştirmek</text></svg>",
+   "aciklama": "Koymak, yerleştirmek. Bir şeyi belli bir yere bırakmak.",
+   "ek": "{{place it on the table}}: onu masaya koymak.",
+   "akilda": "koymak, yerleştirmek",
+   "ornek": "Remove the cake from the oven and place it on a plate to cool.",
+   "ornekTr": "Keki fırından çıkar ve soğuması için bir tabağa koy. (WB s. 48)",
+   "soru": {
+    "soru": "Vazoyu dikkatle rafın ortasına bırakıyorsun. Hangi fiil?",
+    "secenekler": [
+     "reduce",
+     "dip",
+     "place"
+    ],
+    "dogru": 2,
+    "ipucu": "Eşyayı belli bir yere bırakıyorsun.",
+    "aciklama": "{{place}}: koymak, yerleştirmek. (SB s. 123; örnek bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "remove",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 94) scale(0.95)'><rect x='-32' y='-40' width='64' height='40' fill='#c99a62' stroke='#1b2340' stroke-width='1.6'/><path d='M-32,-40 L-46,-52 H-12 L0,-40 Z M32,-40 L46,-52 H12 L0,-40 Z' fill='#dbb27e' stroke='#1b2340' stroke-width='1.6'/><path d='M0,-40 V-16' stroke='#a9743f' stroke-width='6'/></g><g transform='translate(60 46) scale(0.7)'><path d='M-28,0 L-24,-18 H24 L28,0 Z' fill='#c98f4a' stroke='#1b2340' stroke-width='1.6'/><path d='M-27,-18 Q-24,-38 0,-38 Q24,-38 27,-18 Z' fill='#ffb3c7' stroke='#1b2340' stroke-width='1.6'/><circle cy='-40' r='5' fill='#d8433a' stroke='#1b2340' stroke-width='1.6'/></g><g transform='translate(98 34) scale(0.8)'><g transform='rotate(-90) scale(1)'><path d='M-16,0 H4' stroke='#ffd166' stroke-width='6' stroke-linecap='round'/><path d='M16,0 L2,-10 V10 Z' fill='#ffd166'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>çıkarmak</text></svg>",
+   "aciklama": "Çıkarmak, ortadan kaldırmak. Bir şeyi bulunduğu yerden almak.",
+   "ek": "{{remove … from …}}: bir şeyi bir yerden çıkarmak.",
+   "akilda": "çıkarmak, kaldırmak",
+   "ornek": "If the fruit has stones in it, remove them before you cook it.",
+   "ornekTr": "Meyvenin çekirdeği varsa pişirmeden önce onları çıkar. (WB s. 54)",
+   "soru": {
+    "soru": "Telefonunu kılıfından alıyorsun. Hangi fiil?",
+    "secenekler": [
+     "place",
+     "remove",
+     "increase"
+    ],
+    "dogru": 1,
+    "ipucu": "Eşya bulunduğu yerden ayrılıyor.",
+    "aciklama": "{{remove}}: çıkarmak. (SB s. 123; örnek bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "increase",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='20' y='78' width='16' height='12' rx='2' fill='#57d68d'/><rect x='41' y='63' width='16' height='27' rx='2' fill='#57d68d'/><rect x='62' y='48' width='16' height='42' rx='2' fill='#57d68d'/><rect x='83' y='33' width='16' height='57' rx='2' fill='#57d68d'/><path d='M18,54 L66,18' stroke='#ffd166' stroke-width='5' stroke-linecap='round'/><path d='M78,10 L70,25 L61,13 Z' fill='#ffd166'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>artırmak</text></svg>",
+   "aciklama": "Artmak, artırmak. Sayının ya da miktarın çoğalması.",
+   "ek": "{{increase the temperature}}: sıcaklığı artırmak.",
+   "akilda": "artmak, artırmak",
+   "ornek": "Increase the oven temperature from 150 °C to 200 °C.",
+   "ornekTr": "Fırının sıcaklığını 150 °C'den 200 °C'ye çıkar. (WB s. 48)",
+   "soru": {
+    "soru": "Televizyonun sesini 10'dan 20'ye çıkardın. Hangi fiil?",
+    "secenekler": [
+     "increase",
+     "remove",
+     "press"
+    ],
+    "dogru": 0,
+    "ipucu": "Sayı büyüdü.",
+    "aciklama": "{{increase}}: artırmak. (SB s. 123; örnek bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "reduce",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='20' y='33' width='16' height='57' rx='2' fill='#ff9f5a'/><rect x='41' y='48' width='16' height='42' rx='2' fill='#ff9f5a'/><rect x='62' y='63' width='16' height='27' rx='2' fill='#ff9f5a'/><rect x='83' y='78' width='16' height='12' rx='2' fill='#ff9f5a'/><path d='M50,16 L92,48' stroke='#ffd166' stroke-width='5' stroke-linecap='round'/><path d='M104,57 L87,54 L97,41 Z' fill='#ffd166'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>azaltmak</text></svg>",
+   "aciklama": "Azaltmak. Bir şeyi daha az yapmak.",
+   "ek": "{{reduce the time}}: süreyi azaltmak. {{increase}} fiilinin tersidir.",
+   "akilda": "azaltmak",
+   "ornek": "We should reduce the number of plastic bags we use.",
+   "ornekTr": "Kullandığımız plastik poşet sayısını azaltmalıyız. (SB s. 133)",
+   "soru": {
+    "soru": "Günde üç saat oyun oynuyordun, artık bir saat oynuyorsun. Hangi fiil?",
+    "secenekler": [
+     "increase",
+     "place",
+     "reduce"
+    ],
+    "dogru": 2,
+    "ipucu": "Süre uzadı mı, kısaldı mı?",
+    "aciklama": "{{reduce}}: azaltmak. (SB s. 123; örnek bizim)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "dip",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 96) scale(1.35)'><path d='M-14,-38 H14 L11,0 H-11 Z' fill='#e8f3ff' fill-opacity='.35' stroke='#e8eefc' stroke-width='2.5'/><path d='M-13.1,-29 H13.1 L10,-2 H-10 Z' fill='#a9743f'/></g><g transform='rotate(-14 66 40)'><circle cx='66' cy='38' r='19' fill='#d9a25a' stroke='#1b2340' stroke-width='1.6'/><circle cx='60' cy='32' r='2.6' fill='#6b4a2b'/><circle cx='71' cy='34' r='2.6' fill='#6b4a2b'/><circle cx='66' cy='44' r='2.6' fill='#6b4a2b'/></g><g transform='translate(100 34) scale(0.8)'><g transform='rotate(90) scale(1)'><path d='M-16,0 H4' stroke='#ffd166' stroke-width='6' stroke-linecap='round'/><path d='M16,0 L2,-10 V10 Z' fill='#ffd166'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>batırmak</text></svg>",
+   "aciklama": "Batırıp çıkarmak. Bir şeyi kısa süre sıvının içine sokmak.",
+   "ek": "{{dip … into …}}: bir şeyin içine batırmak.",
+   "akilda": "batırıp çıkarmak",
+   "ornek": "She dipped her feet in the sea for a few seconds – it was really cold!",
+   "ornekTr": "Ayaklarını birkaç saniyeliğine denize soktu; su çok soğuktu! (WB s. 48)",
+   "soru": {
+    "soru": "Bisküviyi bir an süte sokup çıkardın. Hangi fiil?",
+    "secenekler": [
+     "pull",
+     "dip",
+     "increase"
+    ],
+    "dogru": 1,
+    "ipucu": "Kısa süre sıvının içinde kaldı.",
+    "aciklama": "{{dip}}: batırıp çıkarmak. (SB s. 123; örnek bizim)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "push",
+   "tr": "itmek"
+  },
+  {
+   "en": "button",
+   "tr": "düğme"
+  },
+  {
+   "en": "temperature",
+   "tr": "sıcaklık"
+  },
+  {
+   "en": "plate",
+   "tr": "tabak"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "Increase the oven temperature from 150 °C to 200 °C.",
+   "tr": "Fırının sıcaklığını 150 °C'den 200 °C'ye çıkar. (WB s. 48)"
+  },
+  {
+   "en": "Remove the printer from its cardboard box.",
+   "tr": "Yazıcıyı karton kutusundan çıkar. (SB s. 133)"
+  },
+  {
+   "en": "We should reduce the number of plastic bags we use.",
+   "tr": "Kullandığımız plastik poşet sayısını azaltmalıyız. (SB s. 133)"
+  },
+  {
+   "en": "When you finish your drawing, place the pencils back in their case.",
+   "tr": "Resmini bitirince kalemleri kutusuna geri koy. (SB s. 133)"
+  },
+  {
+   "en": "Don't dip your finger into the hot liquid!",
+   "tr": "Parmağını sıcak sıvıya batırma! (WB s. 48)"
+  }
+ ],
+ "resimEslestir": true,
+ "akildaKalsin": [
+  "{{press}} basmak · {{pull}} çekmek.",
+  "{{place}} koymak · {{remove}} çıkarmak.",
+  "{{increase}} artırmak · {{reduce}} azaltmak.",
+  "{{dip}}: batırıp çıkarmak.",
+  "{{remove … from …}}: bir yerden çıkarmak."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "reduce",
+    "remove",
+    "press"
+   ],
+   "dogru": 1,
+   "ipucu": "İki kelime aynı heceyle başlıyor; sonlarını dinle.",
+   "aciklama": "Duyduğun kelime {{remove}}: çıkarmak.",
+   "kavram": "remove",
+   "dinle": "remove"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "Pull the red button twice.",
+    "Press the green button twice.",
+    "Press the red button twice."
+   ],
+   "dogru": 2,
+   "ipucu": "İki yere dikkat et: ilk kelime ve renk.",
+   "aciklama": "Duyduğun cümle {{Press the red button twice.}} Kırmızı düğmeye iki kez bas. (cümle bizim)",
+   "kavram": "press",
+   "dinle": "Press the red button twice."
+  },
+  {
+   "soru": "{{I'm cold. Can you ____ the temperature, please?}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "reduce",
+    "dip",
+    "increase"
+   ],
+   "dogru": 2,
+   "ipucu": "Üşüyen biri sıcaklığın nasıl değişmesini ister?",
+   "aciklama": "Üşüyen kişi daha sıcak ister: {{increase the temperature}}. (WB s. 48; cümle bizim)",
+   "kavram": "increase"
+  },
+  {
+   "soru": "“Kutudaki bütün kalemleri çıkar” demek istiyorsun. Hangisi doğru?",
+   "secenekler": [
+    "Remove all the pencils from the box.",
+    "Place all the pencils in the box.",
+    "Press all the pencils in the box."
+   ],
+   "dogru": 0,
+   "ipucu": "Kalemler kutuya mı giriyor, kutudan mı ayrılıyor?",
+   "aciklama": "{{remove … from …}}: bir yerden çıkarmak. (SB s. 123; cümle bizim)",
+   "kavram": "remove"
+  },
+  {
+   "soru": "Hangi iki fiilin anlamı birbirine ters?",
+   "secenekler": [
+    "press – dip",
+    "place – remove",
+    "pull – reduce"
+   ],
+   "dogru": 1,
+   "ipucu": "Her çift için sor: Biri ötekinin yaptığını geri alıyor mu?",
+   "aciklama": "{{place}} bir yere koymak, {{remove}} oradan almaktır. (SB s. 123; örnek bizim)",
+   "kavram": "place"
+  },
+  {
+   "soru": "{{I push the door, but it doesn't open. I need to ____ it.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "pull",
+    "dip",
+    "place"
+   ],
+   "dogru": 0,
+   "ipucu": "{{push}} itmek demek. İtince açılmıyorsa ne yaparız?",
+   "aciklama": "İtince açılmayan kapıyı çekeriz: {{pull}}. (SB s. 71; cümle bizim)",
+   "kavram": "pull"
+  },
+  {
+   "soru": "Araba hızlı gitsin diye onu yere koyup ne yapıyoruz?",
+   "secenekler": [
+    "Geri çekiyoruz.",
+    "Üstüne basıyoruz.",
+    "Suya batırıyoruz."
+   ],
+   "dogru": 0,
+   "ipucu": "{{floor}} yer demek. Devamını oku.",
+   "aciklama": "{{pull it back}}: geri çek. (metin bizim)",
+   "kavram": "pull",
+   "metinBaslik": "Ece's Toy Car",
+   "metin": [
+    "{{Ece has got a small toy car.}}",
+    "{{You place it on the floor and pull it back.}}",
+    "{{Then it goes very fast.}}",
+    "{{Her little brother loves it.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Arabayla ne yaptığımızı anlatan cümleyi ara.",
+   "serit": "Araba gitmeden önce yapılan iş",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Arabaya yaptığımız işi istiyor.",
+     "Anahtar kelime: {{floor}}, yer, zemin.",
+     "Kanıt: Arabanın yere konduğu cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin bu işi söylüyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "Aile öğle yemeğinden sonra ne yapıyor?",
+   "secenekler": [
+    "Müzik çalıyor.",
+    "Bebeğe bakıyor.",
+    "Televizyonun sesini kısıyor."
+   ],
+   "dogru": 2,
+   "ipucu": "{{volume}} ses düzeyi demek.",
+   "aciklama": "{{reduce the volume}}: sesi azaltmak, kısmak. (metin bizim)",
+   "kavram": "reduce",
+   "metinBaslik": "A Quiet Hour",
+   "metin": [
+    "{{Our neighbour has got a new baby.}}",
+    "{{She sleeps for an hour every day.}}",
+    "{{After lunch, we reduce the volume of the TV.}}",
+    "{{In the evening, we play music again.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{lunch}}, öğle yemeği geçen cümleyi ara.",
+   "serit": "Öğle yemeğinden sonra yapılan iş",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Öğle yemeğinden sonraki işi istiyor, akşamkini değil.",
+     "Anahtar kelime: {{After lunch}}, öğle yemeğinden sonra.",
+     "Kanıt: Bu zamanın geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu iş hangi zamanda yapılıyor?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "press": {
+    "ornekTr": "Lara çiçek toplar; onları bastırıp düzleştirir ve bir deftere koyar."
+   },
+   "pull": {
+    "ornekTr": "Çocuklar yemeden önce meyveli buzların kâğıdını çek.",
+    "ara": {
+     "yer": "a",
+     "soru": "Eşyayı kendine getiren kim? Dokun.",
+     "cumle": "{Mert} kicks the ball, {Ali} sits on the box, and {+Selin} brings the chair towards her."
+    }
+   },
+   "place": {
+    "ornekTr": "Keki fırından çıkar ve soğuması için bir tabağa koy."
+   },
+   "remove": {
+    "ornekTr": "Meyvenin çekirdeği varsa pişirmeden önce onları çıkar."
+   },
+   "increase": {
+    "ornekTr": "Fırının sıcaklığını 150 °C'den 200 °C'ye çıkar.",
+    "ara": {
+     "yer": "a",
+     "soru": "Çoğalma hangi cümlede? Dokun.",
+     "cumle": "{+We had ten books, and now we have fifty.} {We had ten books, and now we have two.} {We had ten books, and we still have ten.}"
+    }
+   },
+   "reduce": {
+    "ornekTr": "Kullandığımız plastik poşet sayısını azaltmalıyız."
+   },
+   "dip": {
+    "ornekTr": "Ayaklarını birkaç saniyeliğine denize soktu; su çok soğuktu!",
+    "ara": {
+     "yer": "a",
+     "soru": "Kısa süre suya giren hangisi? Dokun.",
+     "cumle": "{The cat} sleeps on the sofa, {+my hand} goes in the water and comes out, and {the soap} is dry."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "{{press}} basmak · {{pull}} {çekmek|artırmak}."
+   },
+   {
+    "i": 2,
+    "c": "{{increase}} artırmak · {{reduce}} {azaltmak|batırmak}."
+   }
+  ]
+ }
+}

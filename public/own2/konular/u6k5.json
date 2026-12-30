@@ -1,0 +1,434 @@
+{
+ "id": "u6k5",
+ "unite": "Unit 6: Think outside the box",
+ "baslik": "Past simple passive ve by",
+ "sayfalar": "SB s. 75 · WB s. 98, 99",
+ "giris": "“Bu stadyum 1964'te yapıldı.” Geçmişte yapılan işleri anlatan {{passive}} cümleleri öğreneceğiz. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "past simple passive",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='16.0' y='9' width='88' height='30' rx='8' fill='#46527e'/><text x='60' y='30' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>is made</text><g transform='translate(60 48) scale(0.55)'><g transform='rotate(90) scale(1)'><path d='M-16,0 H4' stroke='#ffd166' stroke-width='6' stroke-linecap='round'/><path d='M16,0 L2,-10 V10 Z' fill='#ffd166'/></g></g><rect x='12.0' y='61' width='96' height='30' rx='8' fill='#b8661a'/><text x='60' y='82' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>was made</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>geçmişte</text></svg>",
+   "aciklama": "Geçmişte yapılan bir işi anlatır. İşi yapan değil, yapılan iş önemlidir.",
+   "ek": "{{is made}} yapılır, {{was made}} yapıldı demek.",
+   "akilda": "yapıldı",
+   "ornek": "The first CD was made in 1982.",
+   "ornekTr": "İlk CD 1982'de yapıldı. (WB s. 98)",
+   "soru": {
+    "soru": "{{Our school was built in 1990.}} Türkçesi hangisi?",
+    "secenekler": [
+     "Okulumuzu 1990'da yaptılar mı?",
+     "Okulumuz 1990'da yapıldı.",
+     "Okulumuz her yıl yapılır."
+    ],
+    "dogru": 1,
+    "ipucu": "{{was}} hangi zamanı gösterir?",
+    "aciklama": "{{was built}}: yapıldı, inşa edildi. (WB s. 98; cümle bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "was / were",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(28 74) scale(0.85)'><path d='M-6,-52 H6 V-40 Q14,-34 14,-24 V-4 Q14,0 10,0 H-10 Q-14,0 -14,-4 V-24 Q-14,-34 -6,-40 Z' fill='#4fb8a8' stroke='#1b2340' stroke-width='1.6'/><rect x='-7' y='-58' width='14' height='8' rx='2' fill='#e8eefc' stroke='#1b2340' stroke-width='1.6'/><path d='M-14,-22 H14 V-10 H-14 Z' fill='#fff' fill-opacity='.8'/></g><text x='28' y='98' text-anchor='middle' fill='#ffd166' font-size='18' font-weight='700'>was</text><path d='M54,14 V100' stroke='#5c6a8c' stroke-width='2.5'/><g transform='translate(70 74) scale(0.62)'><path d='M-6,-52 H6 V-40 Q14,-34 14,-24 V-4 Q14,0 10,0 H-10 Q-14,0 -14,-4 V-24 Q-14,-34 -6,-40 Z' fill='#4fb8a8' stroke='#1b2340' stroke-width='1.6'/><rect x='-7' y='-58' width='14' height='8' rx='2' fill='#e8eefc' stroke='#1b2340' stroke-width='1.6'/><path d='M-14,-22 H14 V-10 H-14 Z' fill='#fff' fill-opacity='.8'/></g><g transform='translate(87 74) scale(0.62)'><path d='M-6,-52 H6 V-40 Q14,-34 14,-24 V-4 Q14,0 10,0 H-10 Q-14,0 -14,-4 V-24 Q-14,-34 -6,-40 Z' fill='#ffb03a' stroke='#1b2340' stroke-width='1.6'/><rect x='-7' y='-58' width='14' height='8' rx='2' fill='#e8eefc' stroke='#1b2340' stroke-width='1.6'/><path d='M-14,-22 H14 V-10 H-14 Z' fill='#fff' fill-opacity='.8'/></g><g transform='translate(104 74) scale(0.62)'><path d='M-6,-52 H6 V-40 Q14,-34 14,-24 V-4 Q14,0 10,0 H-10 Q-14,0 -14,-4 V-24 Q-14,-34 -6,-40 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1.6'/><rect x='-7' y='-58' width='14' height='8' rx='2' fill='#e8eefc' stroke='#1b2340' stroke-width='1.6'/><path d='M-14,-22 H14 V-10 H-14 Z' fill='#fff' fill-opacity='.8'/></g><text x='87' y='98' text-anchor='middle' fill='#ffd166' font-size='18' font-weight='700'>were</text></svg>",
+   "aciklama": "Bir şey için {{was}}, birden çok şey için {{were}} kullanırız.",
+   "ek": "Arkasından {{past participle}} gelir: {{was found}}, {{were found}}.",
+   "akilda": "bir: was, çok: were",
+   "ornek": "The competition winners were given books and a certificate.",
+   "ornekTr": "Yarışmayı kazananlara kitap ve sertifika verildi. (WB s. 98)",
+   "formul": [
+    [
+     {
+      "t": "The first CD",
+      "r": "ozne",
+      "alt": "bir şey"
+     },
+     {
+      "t": "was",
+      "r": "yard"
+     },
+     {
+      "t": "made",
+      "r": "fiil",
+      "alt": "past participle"
+     }
+    ],
+    [
+     {
+      "t": "The winners",
+      "r": "ozne",
+      "alt": "çok kişi"
+     },
+     {
+      "t": "were",
+      "r": "yard"
+     },
+     {
+      "t": "given",
+      "r": "fiil",
+      "alt": "past participle"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "{{The cakes ____ made yesterday.}} Hangisi gelir?",
+    "secenekler": [
+     "was",
+     "are",
+     "were"
+    ],
+    "dogru": 2,
+    "ipucu": "{{cakes}} bir tane mi? {{yesterday}} hangi zaman?",
+    "aciklama": "Pastalar çok, zaman geçmiş: {{were made}}. (WB s. 98; cümle bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "wasn't / weren't",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='18.0' y='19' width='84' height='30' rx='8' fill='#b8434e'/><text x='60' y='40' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>wasn't</text><rect x='14.0' y='57' width='92' height='30' rx='8' fill='#b8434e'/><text x='60' y='78' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>weren't</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>yapılmadı</text></svg>",
+   "aciklama": "Olumsuz cümle: yapılmadı, edilmedi.",
+   "ek": "{{was not}} ve {{were not}} sözlerinin kısasıdır.",
+   "akilda": "yapılmadı",
+   "ornek": "Some of us weren't invited to the party.",
+   "ornekTr": "Bazılarımız partiye davet edilmedi. (WB s. 98)",
+   "soru": {
+    "soru": "{{The film wasn't finished.}} Bu ne demek?",
+    "secenekler": [
+     "Film tamamlanmadı.",
+     "Film tamamlandı.",
+     "Film izlenmedi."
+    ],
+    "dogru": 0,
+    "ipucu": "{{finish}} bitirmek demek. Cümle olumlu mu, olumsuz mu?",
+    "aciklama": "{{wasn't finished}}: tamamlanmadı. (WB s. 98; cümle bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "When was …?",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='25.0' y='13' width='70' height='30' rx='8' fill='#7a5ce0'/><text x='60' y='34' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>When</text><rect x='32.0' y='49' width='56' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='70' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>was</text><text x='60' y='100' text-anchor='middle' fill='#fff' font-size='17' font-weight='700'>it made ?</text></svg>",
+   "aciklama": "Soru yaparken {{was}} ya da {{were}} öznenin önüne geçer.",
+   "ek": "{{When was it made?}} Ne zaman yapıldı? {{Where was it found?}} Nerede bulundu?",
+   "akilda": "ne zaman yapıldı?",
+   "ornek": "Where was the oldest boomerang found?",
+   "ornekTr": "En eski bumerang nerede bulundu? (SB s. 75)",
+   "soru": {
+    "soru": "{{____ was this photo taken? In the park.}} Hangi soru kelimesi gelir?",
+    "secenekler": [
+     "When",
+     "Where",
+     "Who"
+    ],
+    "dogru": 1,
+    "ipucu": "Cevap bir yer mi, bir zaman mı?",
+    "aciklama": "{{In the park}} parkta demek; yeri {{Where}} sorar. (SB s. 75; cümle bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "by",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(30 66) scale(1.2)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#e0565b' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><text x='64' y='60' text-anchor='middle' fill='#ffd166' font-size='20' font-weight='700'>by</text><g transform='translate(94 78) scale(1)'><g transform='translate(0 0) scale(1.25)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>tarafından</text></svg>",
+   "aciklama": "“Tarafından” demek. İşi kimin ya da neyin yaptığını gösterir.",
+   "ek": "{{by}} kelimesinden sonra işi yapan gelir. (SB s. 75)",
+   "akilda": "… tarafından",
+   "ornek": "A lot of houses were destroyed by the fire.",
+   "ornekTr": "Birçok ev yangın tarafından yok edildi. (WB s. 98)",
+   "formul": [
+    [
+     {
+      "t": "The houses",
+      "r": "ozne",
+      "alt": "evler"
+     },
+     {
+      "t": "were destroyed",
+      "r": "fiil",
+      "alt": "yok edildi"
+     },
+     {
+      "t": "by",
+      "r": "kelime",
+      "alt": "tarafından"
+     },
+     {
+      "t": "the fire",
+      "r": "sonuc",
+      "alt": "işi yapan"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "{{The window was broken by the ball.}} Camı ne kırdı?",
+    "secenekler": [
+     "top",
+     "rüzgâr",
+     "bir çocuk"
+    ],
+    "dogru": 0,
+    "ipucu": "{{by}} kelimesinden sonrasına bak.",
+    "aciklama": "{{by the ball}}: işi yapan top. (SB s. 75; cümle bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "without by",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60' y='50' text-anchor='middle' fill='#c9d3f2' font-size='30' font-weight='700'>by …</text><g transform='translate(60 42) scale(1)'><path d='M-20,-20 L20,20 M20,-20 L-20,20' stroke='#ff5c5c' stroke-width='6' stroke-linecap='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>yapan önemsiz</text></svg>",
+   "aciklama": "İşi yapanı bilmiyorsak ya da o önemli değilse {{by}} yazmayız.",
+   "ek": "{{My bag was found.}} Çantam bulundu. Kimin bulduğu söylenmiyor.",
+   "akilda": "yapan önemsiz: by yok",
+   "ornek": "A boomerang was discovered in Poland.",
+   "ornekTr": "Polonya'da bir bumerang bulundu. (SB s. 75)",
+   "soru": {
+    "soru": "Hangi cümlede işi yapanı öğrenemiyoruz?",
+    "secenekler": [
+     "The picture was drawn by Ali.",
+     "The soup was made by Mum.",
+     "The door was painted."
+    ],
+    "dogru": 2,
+    "ipucu": "Her cümle için sor: Bunu kim yaptı?",
+    "aciklama": "{{The door was painted.}} Kapı boyandı; boyayan söylenmiyor. (SB s. 75; cümle bizim)"
+   },
+   "renk": "#c2487f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "invent",
+   "tr": "icat etmek"
+  },
+  {
+   "en": "discover",
+   "tr": "keşfetmek, bulmak"
+  },
+  {
+   "en": "build",
+   "tr": "inşa etmek"
+  },
+  {
+   "en": "destroy",
+   "tr": "yok etmek"
+  },
+  {
+   "en": "invite",
+   "tr": "davet etmek"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "The first CD was made in 1982.",
+   "tr": "İlk CD 1982'de yapıldı. (WB s. 98)"
+  },
+  {
+   "en": "A lot of houses were destroyed by the fire.",
+   "tr": "Birçok ev yangın tarafından yok edildi. (WB s. 98)"
+  },
+  {
+   "en": "Some of us weren't invited to the party.",
+   "tr": "Bazılarımız partiye davet edilmedi. (WB s. 98)"
+  },
+  {
+   "en": "Where was the oldest boomerang found?",
+   "tr": "En eski bumerang nerede bulundu? (SB s. 75)"
+  },
+  {
+   "en": "A boomerang was discovered in Poland.",
+   "tr": "Polonya'da bir bumerang bulundu. (SB s. 75)"
+  }
+ ],
+ "akildaKalsin": [
+  "Geçmişte: bir şey {{was made}}, çok şey {{were made}}.",
+  "Olumsuzu: {{wasn't}} ya da {{weren't}}.",
+  "Soruda {{was}} ya da {{were}} öznenin önüne geçer.",
+  "{{by}}: “tarafından”.",
+  "İşi yapan bilinmiyorsa {{by}} yazmayız."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "The bridge wasn't built in 1950.",
+    "The bridge was built in 1950.",
+    "The bridge was built in 1980."
+   ],
+   "dogru": 1,
+   "ipucu": "{{was}} mı, {{wasn't}} mı? Hangi yıl?",
+   "aciklama": "Duyduğun cümle {{The bridge was built in 1950.}} Köprü 1950'de yapıldı. (cümle bizim)",
+   "kavram": "past simple passive",
+   "dinle": "The bridge was built in 1950."
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "Where was it found?",
+    "When was it found?",
+    "Where were they found?"
+   ],
+   "dogru": 0,
+   "ipucu": "İlk kelimeyi ve hemen arkasındakini dinle.",
+   "aciklama": "Duyduğun cümle {{Where was it found?}} O nerede bulundu? (cümle bizim)",
+   "kavram": "When was …?",
+   "dinle": "Where was it found?"
+  },
+  {
+   "soru": "{{These old letters ____ in a box last year.}} Hangisi gelir?",
+   "secenekler": [
+    "was found",
+    "are found",
+    "were found"
+   ],
+   "dogru": 2,
+   "ipucu": "Mektuplar kaç tane? Zaman ne?",
+   "aciklama": "Mektuplar çok, {{last year}} geçmiş: {{were found}}. (WB s. 98; cümle bizim)",
+   "kavram": "was / were"
+  },
+  {
+   "soru": "{{My bike was stolen last night.}} Cümlede neden {{by}} yok?",
+   "secenekler": [
+    "Çalan kişi bilinmiyor.",
+    "Bisiklet çok eski.",
+    "Olay şimdi oluyor."
+   ],
+   "dogru": 0,
+   "ipucu": "{{by}} neyi gösteriyordu? O bilgi elimizde var mı?",
+   "aciklama": "{{was stolen}}: çalındı. Kimin çaldığını bilmiyoruz. (SB s. 75; cümle bizim)",
+   "kavram": "without by"
+  },
+  {
+   "soru": "{{Selin painted this picture.}} Aynı bilgiyi veren cümle hangisi?",
+   "secenekler": [
+    "Selin was painted by this picture.",
+    "This picture was painted by Selin.",
+    "This picture painted by Selin."
+   ],
+   "dogru": 1,
+   "ipucu": "Boyanan ne, boyayan kim? Bir de {{was}} var mı, bak.",
+   "aciklama": "Boyanan resim, boyayan Selin: {{was painted by Selin}}. (SB s. 75; cümle bizim)",
+   "kavram": "by"
+  },
+  {
+   "soru": "Hangi cümle geçmişte olmuş bir işi anlatıyor?",
+   "secenekler": [
+    "The park is cleaned every day.",
+    "The flowers are watered on Mondays.",
+    "The park was opened in May."
+   ],
+   "dogru": 2,
+   "ipucu": "{{is}}, {{are}}, {{was}}. Hangisi geçmiş?",
+   "aciklama": "{{was opened}}: açıldı. Ötekiler hep yapılan işler. (WB s. 98; cümle bizim)",
+   "kavram": "past simple passive"
+  },
+  {
+   "soru": "Saati kim yaptı?",
+   "secenekler": [
+    "bir turist",
+    "bir Alman mühendis",
+    "bir saat tamircisi"
+   ],
+   "dogru": 1,
+   "ipucu": "{{by}} kelimesinden sonrasını oku.",
+   "aciklama": "{{made by a German engineer}}: bir Alman mühendis tarafından yapıldı. (metin bizim)",
+   "kavram": "by",
+   "metinBaslik": "The Old Clock",
+   "metin": [
+    "{{There is a big clock in our town.}}",
+    "{{It was made by a German engineer in 1890.}}",
+    "{{It was repaired last year.}}",
+    "{{Now tourists take photos of it.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Yapmak fiilinin geçtiği cümleyi ara.",
+   "serit": "Saati yapan kişi",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Saati yapan kişiyi istiyor, tamir edeni değil.",
+     "Anahtar kelime: {{made}}, yapıldı.",
+     "Kanıt: Saatin yapıldığı cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin bu kişi için {{by}} diyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "Boncuk nerede bulundu?",
+   "secenekler": [
+    "parkta",
+    "okulda",
+    "evde"
+   ],
+   "dogru": 0,
+   "ipucu": "Üç yer adı var. Boncuk'u aradıkları yerler ile Boncuk'un bulunduğu yer aynı mı?",
+   "aciklama": "{{She was found in the park.}} Parkta bulundu. (metin bizim)",
+   "kavram": "past simple passive",
+   "metinBaslik": "Our Cat Boncuk",
+   "metin": [
+    "{{Our cat Boncuk was lost on Monday.}}",
+    "{{We looked for her at home and at school.}}",
+    "{{She was found in the park by a little girl.}}",
+    "{{We were very happy.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{found}}, yani bulundu kelimesini ara.",
+   "serit": "Boncuk'un bulunduğu yer",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Bulunduğu yeri istiyor, arandığı yerleri değil.",
+     "Anahtar kelime: {{found}}, bulundu.",
+     "Kanıt: Bulmak fiilinin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Orada aradılar mı, orada mı bulundu?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "past simple passive": {
+    "ornekTr": "İlk CD 1982'de yapıldı."
+   },
+   "was / were": {
+    "ornekTr": "Yarışmayı kazananlara kitap ve sertifika verildi.",
+    "ara": {
+     "yer": "a",
+     "soru": "Birden çok şeyi hangi cümle anlatıyor? Dokun.",
+     "cumle": "{The door was closed.} {+The songs were written in 2010.} {The book was sold.}"
+    }
+   },
+   "wasn't / weren't": {
+    "ornekTr": "Bazılarımız partiye davet edilmedi.",
+    "ara": {
+     "yer": "a",
+     "soru": "Olumsuz cümle hangisi? Dokun.",
+     "cumle": "{The lights were turned off.} {The dog was washed.} {+The letters weren't sent.}"
+    }
+   },
+   "When was …?": {
+    "ornekTr": "En eski bumerang nerede bulundu?"
+   },
+   "by": {
+    "ek": "{{by}} kelimesinden sonra işi yapan gelir.",
+    "ornekTr": "Birçok ev yangın tarafından yok edildi.",
+    "ara": {
+     "yer": "a",
+     "soru": "İşi yapanı gösteren parça hangisi? Dokun.",
+     "cumle": "{The story} {was written} {+by my sister}."
+    }
+   },
+   "without by": {
+    "ornekTr": "Polonya'da bir bumerang bulundu."
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Geçmişte: bir şey {{was made}}, çok şey {{{were|is} made}}."
+   },
+   {
+    "i": 3,
+    "c": "{{by}}: “{tarafından|içinde}”."
+   }
+  ]
+ }
+}

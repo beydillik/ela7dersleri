@@ -1,0 +1,402 @@
+{
+ "id": "u6k4",
+ "unite": "Unit 6: Think outside the box",
+ "baslik": "Materials and containers (leather, jar, tube…)",
+ "sayfalar": "SB s. 74, 133 · WB s. 51, 53, 54",
+ "giris": "Çevremizdeki eşyalar hangi malzemeden yapılmış, neyin içinde duruyor? Malzemelerin ve kapların adlarını öğreneceğiz. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "leather",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 90) scale(1.15)'><path d='M-12,-40 V-50 Q-12,-56 -6,-56 H6 Q12,-56 12,-50 V-40' stroke='#6b4a2b' stroke-width='5' fill='none'/><rect x='-36' y='-42' width='72' height='42' rx='6' fill='#8a5a2e' stroke='#1b2340' stroke-width='1.6'/><path d='M-36,-38 H36 V-24 Q0,-10 -36,-24 Z' fill='#a9743f' stroke='#1b2340' stroke-width='1.6'/><rect x='-6' y='-24' width='12' height='11' rx='2' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>deri</text></svg>",
+   "aciklama": "Deri. Ayakkabı, kemer ve çanta yapılan malzeme.",
+   "ek": "{{a leather case}}: deri çanta.",
+   "akilda": "deri",
+   "ornek": "When Dad goes to work every morning, he carries his laptop and all his important papers in a leather case.",
+   "ornekTr": "Babam her sabah işe giderken bilgisayarını ve bütün önemli kâğıtlarını deri bir çantada taşır. (WB s. 51)",
+   "soru": {
+    "soru": "Hangisi deriden yapılmış olabilir?",
+    "secenekler": [
+     "a window",
+     "a belt",
+     "a glass"
+    ],
+    "dogru": 1,
+    "ipucu": "Deri yumuşaktır, bükülür. Hangisi bükülebilir?",
+    "aciklama": "Kemerler çoğu zaman deridir: {{a leather belt}}. (SB s. 74; örnek bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "cardboard",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 88) scale(1.1)'><rect x='-32' y='-40' width='64' height='40' fill='#c99a62' stroke='#1b2340' stroke-width='1.6'/><path d='M-32,-40 L-46,-52 H-12 L0,-40 Z M32,-40 L46,-52 H12 L0,-40 Z' fill='#dbb27e' stroke='#1b2340' stroke-width='1.6'/><path d='M0,-40 V-16' stroke='#a9743f' stroke-width='6'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>karton</text></svg>",
+   "aciklama": "Karton. Kalın ve sert kâğıt.",
+   "ek": "{{a cardboard box}}: karton kutu.",
+   "akilda": "karton",
+   "ornek": "Our new computer came in a big cardboard box.",
+   "ornekTr": "Yeni bilgisayarımız büyük bir karton kutuyla geldi. (WB s. 51)",
+   "soru": {
+    "soru": "Pizza eve genelde hangi malzemeden bir kutuyla gelir?",
+    "secenekler": [
+     "silk",
+     "rubber",
+     "cardboard"
+    ],
+    "dogru": 2,
+    "ipucu": "Kalın ve sert kâğıdı hatırla.",
+    "aciklama": "{{a cardboard box}}: karton kutu. (SB s. 74; örnek bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "rubber",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 52) scale(1)'><circle r='34' fill='#2a2d38' stroke='#7b8296' stroke-width='3'/><circle r='19' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.6'/><circle r='5' fill='#1b2340'/><path d='M0,-32 V-26' transform='rotate(0)' stroke='#7b8296' stroke-width='3'/><path d='M0,-32 V-26' transform='rotate(30)' stroke='#7b8296' stroke-width='3'/><path d='M0,-32 V-26' transform='rotate(60)' stroke='#7b8296' stroke-width='3'/><path d='M0,-32 V-26' transform='rotate(90)' stroke='#7b8296' stroke-width='3'/><path d='M0,-32 V-26' transform='rotate(120)' stroke='#7b8296' stroke-width='3'/><path d='M0,-32 V-26' transform='rotate(150)' stroke='#7b8296' stroke-width='3'/><path d='M0,-32 V-26' transform='rotate(180)' stroke='#7b8296' stroke-width='3'/><path d='M0,-32 V-26' transform='rotate(210)' stroke='#7b8296' stroke-width='3'/><path d='M0,-32 V-26' transform='rotate(240)' stroke='#7b8296' stroke-width='3'/><path d='M0,-32 V-26' transform='rotate(270)' stroke='#7b8296' stroke-width='3'/><path d='M0,-32 V-26' transform='rotate(300)' stroke='#7b8296' stroke-width='3'/><path d='M0,-32 V-26' transform='rotate(330)' stroke='#7b8296' stroke-width='3'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kauçuk, lastik</text></svg>",
+   "aciklama": "Kauçuk, lastik. Esneyen ve su geçirmeyen malzeme.",
+   "ek": "{{a rubber tube}}: lastik hortum. (WB s. 51)",
+   "akilda": "kauçuk, lastik",
+   "ornek": "The strap is made from soft rubber.",
+   "ornekTr": "Kayışı yumuşak kauçuktan yapılmıştır. (WB s. 53)",
+   "soru": {
+    "soru": "Araba tekerleğinin dışı hangi malzemeden yapılır?",
+    "secenekler": [
+     "rubber",
+     "cardboard",
+     "leather"
+    ],
+    "dogru": 0,
+    "ipucu": "Esneyen malzemeyi ara.",
+    "aciklama": "{{rubber}}: kauçuk, lastik. (SB s. 74; örnek bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "silk",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(58 76) scale(1.05)'><path d='M-40,-44 Q-20,-62 0,-46 Q20,-32 42,-48 V-24 Q20,-8 0,-22 Q-20,-38 -40,-20 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1.6'/><path d='M-30,-42 Q-16,-50 0,-38 Q18,-26 34,-36' stroke='#fff' stroke-opacity='.6' stroke-width='3.5' fill='none'/><path d='M22,-20 L28,8 H42 L40,-28 Z' fill='#b04fc0' stroke='#1b2340' stroke-width='1.6'/><path d='M29,8 v7 M35,8 v7 M41,8 v7' stroke='#c86bd6' stroke-width='2.5'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>ipek</text></svg>",
+   "aciklama": "İpek. Yumuşak, ince ve parlak bir kumaş.",
+   "ek": "{{a silk bag}}: ipek kese. {{a silk shirt}}: ipek gömlek.",
+   "akilda": "ipek",
+   "ornek": "The scarf was made of silk.",
+   "ornekTr": "Eşarp ipekten yapılmıştı. (SB s. 133)",
+   "soru": {
+    "soru": "Hangi malzeme yumuşak, ince ve parlaktır?",
+    "secenekler": [
+     "tin",
+     "silk",
+     "cardboard"
+    ],
+    "dogru": 1,
+    "ipucu": "Eşarp resmini hatırla.",
+    "aciklama": "{{silk}}: ipek. (SB s. 74)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "jar",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1.25)'><rect x='-24' y='-48' width='48' height='48' rx='9' fill='#e8f3ff' fill-opacity='.4' stroke='#e8eefc' stroke-width='2.5'/><rect x='-20' y='-36' width='40' height='33' rx='6' fill='#d8433a'/><rect x='-21' y='-60' width='42' height='12' rx='3' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><rect x='-15' y='-28' width='30' height='15' rx='2' fill='#fff'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kavanoz</text></svg>",
+   "aciklama": "Kavanoz. Kapaklı cam kap.",
+   "ek": "{{a glass jar}}: cam kavanoz. {{a jar of jam}}: bir kavanoz reçel.",
+   "akilda": "kavanoz",
+   "ornek": "My grandma used to have a glass jar full of sweets and chocolate for visiting children.",
+   "ornekTr": "Büyükannemin, gelen çocuklar için şeker ve çikolata dolu cam bir kavanozu vardı. (WB s. 51)",
+   "soru": {
+    "soru": "Reçel ve bal genelde hangisinin içinde satılır?",
+    "secenekler": [
+     "a tube",
+     "a case",
+     "a jar"
+    ],
+    "dogru": 2,
+    "ipucu": "Kapaklı cam kabı hatırla.",
+    "aciklama": "{{a jar}}: kavanoz. (SB s. 133; örnek bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "tube",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 88) scale(1.2)'><path d='M-14,-56 H14 L18,-8 H-18 Z' transform='rotate(180 0 -32)' fill='#4aa3e0' stroke='#1b2340' stroke-width='1.6'/><rect x='-20' y='-64' width='40' height='8' rx='2' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.6'/><rect x='-8' y='-8' width='16' height='10' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M-9,-44 H9 M-8,-34 H8' stroke='#fff' stroke-width='4' stroke-linecap='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>tüp</text></svg>",
+   "aciklama": "Tüp. Sıkınca içindeki çıkar. İnce uzun boruya da {{tube}} denir.",
+   "ek": "Bahçe hortumu da bir {{rubber tube}}. (WB s. 51)",
+   "akilda": "tüp, boru",
+   "ornek": "Hospitals have a lot of rubber tubes for medical use.",
+   "ornekTr": "Hastanelerde tıbbi kullanım için çok sayıda lastik tüp vardır. (WB s. 54)",
+   "soru": {
+    "soru": "Diş macunu hangisinin içindedir?",
+    "secenekler": [
+     "a tube",
+     "a can",
+     "a jar"
+    ],
+    "dogru": 0,
+    "ipucu": "Sıkınca içindeki çıkıyor.",
+    "aciklama": "{{a tube of toothpaste}}: bir tüp diş macunu. (SB s. 74; örnek bizim)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "can",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 88) scale(1.3)'><path d='M-21,-46 V-5 Q0,6 21,-5 V-46 Z' fill='#aab3c8' stroke='#1b2340' stroke-width='1.6'/><path d='M-21,-38 Q0,-28 21,-38 V-12 Q0,-2 -21,-12 Z' fill='#3fa35f'/><ellipse cy='-46' rx='21' ry='7' fill='#dfe6f5' stroke='#1b2340' stroke-width='1.6'/><circle cx='-6' cy='-23' r='4' fill='#ffd166'/><circle cx='5' cy='-20' r='4' fill='#ffd166'/><circle cx='1' cy='-12' r='4' fill='#ffd166'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>teneke kutu</text></svg>",
+   "aciklama": "Teneke kutu. İçecekler ve konserveler bunun içinde satılır.",
+   "ek": "{{tin}} teneke demek. {{a tin can}}: teneke konserve kutusu.",
+   "akilda": "teneke kutu",
+   "ornek": "Tuna, peas and beans - what other things come in a tin can?",
+   "ornekTr": "Ton balığı, bezelye, fasulye… Teneke kutuda başka neler satılır? (WB s. 51)",
+   "soru": {
+    "soru": "Konserve mısır hangisinin içinde satılır?",
+    "secenekler": [
+     "a tube",
+     "a can",
+     "a bag"
+    ],
+    "dogru": 1,
+    "ipucu": "Metal olan kabı ara.",
+    "aciklama": "{{a can}}: teneke kutu. (SB s. 74; örnek bizim)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "glass",
+   "tr": "cam"
+  },
+  {
+   "en": "tin",
+   "tr": "teneke"
+  },
+  {
+   "en": "case",
+   "tr": "kılıf, kutu, çanta"
+  },
+  {
+   "en": "made of",
+   "tr": "-den yapılmış"
+  },
+  {
+   "en": "container",
+   "tr": "kap"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "The scarf was made of silk.",
+   "tr": "Eşarp ipekten yapılmıştı. (SB s. 133)"
+  },
+  {
+   "en": "Our new computer came in a big cardboard box.",
+   "tr": "Yeni bilgisayarımız büyük bir karton kutuyla geldi. (WB s. 51)"
+  },
+  {
+   "en": "The strap is made from soft rubber.",
+   "tr": "Kayışı yumuşak kauçuktan yapılmıştır. (WB s. 53)"
+  },
+  {
+   "en": "When the jam is cool, pour it into the jar.",
+   "tr": "Reçel soğuyunca onu kavanoza dök. (SB s. 133)"
+  },
+  {
+   "en": "It's better to use glass jars for jam, so you can recycle them.",
+   "tr": "Reçel için cam kavanoz kullanmak daha iyidir; böylece onları geri dönüştürebilirsin. (WB s. 54)"
+  }
+ ],
+ "resimEslestir": true,
+ "akildaKalsin": [
+  "{{leather}} deri · {{silk}} ipek.",
+  "{{cardboard}} karton · {{rubber}} kauçuk, lastik.",
+  "{{jar}} kavanoz · {{can}} teneke kutu.",
+  "{{tube}}: tüp, boru.",
+  "{{made of silk}}: ipekten yapılmış."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "rubber",
+    "leather",
+    "silk"
+   ],
+   "dogru": 1,
+   "ipucu": "Kelimenin ortasındaki sese dikkat et. Yavaş dinle düğmesini dene.",
+   "aciklama": "Duyduğun kelime {{leather}}: deri.",
+   "kavram": "leather",
+   "dinle": "leather"
+  },
+  {
+   "soru": "Dinle. Hangi sözü duydun?",
+   "secenekler": [
+    "cardboard box",
+    "leather box",
+    "cardboard case"
+   ],
+   "dogru": 0,
+   "ipucu": "İki kelimeye de dikkat et: önce malzeme, sonra kap.",
+   "aciklama": "Duyduğun söz {{cardboard box}}: karton kutu.",
+   "kavram": "cardboard",
+   "dinle": "cardboard box"
+  },
+  {
+   "soru": "{{This ball is made of ____, so it bounces well.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "glass",
+    "cardboard",
+    "rubber"
+   ],
+   "dogru": 2,
+   "ipucu": "{{bounce}} zıplamak demek. Hangi malzemeden yapılan top zıplar?",
+   "aciklama": "Kauçuk esner, top zıplar: {{rubber}}. (SB s. 74; cümle bizim)",
+   "kavram": "rubber"
+  },
+  {
+   "soru": "Hangi şıktaki üç kelime de kap adıdır?",
+   "secenekler": [
+    "silk, tin, glass",
+    "jar, leather, box",
+    "jar, tube, can"
+   ],
+   "dogru": 2,
+   "ipucu": "Her kelime için sor: İçine bir şey koyabilir miyim?",
+   "aciklama": "{{jar}}, {{tube}}, {{can}} kaptır; {{silk}} ve {{leather}} malzemedir. (SB s. 74)",
+   "kavram": "tube"
+  },
+  {
+   "soru": "“Bu çanta deriden yapılmış” demek istiyorsun. Hangisi doğru?",
+   "secenekler": [
+    "This bag is made of rubber.",
+    "This bag is made of leather.",
+    "This leather is made of bags."
+   ],
+   "dogru": 1,
+   "ipucu": "Önce malzemeyi seç, sonra sözlerin sırasına bak.",
+   "aciklama": "{{made of leather}}: deriden yapılmış. (SB s. 133; cümle bizim)",
+   "kavram": "leather"
+  },
+  {
+   "soru": "{{Be careful! That jar breaks easily.}} Kavanoz hangi malzemeden yapılmış olabilir?",
+   "secenekler": [
+    "glass",
+    "rubber",
+    "silk"
+   ],
+   "dogru": 0,
+   "ipucu": "{{break}} kırılmak demek.",
+   "aciklama": "Kolay kırılan malzeme camdır: {{glass}}. (SB s. 74; cümle bizim)",
+   "kavram": "jar"
+  },
+  {
+   "soru": "Bisküviler neyin içinde duruyor?",
+   "secenekler": [
+    "teneke kutunun",
+    "cam kavanozun",
+    "kâğıt torbanın"
+   ],
+   "dogru": 1,
+   "ipucu": "Üç kap var. Bisküvilerin yanındakine bak.",
+   "aciklama": "{{her biscuits in a glass jar}}: bisküvileri cam kavanozda. (metin bizim)",
+   "kavram": "jar",
+   "metinBaslik": "Grandma's Kitchen",
+   "metin": [
+    "{{Grandma's kitchen is full of nice things.}}",
+    "{{She keeps her biscuits in a glass jar.}}",
+    "{{The tea is in a small tin box.}}",
+    "{{The sugar is in a paper bag.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "{{biscuits}} geçen cümleyi ara.",
+   "serit": "Bisküvilerin durduğu kap",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Bisküvilerin kabını istiyor, çayınkini değil.",
+     "Anahtar kelime: {{biscuits}}, bisküviler.",
+     "Kanıt: Bisküvilerin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bunun içinde ne var?"
+    ]
+   }
+  },
+  {
+   "soru": "Çocuklar annelerine ne aldı?",
+   "secenekler": [
+    "ipek bir eşarp",
+    "kırmızı bir çanta",
+    "büyük bir pasta"
+   ],
+   "dogru": 0,
+   "ipucu": "{{bought}} satın aldık anlamında.",
+   "aciklama": "{{a silk scarf}}: ipek bir eşarp. (metin bizim)",
+   "kavram": "silk",
+   "metinBaslik": "A Birthday Present",
+   "metin": [
+    "{{Tomorrow is my mum's birthday.}}",
+    "{{My sister and I bought her a silk scarf.}}",
+    "{{We put it in a red cardboard box.}}",
+    "{{Dad is going to make a cake.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Satın alınan şeyi söyleyen cümleyi ara.",
+   "serit": "Anneye alınan hediye",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Alınan hediyeyi istiyor.",
+     "Anahtar kelime: {{bought}}, satın aldı.",
+     "Kanıt: Satın almak fiilinin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Çocuklar bunu satın aldı mı?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "leather": {
+    "ornekTr": "Babam her sabah işe giderken bilgisayarını ve bütün önemli kâğıtlarını deri bir çantada taşır."
+   },
+   "cardboard": {
+    "ornekTr": "Yeni bilgisayarımız büyük bir karton kutuyla geldi.",
+    "ara": {
+     "yer": "a",
+     "soru": "Kalın kâğıttan yapılan hangisi? Dokun.",
+     "cumle": "We've got {a metal spoon}, {+a cereal box} and {a wooden chair}."
+    }
+   },
+   "rubber": {
+    "ek": "{{a rubber tube}}: lastik hortum.",
+    "ornekTr": "Kayışı yumuşak kauçuktan yapılmıştır.",
+    "ara": {
+     "yer": "a",
+     "soru": "Esneyen malzeme hangi cümlede? Dokun.",
+     "cumle": "{The plate falls and breaks.} {The stone is very heavy.} {+The balloon gets bigger and bigger.}"
+    }
+   },
+   "silk": {
+    "ornekTr": "Eşarp ipekten yapılmıştı."
+   },
+   "jar": {
+    "ornekTr": "Büyükannemin, gelen çocuklar için şeker ve çikolata dolu cam bir kavanozu vardı."
+   },
+   "tube": {
+    "ek": "Bahçe hortumu da bir {{rubber tube}}.",
+    "ornekTr": "Hastanelerde tıbbi kullanım için çok sayıda lastik tüp vardır."
+   },
+   "can": {
+    "ornekTr": "Ton balığı, bezelye, fasulye… Teneke kutuda başka neler satılır?",
+    "ara": {
+     "yer": "a",
+     "soru": "Teneke kutuyu hangi cümle anlatıyor? Dokun.",
+     "cumle": "{+You open the metal lid and drink the cola.} {You put the pencils in a soft bag.} {You see the honey through the glass.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "{{leather}} deri · {{silk}} {ipek|karton}."
+   },
+   {
+    "i": 2,
+    "c": "{{jar}} {kavanoz|kutu} · {{can}} teneke kutu."
+   }
+  ]
+ }
+}

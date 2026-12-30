@@ -1,0 +1,377 @@
+{
+ "id": "u6k1",
+ "unite": "Unit 6: Think outside the box",
+ "baslik": "Making things 1 (add, boil, pour, stir…)",
+ "sayfalar": "SB s. 71, 123, 133 · WB s. 48, 54",
+ "giris": "Mutfakta bir şey yaparken kullandığımız 6 fiili öğreneceğiz. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "add",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(54 90) scale(1)'><path d='M-42,-26 H-30 M42,-26 H30' stroke='#9aa4b8' stroke-width='7' stroke-linecap='round'/><path d='M-32,-34 H32 V-6 Q32,0 26,0 H-26 Q-32,0 -32,-6 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1.6'/><ellipse cy='-34' rx='32' ry='7' fill='#ffb03a' stroke='#1b2340' stroke-width='1.6'/></g><g transform='translate(88 18) scale(0.8)'><g transform='rotate(140)'><path d='M-11,0 L-8,-26 H8 L11,0 Z' fill='#e8eefc' stroke='#1b2340' stroke-width='1.6'/><path d='M-9,-26 Q0,-38 9,-26 Z' fill='#9aa4b8' stroke='#1b2340' stroke-width='1.6'/></g><circle cx='-22' cy='28' r='2.4' fill='#fff'/><circle cx='-28' cy='36' r='2.4' fill='#fff'/><circle cx='-19' cy='38' r='2.4' fill='#fff'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>eklemek</text></svg>",
+   "aciklama": "Eklemek. Bir şeyi başka bir şeyin içine katmak.",
+   "ek": "{{add sugar}}: şeker eklemek. {{add … to …}}: bir şeyi bir şeye eklemek.",
+   "akilda": "eklemek",
+   "ornek": "Pour the hot water into the cup and add sugar and milk.",
+   "ornekTr": "Sıcak suyu fincana dök, şeker ve süt ekle. (WB s. 48)",
+   "soru": {
+    "soru": "Çorbanın tuzu az. Biraz tuz katacaksın. Hangi fiil?",
+    "secenekler": [
+     "boil",
+     "cover",
+     "add"
+    ],
+    "dogru": 2,
+    "ipucu": "Bir şeyi başka bir şeyin içine katıyorsun.",
+    "aciklama": "{{add some salt}}: biraz tuz eklemek. (SB s. 71; örnek bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "boil",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(58 36) scale(1)'><path d='M-12,0 q-6,-7 0,-14 q6,-7 0,-14 M2,0 q-6,-7 0,-14 q6,-7 0,-14 M16,0 q-6,-7 0,-14 q6,-7 0,-14' stroke='#e8eefc' stroke-width='3.5' fill='none' stroke-linecap='round'/></g><g transform='translate(60 80) scale(1)'><path d='M-42,-26 H-30 M42,-26 H30' stroke='#9aa4b8' stroke-width='7' stroke-linecap='round'/><path d='M-32,-34 H32 V-6 Q32,0 26,0 H-26 Q-32,0 -32,-6 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1.6'/><ellipse cy='-34' rx='32' ry='7' fill='#7cc7ff' stroke='#1b2340' stroke-width='1.6'/><circle cx='-14' cy='-36' r='4' fill='#fff'/><circle cx='2' cy='-33' r='3.4' fill='#fff'/><circle cx='15' cy='-36' r='4.4' fill='#fff'/></g><g transform='translate(60 97) scale(1)'><path d='M-18,0 q-8,-7 0,-16 q8,9 0,16 Z' fill='#ff9f5a'/><path d='M0,0 q-8,-7 0,-16 q8,9 0,16 Z' fill='#ff9f5a'/><path d='M18,0 q-8,-7 0,-16 q8,9 0,16 Z' fill='#ff9f5a'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kaynamak</text></svg>",
+   "aciklama": "Kaynamak, kaynatmak. Sıvı çok ısınır ve fokurdar.",
+   "ek": "{{boil the water}}: suyu kaynatmak.",
+   "akilda": "kaynamak, kaynatmak",
+   "ornek": "Water boils at 100 °C.",
+   "ornekTr": "Su 100 °C'de kaynar. (WB s. 48)",
+   "soru": {
+    "soru": "Çaydanlıktaki su fokurduyor, buhar çıkıyor. Su ne yapıyor?",
+    "secenekler": [
+     "boil",
+     "freeze",
+     "add"
+    ],
+    "dogru": 0,
+    "ipucu": "Sıvı çok ısınınca ne oluyordu?",
+    "aciklama": "{{boil}}: kaynamak. (SB s. 123; örnek bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "pour",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(44 52) rotate(38)'><path d='M-14,-40 H12 L18,-46 V-38 L16,0 H-16 Z' fill='#cfe9ff' stroke='#1b2340' stroke-width='1.6'/><path d='M-15,-26 H16 L15,-2 H-15 Z' fill='#5aa9e6'/><path d='M-15,-32 q-15,2 -12,14 q3,9 12,8' stroke='#cfe9ff' stroke-width='5' fill='none'/></g><path d='M76,34 Q88,38 88,62' stroke='#5aa9e6' stroke-width='6' fill='none'/><g transform='translate(88 94) scale(1)'><path d='M-14,-38 H14 L11,0 H-11 Z' fill='#e8f3ff' fill-opacity='.35' stroke='#e8eefc' stroke-width='2.5'/><path d='M-12.3,-18 H12.3 L10,-2 H-10 Z' fill='#8fd0ff'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>dökmek</text></svg>",
+   "aciklama": "Dökmek, boşaltmak. Bir sıvıyı bir kaptan başka bir kaba aktarmak.",
+   "ek": "{{pour … into …}}: bir şeyin içine dökmek.",
+   "akilda": "dökmek, boşaltmak",
+   "ornek": "When the milk boils, pour it into your coffee cup.",
+   "ornekTr": "Süt kaynayınca onu kahve fincanına dök. (WB s. 48)",
+   "soru": {
+    "soru": "Sürahideki limonatayı bardaklara boşaltıyorsun. Hangi fiil?",
+    "secenekler": [
+     "freeze",
+     "pour",
+     "cover"
+    ],
+    "dogru": 1,
+    "ipucu": "Sıvı bir kaptan öbürüne geçiyor.",
+    "aciklama": "{{pour}}: dökmek, boşaltmak. (SB s. 123; örnek bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "stir",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1)'><path d='M-42,-26 H-30 M42,-26 H30' stroke='#9aa4b8' stroke-width='7' stroke-linecap='round'/><path d='M-32,-34 H32 V-6 Q32,0 26,0 H-26 Q-32,0 -32,-6 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1.6'/><ellipse cy='-34' rx='32' ry='7' fill='#ffb03a' stroke='#1b2340' stroke-width='1.6'/></g><g transform='translate(66 58) rotate(20)'><path d='M0,-8 V-52' stroke='#c9d3f2' stroke-width='5' stroke-linecap='round'/><ellipse cy='-2' rx='8' ry='11' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.6'/></g><path d='M38,54 q-4,-8 8,-10' stroke='#fff' stroke-width='3' fill='none'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>karıştırmak</text></svg>",
+   "aciklama": "Karıştırmak. Bir sıvıyı kaşıkla döndürmek.",
+   "ek": "Yemek dibe yapışmasın diye karıştırırız. (WB s. 48)",
+   "akilda": "karıştırmak",
+   "ornek": "Take a spoon and stir the butter, sugar and milk together for a few minutes.",
+   "ornekTr": "Bir kaşık al; tereyağını, şekeri ve sütü birkaç dakika birlikte karıştır. (WB s. 48)",
+   "soru": {
+    "soru": "Çaya şeker attın. Şeker erisin diye kaşıkla ne yaparsın?",
+    "secenekler": [
+     "pour",
+     "boil",
+     "stir"
+    ],
+    "dogru": 2,
+    "ipucu": "Kaşıkla yapılan işi hatırla.",
+    "aciklama": "{{stir}}: karıştırmak. (SB s. 123; örnek bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "cover",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 88) scale(1)'><path d='M-42,-26 H-30 M42,-26 H30' stroke='#9aa4b8' stroke-width='7' stroke-linecap='round'/><path d='M-32,-34 H32 V-6 Q32,0 26,0 H-26 Q-32,0 -32,-6 Z' fill='#c0563a' stroke='#1b2340' stroke-width='1.6'/><ellipse cy='-34' rx='32' ry='7' fill='#7cc7ff' stroke='#1b2340' stroke-width='1.6'/><path d='M-34,-34 Q0,-60 34,-34 Z' fill='#e08a6a' stroke='#1b2340' stroke-width='1.6'/><circle cy='-51' r='5' fill='#1b2340' stroke='#c9d3f2'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>üstünü örtmek</text></svg>",
+   "aciklama": "Üstünü örtmek, kapatmak. Bir şeyi başka bir şeyin üstüne koymak.",
+   "ek": "{{cover … with …}}: bir şeyi bir şeyle örtmek.",
+   "akilda": "üstünü örtmek",
+   "ornek": "Cover the glass with paper and put it in the fridge overnight.",
+   "ornekTr": "Bardağın üstünü kâğıtla ört ve bir gece buzdolabında beklet. (WB s. 48)",
+   "soru": {
+    "soru": "Tencerenin kapağını kapatıyorsun. Hangi fiil?",
+    "secenekler": [
+     "cover",
+     "stir",
+     "pour"
+    ],
+    "dogru": 0,
+    "ipucu": "Üstüne bir şey koyuyorsun.",
+    "aciklama": "{{cover}}: üstünü örtmek. (SB s. 123; örnek bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "freeze",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 88) scale(1.15)'><rect x='-4' y='-16' width='8' height='22' rx='3' fill='#d9b27a' stroke='#1b2340' stroke-width='1.6'/><path d='M-16,-14 V-48 Q-16,-62 0,-62 Q16,-62 16,-48 V-14 Z' fill='#ff7a9a' stroke='#1b2340' stroke-width='1.6'/><path d='M-6,-24 V-48 M6,-24 V-48' stroke='#fff' stroke-opacity='.55' stroke-width='4' stroke-linecap='round'/></g><g transform='translate(24 34) scale(1)'><path d='M0,-9 V9' transform='rotate(0)' stroke='#cfe9ff' stroke-width='3' stroke-linecap='round'/><path d='M0,-9 V9' transform='rotate(60)' stroke='#cfe9ff' stroke-width='3' stroke-linecap='round'/><path d='M0,-9 V9' transform='rotate(120)' stroke='#cfe9ff' stroke-width='3' stroke-linecap='round'/></g><g transform='translate(98 26) scale(1)'><path d='M0,-7 V7' transform='rotate(0)' stroke='#cfe9ff' stroke-width='3' stroke-linecap='round'/><path d='M0,-7 V7' transform='rotate(60)' stroke='#cfe9ff' stroke-width='3' stroke-linecap='round'/><path d='M0,-7 V7' transform='rotate(120)' stroke='#cfe9ff' stroke-width='3' stroke-linecap='round'/></g><g transform='translate(96 68) scale(1)'><path d='M0,-7 V7' transform='rotate(0)' stroke='#cfe9ff' stroke-width='3' stroke-linecap='round'/><path d='M0,-7 V7' transform='rotate(60)' stroke='#cfe9ff' stroke-width='3' stroke-linecap='round'/><path d='M0,-7 V7' transform='rotate(120)' stroke='#cfe9ff' stroke-width='3' stroke-linecap='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>dondurmak</text></svg>",
+   "aciklama": "Donmak, dondurmak. Çok soğukta katı hâle gelmek.",
+   "ek": "Yemeği {{freezer}}, yani dondurucuda dondururuz.",
+   "akilda": "donmak, dondurmak",
+   "ornek": "We waited for the liquid to freeze solid before we ate the lollies.",
+   "ornekTr": "Meyveli buzları yemeden önce sıvının iyice donmasını bekledik. (WB s. 54)",
+   "soru": {
+    "soru": "Meyve suyunu kalıba koydun, sert olsun istiyorsun. Ne yaparsın?",
+    "secenekler": [
+     "boil",
+     "freeze",
+     "stir"
+    ],
+    "dogru": 1,
+    "ipucu": "Çok soğukta sıvıya ne olur?",
+    "aciklama": "{{freeze}}: dondurmak. (SB s. 123; örnek bizim)"
+   },
+   "renk": "#c2487f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "spoon",
+   "tr": "kaşık"
+  },
+  {
+   "en": "liquid",
+   "tr": "sıvı"
+  },
+  {
+   "en": "ice lolly",
+   "tr": "çubuklu buz, meyveli buz"
+  },
+  {
+   "en": "fridge",
+   "tr": "buzdolabı"
+  },
+  {
+   "en": "oven",
+   "tr": "fırın"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "Water boils at 100 °C.",
+   "tr": "Su 100 °C'de kaynar. (WB s. 48)"
+  },
+  {
+   "en": "Add the sugar to the water and stir both of them together.",
+   "tr": "Şekeri suya ekle ve ikisini birlikte karıştır. (WB s. 54)"
+  },
+  {
+   "en": "When the milk boils, pour it into your coffee cup.",
+   "tr": "Süt kaynayınca onu kahve fincanına dök. (WB s. 48)"
+  },
+  {
+   "en": "Cover the glass with paper and put it in the fridge overnight.",
+   "tr": "Bardağın üstünü kâğıtla ört ve bir gece buzdolabında beklet. (WB s. 48)"
+  },
+  {
+   "en": "People often cover food to keep insects off it.",
+   "tr": "İnsanlar böcekler konmasın diye yemeğin üstünü sık sık örter. (SB s. 133)"
+  }
+ ],
+ "resimEslestir": true,
+ "akildaKalsin": [
+  "{{add}} eklemek · {{stir}} karıştırmak.",
+  "{{boil}}: kaynamak, kaynatmak.",
+  "{{pour}}: dökmek, boşaltmak.",
+  "{{cover}}: üstünü örtmek.",
+  "{{freeze}}: donmak, dondurmak."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "boil",
+    "pour",
+    "cover"
+   ],
+   "dogru": 1,
+   "ipucu": "Yavaş dinle düğmesini dene. Kelimenin ilk sesine dikkat et.",
+   "aciklama": "Duyduğun kelime {{pour}}: dökmek.",
+   "kavram": "pour",
+   "dinle": "pour"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "Add some milk and freeze it.",
+    "Add some salt and stir it.",
+    "Add some milk and stir it."
+   ],
+   "dogru": 2,
+   "ipucu": "İki yere dikkat et: ne ekleniyor, sonra ne yapılıyor?",
+   "aciklama": "Duyduğun cümle {{Add some milk and stir it.}} Biraz süt ekle ve karıştır. (cümle bizim)",
+   "kavram": "stir",
+   "dinle": "Add some milk and stir it."
+  },
+  {
+   "soru": "{{It's −10 °C tonight. The water in the garden will ____.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "boil",
+    "pour",
+    "freeze"
+   ],
+   "dogru": 2,
+   "ipucu": "Hava sıfırın çok altında. Suya ne olur?",
+   "aciklama": "Su çok soğukta donar: {{freeze}}. (SB s. 71; cümle bizim)",
+   "kavram": "freeze"
+  },
+  {
+   "soru": "“Suyu ekle, sonra üstünü ört” demek istiyorsun. Hangisi doğru?",
+   "secenekler": [
+    "Add the water, then cover it.",
+    "Boil the water, then add it.",
+    "Cover the water, then stir it."
+   ],
+   "dogru": 0,
+   "ipucu": "Türkçe cümledeki iki fiili sırayla çevir.",
+   "aciklama": "{{add}} eklemek, {{cover}} örtmek demek. (SB s. 71; cümle bizim)",
+   "kavram": "cover"
+  },
+  {
+   "soru": "Sıcak bir bardak çay hazırlayacaksın. Hangi sıra doğru?",
+   "secenekler": [
+    "pour the water → boil the water",
+    "boil the water → pour the water",
+    "freeze the water → pour the water"
+   ],
+   "dogru": 1,
+   "ipucu": "Çay soğuk suyla olur mu?",
+   "aciklama": "Önce su kaynar, sonra bardağa dökülür: {{boil}}, {{pour}}. (SB s. 71; örnek bizim)",
+   "kavram": "boil"
+  },
+  {
+   "soru": "{{The baby is cold. ____ her with a blanket.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "Cover",
+    "Boil",
+    "Pour"
+   ],
+   "dogru": 0,
+   "ipucu": "{{blanket}} battaniye demek.",
+   "aciklama": "Bebeğin üstünü battaniyeyle örteriz: {{cover}}. (SB s. 71; cümle bizim)",
+   "kavram": "cover"
+  },
+  {
+   "soru": "Çikolatayı ekleyince ne yapmalıyız?",
+   "secenekler": [
+    "Karıştırmalıyız.",
+    "Kaynatmalıyız.",
+    "Üstünü örtmeliyiz."
+   ],
+   "dogru": 0,
+   "ipucu": "Bu cümlede iki iş var. İkincisine bak.",
+   "aciklama": "{{Add … and stir.}} Ekle ve karıştır. (metin bizim)",
+   "kavram": "stir",
+   "metinBaslik": "A Hot Drink",
+   "metin": [
+    "{{First, boil some milk.}}",
+    "{{Pour it into a big cup.}}",
+    "{{Add two spoons of chocolate and stir.}}",
+    "{{Drink it slowly, because it's hot.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{chocolate}} geçen cümleyi ara.",
+   "serit": "Çikolatadan sonra yapılacak iş",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Çikolatadan sonraki işi istiyor, ilk işi değil.",
+     "Anahtar kelime: {{chocolate}}, çikolata.",
+     "Kanıt: Çikolatanın eklendiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu iş çikolatadan önce mi, sonra mı?"
+    ]
+   }
+  },
+  {
+   "soru": "Selin en son ne yapıyor?",
+   "secenekler": [
+    "Meyveleri kaynatıyor.",
+    "Portakal suyu ekliyor.",
+    "Her şeyi donduruyor."
+   ],
+   "dogru": 2,
+   "ipucu": "{{At the end}} sözünden sonrasını oku.",
+   "aciklama": "{{she freezes everything}}: her şeyi donduruyor. (metin bizim)",
+   "kavram": "freeze",
+   "metinBaslik": "Selin's Fruit Ice",
+   "metin": [
+    "{{Selin makes fruit ice at home.}}",
+    "{{She cuts some strawberries and adds orange juice.}}",
+    "{{She doesn't boil the fruit.}}",
+    "{{At the end, she freezes everything in small cups.}}"
+   ],
+   "kanit": [
+    3
+   ],
+   "kanitIpucu": "Sıranın sonunu anlatan cümleyi ara.",
+   "serit": "Selin'in yaptığı son iş",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Selin'in son işini istiyor.",
+     "Anahtar kelime: {{At the end}}, en sonunda.",
+     "Kanıt: Son adımı söyleyen cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Selin bunu yapıyor mu? Ne zaman?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "add": {
+    "ornekTr": "Sıcak suyu fincana dök, şeker ve süt ekle."
+   },
+   "boil": {
+    "ornekTr": "Su 100 °C'de kaynar.",
+    "ara": {
+     "yer": "a",
+     "soru": "Fokurdayan sıvı hangi cümlede? Dokun.",
+     "cumle": "{The milk is cold.} {+There are bubbles in the hot water.} {The cup is empty.}"
+    }
+   },
+   "pour": {
+    "ornekTr": "Süt kaynayınca onu kahve fincanına dök."
+   },
+   "stir": {
+    "ek": "Yemek dibe yapışmasın diye karıştırırız.",
+    "ornekTr": "Bir kaşık al; tereyağını, şekeri ve sütü birkaç dakika birlikte karıştır.",
+    "ara": {
+     "yer": "a",
+     "soru": "Kaşıkla döndüren kim? Dokun.",
+     "cumle": "{Mert} eats an apple, {+Ece} turns a spoon in her soup, and {Ali} opens the fridge."
+    }
+   },
+   "cover": {
+    "ornekTr": "Bardağın üstünü kâğıtla ört ve bir gece buzdolabında beklet."
+   },
+   "freeze": {
+    "ornekTr": "Meyveli buzları yemeden önce sıvının iyice donmasını bekledik.",
+    "ara": {
+     "yer": "a",
+     "soru": "Katı hâle gelen su hangi cümlede? Dokun.",
+     "cumle": "{The tea is sweet.} {The rain is warm.} {+The lake is hard and white today.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "{{add}} eklemek · {{stir}} {karıştırmak|örtmek}."
+   },
+   {
+    "i": 2,
+    "c": "{{pour}}: {dökmek|dondurmak}, boşaltmak."
+   }
+  ]
+ }
+}
