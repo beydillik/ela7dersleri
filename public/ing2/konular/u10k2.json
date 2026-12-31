@@ -1,0 +1,383 @@
+{
+ "id": "u10k2",
+ "unite": "Unit 10: Planets",
+ "baslik": "Gezegenleri Karşılaştırma (bigger than …)",
+ "sayfalar": "s. 172, 173, 174, 175, 178, 179, 180, 182, 186, 187",
+ "giris": "Hangi gezegen daha büyük? Hangisi daha soğuk? Hangisi Güneş'e daha yakın? Gezegenleri İngilizce karşılaştırmayı öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "bigger than",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(42 50) scale(1)'><circle r='30' fill='#dcb48a' stroke='#1b2340' stroke-width='1.6'/><path d='M-23.8,-16.5 H23.8' stroke='#b57f57' stroke-width='4.8'/><path d='M-28.3,-3.6 H28.3' stroke='#b57f57' stroke-width='6.0'/><path d='M-25.9,12.6 H25.9' stroke='#c4936a' stroke-width='4.5'/><ellipse cx='12.0' cy='6.6' rx='6.0' ry='3.6' fill='#c0563a'/></g><g transform='translate(96 68) scale(1)'><g transform='scale(0.3333333333333333)'><circle r='30' fill='#4aa3e0' stroke='#1b2340' stroke-width='1.6'/><path d='M-22,-16 Q-8,-28 0,-18 Q2,-8 -8,-6 Q-6,4 -14,8 Q-24,2 -22,-16 Z M8,-22 Q22,-18 26,-6 Q18,2 10,-4 Q4,-12 8,-22 Z M4,8 Q16,4 18,14 Q12,26 4,24 Q-2,16 4,8 Z' fill='#4fb06a'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>daha büyük</text></svg>",
+   "aciklama": "…dan daha büyük. İki şeyi karşılaştırırız.",
+   "ek": "{{big}} yazarken son harf ikiye çıkar: {{bigger}}.",
+   "akilda": "…dan daha büyük",
+   "ornek": "Jupiter is bigger than the other planets.",
+   "ornekTr": "Jüpiter öteki gezegenlerden daha büyüktür. (s. 175)",
+   "formul": [
+    [
+     {
+      "t": "Jupiter",
+      "r": "ozne",
+      "alt": "kim"
+     },
+     {
+      "t": "is",
+      "r": "yard"
+     },
+     {
+      "t": "bigger",
+      "r": "sonuc",
+      "alt": "daha büyük"
+     },
+     {
+      "t": "than",
+      "r": "ek",
+      "alt": "-dan"
+     },
+     {
+      "t": "Earth",
+      "r": "diger",
+      "alt": "kiminle"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "“Fil attan daha büyük” diyeceksin. Hangisi doğru?",
+    "secenekler": [
+     "An elephant is bigger than a horse.",
+     "An elephant is big than a horse.",
+     "An elephant is bigger a horse."
+    ],
+    "dogru": 0,
+    "ipucu": "İki parça gerekli: sıfatın uzun hâli ve bir küçük kelime.",
+    "aciklama": "{{bigger than}}: …dan daha büyük. (s. 175; cümle bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "smaller than",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(28 68) scale(1)'><circle r='9' fill='#a9a39b' stroke='#1b2340' stroke-width='1.6'/><circle cx='-3.1' cy='-2.7' r='2.2' fill='#837c74'/><circle cx='3.1' cy='0.5' r='1.6' fill='#837c74'/><circle cx='-1.3' cy='4.5' r='1.4' fill='#837c74'/><circle cx='2.2' cy='-5.4' r='1.1' fill='#837c74'/></g><g transform='translate(80 52) scale(1)'><g transform='scale(0.8666666666666667)'><circle r='30' fill='#4aa3e0' stroke='#1b2340' stroke-width='1.6'/><path d='M-22,-16 Q-8,-28 0,-18 Q2,-8 -8,-6 Q-6,4 -14,8 Q-24,2 -22,-16 Z M8,-22 Q22,-18 26,-6 Q18,2 10,-4 Q4,-12 8,-22 Z M4,8 Q16,4 18,14 Q12,26 4,24 Q-2,16 4,8 Z' fill='#4fb06a'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>daha küçük</text></svg>",
+   "aciklama": "…dan daha küçük.",
+   "ek": "{{small}} kelimesine {{er}} harfleri eklenir: {{smaller}}.",
+   "akilda": "…dan daha küçük",
+   "ornek": "Mercury is smaller than the other planets.",
+   "ornekTr": "Merkür öteki gezegenlerden daha küçüktür. (s. 174)",
+   "soru": {
+    "soru": "{{A mouse is ____ a cat.}} Hangisi gelir?",
+    "secenekler": [
+     "bigger than",
+     "smaller than",
+     "small"
+    ],
+    "dogru": 1,
+    "ipucu": "Fare ile kediyi yan yana düşün.",
+    "aciklama": "{{smaller than}}: …dan daha küçük. (s. 174; cümle bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "hotter than, colder than",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(24 60) scale(1)'><circle r='15' fill='#e8b25a' stroke='#1b2340' stroke-width='1.6'/><path d='M-13.3,-5.2 H13.3' stroke='#f3cf8c' stroke-width='2.4'/><path d='M-13.6,4.5 H13.6' stroke='#cf9440' stroke-width='2.4'/></g><g transform='translate(48 88) scale(0.8)'><rect x='-7' y='-74' width='14' height='66' rx='7' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><circle cy='-6' r='12' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><rect x='-3.4' y='-65' width='6.8' height='59' rx='3' fill='#e0565b'/></g><g transform='translate(72 60) scale(1)'><circle r='15' fill='#3f6fe0' stroke='#1b2340' stroke-width='1.6'/><path d='M-13.6,-4.5 H13.6' stroke='#6f97f2' stroke-width='1.8'/><path d='M-13.3,5.2 H13.3' stroke='#2f58bd' stroke-width='1.5'/></g><g transform='translate(97 88) scale(0.8)'><rect x='-7' y='-74' width='14' height='66' rx='7' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><circle cy='-6' r='12' fill='#4f9dff' stroke='#1b2340' stroke-width='1.6'/><rect x='-3.4' y='-19' width='6.8' height='13' rx='3' fill='#4f9dff'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>sıcak, soğuk</text></svg>",
+   "aciklama": "{{hotter than}} daha sıcak, {{colder than}} daha soğuk.",
+   "ek": "{{hot}} son harfini ikiler, {{cold}} ikilemez.",
+   "akilda": "daha sıcak, daha soğuk",
+   "ornek": "Venus is hotter than Earth.",
+   "ornekTr": "Venüs, Dünya'dan daha sıcaktır. (s. 187; kısaltıldı)",
+   "soru": {
+    "soru": "Çorbadan buhar çıkıyor, çay ılık. Hangisi doğru?",
+    "secenekler": [
+     "The tea is hotter than the soup.",
+     "The soup is colder than the tea.",
+     "The soup is hotter than the tea."
+    ],
+    "dogru": 2,
+    "ipucu": "Buhar çıkan hangisi? Cümle onunla başlayacak.",
+    "aciklama": "{{hotter than}}: …dan daha sıcak. (s. 187; cümle bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "closer to",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(24 52) scale(1)'><path d='M0,-20 V-28' transform='rotate(0)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-20 V-28' transform='rotate(45)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-20 V-28' transform='rotate(90)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-20 V-28' transform='rotate(135)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-20 V-28' transform='rotate(180)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-20 V-28' transform='rotate(225)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-20 V-28' transform='rotate(270)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-20 V-28' transform='rotate(315)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><circle r='15' fill='#ffd166' stroke='#e0a52a' stroke-width='1.5'/></g><g transform='translate(60 52) scale(1)'><circle r='7' fill='#a9a39b' stroke='#1b2340' stroke-width='1.6'/><circle cx='-2.4' cy='-2.1' r='1.7' fill='#837c74'/><circle cx='2.4' cy='0.4' r='1.3' fill='#837c74'/><circle cx='-1.1' cy='3.5' r='1.1' fill='#837c74'/><circle cx='1.8' cy='-4.2' r='0.8' fill='#837c74'/></g><g transform='translate(100 52) scale(1)'><g transform='scale(0.3333333333333333)'><circle r='30' fill='#4aa3e0' stroke='#1b2340' stroke-width='1.6'/><path d='M-22,-16 Q-8,-28 0,-18 Q2,-8 -8,-6 Q-6,4 -14,8 Q-24,2 -22,-16 Z M8,-22 Q22,-18 26,-6 Q18,2 10,-4 Q4,-12 8,-22 Z M4,8 Q16,4 18,14 Q12,26 4,24 Q-2,16 4,8 Z' fill='#4fb06a'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>daha yakın</text></svg>",
+   "aciklama": "…e daha yakın.",
+   "ek": "{{close to}}: …e yakın. Yanına {{to}} gelir.",
+   "akilda": "…e daha yakın",
+   "ornek": "Mercury is closer to the sun than the other planets.",
+   "ornekTr": "Merkür, Güneş'e öteki gezegenlerden daha yakındır. (s. 175; kısaltıldı)",
+   "soru": {
+    "soru": "Fırın evinize 100 metre, okul 1 kilometre. Hangisi doğru?",
+    "secenekler": [
+     "The bakery is closer to us than the school.",
+     "The school is closer to us than the bakery.",
+     "The bakery is farther from us than the school."
+    ],
+    "dogru": 0,
+    "ipucu": "Hangisine daha çabuk yürürsün?",
+    "aciklama": "{{closer to}}: …e daha yakın. (s. 175; cümle bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "farther from",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(20 52) scale(1)'><path d='M0,-17 V-25' transform='rotate(0)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-17 V-25' transform='rotate(45)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-17 V-25' transform='rotate(90)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-17 V-25' transform='rotate(135)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-17 V-25' transform='rotate(180)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-17 V-25' transform='rotate(225)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-17 V-25' transform='rotate(270)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-17 V-25' transform='rotate(315)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><circle r='12' fill='#ffd166' stroke='#e0a52a' stroke-width='1.5'/></g><g transform='translate(48 52) scale(1)'><g transform='scale(0.23333333333333334)'><circle r='30' fill='#4aa3e0' stroke='#1b2340' stroke-width='1.6'/><path d='M-22,-16 Q-8,-28 0,-18 Q2,-8 -8,-6 Q-6,4 -14,8 Q-24,2 -22,-16 Z M8,-22 Q22,-18 26,-6 Q18,2 10,-4 Q4,-12 8,-22 Z M4,8 Q16,4 18,14 Q12,26 4,24 Q-2,16 4,8 Z' fill='#4fb06a'/></g></g><g transform='translate(102 52) scale(1)'><circle r='12' fill='#3f6fe0' stroke='#1b2340' stroke-width='1.6'/><path d='M-10.9,-3.6 H10.9' stroke='#6f97f2' stroke-width='1.4'/><path d='M-10.7,4.2 H10.7' stroke='#2f58bd' stroke-width='1.2'/></g><path d='M58,74 L92.0,74.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M98,74 L88.3,79.3 L88.3,68.7 Z' fill='#ffd166'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>daha uzak</text></svg>",
+   "aciklama": "…dan daha uzak.",
+   "ek": "{{far from}}: …dan uzak. Yanına {{from}} gelir.",
+   "akilda": "…dan daha uzak",
+   "ornek": "Neptune is farther from the sun than all the other planets.",
+   "ornekTr": "Neptün, Güneş'ten öteki bütün gezegenlerden daha uzaktır. (s. 175)",
+   "soru": {
+    "soru": "Ali okula 3 kilometre, Nil 1 kilometre uzakta oturuyor. {{Ali's house is ____ from the school than Nil's house.}} Hangisi gelir?",
+    "secenekler": [
+     "closer",
+     "farther",
+     "smaller"
+    ],
+    "dogru": 1,
+    "ipucu": "İki sayıyı karşılaştır. Kimin yolu uzun?",
+    "aciklama": "{{farther from}}: …dan daha uzak. (s. 175; cümle bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "more … than",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 48) scale(1)'><g transform='rotate(-12)'><path d='M-30.6,0 A30.6,8.5 0 0 1 30.6,0' stroke='#f0dcae' stroke-width='3.4' fill='none'/><circle r='17' fill='#e3c27e' stroke='#1b2340' stroke-width='1.6'/><path d='M-14.8,-6.8 H14.8' stroke='#c9a25c' stroke-width='2.4'/><path d='M-30.6,0 A30.6,8.5 0 0 0 30.6,0' stroke='#f0dcae' stroke-width='3.4' fill='none'/></g></g><text x='60' y='88' text-anchor='middle' fill='#fff' font-size='13' font-weight='700'>more rings than …</text><g transform='translate(94 48) scale(1)'><circle r='13' fill='#d9603b' stroke='#1b2340' stroke-width='1.6'/><circle cx='-4.5' cy='-3.9' r='3.1' fill='#b34a2b'/><circle cx='4.5' cy='0.7' r='2.3' fill='#b34a2b'/><circle cx='-1.9' cy='6.5' r='2.1' fill='#b34a2b'/><circle cx='3.2' cy='-7.8' r='1.6' fill='#b34a2b'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>daha çok</text></svg>",
+   "aciklama": "…dan daha çok. İki tarafın sayısını karşılaştırırız.",
+   "ek": "Araya isim gelir: {{more rings than}}, daha çok halka.",
+   "akilda": "…dan daha çok",
+   "ornek": "Saturn has more rings than other planets.",
+   "ornekTr": "Satürn'ün öteki gezegenlerden daha çok halkası var. (s. 187; kısaltıldı)",
+   "soru": {
+    "soru": "Senin 20 çıkartman var, kardeşinin 12. Hangisi doğru?",
+    "secenekler": [
+     "I have many stickers than my brother.",
+     "I have more than stickers my brother.",
+     "I have more stickers than my brother."
+    ],
+    "dogru": 2,
+    "ipucu": "İsim nereye giriyordu? Sırayı düşün.",
+    "aciklama": "{{more stickers than}}: …dan daha çok çıkartma. (s. 187; cümle bizim)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "the largest, the smallest",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(20 62) scale(1)'><circle r='9' fill='#d9603b' stroke='#1b2340' stroke-width='1.6'/><circle cx='-3.1' cy='-2.7' r='2.2' fill='#b34a2b'/><circle cx='3.1' cy='0.5' r='1.6' fill='#b34a2b'/><circle cx='-1.3' cy='4.5' r='1.4' fill='#b34a2b'/><circle cx='2.2' cy='-5.4' r='1.1' fill='#b34a2b'/></g><g transform='translate(58 48) scale(1)'><circle r='27' fill='#dcb48a' stroke='#1b2340' stroke-width='1.6'/><path d='M-21.4,-14.9 H21.4' stroke='#b57f57' stroke-width='4.3'/><path d='M-25.5,-3.2 H25.5' stroke='#b57f57' stroke-width='5.4'/><path d='M-23.3,11.3 H23.3' stroke='#c4936a' stroke-width='4.0'/><ellipse cx='10.8' cy='5.9' rx='5.4' ry='3.2' fill='#c0563a'/></g><g transform='translate(100 66) scale(1)'><circle r='6' fill='#a9a39b' stroke='#1b2340' stroke-width='1.6'/><circle cx='-2.1' cy='-1.8' r='1.4' fill='#837c74'/><circle cx='2.1' cy='0.3' r='1.1' fill='#837c74'/><circle cx='-0.9' cy='3.0' r='1.0' fill='#837c74'/><circle cx='1.5' cy='-3.6' r='0.7' fill='#837c74'/></g><g transform='translate(58 22) scale(1)'><path d='M-12,0 L-14,-12 L-6,-5 L0,-15 L6,-5 L14,-12 L12,0 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>en büyük, en küçük</text></svg>",
+   "aciklama": "{{the largest}} en büyük, {{the smallest}} en küçük.",
+   "ek": "Bütün grup içinde tek olanı söyler. Başına {{the}} gelir.",
+   "akilda": "en büyük, en küçük",
+   "ornek": "Jupiter is the largest planet in our solar system.",
+   "ornekTr": "Jüpiter, Güneş Sistemi'mizin en büyük gezegenidir. (s. 187)",
+   "soru": {
+    "soru": "Rafta on kutu var. Mavi kutu hepsinden büyük. Hangisi doğru?",
+    "secenekler": [
+     "The blue box is the largest.",
+     "The blue box is the smallest.",
+     "The blue box is large than."
+    ],
+    "dogru": 0,
+    "ipucu": "İki kutuyu değil, on kutuyu birden düşün.",
+    "aciklama": "{{the largest}}: en büyük. (s. 186, 187; cümle bizim)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "Mercury",
+   "tr": "Merkür"
+  },
+  {
+   "en": "Venus",
+   "tr": "Venüs"
+  },
+  {
+   "en": "Earth",
+   "tr": "Dünya"
+  },
+  {
+   "en": "Saturn",
+   "tr": "Satürn"
+  },
+  {
+   "en": "Neptune",
+   "tr": "Neptün"
+  },
+  {
+   "en": "ring",
+   "tr": "halka"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "Mercury is smaller than the other planets.",
+   "tr": "Merkür öteki gezegenlerden daha küçüktür. (s. 174)"
+  },
+  {
+   "en": "Uranus is colder than Mars.",
+   "tr": "Uranüs, Mars'tan daha soğuktur. (s. 175)"
+  },
+  {
+   "en": "Venus is hotter than Earth.",
+   "tr": "Venüs, Dünya'dan daha sıcaktır. (s. 187; kısaltıldı)"
+  },
+  {
+   "en": "Saturn has rings around it.",
+   "tr": "Satürn'ün çevresinde halkalar var. (s. 175; kısaltıldı)"
+  },
+  {
+   "en": "Jupiter is the largest planet in our solar system.",
+   "tr": "Jüpiter, Güneş Sistemi'mizin en büyük gezegenidir. (s. 187)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{bigger than}} daha büyük · {{smaller than}} daha küçük.",
+  "{{hotter than}} daha sıcak · {{colder than}} daha soğuk.",
+  "{{closer to}} daha yakın · {{farther from}} daha uzak.",
+  "{{more … than}}: daha çok.",
+  "{{the largest}} en büyük · {{the smallest}} en küçük."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "farther",
+    "faster",
+    "warmer"
+   ],
+   "dogru": 0,
+   "ipucu": "Kelimenin ortasındaki sesi dinle.",
+   "aciklama": "Duyduğun kelime {{farther}}: daha uzak.",
+   "kavram": "farther from",
+   "dinle": "farther"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "Mars is closer than Earth.",
+    "Mars is colder than Earth.",
+    "Mars is smaller than Earth."
+   ],
+   "dogru": 1,
+   "ipucu": "{{than}} kelimesinden önceki sözü dinle.",
+   "aciklama": "Duyduğun cümle {{Mars is colder than Earth.}} Mars, Dünya'dan daha soğuk. (cümle bizim)",
+   "kavram": "hotter than, colder than",
+   "dinle": "Mars is colder than Earth."
+  },
+  {
+   "soru": "{{In Türkiye, July is ____ than January.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "colder",
+    "hot",
+    "hotter"
+   ],
+   "dogru": 2,
+   "ipucu": "{{July}} temmuz, {{January}} ocak. {{than}} kelimesini de gör.",
+   "aciklama": "Temmuz ocaktan daha sıcak: {{hotter than}}. (s. 187; cümle bizim)",
+   "kavram": "hotter than, colder than"
+  },
+  {
+   "soru": "{{Our new car is ____ than our old car. Now there is room for seven people.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "bigger",
+    "smaller",
+    "big"
+   ],
+   "dogru": 0,
+   "ipucu": "{{room for seven people}}, yedi kişilik yer demek.",
+   "aciklama": "Yeni araba daha büyük: {{bigger than}}. (s. 175; cümle bizim)",
+   "kavram": "bigger than"
+  },
+  {
+   "soru": "{{My desk is closer ____ the window than your desk.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "from",
+    "to",
+    "than"
+   ],
+   "dogru": 1,
+   "ipucu": "“Yakın” derken yanına hangi küçük kelime geliyordu?",
+   "aciklama": "{{closer to the window}}: pencereye daha yakın. (s. 175; cümle bizim)",
+   "kavram": "closer to"
+  },
+  {
+   "soru": "{{There are five kittens. Pamuk is ____ of them all.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "smaller than",
+    "small",
+    "the smallest"
+   ],
+   "dogru": 2,
+   "ipucu": "{{of them all}}, hepsinin içinde demek.",
+   "aciklama": "Beş yavrunun en küçüğü: {{the smallest}}. (s. 186; cümle bizim)",
+   "kavram": "the largest, the smallest"
+  },
+  {
+   "soru": "En büyük köpek hangisi?",
+   "secenekler": [
+    "Bobi",
+    "Max",
+    "Leo"
+   ],
+   "dogru": 0,
+   "ipucu": "Üç köpeği küçükten büyüğe sırala.",
+   "aciklama": "Max Leo'dan, Bobi de Max'ten büyük. En büyüğü Bobi. (metin bizim)",
+   "kavram": "bigger than",
+   "metinBaslik": "Arda's Dogs",
+   "metin": [
+    "{{Arda has got three dogs.}}",
+    "{{Max is bigger than Leo.}}",
+    "{{Bobi is bigger than Max.}}",
+    "{{They all sleep in the garden.}}"
+   ],
+   "kanit": [
+    1,
+    2
+   ],
+   "kanitIpucu": "{{bigger than}} geçen cümleyi ara.",
+   "serit": "Köpeklerin boyunu karşılaştıran cümle",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? İkisinden değil, üçünden en büyüğünü istiyor.",
+     "Anahtar kelime: {{bigger than}}, …dan daha büyük.",
+     "Kanıt: Karşılaştırma yapan iki cümle var. Birini göster.",
+     "Şıkları ele: Her şık için sor: Ondan büyük köpek var mı?"
+    ]
+   }
+  },
+  {
+   "soru": "Yeni ev için hangisi doğru?",
+   "secenekler": [
+    "Okula eskisinden daha yakın.",
+    "Okula eskisinden daha uzak.",
+    "Okulun içinde."
+   ],
+   "dogru": 1,
+   "ipucu": "Çocuk artık okula neden otobüsle gidiyor?",
+   "aciklama": "{{farther from my school}}: okuluma daha uzak. (metin bizim)",
+   "kavram": "farther from",
+   "metinBaslik": "A New House",
+   "metin": [
+    "{{We moved to a new house in May.}}",
+    "{{It is farther from my school than our old house.}}",
+    "{{So, I go to school by bus now.}}",
+    "{{My new room has got two windows.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Eski evle yeni evi karşılaştıran cümleyi ara.",
+   "serit": "Yeni evin okula uzaklığı",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Evin okula göre yerini istiyor.",
+     "Anahtar kelime: {{than our old house}}, eski evimizden.",
+     "Kanıt: Bu sözün geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin bunu söylüyor mu?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

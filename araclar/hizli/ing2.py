@@ -1,4 +1,4 @@
-"""⚡ Hızlı, animasyonsuz konu verisi: İngilizce MEB 2. dönem 1. blok (Unit 6–7; 31 Aralık 2026). Yaz: python3 -I araclar/hizli/uret.py ing2
+"""⚡ Hızlı, animasyonsuz konu verisi: İngilizce MEB 2. dönem (Unit 6–10; 31 Aralık 2026). Yaz: python3 -I araclar/hizli/uret.py ing2
 Biçim ve kurallar ing1.py ile aynı: soru Türkçe, göster cümlesi İngilizce ve bizim."""
 KONU = {
  "u6k1": {
@@ -80,5 +80,21 @@ KONU = {
    "Because …": ("a", "Nedeni hangi parça söylüyor?", "{We planted} {ten trees} {in the garden} {+because we need shade}."),
   },
   "hap": [(1, "{{must}}: kesinlikle {yapmalı|yapmamalı}."), (3, "{{have to}}: {zorunda olmak|izin istemek}.")],
+ },
+ "u10k1": {
+  "ara": {
+   "orbit": ("a", "Bir şeyin çevresinde dönen hangisi?", "{The stars are shining.} {+The Moon goes around the Earth.} {Ali is looking at the sky.}"),
+   "gravity": ("a", "Yer çekimini hangi cümle gösteriyor?", "{The sky is very dark tonight.} {+The cup fell off the table.} {The stars are far away.}"),
+   "meteor": ("a", "Gök taşı gören kim?", "{Nil} saw a big white bird, {Mert} saw a plane, and {+Kerem} saw a burning rock in the sky."),
+  },
+  "hap": [(0, "{{solar system}}: {Güneş Sistemi|güneş enerjisi}."), (3, "{{gravity}} yer çekimi · {{surface}} {yüzey|yörünge}.")],
+ },
+ "u10k3": {
+  "ara": {
+   "explore": ("a", "Keşfe çıkan kim?", "{Ece} is sleeping in her tent, {+Kerem} is walking around the new island with a map, and {Dad} is making tea."),
+   "there was, there were": ("a", "Geçmişi anlatan cümle hangisi?", "{There is a clock on the wall.} {+There was a clock on the wall.} {There are two clocks on the desk.}"),
+   "When did …?": ("a", "Zamanı soran cümle hangisi?", "{Who closed the door?} {+When did the bus leave?} {Where is my coat?}"),
+  },
+  "hap": [(0, "{{explore}} araştırmak · {{discover}} {keşfetmek|kurtarmak}."), (3, "{{When did …?}} + {yalın fiil|geçmiş fiil}: ne zaman?")],
  },
 }

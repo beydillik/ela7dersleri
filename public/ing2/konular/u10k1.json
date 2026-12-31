@@ -1,0 +1,402 @@
+{
+ "id": "u10k1",
+ "unite": "Unit 10: Planets",
+ "baslik": "Uzay Kelimeleri (orbit, satellite, galaxy …)",
+ "sayfalar": "s. 172, 173, 174, 175, 176, 180, 182, 183, 184, 185, 187, 188, 190",
+ "giris": "Uzaya çıkıyoruz! Yörünge, uydu, gök taşı… Uzayla ilgili 7 söz öğreneceğiz. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "solar system",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 54) scale(1)'><path d='M0,-14 V-22' transform='rotate(0)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(45)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(90)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(135)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(180)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(225)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(270)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(315)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><circle r='9' fill='#ffd166' stroke='#e0a52a' stroke-width='1.5'/></g><g transform='translate(60 54) scale(1)'><ellipse rx='28' ry='13' fill='none' stroke='#c9d3f2' stroke-width='2' stroke-dasharray='5 5'/></g><g transform='translate(60 54) scale(1)'><ellipse rx='47' ry='26' fill='none' stroke='#c9d3f2' stroke-width='2' stroke-dasharray='5 5'/></g><g transform='translate(86 59) scale(1)'><circle r='5' fill='#a9a39b' stroke='#1b2340' stroke-width='1.6'/><circle cx='-1.8' cy='-1.5' r='1.2' fill='#837c74'/><circle cx='1.8' cy='0.2' r='0.9' fill='#837c74'/><circle cx='-0.8' cy='2.5' r='0.8' fill='#837c74'/><circle cx='1.2' cy='-3.0' r='0.6' fill='#837c74'/></g><g transform='translate(22 39) scale(1)'><g transform='scale(0.26666666666666666)'><circle r='30' fill='#4aa3e0' stroke='#1b2340' stroke-width='1.6'/><path d='M-22,-16 Q-8,-28 0,-18 Q2,-8 -8,-6 Q-6,4 -14,8 Q-24,2 -22,-16 Z M8,-22 Q22,-18 26,-6 Q18,2 10,-4 Q4,-12 8,-22 Z M4,8 Q16,4 18,14 Q12,26 4,24 Q-2,16 4,8 Z' fill='#4fb06a'/></g></g><g transform='translate(96 71) scale(1)'><circle r='6' fill='#d9603b' stroke='#1b2340' stroke-width='1.6'/><circle cx='-2.1' cy='-1.8' r='1.4' fill='#b34a2b'/><circle cx='2.1' cy='0.3' r='1.1' fill='#b34a2b'/><circle cx='-0.9' cy='3.0' r='1.0' fill='#b34a2b'/><circle cx='1.5' cy='-3.6' r='0.7' fill='#b34a2b'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>Güneş Sistemi</text></svg>",
+   "aciklama": "Güneş Sistemi. Güneş ve onun çevresinde dönen her şey.",
+   "ek": "{{solar}}: Güneş'le ilgili. {{planet}}: gezegen.",
+   "akilda": "Güneş Sistemi",
+   "ornek": "There are eight planets in our solar system.",
+   "ornekTr": "Güneş Sistemi'mizde sekiz gezegen var. (s. 175)",
+   "soru": {
+    "soru": "Güneş, gezegenler ve onların uyduları… Hepsine birden ne deriz?",
+    "secenekler": [
+     "the solar system",
+     "a space shuttle",
+     "a telescope"
+    ],
+    "dogru": 0,
+    "ipucu": "Tek bir araç değil, büyük bir aile gibi düşün.",
+    "aciklama": "{{solar system}}: Güneş Sistemi. (s. 190; örnek bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "orbit",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 54) scale(1)'><ellipse rx='44' ry='27' fill='none' stroke='#ffd166' stroke-width='2' stroke-dasharray='5 5'/></g><g transform='translate(60 54) scale(1)'><g transform='scale(0.4666666666666667)'><circle r='30' fill='#4aa3e0' stroke='#1b2340' stroke-width='1.6'/><path d='M-22,-16 Q-8,-28 0,-18 Q2,-8 -8,-6 Q-6,4 -14,8 Q-24,2 -22,-16 Z M8,-22 Q22,-18 26,-6 Q18,2 10,-4 Q4,-12 8,-22 Z M4,8 Q16,4 18,14 Q12,26 4,24 Q-2,16 4,8 Z' fill='#4fb06a'/></g></g><g transform='translate(97 39) scale(1)'><circle r='7' fill='#dfe4ee' stroke='#1b2340' stroke-width='1.6'/><circle cx='-2.4' cy='-2.1' r='1.7' fill='#b7bfd0'/><circle cx='2.4' cy='0.4' r='1.3' fill='#b7bfd0'/><circle cx='-1.1' cy='3.5' r='1.1' fill='#b7bfd0'/><circle cx='1.8' cy='-4.2' r='0.8' fill='#b7bfd0'/></g><circle cx='14' cy='18' r='1.7' fill='#fff'/><circle cx='104' cy='14' r='1.7' fill='#fff'/><circle cx='100' cy='50' r='1.7' fill='#fff'/><circle cx='18' cy='84' r='1.7' fill='#fff'/><circle cx='60' cy='10' r='1.7' fill='#fff'/><circle cx='108' cy='92' r='1.7' fill='#fff'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>yörünge</text></svg>",
+   "aciklama": "Yörünge. Bir gezegenin ya da uydunun izlediği eğri yol.",
+   "ek": "Fiil olarak da kullanılır: çevresinde dönmek.",
+   "akilda": "yörünge; çevresinde dönmek",
+   "ornek": "Neptune orbits the Sun once every 165 years.",
+   "ornekTr": "Neptün, Güneş'in çevresinde 165 yılda bir kez döner. (s. 174)",
+   "soru": {
+    "soru": "Bir uzay aracı Dünya'nın çevresinde hep aynı yolu izliyor. Bu yolun adı ne?",
+    "secenekler": [
+     "its gravity",
+     "its orbit",
+     "its surface"
+    ],
+    "dogru": 1,
+    "ipucu": "Çekim kuvvetini değil, izlenen yolu arıyorsun.",
+    "aciklama": "{{orbit}}: yörünge. (s. 172, 190; örnek bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "universe, galaxy",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 54) scale(1)'><g transform='translate(0 0) scale(1.05)'><g transform='rotate(-20)'><path d='M0,0 C14,-16 40,-10 42,8' stroke='#7a5ce0' stroke-width='11' fill='none' stroke-linecap='round'/><path d='M0,0 C14,-16 40,-10 42,8' stroke='#c9b8ff' stroke-width='4' fill='none' stroke-linecap='round'/><path d='M0,0 C-14,16 -40,10 -42,-8' stroke='#7a5ce0' stroke-width='11' fill='none' stroke-linecap='round'/><path d='M0,0 C-14,16 -40,10 -42,-8' stroke='#c9b8ff' stroke-width='4' fill='none' stroke-linecap='round'/><ellipse rx='13' ry='9' fill='#ffe9b0'/></g><circle cx='-34' cy='-24' r='1.7' fill='#fff'/><circle cx='-8' cy='-30' r='1.7' fill='#fff'/><circle cx='30' cy='24' r='1.7' fill='#fff'/><circle cx='4' cy='30' r='1.7' fill='#fff'/><circle cx='-36' cy='18' r='1.7' fill='#fff'/><circle cx='40' cy='-22' r='1.7' fill='#fff'/></g></g><circle cx='14' cy='18' r='1.7' fill='#fff'/><circle cx='104' cy='14' r='1.7' fill='#fff'/><circle cx='100' cy='50' r='1.7' fill='#fff'/><circle cx='18' cy='84' r='1.7' fill='#fff'/><circle cx='60' cy='10' r='1.7' fill='#fff'/><circle cx='108' cy='92' r='1.7' fill='#fff'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>evren, galaksi</text></svg>",
+   "aciklama": "{{universe}} evren, {{galaxy}} galaksi. Evrende çok sayıda galaksi var.",
+   "ek": "{{galaxy}} çoğul olunca {{galaxies}} yazılır. (kitap dışı bilgi)",
+   "akilda": "evren, galaksi",
+   "ornek": "The universe is a big place.",
+   "ornekTr": "Evren büyük bir yerdir. (s. 185)",
+   "soru": {
+    "soru": "Samanyolu, milyarlarca yıldızın bir arada olduğu bir topluluk. Samanyolu nedir?",
+    "secenekler": [
+     "a satellite",
+     "a meteor",
+     "a galaxy"
+    ],
+    "dogru": 2,
+    "ipucu": "Tek bir taş ya da araç değil, dev bir yıldız topluluğu.",
+    "aciklama": "{{galaxy}}: galaksi. (s. 190; örnek bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "satellite",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 48) scale(1)'><path d='M-20,0 H20' stroke='#c9d3f2' stroke-width='4'/><rect x='-10' y='-15' width='20' height='30' rx='3' fill='#d9a441' stroke='#1b2340' stroke-width='1.6'/><rect x='-46' y='-10' width='28' height='20' fill='#3b6fc4' stroke='#c9d3f2' stroke-width='2'/><path d='M-32,-10 v20 M-46,0 h28' stroke='#c9d3f2' stroke-width='1.4'/><rect x='18' y='-10' width='28' height='20' fill='#3b6fc4' stroke='#c9d3f2' stroke-width='2'/><path d='M32,-10 v20 M18,0 h28' stroke='#c9d3f2' stroke-width='1.4'/><path d='M0,15 v6' stroke='#c9d3f2' stroke-width='3'/><path d='M-9,28 Q0,16 9,28 Z' fill='#eef3ff'/></g><circle cx='14' cy='18' r='1.7' fill='#fff'/><circle cx='104' cy='14' r='1.7' fill='#fff'/><circle cx='100' cy='50' r='1.7' fill='#fff'/><circle cx='18' cy='84' r='1.7' fill='#fff'/><circle cx='60' cy='10' r='1.7' fill='#fff'/><circle cx='108' cy='92' r='1.7' fill='#fff'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>uydu</text></svg>",
+   "aciklama": "Uydu. Bir gezegenin çevresinde dönen cisim ya da araç.",
+   "ek": "{{Moon}}, Ay demek. O da Dünya'nın doğal uydusudur. (kitap dışı bilgi)",
+   "akilda": "uydu",
+   "ornek": "Turkish engineers designed every single system on the Göktürk-2 satellite.",
+   "ornekTr": "Göktürk-2 uydusundaki bütün sistemleri Türk mühendisler tasarladı. (s. 176)",
+   "soru": {
+    "soru": "İnsanlar bir araç yapıp uzaya gönderdi. Araç Dünya'nın çevresinde dönüyor ve bulutları izliyor. Adı ne?",
+    "secenekler": [
+     "a satellite",
+     "a galaxy",
+     "a planet"
+    ],
+    "dogru": 0,
+    "ipucu": "Bunu insanlar yaptı, gökyüzünde kendiliğinden yoktu.",
+    "aciklama": "{{satellite}}: uydu. (s. 188, 190; örnek bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "gravity",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 74) scale(1)'><g transform='scale(0.7)'><circle r='30' fill='#4aa3e0' stroke='#1b2340' stroke-width='1.6'/><path d='M-22,-16 Q-8,-28 0,-18 Q2,-8 -8,-6 Q-6,4 -14,8 Q-24,2 -22,-16 Z M8,-22 Q22,-18 26,-6 Q18,2 10,-4 Q4,-12 8,-22 Z M4,8 Q16,4 18,14 Q12,26 4,24 Q-2,16 4,8 Z' fill='#4fb06a'/></g></g><g transform='translate(60 18) scale(1)'><circle r='8' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><path d='M0,-8 q2,-5 6,-6' stroke='#57c06c' stroke-width='3' fill='none'/></g><path d='M60,30 L60.0,44.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M60,50 L54.7,40.3 L65.3,40.3 Z' fill='#ffd166'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>yer çekimi</text></svg>",
+   "aciklama": "Yer çekimi. Her şeyi Dünya'ya doğru çeken kuvvet.",
+   "ek": "Elma bu yüzden yere düşer. (kitap dışı örnek)",
+   "akilda": "yer çekimi",
+   "ornek": "Newton discovered gravity.",
+   "ornekTr": "Newton yer çekimini keşfetti. (s. 184)",
+   "soru": {
+    "soru": "Kalemi havada bıraktın, hemen yere indi. Onu aşağı çeken ne?",
+    "secenekler": [
+     "its orbit",
+     "gravity",
+     "a galaxy"
+    ],
+    "dogru": 1,
+    "ipucu": "Göremediğimiz bir kuvvet bu.",
+    "aciklama": "{{gravity}}: yer çekimi. (s. 182, 190; örnek bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "surface",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,78 Q60,56 120,78 V98 Q120,120 98,120 H22 Q0,120 0,98 Z' fill='#dfe4ee'/><ellipse cx='30' cy='88' rx='9' ry='3.5' fill='#b7bfd0'/><ellipse cx='92' cy='84' rx='8' ry='3' fill='#b7bfd0'/><g transform='translate(60 70) scale(0.75)'><path d='M-9,-14 V0 M9,-14 V0' stroke='#eef3ff' stroke-width='10' stroke-linecap='round'/><rect x='-15' y='-40' width='30' height='30' rx='9' fill='#eef3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M-14,-34 L-26,-24 M14,-34 L26,-24' stroke='#eef3ff' stroke-width='8' stroke-linecap='round'/><circle cy='-52' r='15' fill='#eef3ff' stroke='#1b2340' stroke-width='1.6'/><rect x='-10' y='-59' width='20' height='14' rx='6' fill='#2f5fb8'/><rect x='-6' y='-34' width='12' height='7' fill='#e0565b'/></g><text x='60' y='108' text-anchor='middle' fill='#1b2340' font-size='14' font-weight='700'>yüzey</text></svg>",
+   "aciklama": "Yüzey. Bir şeyin en dış ya da en üst kısmı.",
+   "ek": "{{on the surface}}: yüzeyde.",
+   "akilda": "yüzey",
+   "ornek": "Scientists think there was water on its surface in the past.",
+   "ornekTr": "Bilim insanları geçmişte Mars'ın yüzeyinde su olduğunu düşünüyor. (s. 187)",
+   "soru": {
+    "soru": "Robot Mars'a indi ve kumların üstünde ilerledi. Nerede ilerledi?",
+    "secenekler": [
+     "in the orbit of Mars",
+     "around a meteor",
+     "on the surface of Mars"
+    ],
+    "dogru": 2,
+    "ipucu": "Robot artık uçmuyor, yere değiyor.",
+    "aciklama": "{{surface}}: yüzey. (s. 182, 190; örnek bizim)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "meteor",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(44 66) scale(1)'><g transform='translate(0 0) scale(1.15)'><path d='M10,-10 L52,-46 L20,2 Z' fill='#ff9f43'/><path d='M8,-8 L40,-34 L15,0 Z' fill='#ffd166'/><path d='M-14,2 L-8,-12 L6,-13 L14,-2 L8,12 L-7,13 Z' fill='#8a7264' stroke='#1b2340' stroke-width='1.6'/><circle cx='-2' cy='0' r='3.5' fill='#6b564a'/></g></g><circle cx='14' cy='18' r='1.7' fill='#fff'/><circle cx='104' cy='14' r='1.7' fill='#fff'/><circle cx='100' cy='50' r='1.7' fill='#fff'/><circle cx='18' cy='84' r='1.7' fill='#fff'/><circle cx='60' cy='10' r='1.7' fill='#fff'/><circle cx='108' cy='92' r='1.7' fill='#fff'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>gök taşı</text></svg>",
+   "aciklama": "Gök taşı. Uzaydan gelir, gökyüzünde parlayarak geçer.",
+   "ek": "{{meteor shower}}: meteor yağmuru.",
+   "akilda": "gök taşı",
+   "ornek": "I was so excited last night, because I watched a meteor shower.",
+   "ornekTr": "Dün gece çok heyecanlıydım, çünkü meteor yağmuru izledim. (s. 184)",
+   "soru": {
+    "soru": "Gece gökyüzünde bir ışık hızla kaydı ve söndü. Ne gördün?",
+    "secenekler": [
+     "a meteor",
+     "a planet",
+     "a space shuttle"
+    ],
+    "dogru": 0,
+    "ipucu": "İnsan yapımı değil, gezegen kadar büyük de değil.",
+    "aciklama": "{{meteor}}: gök taşı. (s. 190; örnek bizim)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "atmosphere",
+   "tr": "atmosfer"
+  },
+  {
+   "en": "moon",
+   "tr": "ay, uydu"
+  },
+  {
+   "en": "space shuttle",
+   "tr": "uzay mekiği"
+  },
+  {
+   "en": "observe",
+   "tr": "gözlemlemek"
+  },
+  {
+   "en": "dwarf planet",
+   "tr": "cüce gezegen"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "There are eight planets in our solar system.",
+   "tr": "Güneş Sistemi'mizde sekiz gezegen var. (s. 175)"
+  },
+  {
+   "en": "The universe is a big place.",
+   "tr": "Evren büyük bir yerdir. (s. 185)"
+  },
+  {
+   "en": "Everything in the solar system orbits around the Sun.",
+   "tr": "Güneş Sistemi'ndeki her şey Güneş'in çevresinde döner. (s. 180)"
+  },
+  {
+   "en": "Newton discovered gravity.",
+   "tr": "Newton yer çekimini keşfetti. (s. 184)"
+  },
+  {
+   "en": "I watched a meteor shower.",
+   "tr": "Meteor yağmuru izledim. (s. 184; kısaltıldı)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{solar system}}: Güneş Sistemi.",
+  "{{orbit}} yörünge · {{satellite}} uydu.",
+  "{{universe}} evren · {{galaxy}} galaksi.",
+  "{{gravity}} yer çekimi · {{surface}} yüzey.",
+  "{{meteor}}: gök taşı."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "gravity",
+    "galaxy",
+    "battery"
+   ],
+   "dogru": 0,
+   "ipucu": "Kelimenin ilk seslerini dinle.",
+   "aciklama": "Duyduğun kelime {{gravity}}: yer çekimi.",
+   "kavram": "gravity",
+   "dinle": "gravity"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "We can see the solar system.",
+    "We can see the satellite.",
+    "We can see the surface."
+   ],
+   "dogru": 1,
+   "ipucu": "Cümlenin son kelimesini dinle.",
+   "aciklama": "Duyduğun cümle {{We can see the satellite.}} Uyduyu görebiliyoruz. (cümle bizim)",
+   "kavram": "satellite",
+   "dinle": "We can see the satellite."
+  },
+  {
+   "soru": "{{Earth, Mars and the other planets ____ the Sun.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "land",
+    "rescue",
+    "orbit"
+   ],
+   "dogru": 2,
+   "ipucu": "Güneş ortada duruyor. Gezegenler ne yapıyor?",
+   "aciklama": "Güneş'in çevresinde dönerler: {{orbit}}. (s. 174; cümle bizim)",
+   "kavram": "orbit"
+  },
+  {
+   "soru": "{{Be careful! The ____ of the road is icy.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "surface",
+    "galaxy",
+    "orbit"
+   ],
+   "dogru": 0,
+   "ipucu": "{{icy}}, buzlu demek. Yolun neresi buz tutar?",
+   "aciklama": "Yolun yüzeyi buzlu: {{surface}}. (s. 182; cümle bizim)",
+   "kavram": "surface"
+  },
+  {
+   "soru": "{{There isn't much ____ on the Moon, so astronauts can jump very high.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "evidence",
+    "gravity",
+    "weather"
+   ],
+   "dogru": 1,
+   "ipucu": "{{jump high}}, yükseğe zıplamak. Orada ne az olduğu için böyle zıplıyorlar?",
+   "aciklama": "Çekim az olunca yükseğe zıplarlar: {{gravity}}. (s. 182; cümle bizim)",
+   "kavram": "gravity"
+  },
+  {
+   "soru": "{{The Sun is at the centre of our ____.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "satellite",
+    "meteor",
+    "solar system"
+   ],
+   "dogru": 2,
+   "ipucu": "{{at the centre of}}, …nın ortasında demek. Güneş neyin ortasında?",
+   "aciklama": "Güneş ortada, gezegenler çevresinde: {{solar system}}. (s. 180; cümle bizim)",
+   "kavram": "solar system"
+  },
+  {
+   "soru": "Ece ve babası çatıda ne saydı?",
+   "secenekler": [
+    "gök taşlarını",
+    "uyduları",
+    "gezegenleri"
+   ],
+   "dogru": 0,
+   "ipucu": "{{five}} kelimesinden sonrasını oku.",
+   "aciklama": "{{They counted five meteors.}} Beş gök taşı saydılar. (metin bizim)",
+   "kavram": "meteor",
+   "metinBaslik": "On the Roof",
+   "metin": [
+    "{{Ece and her dad went up to the roof at ten o'clock.}}",
+    "{{There were no clouds in the sky.}}",
+    "{{They counted five meteors in one hour.}}",
+    "{{Then, they drank hot chocolate.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{counted}} geçen cümleyi ara.",
+   "serit": "Bir saat boyunca saydıkları şey",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Saydıkları şeyi istiyor.",
+     "Anahtar kelime: {{counted}}, saydılar.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metinde bu geçiyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "Uydular depremden sonra kime yardım eder?",
+   "secenekler": [
+    "çiftçilere",
+    "kurtarma ekiplerine",
+    "mühendislere"
+   ],
+   "dogru": 1,
+   "ipucu": "Çiftçiler ve mühendisler başka işler için geçiyor.",
+   "aciklama": "{{they help rescue teams}}: kurtarma ekiplerine yardım ederler. (metin bizim)",
+   "kavram": "satellite",
+   "metinBaslik": "Helpers in Space",
+   "metin": [
+    "{{Satellites help us every day.}}",
+    "{{Farmers use them to check the weather.}}",
+    "{{After an earthquake, they help rescue teams.}}",
+    "{{Engineers test them many times.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{earthquake}}, deprem demek. Bu kelimeyi ara.",
+   "serit": "Depremden sonra yardım alanlar",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Depremden sonra yardım alanları istiyor.",
+     "Anahtar kelime: {{earthquake}}, deprem.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Depremle aynı cümlede mi?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "universe, galaxy": {
+    "ek": "{{galaxy}} çoğul olunca {{galaxies}} yazılır.",
+    "ornekTr": "Evren büyük bir yerdir."
+   },
+   "satellite": {
+    "ek": "{{Moon}}, Ay demek. O da Dünya'nın doğal uydusudur.",
+    "ornekTr": "Göktürk-2 uydusundaki bütün sistemleri Türk mühendisler tasarladı."
+   },
+   "gravity": {
+    "ek": "Elma bu yüzden yere düşer.",
+    "ornekTr": "Newton yer çekimini keşfetti.",
+    "ara": {
+     "yer": "a",
+     "soru": "Yer çekimini hangi cümle gösteriyor? Dokun.",
+     "cumle": "{The sky is very dark tonight.} {+The cup fell off the table.} {The stars are far away.}"
+    }
+   },
+   "solar system": {
+    "ornekTr": "Güneş Sistemi'mizde sekiz gezegen var."
+   },
+   "orbit": {
+    "ornekTr": "Neptün, Güneş'in çevresinde 165 yılda bir kez döner.",
+    "ara": {
+     "yer": "a",
+     "soru": "Bir şeyin çevresinde dönen hangisi? Dokun.",
+     "cumle": "{The stars are shining.} {+The Moon goes around the Earth.} {Ali is looking at the sky.}"
+    }
+   },
+   "surface": {
+    "ornekTr": "Bilim insanları geçmişte Mars'ın yüzeyinde su olduğunu düşünüyor."
+   },
+   "meteor": {
+    "ornekTr": "Dün gece çok heyecanlıydım, çünkü meteor yağmuru izledim.",
+    "ara": {
+     "yer": "a",
+     "soru": "Gök taşı gören kim? Dokun.",
+     "cumle": "{Nil} saw a big white bird, {Mert} saw a plane, and {+Kerem} saw a burning rock in the sky."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "{{solar system}}: {Güneş Sistemi|güneş enerjisi}."
+   },
+   {
+    "i": 3,
+    "c": "{{gravity}} yer çekimi · {{surface}} {yüzey|yörünge}."
+   }
+  ]
+ }
+}

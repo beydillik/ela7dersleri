@@ -1,0 +1,443 @@
+{
+ "id": "u10k3",
+ "unite": "Unit 10: Planets",
+ "baslik": "Uzay Keşifleri: Geçmişi Sorma ve Anlatma",
+ "sayfalar": "s. 172, 173, 177, 179, 182, 183, 184, 185, 187, 188, 190",
+ "giris": "Ay'a ilk kim gitti? Plüton ne zaman bulundu? Uzay keşiflerini anlatmayı ve geçmişi sormayı öğreneceğiz. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "explore",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(78 60) scale(1)'><circle r='24' fill='#d9603b' stroke='#1b2340' stroke-width='1.6'/><circle cx='-8.4' cy='-7.2' r='5.8' fill='#b34a2b'/><circle cx='8.4' cy='1.2' r='4.3' fill='#b34a2b'/><circle cx='-3.6' cy='12.0' r='3.8' fill='#b34a2b'/><circle cx='6.0' cy='-14.4' r='2.9' fill='#b34a2b'/></g><g transform='translate(34 78) scale(0.85)'><path d='M-8,0 Q0,26 8,0 Z' fill='#ff9f43'/><path d='M-9,-14 L-24,0 H-9 Z M9,-14 L24,0 H9 Z' fill='#5c6a8c' stroke='#1b2340' stroke-width='1.6'/><path d='M-11,0 V-40 Q-9,-60 0,-68 Q9,-60 11,-40 V0 Z' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><circle cy='-42' r='5' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><path d='M-11,-12 H11' stroke='#e0565b' stroke-width='5'/></g><circle cx='14' cy='18' r='1.7' fill='#fff'/><circle cx='104' cy='14' r='1.7' fill='#fff'/><circle cx='100' cy='50' r='1.7' fill='#fff'/><circle cx='18' cy='84' r='1.7' fill='#fff'/><circle cx='60' cy='10' r='1.7' fill='#fff'/><circle cx='108' cy='92' r='1.7' fill='#fff'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>keşfe çıkmak</text></svg>",
+   "aciklama": "Bir yeri gezip araştırmak, keşfe çıkmak.",
+   "ek": "{{space}}: uzay. Sözlükte “keşfetmek” diye de geçer. (s. 190)",
+   "akilda": "keşfe çıkmak, araştırmak",
+   "ornek": "Scientists explore space by using robots, satellites and space shuttles.",
+   "ornekTr": "Bilim insanları robotlar, uydular ve uzay mekikleriyle uzayı araştırır. (s. 185)",
+   "soru": {
+    "soru": "Elinde fenerle bir mağaraya girdin. İçinde neler olduğuna bakıyorsun. Ne yapıyorsun?",
+    "secenekler": [
+     "I'm exploring the cave.",
+     "I'm painting the cave.",
+     "I'm closing the cave."
+    ],
+    "dogru": 0,
+    "ipucu": "Bilmediğin bir yeri öğrenmeye çalışıyorsun.",
+    "aciklama": "{{explore}}: gezip araştırmak. (s. 182, 190; örnek bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "discover",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(40 94) scale(1.1)'><path d='M0,-30 L-16,0 M0,-30 L16,0 M0,-30 V0' stroke='#a9743f' stroke-width='4.5' stroke-linecap='round'/><g transform='translate(0 -36) rotate(-32)'><rect x='-26' y='-7' width='34' height='14' rx='3' fill='#7a5ce0' stroke='#1b2340' stroke-width='1.6'/><rect x='8' y='-10' width='26' height='20' rx='3' fill='#9d84f0' stroke='#1b2340' stroke-width='1.6'/><rect x='-33' y='-4' width='8' height='8' fill='#c9d3f2'/></g></g><g transform='translate(92 28) scale(1)'><path d='M0,-10 L3,-3 L10,-3 L4,2 L6,9 L0,5 L-6,9 L-4,2 L-10,-3 L-3,-3 Z' transform='scale(1.2)' fill='#ffd166'/></g><text x='92' y='62' text-anchor='middle' fill='#ffd166' font-size='26' font-weight='700'>!</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>keşfetmek</text></svg>",
+   "aciklama": "Keşfetmek. Bilinmeyen bir şeyi ilk kez bulmak.",
+   "ek": "Geçmişi {{discovered}}. {{found}} da buldu demektir.",
+   "akilda": "keşfetmek, bulmak",
+   "ornek": "Scientists discovered that Uranus is cooler than Saturn.",
+   "ornekTr": "Bilim insanları Uranüs'ün Satürn'den daha soğuk olduğunu keşfetti. (s. 187)",
+   "soru": {
+    "soru": "Bilim insanları denizin dibinde kimsenin bilmediği bir balık türü buldu. Ne yaptılar?",
+    "secenekler": [
+     "They cooked a new fish.",
+     "They discovered a new fish.",
+     "They drew a new fish."
+    ],
+    "dogru": 1,
+    "ipucu": "O balığı daha önce kimse görmemişti.",
+    "aciklama": "{{discover}}: keşfetmek. (s. 184, 187; örnek bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "land",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,82 Q60,68 120,82 V98 Q120,120 98,120 H22 Q0,120 0,98 Z' fill='#dfe4ee'/><g transform='translate(56 76) scale(1)'><path d='M-12,-18 L-26,0 M12,-18 L26,0 M-32,0 H-20 M20,0 H32' stroke='#d9a441' stroke-width='4' stroke-linecap='round'/><rect x='-18' y='-28' width='36' height='14' rx='3' fill='#d9a441' stroke='#1b2340' stroke-width='1.6'/><path d='M-14,-28 L-9,-50 H9 L14,-28 Z' fill='#eef3ff' stroke='#1b2340' stroke-width='1.6'/><circle cy='-38' r='5' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/></g><path d='M98,26 L98.0,56.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M98,62 L92.7,52.3 L103.3,52.3 Z' fill='#ffd166'/><circle cx='14' cy='18' r='1.7' fill='#fff'/><circle cx='104' cy='14' r='1.7' fill='#fff'/><circle cx='100' cy='50' r='1.7' fill='#fff'/><circle cx='18' cy='84' r='1.7' fill='#fff'/><circle cx='60' cy='10' r='1.7' fill='#fff'/><circle cx='108' cy='92' r='1.7' fill='#fff'/><text x='60' y='108' text-anchor='middle' fill='#1b2340' font-size='14' font-weight='700'>inmek</text></svg>",
+   "aciklama": "İnmek, iniş yapmak. Geçmişi {{landed}}.",
+   "ek": "{{launch}}: uzaya fırlatmak.",
+   "akilda": "iniş yapmak",
+   "ornek": "In 1969, the first man Neil Armstrong landed on the Moon.",
+   "ornekTr": "1969'da ilk insan, Neil Armstrong, Ay'a indi. (s. 185)",
+   "soru": {
+    "soru": "“Uçağımız saat dokuzda indi” diyeceksin. Hangisi doğru?",
+    "secenekler": [
+     "Our plane waited at nine.",
+     "Our plane left at nine.",
+     "Our plane landed at nine."
+    ],
+    "dogru": 2,
+    "ipucu": "Uçak artık havada değil, yolculuk bitti.",
+    "aciklama": "{{landed}}: indi. (s. 185; örnek bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "evidence",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='54' cy='48' r='28' fill='#cfe6ff' stroke='#d9a441' stroke-width='7'/><path d='M75,69 L98,92' stroke='#a9743f' stroke-width='10' stroke-linecap='round'/><path d='M54,34 q-13,18 0,24 q13,-6 0,-24 Z' fill='#3b8fe0'/><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kanıt</text></svg>",
+   "aciklama": "Kanıt. Bir şeyin doğru olup olmadığını gösterir.",
+   "ek": "{{proof}} da kanıt demektir.",
+   "akilda": "kanıt",
+   "ornek": "Scientists are trying to find evidence of water on the planets.",
+   "ornekTr": "Bilim insanları gezegenlerde su olduğuna dair kanıt bulmaya çalışıyor. (s. 183; boşluklar dolduruldu)",
+   "soru": {
+    "soru": "Kurabiyeler yok olmuş, Mert'in yanağında kırıntı var! Bu kırıntı nedir?",
+    "secenekler": [
+     "evidence",
+     "a mission",
+     "an orbit"
+    ],
+    "dogru": 0,
+    "ipucu": "Kırıntı bize bir şeyi gösteriyor.",
+    "aciklama": "{{evidence}}: kanıt. (s. 182, 190; örnek bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "there was, there were",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='17.0' y='19' width='86' height='30' rx='8' fill='#3b6fc4'/><text x='60' y='40' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>there is</text><path d='M60,48 L60.0,56.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M60,62 L54.7,52.3 L65.3,52.3 Z' fill='#ffd166'/><rect x='10.0' y='65' width='100' height='30' rx='8' fill='#b8661a'/><text x='60' y='86' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>there was</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>vardı</text></svg>",
+   "aciklama": "Vardı. Tekilde {{there was}}, çoğulda {{there were}}.",
+   "ek": "Yoktu demek için {{there wasn't}}, {{there weren't}} deriz.",
+   "akilda": "vardı",
+   "ornek": "There was water on the planet.",
+   "ornekTr": "Gezegende su vardı. (s. 177; kısaltıldı)",
+   "soru": {
+    "soru": "“Dün akşam gökyüzünde çok yıldız vardı” diyeceksin. Hangisi doğru?",
+    "secenekler": [
+     "There are many stars in the sky.",
+     "There were many stars in the sky.",
+     "There was many stars in the sky."
+    ],
+    "dogru": 1,
+    "ipucu": "Dün akşamı anlatıyorsun. Yıldız bir tane mi, çok mu?",
+    "aciklama": "Geçmiş ve çoğul: {{there were}}. (s. 177; cümle bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "When did …?",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='60' cy='38' r='23' fill='#fff' stroke='#d9a441' stroke-width='5'/><path d='M60,38 V23 M60,38 L71,44' stroke='#1b2340' stroke-width='4' stroke-linecap='round'/><rect x='6.0' y='69' width='108' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='90' text-anchor='middle' fill='#fff' font-size='16' font-weight='700'>When did …?</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>ne zaman?</text></svg>",
+   "aciklama": "Geçmişte ne zaman olduğunu sorar.",
+   "ek": "{{did}} gelince fiil yalın olur: {{land}}, {{landed}} değil.",
+   "akilda": "ne zaman oldu?",
+   "ornek": "When did the first man land on the moon?",
+   "ornekTr": "Ay'a ilk insan ne zaman indi? (s. 179)",
+   "formul": [
+    [
+     {
+      "t": "When",
+      "r": "diger",
+      "alt": "ne zaman"
+     },
+     {
+      "t": "did",
+      "r": "yard",
+      "alt": "geçmiş"
+     },
+     {
+      "t": "the first man",
+      "r": "ozne",
+      "alt": "kim"
+     },
+     {
+      "t": "land",
+      "r": "fiil",
+      "alt": "yalın"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "“Film ne zaman başladı?” diye soracaksın. Hangisi doğru?",
+    "secenekler": [
+     "When did the film began?",
+     "When the film began?",
+     "When did the film begin?"
+    ],
+    "dogru": 2,
+    "ipucu": "{{did}} kelimesinden sonra fiil hangi hâline döner?",
+    "aciklama": "{{did}} + yalın fiil: {{begin}}. (s. 179; cümle bizim)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "Who …?",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(40 86) scale(1)'><path d='M-9,-14 V0 M9,-14 V0' stroke='#eef3ff' stroke-width='10' stroke-linecap='round'/><rect x='-15' y='-40' width='30' height='30' rx='9' fill='#eef3ff' stroke='#1b2340' stroke-width='1.6'/><path d='M-14,-34 L-26,-24 M14,-34 L26,-24' stroke='#eef3ff' stroke-width='8' stroke-linecap='round'/><circle cy='-52' r='15' fill='#eef3ff' stroke='#1b2340' stroke-width='1.6'/><rect x='-10' y='-59' width='20' height='14' rx='6' fill='#2f5fb8'/><rect x='-6' y='-34' width='12' height='7' fill='#e0565b'/></g><text x='88' y='62' text-anchor='middle' fill='#ffd166' font-size='44' font-weight='700'>?</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kim?</text></svg>",
+   "aciklama": "Kim? İşi yapan kişiyi sorar.",
+   "ek": "Burada {{did}} gelmez, fiil geçmiş hâliyle kalır: {{Who invented …?}}",
+   "akilda": "kim yaptı?",
+   "ornek": "Who invented the telescope?",
+   "ornekTr": "Teleskobu kim icat etti? (s. 179)",
+   "formul": [
+    [
+     {
+      "t": "Who",
+      "r": "ozne",
+      "alt": "kim"
+     },
+     {
+      "t": "invented",
+      "r": "fiil",
+      "alt": "geçmiş hâli"
+     },
+     {
+      "t": "the telescope",
+      "r": "diger",
+      "alt": "neyi"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "{{____ painted this picture? – My sister.}} Hangisi gelir?",
+    "secenekler": [
+     "Who",
+     "When",
+     "Where"
+    ],
+    "dogru": 0,
+    "ipucu": "Cevaba bak: Bir yer mi, zaman mı, kişi mi?",
+    "aciklama": "Kişiyi soruyor: {{Who}}. (s. 179; cümle bizim)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "astronaut",
+   "tr": "astronot"
+  },
+  {
+   "en": "mission",
+   "tr": "görev"
+  },
+  {
+   "en": "rescue",
+   "tr": "kurtarmak"
+  },
+  {
+   "en": "proof",
+   "tr": "kanıt"
+  },
+  {
+   "en": "invent",
+   "tr": "icat etmek"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "Who invented the telescope?",
+   "tr": "Teleskobu kim icat etti? (s. 179)"
+  },
+  {
+   "en": "When did scientists discover Pluto?",
+   "tr": "Bilim insanları Plüton'u ne zaman keşfetti? (s. 188)"
+  },
+  {
+   "en": "Who was the first man on the moon?",
+   "tr": "Ay'daki ilk insan kimdi? (s. 179)"
+  },
+  {
+   "en": "When did the astronauts go to space?",
+   "tr": "Astronotlar uzaya ne zaman gitti? (s. 173)"
+  },
+  {
+   "en": "Scientists found Pluto in 1930.",
+   "tr": "Bilim insanları Plüton'u 1930'da buldu. (s. 188; kısaltıldı)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{explore}} araştırmak · {{discover}} keşfetmek.",
+  "{{land}} inmek · {{evidence}} kanıt.",
+  "{{there was}}, {{there were}}: vardı.",
+  "{{When did …?}} + yalın fiil: ne zaman?",
+  "{{Who invented …?}}: kim icat etti?"
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "discover",
+    "distance",
+    "December"
+   ],
+   "dogru": 0,
+   "ipucu": "Kelimenin son seslerini dinle.",
+   "aciklama": "Duyduğun kelime {{discover}}: keşfetmek.",
+   "kavram": "discover",
+   "dinle": "discover"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "When did they leave?",
+    "When did they land?",
+    "Where did they land?"
+   ],
+   "dogru": 1,
+   "ipucu": "Hem ilk hem son kelimeyi dinle.",
+   "aciklama": "Duyduğun cümle {{When did they land?}} Ne zaman indiler? (cümle bizim)",
+   "kavram": "When did …?",
+   "dinle": "When did they land?"
+  },
+  {
+   "soru": "{{____ did the match finish? – At five o'clock.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "Who",
+    "Where",
+    "When"
+   ],
+   "dogru": 2,
+   "ipucu": "Cevaba bak: {{at five o'clock}} neyi söylüyor?",
+   "aciklama": "Zamanı soruyor: {{When}}. (s. 179; cümle bizim)",
+   "kavram": "When did …?"
+  },
+  {
+   "soru": "{{Who ____ the window? – Arda did. He was playing football.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "broke",
+    "break",
+    "breaking"
+   ],
+   "dogru": 0,
+   "ipucu": "Olay geçmişte oldu ve soruda {{did}} yok.",
+   "aciklama": "{{Who broke …?}} Fiil geçmiş hâlinde. (s. 179; cümle bizim)",
+   "kavram": "Who …?"
+  },
+  {
+   "soru": "{{The police looked everywhere, but they didn't find any ____.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "gravity",
+    "evidence",
+    "surface"
+   ],
+   "dogru": 1,
+   "ipucu": "Polis suçluyu bulmak için ne arar?",
+   "aciklama": "Polis kanıt arar: {{evidence}}. (s. 182; cümle bizim)",
+   "kavram": "evidence"
+  },
+  {
+   "soru": "{{There ____ a big storm last night.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "is",
+    "were",
+    "was"
+   ],
+   "dogru": 2,
+   "ipucu": "{{last night}}, dün gece. Fırtına kaç tane?",
+   "aciklama": "Geçmiş ve tekil: {{there was}}. (s. 177; cümle bizim)",
+   "kavram": "there was, there were"
+  },
+  {
+   "soru": "Sınıf kaleyi ne kadar gezdi?",
+   "secenekler": [
+    "bir saat",
+    "üç saat",
+    "bütün gün"
+   ],
+   "dogru": 0,
+   "ipucu": "Okula dönüş saatiyle karıştırma.",
+   "aciklama": "{{for one hour}}: bir saat boyunca. (metin bizim)",
+   "kavram": "explore",
+   "metinBaslik": "The Old Castle",
+   "metin": [
+    "{{Our class went to an old castle last Friday.}}",
+    "{{First, we had lunch in the garden.}}",
+    "{{Then, we explored the castle for one hour.}}",
+    "{{We came back to school at three.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{explored}} geçen cümleyi ara.",
+   "serit": "Kaleyi gezme süresi",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Saatin kaç olduğunu değil, gezinin süresini istiyor.",
+     "Anahtar kelime: {{explored}}, gezip araştırdı.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu süre kale gezisi için mi yazıyor?"
+    ]
+   }
+  },
+  {
+   "soru": "Robot Mars'ta neyin izlerini buldu?",
+   "secenekler": [
+    "hayvanların",
+    "eski bir gölün",
+    "insanların"
+   ],
+   "dogru": 1,
+   "ipucu": "{{signs of}}, …nın izleri demek. Sonrasını oku.",
+   "aciklama": "{{signs of an old lake}}: eski bir gölün izleri. (metin bizim)",
+   "kavram": "discover",
+   "metinBaslik": "A Robot on Mars",
+   "metin": [
+    "{{People asked a lot of questions about Mars.}}",
+    "{{A robot landed there in 2012.}}",
+    "{{It took photos of rocks and sand.}}",
+    "{{It found signs of an old lake.}}"
+   ],
+   "kanit": [
+    3
+   ],
+   "kanitIpucu": "{{found}} geçen cümleyi ara.",
+   "serit": "Robotun izlerini bulduğu şey",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Fotoğrafını çektiği şeyi değil, izini bulduğu şeyi istiyor.",
+     "Anahtar kelime: {{found}}, buldu.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metinde bu geçiyor mu?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "explore": {
+    "ek": "{{space}}: uzay. Sözlükte “keşfetmek” diye de geçer.",
+    "ornekTr": "Bilim insanları robotlar, uydular ve uzay mekikleriyle uzayı araştırır.",
+    "ara": {
+     "yer": "a",
+     "soru": "Keşfe çıkan kim? Dokun.",
+     "cumle": "{Ece} is sleeping in her tent, {+Kerem} is walking around the new island with a map, and {Dad} is making tea."
+    }
+   },
+   "discover": {
+    "ornekTr": "Bilim insanları Uranüs'ün Satürn'den daha soğuk olduğunu keşfetti."
+   },
+   "land": {
+    "ornekTr": "1969'da ilk insan, Neil Armstrong, Ay'a indi."
+   },
+   "evidence": {
+    "ornekTr": "Bilim insanları gezegenlerde su olduğuna dair kanıt bulmaya çalışıyor."
+   },
+   "there was, there were": {
+    "ornekTr": "Gezegende su vardı.",
+    "ara": {
+     "yer": "a",
+     "soru": "Geçmişi anlatan cümle hangisi? Dokun.",
+     "cumle": "{There is a clock on the wall.} {+There was a clock on the wall.} {There are two clocks on the desk.}"
+    }
+   },
+   "When did …?": {
+    "ornekTr": "Ay'a ilk insan ne zaman indi?",
+    "ara": {
+     "yer": "a",
+     "soru": "Zamanı soran cümle hangisi? Dokun.",
+     "cumle": "{Who closed the door?} {+When did the bus leave?} {Where is my coat?}"
+    }
+   },
+   "Who …?": {
+    "ornekTr": "Teleskobu kim icat etti?"
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "{{explore}} araştırmak · {{discover}} {keşfetmek|kurtarmak}."
+   },
+   {
+    "i": 3,
+    "c": "{{When did …?}} + {yalın fiil|geçmiş fiil}: ne zaman?"
+   }
+  ]
+ }
+}
