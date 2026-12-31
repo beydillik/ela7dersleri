@@ -41,4 +41,44 @@ KONU = {
   },
   "hap": [(1, "{{won't}}: {olmayacak, yapmayacak|olacak, yapacak}."), (2, "{{may}}: {belki|kesinlikle}.")],
  },
+ "u8k1": {
+  "ara": {
+   "bakery": ("a", "Fırında olan kim?", "{Ali} is looking at a painting, {+Nil} is buying hot bread, and {Mert} is watching a film."),
+   "movie theatre": ("a", "Sinemada olan kim?", "{+Arda} is sitting in front of a huge screen, {Ece} is choosing some apples, and {Selin} is drinking tea."),
+   "amusement park": ("a", "Lunaparkta olan kim?", "{Dad} is buying a newspaper, {Mum} is at work, and {+Kerem} is riding a roller coaster."),
+  },
+  "hap": [(0, "{{bakery}} {fırın|sinema} · {{grocery}} market, bakkal."), (4, "{{amusement park}}: {lunapark|alışveriş merkezi}.")],
+ },
+ "u8k2": {
+  "ara": {
+   "chemist's": ("a", "Eczaneye gitmesi gereken kim?", "{Ece} wants some bread, {+Dad} needs cough medicine, and {Mert} is looking for a novel."),
+   "police station": ("a", "Karakola gitmesi gereken kim?", "{Nil} wants to read a story, {Ali} has got a toothache, and {+Selin} saw a thief in the shop."),
+   "library": ("a", "Kütüphanede olan kim?", "{+Kerem} is in a silent room full of books, {Mum} is talking to a doctor, and {Dad} is buying aspirin."),
+  },
+  "hap": [(0, "{{chemist's}}: {eczane|hastane}."), (3, "{{fire station}}: {itfaiye|karakol}.")],
+ },
+ "u8k3": {
+  "ara": {
+   "to + fiil": ("a", "Amacı hangi parça söylüyor?", "{Mert} {opened the box} {+to feed the kitten} {on Monday}."),
+   "because": ("a", "Nedeni hangi parça söylüyor?", "{I drank} {two glasses of water} {+because I was thirsty}."),
+   "so": ("a", "Sonucu hangi parça söylüyor?", "{The lift was broken} {yesterday,} {+so we used the stairs}."),
+  },
+  "hap": [(2, "{{because}}: {çünkü|bu yüzden}."), (3, "{{so}}: {bu yüzden|çünkü}.")],
+ },
+ "u9k1": {
+  "ara": {
+   "recycle": ("a", "Geri dönüşüm yapan kim?", "{Ali} is throwing a can into the sea, {+Nil} is putting empty boxes in the paper bin, and {Mert} is burning leaves."),
+   "pollution": ("a", "Kirliliği hangi cümle anlatıyor?", "{The birds are singing.} {+There is oil all over the beach.} {The sun is shining today.}"),
+   "eco-friendly": ("a", "Çevre dostu davranan kim?", "{Dad} is driving to the shop next door, {Ece} is leaving the lights on, and {+Mum} is cycling to work."),
+  },
+  "hap": [(0, "{{pollution}} {kirlilik|iklim} · {{waste}} atık."), (3, "{{recycle}}: {geri dönüştürmek|kirletmek}.")],
+ },
+ "u9k2": {
+  "ara": {
+   "should": ("a", "Öneri veren cümle hangisi?", "{I walked to the park yesterday.} {+You should take a cloth bag with you.} {My bag is blue and white.}"),
+   "mustn't": ("a", "Yasağı hangi cümle söylüyor?", "{You can sit on the grass.} {You must close the gate.} {+You mustn't feed the animals.}"),
+   "Because …": ("a", "Nedeni hangi parça söylüyor?", "{We planted} {ten trees} {in the garden} {+because we need shade}."),
+  },
+  "hap": [(1, "{{must}}: kesinlikle {yapmalı|yapmamalı}."), (3, "{{have to}}: {zorunda olmak|izin istemek}.")],
+ },
 }

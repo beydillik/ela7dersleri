@@ -1,0 +1,401 @@
+{
+ "id": "u8k1",
+ "unite": "Unit 8: Public Buildings",
+ "baslik": "Binalar 1: Alışveriş ve Eğlence",
+ "sayfalar": "s. 136, 139, 140, 141, 142, 143, 144, 145, 146, 149, 151, 190",
+ "giris": "Bugün şehirde gezeceğiz! Ekmek nereden alınır, film nerede izlenir, tablolar nerede durur? 7 yer adı öğreneceğiz. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "bakery",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1.05)'><rect x='-46' y='-62' width='92' height='62' fill='#f3e3c8' stroke='#1b2340' stroke-width='1.6'/><rect x='-40' y='-42' width='52' height='34' fill='#2a3560' stroke='#1b2340' stroke-width='1.6'/><g transform='translate(-14 -9) scale(1)'><path d='M-17,0 V-9 Q-22,-22 -8,-22 H8 Q22,-22 17,-9 V0 Z' fill='#d99a4a' stroke='#1b2340' stroke-width='1.6'/><path d='M-8,-18 l4,8 M1,-18 l4,8' stroke='#fbe6bf' stroke-width='3' stroke-linecap='round'/></g><rect x='18' y='-40' width='20' height='40' fill='#8a5a2e' stroke='#1b2340' stroke-width='1.6'/><circle cx='33' cy='-20' r='2' fill='#ffd166'/><path d='M-50.0,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#d9822b' stroke='#1b2340' stroke-width='1.6'/><path d='M-35.7,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M-21.4,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#d9822b' stroke='#1b2340' stroke-width='1.6'/><path d='M-7.1,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M7.2,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#d9822b' stroke='#1b2340' stroke-width='1.6'/><path d='M21.5,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M35.8,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#d9822b' stroke='#1b2340' stroke-width='1.6'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>fırın</text></svg>",
+   "aciklama": "Fırın, pastane. Ekmek, kurabiye ve kek satılan yer.",
+   "ek": "{{baker}}: fırıncı. (kitap dışı bilgi)",
+   "akilda": "fırın",
+   "ornek": "First, I went to the bakery to buy some bread and bagels.",
+   "ornekTr": "Önce ekmek ve simit almak için fırına gittim. (s. 139)",
+   "soru": {
+    "soru": "Kahvaltı için sıcacık poğaça alacaksın. Nereye gidersin?",
+    "secenekler": [
+     "to the bakery",
+     "to the art gallery",
+     "to the amusement park"
+    ],
+    "dogru": 0,
+    "ipucu": "Poğaça nerede pişer?",
+    "aciklama": "{{bakery}}: fırın. (s. 190; örnek bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "coffee shop",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1.05)'><rect x='-46' y='-62' width='92' height='62' fill='#f3e3c8' stroke='#1b2340' stroke-width='1.6'/><rect x='-40' y='-42' width='52' height='34' fill='#2a3560' stroke='#1b2340' stroke-width='1.6'/><g transform='translate(-14 -9) scale(1)'><path d='M-13,-20 H11 L8,-2 H-10 Z' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M11,-17 q12,2 -1,11' stroke='#fff' stroke-width='3.5' fill='none'/><path d='M-6,-24 q-4,-4 0,-8 M3,-24 q-4,-4 0,-8' stroke='#e8eefc' stroke-width='2.4' fill='none' stroke-linecap='round'/></g><rect x='18' y='-40' width='20' height='40' fill='#8a5a2e' stroke='#1b2340' stroke-width='1.6'/><circle cx='33' cy='-20' r='2' fill='#ffd166'/><path d='M-50.0,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#7a5ce0' stroke='#1b2340' stroke-width='1.6'/><path d='M-35.7,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M-21.4,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#7a5ce0' stroke='#1b2340' stroke-width='1.6'/><path d='M-7.1,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M7.2,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#7a5ce0' stroke='#1b2340' stroke-width='1.6'/><path d='M21.5,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M35.8,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#7a5ce0' stroke='#1b2340' stroke-width='1.6'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kafe</text></svg>",
+   "aciklama": "Kafe. Oturup bir şeyler içtiğimiz, sohbet ettiğimiz yer.",
+   "ek": "{{café}} de aynı anlama gelir.",
+   "akilda": "kafe",
+   "ornek": "After the movie, we went to a coffee shop to have a drink.",
+   "ornekTr": "Filmden sonra bir şeyler içmek için bir kafeye gittik. (s. 143)",
+   "soru": {
+    "soru": "Arkadaşınla bir masada oturup sıcak çikolata içeceksin. Nereye gidersin?",
+    "secenekler": [
+     "to the grocery",
+     "to the coffee shop",
+     "to the art gallery"
+    ],
+    "dogru": 1,
+    "ipucu": "Masalar, sandalyeler ve sıcak içecekler var.",
+    "aciklama": "{{coffee shop}}: kafe. (s. 190; örnek bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "grocery",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1.2)'><rect x='-34' y='-24' width='68' height='24' fill='#a9743f' stroke='#1b2340' stroke-width='1.6'/><path d='M-32,-24 V-52 M32,-24 V-52' stroke='#c9d3f2' stroke-width='4'/><path d='M-38,-66 H-19 V-50 Q-28.5,-40 -38,-50 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><path d='M-19,-66 H0 V-50 Q-9.5,-40 -19,-50 Z' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M0,-66 H19 V-50 Q9.5,-40 0,-50 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><path d='M19,-66 H38 V-50 Q28.5,-40 19,-50 Z' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><circle cx='-20' cy='-29' r='6' fill='#ff9f5a'/><circle cx='-8' cy='-29' r='6' fill='#ff9f5a'/><circle cx='8' cy='-29' r='6' fill='#57d68d'/><circle cx='20' cy='-29' r='6' fill='#57d68d'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>market, bakkal</text></svg>",
+   "aciklama": "Bakkal, market. Yiyecek ve ev için gerekli şeylerin satıldığı yer.",
+   "ek": "Burada {{sugar}}, {{flour}} ve {{snacks}} bulursun: şeker, un ve atıştırmalık.",
+   "akilda": "market, bakkal",
+   "ornek": "After the film, I went to the grocery to buy some snacks.",
+   "ornekTr": "Filmden sonra atıştırmalık almak için markete gittim. (s. 139)",
+   "soru": {
+    "soru": "Evde pirinç, un ve yağ bitti. Nereye gidersin?",
+    "secenekler": [
+     "to the movie theatre",
+     "to the amusement park",
+     "to the grocery"
+    ],
+    "dogru": 2,
+    "ipucu": "Mutfak alışverişi yapacaksın.",
+    "aciklama": "{{grocery}}: market, bakkal. (s. 142; örnek bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "shopping mall",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1)'><rect x='-50' y='-66' width='100' height='66' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.6'/><rect x='-44' y='-58' width='20' height='18' fill='#ff9f5a' stroke='#1b2340' stroke-width='1.6'/><rect x='-10' y='-58' width='20' height='18' fill='#57d68d' stroke='#1b2340' stroke-width='1.6'/><rect x='24' y='-58' width='20' height='18' fill='#ff7a9a' stroke='#1b2340' stroke-width='1.6'/><rect x='-44' y='-32' width='20' height='18' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='24' y='-32' width='20' height='18' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><rect x='-14' y='-34' width='28' height='34' fill='#46527e' stroke='#1b2340' stroke-width='1.6'/><path d='M0,-34 V0' stroke='#c9d3f2' stroke-width='2'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>alışveriş merkezi</text></svg>",
+   "aciklama": "Alışveriş merkezi. İçinde birçok mağaza olan büyük bina.",
+   "ek": "{{department store}} ise bölümlere ayrılmış tek bir büyük mağazadır. (kitap dışı bilgi)",
+   "akilda": "alışveriş merkezi",
+   "ornek": "I usually do shopping in the shopping mall near my house.",
+   "ornekTr": "Alışverişimi genellikle evimin yakınındaki alışveriş merkezinde yaparım. (s. 141)",
+   "soru": {
+    "soru": "Ayakkabı, telefon kılıfı ve oyuncak alacaksın. Birçok mağaza aynı binada olsun istiyorsun. Nereye gidersin?",
+    "secenekler": [
+     "to the shopping mall",
+     "to the bakery",
+     "to the coffee shop"
+    ],
+    "dogru": 0,
+    "ipucu": "Bir binada bir sürü mağaza var.",
+    "aciklama": "{{shopping mall}}: alışveriş merkezi. (s. 190; örnek bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "movie theatre",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1)'><rect x='-46' y='-72' width='92' height='46' rx='3' fill='#eef3ff' stroke='#c0453f' stroke-width='5'/><path d='M-9,-62 L14,-49 L-9,-36 Z' fill='#3b6fc4'/><path d='M-44,0 V-14 Q-34,-22 -24,-14 V0 Z' fill='#c0453f' stroke='#1b2340' stroke-width='1.6'/><path d='M-21,0 V-14 Q-11,-22 -1,-14 V0 Z' fill='#c0453f' stroke='#1b2340' stroke-width='1.6'/><path d='M2,0 V-14 Q12,-22 22,-14 V0 Z' fill='#c0453f' stroke='#1b2340' stroke-width='1.6'/><path d='M25,0 V-14 Q35,-22 45,-14 V0 Z' fill='#c0453f' stroke='#1b2340' stroke-width='1.6'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>sinema</text></svg>",
+   "aciklama": "Sinema. Büyük perdede film izlenen yer.",
+   "ek": "{{movie theater}} diye de yazılır. {{cinema}} de aynı anlama gelir.",
+   "akilda": "sinema",
+   "ornek": "I met my friends at the movie theatre to watch a comedy movie.",
+   "ornekTr": "Bir komedi filmi izlemek için arkadaşlarımla sinemada buluştum. (s. 143; kısaltıldı)",
+   "soru": {
+    "soru": "Yeni çıkan çizgi filmi büyük perdede görmek istiyorsun. Nereye gidersin?",
+    "secenekler": [
+     "to the art gallery",
+     "to the movie theatre",
+     "to the grocery"
+    ],
+    "dogru": 1,
+    "ipucu": "Büyük perde nerede olur?",
+    "aciklama": "{{movie theatre}}: sinema. (s. 143; örnek bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "art gallery",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 94) scale(1.1)'><g transform='translate(-26 -26) scale(1)'><rect x='-20.0' y='-34' width='40' height='34' fill='#bfe0ff' stroke='#d9a441' stroke-width='5'/><path d='M-17,-3 L-4,-20 L4,-10 L10,-16 L17,-3 Z' fill='#3f7a55'/><circle cx='9' cy='-25' r='4' fill='#ffd166'/></g><g transform='translate(28 -26) scale(1)'><rect x='-17.0' y='-34' width='34' height='34' fill='#bfe0ff' stroke='#d9a441' stroke-width='5'/><circle cy='-20' r='7' fill='#e9cfa8'/><path d='M-11,-3 Q-11,-13 0,-13 Q11,-13 11,-3 Z' fill='#c0453f'/></g><g transform='translate(0 0) scale(1)'><g transform='translate(0 0) scale(0.8)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#7a5ce0' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>sanat galerisi</text></svg>",
+   "aciklama": "Sanat galerisi. Tabloların ve sanat eserlerinin sergilendiği yer.",
+   "ek": "{{painting}}: tablo, resim.",
+   "akilda": "sanat galerisi",
+   "ornek": "You should visit the art gallery to see the paintings.",
+   "ornekTr": "Tabloları görmek için sanat galerisini ziyaret etmelisin. (s. 140)",
+   "soru": {
+    "soru": "Bir ressamın eserleri sergileniyor. Hepsini gezip görmek istiyorsun. Nereye gidersin?",
+    "secenekler": [
+     "to the amusement park",
+     "to the bakery",
+     "to the art gallery"
+    ],
+    "dogru": 2,
+    "ipucu": "Eserler duvarlarda asılı duruyor.",
+    "aciklama": "{{art gallery}}: sanat galerisi. (s. 190; örnek bizim)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "amusement park",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1.05)'><g transform='translate(0 -44)'><path d='M0,0 L-20,44 M0,0 L20,44' stroke='#c9d3f2' stroke-width='5' stroke-linecap='round'/><circle r='32' fill='none' stroke='#ffd166' stroke-width='4'/><path d='M0,0 L0.0,-32.0' stroke='#ffd166' stroke-width='2'/><path d='M0,0 L27.7,-16.0' stroke='#ffd166' stroke-width='2'/><path d='M0,0 L27.7,16.0' stroke='#ffd166' stroke-width='2'/><path d='M0,0 L0.0,32.0' stroke='#ffd166' stroke-width='2'/><path d='M0,0 L-27.7,16.0' stroke='#ffd166' stroke-width='2'/><path d='M0,0 L-27.7,-16.0' stroke='#ffd166' stroke-width='2'/><rect x='-6.0' y='-34.0' width='12' height='11' rx='3' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><rect x='21.7' y='-18.0' width='12' height='11' rx='3' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='21.7' y='14.0' width='12' height='11' rx='3' fill='#57d68d' stroke='#1b2340' stroke-width='1.6'/><rect x='-6.0' y='30.0' width='12' height='11' rx='3' fill='#ff9f5a' stroke='#1b2340' stroke-width='1.6'/><rect x='-33.7' y='14.0' width='12' height='11' rx='3' fill='#c86bd6' stroke='#1b2340' stroke-width='1.6'/><rect x='-33.7' y='-18.0' width='12' height='11' rx='3' fill='#4fb8a8' stroke='#1b2340' stroke-width='1.6'/><circle r='5' fill='#fff'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>lunapark</text></svg>",
+   "aciklama": "Lunapark. Eğlenmek için çeşitli araçlara bindiğimiz yer.",
+   "ek": "{{roller coaster}}: hız treni.",
+   "akilda": "lunapark",
+   "ornek": "You should go to the amusement park to have fun.",
+   "ornekTr": "Eğlenmek için lunaparka gitmelisin. (s. 140)",
+   "soru": {
+    "soru": "Çarpışan arabalara ve atlıkarıncaya bineceksin. Nereye gidersin?",
+    "secenekler": [
+     "to the amusement park",
+     "to the coffee shop",
+     "to the grocery"
+    ],
+    "dogru": 0,
+    "ipucu": "Çarpışan arabalar nerede olur?",
+    "aciklama": "{{amusement park}}: lunapark. (s. 190; örnek bizim)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "department store",
+   "tr": "büyük mağaza"
+  },
+  {
+   "en": "music store",
+   "tr": "müzik mağazası"
+  },
+  {
+   "en": "game store",
+   "tr": "oyun mağazası"
+  },
+  {
+   "en": "painting",
+   "tr": "tablo, resim"
+  },
+  {
+   "en": "roller coaster",
+   "tr": "hız treni"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "First, I went to the bakery to buy some bread.",
+   "tr": "Önce ekmek almak için fırına gittim. (s. 139; kısaltıldı)"
+  },
+  {
+   "en": "You should go to the amusement park to have fun.",
+   "tr": "Eğlenmek için lunaparka gitmelisin. (s. 140)"
+  },
+  {
+   "en": "You should visit the art gallery to see the paintings.",
+   "tr": "Tabloları görmek için sanat galerisini ziyaret etmelisin. (s. 140)"
+  },
+  {
+   "en": "My brother likes amusement parks.",
+   "tr": "Erkek kardeşim lunaparkları sever. (s. 141)"
+  },
+  {
+   "en": "Maria went to two different stores on Sunday.",
+   "tr": "Maria pazar günü iki farklı mağazaya gitti. (s. 149)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{bakery}} fırın · {{grocery}} market, bakkal.",
+  "{{coffee shop}}: kafe.",
+  "{{shopping mall}}: alışveriş merkezi.",
+  "{{movie theatre}} sinema · {{art gallery}} sanat galerisi.",
+  "{{amusement park}}: lunapark."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "grocery",
+    "gallery",
+    "greedy"
+   ],
+   "dogru": 0,
+   "ipucu": "Kelimenin ortasındaki sesi dinle.",
+   "aciklama": "Duyduğun kelime {{grocery}}: market, bakkal.",
+   "kavram": "grocery",
+   "dinle": "grocery"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "We met at the library.",
+    "We met at the coffee shop.",
+    "We met at the bakery."
+   ],
+   "dogru": 2,
+   "ipucu": "Cümlenin sonundaki yeri dinle.",
+   "aciklama": "Duyduğun cümle {{We met at the bakery.}} Fırında buluştuk. (cümle bizim)",
+   "kavram": "bakery",
+   "dinle": "We met at the bakery."
+  },
+  {
+   "soru": "{{We need eggs, sugar and tomatoes. Can you go to the ____?}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "art gallery",
+    "grocery",
+    "movie theatre"
+   ],
+   "dogru": 1,
+   "ipucu": "Yumurta ve domates lazım.",
+   "aciklama": "Yiyecek alınan yer: {{grocery}}. (s. 146; cümle bizim)",
+   "kavram": "grocery"
+  },
+  {
+   "soru": "{{The film starts at eight. Let's meet in front of the ____.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "movie theatre",
+    "bakery",
+    "grocery"
+   ],
+   "dogru": 0,
+   "ipucu": "Saat sekizde ne başlıyor?",
+   "aciklama": "Film izlenen yer: {{movie theatre}}. (s. 143; cümle bizim)",
+   "kavram": "movie theatre"
+  },
+  {
+   "soru": "{{This ____ has got sixty shops and four floors.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "coffee shop",
+    "bakery",
+    "shopping mall"
+   ],
+   "dogru": 2,
+   "ipucu": "{{sixty shops}}, altmış mağaza demek.",
+   "aciklama": "Altmış mağaza olan bina: {{shopping mall}}. (s. 151; cümle bizim)",
+   "kavram": "shopping mall"
+  },
+  {
+   "soru": "{{This ____ makes great tea, but its tables are very small.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "art gallery",
+    "coffee shop",
+    "amusement park"
+   ],
+   "dogru": 1,
+   "ipucu": "Güzel çay yapıyor, masaları da var.",
+   "aciklama": "Çay içilen yer: {{coffee shop}}. (s. 143; cümle bizim)",
+   "kavram": "coffee shop"
+  },
+  {
+   "soru": "Arda fırından kaç muffin aldı?",
+   "secenekler": [
+    "altı",
+    "iki",
+    "dokuz"
+   ],
+   "dogru": 0,
+   "ipucu": "Metinde birkaç sayı var. Aldığı ile verdiğini karıştırma.",
+   "aciklama": "{{He bought six muffins.}} Altı muffin aldı. (metin bizim)",
+   "kavram": "bakery",
+   "metinBaslik": "Arda's Sunday Morning",
+   "metin": [
+    "{{Arda got up early on Sunday.}}",
+    "{{He went to the bakery at nine o'clock.}}",
+    "{{He bought six muffins.}}",
+    "{{He gave two muffins to his neighbour.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{bought}} geçen cümleyi ara.",
+   "serit": "Fırından alınan muffin sayısı",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Aldığı sayıyı istiyor, verdiğini değil.",
+     "Anahtar kelime: {{bought}}, satın aldı.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu sayı alınan muffinler için mi?"
+    ]
+   }
+  },
+  {
+   "soru": "Hız treni neden kapalıydı?",
+   "secenekler": [
+    "yağmur yüzünden",
+    "kalabalık yüzünden",
+    "rüzgâr yüzünden"
+   ],
+   "dogru": 2,
+   "ipucu": "{{because of}} sözünden sonrasını oku.",
+   "aciklama": "{{It was closed because of the wind.}} Rüzgâr yüzünden kapalıydı. (metin bizim)",
+   "kavram": "amusement park",
+   "metinBaslik": "Selin's Day Out",
+   "metin": [
+    "{{Selin and her cousin went to the amusement park.}}",
+    "{{They wanted to ride the roller coaster.}}",
+    "{{It was closed because of the wind.}}",
+    "{{They ate ice cream and went home.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{closed}} geçen cümleyi ara.",
+   "serit": "Hız treninin kapalı olma nedeni",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Kapalı olmasının nedenini istiyor.",
+     "Anahtar kelime: {{closed}}, kapalı.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metinde bu geçiyor mu?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "bakery": {
+    "ek": "{{baker}}: fırıncı.",
+    "ornekTr": "Önce ekmek ve simit almak için fırına gittim.",
+    "ara": {
+     "yer": "a",
+     "soru": "Fırında olan kim? Dokun.",
+     "cumle": "{Ali} is looking at a painting, {+Nil} is buying hot bread, and {Mert} is watching a film."
+    }
+   },
+   "shopping mall": {
+    "ek": "{{department store}} ise bölümlere ayrılmış tek bir büyük mağazadır.",
+    "ornekTr": "Alışverişimi genellikle evimin yakınındaki alışveriş merkezinde yaparım."
+   },
+   "coffee shop": {
+    "ornekTr": "Filmden sonra bir şeyler içmek için bir kafeye gittik."
+   },
+   "grocery": {
+    "ornekTr": "Filmden sonra atıştırmalık almak için markete gittim."
+   },
+   "movie theatre": {
+    "ornekTr": "Bir komedi filmi izlemek için arkadaşlarımla sinemada buluştum.",
+    "ara": {
+     "yer": "a",
+     "soru": "Sinemada olan kim? Dokun.",
+     "cumle": "{+Arda} is sitting in front of a huge screen, {Ece} is choosing some apples, and {Selin} is drinking tea."
+    }
+   },
+   "art gallery": {
+    "ornekTr": "Tabloları görmek için sanat galerisini ziyaret etmelisin."
+   },
+   "amusement park": {
+    "ornekTr": "Eğlenmek için lunaparka gitmelisin.",
+    "ara": {
+     "yer": "a",
+     "soru": "Lunaparkta olan kim? Dokun.",
+     "cumle": "{Dad} is buying a newspaper, {Mum} is at work, and {+Kerem} is riding a roller coaster."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "{{bakery}} {fırın|sinema} · {{grocery}} market, bakkal."
+   },
+   {
+    "i": 4,
+    "c": "{{amusement park}}: {lunapark|alışveriş merkezi}."
+   }
+  ]
+ }
+}

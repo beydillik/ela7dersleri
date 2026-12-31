@@ -1,0 +1,423 @@
+{
+ "id": "u8k3",
+ "unite": "Unit 8: Public Buildings",
+ "baslik": "Neden Gittin? (to buy …, because …)",
+ "sayfalar": "s. 138, 139, 142, 143, 144, 148, 149",
+ "giris": "“Dün neredeydin? Oraya neden gittin?” Bu sorulara cevap vermeyi öğreneceğiz. Nedenini söylemenin birkaç yolu var. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "Why …?",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='20.0' y='21' width='80' height='30' rx='8' fill='#b8661a'/><text x='60' y='42' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>Why</text><text x='60' y='88' text-anchor='middle' fill='#ffd166' font-size='40' font-weight='700'>?</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>neden?</text></svg>",
+   "aciklama": "Neden, niçin? Sebebi ya da amacı sorar.",
+   "ek": "Şimdiki alışkanlık için {{Why do you …?}}, geçmiş için {{Why did you …?}}",
+   "akilda": "neden, niçin?",
+   "ornek": "Why do you go to a bakery?",
+   "ornekTr": "Fırına neden gidersin? (s. 138)",
+   "formul": [
+    [
+     {
+      "t": "Why",
+      "r": "kelime",
+      "alt": "neden"
+     },
+     {
+      "t": "did",
+      "r": "yard",
+      "alt": "geçmiş"
+     },
+     {
+      "t": "you",
+      "r": "ozne",
+      "alt": "kim"
+     },
+     {
+      "t": "go",
+      "r": "fiil",
+      "alt": "yalın"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "Ali dün markete gitmiş. Ona bunun nedenini soracaksın. Hangisi doğru?",
+    "secenekler": [
+     "When did you go to the grocery?",
+     "Why did you go to the grocery?",
+     "Who went to the grocery?"
+    ],
+    "dogru": 1,
+    "ipucu": "Bunun sebebini merak ediyorsun.",
+    "aciklama": "{{Why did you go …?}} Neden gittin? (s. 139; cümle bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "to + fiil",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='14.0' y='21' width='92' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='42' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>to buy</text><g transform='translate(60 92) scale(1.3)'><path d='M-17,0 V-9 Q-22,-22 -8,-22 H8 Q22,-22 17,-9 V0 Z' fill='#d99a4a' stroke='#1b2340' stroke-width='1.6'/><path d='M-8,-18 l4,8 M1,-18 l4,8' stroke='#fbe6bf' stroke-width='3' stroke-linecap='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>almak için</text></svg>",
+   "aciklama": "Amacı söyler: -mek için, -mak için.",
+   "ek": "{{to}} kelimesinden sonra yalın fiil gelir. {{for buy}} demeyiz.",
+   "akilda": "-mek için",
+   "ornek": "To buy some cookies.",
+   "ornekTr": "Kurabiye almak için. (s. 138)",
+   "soru": {
+    "soru": "{{I went to the library ____ a book.}} Hangisi gelir?",
+    "secenekler": [
+     "to borrow",
+     "to borrowing",
+     "for borrow"
+    ],
+    "dogru": 0,
+    "ipucu": "Fiil yalın olacak. Hangi küçük kelimeyle başlıyordu?",
+    "aciklama": "{{to borrow}}: ödünç almak için. (s. 144; cümle bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "went to … to …",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='18.0' y='9' width='84' height='30' rx='8' fill='#3b6fc4'/><text x='60' y='30' text-anchor='middle' fill='#fff' font-size='16' font-weight='700'>went to</text><g transform='translate(38 75) scale(0.7)'><path d='M0,0 q-15,-16 -15,-27 a15,15 0 0 1 30,0 q0,11 -15,27 Z' fill='#e0565b' stroke='#fff' stroke-width='1.8'/><circle cy='-27' r='5.5' fill='#fff'/></g><path d='M52,63 L64.0,63.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M70,63 L60.3,68.3 L60.3,57.7 Z' fill='#ffd166'/><g transform='translate(90 75) scale(0.55)'><rect x='-22' y='-30' width='44' height='30' fill='#7a5ce0' stroke='#1b2340' stroke-width='1.6'/><rect x='-26' y='-38' width='52' height='10' rx='2' fill='#7a5ce0' stroke='#1b2340' stroke-width='1.6'/><path d='M0,-38 V0' stroke='#ffd166' stroke-width='7'/><path d='M0,-38 Q-20,-56 -15,-41 Z M0,-38 Q20,-56 15,-41 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/></g><rect x='21.0' y='87' width='78' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='108' text-anchor='middle' fill='#fff' font-size='15' font-weight='700'>to buy</text></svg>",
+   "aciklama": "Bir cümlede iki {{to}} olabilir. Birincisi yeri, ikincisi amacı söyler.",
+   "ek": "Yer: {{to the bakery}}. Amaç: {{to buy bread}}.",
+   "akilda": "önce yer, sonra amaç",
+   "ornek": "I went to the grocery to do some shopping for my grandparents in the morning.",
+   "ornekTr": "Sabah büyükannem ve büyükbabam için alışveriş yapmaya markete gittim. (s. 143)",
+   "formul": [
+    [
+     {
+      "t": "I",
+      "r": "ozne",
+      "alt": "kim"
+     },
+     {
+      "t": "went",
+      "r": "fiil",
+      "alt": "gitti"
+     },
+     {
+      "t": "to the grocery",
+      "r": "diger",
+      "alt": "yer"
+     },
+     {
+      "t": "to buy snacks",
+      "r": "sonuc",
+      "alt": "amaç"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "{{Ali went to the park to play football.}} Ali'nin amacı ne?",
+    "secenekler": [
+     "parka gitmek",
+     "parkı temizlemek",
+     "futbol oynamak"
+    ],
+    "dogru": 2,
+    "ipucu": "İkinci {{to}} neyi söylüyor?",
+    "aciklama": "{{to play football}}: futbol oynamak için. (s. 143; cümle bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "because",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='10.0' y='17' width='100' height='30' rx='8' fill='#b8434e'/><text x='60' y='38' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>because</text><g transform='translate(34 92) scale(0.8)'><path d='M0,0 V-34' stroke='#c9d3f2' stroke-width='3.5'/><path d='M-24,-32 A24,22 0 0 1 24,-32 Q16,-38 8,-32 Q0,-38 -8,-32 Q-16,-38 -24,-32 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/></g><g transform='translate(86 66) scale(1)'><g transform='translate(0 0) scale(0.5)'><path d='M-34,14 Q-52,12 -47,-4 Q-44,-17 -28,-14 Q-20,-33 2,-28 Q19,-31 25,-14 Q46,-16 46,1 Q46,14 31,14 Z' fill='#c9d3f2' stroke='#9fb0d8' stroke-width='1.5'/><path d='M-28,24 l-6,16 M-8,24 l-6,16 M12,24 l-6,16 M32,24 l-6,16' stroke='#7cc7ff' stroke-width='4.5' stroke-linecap='round'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>çünkü</text></svg>",
+   "aciklama": "Çünkü. Nedeni bir cümleyle söyler.",
+   "ek": "Arkasından özne ve fiil gelir: {{because I like …}}",
+   "akilda": "çünkü",
+   "ornek": "I go to the cinema once a week because I like watching films.",
+   "ornekTr": "Haftada bir sinemaya giderim çünkü film izlemeyi severim. (s. 138)",
+   "soru": {
+    "soru": "{{I went to bed early ____ I was tired.}} Hangisi gelir?",
+    "secenekler": [
+     "because",
+     "to",
+     "why"
+    ],
+    "dogru": 0,
+    "ipucu": "İkinci bölüm yorgun olduğunu, yani nedeni söylüyor.",
+    "aciklama": "{{because I was tired}}: çünkü yorgundum. (s. 138; cümle bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "so",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='30.0' y='11' width='60' height='30' rx='8' fill='#7a5ce0'/><text x='60' y='32' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>so</text><g transform='translate(32 66) scale(1)'><g transform='translate(0 0) scale(0.55)'><path d='M-34,14 Q-52,12 -47,-4 Q-44,-17 -28,-14 Q-20,-33 2,-28 Q19,-31 25,-14 Q46,-16 46,1 Q46,14 31,14 Z' fill='#c9d3f2' stroke='#9fb0d8' stroke-width='1.5'/><path d='M-28,24 l-6,16 M-8,24 l-6,16 M12,24 l-6,16 M32,24 l-6,16' stroke='#7cc7ff' stroke-width='4.5' stroke-linecap='round'/></g></g><path d='M54,78 L66.0,78.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M72,78 L62.3,83.3 L62.3,72.7 Z' fill='#ffd166'/><g transform='translate(94 94) scale(0.95)'><path d='M0,0 V-34' stroke='#c9d3f2' stroke-width='3.5'/><path d='M-24,-32 A24,22 0 0 1 24,-32 Q16,-38 8,-32 Q0,-38 -8,-32 Q-16,-38 -24,-32 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>bu yüzden</text></svg>",
+   "aciklama": "Bu yüzden. Önce olanı, sonra sonucunu söyleriz.",
+   "ek": "{{because}} nedenin önüne gelir, {{so}} sonucun önüne gelir.",
+   "akilda": "bu yüzden",
+   "ornek": "Someone stole my bag there, so I went to the police station to report it.",
+   "ornekTr": "Orada biri çantamı çaldı, bu yüzden bildirmek için karakola gittim. (s. 139)",
+   "soru": {
+    "soru": "{{I was hungry, ____ I made a sandwich.}} Hangisi gelir?",
+    "secenekler": [
+     "because",
+     "to",
+     "so"
+    ],
+    "dogru": 2,
+    "ipucu": "Sandviç yapmak burada neden mi, sonuç mu?",
+    "aciklama": "{{so I made a sandwich}}: bu yüzden sandviç yaptım. (s. 139; cümle bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "went, bought, met",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='26' y='38' text-anchor='middle' fill='#fff' font-size='16' font-weight='700'>go</text><path d='M46,32 L54.0,32.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M60,32 L50.3,37.3 L50.3,26.7 Z' fill='#ffd166'/><text x='86' y='38' text-anchor='middle' fill='#ffd166' font-size='16' font-weight='700'>went</text><text x='26' y='66' text-anchor='middle' fill='#fff' font-size='16' font-weight='700'>buy</text><path d='M46,60 L54.0,60.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M60,60 L50.3,65.3 L50.3,54.7 Z' fill='#ffd166'/><text x='87' y='66' text-anchor='middle' fill='#ffd166' font-size='15' font-weight='700'>bought</text><text x='26' y='94' text-anchor='middle' fill='#fff' font-size='15' font-weight='700'>meet</text><path d='M46,88 L54.0,88.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M60,88 L50.3,93.3 L50.3,82.7 Z' fill='#ffd166'/><text x='86' y='94' text-anchor='middle' fill='#ffd166' font-size='16' font-weight='700'>met</text></svg>",
+   "aciklama": "Dün olanları anlatırken bu fiiller değişir, {{-ed}} almaz.",
+   "ek": "{{had some cookies}}: kurabiye yedi. {{had}} da {{have}} fiilinin geçmişidir.",
+   "akilda": "gitti, aldı, buluştu",
+   "ornek": "I met my friend at a café on Saturday.",
+   "ornekTr": "Cumartesi günü arkadaşımla bir kafede buluştum. (s. 149; kısaltıldı)",
+   "soru": {
+    "soru": "“Dün bir çanta aldım” diyeceksin. Hangisi doğru?",
+    "secenekler": [
+     "I buy a bag yesterday.",
+     "I bought a bag yesterday.",
+     "I buyed a bag yesterday."
+    ],
+    "dogru": 1,
+    "ipucu": "Dün oldu. Bu fiil {{-ed}} almıyordu.",
+    "aciklama": "{{buy}} fiilinin geçmişi {{bought}}. (s. 149; cümle bizim)"
+   },
+   "renk": "#c2487f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "visit",
+   "tr": "ziyaret etmek"
+  },
+  {
+   "en": "busy",
+   "tr": "meşgul"
+  },
+  {
+   "en": "borrow",
+   "tr": "ödünç almak"
+  },
+  {
+   "en": "have fun",
+   "tr": "eğlenmek"
+  },
+  {
+   "en": "once a week",
+   "tr": "haftada bir"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "Why do you go to a bakery?",
+   "tr": "Fırına neden gidersin? (s. 138)"
+  },
+  {
+   "en": "Jasmine went to the hospital to see the dentist.",
+   "tr": "Jasmine diş hekimine görünmek için hastaneye gitti. (s. 143; kısaltıldı)"
+  },
+  {
+   "en": "I went to the chemist's to buy my grandfather's medicine.",
+   "tr": "Büyükbabamın ilacını almak için eczaneye gittim. (s. 149)"
+  },
+  {
+   "en": "I go there to buy muffins and croissants.",
+   "tr": "Oraya muffin ve kruvasan almak için giderim. (s. 144)"
+  },
+  {
+   "en": "After the movie, we went to a coffee shop.",
+   "tr": "Filmden sonra bir kafeye gittik. (s. 143; kısaltıldı)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{Why …?}} neden?",
+  "{{to}} + yalın fiil amacı söyler: {{to buy}}, almak için.",
+  "{{because}}: çünkü.",
+  "{{so}}: bu yüzden.",
+  "{{went}} gitti · {{bought}} satın aldı · {{met}} buluştu."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "became",
+    "because",
+    "before"
+   ],
+   "dogru": 1,
+   "ipucu": "Kelimenin son sesini dinle.",
+   "aciklama": "Duyduğun kelime {{because}}: çünkü.",
+   "kavram": "because",
+   "dinle": "because"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "I went there to see a friend.",
+    "I went there to see a film.",
+    "I went there to see a doctor."
+   ],
+   "dogru": 0,
+   "ipucu": "Cümlenin son kelimesini dinle.",
+   "aciklama": "Duyduğun cümle {{I went there to see a friend.}} Oraya bir arkadaşımı görmek için gittim. (cümle bizim)",
+   "kavram": "went to … to …",
+   "dinle": "I went there to see a friend."
+  },
+  {
+   "soru": "{{Why did you open the window? ____ some fresh air.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "Because",
+    "So",
+    "To get"
+   ],
+   "dogru": 2,
+   "ipucu": "Boşluktan sonra özne yok. Demek ki kısa bir amaç söylenecek.",
+   "aciklama": "{{To get some fresh air.}} Temiz hava almak için. (s. 138; cümle bizim)",
+   "kavram": "to + fiil"
+  },
+  {
+   "soru": "{{Mum went to the department store ____ a jacket for Dad.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "to buy",
+    "because buy",
+    "bought"
+   ],
+   "dogru": 0,
+   "ipucu": "Cümlede zaten bir fiil var: {{went}}. Boşluk amacı söylüyor.",
+   "aciklama": "{{to buy}}: almak için. (s. 149; cümle bizim)",
+   "kavram": "went to … to …"
+  },
+  {
+   "soru": "{{Kerem didn't come to school ____ he was ill.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "so",
+    "because",
+    "to"
+   ],
+   "dogru": 1,
+   "ipucu": "Hasta olması neden mi, sonuç mu?",
+   "aciklama": "Hastalık nedendir: {{because he was ill}}. (s. 138; cümle bizim)",
+   "kavram": "because"
+  },
+  {
+   "soru": "{{We missed the bus, ____ we walked home.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "why",
+    "to",
+    "so"
+   ],
+   "dogru": 2,
+   "ipucu": "{{missed the bus}}, otobüsü kaçırdık demek. Sonra ne oldu?",
+   "aciklama": "Yürümek sonuçtur: {{so we walked home}}. (s. 139; cümle bizim)",
+   "kavram": "so"
+  },
+  {
+   "soru": "Baba müzik mağazasına neden gitti?",
+   "secenekler": [
+    "yemek yemek için",
+    "gitar almak için",
+    "para çekmek için"
+   ],
+   "dogru": 1,
+   "ipucu": "İkinci {{to}} kelimesinden sonrasını oku.",
+   "aciklama": "{{to buy a guitar}}: gitar almak için. (metin bizim)",
+   "kavram": "went to … to …",
+   "metinBaslik": "Dad's Busy Day",
+   "metin": [
+    "{{Dad went to the bank in the morning.}}",
+    "{{Then, he went to the music store to buy a guitar.}}",
+    "{{He had lunch at a small café.}}",
+    "{{He came home at six.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "{{music store}} geçen cümleyi ara.",
+   "serit": "Müzik mağazasına gitme amacı",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Bu mağazaya gitme amacını istiyor.",
+     "Anahtar kelime: {{music store}}, müzik mağazası.",
+     "Kanıt: Bu sözün geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bunu müzik mağazasında mı yapar?"
+    ]
+   }
+  },
+  {
+   "soru": "Selin neden meşguldü?",
+   "secenekler": [
+    "piyano dersi vardı",
+    "misafiri vardı",
+    "telefonu bozuktu"
+   ],
+   "dogru": 0,
+   "ipucu": "{{because}} kelimesinden sonrasını oku.",
+   "aciklama": "{{because she had a piano lesson}}: çünkü piyano dersi vardı. (metin bizim)",
+   "kavram": "because",
+   "metinBaslik": "Selin's Phone",
+   "metin": [
+    "{{Mert called Selin yesterday afternoon.}}",
+    "{{Selin didn't answer the phone.}}",
+    "{{She was busy because she had a piano lesson.}}",
+    "{{She called Mert in the evening.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{busy}} geçen cümleyi ara.",
+   "serit": "Selin'in meşgul olma nedeni",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Meşgul olmasının nedenini istiyor.",
+     "Anahtar kelime: {{busy}}, meşgul.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin bunu söylüyor mu?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Why …?": {
+    "ornekTr": "Fırına neden gidersin?"
+   },
+   "to + fiil": {
+    "ornekTr": "Kurabiye almak için.",
+    "ara": {
+     "yer": "a",
+     "soru": "Amacı hangi parça söylüyor? Dokun.",
+     "cumle": "{Mert} {opened the box} {+to feed the kitten} {on Monday}."
+    }
+   },
+   "went to … to …": {
+    "ornekTr": "Sabah büyükannem ve büyükbabam için alışveriş yapmaya markete gittim."
+   },
+   "because": {
+    "ornekTr": "Haftada bir sinemaya giderim çünkü film izlemeyi severim.",
+    "ara": {
+     "yer": "a",
+     "soru": "Nedeni hangi parça söylüyor? Dokun.",
+     "cumle": "{I drank} {two glasses of water} {+because I was thirsty}."
+    }
+   },
+   "so": {
+    "ornekTr": "Orada biri çantamı çaldı, bu yüzden bildirmek için karakola gittim.",
+    "ara": {
+     "yer": "a",
+     "soru": "Sonucu hangi parça söylüyor? Dokun.",
+     "cumle": "{The lift was broken} {yesterday,} {+so we used the stairs}."
+    }
+   },
+   "went, bought, met": {
+    "ornekTr": "Cumartesi günü arkadaşımla bir kafede buluştum."
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "{{because}}: {çünkü|bu yüzden}."
+   },
+   {
+    "i": 3,
+    "c": "{{so}}: {bu yüzden|çünkü}."
+   }
+  ]
+ }
+}

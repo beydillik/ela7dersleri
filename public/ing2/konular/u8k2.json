@@ -1,0 +1,377 @@
+{
+ "id": "u8k2",
+ "unite": "Unit 8: Public Buildings",
+ "baslik": "Binalar 2: Resmî Yerler ve Sağlık",
+ "sayfalar": "s. 136, 139, 140, 142, 143, 144, 146, 150, 152, 190",
+ "giris": "Hastalanınca, bir şey çalınınca, yangın çıkınca nereye gideriz? Kimi ararız? Şehrin bize yardım eden binalarını öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "chemist's",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1.05)'><rect x='-46' y='-62' width='92' height='62' fill='#f3e3c8' stroke='#1b2340' stroke-width='1.6'/><rect x='-40' y='-42' width='52' height='34' fill='#2a3560' stroke='#1b2340' stroke-width='1.6'/><g transform='translate(-14 -9) scale(1)'><rect x='-5' y='-28' width='10' height='26' fill='#3fc088'/><rect x='-13' y='-20' width='26' height='10' fill='#3fc088'/></g><rect x='18' y='-40' width='20' height='40' fill='#8a5a2e' stroke='#1b2340' stroke-width='1.6'/><circle cx='33' cy='-20' r='2' fill='#ffd166'/><path d='M-50.0,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1.6'/><path d='M-35.7,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M-21.4,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1.6'/><path d='M-7.1,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M7.2,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1.6'/><path d='M21.5,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M35.8,-68 h14.3 v14 q-7.1,9 -14.3,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1.6'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>eczane</text></svg>",
+   "aciklama": "Eczane. İlaç satılan yer.",
+   "ek": "Sondaki {{'s}} takısını unutma. {{chemist}}: eczacı.",
+   "akilda": "eczane",
+   "ornek": "You may buy some pills at the chemist's.",
+   "ornekTr": "Eczaneden hap alabilirsin. (s. 140)",
+   "soru": {
+    "soru": "Doktor reçete yazdı, şurubu alacaksın. Nereye gidersin?",
+    "secenekler": [
+     "to the hospital",
+     "to the chemist's",
+     "to the library"
+    ],
+    "dogru": 1,
+    "ipucu": "Doktorla işin bitti. Şimdi ilaç lazım.",
+    "aciklama": "{{chemist's}}: eczane. (s. 190; örnek bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "hospital",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1)'><rect x='-42' y='-70' width='84' height='70' fill='#eef3ff' stroke='#1b2340' stroke-width='1.6'/><rect x='-13' y='-66' width='26' height='26' rx='4' fill='#3b6fc4'/><text x='0' y='-46' text-anchor='middle' fill='#fff' font-size='20' font-weight='700'>H</text><rect x='-35' y='-58' width='13' height='13' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='-35' y='-36' width='13' height='13' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='22' y='-58' width='13' height='13' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='22' y='-36' width='13' height='13' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/><rect x='-9' y='-24' width='18' height='24' fill='#46527e' stroke='#1b2340' stroke-width='1.6'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>hastane</text></svg>",
+   "aciklama": "Hastane. Doktorların hastalara baktığı yer.",
+   "ek": "{{ill}}: hasta. {{see a doctor}}: doktora görünmek.",
+   "akilda": "hastane",
+   "ornek": "You can see a doctor at the hospital when you are ill.",
+   "ornekTr": "Hasta olduğunda hastanede bir doktora görünebilirsin. (s. 140)",
+   "soru": {
+    "soru": "Bileğin çok şişti, bir doktorun bakması gerek. Nereye gidersin?",
+    "secenekler": [
+     "to the hospital",
+     "to the city hall",
+     "to the library"
+    ],
+    "dogru": 0,
+    "ipucu": "Doktorlar nerede çalışır?",
+    "aciklama": "{{hospital}}: hastane. (s. 140; örnek bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "police station",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1.05)'><rect x='-46' y='-58' width='92' height='58' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.6'/><rect x='-46' y='-58' width='92' height='15' fill='#2f5fb8'/><text x='0' y='-46' text-anchor='middle' fill='#fff' font-size='12' font-weight='700'>POLICE</text><rect x='-38' y='-34' width='16' height='15' fill='#46527e' stroke='#1b2340' stroke-width='1.6'/><rect x='22' y='-34' width='16' height='15' fill='#46527e' stroke='#1b2340' stroke-width='1.6'/><rect x='-11' y='-32' width='22' height='32' fill='#46527e' stroke='#1b2340' stroke-width='1.6'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>karakol</text></svg>",
+   "aciklama": "Polis merkezi, karakol. Suçları bildirdiğimiz yer.",
+   "ek": "{{report}}: bildirmek. {{burglary}}: hırsızlık.",
+   "akilda": "karakol",
+   "ornek": "Someone stole my bag there, so I went to the police station to report it.",
+   "ornekTr": "Orada biri çantamı çaldı, ben de bildirmek için karakola gittim. (s. 139)",
+   "soru": {
+    "soru": "Biri bisikletini çaldı. Bunu bildirmek için nereye gidersin?",
+    "secenekler": [
+     "to the fire station",
+     "to the library",
+     "to the police station"
+    ],
+    "dogru": 2,
+    "ipucu": "Bir suç işlendi. Bunu kim araştırır?",
+    "aciklama": "{{police station}}: karakol. (s. 142; örnek bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "fire station",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1)'><rect x='-50' y='-62' width='100' height='62' fill='#b8434e' stroke='#1b2340' stroke-width='1.6'/><rect x='-42' y='-46' width='84' height='46' fill='#2a2d38'/><rect x='-36' y='-28' width='66' height='20' rx='3' fill='#ff5c4d' stroke='#1b2340' stroke-width='1.6'/><rect x='14' y='-25' width='13' height='9' fill='#cfe9ff'/><path d='M-34,-33 H18 M-34,-38 H18 M-28,-38 v5 M-16,-38 v5 M-4,-38 v5 M8,-38 v5' stroke='#e8eefc' stroke-width='2'/><circle cx='-22' cy='-6' r='6' fill='#1b2340' stroke='#c9d3f2' stroke-width='2'/><circle cx='16' cy='-6' r='6' fill='#1b2340' stroke='#c9d3f2' stroke-width='2'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>itfaiye</text></svg>",
+   "aciklama": "İtfaiye. Yangını söndüren ekiplerin beklediği yer.",
+   "ek": "{{fire}}: ateş, yangın. {{firefighter}}: itfaiyeci.",
+   "akilda": "itfaiye",
+   "ornek": "There is a fire next door. Call the fire station.",
+   "ornekTr": "Yan evde yangın var. İtfaiyeyi ara. (s. 146)",
+   "soru": {
+    "soru": "Bir çatıdan alevler çıkıyor. Nereyi ararsın?",
+    "secenekler": [
+     "the city hall",
+     "the fire station",
+     "the art gallery"
+    ],
+    "dogru": 1,
+    "ipucu": "Alevleri kim söndürür?",
+    "aciklama": "{{fire station}}: itfaiye. (s. 190; örnek bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "city hall",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 94) scale(0.95)'><rect x='-44' y='-46' width='88' height='46' fill='#e9dcc0' stroke='#1b2340' stroke-width='1.6'/><path d='M-50,-46 L0,-70 L50,-46 Z' fill='#d8c19a' stroke='#1b2340' stroke-width='1.6'/><rect x='-40' y='-44' width='8' height='44' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><rect x='-22' y='-44' width='8' height='44' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><rect x='14' y='-44' width='8' height='44' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><rect x='32' y='-44' width='8' height='44' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><rect x='-9' y='-26' width='18' height='26' fill='#8a5a2e' stroke='#1b2340' stroke-width='1.6'/><path d='M0,-70 V-88' stroke='#c9d3f2' stroke-width='3'/><path d='M0,-88 h18 v11 h-18 Z' fill='#e0565b'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>belediye binası</text></svg>",
+   "aciklama": "Belediye binası. Şehirle ilgili resmî işlerin yapıldığı yer.",
+   "ek": "{{municipality}}: belediye. Tony kitapta nikâh töreni için buraya gidiyor. (s. 142)",
+   "akilda": "belediye binası",
+   "ornek": "I'm going to the city hall today to submit some forms for my new business.",
+   "ornekTr": "Bugün yeni işim için bazı formları teslim etmek üzere belediye binasına gidiyorum. (s. 152)",
+   "soru": {
+    "soru": "Mahallenize park yapılmasını istiyorsunuz. Dilekçeyi nereye verirsiniz?",
+    "secenekler": [
+     "to the city hall",
+     "to the chemist's",
+     "to the fire station"
+    ],
+    "dogru": 0,
+    "ipucu": "Şehirdeki parkları kim yapar?",
+    "aciklama": "{{city hall}}: belediye binası. (s. 190; örnek bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "library",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 94) scale(1)'><rect x='-46' y='-74' width='92' height='74' rx='3' fill='#8a5a2e' stroke='#1b2340' stroke-width='1.6'/><rect x='-40' y='-66' width='80' height='30' fill='#4a3220'/><rect x='-38.0' y='-62' width='7.4' height='26' fill='#5aa9ff'/><rect x='-29.4' y='-57' width='7.4' height='21' fill='#57d68d'/><rect x='-20.8' y='-59' width='7.4' height='23' fill='#c86bd6'/><rect x='-12.2' y='-61' width='7.4' height='25' fill='#e0565b'/><rect x='-3.6' y='-56' width='7.4' height='20' fill='#ffd166'/><rect x='5.0' y='-58' width='7.4' height='22' fill='#5aa9ff'/><rect x='13.6' y='-60' width='7.4' height='24' fill='#57d68d'/><rect x='22.2' y='-62' width='7.4' height='26' fill='#c86bd6'/><rect x='30.8' y='-57' width='7.4' height='21' fill='#e0565b'/><rect x='-40' y='-32' width='80' height='30' fill='#4a3220'/><rect x='-38.0' y='-28' width='7.4' height='26' fill='#ffd166'/><rect x='-29.4' y='-23' width='7.4' height='21' fill='#5aa9ff'/><rect x='-20.8' y='-25' width='7.4' height='23' fill='#57d68d'/><rect x='-12.2' y='-27' width='7.4' height='25' fill='#c86bd6'/><rect x='-3.6' y='-22' width='7.4' height='20' fill='#e0565b'/><rect x='5.0' y='-24' width='7.4' height='22' fill='#ffd166'/><rect x='13.6' y='-26' width='7.4' height='24' fill='#5aa9ff'/><rect x='22.2' y='-28' width='7.4' height='26' fill='#57d68d'/><rect x='30.8' y='-23' width='7.4' height='21' fill='#c86bd6'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kütüphane</text></svg>",
+   "aciklama": "Kütüphane. Okumak için kitap ödünç aldığımız yer.",
+   "ek": "{{borrow}}: ödünç almak. Kitapçı için {{bookshop}} deriz. (kitap dışı bilgi)",
+   "akilda": "kütüphane",
+   "ornek": "I often go to the library to borrow books.",
+   "ornekTr": "Ödünç kitap almak için sık sık kütüphaneye giderim. (s. 144)",
+   "soru": {
+    "soru": "Bir roman alacaksın, iki hafta sonra geri vereceksin. Nereye gidersin?",
+    "secenekler": [
+     "to the police station",
+     "to the chemist's",
+     "to the library"
+    ],
+    "dogru": 2,
+    "ipucu": "Romanı satın almıyorsun, ödünç alıyorsun.",
+    "aciklama": "{{library}}: kütüphane. (s. 144; örnek bizim)"
+   },
+   "renk": "#c2487f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "municipality",
+   "tr": "belediye"
+  },
+  {
+   "en": "governorship",
+   "tr": "valilik"
+  },
+  {
+   "en": "medicine",
+   "tr": "ilaç"
+  },
+  {
+   "en": "report",
+   "tr": "bildirmek"
+  },
+  {
+   "en": "burglary",
+   "tr": "hırsızlık"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "You may buy some pills at the chemist's.",
+   "tr": "Eczaneden hap alabilirsin. (s. 140)"
+  },
+  {
+   "en": "I often go to the library to borrow books.",
+   "tr": "Ödünç kitap almak için sık sık kütüphaneye giderim. (s. 144)"
+  },
+  {
+   "en": "I went to the police station to report it.",
+   "tr": "Bunu bildirmek için karakola gittim. (s. 139; kısaltıldı)"
+  },
+  {
+   "en": "I'm going to the city hall today.",
+   "tr": "Bugün belediye binasına gidiyorum. (s. 152; kısaltıldı)"
+  },
+  {
+   "en": "How often do you go to the city hall?",
+   "tr": "Belediye binasına ne sıklıkta gidersin? (s. 150)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{chemist's}}: eczane.",
+  "{{hospital}} hastane · {{library}} kütüphane.",
+  "{{police station}}: karakol.",
+  "{{fire station}}: itfaiye.",
+  "{{city hall}}: belediye binası."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "hotel",
+    "hospital",
+    "holiday"
+   ],
+   "dogru": 1,
+   "ipucu": "Kelimenin ikinci yarısını dinle.",
+   "aciklama": "Duyduğun kelime {{hospital}}: hastane.",
+   "kavram": "hospital",
+   "dinle": "hospital"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "Is there a library near here?",
+    "Is there a bakery near here?",
+    "Is there a grocery near here?"
+   ],
+   "dogru": 0,
+   "ipucu": "{{Is there a}} sözünden hemen sonrasını dinle.",
+   "aciklama": "Duyduğun cümle {{Is there a library near here?}} Yakında bir kütüphane var mı? (cümle bizim)",
+   "kavram": "library",
+   "dinle": "Is there a library near here?"
+  },
+  {
+   "soru": "{{I've got a headache. I'm going to the ____ to buy some aspirin.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "library",
+    "city hall",
+    "chemist's"
+   ],
+   "dogru": 2,
+   "ipucu": "{{headache}}, baş ağrısı demek. Aspirin satılan yeri ara.",
+   "aciklama": "Aspirin eczaneden alınır: {{chemist's}}. (s. 150; cümle bizim)",
+   "kavram": "chemist's"
+  },
+  {
+   "soru": "{{Quiet, please! People are reading in the ____.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "library",
+    "fire station",
+    "amusement park"
+   ],
+   "dogru": 0,
+   "ipucu": "{{Quiet}}, sessiz demek. Herkes nerede sessizce okur?",
+   "aciklama": "Sessizce okunan yer: {{library}}. (s. 144; cümle bizim)",
+   "kavram": "library"
+  },
+  {
+   "soru": "{{My uncle drives a red truck with a long ladder. He works at the ____.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "police station",
+    "fire station",
+    "chemist's"
+   ],
+   "dogru": 1,
+   "ipucu": "{{ladder}}, merdiven demek. Merdivenli kırmızı aracı düşün.",
+   "aciklama": "Merdivenli kırmızı araç itfaiyenindir: {{fire station}}. (s. 190; cümle bizim)",
+   "kavram": "fire station"
+  },
+  {
+   "soru": "{{I found a wallet full of money in the street and took it to the ____.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "bakery",
+    "hospital",
+    "police station"
+   ],
+   "dogru": 2,
+   "ipucu": "{{wallet}}, cüzdan demek. Sahibini bulmak için kim yardım eder?",
+   "aciklama": "Bulunan cüzdan polise verilir: {{police station}}. (s. 190; cümle bizim)",
+   "kavram": "police station"
+  },
+  {
+   "soru": "Dede belediye binasından ne almak istedi?",
+   "secenekler": [
+    "pasaport",
+    "otobüs kartı",
+    "çay"
+   ],
+   "dogru": 1,
+   "ipucu": "{{wanted to get}} sözünden sonrasını oku.",
+   "aciklama": "{{He wanted to get a new bus card.}} Yeni bir otobüs kartı almak istedi. (metin bizim)",
+   "kavram": "city hall",
+   "metinBaslik": "Grandpa's Tuesday",
+   "metin": [
+    "{{Grandpa went to the city hall on Tuesday.}}",
+    "{{He wanted to get a new bus card.}}",
+    "{{He waited for twenty minutes.}}",
+    "{{Then, he had some tea with a friend.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "{{wanted}} geçen cümleyi ara.",
+   "serit": "Dedenin almak istediği şey",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Dedenin istediği şeyi soruyor.",
+     "Anahtar kelime: {{wanted}}, istedi.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bunu belediye binasında mı istedi?"
+    ]
+   }
+  },
+  {
+   "soru": "Doktor Nil'in neresine baktı?",
+   "secenekler": [
+    "dizine",
+    "koluna",
+    "başına"
+   ],
+   "dogru": 0,
+   "ipucu": "Cümlenin son kelimesini oku.",
+   "aciklama": "{{The doctor looked at her knee.}} Dizine baktı. (metin bizim)",
+   "kavram": "hospital",
+   "metinBaslik": "A Small Accident",
+   "metin": [
+    "{{Nil fell off her bike yesterday.}}",
+    "{{Her dad took her to the hospital.}}",
+    "{{The doctor looked at her knee.}}",
+    "{{Now, she is at home.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{doctor}} geçen cümleyi ara.",
+   "serit": "Doktorun baktığı yer",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Doktorun baktığı yeri istiyor.",
+     "Anahtar kelime: {{doctor}}, doktor.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metinde bu geçiyor mu?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "library": {
+    "ek": "{{borrow}}: ödünç almak. Kitapçı için {{bookshop}} deriz.",
+    "ornekTr": "Ödünç kitap almak için sık sık kütüphaneye giderim.",
+    "ara": {
+     "yer": "a",
+     "soru": "Kütüphanede olan kim? Dokun.",
+     "cumle": "{+Kerem} is in a silent room full of books, {Mum} is talking to a doctor, and {Dad} is buying aspirin."
+    }
+   },
+   "chemist's": {
+    "ornekTr": "Eczaneden hap alabilirsin.",
+    "ara": {
+     "yer": "a",
+     "soru": "Eczaneye gitmesi gereken kim? Dokun.",
+     "cumle": "{Ece} wants some bread, {+Dad} needs cough medicine, and {Mert} is looking for a novel."
+    }
+   },
+   "hospital": {
+    "ornekTr": "Hasta olduğunda hastanede bir doktora görünebilirsin."
+   },
+   "police station": {
+    "ornekTr": "Orada biri çantamı çaldı, ben de bildirmek için karakola gittim.",
+    "ara": {
+     "yer": "a",
+     "soru": "Karakola gitmesi gereken kim? Dokun.",
+     "cumle": "{Nil} wants to read a story, {Ali} has got a toothache, and {+Selin} saw a thief in the shop."
+    }
+   },
+   "fire station": {
+    "ornekTr": "Yan evde yangın var. İtfaiyeyi ara."
+   },
+   "city hall": {
+    "ek": "{{municipality}}: belediye. Tony kitapta nikâh töreni için buraya gidiyor.",
+    "ornekTr": "Bugün yeni işim için bazı formları teslim etmek üzere belediye binasına gidiyorum."
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "{{chemist's}}: {eczane|hastane}."
+   },
+   {
+    "i": 3,
+    "c": "{{fire station}}: {itfaiye|karakol}."
+   }
+  ]
+ }
+}

@@ -1,0 +1,400 @@
+{
+ "id": "u9k1",
+ "unite": "Unit 9: Environment",
+ "baslik": "Çevre Kelimeleri (pollution, recycle …)",
+ "sayfalar": "s. 154, 156, 157, 158, 160, 162, 165, 169, 170, 190",
+ "giris": "Denizde plastik, havada duman, eriyen buzullar… Dünyamızın yardıma ihtiyacı var! Çevreyle ilgili 7 kelime öğreneceğiz. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "pollution",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(56 94) scale(1)'><path d='M-34,0 V-28 L-18,-40 V-28 L-2,-40 V-28 H34 V0 Z' fill='#9aa4b8' stroke='#1b2340' stroke-width='1.6'/><rect x='16' y='-58' width='11' height='32' fill='#b8434e' stroke='#1b2340' stroke-width='1.6'/><path d='M22,-62 q-12,-8 0,-16 q14,-4 6,-16' stroke='#7b8296' stroke-width='9' fill='none' stroke-linecap='round'/><rect x='-22' y='-16' width='10' height='9' fill='#ffd166'/><rect x='0' y='-16' width='10' height='9' fill='#ffd166'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kirlilik</text></svg>",
+   "aciklama": "Kirlilik. Havanın, suyun ya da toprağın kirlenmesi.",
+   "ek": "{{pollute}}: kirletmek. {{air pollution}}: hava kirliliği.",
+   "akilda": "kirlilik",
+   "ornek": "Recycling is important to stop land pollution.",
+   "ornekTr": "Geri dönüşüm toprak kirliliğini durdurmak için önemlidir. (s. 165)",
+   "soru": {
+    "soru": "Nehirde yağ ve plastik yüzüyor, su kötü kokuyor. Bu sorunun adı ne?",
+    "secenekler": [
+     "water pollution",
+     "wind energy",
+     "clean water"
+    ],
+    "dogru": 0,
+    "ipucu": "Suyun hâli bozulmuş.",
+    "aciklama": "{{water pollution}}: su kirliliği. (s. 190; örnek bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "global warming",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(46 58) scale(1)'><g transform='scale(0.9333333333333333)'><circle r='30' fill='#4aa3e0' stroke='#1b2340' stroke-width='1.6'/><path d='M-22,-16 Q-8,-28 0,-18 Q2,-8 -8,-6 Q-6,4 -14,8 Q-24,2 -22,-16 Z M8,-22 Q22,-18 26,-6 Q18,2 10,-4 Q4,-12 8,-22 Z M4,8 Q16,4 18,14 Q12,26 4,24 Q-2,16 4,8 Z' fill='#4fb06a'/></g></g><g transform='translate(96 90) scale(1)'><rect x='-6' y='-62' width='12' height='50' rx='6' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><circle cy='-8' r='11' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><rect x='-2.6' y='-48' width='5.2' height='38' fill='#e0565b'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>küresel ısınma</text></svg>",
+   "aciklama": "Küresel ısınma. Dünya'nın yıldan yıla ısınması.",
+   "ek": "{{warm}}: ılık, sıcak. {{temperature}}: sıcaklık.",
+   "akilda": "küresel ısınma",
+   "ornek": "Global warming is threatening all living things in the world.",
+   "ornekTr": "Küresel ısınma dünyadaki bütün canlıları tehdit ediyor. (s. 157)",
+   "soru": {
+    "soru": "Bütün dünyada sıcaklık yavaş yavaş artıyor. Bu sorunun adı ne?",
+    "secenekler": [
+     "solar energy",
+     "global warming",
+     "recycling"
+    ],
+    "dogru": 1,
+    "ipucu": "Tek bir şehir değil, bütün dünya etkileniyor.",
+    "aciklama": "{{global warming}}: küresel ısınma. (s. 190; örnek bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "climate",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(30 40) scale(1)'><path d='M0,-14 V-22' transform='rotate(0)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(45)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(90)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(135)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(180)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(225)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(270)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(315)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><circle r='9' fill='#ffd166' stroke='#e0a52a' stroke-width='1.5'/></g><g transform='translate(86 40) scale(1)'><g transform='translate(0 0) scale(0.55)'><path d='M-34,14 Q-52,12 -47,-4 Q-44,-17 -28,-14 Q-20,-33 2,-28 Q19,-31 25,-14 Q46,-16 46,1 Q46,14 31,14 Z' fill='#c9d3f2' stroke='#9fb0d8' stroke-width='1.5'/><path d='M-28,24 l-6,16 M-8,24 l-6,16 M12,24 l-6,16 M32,24 l-6,16' stroke='#7cc7ff' stroke-width='4.5' stroke-linecap='round'/></g></g><g transform='translate(38 82) scale(1)'><path d='M0,-12 V12' transform='rotate(0)' stroke='#cfe9ff' stroke-width='3' stroke-linecap='round'/><path d='M0,-12 V12' transform='rotate(60)' stroke='#cfe9ff' stroke-width='3' stroke-linecap='round'/><path d='M0,-12 V12' transform='rotate(120)' stroke='#cfe9ff' stroke-width='3' stroke-linecap='round'/></g><g transform='translate(84 98) scale(1)'><g transform='translate(0 0) scale(0.7)'><path d='M0,0 Q6,-22 0,-42' stroke='#a9743f' stroke-width='6' fill='none'/><path d='M0,-42 Q-20,-54 -28,-34 Q-14,-40 0,-42 Q-16,-30 -14,-18 Q-6,-32 0,-42 Q14,-30 14,-18 Q22,-34 0,-42 Q18,-54 28,-36 Q14,-42 0,-42 Z' fill='#3fa35f' stroke='#1b2340' stroke-width='1.4'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>iklim</text></svg>",
+   "aciklama": "İklim. Bir yerde uzun yıllar boyunca görülen hava özellikleri.",
+   "ek": "Bugünkü hava için {{weather}} deriz. (kitap dışı bilgi)",
+   "akilda": "iklim",
+   "ornek": "Climate change is also a big problem, and we must take action to reduce our carbon footprint.",
+   "ornekTr": "İklim değişikliği de büyük bir sorun; karbon ayak izimizi azaltmak için harekete geçmeliyiz. (s. 169)",
+   "soru": {
+    "soru": "Bu bölgede kışlar hep uzun ve karlı, yazlar kısa geçer. Anlatılan ne?",
+    "secenekler": [
+     "its waste",
+     "its pollution",
+     "its climate"
+    ],
+    "dogru": 2,
+    "ipucu": "Bir günün havası değil, her yıl aynı olan özellikler anlatılıyor.",
+    "aciklama": "{{climate}}: iklim. (s. 190; örnek bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "recycle",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 94) scale(1.25)'><path d='M-26,-48 H26 L21,0 H-21 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1.6'/><rect x='-30' y='-56' width='60' height='10' rx='4' fill='#3fc088' stroke='#1b2340' stroke-width='1.6'/><g transform='rotate(0 0 -24)'><path d='M-6,-35 H5' stroke='#fff' stroke-width='4'/><path d='M4,-41 L12,-35 L4,-29 Z' fill='#fff'/></g><g transform='rotate(120 0 -24)'><path d='M-6,-35 H5' stroke='#fff' stroke-width='4'/><path d='M4,-41 L12,-35 L4,-29 Z' fill='#fff'/></g><g transform='rotate(240 0 -24)'><path d='M-6,-35 H5' stroke='#fff' stroke-width='4'/><path d='M4,-41 L12,-35 L4,-29 Z' fill='#fff'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>dönüştürmek</text></svg>",
+   "aciklama": "Geri dönüştürmek. Eski malzemeden yeni bir şey yapmak.",
+   "ek": "{{re-}} “yeniden” demektir. {{recycling}}: geri dönüşüm.",
+   "akilda": "geri dönüştürmek",
+   "ornek": "Why should we recycle waste materials?",
+   "ornekTr": "Atık malzemeleri neden geri dönüştürmeliyiz? (s. 157)",
+   "soru": {
+    "soru": "Eski gazeteler tesiste işlendi ve deftere dönüştü. Ne yaptık?",
+    "secenekler": [
+     "We recycled the paper.",
+     "We polluted the paper.",
+     "We painted the paper."
+    ],
+    "dogru": 0,
+    "ipucu": "Eski kâğıt yeniden kullanıldı.",
+    "aciklama": "{{recycle}}: geri dönüştürmek. (s. 190; örnek bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "waste",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1.4)'><path d='M-20,-34 H20 L16,0 H-16 Z' fill='#5c6aa0' stroke='#1b2340' stroke-width='1.6'/><path d='M-24,-36 H24' stroke='#c9d3f2' stroke-width='5' stroke-linecap='round'/><path d='M-8,-28 L-6,-6 M8,-28 L6,-6' stroke='#c9d3f2' stroke-width='3'/><path d='M-12,-40 l-4,-14 h9 l2,14 Z' fill='#8fd0ff' stroke='#1b2340' stroke-width='1.6'/><path d='M2,-40 l3,-13 l13,4 l-3,9 Z' fill='#fff' stroke='#1b2340' stroke-width='1.6'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>atık</text></svg>",
+   "aciklama": "Atık. Kullanıp işimiz bitince geriye kalan şeyler.",
+   "ek": "{{waste materials}}: atık malzemeler. {{waste energy}}: enerjiyi boşa harcamak.",
+   "akilda": "atık",
+   "ornek": "Waste materials, chemicals and farm fertilizers pollute the water and threaten sea creatures.",
+   "ornekTr": "Atık malzemeler, kimyasallar ve tarım gübreleri suyu kirletir, deniz canlılarını tehdit eder. (s. 158)",
+   "soru": {
+    "soru": "Piknik bitti. Yerde boş kutular, kirli peçeteler ve kırık bardaklar kaldı. Bunlara ne deriz?",
+    "secenekler": [
+     "nature",
+     "waste",
+     "climate"
+    ],
+    "dogru": 1,
+    "ipucu": "Bunlarla işiniz bitti.",
+    "aciklama": "{{waste}}: atık. (s. 190; örnek bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "solar energy, wind energy",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 92) scale(1)'><g transform='translate(0 0) scale(0.8)'><path d='M0,0 V-14' stroke='#c9d3f2' stroke-width='5'/><path d='M-34,-14 L-22,-44 H36 L26,-14 Z' fill='#2a5fb8' stroke='#c9d3f2' stroke-width='2.5'/><path d='M-28,-29 H31 M-8,-14 L-2,-44 M10,-14 L18,-44' stroke='#c9d3f2' stroke-width='2'/></g></g><g transform='translate(32 30) scale(1)'><path d='M0,-14 V-22' transform='rotate(0)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(45)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(90)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(135)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(180)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(225)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(270)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><path d='M0,-14 V-22' transform='rotate(315)' stroke='#ffd166' stroke-width='4.5' stroke-linecap='round'/><circle r='9' fill='#ffd166' stroke='#e0a52a' stroke-width='1.5'/></g><g transform='translate(92 92) scale(1)'><g transform='translate(0 0) scale(0.85)'><path d='M-3,0 L-1.6,-52 H1.6 L3,0 Z' fill='#eef3ff'/><path d='M0,0 Q7,-14 0,-32 Q-5,-14 0,0 Z' transform='translate(0 -54) rotate(0)' fill='#fff' stroke='#9fb0d8'/><path d='M0,0 Q7,-14 0,-32 Q-5,-14 0,0 Z' transform='translate(0 -54) rotate(120)' fill='#fff' stroke='#9fb0d8'/><path d='M0,0 Q7,-14 0,-32 Q-5,-14 0,0 Z' transform='translate(0 -54) rotate(240)' fill='#fff' stroke='#9fb0d8'/><circle cy='-54' r='4' fill='#9fb0d8'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>temiz enerji</text></svg>",
+   "aciklama": "{{solar energy}} güneş enerjisi, {{wind energy}} rüzgâr enerjisi.",
+   "ek": "İkisi de {{renewable}}, yani yenilenebilir: Kullanınca tükenmez.",
+   "akilda": "güneş ve rüzgâr enerjisi",
+   "ornek": "Use more solar and wind energy.",
+   "ornekTr": "Daha çok güneş ve rüzgâr enerjisi kullan. (s. 162)",
+   "soru": {
+    "soru": "Çatıdaki paneller gündüz elektrik üretiyor, gece duruyor. Ne kullanıyorlar?",
+    "secenekler": [
+     "wind energy",
+     "waste",
+     "solar energy"
+    ],
+    "dogru": 2,
+    "ipucu": "Gece gökyüzünde ne yok?",
+    "aciklama": "{{solar energy}}: güneş enerjisi. (s. 190; örnek bizim)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "eco-friendly",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1.2)'><path d='M-24,-40 H24 L28,0 H-28 Z' fill='#e9dcc0' stroke='#1b2340' stroke-width='1.6'/><path d='M-13,-38 Q-13,-62 0,-62 Q13,-62 13,-38' stroke='#c9ab78' stroke-width='5' fill='none'/><g transform='translate(0 -8) scale(1)'><path d='M0,0 Q-18,-12 0,-26 Q18,-12 0,0 Z' fill='#3fa35f' stroke='#1b2340' stroke-width='1.6'/><path d='M0,3 V-18' stroke='#1b2340' stroke-width='1.6'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>çevre dostu</text></svg>",
+   "aciklama": "Çevre dostu. Doğaya zarar vermeyen ya da az zarar veren.",
+   "ek": "{{eco-friendly products}}: çevre dostu ürünler.",
+   "akilda": "çevre dostu",
+   "ornek": "Yes, and we can recycle more and use eco-friendly products.",
+   "ornekTr": "Evet, daha çok geri dönüştürebilir ve çevre dostu ürünler kullanabiliriz. (s. 170)",
+   "soru": {
+    "soru": "Baban her gün plastik şişe almak yerine yıllarca kullanılan bir matara aldı. Bu matara nasıl?",
+    "secenekler": [
+     "eco-friendly",
+     "dirty",
+     "dangerous"
+    ],
+    "dogru": 0,
+    "ipucu": "Doğaya zararı az.",
+    "aciklama": "{{eco-friendly}}: çevre dostu. (s. 190; örnek bizim)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "temperature",
+   "tr": "sıcaklık"
+  },
+  {
+   "en": "balance",
+   "tr": "denge"
+  },
+  {
+   "en": "renewable",
+   "tr": "yenilenebilir"
+  },
+  {
+   "en": "threaten",
+   "tr": "tehdit etmek"
+  },
+  {
+   "en": "nature",
+   "tr": "doğa"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "Use more solar and wind energy.",
+   "tr": "Daha çok güneş ve rüzgâr enerjisi kullan. (s. 162)"
+  },
+  {
+   "en": "Why should we recycle waste materials?",
+   "tr": "Atık malzemeleri neden geri dönüştürmeliyiz? (s. 157)"
+  },
+  {
+   "en": "Recycling is important to stop land pollution.",
+   "tr": "Geri dönüşüm toprak kirliliğini durdurmak için önemlidir. (s. 165)"
+  },
+  {
+   "en": "They don't pollute the air, seas or land.",
+   "tr": "Havayı, denizleri ya da toprağı kirletmezler. (s. 157)"
+  },
+  {
+   "en": "Do you use eco-friendly products?",
+   "tr": "Çevre dostu ürünler kullanıyor musun? (s. 160)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{pollution}} kirlilik · {{waste}} atık.",
+  "{{climate}} iklim · {{global warming}} küresel ısınma.",
+  "{{solar energy}} güneş enerjisi · {{wind energy}} rüzgâr enerjisi.",
+  "{{recycle}}: geri dönüştürmek.",
+  "{{eco-friendly}}: çevre dostu."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "climate",
+    "climber",
+    "client"
+   ],
+   "dogru": 0,
+   "ipucu": "Kelimenin ikinci yarısını dinle.",
+   "aciklama": "Duyduğun kelime {{climate}}: iklim.",
+   "kavram": "climate",
+   "dinle": "climate"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "This river is full of fish.",
+    "This river is full of waste.",
+    "This river is full of boats."
+   ],
+   "dogru": 1,
+   "ipucu": "Cümlenin son kelimesini dinle.",
+   "aciklama": "Duyduğun cümle {{This river is full of waste.}} Bu nehir atık dolu. (cümle bizim)",
+   "kavram": "waste",
+   "dinle": "This river is full of waste."
+  },
+  {
+   "soru": "{{Smoke from cars and factories causes air ____.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "climate",
+    "balance",
+    "pollution"
+   ],
+   "dogru": 2,
+   "ipucu": "{{Smoke}}, duman demek. Duman havaya ne yapar?",
+   "aciklama": "Hava kirliliği: {{air pollution}}. (s. 190; cümle bizim)",
+   "kavram": "pollution"
+  },
+  {
+   "soru": "{{Don't throw away the glass bottles. We can ____ them.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "recycle",
+    "pollute",
+    "threaten"
+   ],
+   "dogru": 0,
+   "ipucu": "Şişeler çöpe gitmesin. Başka ne yapılabilir?",
+   "aciklama": "Şişeler geri dönüştürülür: {{recycle}}. (s. 157; cümle bizim)",
+   "kavram": "recycle"
+  },
+  {
+   "soru": "{{This soap is ____. It doesn't harm the sea.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "dangerous",
+    "eco-friendly",
+    "dirty"
+   ],
+   "dogru": 1,
+   "ipucu": "{{doesn't harm}}, zarar vermez demek.",
+   "aciklama": "Denize zarar vermiyor: {{eco-friendly}}. (s. 190; cümle bizim)",
+   "kavram": "eco-friendly"
+  },
+  {
+   "soru": "{{The ice at the North Pole is melting because of ____.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "wind energy",
+    "recycling",
+    "global warming"
+   ],
+   "dogru": 2,
+   "ipucu": "{{melting}}, eriyor demek. Buz neden erir?",
+   "aciklama": "Buzlar ısınma yüzünden eriyor: {{global warming}}. (s. 190; cümle bizim)",
+   "kavram": "global warming"
+  },
+  {
+   "soru": "Okulun çatısında kaç güneş paneli var?",
+   "secenekler": [
+    "kırk",
+    "on dört",
+    "on üç"
+   ],
+   "dogru": 0,
+   "ipucu": "Metinde iki sayı var. Çatıyla ilgili olanı seç.",
+   "aciklama": "{{forty solar panels}}: kırk güneş paneli. (metin bizim)",
+   "kavram": "solar energy, wind energy",
+   "metinBaslik": "Our School",
+   "metin": [
+    "{{Our school is in Antalya.}}",
+    "{{There are forty solar panels on the roof.}}",
+    "{{They make electricity for thirteen classrooms.}}",
+    "{{There is a small garden, too.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "{{roof}} geçen cümleyi ara.",
+   "serit": "Çatıdaki panel sayısı",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Panel sayısını istiyor, sınıf sayısını değil.",
+     "Anahtar kelime: {{roof}}, çatı.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu sayı paneller için mi?"
+    ]
+   }
+  },
+  {
+   "soru": "Kerem ve arkadaşları plajda iki saat ne yaptı?",
+   "secenekler": [
+    "yüzdüler",
+    "atık topladılar",
+    "voleybol oynadılar"
+   ],
+   "dogru": 1,
+   "ipucu": "Bir işi yapmadıklarını da yazıyor. Dikkat et.",
+   "aciklama": "{{They collected plastic waste.}} Plastik atık topladılar. (metin bizim)",
+   "kavram": "waste",
+   "metinBaslik": "Saturday at the Beach",
+   "metin": [
+    "{{Kerem and his friends went to the beach on Saturday.}}",
+    "{{They didn't swim.}}",
+    "{{They collected plastic waste for two hours.}}",
+    "{{Then, they ate some fruit.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{two hours}} geçen cümleyi ara.",
+   "serit": "Plajda iki saat süren iş",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? İki saat süren işi istiyor.",
+     "Anahtar kelime: {{two hours}}, iki saat.",
+     "Kanıt: Bu sözün geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bunu yaptılar mı?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "climate": {
+    "ek": "Bugünkü hava için {{weather}} deriz.",
+    "ornekTr": "İklim değişikliği de büyük bir sorun; karbon ayak izimizi azaltmak için harekete geçmeliyiz."
+   },
+   "pollution": {
+    "ornekTr": "Geri dönüşüm toprak kirliliğini durdurmak için önemlidir.",
+    "ara": {
+     "yer": "a",
+     "soru": "Kirliliği hangi cümle anlatıyor? Dokun.",
+     "cumle": "{The birds are singing.} {+There is oil all over the beach.} {The sun is shining today.}"
+    }
+   },
+   "global warming": {
+    "ornekTr": "Küresel ısınma dünyadaki bütün canlıları tehdit ediyor."
+   },
+   "recycle": {
+    "ornekTr": "Atık malzemeleri neden geri dönüştürmeliyiz?",
+    "ara": {
+     "yer": "a",
+     "soru": "Geri dönüşüm yapan kim? Dokun.",
+     "cumle": "{Ali} is throwing a can into the sea, {+Nil} is putting empty boxes in the paper bin, and {Mert} is burning leaves."
+    }
+   },
+   "waste": {
+    "ornekTr": "Atık malzemeler, kimyasallar ve tarım gübreleri suyu kirletir, deniz canlılarını tehdit eder."
+   },
+   "solar energy, wind energy": {
+    "ornekTr": "Daha çok güneş ve rüzgâr enerjisi kullan."
+   },
+   "eco-friendly": {
+    "ornekTr": "Evet, daha çok geri dönüştürebilir ve çevre dostu ürünler kullanabiliriz.",
+    "ara": {
+     "yer": "a",
+     "soru": "Çevre dostu davranan kim? Dokun.",
+     "cumle": "{Dad} is driving to the shop next door, {Ece} is leaving the lights on, and {+Mum} is cycling to work."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "{{pollution}} {kirlilik|iklim} · {{waste}} atık."
+   },
+   {
+    "i": 3,
+    "c": "{{recycle}}: {geri dönüştürmek|kirletmek}."
+   }
+  ]
+ }
+}

@@ -1,0 +1,420 @@
+{
+ "id": "u9k2",
+ "unite": "Unit 9: Environment",
+ "baslik": "Kurallar ve Nedenleri (should, must, have to)",
+ "sayfalar": "s. 154, 156, 157, 160, 164, 165, 166, 168, 169, 170, 190",
+ "giris": "Çevre için ne yapmalıyız? Neyi yapmak yasak? Öneri vermeyi, kural koymayı ve nedenini söylemeyi öğreneceğiz. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "should",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12.0' y='23' width='96' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='44' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>should</text><g transform='translate(60 96) scale(0.72)'><g transform='translate(0 0) scale(1)'><rect x='-5' y='-26' width='10' height='26' fill='#8a5a2e'/><circle cy='-42' r='22' fill='#3fa35f' stroke='#1b2340' stroke-width='1.6'/><circle cx='-14' cy='-32' r='12' fill='#3fa35f'/><circle cx='14' cy='-32' r='12' fill='#3fa35f'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>öneri</text></svg>",
+   "aciklama": "Öneri: -meli, -malı. Yapmak iyi olur.",
+   "ek": "Arkasından yalın fiil gelir.",
+   "akilda": "yapmalıyız (öneri)",
+   "ornek": "I think we should plant more trees.",
+   "ornekTr": "Bence daha çok ağaç dikmeliyiz. (s. 156)",
+   "formul": [
+    [
+     {
+      "t": "We",
+      "r": "ozne",
+      "alt": "kim"
+     },
+     {
+      "t": "should",
+      "r": "yard",
+      "alt": "-meli"
+     },
+     {
+      "t": "plant",
+      "r": "fiil",
+      "alt": "yalın"
+     },
+     {
+      "t": "more trees",
+      "r": "diger",
+      "alt": "ne"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "“Bence daha az su kullanmalıyız” diyeceksin. Hangisi doğru?",
+    "secenekler": [
+     "I think we should use less water.",
+     "I think we should to use less water.",
+     "I think we should using less water."
+    ],
+    "dogru": 0,
+    "ipucu": "{{should}} kelimesinden sonra fiil nasıl gelirdi?",
+    "aciklama": "{{We should use less water.}} (s. 156; cümle bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "shouldn't",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='8.0' y='23' width='104' height='30' rx='8' fill='#b8661a'/><text x='60' y='44' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>shouldn't</text><g transform='translate(40 96) scale(0.8)'><circle cy='-26' r='26' fill='#ffe58a' fill-opacity='.35'/><path d='M-8,-10 Q-17,-18 -16,-28 A16,16 0 0 1 16,-28 Q17,-18 8,-10 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><rect x='-8' y='-10' width='16' height='10' rx='3' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.6'/></g><g transform='translate(84 78) scale(1)'><path d='M-11,-11 L11,11 M11,-11 L-11,11' stroke='#ff5c5c' stroke-width='6' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Yapmamalı. Yapmak iyi olmaz.",
+   "ek": "{{should not}} sözünün kısasıdır.",
+   "akilda": "yapmamalıyız",
+   "ornek": "We shouldn't destroy the rainforests.",
+   "ornekTr": "Yağmur ormanlarını yok etmemeliyiz. (s. 165)",
+   "soru": {
+    "soru": "{{You shouldn't drive to school.}} Bu cümle ne diyor?",
+    "secenekler": [
+     "Okula arabayla gitmelisin.",
+     "Okula arabayla gitmemelisin.",
+     "Okula arabayla gittin."
+    ],
+    "dogru": 1,
+    "ipucu": "{{n't}} cümlenin anlamını ne yapıyor?",
+    "aciklama": "{{shouldn't}}: yapmamalı. (s. 156; cümle bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "must",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='20.0' y='23' width='80' height='30' rx='8' fill='#3b6fc4'/><text x='60' y='44' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>must</text><g transform='translate(60 98) scale(1)'><text x='0' y='0' text-anchor='middle' fill='#ffd166' font-size='46' font-weight='800'>!</text></g></svg>",
+   "aciklama": "Kesinlikle yapmalı. {{should}} kelimesinden daha güçlüdür.",
+   "ek": "Kişiye göre değişmez, arkasından yalın fiil gelir.",
+   "akilda": "kesinlikle yapmalı",
+   "ornek": "We must take action to reduce our carbon footprint.",
+   "ornekTr": "Karbon ayak izimizi azaltmak için harekete geçmeliyiz. (s. 169; kısaltıldı)",
+   "soru": {
+    "soru": "{{We must protect the seas!}} Konuşan kişi ne yapıyor?",
+    "secenekler": [
+     "İzin istiyor.",
+     "Geçmişi anlatıyor.",
+     "Bunun şart olduğunu söylüyor."
+    ],
+    "dogru": 2,
+    "ipucu": "Sıradan bir öneriden daha güçlü konuşuyor.",
+    "aciklama": "{{must}}: kesinlikle yapmalı. (s. 169; cümle bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "mustn't",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 46) scale(1)'><circle r='30' fill='#fff' stroke='#e0565b' stroke-width='7'/><g transform='translate(0 20) scale(1)'><g transform='translate(0 0) scale(0.95)'><path d='M0,0 Q-22,-8 -12,-28 Q-8,-18 -4,-22 Q-6,-38 6,-46 Q4,-30 14,-24 Q22,-8 0,0 Z' fill='#ff7a33'/><path d='M0,0 Q-10,-6 -4,-16 Q0,-10 4,-20 Q12,-8 0,0 Z' fill='#ffd166'/></g></g><path d='M-20,-20 L20,20' stroke='#e0565b' stroke-width='7'/></g><rect x='15.0' y='77' width='90' height='30' rx='8' fill='#b8434e'/><text x='60' y='98' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>mustn't</text></svg>",
+   "aciklama": "Yapmak yasak, sakın yapma.",
+   "ek": "Okunuşu {{mustn't}}: Ortadaki {{t}} duyulmaz. (kitap dışı bilgi)",
+   "akilda": "yapmak yasak",
+   "ornek": "Why mustn't we destroy rainforests?",
+   "ornekTr": "Yağmur ormanlarını neden yok etmemeliyiz? (s. 156)",
+   "soru": {
+    "soru": "Tabelada “Çiçekleri koparmak yasak” yazıyor. İngilizcesi hangisi?",
+    "secenekler": [
+     "You mustn't pick the flowers.",
+     "You must pick the flowers.",
+     "You should pick the flowers."
+    ],
+    "dogru": 0,
+    "ipucu": "Tabela izin vermiyor. Olumsuz cümleyi ara.",
+    "aciklama": "{{mustn't}}: yasak. (s. 156; cümle bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "have to",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12.0' y='23' width='96' height='30' rx='8' fill='#7a5ce0'/><text x='60' y='44' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>have to</text><g transform='translate(60 98) scale(0.5)'><rect x='-28' y='-70' width='56' height='70' rx='5' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><rect x='-10' y='-75' width='20' height='9' rx='3' fill='#9aa4b8' stroke='#1b2340' stroke-width='1.6'/><rect x='-21' y='-60' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-56 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/><path d='M-20,-56 l3,4 l7,-9' stroke='#2f9e6e' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='-21' y='-46' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-42 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/><rect x='-21' y='-32' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-28 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>zorunda</text></svg>",
+   "aciklama": "Zorunda olmak. Bir işi yapmak gerekir.",
+   "ek": "{{he, she, it}} ile {{has to}} deriz. (kitap dışı bilgi)",
+   "akilda": "zorunda olmak",
+   "ornek": "What do we have to do for our environment?",
+   "ornekTr": "Çevremiz için ne yapmak zorundayız? (s. 154)",
+   "formul": [
+    [
+     {
+      "t": "We",
+      "r": "ozne",
+      "alt": "kim"
+     },
+     {
+      "t": "have to",
+      "r": "yard",
+      "alt": "zorunda"
+     },
+     {
+      "t": "recycle",
+      "r": "fiil",
+      "alt": "yalın"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "{{My sister ____ get up at six every day.}} Hangisi gelir?",
+    "secenekler": [
+     "have to",
+     "has to",
+     "having to"
+    ],
+    "dogru": 1,
+    "ipucu": "{{My sister}} yerine {{she}} koy. Hangi biçim gelir?",
+    "aciklama": "{{She has to get up.}} Kalkmak zorunda. (s. 156; cümle bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Because …",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60' y='34' text-anchor='middle' fill='#ffd166' font-size='19' font-weight='700'>Why …?</text><path d='M60,42 L60.0,50.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M60,56 L54.7,46.3 L65.3,46.3 Z' fill='#ffd166'/><rect x='8.0' y='55' width='104' height='30' rx='8' fill='#b8434e'/><text x='60' y='76' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>Because …</text><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>çünkü</text></svg>",
+   "aciklama": "Nedenini söyler: çünkü. {{Why}} sorusunun cevabı böyle başlayabilir.",
+   "ek": "Arkasından özne ve fiil gelir.",
+   "akilda": "çünkü",
+   "ornek": "Because it doesn't pollute the environment.",
+   "ornekTr": "Çünkü çevreyi kirletmez. (s. 156)",
+   "soru": {
+    "soru": "{{Why should we save water? ____ every living thing needs it.}} Hangisi gelir?",
+    "secenekler": [
+     "So",
+     "To",
+     "Because"
+    ],
+    "dogru": 2,
+    "ipucu": "Soru {{Why}} ile başlıyor. Cevap nedeni söyleyecek.",
+    "aciklama": "{{Because every living thing needs it.}} Çünkü her canlının ona ihtiyacı var. (s. 156; cümle bizim)"
+   },
+   "renk": "#c2487f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "protect",
+   "tr": "korumak"
+  },
+  {
+   "en": "pollute",
+   "tr": "kirletmek"
+  },
+  {
+   "en": "take action",
+   "tr": "harekete geçmek"
+  },
+  {
+   "en": "responsible",
+   "tr": "sorumlu"
+  },
+  {
+   "en": "destroy",
+   "tr": "yok etmek"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "I think we should plant more trees.",
+   "tr": "Bence daha çok ağaç dikmeliyiz. (s. 156)"
+  },
+  {
+   "en": "We shouldn't destroy the rainforests.",
+   "tr": "Yağmur ormanlarını yok etmemeliyiz. (s. 165)"
+  },
+  {
+   "en": "What do we have to do for our environment?",
+   "tr": "Çevremiz için ne yapmak zorundayız? (s. 154)"
+  },
+  {
+   "en": "We should buy eco-friendly products.",
+   "tr": "Çevre dostu ürünler almalıyız. (s. 165; kısaltıldı)"
+  },
+  {
+   "en": "How can we stop global warming?",
+   "tr": "Küresel ısınmayı nasıl durdurabiliriz? (s. 168)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{should}} yapmalı · {{shouldn't}} yapmamalı.",
+  "{{must}}: kesinlikle yapmalı.",
+  "{{mustn't}}: yapmak yasak.",
+  "{{have to}}: zorunda olmak.",
+  "{{Because …}} nedeni söyler: çünkü."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "mustn't",
+    "must",
+    "music"
+   ],
+   "dogru": 0,
+   "ipucu": "Kelimenin son seslerini dinle.",
+   "aciklama": "Duyduğun kelime {{mustn't}}: yapmak yasak.",
+   "kavram": "mustn't",
+   "dinle": "mustn't"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "We have to save water.",
+    "We have to save energy.",
+    "We have to save paper."
+   ],
+   "dogru": 1,
+   "ipucu": "Cümlenin son kelimesini dinle.",
+   "aciklama": "Duyduğun cümle {{We have to save energy.}} Enerji tasarrufu yapmak zorundayız. (cümle bizim)",
+   "kavram": "have to",
+   "dinle": "We have to save energy."
+  },
+  {
+   "soru": "{{Wild animals are in danger. We ____ hunt them. It's against the law.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "should",
+    "must",
+    "mustn't"
+   ],
+   "dogru": 2,
+   "ipucu": "{{hunt}}, avlamak. {{against the law}}, kanuna aykırı demek.",
+   "aciklama": "Avlamak yasak: {{mustn't hunt}}. (s. 164; cümle bizim)",
+   "kavram": "mustn't"
+  },
+  {
+   "soru": "{{Mert ____ take out the rubbish every evening.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "has to",
+    "have to",
+    "must to"
+   ],
+   "dogru": 0,
+   "ipucu": "{{Mert}} yerine {{he}} koyup düşün.",
+   "aciklama": "{{He has to take out the rubbish.}} (s. 156; cümle bizim)",
+   "kavram": "have to"
+  },
+  {
+   "soru": "{{It's only five minutes to school. You ____ walk. It's good for you.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "shouldn't",
+    "should",
+    "mustn't"
+   ],
+   "dogru": 1,
+   "ipucu": "Yürümek ona iyi gelecek. Konuşan kişi bunu istiyor mu?",
+   "aciklama": "Öneri: {{You should walk.}} (s. 156; cümle bizim)",
+   "kavram": "should"
+  },
+  {
+   "soru": "{{I always turn off the lights ____ I don't want to waste energy.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "so",
+    "to",
+    "because"
+   ],
+   "dogru": 2,
+   "ipucu": "Boşluktan sonrası ışığı kapatmanın nedeni mi, sonucu mu?",
+   "aciklama": "Nedeni söylüyor: {{because}}. (s. 156; cümle bizim)",
+   "kavram": "Because …"
+  },
+  {
+   "soru": "Sınıfta ne yapmak yasak?",
+   "secenekler": [
+    "yere kâğıt atmak",
+    "pencereleri kapatmak",
+    "kâğıt kullanmak"
+   ],
+   "dogru": 0,
+   "ipucu": "İki kural var: biri “yap”, biri “yapma” diyor.",
+   "aciklama": "{{We mustn't throw paper on the floor.}} Yere kâğıt atmak yasak. (metin bizim)",
+   "kavram": "mustn't",
+   "metinBaslik": "Our Green Class",
+   "metin": [
+    "{{Our class has got some rules.}}",
+    "{{We must close the windows at four o'clock.}}",
+    "{{We mustn't throw paper on the floor.}}",
+    "{{Our teacher likes our rules.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Yasak bildiren kelime hangisiydi? Onu ara.",
+   "serit": "Sınıfta yasak olan şey",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Yapılması gerekeni değil, yasak olanı istiyor.",
+     "Anahtar kelime: {{mustn't}}, yasak.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin bunu yasaklıyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "Nil babasına ne öneriyor?",
+   "secenekler": [
+    "otobüse binmesini",
+    "bisiklete binmesini",
+    "evde çalışmasını"
+   ],
+   "dogru": 1,
+   "ipucu": "Tırnak içini oku: {{should}} kelimesinden sonra ne var?",
+   "aciklama": "{{You should ride your bike.}} Bisiklete binmesini öneriyor. (metin bizim)",
+   "kavram": "should",
+   "metinBaslik": "Nil's Idea",
+   "metin": [
+    "{{Nil's dad drives to work every day.}}",
+    "{{His office is two kilometres away.}}",
+    "{{Nil says, “You should ride your bike, Dad.”}}",
+    "{{Her dad smiles.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Nil'in söylediği sözü ara.",
+   "serit": "Nil'in babasına önerisi",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Babanın şimdi yaptığını değil, Nil'in önerisini istiyor.",
+     "Anahtar kelime: {{should}}, -meli.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bunu Nil mi söylüyor?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "mustn't": {
+    "ek": "Okunuşu {{mustn't}}: Ortadaki {{t}} duyulmaz.",
+    "ornekTr": "Yağmur ormanlarını neden yok etmemeliyiz?",
+    "ara": {
+     "yer": "a",
+     "soru": "Yasağı hangi cümle söylüyor? Dokun.",
+     "cumle": "{You can sit on the grass.} {You must close the gate.} {+You mustn't feed the animals.}"
+    }
+   },
+   "have to": {
+    "ek": "{{he, she, it}} ile {{has to}} deriz.",
+    "ornekTr": "Çevremiz için ne yapmak zorundayız?"
+   },
+   "should": {
+    "ornekTr": "Bence daha çok ağaç dikmeliyiz.",
+    "ara": {
+     "yer": "a",
+     "soru": "Öneri veren cümle hangisi? Dokun.",
+     "cumle": "{I walked to the park yesterday.} {+You should take a cloth bag with you.} {My bag is blue and white.}"
+    }
+   },
+   "shouldn't": {
+    "ornekTr": "Yağmur ormanlarını yok etmemeliyiz."
+   },
+   "must": {
+    "ornekTr": "Karbon ayak izimizi azaltmak için harekete geçmeliyiz."
+   },
+   "Because …": {
+    "ornekTr": "Çünkü çevreyi kirletmez.",
+    "ara": {
+     "yer": "a",
+     "soru": "Nedeni hangi parça söylüyor? Dokun.",
+     "cumle": "{We planted} {ten trees} {in the garden} {+because we need shade}."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "{{must}}: kesinlikle {yapmalı|yapmamalı}."
+   },
+   {
+    "i": 3,
+    "c": "{{have to}}: {zorunda olmak|izin istemek}."
+   }
+  ]
+ }
+}
