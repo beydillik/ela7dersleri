@@ -241,3 +241,9 @@ Gerekçe: Ela "Hatırla" kartını okumadan geçiyor. Kartın yerini, robotun sa
 - **Yazım:** `Sahne(...).de(söz, git=(x, y) | zip=[…])` Pisi'yi her adımda anlattığı yere sıçratır (yol kendiliğinden çizilir). Her konunun bir bölümünde "Takılırsan önce bunu yaz" cümlesi geçer (puan toplama hedefi). Örnek sorulardaki sayılar kullanılmaz.
 - **Ses:** Matematik'te tarayıcı sesi (Ahmet), ücretsiz. Kayıt: `yazili-izle`, yazılı kaydında `anim[kod]`.
 - **Test:** `python3 araclar/yazili/test_anim.py mat1 '#yazili2' d1y2 [--resim /tmp/an] [--genis 1280]`.
+
+## Teknoloji ve Tasarım 2. dönem (bil2; 31 Aralık 2026'da açıldı)
+- **Plan (Kemal onayladı):** 18 konu, 4 blok: Ü6 Doğadan Tasarıma (4), Ü7 Enerji (5), Ü8 STEAM (4), Ü9 Yapay Zekâ (5). Animasyon yalnız u6k3, u7k2, u9k2; kalanı kartlı. Konu başına 8 Test sorusu. Robot Fikri, tarayıcı sesi.
+- **Kaynak:** ders kitabının bu bölümü elimizde yok. MEB programı (tymm.meb.gov.tr, ünite 1442–1445) + MEB Öğretmen Kılavuzu 2021. `kaynaklar/bil2/uniteN.md` bizim notlarımızdır; `[s. N]` kılavuz sayfasıdır. Ela'ya sayfa atfı gösterilmez, kaynak `kaynakNotu` alanında durur.
+- **Üretim:** `python3 araclar/bil2/u6.py` (konuları yazar, sonra hizli ve izle üreticilerini çalıştırır). Çizimler `araclar/izle/bil2/_doga.py`. Yeni ünite için önce `ders.json`'da `kaynakSayfalar` doldurulur.
+- **Alınmayanlar:** marka adları, köpek balığı mayosu (yasaklandı), sayısal başarımlar, programdaki "1972 Berlin" örneği (olimpiyat Münih'teydi).

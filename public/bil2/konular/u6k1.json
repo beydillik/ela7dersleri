@@ -1,0 +1,266 @@
+{
+ "id": "u6k1",
+ "unite": "6. Ünite: Doğadan Tasarıma",
+ "baslik": "Doğayı Gözlemlemek",
+ "sayfalar": "MEB programı",
+ "giris": "Doğa çok iyi bir tasarımcıdır. Bu konuda doğaya tasarımcı gözüyle bakmayı öğreneceğiz.",
+ "kaynakNotu": "Yapısal, biçimsel ve görsel özellik ayrımı: MEB öğretim programı (https://tymm.meb.gov.tr/teknoloji-tasarim-dersi/unite/1442). Program bu üç terimi tanımlamıyor; kartlardaki açıklamalar terimlerin sadeleştirilmiş anlatımıdır, örnekler bizim. Leonardo da Vinci ve doğadaki tasarımların özellikleri: MEB Teknoloji ve Tasarım Öğretmen Kılavuzu (2021), s. 282–283.",
+ "kavramlar": [
+  {
+   "ad": "Doğadan Esinlenme",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(46 46) scale(0.8)'><path d='M-30,2 L-46,-8 L-42,8 Z' fill='#3d78c9' stroke='#1b2340'/><ellipse cx='-8' cy='0' rx='26' ry='12' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.3'/><circle cx='20' cy='-7' r='10' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.3'/><path d='M29,-9 L41,-5 L29,-2 Z' fill='#ff9f43' stroke='#1b2340'/><circle cx='23' cy='-9' r='1.8' fill='#1b2340'/><path d='M-14,-4 Q-18,-34 -34,-40 Q-6,-42 6,-6 Z' fill='#8fc4ff' stroke='#1b2340' stroke-width='1.3'/></g><path d='M60,60 L63.6,68.5' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M66,74 L57.4,67.2 L67.0,63.0 Z' fill='#ffd166'/><g transform='translate(68 92) scale(0.85)'><path d='M-46,-8 Q-22,-34 0,-10 Q22,-34 46,-8 Q22,-14 0,0 Q-22,-14 -46,-8 Z' fill='#f1ead8' stroke='#8a5a2e' stroke-width='2'/><path d='M0,-10 V20 M-30,-19 L0,8 L30,-19' stroke='#8a5a2e' stroke-width='2.4' fill='none'/><path d='M-10,20 H10' stroke='#8a5a2e' stroke-width='3'/></g></svg>",
+   "aciklama": "Tasarımcı, doğada gördüklerinden yeni fikirler üretir.",
+   "ek": "Leonardo da Vinci kuşların uçuşunu inceledi. Sonra uçan makine çizimleri yaptı.",
+   "akilda": "Doğadan fikir almak",
+   "soru": {
+    "soru": "Leonardo da Vinci uçan makine çizerken neyi inceledi?",
+    "secenekler": [
+     "Balıkları",
+     "Kuşları",
+     "Ağaçları"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Kuşların uçuşunu inceledi, sonra uçan makine çizimleri yaptı."
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Tasarımcı Gözüyle Gözlem",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(54 58) scale(1.25)'><path d='M0,28 Q-30,2 0,-32 Q30,2 0,28 Z' fill='#57c07a' stroke='#1b2340' stroke-width='1.4'/><path d='M0,36 V-24 M0,14 L-11,3 M0,14 L11,3 M0,0 L-10,-10 M0,0 L10,-10 M0,-13 L-6,-20 M0,-13 L6,-20' stroke='#23683f' stroke-width='1.8' fill='none' stroke-linecap='round'/></g><g transform='translate(70 62) scale(1.25)'><circle r='15' fill='#cfe6ff' fill-opacity='.45' stroke='#ffd166' stroke-width='4.5'/><path d='M11,11 L23,23' stroke='#ffd166' stroke-width='7' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Bir canlıya dikkatle bakmak ve fark ettiklerini not etmektir.",
+   "ek": "Tasarımcı yalnız bakıp geçmez. “Bu neden böyle?” diye sorar.",
+   "akilda": "Dikkatle bak, not et",
+   "soru": {
+    "soru": "Tasarımcı gözlem yaparken hangi soruyu sorar?",
+    "secenekler": [
+     "“Bu neden böyle?”",
+     "“Bu kaç para?”",
+     "“Bu kimin?”"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Tasarımcı nedenini merak eder: “Bu neden böyle?”"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Yapısal Özellik",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 60) scale(1)'><path d='M0.0,-17.0 L14.7,-8.5 L14.7,8.5 L0.0,17.0 L-14.7,8.5 L-14.7,-8.5 Z' fill='#f2b134' stroke='#a8661c' stroke-width='2.4'/><path d='M29.4,-17.0 L44.2,-8.5 L44.2,8.5 L29.4,17.0 L14.7,8.5 L14.7,-8.5 Z' fill='#ffd166' stroke='#a8661c' stroke-width='2.4'/><path d='M-29.4,-17.0 L-14.7,-8.5 L-14.7,8.5 L-29.4,17.0 L-44.2,8.5 L-44.2,-8.5 Z' fill='#ffd166' stroke='#a8661c' stroke-width='2.4'/><path d='M14.7,8.5 L29.4,17.0 L29.4,34.0 L14.7,42.5 L-0.0,34.0 L-0.0,17.0 Z' fill='#f2b134' stroke='#a8661c' stroke-width='2.4'/><path d='M-14.7,8.5 L0.0,17.0 L0.0,34.0 L-14.7,42.5 L-29.4,34.0 L-29.4,17.0 Z' fill='#ffd166' stroke='#a8661c' stroke-width='2.4'/><path d='M14.7,-42.5 L29.4,-34.0 L29.4,-17.0 L14.7,-8.5 L-0.0,-17.0 L-0.0,-34.0 Z' fill='#ffd166' stroke='#a8661c' stroke-width='2.4'/><path d='M-14.7,-42.5 L0.0,-34.0 L0.0,-17.0 L-14.7,-8.5 L-29.4,-17.0 L-29.4,-34.0 Z' fill='#f2b134' stroke='#a8661c' stroke-width='2.4'/></g></svg>",
+   "aciklama": "Bir canlının ya da nesnenin nasıl kurulduğunu anlatır.",
+   "ek": "Hangi parçalardan oluşur, parçalar nasıl birleşir? Petekte gözler yan yana birleşir.",
+   "akilda": "Nasıl kurulmuş?",
+   "soru": {
+    "soru": "Yapısal özellik neyi anlatır?",
+    "secenekler": [
+     "Neye benzediğini",
+     "Hangi renkte olduğunu",
+     "Nasıl kurulduğunu"
+    ],
+    "dogru": 2,
+    "ipucu": "Parçaların birleşmesini düşün.",
+    "aciklama": "Yapısal özellik, parçaların nasıl bir araya geldiğini anlatır."
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Biçimsel Özellik",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 62) scale(1.35)'><path d='M-30,18 Q-34,-28 6,-28 Q34,-26 32,2 Q30,24 6,22 Z' fill='#f2c7a0' stroke='#1b2340' stroke-width='1.4'/><path d='M4,20 Q26,18 26,0 Q24,-20 4,-20 Q-16,-18 -14,0 Q-12,12 2,12 Q14,10 13,0 Q11,-9 3,-8 Q-4,-6 -2,1' fill='none' stroke='#b0703a' stroke-width='3' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Dış biçimini anlatır: yuvarlak, uzun, sivri, kıvrımlı gibi.",
+   "ek": "Salyangozun kabuğu sarmaldır.",
+   "akilda": "Biçimi nasıl?",
+   "soru": {
+    "soru": "Salyangoz kabuğunun sarmal olması nasıl bir özelliktir?",
+    "secenekler": [
+     "Biçimsel",
+     "Yapısal",
+     "Görsel"
+    ],
+    "dogru": 0,
+    "ipucu": "Dış biçimini mi, rengini mi anlatıyor?",
+    "aciklama": "Sarmal bir biçimdir. Bu yüzden biçimsel özelliktir."
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Görsel Özellik",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 60) scale(1.35)'><path d='M2,-4 Q14,-34 32,-24 Q38,-6 6,2 Z' fill='#ff9f43' stroke='#1b2340' stroke-width='1.3'/><path d='M4,2 Q30,4 24,22 Q12,28 2,8 Z' fill='#ff9f43' stroke='#1b2340' stroke-width='1.3'/><circle cx='23' cy='-16' r='5' fill='#4f7cff'/><circle cx='17' cy='13' r='3.6' fill='#4f7cff'/><g transform='scale(-1 1)'><path d='M2,-4 Q14,-34 32,-24 Q38,-6 6,2 Z' fill='#ff9f43' stroke='#1b2340' stroke-width='1.3'/><path d='M4,2 Q30,4 24,22 Q12,28 2,8 Z' fill='#ff9f43' stroke='#1b2340' stroke-width='1.3'/><circle cx='23' cy='-16' r='5' fill='#4f7cff'/><circle cx='17' cy='13' r='3.6' fill='#4f7cff'/></g><ellipse rx='3' ry='14' fill='#1b2340'/><path d='M-1,-13 Q-5,-22 -9,-23 M1,-13 Q5,-22 9,-23' stroke='#c9d3f2' stroke-width='1.6' fill='none'/></g></svg>",
+   "aciklama": "Gözle fark edilen renk, desen ve dokudur.",
+   "ek": "Kelebeğin kanadındaki benekler buna örnektir.",
+   "akilda": "Renk, desen, doku",
+   "soru": {
+    "soru": "Hangisi görsel özelliktir?",
+    "secenekler": [
+     "Kelebeğin uçması",
+     "Kelebeğin kanadındaki benekler",
+     "Kelebeğin bacak sayısı"
+    ],
+    "dogru": 1,
+    "ipucu": "Renk ve deseni düşün.",
+    "aciklama": "Benek bir desendir. Desen, görsel özelliktir."
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "Doğanın Tutumluluğu",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(40 52) scale(0.95)'><path d='M0,28 Q-30,2 0,-32 Q30,2 0,28 Z' fill='#8fe0b0' stroke='#1b2340' stroke-width='1.4'/><path d='M0,36 V-24 M0,14 L-11,3 M0,14 L11,3 M0,0 L-10,-10 M0,0 L10,-10 M0,-13 L-6,-20 M0,-13 L6,-20' stroke='#23683f' stroke-width='1.8' fill='none' stroke-linecap='round'/></g><g transform='translate(84 74) scale(1.1)'><path d='M-6,-10 Q-6,-16 -11,-21 Q-16,-38 0,-40 Q16,-38 11,-21 Q6,-16 6,-10 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.2'/><rect x='-6' y='-10' width='12' height='9' rx='2' fill='#9aa4b8' stroke='#1b2340'/><path d='M-4,-23 L0,-17 L4,-23' stroke='#a97c00' stroke-width='1.6' fill='none'/></g><path d='M24,96 L90.0,96.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M96,96 L86.3,101.3 L86.3,90.7 Z' fill='#ffd166'/></svg>",
+   "aciklama": "Doğadaki tasarımlar az malzeme ve az enerjiyle çok iş yapar.",
+   "ek": "Doğada atık da işe yarar: Dökülen yaprak toprağa karışır.",
+   "akilda": "Az malzeme, çok iş",
+   "soru": {
+    "soru": "Doğadaki tasarımlar neyi az kullanır?",
+    "secenekler": [
+     "Rengi ve deseni",
+     "Biçimi ve sesi",
+     "Malzemeyi ve enerjiyi"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Doğa az malzeme ve az enerjiyle çok iş yapar."
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "akildaKalsin": [
+  "Doğa, tasarımcıya yeni fikirler verir.",
+  "Gözlem: dikkatle bakmak ve not etmek.",
+  "Yapısal özellik nasıl kurulduğunu, biçimsel özellik dış biçimini anlatır.",
+  "Görsel özellik: renk, desen ve doku.",
+  "Doğa, az malzemeyle çok iş yapar."
+ ],
+ "sorular": [
+  {
+   "soru": "Ada, yusufçuğun kanadını izleyip yeni bir pervane çizdi. Ada ne yaptı?",
+   "secenekler": [
+    "Hazır bir ürünü kopyaladı",
+    "Doğadan esinlendi",
+    "Eski bir pervaneyi onardı"
+   ],
+   "dogru": 1,
+   "ipucu": "Fikri nereden aldığını bul.",
+   "aciklama": "Ada, fikrini bir canlıdan aldı. Yani doğadan esinlendi.",
+   "kavram": "Doğadan Esinlenme"
+  },
+  {
+   "soru": "Hangisi tasarımcı gözüyle gözlemdir?",
+   "secenekler": [
+    "Parkta koşup top oynamak",
+    "Ağaca bakmadan yanından geçmek",
+    "Çam kozalağını inceleyip çizmek"
+   ],
+   "dogru": 2,
+   "ipucu": "Dikkatle bakıp not alanı ara.",
+   "aciklama": "Kozalağı inceleyip çizmek, fark ettiklerini kaydetmektir.",
+   "kavram": "Tasarımcı Gözüyle Gözlem"
+  },
+  {
+   "soru": "Mert defterine “Yuva, birbirine geçmiş ince dallardan oluşuyor.” yazdı. Hangi özelliği anlattı?",
+   "secenekler": [
+    "Yapısal",
+    "Görsel",
+    "Biçimsel"
+   ],
+   "dogru": 0,
+   "ipucu": "Parçaları mı, rengi mi, biçimi mi anlatıyor?",
+   "aciklama": "Dalların birbirine geçmesi, yuvanın nasıl kurulduğunu anlatır.",
+   "kavram": "Yapısal Özellik"
+  },
+  {
+   "soru": "Hangi not biçimsel özelliktir?",
+   "secenekler": [
+    "“Tüyleri yeşil ve parlak.”",
+    "“Gagası uzun ve sivri.”",
+    "“Üç parçadan oluşuyor.”"
+   ],
+   "dogru": 1,
+   "ipucu": "Dış biçimi anlatan notu ara.",
+   "aciklama": "Uzun ve sivri sözleri gaganın biçimini anlatır.",
+   "kavram": "Biçimsel Özellik"
+  },
+  {
+   "soru": "Defne, zebradaki siyah beyaz çizgileri not etti. Bu hangi özelliktir?",
+   "secenekler": [
+    "Yapısal",
+    "Biçimsel",
+    "Görsel"
+   ],
+   "dogru": 2,
+   "ipucu": "Çizgiler bir desendir.",
+   "aciklama": "Desen gözle fark edilir. Bu, görsel özelliktir.",
+   "kavram": "Görsel Özellik"
+  },
+  {
+   "soru": "Hangi masa doğanın tutumluluğuna daha uygundur?",
+   "secenekler": [
+    "Az tahtayla yapılan sağlam masa",
+    "Çok tahtayla yapılan ağır masa",
+    "Bir kez kullanılıp atılan masa"
+   ],
+   "dogru": 0,
+   "ipucu": "Az malzemeyle çok iş yapanı ara.",
+   "aciklama": "Doğa gibi: az malzeme, çok iş.",
+   "kavram": "Doğanın Tutumluluğu"
+  },
+  {
+   "soru": "Aynı çiçek için üç not yazıldı. Hangisi görsel özelliği anlatır?",
+   "secenekler": [
+    "Yaprakları sapa dizilmiş",
+    "Taç yaprakları huni biçiminde",
+    "Yaprağında mor lekeler var"
+   ],
+   "dogru": 2,
+   "ipucu": "Renk, desen ya da dokuyu ara.",
+   "aciklama": "Mor leke hem renktir hem desendir.",
+   "kavram": "Görsel Özellik"
+  },
+  {
+   "soru": "İyi bir gözlemden sonra tasarımcının elinde ne olur?",
+   "secenekler": [
+    "Bitmiş bir ürün",
+    "Notlar ve çizimler",
+    "Yalnız bir tahmin"
+   ],
+   "dogru": 1,
+   "ipucu": "Gözlemde fark edilenler ne yapılır?",
+   "aciklama": "Tasarımcı fark ettiklerini yazar ve çizer.",
+   "kavram": "Tasarımcı Gözüyle Gözlem"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Tasarımcı Gözüyle Gözlem": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim gözlem yapıyor? Dokun.",
+     "cumle": "{Yaman, çiçeğin yanından koşarak geçti.} {+Asel, karıncanın yolunu izleyip defterine çizdi.} {Kerem, ağacın altında uyudu.}"
+    }
+   },
+   "Biçimsel Özellik": {
+    "ara": {
+     "yer": "e",
+     "soru": "Dış biçimi anlatan hangisi? Dokun.",
+     "cumle": "Taş {gri}, {+yumurta gibi oval} ve {çok ağır}."
+    }
+   },
+   "Görsel Özellik": {
+    "ara": {
+     "yer": "e",
+     "soru": "Göze çarpan deseni kim söyledi? Dokun.",
+     "cumle": "Atlas “{Kuyruğu uzun.}”, Mira “{+Sırtı puantiyeli.}”, Kaan “{Dört ayağı var.}” dedi."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Doğa, tasarımcıya yeni {fikirler|kurallar} verir."
+   },
+   {
+    "i": 4,
+    "c": "Doğa, {az|çok} malzemeyle çok iş yapar."
+   }
+  ]
+ }
+}

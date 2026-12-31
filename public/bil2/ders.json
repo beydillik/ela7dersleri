@@ -1,0 +1,205 @@
+{
+ "kod": "bil2",
+ "ders": "Teknoloji ve Tasarım",
+ "sinif": "7. Sınıf",
+ "donem": "2. Dönem",
+ "animasyon": true,
+ "gorunum": "hizli",
+ "okuPilot": true,
+ "kaynak": "MEB Teknoloji ve Tasarım öğretim programı ve MEB Öğretmen Kılavuzu (2021) notları",
+ "olumsuzVurgu": true,
+ "tema": {
+  "ad": "bil",
+  "desen": "cizim",
+  "font": "Quicksand:wght@400;500;600;700"
+ },
+ "bot": {
+  "ad": "Fikri",
+  "dugme": "Fikri'ye sor",
+  "svg": "<svg viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Fikri'><circle cx='32' cy='32' r='32' fill='#1d3f74'/><path d='M0 40h64M0 50h64M12 0v64M24 0v64M36 0v64M48 0v64M0 16h64M0 28h64' stroke='#ffffff' stroke-opacity='.08' stroke-width='1'/><ellipse cx='47' cy='50' rx='8' ry='12' transform='rotate(35 47 50)' fill='#6b4428'/><path d='M42 43l9 13M46 41l8 11M40 47l14-4M42 52l12-4' stroke='#4a2e1a' stroke-width='1' stroke-opacity='.7'/><ellipse cx='30' cy='45' rx='14' ry='13' fill='#a8703f'/><ellipse cx='30' cy='48' rx='8' ry='8' fill='#d9ad7c'/><circle cx='30' cy='25' r='13' fill='#a8703f'/><circle cx='19' cy='15' r='3.6' fill='#a8703f'/><circle cx='41' cy='15' r='3.6' fill='#a8703f'/><circle cx='19' cy='15' r='1.6' fill='#6b4428'/><circle cx='41' cy='15' r='1.6' fill='#6b4428'/><ellipse cx='30' cy='30' rx='7.5' ry='5.5' fill='#d9ad7c'/><circle cx='25' cy='22' r='2' fill='#1b2340'/><circle cx='35' cy='22' r='2' fill='#1b2340'/><circle cx='25.7' cy='21.3' r='.6' fill='#fff'/><circle cx='35.7' cy='21.3' r='.6' fill='#fff'/><ellipse cx='30' cy='27.5' rx='2.4' ry='1.6' fill='#3a2414'/><rect x='28' y='31' width='4' height='4.5' rx='.8' fill='#fffaf0' stroke='#c9b28f' stroke-width='.5'/><path d='M30 31v4.5' stroke='#c9b28f' stroke-width='.5'/><path d='M12 51l12-17v17z' fill='none' stroke='#f2c14e' stroke-width='2.2' stroke-linejoin='round'/><path d='M15 51v-2.5M18 51v-2.5M21 51v-2.5' stroke='#f2c14e' stroke-width='1'/><ellipse cx='22' cy='44' rx='3.6' ry='3' fill='#8a5a32'/><ellipse cx='38' cy='44' rx='3.6' ry='3' fill='#8a5a32'/></svg>",
+  "karsilama": "Merhaba! Ben Fikri, Teknoloji ve Tasarım robotuyum. Kunduzlar doğanın mühendisidir; ben de tasarlamayı çok severim. Şu an \"{konu}\" konusundayız. Ne merak ediyorsun?",
+  "oneriler": [
+   "Bu konuyu bana kısaca anlat",
+   "Doğadan bir örnek verir misin?",
+   "Bana kolay bir soru sor",
+   "Hangi kavramlar önemli?"
+  ],
+  "ekTalimat": "Bu bir Teknoloji ve Tasarım dersi. Bağlamdaki sayfalar Ela'nın ders kitabı değil, MEB öğretmen kılavuzu ile öğretim programından çıkarılmış notlardır; Ela'ya sayfa numarası söyleme ve 'kitabında yazıyor' deme. Tanım ve terimlerde konu dosyasındaki anlatıma sadık kal. Örnekleri doğadan, evden, okuldan ve sokaktan ver. Marka ya da satın alınacak ürün önerme. Bilmediğin güncel bilgi, sayı ya da tarih uydurma. Tehlikeli araç-gereç (kesici, delici, yanıcı) kullanımında her zaman öğretmen gözetimini hatırlat. En fazla 4 kısa, numaralı adım yaz. Yanlış cevapta nedenini nazikçe göster ve tekrar denemesini iste."
+ },
+ "uniteler": [
+  {
+   "ad": "6. Ünite: Doğadan Tasarıma",
+   "no": 6,
+   "konular": [
+    {
+     "id": "u6k1",
+     "baslik": "Doğayı Gözlemlemek",
+     "sayfalar": "MEB programı",
+     "kaynakSayfalar": [
+      [
+       282,
+       283
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u6k2",
+     "baslik": "Biyofili, Biyomimikri, Biyomorfizm",
+     "sayfalar": "MEB programı",
+     "kaynakSayfalar": [
+      [
+       282,
+       282
+      ],
+      [
+       287,
+       288
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u6k3",
+     "baslik": "Doğadan Esinlenen Tasarımlar",
+     "sayfalar": "MEB programı",
+     "kaynakSayfalar": [
+      [
+       287,
+       293
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u6k4",
+     "baslik": "Doğadan Çözüme",
+     "sayfalar": "MEB programı",
+     "kaynakSayfalar": [
+      [
+       287,
+       289
+      ]
+     ],
+     "hazir": true
+    }
+   ]
+  },
+  {
+   "ad": "7. Ünite: Enerjinin Dönüşümü ve Tasarım",
+   "no": 7,
+   "konular": [
+    {
+     "id": "u7k1",
+     "baslik": "Enerji ve Türleri",
+     "sayfalar": "MEB programı",
+     "kaynakSayfalar": [],
+     "hazir": false
+    },
+    {
+     "id": "u7k2",
+     "baslik": "Enerji Dönüşümü ve Korunumu",
+     "sayfalar": "MEB programı",
+     "kaynakSayfalar": [],
+     "hazir": false
+    },
+    {
+     "id": "u7k3",
+     "baslik": "Yenilenebilir Enerji Kaynakları",
+     "sayfalar": "MEB programı",
+     "kaynakSayfalar": [],
+     "hazir": false
+    },
+    {
+     "id": "u7k4",
+     "baslik": "Yenilenemez Kaynaklar ve Küresel Isınma",
+     "sayfalar": "MEB programı",
+     "kaynakSayfalar": [],
+     "hazir": false
+    },
+    {
+     "id": "u7k5",
+     "baslik": "Yenilenebilir Enerjiyle Tasarlamak",
+     "sayfalar": "MEB programı",
+     "kaynakSayfalar": [],
+     "hazir": false
+    }
+   ]
+  },
+  {
+   "ad": "8. Ünite: Bütünleşik Öğrenme: STEAM",
+   "no": 8,
+   "konular": [
+    {
+     "id": "u8k1",
+     "baslik": "STEAM'in Beş Alanı",
+     "sayfalar": "MEB programı",
+     "kaynakSayfalar": [],
+     "hazir": false
+    },
+    {
+     "id": "u8k2",
+     "baslik": "Alanlar Birlikte Çalışınca",
+     "sayfalar": "MEB programı",
+     "kaynakSayfalar": [],
+     "hazir": false
+    },
+    {
+     "id": "u8k3",
+     "baslik": "Proje Türleri ve Düşünme Biçimleri",
+     "sayfalar": "MEB programı",
+     "kaynakSayfalar": [],
+     "hazir": false
+    },
+    {
+     "id": "u8k4",
+     "baslik": "STEAM ile Problem Çözmek",
+     "sayfalar": "MEB programı",
+     "kaynakSayfalar": [],
+     "hazir": false
+    }
+   ]
+  },
+  {
+   "ad": "9. Ünite: Yapay Zekâ ve Akıllı Ürünler",
+   "no": 9,
+   "konular": [
+    {
+     "id": "u9k1",
+     "baslik": "Yapay Zekâ Nerede Karşımıza Çıkar?",
+     "sayfalar": "MEB programı",
+     "kaynakSayfalar": [],
+     "hazir": false
+    },
+    {
+     "id": "u9k2",
+     "baslik": "Yapay Zekâ Nasıl Öğrenir?",
+     "sayfalar": "MEB programı",
+     "kaynakSayfalar": [],
+     "hazir": false
+    },
+    {
+     "id": "u9k3",
+     "baslik": "İstem Yazmak",
+     "sayfalar": "MEB programı",
+     "kaynakSayfalar": [],
+     "hazir": false
+    },
+    {
+     "id": "u9k4",
+     "baslik": "Hata, Ön Yargı ve Mahremiyet",
+     "sayfalar": "MEB programı",
+     "kaynakSayfalar": [],
+     "hazir": false
+    },
+    {
+     "id": "u9k5",
+     "baslik": "Akıllı Ürünler ve Tasarım",
+     "sayfalar": "MEB programı",
+     "kaynakSayfalar": [],
+     "hazir": false
+    }
+   ]
+  }
+ ]
+}

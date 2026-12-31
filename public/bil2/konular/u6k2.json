@@ -1,0 +1,266 @@
+{
+ "id": "u6k2",
+ "unite": "6. Ünite: Doğadan Tasarıma",
+ "baslik": "Biyofili, Biyomimikri, Biyomorfizm",
+ "sayfalar": "MEB programı",
+ "giris": "Doğa ile tasarım arasındaki bağı anlatan kelimeler var. Biraz uzunlar ama anlamları kolay.",
+ "kaynakNotu": "Kavramlar programda geçer: MEB öğretim programı (https://tymm.meb.gov.tr/teknoloji-tasarim-dersi/unite/1442). Biyotaklit: MEB Teknoloji ve Tasarım Öğretmen Kılavuzu (2021), s. 282, 287–288. Biyofili tanımı: Sarıca, idil dergisi 111, 2023 (https://idildergisi.com/makale/pdf/1697023565.pdf). Biyomimikrinin kopyalamak olmadığı ve biyomorfik tasarım: Öner ve Satıcı, 2024 (https://dergipark.org.tr/en/download/article-file/3869154). Tanımlar sadeleştirildi. “Bio, biyo: yaşam” kökü kılavuzdaki Latince bios (hayat) açıklamasındandır. Disiplinler arası yaklaşım ve özgünlük: sadeleştirilmiş genel anlatım.",
+ "kavramlar": [
+  {
+   "ad": "Biyofili",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 38) scale(1.15)'><path d='M0,16 Q-26,-2 -18,-16 Q-8,-26 0,-12 Q8,-26 18,-16 Q26,-2 0,16 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1.4'/></g><g transform='translate(60 82) scale(0.85)'><path d='M0,28 Q-30,2 0,-32 Q30,2 0,28 Z' fill='#57c07a' stroke='#1b2340' stroke-width='1.4'/><path d='M0,36 V-24 M0,14 L-11,3 M0,14 L11,3 M0,0 L-10,-10 M0,0 L10,-10 M0,-13 L-6,-20 M0,-13 L6,-20' stroke='#23683f' stroke-width='1.8' fill='none' stroke-linecap='round'/></g></svg>",
+   "aciklama": "İnsanın doğaya ve canlılara duyduğu sevgi ve yakınlıktır.",
+   "ek": "Ormanda yürüyünce mutlu olmak gibi. “Biyo” yaşam demektir.",
+   "akilda": "Doğa sevgisi",
+   "soru": {
+    "soru": "Biyofili hangisidir?",
+    "secenekler": [
+     "Doğadan korkmak",
+     "Doğaya sevgi duymak",
+     "Doğayı ölçmek"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Biyofili, doğaya ve canlılara duyulan sevgi ve yakınlıktır."
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Biyotaklit",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(32 60) scale(0.85)'><path d='M0,28 Q-30,2 0,-32 Q30,2 0,28 Z' fill='#57c07a' stroke='#1b2340' stroke-width='1.4'/><path d='M0,36 V-24 M0,14 L-11,3 M0,14 L11,3 M0,0 L-10,-10 M0,0 L10,-10 M0,-13 L-6,-20 M0,-13 L6,-20' stroke='#23683f' stroke-width='1.8' fill='none' stroke-linecap='round'/></g><path d='M50,60 L64.0,60.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M70,60 L60.3,65.3 L60.3,54.7 Z' fill='#ffd166'/><g transform='translate(92 60) scale(1)'><rect x='-3.6' y='-23.8' width='7.2' height='9.0' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(0)'/><rect x='-3.6' y='-23.8' width='7.2' height='9.0' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(45)'/><rect x='-3.6' y='-23.8' width='7.2' height='9.0' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(90)'/><rect x='-3.6' y='-23.8' width='7.2' height='9.0' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(135)'/><rect x='-3.6' y='-23.8' width='7.2' height='9.0' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(180)'/><rect x='-3.6' y='-23.8' width='7.2' height='9.0' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(225)'/><rect x='-3.6' y='-23.8' width='7.2' height='9.0' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(270)'/><rect x='-3.6' y='-23.8' width='7.2' height='9.0' fill='#9fb4d8' stroke='#1b2340' stroke-width='.8' transform='rotate(315)'/><circle r='18' fill='#9fb4d8' stroke='#1b2340' stroke-width='1.2'/><circle r='7.2' fill='#1b2340'/></g></svg>",
+   "aciklama": "Doğadaki canlıları inceleyip onların çözümünü taklit etmektir.",
+   "ek": "Amaç, insanların işine yarayan araç ve malzeme geliştirmektir.",
+   "akilda": "Doğanın çözümünü taklit et",
+   "soru": {
+    "soru": "Biyotaklitte ne taklit edilir?",
+    "secenekler": [
+     "Doğanın çözümü",
+     "Başka bir ürün",
+     "Ünlü bir ressam"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Biyotaklit, doğanın bulduğu çözümü taklit eder."
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Biyomimikri",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(40 44) scale(1.2)'><circle r='15' fill='#cfe6ff' fill-opacity='.45' stroke='#ffd166' stroke-width='4.5'/><path d='M11,11 L23,23' stroke='#ffd166' stroke-width='7' stroke-linecap='round'/></g><g transform='translate(38 44) scale(0.4)'><path d='M0,28 Q-30,2 0,-32 Q30,2 0,28 Z' fill='#8fe0b0' stroke='#1b2340' stroke-width='1.4'/><path d='M0,36 V-24 M0,14 L-11,3 M0,14 L11,3 M0,0 L-10,-10 M0,0 L10,-10 M0,-13 L-6,-20 M0,-13 L6,-20' stroke='#23683f' stroke-width='1.8' fill='none' stroke-linecap='round'/></g><g transform='translate(84 88) scale(1.3)'><path d='M-6,-10 Q-6,-16 -11,-21 Q-16,-38 0,-40 Q16,-38 11,-21 Q6,-16 6,-10 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.2'/><rect x='-6' y='-10' width='12' height='9' rx='2' fill='#9aa4b8' stroke='#1b2340'/><path d='M-4,-23 L0,-17 L4,-23' stroke='#a97c00' stroke-width='1.6' fill='none'/></g></svg>",
+   "aciklama": "Biyotaklitin öbür adıdır.",
+   "ek": "Görünüşü kopyalamak yetmez. Canlının işini nasıl yaptığı öğrenilir, sonra bir probleme çözüm bulunur.",
+   "akilda": "Nasıl çalıştığını öğren",
+   "soru": {
+    "soru": "Biyomimikride asıl öğrenilen nedir?",
+    "secenekler": [
+     "Canlının adı",
+     "Canlının rengi",
+     "Canlının işini nasıl yaptığı"
+    ],
+    "dogru": 2,
+    "ipucu": "Görünüş yeter mi?",
+    "aciklama": "Biyomimikri, canlının işini nasıl yaptığını öğrenip çözüme dönüştürür."
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Biyomorfizm",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M56,96 V70' stroke='#8a5a2e' stroke-width='8'/><path d='M34,102 H78' stroke='#8a5a2e' stroke-width='7' stroke-linecap='round'/><g transform='translate(56 50) scale(1.1)'><path d='M0,30 Q-46,8 -30,-14 Q-18,-24 -14,-10 Q-12,-38 0,-40 Q12,-38 14,-10 Q18,-24 30,-14 Q46,8 0,30 Z' fill='#ff9fb2' stroke='#1b2340' stroke-width='1.6'/><path d='M0,28 V-16 M-4,26 L-18,-4 M4,26 L18,-4' stroke='#c2487f' stroke-width='2'/></g></svg>",
+   "aciklama": "Tasarımın görünüşünü doğaya benzetmektir.",
+   "ek": "Çiçek biçimli koltuk gibi. Burada bir problem çözmek şart değildir.",
+   "akilda": "Görünüşü doğaya benzer",
+   "soru": {
+    "soru": "Biyomorfizmde doğaya benzeyen nedir?",
+    "secenekler": [
+     "Tasarımın görünüşü",
+     "Tasarımın fiyatı",
+     "Tasarımın sesi"
+    ],
+    "dogru": 0,
+    "ipucu": "Çiçek biçimli koltuğu düşün.",
+    "aciklama": "Biyomorfizmde tasarımın görünüşü doğaya benzer."
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Disiplinler Arası Yaklaşım",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='46' cy='48' r='27' fill='#57c07a' fill-opacity='.85'/><circle cx='76' cy='48' r='27' fill='#5aa9ff' fill-opacity='.8'/><circle cx='61' cy='76' r='27' fill='#ff9f43' fill-opacity='.8'/><g transform='translate(61 70) scale(0.9)'><path d='M-6,-10 Q-6,-16 -11,-21 Q-16,-38 0,-40 Q16,-38 11,-21 Q6,-16 6,-10 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.2'/><rect x='-6' y='-10' width='12' height='9' rx='2' fill='#9aa4b8' stroke='#1b2340'/><path d='M-4,-23 L0,-17 L4,-23' stroke='#a97c00' stroke-width='1.6' fill='none'/></g></svg>",
+   "aciklama": "Farklı alanların bilgisini bir işte birleştirmektir.",
+   "ek": "Biyolog canlıyı anlatır, mühendis aracı kurar, tasarımcı biçim verir.",
+   "akilda": "Alanlar el ele",
+   "soru": {
+    "soru": "Disiplinler arası çalışmada kimler buluşur?",
+    "secenekler": [
+     "Aynı yaştaki kişiler",
+     "Aynı sokakta oturanlar",
+     "Farklı alanlardan kişiler"
+    ],
+    "dogru": 2,
+    "ipucu": "Biyolog, mühendis ve tasarımcıyı düşün.",
+    "aciklama": "Farklı alanların bilgisi bir işte birleşir."
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "Özgünlük",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='18' y='30' width='24' height='24' rx='5' fill='#8d99b8' stroke='#1b2340'/><rect x='48' y='30' width='24' height='24' rx='5' fill='#8d99b8' stroke='#1b2340'/><rect x='78' y='30' width='24' height='24' rx='5' fill='#8d99b8' stroke='#1b2340'/><rect x='18' y='66' width='24' height='24' rx='5' fill='#8d99b8' stroke='#1b2340'/><rect x='78' y='66' width='24' height='24' rx='5' fill='#8d99b8' stroke='#1b2340'/><g transform='translate(60 78) scale(1)'><path d='M0,-20 L6,-7 L20,-6 L9,4 L13,18 L0,10 L-13,18 L-9,4 L-20,-6 L-6,-7 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.4'/></g></svg>",
+   "aciklama": "Başkasının aynısı olmayan, kendine ait bir fikir ortaya koymaktır.",
+   "ek": "Doğadan esinlenen tasarımcı, kendi yorumunu da katar.",
+   "akilda": "Kendi fikrin",
+   "soru": {
+    "soru": "Özgün tasarım nasıldır?",
+    "secenekler": [
+     "Başkasının aynısıdır",
+     "Kendine ait bir fikir taşır",
+     "Her zaman pahalıdır"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Özgün tasarım, başkasının aynısı değildir."
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "akildaKalsin": [
+  "Biyofili: doğaya duyulan sevgi.",
+  "Biyotaklit ve biyomimikri: doğanın çözümünü taklit etmek.",
+  "Biyomorfizm: tasarımın görünüşünü doğaya benzetmek.",
+  "Disiplinler arası çalışmada farklı alanlar birleşir.",
+  "Özgün tasarım, başkasının aynısı değildir."
+ ],
+ "sorular": [
+  {
+   "soru": "Kuzey, her sabah kuş sesi dinleyince huzur buluyor. Bu duygu hangisine örnektir?",
+   "secenekler": [
+    "Biyofili",
+    "Biyomorfizm",
+    "Biyotaklit"
+   ],
+   "dogru": 0,
+   "ipucu": "Bir duygu mu, bir tasarım mı anlatılıyor?",
+   "aciklama": "Canlılara duyulan yakınlık biyofilidir.",
+   "kavram": "Biyofili"
+  },
+  {
+   "soru": "Bir ekip, su geçirmeyen tüyleri inceleyip yağmurda ıslanmayan bir çanta geliştirdi. Bu hangisidir?",
+   "secenekler": [
+    "Biyofili",
+    "Biyomorfizm",
+    "Biyotaklit"
+   ],
+   "dogru": 2,
+   "ipucu": "Doğanın çözümü mü, görünüşü mü alındı?",
+   "aciklama": "Tüyün çözümü taklit edildi. Bu biyotaklittir.",
+   "kavram": "Biyotaklit"
+  },
+  {
+   "soru": "Yaprak biçimli bir ayna yapıldı. Yaprağın çalışması incelenmedi. Bu hangisidir?",
+   "secenekler": [
+    "Biyomimikri",
+    "Biyomorfizm",
+    "Biyofili"
+   ],
+   "dogru": 1,
+   "ipucu": "Yalnız görünüş mü alınmış?",
+   "aciklama": "Yalnız görünüşü yaprağa benziyor. Bu biyomorfizmdir.",
+   "kavram": "Biyomorfizm"
+  },
+  {
+   "soru": "Biyomimikri ile biyomorfizmin farkı nedir?",
+   "secenekler": [
+    "Biyomimikri hayvanlara, biyomorfizm bitkilere bakar",
+    "Biyomimikri eskidir, biyomorfizm yenidir",
+    "Biyomimikri çözümü, biyomorfizm görünüşü alır"
+   ],
+   "dogru": 2,
+   "ipucu": "Koltuk örneği ile problem çözmeyi karşılaştır.",
+   "aciklama": "Biyomimikri problemi çözer. Biyomorfizm görünüşü benzetir.",
+   "kavram": "Biyomimikri"
+  },
+  {
+   "soru": "Bir robot balık yapılacak. Hangi ekip disiplinler arasıdır?",
+   "secenekler": [
+    "Veteriner, yazılımcı, ressam",
+    "Üç yazılımcı",
+    "Üç veteriner"
+   ],
+   "dogru": 0,
+   "ipucu": "Farklı alanları ara.",
+   "aciklama": "Üç ayrı alan bir arada çalışıyor.",
+   "kavram": "Disiplinler Arası Yaklaşım"
+  },
+  {
+   "soru": "Üç öğrenci kaplumbağayla ilgili bir ödev yaptı. Hangisinin çizimi özgündür?",
+   "secenekler": [
+    "İnternetteki çantanın aynısını çizen",
+    "Kabuktan esinlenip yeni bir kask çizen",
+    "Arkadaşının çizimini kopyalayan"
+   ],
+   "dogru": 1,
+   "ipucu": "Kendi fikrini katanı bul.",
+   "aciklama": "Yeni bir kask fikri, başkasının aynısı değildir.",
+   "kavram": "Özgünlük"
+  },
+  {
+   "soru": "Hangi cümle doğrudur?",
+   "secenekler": [
+    "Biyotaklit, canlıları evde beslemektir.",
+    "Biyotaklit, doğa resmi çizmektir.",
+    "Biyotaklit, doğadan çözüm öğrenmektir."
+   ],
+   "dogru": 2,
+   "ipucu": "Biyotaklitin amacı neydi?",
+   "aciklama": "Biyotaklit, doğanın çözümünü öğrenip kullanmaktır.",
+   "kavram": "Biyotaklit"
+  },
+  {
+   "soru": "“Biyofili” ve “biyotaklit” kelimelerinin ortak parçası ne anlatır?",
+   "secenekler": [
+    "Yaşamı",
+    "Rengi",
+    "Makineyi"
+   ],
+   "dogru": 0,
+   "ipucu": "Biyo ne demekti?",
+   "aciklama": "“Biyo” yaşam demektir.",
+   "kavram": "Biyofili"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Biyofili": {
+    "ara": {
+     "yer": "e",
+     "soru": "Doğaya yakınlık duyan kim? Dokun.",
+     "cumle": "{+Lina, ağaçların arasında gülümsüyor.} {Tuna, yeni telefonunu kuruyor.} {Arda, otobüse yetişiyor.}"
+    }
+   },
+   "Biyomorfizm": {
+    "ara": {
+     "yer": "e",
+     "soru": "Yalnız görünüşü doğadan alan hangisi? Dokun.",
+     "cumle": "Dükkânda {düz bir masa}, {+bulut biçimli bir lamba} ve {kare bir halı} var."
+    }
+   },
+   "Disiplinler Arası Yaklaşım": {
+    "ara": {
+     "yer": "e",
+     "soru": "Farklı alanlar nerede birleşiyor? Dokun.",
+     "cumle": "{İki aşçı çorba pişirdi.} {+Doktor ile yazılımcı birlikte bir saat geliştirdi.} {Üç futbolcu antrenman yaptı.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Biyofili: doğaya duyulan {sevgi|korku}."
+   },
+   {
+    "i": 2,
+    "c": "Biyomorfizm: tasarımın {görünüşünü|fiyatını} doğaya benzetmek."
+   }
+  ]
+ }
+}

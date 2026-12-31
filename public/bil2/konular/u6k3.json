@@ -1,0 +1,213 @@
+{
+ "id": "u6k3",
+ "unite": "6. Ünite: Doğadan Tasarıma",
+ "baslik": "Doğadan Esinlenen Tasarımlar",
+ "sayfalar": "MEB programı",
+ "giris": "Bir tohum, bir kertenkele, bir balık ve bir kuş… Hepsi birer tasarıma fikir verdi. Hikâyelerini izleyelim.",
+ "kaynakNotu": "Dört hikâye ve nilüfer yaprağı: MEB Teknoloji ve Tasarım Öğretmen Kılavuzu (2021), s. 287–293. Cırt cırt, geko ve hızlı tren ayrıca Sarıca, idil dergisi 111, 2023 ile karşılaştırıldı (https://idildergisi.com/makale/pdf/1697023565.pdf). Kılavuzdaki köpek balığı mayoları (2008'den sonra yasaklandı) ve sayısal başarımlar konuya alınmadı. Büyütülmüş çizimler temsilîdir.",
+ "kavramlar": [
+  {
+   "ad": "Pıtrak ve Cırt Cırt",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(38 60) scale(1)'><g transform='rotate(0)'><path d='M0,-13 V-23.25 q0.6,-3.5 3.3,-3.0 q2.5,0.6 2.0,3.7' fill='none' stroke='#5a7a2a' stroke-width='1.8' stroke-linecap='round'/></g><g transform='rotate(30)'><path d='M0,-13 V-23.25 q0.6,-3.5 3.3,-3.0 q2.5,0.6 2.0,3.7' fill='none' stroke='#5a7a2a' stroke-width='1.8' stroke-linecap='round'/></g><g transform='rotate(60)'><path d='M0,-13 V-23.25 q0.6,-3.5 3.3,-3.0 q2.5,0.6 2.0,3.7' fill='none' stroke='#5a7a2a' stroke-width='1.8' stroke-linecap='round'/></g><g transform='rotate(90)'><path d='M0,-13 V-23.25 q0.6,-3.5 3.3,-3.0 q2.5,0.6 2.0,3.7' fill='none' stroke='#5a7a2a' stroke-width='1.8' stroke-linecap='round'/></g><g transform='rotate(120)'><path d='M0,-13 V-23.25 q0.6,-3.5 3.3,-3.0 q2.5,0.6 2.0,3.7' fill='none' stroke='#5a7a2a' stroke-width='1.8' stroke-linecap='round'/></g><g transform='rotate(150)'><path d='M0,-13 V-23.25 q0.6,-3.5 3.3,-3.0 q2.5,0.6 2.0,3.7' fill='none' stroke='#5a7a2a' stroke-width='1.8' stroke-linecap='round'/></g><g transform='rotate(180)'><path d='M0,-13 V-23.25 q0.6,-3.5 3.3,-3.0 q2.5,0.6 2.0,3.7' fill='none' stroke='#5a7a2a' stroke-width='1.8' stroke-linecap='round'/></g><g transform='rotate(210)'><path d='M0,-13 V-23.25 q0.6,-3.5 3.3,-3.0 q2.5,0.6 2.0,3.7' fill='none' stroke='#5a7a2a' stroke-width='1.8' stroke-linecap='round'/></g><g transform='rotate(240)'><path d='M0,-13 V-23.25 q0.6,-3.5 3.3,-3.0 q2.5,0.6 2.0,3.7' fill='none' stroke='#5a7a2a' stroke-width='1.8' stroke-linecap='round'/></g><g transform='rotate(270)'><path d='M0,-13 V-23.25 q0.6,-3.5 3.3,-3.0 q2.5,0.6 2.0,3.7' fill='none' stroke='#5a7a2a' stroke-width='1.8' stroke-linecap='round'/></g><g transform='rotate(300)'><path d='M0,-13 V-23.25 q0.6,-3.5 3.3,-3.0 q2.5,0.6 2.0,3.7' fill='none' stroke='#5a7a2a' stroke-width='1.8' stroke-linecap='round'/></g><g transform='rotate(330)'><path d='M0,-13 V-23.25 q0.6,-3.5 3.3,-3.0 q2.5,0.6 2.0,3.7' fill='none' stroke='#5a7a2a' stroke-width='1.8' stroke-linecap='round'/></g><ellipse rx='15' ry='15' fill='#8aa83a' stroke='#1b2340' stroke-width='1.4'/><path d='M-7.5,-7.5 L7.5,7.5 M-9.0,3.0 L3.0,-9.0' stroke='#6b8428' stroke-width='2'/></g><path d='M62,60 L68.0,60.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M74,60 L64.3,65.3 L64.3,54.7 Z' fill='#ffd166'/><g transform='translate(92 74) scale(0.55)'><path d='M-34,-4 V-34 Q-24,-38 -12,-34 Q-2,-20 22,-18 Q36,-16 36,-4 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1.5'/><rect x='-36' y='-6' width='74' height='7' rx='3' fill='#f4f6fb' stroke='#1b2340'/><path d='M-14,-32 L4,-12 M-4,-26 L14,-9' stroke='#ffd166' stroke-width='7'/></g></svg>",
+   "aciklama": "Pıtrak tohumunun minik çengelleri, cırt cırt bandına fikir verdi.",
+   "ek": "Bandın bir yüzünde kancalar, öbür yüzünde halkalar vardır.",
+   "akilda": "Çengel → kanca",
+   "soru": {
+    "soru": "Pıtrak tohumu tüylere neyle tutunur?",
+    "secenekler": [
+     "Yapışkan suyla",
+     "Minik çengellerle",
+     "Uzun iplerle"
+    ],
+    "dogru": 1,
+    "ipucu": "Mikroskopta görüneni hatırla.",
+    "aciklama": "Pıtrak tohumu minik çengelleriyle tutunur."
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Geko ve Güçlü Bant",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 58) scale(0.85)'><g transform='scale(1 1)'><path d='M8,-18 Q24,-20 30,-32' stroke='#1b2340' stroke-width='9' fill='none' stroke-linecap='round'/><path d='M8,-18 Q24,-20 30,-32' stroke='#7ccf5a' stroke-width='6.5' fill='none' stroke-linecap='round'/><path d='M30,-32 L22,-42 M30,-32 L30,-46 M30,-32 L39,-43 M30,-32 L43,-34' stroke='#7ccf5a' stroke-width='5' stroke-linecap='round'/><circle cx='21' cy='-43' r='4.4' fill='#c8ecb4' stroke='#1b2340'/><circle cx='30' cy='-47' r='4.4' fill='#c8ecb4' stroke='#1b2340'/><circle cx='40' cy='-44' r='4.4' fill='#c8ecb4' stroke='#1b2340'/><circle cx='44' cy='-34' r='4.4' fill='#c8ecb4' stroke='#1b2340'/></g><g transform='scale(1 -1)'><path d='M8,-18 Q24,-20 30,-32' stroke='#1b2340' stroke-width='9' fill='none' stroke-linecap='round'/><path d='M8,-18 Q24,-20 30,-32' stroke='#7ccf5a' stroke-width='6.5' fill='none' stroke-linecap='round'/><path d='M30,-32 L22,-42 M30,-32 L30,-46 M30,-32 L39,-43 M30,-32 L43,-34' stroke='#7ccf5a' stroke-width='5' stroke-linecap='round'/><circle cx='21' cy='-43' r='4.4' fill='#c8ecb4' stroke='#1b2340'/><circle cx='30' cy='-47' r='4.4' fill='#c8ecb4' stroke='#1b2340'/><circle cx='40' cy='-44' r='4.4' fill='#c8ecb4' stroke='#1b2340'/><circle cx='44' cy='-34' r='4.4' fill='#c8ecb4' stroke='#1b2340'/></g><g transform='scale(-1 1)'><path d='M8,-18 Q24,-20 30,-32' stroke='#1b2340' stroke-width='9' fill='none' stroke-linecap='round'/><path d='M8,-18 Q24,-20 30,-32' stroke='#7ccf5a' stroke-width='6.5' fill='none' stroke-linecap='round'/><path d='M30,-32 L22,-42 M30,-32 L30,-46 M30,-32 L39,-43 M30,-32 L43,-34' stroke='#7ccf5a' stroke-width='5' stroke-linecap='round'/><circle cx='21' cy='-43' r='4.4' fill='#c8ecb4' stroke='#1b2340'/><circle cx='30' cy='-47' r='4.4' fill='#c8ecb4' stroke='#1b2340'/><circle cx='40' cy='-44' r='4.4' fill='#c8ecb4' stroke='#1b2340'/><circle cx='44' cy='-34' r='4.4' fill='#c8ecb4' stroke='#1b2340'/></g><g transform='scale(-1 -1)'><path d='M8,-18 Q24,-20 30,-32' stroke='#1b2340' stroke-width='9' fill='none' stroke-linecap='round'/><path d='M8,-18 Q24,-20 30,-32' stroke='#7ccf5a' stroke-width='6.5' fill='none' stroke-linecap='round'/><path d='M30,-32 L22,-42 M30,-32 L30,-46 M30,-32 L39,-43 M30,-32 L43,-34' stroke='#7ccf5a' stroke-width='5' stroke-linecap='round'/><circle cx='21' cy='-43' r='4.4' fill='#c8ecb4' stroke='#1b2340'/><circle cx='30' cy='-47' r='4.4' fill='#c8ecb4' stroke='#1b2340'/><circle cx='40' cy='-44' r='4.4' fill='#c8ecb4' stroke='#1b2340'/><circle cx='44' cy='-34' r='4.4' fill='#c8ecb4' stroke='#1b2340'/></g><path d='M-7,28 Q-2,56 20,66 Q30,68 26,62 Q12,52 7,28 Z' fill='#7ccf5a' stroke='#1b2340' stroke-width='1.4'/><path d='M-9,-28 Q-20,0 -8,28 Q0,36 8,28 Q20,0 9,-28 Z' fill='#7ccf5a' stroke='#1b2340' stroke-width='1.4'/><circle cx='-3' cy='-10' r='2.6' fill='#ff9f43'/><circle cx='4' cy='2' r='2.6' fill='#ff9f43'/><circle cx='-4' cy='14' r='2.6' fill='#ff9f43'/><path d='M0,-58 Q17,-50 12,-34 Q8,-26 0,-26 Q-8,-26 -12,-34 Q-17,-50 0,-58 Z' fill='#7ccf5a' stroke='#1b2340' stroke-width='1.4'/><circle cx='-8' cy='-42' r='3.6' fill='#fff' stroke='#1b2340'/><circle cx='8' cy='-42' r='3.6' fill='#fff' stroke='#1b2340'/><circle cx='-8' cy='-42' r='1.7' fill='#1b2340'/><circle cx='8' cy='-42' r='1.7' fill='#1b2340'/></g></svg>",
+   "aciklama": "Geko, ayaklarının altındaki küçücük kıllarla duvara tutunur.",
+   "ek": "Bu kıllar, güçlü bir yapıştırıcı banda fikir verdi.",
+   "akilda": "Küçücük kıllar",
+   "soru": {
+    "soru": "Geko hangi tasarıma fikir verdi?",
+    "secenekler": [
+     "Hızlı trene",
+     "Su geçirmez giysiye",
+     "Güçlü yapıştırıcı banda"
+    ],
+    "dogru": 2,
+    "ipucu": "Duvara tutunmayı düşün.",
+    "aciklama": "Gekonun ayağındaki kıllar yapıştırıcı banda fikir verdi."
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Köpek Balığı ve Temiz Yüzey",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(58 38) scale(0.46)'><path d='M84,0 L112,-26 L104,2 L114,24 Z' fill='#7f93ad' stroke='#1b2340' stroke-width='1.4'/><path d='M-92,2 Q-60,-30 0,-28 Q60,-24 90,0 Q50,24 0,24 Q-60,24 -92,2 Z' fill='#8fa5c0' stroke='#1b2340' stroke-width='1.6'/><path d='M-90,6 Q-50,24 0,24 Q50,24 86,2 Q30,14 -90,6 Z' fill='#e8eefc'/><circle cx='-62' cy='-6' r='3.4' fill='#1b2340'/><path d='M-40,-10 Q-36,0 -40,9 M-33,-11 Q-29,0 -33,10' stroke='#1b2340' stroke-width='1.6' fill='none'/></g><g transform='translate(62 84) scale(0.9)'><g transform='translate(-31.0 -10.0) scale(1)'><path d='M-12,8 Q-10,-10 0,-14 Q10,-10 12,8 Q6,4 0,12 Q-6,4 -12,8 Z' fill='#a9bdd6' stroke='#1b2340' stroke-width='1.3'/><path d='M0,-12 V9 M-5,-9 V5 M5,-9 V5' stroke='#5c6f8a' stroke-width='1.5'/></g><g transform='translate(-6.0 -10.0) scale(1)'><path d='M-12,8 Q-10,-10 0,-14 Q10,-10 12,8 Q6,4 0,12 Q-6,4 -12,8 Z' fill='#a9bdd6' stroke='#1b2340' stroke-width='1.3'/><path d='M0,-12 V9 M-5,-9 V5 M5,-9 V5' stroke='#5c6f8a' stroke-width='1.5'/></g><g transform='translate(19.0 -10.0) scale(1)'><path d='M-12,8 Q-10,-10 0,-14 Q10,-10 12,8 Q6,4 0,12 Q-6,4 -12,8 Z' fill='#a9bdd6' stroke='#1b2340' stroke-width='1.3'/><path d='M0,-12 V9 M-5,-9 V5 M5,-9 V5' stroke='#5c6f8a' stroke-width='1.5'/></g><g transform='translate(-19.0 10.0) scale(1)'><path d='M-12,8 Q-10,-10 0,-14 Q10,-10 12,8 Q6,4 0,12 Q-6,4 -12,8 Z' fill='#a9bdd6' stroke='#1b2340' stroke-width='1.3'/><path d='M0,-12 V9 M-5,-9 V5 M5,-9 V5' stroke='#5c6f8a' stroke-width='1.5'/></g><g transform='translate(6.0 10.0) scale(1)'><path d='M-12,8 Q-10,-10 0,-14 Q10,-10 12,8 Q6,4 0,12 Q-6,4 -12,8 Z' fill='#a9bdd6' stroke='#1b2340' stroke-width='1.3'/><path d='M0,-12 V9 M-5,-9 V5 M5,-9 V5' stroke='#5c6f8a' stroke-width='1.5'/></g><g transform='translate(31.0 10.0) scale(1)'><path d='M-12,8 Q-10,-10 0,-14 Q10,-10 12,8 Q6,4 0,12 Q-6,4 -12,8 Z' fill='#a9bdd6' stroke='#1b2340' stroke-width='1.3'/><path d='M0,-12 V9 M-5,-9 V5 M5,-9 V5' stroke='#5c6f8a' stroke-width='1.5'/></g></g></svg>",
+   "aciklama": "Köpek balığının derisi, diş gibi minik çıkıntılarla kaplıdır.",
+   "ek": "Bu deride bakteri kolay barınamaz. Hastanelerdeki temiz yüzey kaplamasına örnek oldu.",
+   "akilda": "Çıkıntılı deri",
+   "soru": {
+    "soru": "Köpek balığının derisinde ne vardır?",
+    "secenekler": [
+     "Minik çıkıntılar",
+     "Uzun kıllar",
+     "Kancalar ve halkalar"
+    ],
+    "dogru": 0,
+    "ipucu": "Derinin yakından görünüşünü hatırla.",
+    "aciklama": "Deri, diş gibi minik çıkıntılarla kaplıdır."
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Yalıçapkını ve Hızlı Tren",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(56 42) scale(0.72)'><path d='M-34,-4 L-62,-8 L-60,8 L-34,8 Z' fill='#1f8fc4' stroke='#1b2340' stroke-width='1.3'/><ellipse cx='-14' cy='4' rx='26' ry='13' fill='#ff9f43' stroke='#1b2340' stroke-width='1.3'/><path d='M-40,0 Q-20,-14 10,-10 L6,2 Z' fill='#2aa6dd'/><circle cx='12' cy='0' r='14' fill='#2aa6dd' stroke='#1b2340' stroke-width='1.3'/><path d='M2,6 Q8,14 18,11 L12,4 Z' fill='#fff'/><circle cx='16' cy='-4' r='2.4' fill='#1b2340'/><path d='M-8,-8 Q-30,-46 -62,-38 Q-40,-14 -22,2 Z' fill='#1f8fc4' stroke='#1b2340' stroke-width='1.3'/><path d='M20,-7 L70,3 L20,8 Z' fill='#3d4660' stroke='#1b2340' stroke-width='1.2'/><path d='M22,1 L68,3' stroke='#c9d3f2' stroke-width='1.2'/></g><g transform='translate(48 100) scale(0.82)'><path d='M-34,-44 H-14 Q18,-40 78,-14 Q82,-9 74,-8 H-34 Z' fill='#f4f6fb' stroke='#1b2340' stroke-width='1.5'/><path d='M-34,-19 H56' stroke='#4f7cff' stroke-width='4'/><path d='M-10,-39 Q6,-37 22,-29 H-10 Z' fill='#5aa9ff' stroke='#1b2340'/></g></svg>",
+   "aciklama": "Yalıçapkını suya dalarken neredeyse hiç su sıçratmaz.",
+   "ek": "Tünelde gürültü çıkaran trenin burnu, bu kuşun gagasına benzetildi. Tren daha sessiz oldu, daha az elektrik harcadı.",
+   "akilda": "Gaga → trenin burnu",
+   "soru": {
+    "soru": "Trenin burnu neye benzetildi?",
+    "secenekler": [
+     "Kuşun kanadına",
+     "Kuşun gagasına",
+     "Balığın kuyruğuna"
+    ],
+    "dogru": 1,
+    "ipucu": "Suya önce kuşun neresi girer?",
+    "aciklama": "Trenin burnu, yalıçapkınının gagasına benzetildi."
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Nilüfer ve Kendini Temizleyen Yüzey",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 72) scale(1.05)'><path d='M0,0 L44,-9 A46,17 0 1 0 44,9 Z' fill='#4fae6a' stroke='#1b2340' stroke-width='1.5'/><path d='M0,0 L-40,-4 M0,0 L-24,-12 M0,0 L-26,12 M0,0 L4,-15 M0,0 L6,15' stroke='#2f7a48' stroke-width='1.6'/></g><g transform='translate(46 54) scale(1)'><circle r='11' fill='#bfe6ff' stroke='#1d6fa3' stroke-width='1.4'/><circle cx='-3.3' cy='-3.3' r='3.1' fill='#fff'/></g><g transform='translate(76 62) scale(1)'><circle r='7' fill='#bfe6ff' stroke='#1d6fa3' stroke-width='1.4'/><circle cx='-2.1' cy='-2.1' r='2.0' fill='#fff'/></g><g transform='translate(92 44) scale(1)'><circle r='5' fill='#bfe6ff' stroke='#1d6fa3' stroke-width='1.4'/><circle cx='-1.5' cy='-1.5' r='1.4' fill='#fff'/></g></svg>",
+   "aciklama": "Nilüfer yaprağında su damlası yuvarlanır ve kiri götürür.",
+   "ek": "Yaprağın yüzeyi minik tümseklerle kaplıdır. Kendini temiz tutan yüzeyler buradan esinlendi.",
+   "akilda": "Yuvarlanan damla temizler",
+   "soru": {
+    "soru": "Nilüfer yaprağında kiri ne götürür?",
+    "secenekler": [
+     "Yuvarlanan su damlası",
+     "Esen rüzgâr",
+     "Küçük böcekler"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Damla yuvarlanırken kiri de götürür."
+   },
+   "renk": "#c2487f"
+  }
+ ],
+ "akildaKalsin": [
+  "Pıtrağın çengeli, cırt cırtın kancasına fikir verdi.",
+  "Geko, ayağındaki küçücük kıllarla tutunur.",
+  "Köpek balığının derisi temiz yüzey kaplamasına örnek oldu.",
+  "Hızlı trenin burnu yalıçapkınının gagasına benzer.",
+  "Nilüfer yaprağında damla kiri götürür."
+ ],
+ "sorular": [
+  {
+   "soru": "Mont cebi, küçük kancalar halkalara takılınca kapanıyor. Bu fikir hangi bitkiden geldi?",
+   "secenekler": [
+    "Nilüfer",
+    "Çam",
+    "Pıtrak"
+   ],
+   "dogru": 2,
+   "ipucu": "Çengeli olan bitkiyi hatırla.",
+   "aciklama": "Kanca ve halka fikri, pıtrağın çengellerinden geldi.",
+   "kavram": "Pıtrak ve Cırt Cırt"
+  },
+  {
+   "soru": "Bir robot düz cama tırmanacak. Tasarımcı en çok hangi canlıyı incelemeli?",
+   "secenekler": [
+    "Geko",
+    "Yalıçapkını",
+    "Köpek balığı"
+   ],
+   "dogru": 0,
+   "ipucu": "Duvarda yürüyebileni ara.",
+   "aciklama": "Geko düz yüzeylere tutunur ve tırmanır.",
+   "kavram": "Geko ve Güçlü Bant"
+  },
+  {
+   "soru": "Hastane kapılarına bakterinin zor tutunduğu bir kaplama yapılacak. Hangi canlının derisi örnek olabilir?",
+   "secenekler": [
+    "Kurbağa",
+    "Köpek balığı",
+    "Geko"
+   ],
+   "dogru": 1,
+   "ipucu": "Çıkıntılı deriyi hatırla.",
+   "aciklama": "Köpek balığının derisinde bakteri kolay barınamaz.",
+   "kavram": "Köpek Balığı ve Temiz Yüzey"
+  },
+  {
+   "soru": "Hızlı tren neden yeniden tasarlandı?",
+   "secenekler": [
+    "Tünelde çok gürültü çıkardığı için",
+    "İçinde az koltuk olduğu için",
+    "Rengi beğenilmediği için"
+   ],
+   "dogru": 0,
+   "ipucu": "Tünelden geçerken ne oluyordu?",
+   "aciklama": "Eski tren tünelden geçerken büyük gürültü çıkarıyordu.",
+   "kavram": "Yalıçapkını ve Hızlı Tren"
+  },
+  {
+   "soru": "Yağmur yağınca tozu akıp giden bir dış cephe yapıldı. Hangi fikir kullanıldı?",
+   "secenekler": [
+    "Geko ayağı",
+    "Yalıçapkını gagası",
+    "Nilüfer yaprağı"
+   ],
+   "dogru": 2,
+   "ipucu": "Damlanın kiri götürdüğü örneği ara.",
+   "aciklama": "Nilüfer yaprağında da damla kiri götürür.",
+   "kavram": "Nilüfer ve Kendini Temizleyen Yüzey"
+  },
+  {
+   "soru": "Pıtrak ile gekonun ortak yanı nedir?",
+   "secenekler": [
+    "Suda yüzmeleri",
+    "Bir yere tutunmaları",
+    "Gece parlamaları"
+   ],
+   "dogru": 1,
+   "ipucu": "Çengeller ve kıllar ne işe yarar?",
+   "aciklama": "Pıtrak çengelleriyle, geko kıllarıyla tutunur.",
+   "kavram": "Geko ve Güçlü Bant"
+  },
+  {
+   "soru": "Mucit, köpeğinin tüyündeki tohumu atmadı, inceledi. Bu davranışı neden önemliydi?",
+   "secenekler": [
+    "Köpeği daha hızlı koştuğu için",
+    "Tohumdan bitki yetiştirdiği için",
+    "Tutunmanın sırrını gördüğü için"
+   ],
+   "dogru": 2,
+   "ipucu": "Mikroskopta ne gördü?",
+   "aciklama": "İnceleyince çengelleri gördü ve cırt cırtı tasarladı.",
+   "kavram": "Pıtrak ve Cırt Cırt"
+  },
+  {
+   "soru": "Yeni tren burnu iki iyi sonuç verdi. Biri daha az gürültü. Öbürü hangisi?",
+   "secenekler": [
+    "Daha az elektrik harcaması",
+    "Daha çok yolcu alması",
+    "Daha uzun olması"
+   ],
+   "dogru": 0,
+   "ipucu": "Enerjiyle ilgili sonucu ara.",
+   "aciklama": "Tren daha az elektrik harcadı.",
+   "kavram": "Yalıçapkını ve Hızlı Tren"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
