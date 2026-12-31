@@ -1,6 +1,6 @@
 # Din Kültürü 2. dönem u4k6 — Medine'de Yeni Toplum · İzle verisi (kitap s. 140–142)
 # Kaynak: s. 140 (Medinetü'r-Resul, muhacir, ensar, muahat), s. 141 (Evs ve Hazrec, Medine Sözleşmesi, Mescid-i Nebevi'nin yapımı), s. 142 (Suffe, odalar, mescidin işlevleri).
-# s. 141'deki "Yahudi kabileleri sözleşmeyi ihlal etmişlerdir" cümlesi alınmadı (konunun kazanımı değil; tarafsız dil). Muhacir ve ensar çizilmez: develer ve bohça / evler ve hurmalık. Mahallelerin yeri temsilî.
+# s. 141'deki "Yahudi kabileleri sözleşmeyi ihlal etmişlerdir" cümlesi kitaba uyum için eklendi (Kemal, 1 Ocak 2027); yorumsuz aktarılır. Muhacir ve ensar çizilmez: develer ve bohça / evler ve hurmalık. Mahallelerin yeri temsilî.
 import os, runpy
 globals().update({k: v for k, v in runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "_medine.py")).items() if not k.startswith("__")})
 KAR = sahne("Medine kardeşliği", g("muhacir", koy(deve(), 66, 258, 1.2) + koy(bohca(), 122, 260, 1.05) + koy(bohca("#5a8f6a"), 148, 262, .8), gizli=False, tik=True, alan=(14, 192, 152, 72)) + g("ensar", koy(hurma(), 238, 260, 1.25) + koy(tasev("#f4ecd4", True), 286, 258, 1.15) + koy(tasev("#e8cfa0", True), 346, 252, 1.05), gizli=False, tik=True, alan=(212, 180, 166, 80))
@@ -52,7 +52,8 @@ IZLE = {
             {"s": "Hazreti Muhammed, şehirdeki bütün inanç gruplarıyla yazılı bir anlaşma yaptı. Buna Medine Sözleşmesi denir.", "kapa": ["baris"], "ac": ["sozlesme"], "vurgu": ["sozlesme"], "isaret": "sozlesme"},
             {"s": "Bu sözleşme, şehirde yaşayan herkesin hak ve özgürlüklerini güvence altına aldı.", "ac": ["hak"], "vurgu": ["hak"], "isaret": "evs"},
             {"s": "Medine'ye bir saldırı olursa hepsi savunmada yardımlaşacaktı.", "kapa": ["hak"], "ac": ["sur"], "isaret": None},
-            {"s": "Akılda kalsın: Sözleşmenin asıl amacı, şehrin güvenliğini sağlamaktı.", "kapa": ["sur"], "isaret": "t-bas"}],
+            {"s": "Kitabımıza göre Müslümanlar sözleşmenin bütün şartlarına uydu. Yahudi kabileleri ise sözleşmeyi ihlal etti, yani ona uymadı.", "kapa": ["sur"], "vurgu": ["sozlesme"], "isaret": "sozlesme"},
+            {"s": "Akılda kalsın: Sözleşmenin asıl amacı, şehrin güvenliğini sağlamaktı.", "isaret": "t-bas"}],
          "ozet": [1, 3, 4],
          "ara": {"sonra": 4, "soru": "Ortak kurallar nerede yazıyor? Dokun.", "hedef": "sozlesme", "dokun": ["sozlesme", "evs", "hazrec"], "gizle": ["hak"]},
          "sor": {"soru": "Sözleşme kimlerin haklarını güvence altına aldı?", "secenekler": ["Yalnız Müslümanların", "Şehirde yaşayan herkesin"], "dogru": 1, "ipucu": "Hak ve özgürlüklerden söz eden cümleyi hatırla."}},

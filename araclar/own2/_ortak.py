@@ -18,7 +18,7 @@ def yaz(no, KONU, ders="own2"):   # ders="ing2": tek kitap, konuda "s": [sayfala
     yol = f"{K}/public/{ders}/ders.json"; DJ = json.load(open(yol, encoding="utf-8")); U = next(u for u in DJ["uniteler"] if u["no"] == no)
     for id_, d in KONU.items():
         t = next(k for k in U["konular"] if k["id"] == id_); sb, wb = d.pop("sb", None) or d.pop("s"), d.pop("wb", [])
-        t["sayfalar"] = ("SB s. " if ders == "own2" else "s. ") + ", ".join(map(str, sb)) + (" · WB s. " + ", ".join(map(str, wb)) if wb else ""); t["kaynakSayfalar"] = [[n, n] for n in sb] + [[1000 + n, 1000 + n] for n in wb]; t["hazir"] = True
+        t["sayfalar"] = ("SB s. " if ders == "own2" else "s. ") + ", ".join(map(str, sb)) + (" · WB s. " + ", ".join(map(str, wb)) if wb else ""); t["sayfalar"] = d.pop("sayfalar", None) or t["sayfalar"]; t["kaynakSayfalar"] = [[n, n] for n in sb] + [[1000 + n, 1000 + n] for n in wb]; t["hazir"] = True
         for i, k in enumerate(d["kavramlar"]): k["renk"] = RENK[i]
         with open(f"{K}/public/{ders}/konular/{id_}.json", "w", encoding="utf-8") as f: json.dump({"id": id_, "unite": U["ad"], "baslik": t["baslik"], "sayfalar": t["sayfalar"], **d, "isinma": False, "eskiKonu": False}, f, ensure_ascii=False, indent=1); f.write("\n")
         print(id_, "kavram", len(d["kavramlar"]), "| test", len(d["sorular"]), "| doğru", [[q["dogru"] for q in L].count(i) for L in ([k["soru"] for k in d["kavramlar"]], d["sorular"]) for i in range(3)])

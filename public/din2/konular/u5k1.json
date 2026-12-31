@@ -9,7 +9,7 @@
    "ad": "Yahudilik",
    "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,92 H120 V98 Q120,120 98,120 H22 Q0,120 0,98 Z' fill='#6e5a3a'/><g transform='translate(60 98) scale(1.2)'><rect x='-32' y='-40' width='64' height='40' fill='#e6ddf5' stroke='#1b2340'/><path d='M-32,-40 Q0,-70 32,-40 Z' fill='#8f7cc0' stroke='#1b2340'/><path d='M0,-37 L7,-25 H-7 Z M0,-21 L7,-33 H-7 Z' fill='none' stroke='#6a55a0' stroke-width='1.6'/><path d='M-7,0 V-11 Q0,-18 7,-11 V0 Z' fill='#6b4a2b'/><path d='M-26,-8 V-22 Q-21,-29 -16,-22 V-8 Z' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><path d='M16,-8 V-22 Q21,-29 26,-22 V-8 Z' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/></g></svg>",
    "aciklama": "Yahudilik, Allah'ın Hz. Musa aracılığıyla İsrailoğulları'na gönderdiği dindir. Bu dine Musevilik de denir.",
-   "ek": "Yahudilik aynı zamanda bir millete ait olmayı anlatır. Yahudiler bugün en çok İsrail'de, Amerika Birleşik Devletleri'nde ve Batı Avrupa ülkelerinde yaşar.",
+   "ek": "Yahudilik aynı zamanda bir millete ait olmayı anlatır. Yahudiler bugün en çok İsrail'de, Amerika Birleşik Devletleri'nde ve Batı Avrupa'da yaşar. Kitabımıza göre bu din, asıl hâliyle günümüze ulaşmamıştır.",
    "akilda": "Hz. Musa, Musevilik",
    "soru": {
     "soru": "Yahudiliğin öteki adı nedir?",
@@ -28,7 +28,7 @@
    "ad": "Yahudilikte Tanrı İnancı",
    "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 60) scale(1)'><path d='M30.0,0.0 L44.0,0.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M27.7,11.5 L40.7,16.8' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M21.2,21.2 L31.1,31.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M11.5,27.7 L16.8,40.7' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M0.0,30.0 L0.0,44.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-11.5,27.7 L-16.8,40.7' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-21.2,21.2 L-31.1,31.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-27.7,11.5 L-40.7,16.8' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-30.0,0.0 L-44.0,0.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-27.7,-11.5 L-40.7,-16.8' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-21.2,-21.2 L-31.1,-31.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-11.5,-27.7 L-16.8,-40.7' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-0.0,-30.0 L-0.0,-44.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M11.5,-27.7 L16.8,-40.7' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M21.2,-21.2 L31.1,-31.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M27.7,-11.5 L40.7,-16.8' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/></g><circle cx='60' cy='60' r='21' fill='#ffd166'/><text x='60' y='69' text-anchor='middle' fill='#1b2340' font-size='26' font-weight='700'>1</text></svg>",
    "aciklama": "Yahudilik, Tanrı'nın bir olduğu inancına dayanır. Kutsal metinlerine göre O'nun eşi ve benzeri yoktur.",
-   "ek": "Yahudi inancına göre Tanrı bütün insanların yaratıcısıdır. İsrailoğulları'nın ise özel olarak koruyucusudur. Tanrı'nın isimlerinden ikisi Yehova ve Elohim'dir.",
+   "ek": "Yahudi inancına göre Tanrı bütün insanların yaratıcısıdır. İsrailoğulları'nın ise özel olarak koruyucusudur. Tevrat'ta Tanrı, genellikle insana benzer özelliklerle anlatılır. Örneğin öfkelenir ve yorulur. İsimlerinden ikisi Yehova ve Elohim'dir.",
    "akilda": "Tek Tanrı",
    "soru": {
     "soru": "Yahudi inancına göre Tanrı kimlerin yaratıcısıdır?",
@@ -66,7 +66,7 @@
    "ad": "Tanah",
    "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(26 62) scale(1.1)'><path d='M-13,-26 H11 Q13,-26 13,-24 V26 H-11 Q-13,26 -13,24 Z' fill='#2f7fb8' stroke='#fff' stroke-width='1.4'/><text x='0' y='3' text-anchor='middle' fill='#fff' font-size='8.5' font-weight='700'>Tora</text></g><g transform='translate(60 62) scale(1.1)'><path d='M-13,-26 H11 Q13,-26 13,-24 V26 H-11 Q-13,26 -13,24 Z' fill='#2f9e6e' stroke='#fff' stroke-width='1.4'/><text x='0' y='3' text-anchor='middle' fill='#fff' font-size='6.4' font-weight='700'>Neviim</text></g><g transform='translate(94 62) scale(1.1)'><path d='M-13,-26 H11 Q13,-26 13,-24 V26 H-11 Q-13,26 -13,24 Z' fill='#7a5ce0' stroke='#fff' stroke-width='1.4'/><text x='0' y='3' text-anchor='middle' fill='#fff' font-size='5.6' font-weight='700'>Ketuvim</text></g></svg>",
    "aciklama": "Yahudiliğin yazılı kutsal metinlerine Tanah denir.",
-   "ek": "Üç bölümü vardır: Tora (Tevrat), Neviim ve Ketuvim. Yahudiler, Tevrat'ın Sina Dağı'nda Hz. Musa'ya vahyedildiğine inanır.",
+   "ek": "Üç bölümü vardır: Tora (Tevrat), Neviim ve Ketuvim. Yahudiler, Tevrat'ın Sina Dağı'nda Hz. Musa'ya vahyedildiğine ve hiç bozulmadan geldiğine inanır.",
    "akilda": "Yazılı metin, üç bölüm",
    "soru": {
     "soru": "Tora'nın öteki adı nedir?",
@@ -103,8 +103,8 @@
   {
    "ad": "On Emir",
    "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 64) scale(1.15)'><path d='M-40,28 V-14 Q-40,-34 -21,-34 Q-2,-34 -2,-14 V28 Z' fill='#d8dbe6' stroke='#1b2340' stroke-width='1.6'/><path d='M-31,-18 H-11' stroke='#6c7590' stroke-width='3' stroke-linecap='round'/><path d='M-31,-8 H-11' stroke='#6c7590' stroke-width='3' stroke-linecap='round'/><path d='M-31,2 H-11' stroke='#6c7590' stroke-width='3' stroke-linecap='round'/><path d='M-31,12 H-11' stroke='#6c7590' stroke-width='3' stroke-linecap='round'/><path d='M-31,22 H-11' stroke='#6c7590' stroke-width='3' stroke-linecap='round'/><path d='M2,28 V-14 Q2,-34 21,-34 Q40,-34 40,-14 V28 Z' fill='#d8dbe6' stroke='#1b2340' stroke-width='1.6'/><path d='M11,-18 H31' stroke='#6c7590' stroke-width='3' stroke-linecap='round'/><path d='M11,-8 H31' stroke='#6c7590' stroke-width='3' stroke-linecap='round'/><path d='M11,2 H31' stroke='#6c7590' stroke-width='3' stroke-linecap='round'/><path d='M11,12 H31' stroke='#6c7590' stroke-width='3' stroke-linecap='round'/><path d='M11,22 H31' stroke='#6c7590' stroke-width='3' stroke-linecap='round'/></g></svg>",
-   "aciklama": "On Emir, Tevrat'ta yer alan on temel kuraldır.",
-   "ek": "Bu kurallardan bazıları şunlardır: Anne babaya saygı göstermek, çalmamak, yalancı şahitlik yapmamak ve cumartesi gününü kutsal saymak.",
+   "aciklama": "On Emir, Tevrat'ta yer alan on kuraldır.",
+   "ek": "Kurallar şunlardır: Tek Tanrı'ya inanmak, puta tapmamak, Tanrı'nın adını boş yere anmamak, cumartesiyi kutsal saymak, anne babaya saygı göstermek. Öldürmemek, zina yapmamak, çalmamak, yalancı şahitlik yapmamak ve başkasının malına göz dikmemek de kurallardandır.",
    "akilda": "Tevrat'taki on kural",
    "soru": {
     "soru": "On Emir'e göre hangi gün kutsal sayılır?",
@@ -114,7 +114,7 @@
      "Çarşamba"
     ],
     "dogru": 1,
-    "ipucu": "Kartın son cümlesini hatırla.",
+    "ipucu": "Kartın kuralları saymaya başladığı cümleyi hatırla.",
     "aciklama": "On Emir'den biri, cumartesi gününü kutsal saymaktır. (s. 166)"
    },
    "renk": "#c2487f"

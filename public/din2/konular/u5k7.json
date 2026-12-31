@@ -1,0 +1,254 @@
+{
+ "id": "u5k7",
+ "unite": "5. Ünite: Yaşayan Dünya Dinleri",
+ "baslik": "Budizm: Buda, Dört Hakikat, Nirvana",
+ "sayfalar": "s. 181, 182",
+ "giris": "Budizm, Buda'nın görüşlerine dayanır. Bu konuda Buda'nın hayatını, Budizm'in dört temel hakikatini ve nirvanayı öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Buda",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,92 H120 V98 Q120,120 98,120 H22 Q0,120 0,98 Z' fill='#6e5a3a'/><g transform='translate(60 98) scale(0.95)'><path d='M-7,0 Q-3,-24 -8,-44 H8 Q3,-24 8,0 Z' fill='#8a5a2e' stroke='#1b2340'/><path d='M-40,-44 a17,17 0 0 1 5,-26 a20,20 0 0 1 32,-14 a20,20 0 0 1 36,13 a17,17 0 0 1 6,27 a15,15 0 0 1 -20,6 a22,22 0 0 1 -37,0 a15,15 0 0 1 -22,-6 Z' fill='#3f8a4f' stroke='#1b2340' stroke-width='1.3'/><circle cx='-22' cy='-52' r='3.6' fill='#7a4a8a'/><circle cx='4' cy='-64' r='3.6' fill='#7a4a8a'/><circle cx='24' cy='-50' r='3.6' fill='#7a4a8a'/></g></svg>",
+   "aciklama": "Buda'nın asıl adı Siddharta Gautama'dır. Hindistan'da bir prens olarak doğdu.",
+   "ek": "Mutluluğu ararken sarayı bıraktı. Bir incir ağacının altında aydınlanmaya ulaştığı rivayet edilir. Buda, uyanmış ya da aydınlanmış demektir.",
+   "akilda": "Uyanmış, aydınlanmış",
+   "soru": {
+    "soru": "Buda'nın asıl adı nedir?",
+    "secenekler": [
+     "Siddharta Gautama",
+     "Sanatana Dharma",
+     "İbni Meymun"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Buda'nın asıl adı Siddharta Gautama'dır. (s. 181)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Üç Cevher",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M45,34 L52,24 H68 L75,34 L60,56 Z' fill='#ffd166' stroke='#fff' stroke-width='1.6'/><path d='M19,76 L26,66 H42 L49,76 L34,98 Z' fill='#7fd0f0' stroke='#fff' stroke-width='1.6'/><path d='M71,76 L78,66 H94 L101,76 L86,98 Z' fill='#8fe0b0' stroke='#fff' stroke-width='1.6'/></svg>",
+   "aciklama": "Budizm'in üç iman esasına üç cevher denir. Cevher, değerli taş demektir.",
+   "ek": "Bunlar Buda, Dharma ve Sangha'dır. Dharma, Buda'nın öğretileridir. Sangha ise rahipler topluluğudur.",
+   "akilda": "Buda, Dharma, Sangha",
+   "soru": {
+    "soru": "Üç cevher nedir?",
+    "secenekler": [
+     "Üç bayram",
+     "Üç iman esası",
+     "Üç şehir"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Üç cevher, Budizm'in üç iman esasıdır. (s. 181)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "Dört Temel Hakikat",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='17' y='17' width='40' height='40' rx='9' fill='#5a7bb8'/><text x='37' y='45' text-anchor='middle' fill='#fff' font-size='22' font-weight='700'>1</text><rect x='63' y='17' width='40' height='40' rx='9' fill='#c0453f'/><text x='83' y='45' text-anchor='middle' fill='#fff' font-size='22' font-weight='700'>2</text><rect x='17' y='63' width='40' height='40' rx='9' fill='#d97a26'/><text x='37' y='91' text-anchor='middle' fill='#fff' font-size='22' font-weight='700'>3</text><rect x='63' y='63' width='40' height='40' rx='9' fill='#2f9e6e'/><text x='83' y='91' text-anchor='middle' fill='#fff' font-size='22' font-weight='700'>4</text></svg>",
+   "aciklama": "Budizm'e göre dünya hayatında acı vardır. Acının nedeni arzulardır, yani çok güçlü isteklerdir.",
+   "ek": "Arzulardan vazgeçince acı sona erer. Bunun için Sekiz Dilimli Yol izlenir.",
+   "akilda": "Acı, arzu, vazgeçmek, yol",
+   "soru": {
+    "soru": "Budizm'e göre acının nedeni nedir?",
+    "secenekler": [
+     "Yağmur",
+     "Uyku",
+     "Arzular"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Acı ve sıkıntıların nedeni arzulardır. (s. 182)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Sekiz Dilimli Yol",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 60) scale(1)'><circle r='37' fill='none' stroke='#ffd166' stroke-width='5.9'/><circle r='8.1' fill='#ffd166'/><path d='M0,0 L43.3,0.0' stroke='#ffd166' stroke-width='4.1' stroke-linecap='round'/><path d='M0,0 L30.6,30.6' stroke='#ffd166' stroke-width='4.1' stroke-linecap='round'/><path d='M0,0 L0.0,43.3' stroke='#ffd166' stroke-width='4.1' stroke-linecap='round'/><path d='M0,0 L-30.6,30.6' stroke='#ffd166' stroke-width='4.1' stroke-linecap='round'/><path d='M0,0 L-43.3,0.0' stroke='#ffd166' stroke-width='4.1' stroke-linecap='round'/><path d='M0,0 L-30.6,-30.6' stroke='#ffd166' stroke-width='4.1' stroke-linecap='round'/><path d='M0,0 L-0.0,-43.3' stroke='#ffd166' stroke-width='4.1' stroke-linecap='round'/><path d='M0,0 L30.6,-30.6' stroke='#ffd166' stroke-width='4.1' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Sekiz Dilimli Yol, Buda'nın gösterdiği sekiz basamaktan oluşur.",
+   "ek": "Bunlar doğru bilgi, düşünce, konuşma, davranış, meslek, çaba, gözetim ve konsantrasyondur. Konsantrasyon, dikkatini toplamaktır.",
+   "akilda": "Sekiz “doğru”",
+   "soru": {
+    "soru": "Sekiz Dilimli Yol'un bütün basamakları hangi sözle başlar?",
+    "secenekler": [
+     "“Hızlı”",
+     "“Doğru”",
+     "“Uzun”"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci bölümünü hatırla.",
+    "aciklama": "Basamaklar doğru bilgi, doğru çaba gibi “doğru” sözüyle başlar. (s. 182)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Budizm'de Karma",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(30 86) scale(1)'><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><path d='M48,68 L66.0,68.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M72,68 L62.3,73.3 L62.3,62.7 Z' fill='#ffd166'/><g transform='translate(94 86) scale(1)'><path d='M0,0 V-20' stroke='#6cc070' stroke-width='4' stroke-linecap='round'/><path d='M0,-16 Q-18,-14 -18,-30 Q-2,-30 0,-16 Z M0,-20 Q18,-20 18,-36 Q2,-36 0,-20 Z' fill='#6cc070'/><path d='M-16,0 Q0,-9 16,0 Z' fill='#8a5a2e'/></g></svg>",
+   "aciklama": "Budistler, kişinin davranışlarının sonraki hayatını belirlediğine inanır.",
+   "ek": "Bu inanca göre insan, kaderini kendi iradesiyle çizer. İrade, karar verme gücüdür.",
+   "akilda": "Kendi iradesiyle",
+   "soru": {
+    "soru": "Budizm'e göre insanın kaderini ne çizer?",
+    "secenekler": [
+     "Kendi iradesi",
+     "Doğduğu şehir",
+     "Kralların kararı"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ikinci bölümünü hatırla.",
+    "aciklama": "İnsanın kaderi kendi iradesiyle çizilir. (s. 182)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Nirvana",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 60) scale(1)'><path d='M38.0,0.0 L50.0,0.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M35.7,13.0 L47.0,17.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M29.1,24.4 L38.3,32.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M19.0,32.9 L25.0,43.3' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M6.6,37.4 L8.7,49.2' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-6.6,37.4 L-8.7,49.2' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-19.0,32.9 L-25.0,43.3' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-29.1,24.4 L-38.3,32.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-35.7,13.0 L-47.0,17.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-38.0,0.0 L-50.0,0.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-35.7,-13.0 L-47.0,-17.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-29.1,-24.4 L-38.3,-32.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-19.0,-32.9 L-25.0,-43.3' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-6.6,-37.4 L-8.7,-49.2' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M6.6,-37.4 L8.7,-49.2' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M19.0,-32.9 L25.0,-43.3' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M29.1,-24.4 L38.3,-32.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M35.7,-13.0 L47.0,-17.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/></g><g transform='translate(60 76) scale(1)'><path d='M0,0 Q-14,-16 0,-34 Q14,-16 0,0 Z M0,0 Q-24,-6 -20,-26 Q-4,-18 0,0 Z M0,0 Q24,-6 20,-26 Q4,-18 0,0 Z M0,0 Q-24,4 -34,-12 Q-16,-14 0,0 Z M0,0 Q24,4 34,-12 Q16,-14 0,0 Z' fill='#f29ac0' stroke='#fff' stroke-width='1.3'/></g></svg>",
+   "aciklama": "Nirvana, bütün acılardan, isteklerden ve karma çarkından kurtulmaktır.",
+   "ek": "Budizm'in son hedefi, kişiyi nirvanaya ulaştırmaktır.",
+   "akilda": "Acılardan kurtuluş",
+   "soru": {
+    "soru": "Budizm'in son hedefi nedir?",
+    "secenekler": [
+     "Saray kurmak",
+     "Kast değiştirmek",
+     "Nirvanaya ulaşmak"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Budizm'in nihai, yani son hedefi nirvanadır. (s. 182)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "Budist Ahlakı",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 60) scale(1)'><path d='M34.0,0.0 L46.0,0.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M30.6,14.8 L41.4,20.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M21.2,26.6 L28.7,36.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M7.6,33.1 L10.2,44.8' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-7.6,33.1 L-10.2,44.8' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-21.2,26.6 L-28.7,36.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-30.6,14.8 L-41.4,20.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-34.0,0.0 L-46.0,0.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-30.6,-14.8 L-41.4,-20.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-21.2,-26.6 L-28.7,-36.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-7.6,-33.1 L-10.2,-44.8' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M7.6,-33.1 L10.2,-44.8' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M21.2,-26.6 L28.7,-36.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M30.6,-14.8 L41.4,-20.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/></g><g transform='translate(60 62) scale(1.9)'><g transform='scale(1)'><path d='M0,12 C-22,-4 -14,-18 -5,-15 Q0,-13 0,-8 Q0,-13 5,-15 C14,-18 22,-4 0,12 Z' fill='#e0565b' stroke='#fff' stroke-width='1.6'/></g></g></svg>",
+   "aciklama": "Budist ahlakının amacı, insanı iç huzura ve aydınlanmaya ulaştırmaktır.",
+   "ek": "Duyguları kontrol etmek, insanları eşit görmek, bütün canlılara sevgi ve şefkatle davranmak önemlidir.",
+   "akilda": "Eşitlik, sevgi, şefkat",
+   "soru": {
+    "soru": "Budist ahlakında kimlere şefkat gösterilir?",
+    "secenekler": [
+     "Yalnız rahiplere",
+     "Bütün canlılara",
+     "Yalnız akrabalara"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Tüm canlılara sevgi ve şefkatle davranmak öne çıkar. (s. 182)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "biliyorMusun": [
+  "Budizm'in bugün yaklaşık 450 milyon inananı olduğu tahmin ediliyor. (s. 181)"
+ ],
+ "akildaKalsin": [
+  "Budizm, Buda'nın görüşlerine dayanır.",
+  "Buda, uyanmış ya da aydınlanmış demektir.",
+  "Üç cevher; Buda, Dharma ve Sangha'dır.",
+  "Budizm'e göre acının nedeni arzulardır.",
+  "Sekiz Dilimli Yol, Budist ahlakını gösterir.",
+  "Budizm'in son hedefi nirvanadır."
+ ],
+ "sorular": [
+  {
+   "soru": "Budizm hangi dine tepki olarak ortaya çıktı?",
+   "secenekler": [
+    "Yahudiliğe",
+    "Hristiyanlığa",
+    "Hinduizm'e"
+   ],
+   "dogru": 2,
+   "ipucu": "Buda hangi ülkede doğmuştu?",
+   "aciklama": "Budizm, Hinduizm'e tepki olarak ortaya çıkmıştır. (s. 181)",
+   "kavram": "Buda"
+  },
+  {
+   "soru": "Buda'ya neden bu ad verildi?",
+   "secenekler": [
+    "Aydınlandığına inanıldığı için",
+    "Çok zengin olduğu için",
+    "Uzun yol yürüdüğü için"
+   ],
+   "dogru": 0,
+   "ipucu": "Buda sözünün anlamını hatırla.",
+   "aciklama": "Buda, “uyanmış” ya da “aydınlanmış” demektir. (s. 181)",
+   "kavram": "Buda"
+  },
+  {
+   "soru": "Budizm'e göre arzulardan vazgeçmek için ne izlenir?",
+   "secenekler": [
+    "Kast kuralları",
+    "Sekiz Dilimli Yol",
+    "On Emir"
+   ],
+   "dogru": 1,
+   "ipucu": "Dört Temel Hakikat kartının ikinci bölümünü hatırla.",
+   "aciklama": "Arzu ve isteklerin üstesinden gelmek, Sekiz Dilimli Yol'u izlemekle mümkündür. (s. 182)",
+   "kavram": "Dört Temel Hakikat"
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi Sekiz Dilimli Yol'un basamaklarındandır?",
+   "secenekler": [
+    "Doğru konuşma",
+    "Doğru giyinme",
+    "Doğru beslenme"
+   ],
+   "dogru": 0,
+   "ipucu": "Sekiz Dilimli Yol kartının ikinci bölümünü hatırla.",
+   "aciklama": "Doğru konuşma, sekiz basamaktan biridir. (s. 182)",
+   "kavram": "Sekiz Dilimli Yol"
+  },
+  {
+   "soru": "Hangisi üç cevherden biri değildir?",
+   "secenekler": [
+    "Buda",
+    "Sangha",
+    "Brahma"
+   ],
+   "dogru": 2,
+   "ipucu": "Üç Cevher kartının ikinci bölümünü hatırla.",
+   "aciklama": "Üç cevher; Buda, Dharma ve Sangha'dır. (s. 181)",
+   "kavram": "Üç Cevher"
+  },
+  {
+   "soru": "Budizm'in ilk dönemlerindeki tanrı inancı için hangisi doğrudur?",
+   "secenekler": [
+    "Üç kişilikte tek tanrıya inanılırdı",
+    "Yaratıcı bir tanrı inancı yoktu",
+    "Milyonlarca tanrıya inanılırdı"
+   ],
+   "dogru": 1,
+   "ipucu": "Üç cevher animasyonunda “ilk dönemler” diyen cümleyi hatırla.",
+   "aciklama": "Budizm'in ilk dönemlerinde yaratıcı bir tanrı inancı yoktu. (s. 181)",
+   "kavram": "Üç Cevher"
+  },
+  {
+   "soru": "Karma inancı hangi iki dinde ortaktır?",
+   "secenekler": [
+    "Hinduizm ve Budizm",
+    "Yahudilik ve Budizm",
+    "Hristiyanlık ve Hinduizm"
+   ],
+   "dogru": 0,
+   "ipucu": "Bu inancı hangi iki konuda gördün?",
+   "aciklama": "Budistler de Hinduizm'in etkisiyle karmaya inanır. (s. 182)",
+   "kavram": "Budizm'de Karma"
+  },
+  {
+   "soru": "Budizm'e göre karma süreci ne zamana kadar sürer?",
+   "secenekler": [
+    "Kişi yaşlanıncaya kadar",
+    "Kişi rahip oluncaya kadar",
+    "Nirvanaya ulaşıncaya kadar"
+   ],
+   "dogru": 2,
+   "ipucu": "Karmadan sonra anlatılan adımı hatırla.",
+   "aciklama": "Bu süreç, nirvanaya ulaşıncaya kadar devam eder. (s. 182)",
+   "kavram": "Budizm'de Karma"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

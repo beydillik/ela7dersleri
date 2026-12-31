@@ -1,0 +1,235 @@
+{
+ "id": "u5k9",
+ "unite": "5. Ünite: Yaşayan Dünya Dinleri",
+ "baslik": "Dört Dini Karşılaştır",
+ "sayfalar": "s. 163–183",
+ "giris": "Dört dünya dinini tek tek öğrendin. Şimdi onları yan yana koyacağız: Neleri farklı, neleri birbirine benziyor?",
+ "kavramlar": [
+  {
+   "ad": "Tanrı İnançları",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12' y='12' width='46' height='46' rx='9' fill='#2f7fb8'/><text x='35' y='43' text-anchor='middle' fill='#fff' font-size='24' font-weight='700'>1</text><rect x='62' y='12' width='46' height='46' rx='9' fill='#a3543c'/><text x='85' y='43' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>3 = 1</text><rect x='12' y='62' width='46' height='46' rx='9' fill='#d97a26'/><text x='35' y='93' text-anchor='middle' fill='#fff' font-size='17' font-weight='700'>çok</text><rect x='62' y='62' width='46' height='46' rx='9' fill='#2f9e6e'/><text x='85' y='93' text-anchor='middle' fill='#fff' font-size='24' font-weight='700'>?</text></svg>",
+   "aciklama": "Yahudilik tek Tanrı inancına dayanır. Hristiyanlıkta teslis, yani üçleme inancı vardır.",
+   "ek": "Hinduizm çok tanrılıdır. Budizm'in ilk dönemlerinde ise yaratıcı bir tanrı inancı yoktu.",
+   "akilda": "Tek Tanrı, teslis, çok tanrı",
+   "soru": {
+    "soru": "Hangi din çok tanrılıdır?",
+    "secenekler": [
+     "Yahudilik",
+     "Hinduizm",
+     "Hristiyanlık"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci bölümünü hatırla.",
+    "aciklama": "Hinduizm çok tanrılı bir dindir. (s. 177)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Kutsal Metinler",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12' y='12' width='46' height='46' rx='9' fill='#2f7fb8' fill-opacity='.55'/><rect x='62' y='12' width='46' height='46' rx='9' fill='#a3543c' fill-opacity='.55'/><rect x='12' y='62' width='46' height='46' rx='9' fill='#d97a26' fill-opacity='.55'/><rect x='62' y='62' width='46' height='46' rx='9' fill='#2f9e6e' fill-opacity='.55'/><g transform='translate(35 54) scale(1)'><rect x='-11' y='-30' width='22' height='30' fill='#f3dfb0' stroke='#1b2340'/><rect x='-14' y='-34' width='28' height='6' rx='3' fill='#c98f4a' stroke='#1b2340' stroke-width='.8'/><rect x='-14' y='-3' width='28' height='6' rx='3' fill='#c98f4a' stroke='#1b2340' stroke-width='.8'/><path d='M-6,-22 H6 M-6,-16 H6 M-6,-10 H2' stroke='#8a5a2e' stroke-width='1.8'/></g><g transform='translate(85 48) scale(0.9)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#a3543c' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(35 98) scale(0.9)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#d97a26' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(85 100) scale(0.58)'><g transform='translate(-18 0) scale(1)'><path d='M-15,-15 H15 L11,0 H-11 Z' fill='#b98142' stroke='#1b2340'/><path d='M-13,-9 H13 M-12,-4 H12' stroke='#8a5a2e'/><rect x='-9' y='-25' width='18' height='10' fill='#f3dfb0' stroke='#1b2340'/></g><g transform='translate(18 0) scale(1)'><path d='M-15,-15 H15 L11,0 H-11 Z' fill='#b98142' stroke='#1b2340'/><path d='M-13,-9 H13 M-12,-4 H12' stroke='#8a5a2e'/><rect x='-9' y='-25' width='18' height='10' fill='#f3dfb0' stroke='#1b2340'/></g><g transform='translate(0 -24) scale(1)'><path d='M-15,-15 H15 L11,0 H-11 Z' fill='#b98142' stroke='#1b2340'/><path d='M-13,-9 H13 M-12,-4 H12' stroke='#8a5a2e'/><rect x='-9' y='-25' width='18' height='10' fill='#f3dfb0' stroke='#1b2340'/></g></g></svg>",
+   "aciklama": "Yahudiliğin kutsal metinleri Tanah ve Talmud'dur. Hristiyanlarınkine Kitab-ı Mukaddes denir. İncil, onun ikinci bölümüdür.",
+   "ek": "Hinduizm'in en eski metinleri Vedalardır. Budizm'in metinleri ise Tripitaka'dır.",
+   "akilda": "Tanah, Kitab-ı Mukaddes, Vedalar, Tripitaka",
+   "soru": {
+    "soru": "Vedalar hangi dinin kutsal metnidir?",
+    "secenekler": [
+     "Budizm'in",
+     "Yahudiliğin",
+     "Hinduizm'in"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ikinci bölümünü hatırla.",
+    "aciklama": "Vedalar, Hinduizm'in en eski kutsal metinleridir. (s. 178)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "İbadet Yerleri",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12' y='12' width='46' height='46' rx='9' fill='#2f7fb8' fill-opacity='.55'/><rect x='62' y='12' width='46' height='46' rx='9' fill='#a3543c' fill-opacity='.55'/><rect x='12' y='62' width='46' height='46' rx='9' fill='#d97a26' fill-opacity='.55'/><rect x='62' y='62' width='46' height='46' rx='9' fill='#2f9e6e' fill-opacity='.55'/><g transform='translate(35 54) scale(0.5)'><rect x='-32' y='-40' width='64' height='40' fill='#e6ddf5' stroke='#1b2340'/><path d='M-32,-40 Q0,-70 32,-40 Z' fill='#8f7cc0' stroke='#1b2340'/><path d='M0,-37 L7,-25 H-7 Z M0,-21 L7,-33 H-7 Z' fill='none' stroke='#6a55a0' stroke-width='1.6'/><path d='M-7,0 V-11 Q0,-18 7,-11 V0 Z' fill='#6b4a2b'/><path d='M-26,-8 V-22 Q-21,-29 -16,-22 V-8 Z' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/><path d='M16,-8 V-22 Q21,-29 26,-22 V-8 Z' fill='#7fb3e0' stroke='#1b2340' stroke-width='.7'/></g><g transform='translate(85 55) scale(0.5)'><rect x='-10' y='-30' width='46' height='30' fill='#f6e4d4' stroke='#1b2340'/><path d='M-10,-30 L-4,-44 H36 L36,-30 Z' fill='#b5654a' stroke='#1b2340'/><rect x='-32' y='-54' width='22' height='54' fill='#f6e4d4' stroke='#1b2340'/><path d='M-35,-54 L-21,-72 L-7,-54 Z' fill='#b5654a' stroke='#1b2340'/><path d='M-21,-84 V-72 M-25,-80 H-17' stroke='#ffd166' stroke-width='2.5'/><circle cx='-21' cy='-42' r='4.5' fill='#7fb3e0' stroke='#1b2340' stroke-width='.8'/><path d='M-26,0 V-14 Q-21,-21 -16,-14 V0 Z' fill='#6b4a2b'/><rect x='4' y='-22' width='7' height='12' rx='3' fill='#7fb3e0'/><rect x='20' y='-22' width='7' height='12' rx='3' fill='#7fb3e0'/></g><g transform='translate(35 105) scale(0.48)'><rect x='-40' y='-6' width='80' height='6' fill='#c98f4a' stroke='#1b2340'/><rect x='-34' y='-34' width='68' height='28' fill='#e8a860' stroke='#1b2340' stroke-width='1.2'/><path d='M-20,-34 Q-18,-62 0,-80 Q18,-62 20,-34 Z' fill='#e8a860' stroke='#1b2340' stroke-width='1.2'/><path d='M-34,-34 Q-33,-47 -26,-54 Q-19,-47 -18,-34 Z M18,-34 Q19,-47 26,-54 Q33,-47 34,-34 Z' fill='#d18a3c' stroke='#1b2340'/><path d='M-17,-46 H17 M-13,-58 H13 M-8,-68 H8' stroke='#a8642a' stroke-width='2'/><path d='M0,-80 V-90 L12,-86 L0,-83' fill='#e0565b' stroke='#1b2340' stroke-width='1'/><path d='M-8,-6 V-20 Q0,-29 8,-20 V-6 Z' fill='#6b4a2b'/></g><g transform='translate(85 105) scale(0.48)'><rect x='-42' y='-4' width='84' height='4' fill='#c9bf9f' stroke='#1b2340'/><rect x='-33.0' y='-17' width='66' height='15' fill='#f1dfb8' stroke='#1b2340'/><path d='M-44.0,-16 Q-35.0,-19 -28.0,-27 H28.0 Q35.0,-19 44.0,-16 Z' fill='#b5453c' stroke='#1b2340'/><rect x='-24.0' y='-41' width='48' height='15' fill='#f1dfb8' stroke='#1b2340'/><path d='M-35.0,-40 Q-26.0,-43 -19.0,-51 H19.0 Q26.0,-43 35.0,-40 Z' fill='#b5453c' stroke='#1b2340'/><rect x='-15.0' y='-65' width='30' height='15' fill='#f1dfb8' stroke='#1b2340'/><path d='M-26.0,-64 Q-17.0,-67 -10.0,-75 H10.0 Q17.0,-67 26.0,-64 Z' fill='#b5453c' stroke='#1b2340'/><path d='M0,-75 V-90' stroke='#d4a72c' stroke-width='4' stroke-linecap='round'/><path d='M-7,-3 V-12 Q0,-19 7,-12 V-3 Z' fill='#6b4a2b'/></g></svg>",
+   "aciklama": "Yahudiler sinagogda, Hristiyanlar kilisede ibadet eder.",
+   "ek": "Hindu tapınağına mandir denir. Budist yapılarına ise genellikle vihara denir.",
+   "akilda": "Sinagog, kilise, mandir, vihara",
+   "soru": {
+    "soru": "Mandir hangi dinin tapınağıdır?",
+    "secenekler": [
+     "Hinduizm'in",
+     "Budizm'in",
+     "Hristiyanlığın"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ikinci bölümünü hatırla.",
+    "aciklama": "Hindu tapınaklarına mandir denir. (s. 178)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "İbadet Günleri",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 84) scale(0.85)'><rect x='-30' y='-58' width='60' height='58' rx='5' fill='#fff' stroke='#1b2340' stroke-width='1.3'/><path d='M-30,-53 q0,-5 5,-5 H25 q5,0 5,5 V-46 H-30 Z' fill='#e0565b'/><path d='M-15,-62 V-53 M15,-62 V-53' stroke='#1b2340' stroke-width='3' stroke-linecap='round'/><text x='0' y='-23' text-anchor='middle' fill='#1b2340' font-size='23' font-weight='700'>Cmt</text><text x='0' y='-9' text-anchor='middle' fill='#1b2340' font-size='11' font-weight='700'>şabat</text></g><g transform='translate(86 84) scale(0.85)'><rect x='-30' y='-58' width='60' height='58' rx='5' fill='#fff' stroke='#1b2340' stroke-width='1.3'/><path d='M-30,-53 q0,-5 5,-5 H25 q5,0 5,5 V-46 H-30 Z' fill='#e0565b'/><path d='M-15,-62 V-53 M15,-62 V-53' stroke='#1b2340' stroke-width='3' stroke-linecap='round'/><text x='0' y='-23' text-anchor='middle' fill='#1b2340' font-size='23' font-weight='700'>Paz</text><text x='0' y='-9' text-anchor='middle' fill='#1b2340' font-size='11' font-weight='700'>ayin</text></g></svg>",
+   "aciklama": "Yahudilerin haftalık günü şabat, Hristiyanlarınki pazardır.",
+   "ek": "Budizm'de haftalık gün yoktur. Hinduizm'de evdeki ibadet her gün üç kez yapılır.",
+   "akilda": "Şabat, pazar, her gün",
+   "soru": {
+    "soru": "Hristiyanların haftalık ibadet günü hangisidir?",
+    "secenekler": [
+     "Cuma",
+     "Pazar",
+     "Cumartesi"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Hristiyanlıkta haftalık ayin pazar günü yapılır. (s. 172)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Dinlerin Benzerlikleri",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='45' cy='60' r='32' fill='#d97a26' fill-opacity='.65' stroke='#fff'/><circle cx='75' cy='60' r='32' fill='#2f9e6e' fill-opacity='.65' stroke='#fff'/><g transform='translate(60 60) scale(1)'><circle r='9' fill='none' stroke='#ffd166' stroke-width='1.4'/><circle r='2.0' fill='#ffd166'/><path d='M0,0 L10.5,0.0' stroke='#ffd166' stroke-width='1.0' stroke-linecap='round'/><path d='M0,0 L7.4,7.4' stroke='#ffd166' stroke-width='1.0' stroke-linecap='round'/><path d='M0,0 L0.0,10.5' stroke='#ffd166' stroke-width='1.0' stroke-linecap='round'/><path d='M0,0 L-7.4,7.4' stroke='#ffd166' stroke-width='1.0' stroke-linecap='round'/><path d='M0,0 L-10.5,0.0' stroke='#ffd166' stroke-width='1.0' stroke-linecap='round'/><path d='M0,0 L-7.4,-7.4' stroke='#ffd166' stroke-width='1.0' stroke-linecap='round'/><path d='M0,0 L-0.0,-10.5' stroke='#ffd166' stroke-width='1.0' stroke-linecap='round'/><path d='M0,0 L7.4,-7.4' stroke='#ffd166' stroke-width='1.0' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Bu dört dinde de inanç, ibadet, ahlak ve törenler vardır.",
+   "ek": "Yahudilik ile Hristiyanlık Tevrat'ı kutsal sayar. Hinduizm ile Budizm'de karma inancı ve yoga ortaktır.",
+   "akilda": "Tevrat ortak, karma ortak",
+   "soru": {
+    "soru": "Tevrat'ı kutsal sayan iki din hangisidir?",
+    "secenekler": [
+     "Hinduizm ve Budizm",
+     "Budizm ve Yahudilik",
+     "Yahudilik ve Hristiyanlık"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ikinci bölümünü hatırla.",
+    "aciklama": "Tevrat'ın yer aldığı Eski Ahit, Yahudilerle ortaktır. (s. 172)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Dört Dinin Sembolleri",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12' y='12' width='46' height='46' rx='9' fill='#2f7fb8' fill-opacity='.55'/><rect x='62' y='12' width='46' height='46' rx='9' fill='#a3543c' fill-opacity='.55'/><rect x='12' y='62' width='46' height='46' rx='9' fill='#d97a26' fill-opacity='.55'/><rect x='62' y='62' width='46' height='46' rx='9' fill='#2f9e6e' fill-opacity='.55'/><g transform='translate(35 36) scale(0.5)'><path d='M-12,-30 V-26 Q-12,-14.600000000000001 0,-14.600000000000001 Q12,-14.600000000000001 12,-26 V-30' fill='none' stroke='#d4a72c' stroke-width='4.5'/><path d='M-24,-30 V-26 Q-24,-3.200000000000003 0,-3.200000000000003 Q24,-3.200000000000003 24,-26 V-30' fill='none' stroke='#d4a72c' stroke-width='4.5'/><path d='M-36,-30 V-26 Q-36,8.199999999999996 0,8.199999999999996 Q36,8.199999999999996 36,-26 V-30' fill='none' stroke='#d4a72c' stroke-width='4.5'/><path d='M0,-30 V34 M-18,36 H18' stroke='#d4a72c' stroke-width='5.5' stroke-linecap='round'/><path d='M-36,-47 Q-31,-39 -36,-34 Q-41,-39 -36,-47 Z' fill='#ffb84d'/><path d='M-24,-47 Q-19,-39 -24,-34 Q-29,-39 -24,-47 Z' fill='#ffb84d'/><path d='M-12,-47 Q-7,-39 -12,-34 Q-17,-39 -12,-47 Z' fill='#ffb84d'/><path d='M0,-47 Q5,-39 0,-34 Q-5,-39 0,-47 Z' fill='#ffb84d'/><path d='M12,-47 Q17,-39 12,-34 Q7,-39 12,-47 Z' fill='#ffb84d'/><path d='M24,-47 Q29,-39 24,-34 Q19,-39 24,-47 Z' fill='#ffb84d'/><path d='M36,-47 Q41,-39 36,-34 Q31,-39 36,-47 Z' fill='#ffb84d'/></g><g transform='translate(85 35) scale(0.6)'><path d='M0,-30 V32 M-19,-12 H19' stroke='#ffd166' stroke-width='9' stroke-linecap='round'/></g><g transform='translate(35 87) scale(0.58)'><g fill='none' stroke='#fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'><path d='M-24,-17 Q-10,-29 -3,-17 Q0,-5 -15,-2 Q4,0 2,14 Q-3,28 -26,17'/><path d='M-2,3 Q10,-7 18,1 Q26,12 15,17 Q8,18 8,11'/><path d='M4,-26 Q14,-14 26,-25' stroke-width='4.5'/></g><circle cx='15' cy='-30' r='4' fill='#fff'/></g><g transform='translate(85 85) scale(1)'><circle r='15' fill='none' stroke='#ffd166' stroke-width='2.4'/><circle r='3.3' fill='#ffd166'/><path d='M0,0 L17.5,0.0' stroke='#ffd166' stroke-width='1.6' stroke-linecap='round'/><path d='M0,0 L12.4,12.4' stroke='#ffd166' stroke-width='1.6' stroke-linecap='round'/><path d='M0,0 L0.0,17.5' stroke='#ffd166' stroke-width='1.6' stroke-linecap='round'/><path d='M0,0 L-12.4,12.4' stroke='#ffd166' stroke-width='1.6' stroke-linecap='round'/><path d='M0,0 L-17.5,0.0' stroke='#ffd166' stroke-width='1.6' stroke-linecap='round'/><path d='M0,0 L-12.4,-12.4' stroke='#ffd166' stroke-width='1.6' stroke-linecap='round'/><path d='M0,0 L-0.0,-17.5' stroke='#ffd166' stroke-width='1.6' stroke-linecap='round'/><path d='M0,0 L12.4,-12.4' stroke='#ffd166' stroke-width='1.6' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Menora Yahudiliğin, haç Hristiyanlığın sembolüdür.",
+   "ek": "Om Hinduizm'in, dharmaçakra yani Dharma Çarkı ise Budizm'in sembolüdür.",
+   "akilda": "Menora, haç, om, çark",
+   "soru": {
+    "soru": "Haç hangi dinin sembolüdür?",
+    "secenekler": [
+     "Yahudiliğin",
+     "Budizm'in",
+     "Hristiyanlığın"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Haç, Hristiyanlığın başlıca sembollerindendir. (s. 174)"
+   },
+   "renk": "#c2487f"
+  }
+ ],
+ "biliyorMusun": [
+  "Dinleri tanımak, insanların birbirini anlamasını ve barış içinde yaşamasını kolaylaştırır. (s. 163)"
+ ],
+ "akildaKalsin": [
+  "Yahudilik, tek Tanrı inancına dayanır.",
+  "Teslis, Hristiyanlıktaki tanrı inancıdır.",
+  "Hinduizm çok tanrılı bir dindir.",
+  "Sinagoga havra da denir.",
+  "Hinduizm ile Budizm'de karma inancı ortaktır.",
+  "Dinleri tanımak, barış içinde yaşamaya katkı sağlar."
+ ],
+ "sorular": [
+  {
+   "soru": "Aşağıdaki eşleştirmelerden hangisi doğrudur?",
+   "secenekler": [
+    "Budizm – Vedalar",
+    "Yahudilik – Tanah",
+    "Hinduizm – Tripitaka"
+   ],
+   "dogru": 1,
+   "ipucu": "Kutsal Metinler kartındaki adları hatırla.",
+   "aciklama": "Yahudiliğin yazılı kutsal metinlerine Tanah denir. (s. 166)",
+   "kavram": "Kutsal Metinler"
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi Yahudilikle ilgili değildir?",
+   "secenekler": [
+    "Kutsal metinlerine Tripitaka denir",
+    "İbadet yerlerine sinagog denir",
+    "Cumartesi günü kutsal sayılır"
+   ],
+   "dogru": 0,
+   "ipucu": "Şıkları tek tek oku: Hangisi başka bir dini anlatıyor?",
+   "aciklama": "Tripitaka, Budizm'in kutsal metinlerinin adıdır. (s. 166, 167, 182)",
+   "kavram": "Kutsal Metinler"
+  },
+  {
+   "soru": "Beren: “Cumartesi kutsal gündür.” Kerem: “Kutsal kitabı İncil'dir.” Hristiyanlık için kim doğru söylüyor?",
+   "secenekler": [
+    "Yalnız Beren",
+    "İkisi de",
+    "Yalnız Kerem"
+   ],
+   "dogru": 2,
+   "ipucu": "Her çocuğun sözünü ayrı düşün: Bu söz hangi dini anlatıyor?",
+   "aciklama": "İncil Hristiyanlıkla, cumartesi günü Yahudilikle ilgilidir. (s. 166, 172)",
+   "kavram": "İbadet Günleri"
+  },
+  {
+   "soru": "“Dünyaya tekrar tekrar geliriz, bunu yaptıklarımız belirler.” Bu inanç hangi iki dinde vardır?",
+   "secenekler": [
+    "Hinduizm ve Budizm",
+    "Yahudilik ve Hristiyanlık",
+    "Hristiyanlık ve Budizm"
+   ],
+   "dogru": 0,
+   "ipucu": "Yaptıklarımızın sonucu anlatılıyor. Bu inancın adı neydi?",
+   "aciklama": "Karma inancı Hinduizm ve Budizm'de ortaktır. (s. 177, 182)",
+   "kavram": "Dinlerin Benzerlikleri"
+  },
+  {
+   "soru": "Dört din için hangisi ortaktır?",
+   "secenekler": [
+    "Haftalık ibadet günü",
+    "Ahlak anlayışı",
+    "Tek Tanrı inancı"
+   ],
+   "dogru": 1,
+   "ipucu": "Dinlerin Benzerlikleri kartının ilk cümlesini hatırla.",
+   "aciklama": "Bu dinlerde inanç, ibadet, ahlak anlayışı ve törenler ortak konulardır. (s. 164)",
+   "kavram": "Dinlerin Benzerlikleri"
+  },
+  {
+   "soru": "Gezide bir vihara gördün. Burası hangi dinle ilgilidir?",
+   "secenekler": [
+    "Hinduizm'le",
+    "Yahudilikle",
+    "Budizm'le"
+   ],
+   "dogru": 2,
+   "ipucu": "İbadet Yerleri kartının son cümlesini hatırla.",
+   "aciklama": "Budizm'e ait dinî yapılara genellikle vihara denir. (s. 183)",
+   "kavram": "İbadet Yerleri"
+  },
+  {
+   "soru": "Din ve sembol hangisinde yanlış eşleşmiştir?",
+   "secenekler": [
+    "Yahudilik – om",
+    "Hristiyanlık – haç",
+    "Budizm – dharmaçakra"
+   ],
+   "dogru": 0,
+   "ipucu": "Dört Dinin Sembolleri kartını hatırla.",
+   "aciklama": "Om, Hinduizm'in sembolüdür. (s. 179)",
+   "kavram": "Dört Dinin Sembolleri"
+  },
+  {
+   "soru": "Yaşayan dinler hakkında bilgi sahibi olmak bize ne kazandırır?",
+   "secenekler": [
+    "Herkesin aynı dine geçmesini",
+    "Birbirimizi daha iyi anlamayı",
+    "Daha hızlı ders çalışmayı"
+   ],
+   "dogru": 1,
+   "ipucu": "Birini tanıdıkça ona karşı tutumun nasıl değişir?",
+   "aciklama": "Dinleri tanımak, karşılıklı anlayışı artırır. (s. 163)",
+   "kavram": "Dinlerin Benzerlikleri"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 5
+}

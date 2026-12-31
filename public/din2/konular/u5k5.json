@@ -1,0 +1,235 @@
+{
+ "id": "u5k5",
+ "unite": "5. Ünite: Yaşayan Dünya Dinleri",
+ "baslik": "Hinduizm: Tanrı İnancı, Kast, Karma",
+ "sayfalar": "s. 176, 177, 178",
+ "giris": "Hinduizm en çok Hindistan'da yaygındır. Bu konuda Hinduizm'in nasıl oluştuğunu, tanrı inancını, kast sistemini ve karmayı öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Hinduizm",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,92 H120 V98 Q120,120 98,120 H22 Q0,120 0,98 Z' fill='#6e5a3a'/><g transform='translate(60 98) scale(1.05)'><rect x='-40' y='-6' width='80' height='6' fill='#c98f4a' stroke='#1b2340'/><rect x='-34' y='-34' width='68' height='28' fill='#e8a860' stroke='#1b2340' stroke-width='1.2'/><path d='M-20,-34 Q-18,-62 0,-80 Q18,-62 20,-34 Z' fill='#e8a860' stroke='#1b2340' stroke-width='1.2'/><path d='M-34,-34 Q-33,-47 -26,-54 Q-19,-47 -18,-34 Z M18,-34 Q19,-47 26,-54 Q33,-47 34,-34 Z' fill='#d18a3c' stroke='#1b2340'/><path d='M-17,-46 H17 M-13,-58 H13 M-8,-68 H8' stroke='#a8642a' stroke-width='2'/><path d='M0,-80 V-90 L12,-86 L0,-83' fill='#e0565b' stroke='#1b2340' stroke-width='1'/><path d='M-8,-6 V-20 Q0,-29 8,-20 V-6 Z' fill='#6b4a2b'/></g></svg>",
+   "aciklama": "Hinduizm, Aryanların inançlarıyla Hindistan'ın yerli halkının inançlarının karışmasından doğdu.",
+   "ek": "Aryanlar, Orta Asya'dan Hindistan'a göç etmişti. Hindular dinlerine Sanatana Dharma, yani ezeli yasa der. Ezeli, başlangıcı olmayan demektir.",
+   "akilda": "Karışımdan doğan din",
+   "soru": {
+    "soru": "Hinduizm hangi ülkede doğdu?",
+    "secenekler": [
+     "Çin'de",
+     "Hindistan'da",
+     "Japonya'da"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Hinduizm, Hindistan'da farklı inançların karışmasıyla doğdu. (s. 176)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Brahma, Vişnu ve Şiva",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 34) scale(1)'><path d='M11.0,0.0 L18.0,0.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M8.9,6.5 L14.6,10.6' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M3.4,10.5 L5.6,17.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-3.4,10.5 L-5.6,17.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-8.9,6.5 L-14.6,10.6' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-11.0,0.0 L-18.0,0.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-8.9,-6.5 L-14.6,-10.6' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-3.4,-10.5 L-5.6,-17.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M3.4,-10.5 L5.6,-17.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M8.9,-6.5 L14.6,-10.6' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/></g><circle cx='60' cy='34' r='8' fill='#ffd166'/><g transform='translate(32 84) scale(0.95)'><path d='M0,-20 L18,-13 V3 Q16,17 0,24 Q-16,17 -18,3 V-13 Z' fill='#2f9e6e' stroke='#fff' stroke-width='2.5'/><path d='M-8,2 l6,7 l11,-14' stroke='#fff' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(88 92) scale(0.95)'><path d='M0,-34 Q19,-13 13,-1 Q8,9 0,9 Q-8,9 -13,-1 Q-17,-14 -6,-21 Q-4,-14 0,-14 Q4,-22 0,-34 Z' fill='#ff8a3c'/><path d='M0,-13 Q9,-3 5,3 Q0,8 -5,3 Q-8,-4 0,-13 Z' fill='#ffe08a'/></g></svg>",
+   "aciklama": "Hinduizm çok tanrılı bir dindir. Halk arasında en yaygın olanı Brahma, Vişnu ve Şiva inancıdır.",
+   "ek": "Hindu inancına göre Brahma yaratıcı, Vişnu koruyucu, Şiva ise yok edicidir.",
+   "akilda": "Yaratan, koruyan, yok eden",
+   "soru": {
+    "soru": "Hindu inancına göre yaratıcı tanrı hangisidir?",
+    "secenekler": [
+     "Brahma",
+     "Vişnu",
+     "Şiva"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Hindu inancına göre Brahma yaratıcıdır. (s. 177)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "Kast Sistemi",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='43.0' y='24' width='34' height='17' rx='4' fill='#ffd166' stroke='#fff'/><rect x='33.0' y='44' width='54' height='17' rx='4' fill='#e08a3a' stroke='#fff'/><rect x='23.0' y='64' width='74' height='17' rx='4' fill='#2f9e6e' stroke='#fff'/><rect x='13.0' y='84' width='94' height='17' rx='4' fill='#2f7fb8' stroke='#fff'/></svg>",
+   "aciklama": "Kast sistemi, toplumu dört sınıfa ayırır. Kişinin kastı doğumla belli olur, sonradan değişmez.",
+   "ek": "Brahminler din adamlarıdır. Kşatriyalar savaşçı ve politikacı, vaisyalar çiftçi ve tüccar, sudralar işçi ve hizmetçidir. Kast dışında kalanlara parya denir.",
+   "akilda": "Dört sınıf",
+   "soru": {
+    "soru": "Savaşçılar ve politikacılar hangi kasttadır?",
+    "secenekler": [
+     "Brahminler",
+     "Sudralar",
+     "Kşatriyalar"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın kastları sayan cümlelerini hatırla.",
+    "aciklama": "Kşatriyalar, savaşçılar ve politikacılardır. (s. 177)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Reenkarnasyon",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M60,22 A38,38 0 1 1 27,41' fill='none' stroke='#ffd166' stroke-width='5'/><path d='M18,44 L36,46 L31,29 Z' fill='#ffd166'/><g transform='translate(60 78) scale(1)'><path d='M0,0 V-20' stroke='#6cc070' stroke-width='4' stroke-linecap='round'/><path d='M0,-16 Q-18,-14 -18,-30 Q-2,-30 0,-16 Z M0,-20 Q18,-20 18,-36 Q2,-36 0,-20 Z' fill='#6cc070'/><path d='M-16,0 Q0,-9 16,0 Z' fill='#8a5a2e'/></g></svg>",
+   "aciklama": "Hindular, bütün canlıların tekrar tekrar dünyaya geldiğine inanır. Buna reenkarnasyon, yani ruh göçü denir.",
+   "ek": "Bu inanca göre doğum, ölüm ve yeniden doğum bir döngüdür. Hindular bu döngüye samsara der.",
+   "akilda": "Doğum, ölüm, yeniden doğum",
+   "soru": {
+    "soru": "Reenkarnasyon ne demektir?",
+    "secenekler": [
+     "Ruh göçü",
+     "Işık bayramı",
+     "Kutsal nehir"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Reenkarnasyon, ruh göçü demektir. (s. 177)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Karma",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(30 86) scale(1)'><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#d97a26' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><path d='M48,68 L66.0,68.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M72,68 L62.3,73.3 L62.3,62.7 Z' fill='#ffd166'/><g transform='translate(94 86) scale(1)'><path d='M0,0 V-20' stroke='#6cc070' stroke-width='4' stroke-linecap='round'/><path d='M0,-16 Q-18,-14 -18,-30 Q-2,-30 0,-16 Z M0,-20 Q18,-20 18,-36 Q2,-36 0,-20 Z' fill='#6cc070'/><path d='M-16,0 Q0,-9 16,0 Z' fill='#8a5a2e'/></g></svg>",
+   "aciklama": "Karma, kişinin bu dünyada yaptığı her şeyin gelecek yaşamını belirlediği inancıdır.",
+   "ek": "Düşünceler ve sözler de buna dâhildir. Bu inanca göre bir Hindu'nun hangi kastta doğacağı da geçmiş yaşamına bağlıdır.",
+   "akilda": "Bugün yapılan, yarını belirler",
+   "soru": {
+    "soru": "Karma inancında davranışlardan başka ne önemlidir?",
+    "secenekler": [
+     "Evin büyüklüğü",
+     "Düşünceler ve sözler",
+     "Doğulan ay"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci bölümünü hatırla.",
+    "aciklama": "Karma; düşünce, söz ve eylemlerin hepsini kapsar. (s. 177)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Hindu Ahlakı",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 58) scale(1)'><g transform='translate(0 0) scale(1.7)'><path d='M0,-18 V16 M-10,17 H10 M-20,-13 H20' stroke='#ffd166' stroke-width='3' stroke-linecap='round' fill='none'/><circle cy='-18' r='3' fill='#ffd166'/><path d='M-20,-13 L-27,4 H-13 Z M20,-13 L13,4 H27 Z' fill='none' stroke='#ffd166' stroke-width='1.5'/><path d='M-28,4 a8,6 0 0 0 16,0 Z M12,4 a8,6 0 0 0 16,0 Z' fill='#ffd166'/></g></g></svg>",
+   "aciklama": "Hindu ahlakının temelinde karma inancı vardır.",
+   "ek": "Hindulara göre ahlaklı olmak için bilgelik ve iyilik gerekir. Kastının kurallarına uyan kişi, ahlaklı sayılır.",
+   "akilda": "Bilgelik ve iyilik",
+   "soru": {
+    "soru": "Hindulara göre ahlaklı olmak için ne gerekir?",
+    "secenekler": [
+     "Güç ve hız",
+     "Zenginlik ve ün",
+     "Bilgelik ve iyilik"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ikinci bölümünü hatırla.",
+    "aciklama": "Ahlaklı olmak için bilgelik ve iyilik değerlerine ihtiyaç vardır. (s. 177)"
+   },
+   "renk": "#c2487f"
+  }
+ ],
+ "biliyorMusun": [
+  "Hinduizm'de yaklaşık 330 milyon tanrı ve tanrıça vardır. (s. 177)"
+ ],
+ "akildaKalsin": [
+  "Hinduizm, farklı inançların karışımından doğdu.",
+  "Hinduizm çok tanrılı bir dindir.",
+  "Kast sistemi, toplumu dört sınıfa ayırır.",
+  "Doğum ve ölüm döngüsüne samsara denir.",
+  "Karma, yapılanların gelecek yaşamı belirlemesidir.",
+  "Hindu ahlakının temelinde karma inancı vardır."
+ ],
+ "sorular": [
+  {
+   "soru": "Hinduizm'i Yahudilikten ayıran özellik hangisidir?",
+   "secenekler": [
+    "Çok tanrılı olması",
+    "İbadetinin olması",
+    "Kutsal metinlerinin olması"
+   ],
+   "dogru": 0,
+   "ipucu": "Yahudilikte kaç tanrıya inanılır?",
+   "aciklama": "Hinduizm çok tanrılı, Yahudilik tek tanrılı bir dindir. (s. 165, 177)",
+   "kavram": "Brahma, Vişnu ve Şiva"
+  },
+  {
+   "soru": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+   "secenekler": [
+    "Brahma – yaratıcı",
+    "Şiva – yok edici",
+    "Vişnu – kast"
+   ],
+   "dogru": 2,
+   "ipucu": "Brahma, Vişnu ve Şiva kartının son cümlesini hatırla.",
+   "aciklama": "Hindu inancına göre Vişnu koruyucudur. Kast ise toplumdaki sınıftır. (s. 177)",
+   "kavram": "Brahma, Vişnu ve Şiva"
+  },
+  {
+   "soru": "Hinduizm'e göre çiftçilik yapan bir aile hangi kasttadır?",
+   "secenekler": [
+    "Brahminler",
+    "Vaisyalar",
+    "Kşatriyalar"
+   ],
+   "dogru": 1,
+   "ipucu": "Çiftçiler, tüccarlarla aynı kasttaydı.",
+   "aciklama": "Vaisyalar, çiftçiler ve tüccarlardır. (s. 177)",
+   "kavram": "Kast Sistemi"
+  },
+  {
+   "soru": "Hindular dinlerine neden “Sanatana Dharma” der?",
+   "secenekler": [
+    "Ezeli yasa saydıkları için",
+    "Bir kralın adı olduğu için",
+    "Bir şehrin adı olduğu için"
+   ],
+   "dogru": 0,
+   "ipucu": "Bu adın anlamını hatırla.",
+   "aciklama": "Sanatana Dharma, “ezeli yasa” anlamına gelir. (s. 176)",
+   "kavram": "Hinduizm"
+  },
+  {
+   "soru": "Kast sisteminin dışında kalanlar için hangisi doğrudur?",
+   "secenekler": [
+    "Bütün kastları onlar yönetir",
+    "İstedikleri kasta geçerler",
+    "Bazı yerlere girmeleri yasaktır"
+   ],
+   "dogru": 2,
+   "ipucu": "Paryalardan söz eden cümleyi hatırla.",
+   "aciklama": "Paryaların kamuya açık bazı yerlere girmeleri yasaktır. (s. 177)",
+   "kavram": "Kast Sistemi"
+  },
+  {
+   "soru": "Karma ile reenkarnasyon arasında nasıl bir ilişki vardır?",
+   "secenekler": [
+    "İkisi de bir bayramın adıdır",
+    "Karma, yeniden doğulacak hayatı belirler",
+    "Karma, reenkarnasyonu yasaklar"
+   ],
+   "dogru": 1,
+   "ipucu": "Karma kartının ilk cümlesini hatırla.",
+   "aciklama": "Karma inancına göre kişinin yaptıkları, yeniden doğacağı hayatı belirler. (s. 177)",
+   "kavram": "Karma"
+  },
+  {
+   "soru": "Doğum, ölüm ve yeniden doğum döngüsüne Hindular ne der?",
+   "secenekler": [
+    "Brahma",
+    "Mandir",
+    "Samsara"
+   ],
+   "dogru": 2,
+   "ipucu": "Reenkarnasyon kartının son cümlesini hatırla.",
+   "aciklama": "Hindular bu döngüye samsara der. (s. 177)",
+   "kavram": "Reenkarnasyon"
+  },
+  {
+   "soru": "Kast sistemi için hangisi söylenebilir?",
+   "secenekler": [
+    "Kişinin yaşamını etkiler",
+    "Herkese aynı hakları verir",
+    "Meslek değişince değişir"
+   ],
+   "dogru": 0,
+   "ipucu": "Paryaları anlatan cümleyi düşün.",
+   "aciklama": "Kişinin kastı, onun yaşamını şekillendirir. (s. 177, 190)",
+   "kavram": "Kast Sistemi"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
