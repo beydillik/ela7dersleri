@@ -1,0 +1,282 @@
+{
+ "kod": "din2",
+ "ders": "Din Kültürü ve Ahlak Bilgisi",
+ "sinif": "7. Sınıf",
+ "donem": "2. Dönem",
+ "animasyon": true,
+ "gorunum": "hizli",
+ "okuPilot": true,
+ "olumsuzVurgu": true,
+ "tema": {
+  "ad": "din",
+  "desen": "cini",
+  "font": "Nunito:wght@400;600;700;800"
+ },
+ "bot": {
+  "ad": "Lekle",
+  "dugme": "Lekle'ye sor",
+  "svg": "<svg viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Lekle'><circle cx='32' cy='32' r='32' fill='#1a7f86'/><path d='M27 47l-3 12M35 47l2 12M21 59h5M35 59h5' stroke='#f08a4b' stroke-width='2.4' stroke-linecap='round'/><ellipse cx='30' cy='40' rx='15' ry='9' fill='#fffaf0'/><path d='M15 39q8 -2 24 1q-4 8 -17 8q-6 -1 -10 -5z' fill='#1b2340'/><path d='M16 41l-9 5 10 0z' fill='#1b2340'/><path d='M39 36q5 -9 2 -17' stroke='#fffaf0' stroke-width='6' fill='none' stroke-linecap='round'/><circle cx='41' cy='17' r='6.5' fill='#fffaf0'/><path d='M46.5 15.5l14 4.5-14 1.5z' fill='#f08a4b'/><circle cx='42.5' cy='15.5' r='1.6' fill='#1b2340'/><path d='M36.5 14.5q2.5 -2 5 -1.6' stroke='#1b2340' stroke-width='1' fill='none' stroke-linecap='round'/><path d='M25 33l1.4 2.6 2.9.4-2.1 2 .5 2.9-2.7-1.4-2.6 1.4.5-2.9-2.1-2 2.9-.4z' fill='#d4a72c'/></svg>",
+  "karsilama": "Merhaba! Ben Lekle, Din Kültürü ve Ahlak Bilgisi robotuyum. Şu an \"{konu}\" konusundayız. Ne merak ediyorsun?",
+  "oneriler": [
+   "Bu konuyu bana kısaca anlat",
+   "Bir örnekle açıklar mısın?",
+   "Bana kolay bir soru sor",
+   "Hangi kavramlar önemli?"
+  ],
+  "ekTalimat": "Bu bir Din Kültürü ve Ahlak Bilgisi dersi. Kitaptaki tanım, terim ve sınıflandırmalara sadık kal; inanç konularını kitabın ifadesiyle anlat. Ayet ya da hadis yazacaksan yalnızca kitapta geçeni, kitaptaki meal ve kaynağıyla (sure adı, ayet numarası, sayfa) ver; kitapta olmayan ayet, hadis ya da kıssa ayrıntısı uydurma. Kitaptaki Arapça metinleri yazma; surelerin okunuşunu ve anlamını kitaptaki gibi verebilirsin. Yahudilik, Hristiyanlık, Hinduizm ve Budizm konularında hepsine aynı saygıyla, tarafsız ve kitabın bilgisiyle yaklaş; dinleri ve mensuplarını yarıştırma, küçümseme. Savaşları anlatırken yaralanma ve ölüm ayrıntısına girme. Öğrencinin kendi ibadet ve dinî yükümlülükleriyle ilgili kişisel sorularında hüküm verme; kitaptaki genel bilgiyi söyle ve ailesine ya da öğretmenine sormasını öner. Kavramları gündelik bir örnekle kısa anlat; en fazla 4 kısa, numaralı adım yaz. Yanlış cevapta nedenini nazikçe göster ve tekrar denemesini iste."
+ },
+ "uniteler": [
+  {
+   "ad": "4. Ünite: Peygamber Olarak Hz. Muhammed",
+   "no": 4,
+   "konular": [
+    {
+     "id": "u4k1",
+     "baslik": "Cahiliye Dönemi ve İlk Vahiy",
+     "sayfalar": "s. 124, 125",
+     "kaynakSayfalar": [
+      [
+       124,
+       124
+      ],
+      [
+       125,
+       125
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u4k2",
+     "baslik": "Gizli ve Açık Davet",
+     "sayfalar": "s. 126, 127",
+     "kaynakSayfalar": [
+      [
+       126,
+       126
+      ],
+      [
+       127,
+       127
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u4k3",
+     "baslik": "Mekke'de Zor Yıllar",
+     "sayfalar": "s. 128, 129",
+     "kaynakSayfalar": [
+      [
+       128,
+       128
+      ],
+      [
+       129,
+       129
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u4k4",
+     "baslik": "Taif, İsra ve Miraç, Akabe Biatleri",
+     "sayfalar": "s. 129, 130",
+     "kaynakSayfalar": [
+      [
+       129,
+       129
+      ],
+      [
+       130,
+       130
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u4k5",
+     "baslik": "Hicret",
+     "sayfalar": "s. 134, 135, 136",
+     "kaynakSayfalar": [
+      [
+       134,
+       134
+      ],
+      [
+       135,
+       135
+      ],
+      [
+       136,
+       136
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u4k6",
+     "baslik": "Medine'de Yeni Toplum",
+     "sayfalar": "s. 140–142",
+     "kaynakSayfalar": [
+      [
+       140,
+       142
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u4k7",
+     "baslik": "Bedir'den Mekke'nin Fethine",
+     "sayfalar": "s. 143–144",
+     "kaynakSayfalar": [
+      [
+       143,
+       144
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u4k8",
+     "baslik": "Davet Mektupları ve Veda Hutbesi",
+     "sayfalar": "s. 145–147",
+     "kaynakSayfalar": [
+      [
+       145,
+       147
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u4k9",
+     "baslik": "Bir Sure Öğreniyorum: Nasr Suresi",
+     "sayfalar": "s. 149–152",
+     "kaynakSayfalar": [
+      [
+       149,
+       152
+      ]
+     ],
+     "hazir": false
+    }
+   ]
+  },
+  {
+   "ad": "5. Ünite: Yaşayan Dünya Dinleri",
+   "no": 5,
+   "konular": [
+    {
+     "id": "u5k1",
+     "baslik": "Yahudilik: İnanç ve Kutsal Metinler",
+     "sayfalar": "s. 164–166",
+     "kaynakSayfalar": [
+      [
+       164,
+       166
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k2",
+     "baslik": "Yahudilik: İbadet, Mabet ve Semboller",
+     "sayfalar": "s. 166–168",
+     "kaynakSayfalar": [
+      [
+       166,
+       168
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k3",
+     "baslik": "Hristiyanlık: İnanç ve Kutsal Metinler",
+     "sayfalar": "s. 170–172",
+     "kaynakSayfalar": [
+      [
+       170,
+       172
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k4",
+     "baslik": "Hristiyanlık: İbadet, Mabet ve Semboller",
+     "sayfalar": "s. 172–174",
+     "kaynakSayfalar": [
+      [
+       172,
+       174
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k5",
+     "baslik": "Hinduizm: Tanrı İnancı, Kast, Karma",
+     "sayfalar": "s. 176–178",
+     "kaynakSayfalar": [
+      [
+       176,
+       178
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k6",
+     "baslik": "Hinduizm: İbadet, Mabet ve Semboller",
+     "sayfalar": "s. 178–179",
+     "kaynakSayfalar": [
+      [
+       178,
+       179
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k7",
+     "baslik": "Budizm: Buda, Dört Hakikat, Nirvana",
+     "sayfalar": "s. 181–182",
+     "kaynakSayfalar": [
+      [
+       181,
+       182
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k8",
+     "baslik": "Budizm: İbadet, Mabet ve Semboller",
+     "sayfalar": "s. 182–183",
+     "kaynakSayfalar": [
+      [
+       182,
+       183
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u5k9",
+     "baslik": "Dört Dini Karşılaştır",
+     "sayfalar": "s. 164–184",
+     "kaynakSayfalar": [
+      [
+       164,
+       184
+      ]
+     ],
+     "hazir": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "id": "u4k4",
+ "unite": "4. Ünite: Peygamber Olarak Hz. Muhammed",
+ "baslik": "Taif, İsra ve Miraç, Akabe Biatleri",
+ "sayfalar": "s. 129, 130",
+ "giris": "Hüzün Yılı'ndan sonra neler oldu? Bu konuda Taif yolculuğunu, İsra ve Miraç'ı ve Yesriblilerin verdiği sözü öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Taif Yolculuğu",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,120 V84 Q30,54 60,78 Q92,48 120,80 V98 Q120,120 98,120 Z' fill='#8f7048'/><path d='M14,108 Q50,96 62,80 T96,52' stroke='#ffd166' stroke-width='5' fill='none' stroke-dasharray='8 7' stroke-linecap='round'/><g transform='translate(96 52) scale(0.6)'><rect x='-26' y='-40' width='52' height='40' fill='#e8cfa0' stroke='#1b2340' stroke-width='1.3'/><path d='M-28,-40 V-46 H-20 V-42 H-12 V-46 H-4 V-42 H4 V-46 H12 V-42 H20 V-46 H28 V-40 Z' fill='#e8cfa0' stroke='#1b2340' stroke-width='1.1'/><path d='M-7,0 V-17 Q0,-25 7,-17 V0 Z' fill='#6b4a2b' stroke='#1b2340' stroke-width='.8'/><rect x='-20' y='-31' width='9' height='10' rx='1' fill='#5d6f94' stroke='#1b2340' stroke-width='.8'/><rect x='11' y='-31' width='9' height='10' rx='1' fill='#5d6f94' stroke='#1b2340' stroke-width='.8'/></g></svg>",
+   "aciklama": "Hz. Muhammed, Zeyd bin Harise ile Taif'e gidip halkı İslam'a davet etti.",
+   "ek": "Taifliler, Kureyşlilerle ticaretleri bozulmasın diye daveti kabul etmedi. Onlara çok kötü davrandılar. Hz. Muhammed ise doğru yolu bulmaları için dua etti.",
+   "akilda": "Kötülüğe karşı dua",
+   "soru": {
+    "soru": "Taif'te davet nasıl karşılandı?",
+    "secenekler": [
+     "Sevinçle karşılandı",
+     "Kabul edilmedi",
+     "Bir yıl ertelendi"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın Taiflilerden söz eden cümlesini hatırla.",
+    "aciklama": "Taifliler bu daveti kabul etmemiştir. (s. 129)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "İsra",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 30) scale(0.7)'><path d='M6,-16 a17,17 0 1 0 9,27 a14,14 0 0 1 -9,-27 Z' fill='#ffe58a'/></g><circle cx='20' cy='24' r='2' fill='#fff'/><circle cx='38' cy='40' r='1.6' fill='#fff'/><circle cx='88' cy='20' r='1.8' fill='#fff'/><circle cx='102' cy='40' r='1.6' fill='#fff'/><g transform='translate(28 102) scale(0.62)'><path d='M-34,0 V-58 H20 L34,-66 V-10 L20,0 Z' fill='#14161f' stroke='#aab4d4' stroke-width='1.6'/><path d='M20,0 V-58 L34,-66 V-10 Z' fill='#262a3a'/><path d='M-34,-48 H20 L34,-56 V-48 L20,-40 H-34 Z' fill='#d4a72c'/><rect x='-2' y='-32' width='13' height='28' fill='#d4a72c'/></g><g transform='translate(90 102) scale(0.8)'><rect x='-26' y='-22' width='52' height='22' fill='#dfe6f5' stroke='#1b2340'/><path d='M-18,-22 Q-18,-44 0,-46 Q18,-44 18,-22 Z' fill='#d4a72c' stroke='#1b2340'/></g><path d='M30,56 Q60,38 86,56 M78,46 L87,57 L73,58' stroke='#ffd166' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+   "aciklama": "İsra, “gece yürüyüşü” demektir.",
+   "ek": "Hz. Muhammed'in bir gece Mescid-i Haram'dan Mescid-i Aksa'ya götürülmesine denir.",
+   "akilda": "Mescid-i Haram'dan Mescid-i Aksa'ya",
+   "soru": {
+    "soru": "İsra ne demektir?",
+    "secenekler": [
+     "Güzel söz",
+     "Büyük sevinç",
+     "Gece yürüyüşü"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "İsra, “gece yürüyüşü” anlamına gelir. (s. 130)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "Miraç",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='20' cy='30' r='2' fill='#fff'/><circle cx='42' cy='18' r='1.6' fill='#fff'/><circle cx='84' cy='22' r='1.8' fill='#fff'/><circle cx='102' cy='44' r='2' fill='#fff'/><circle cx='26' cy='60' r='1.6' fill='#fff'/><circle cx='96' cy='74' r='1.6' fill='#fff'/><path d='M60,100 V34 M44,50 L60,30 L76,50' stroke='#ffd166' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+   "aciklama": "Miraç, Hz. Muhammed'in Mescid-i Aksa'dan Allah katına yükseltilmesidir.",
+   "ek": "Bu olay, üzüntülü günlerden sonra Hz. Muhammed'e moral verdi.",
+   "akilda": "Yükselme",
+   "soru": {
+    "soru": "Miraç Hz. Muhammed'i nasıl etkiledi?",
+    "secenekler": [
+     "Ona moral verdi",
+     "Onu yordu",
+     "Onu üzdü"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "İsra ve Miraç, Hz. Peygamber'e moral vermiştir. (s. 130)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Yesrib",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,92 H120 V98 Q120,120 98,120 H22 Q0,120 0,98 Z' fill='#6e5a3a'/><g transform='translate(22 98) scale(1.05)'><path d='M-2,0 Q3,-22 0,-42 H4 Q8,-20 4,0 Z' fill='#8a5a2e' stroke='#5d3c1c' stroke-width='.8'/><path d='M2,-42 Q-10,-58 -22,-42' stroke='#3f8a4f' stroke-width='4.5' fill='none' stroke-linecap='round'/><path d='M2,-42 Q-6,-64 -14,-58' stroke='#3f8a4f' stroke-width='4.5' fill='none' stroke-linecap='round'/><path d='M2,-42 Q14,-58 26,-42' stroke='#3f8a4f' stroke-width='4.5' fill='none' stroke-linecap='round'/><path d='M2,-42 Q10,-64 18,-58' stroke='#3f8a4f' stroke-width='4.5' fill='none' stroke-linecap='round'/><path d='M2,-42 Q2,-58 2,-62' stroke='#3f8a4f' stroke-width='4.5' fill='none' stroke-linecap='round'/><circle cx='-3' cy='-39' r='2.6' fill='#7a3f1d'/><circle cx='7' cy='-39' r='2.6' fill='#7a3f1d'/></g><g transform='translate(98 98) scale(1.05)'><path d='M-2,0 Q3,-22 0,-42 H4 Q8,-20 4,0 Z' fill='#8a5a2e' stroke='#5d3c1c' stroke-width='.8'/><path d='M2,-42 Q-10,-58 -22,-42' stroke='#3f8a4f' stroke-width='4.5' fill='none' stroke-linecap='round'/><path d='M2,-42 Q-6,-64 -14,-58' stroke='#3f8a4f' stroke-width='4.5' fill='none' stroke-linecap='round'/><path d='M2,-42 Q14,-58 26,-42' stroke='#3f8a4f' stroke-width='4.5' fill='none' stroke-linecap='round'/><path d='M2,-42 Q10,-64 18,-58' stroke='#3f8a4f' stroke-width='4.5' fill='none' stroke-linecap='round'/><path d='M2,-42 Q2,-58 2,-62' stroke='#3f8a4f' stroke-width='4.5' fill='none' stroke-linecap='round'/><circle cx='-3' cy='-39' r='2.6' fill='#7a3f1d'/><circle cx='7' cy='-39' r='2.6' fill='#7a3f1d'/></g><g transform='translate(60 98) scale(1.1)'><rect x='-26' y='-40' width='52' height='40' fill='#e8cfa0' stroke='#1b2340' stroke-width='1.3'/><path d='M-28,-40 V-46 H-20 V-42 H-12 V-46 H-4 V-42 H4 V-46 H12 V-42 H20 V-46 H28 V-40 Z' fill='#e8cfa0' stroke='#1b2340' stroke-width='1.1'/><path d='M-7,0 V-17 Q0,-25 7,-17 V0 Z' fill='#6b4a2b' stroke='#1b2340' stroke-width='.8'/><rect x='-20' y='-31' width='9' height='10' rx='1' fill='#ffe58a' stroke='#1b2340' stroke-width='.8'/><rect x='11' y='-31' width='9' height='10' rx='1' fill='#ffe58a' stroke='#1b2340' stroke-width='.8'/></g></svg>",
+   "aciklama": "Yesrib, Medine'nin Hicret'ten önceki adıdır.",
+   "ek": "620 yılında altı Yesribli, Hz. Muhammed'i dinleyip Müslüman oldu.",
+   "akilda": "Medine'nin eski adı",
+   "soru": {
+    "soru": "Yesrib bugün hangi adla bilinir?",
+    "secenekler": [
+     "Mekke",
+     "Medine",
+     "Taif"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Medine'nin Hicret'ten önceki adı Yesrib'dir. (s. 130)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Birinci Akabe Biati",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,92 H120 V98 Q120,120 98,120 H22 Q0,120 0,98 Z' fill='#6e5a3a'/><g transform='translate(60 96) scale(1.3)'><path d='M-26,0 L0,-34 L26,0 Z' fill='#e8d5a8' stroke='#1b2340' stroke-width='1.4'/><path d='M-7,0 L0,-20 L7,0 Z' fill='#6b4a2b'/></g><text x='60' y='42' text-anchor='middle' fill='#ffd166' font-size='28' font-weight='700'>12</text></svg>",
+   "aciklama": "On iki Yesribli, Akabe'de Hz. Muhammed ile gizlice görüştü.",
+   "ek": "Hırsızlık yapmamak ve iftira etmemek gibi sözler verdiler. Böyle söz vermeye biat denir.",
+   "akilda": "12 kişi, söz verme",
+   "soru": {
+    "soru": "Birinci Akabe Biati'ne kaç Yesribli katıldı?",
+    "secenekler": [
+     "Altı",
+     "Yetmiş beş",
+     "On iki"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Birinci Akabe Biati'ne on iki kişi katılmıştır. (s. 130)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Musab bin Umeyr",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 74) scale(2.1)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#2f9e6e' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><path d='M22,96 H98' stroke='#ffd166' stroke-width='6' stroke-linecap='round'/></svg>",
+   "aciklama": "Hz. Muhammed, Yesriblilere İslam'ı anlatması için Musab bin Umeyr'i gönderdi.",
+   "ek": "Onun çabasıyla Yesrib'in ileri gelenlerinden çoğu Müslüman oldu.",
+   "akilda": "Yesrib'e gönderilen öğretici",
+   "soru": {
+    "soru": "Musab bin Umeyr'in çabasıyla kimlerin çoğu Müslüman oldu?",
+    "secenekler": [
+     "Yesrib'in ileri gelenlerinin",
+     "Taif halkının",
+     "Mekkeli müşriklerin"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Yesrib'in ileri gelenlerinden çoğu Müslüman olmuştur. (s. 130)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "İkinci Akabe Biati",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,92 H120 V98 Q120,120 98,120 H22 Q0,120 0,98 Z' fill='#6e5a3a'/><g transform='translate(32 96) scale(1)'><path d='M-26,0 L0,-34 L26,0 Z' fill='#e8d5a8' stroke='#1b2340' stroke-width='1.4'/><path d='M-7,0 L0,-20 L7,0 Z' fill='#6b4a2b'/></g><g transform='translate(88 96) scale(1)'><path d='M-26,0 L0,-34 L26,0 Z' fill='#cfd9b0' stroke='#1b2340' stroke-width='1.4'/><path d='M-7,0 L0,-20 L7,0 Z' fill='#6b4a2b'/></g><text x='60' y='44' text-anchor='middle' fill='#ffd166' font-size='28' font-weight='700'>75</text></svg>",
+   "aciklama": "Ertesi yıl yetmiş beş Yesribli Müslüman, Akabe'ye geldi.",
+   "ek": "Hz. Muhammed'i şehirlerine davet ettiler. Mekkeli Müslümanları koruyacaklarına söz verdiler.",
+   "akilda": "75 kişi, davet ve koruma",
+   "soru": {
+    "soru": "Yesribliler Hz. Muhammed'i nereye davet etti?",
+    "secenekler": [
+     "Taif'e",
+     "Kendi şehirlerine",
+     "Habeşistan'a"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci bölümünü hatırla.",
+    "aciklama": "Yesribliler, Hz. Muhammed'i şehirlerine davet etmiştir. (s. 130)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "biliyorMusun": [
+  "İsra ve Miraç olayının Recep ayının 27. gecesinde gerçekleştiği kabul edilir. (s. 130)"
+ ],
+ "akildaKalsin": [
+  "Hz. Muhammed, Taiflilerin doğru yolu bulması için dua etti.",
+  "İsra, Mescid-i Haram'dan Mescid-i Aksa'ya gece yürüyüşüdür.",
+  "Miraç, Allah katına yükseltilmedir.",
+  "Medine'nin eski adı Yesrib'dir.",
+  "Birinci Akabe Biati'ne on iki kişi katıldı.",
+  "İkinci Akabe Biati'nde Hz. Muhammed, Yesrib'e davet edildi."
+ ],
+ "sorular": [
+  {
+   "soru": "Taiflilerin daveti reddetmesinin sebebi neydi?",
+   "secenekler": [
+    "Hz. Muhammed'i tanımamaları",
+    "Şehirlerinde yer olmaması",
+    "Kureyşlilerle ticaretlerinin bozulmasından korkmaları"
+   ],
+   "dogru": 2,
+   "ipucu": "Daveti kabul etselerdi kiminle araları bozulurdu?",
+   "aciklama": "Taifliler, Kureyşlilerle akrabalık ve ticaret bağlarının zedelenmesinden endişe etmiştir. (s. 129)",
+   "kavram": "Taif Yolculuğu"
+  },
+  {
+   "soru": "Hz. Muhammed, kendisine kötü davranan Taifliler için ne yaptı?",
+   "secenekler": [
+    "Dua etti",
+    "Onlarla savaştı",
+    "Onları Kureyşlilere şikâyet etti"
+   ],
+   "dogru": 0,
+   "ipucu": "O, insanların doğru yolu bulmasını isterdi.",
+   "aciklama": "Hz. Peygamber, Taiflilerin doğru yola ulaşması için dua etmiştir. (s. 129)",
+   "kavram": "Taif Yolculuğu"
+  },
+  {
+   "soru": "“…bir gece Mescid-i Haram'dan çevresini bereketlendirdiğimiz Mescid-i Aksa'ya götüren Allah'ın şanı yücedir…” (İsra suresi, 1. ayet) Bu gece yolculuğu hangi olaydan sonra yaşandı?",
+   "secenekler": [
+    "Hicret'ten",
+    "Taif yolculuğundan",
+    "İkinci Akabe Biati'nden"
+   ],
+   "dogru": 1,
+   "ipucu": "Hz. Muhammed hangi üzücü günlerden sonra moral buldu?",
+   "aciklama": "İsra ve Miraç, Hüzün Yılı'ndan ve Taif yolculuğundan sonra gerçekleşmiştir. (s. 130)",
+   "kavram": "İsra"
+  },
+  {
+   "soru": "İsra ve Miraç, müminleri nasıl etkiledi?",
+   "secenekler": [
+    "İmanlarını güçlendirdi",
+    "Yolculuklarını kolaylaştırdı",
+    "Zenginleşmelerini sağladı"
+   ],
+   "dogru": 0,
+   "ipucu": "Mümin, inanan kişidir. Onda ne güçlenir?",
+   "aciklama": "Bu olay müminlerin imanını güçlendirmiştir. (s. 130)",
+   "kavram": "Miraç"
+  },
+  {
+   "soru": "Akabe'deki görüşmelere katılanların sayısı yıldan yıla nasıl değişti?",
+   "secenekler": [
+    "Azaldı",
+    "Aynı kaldı",
+    "Arttı"
+   ],
+   "dogru": 2,
+   "ipucu": "Birinci ve ikinci biattaki sayıları karşılaştır.",
+   "aciklama": "Birinci biata 12, ikincisine 75 kişi katılmıştır. (s. 130)",
+   "kavram": "İkinci Akabe Biati"
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi Birinci Akabe Biati'nde verilen sözlerden biridir?",
+   "secenekler": [
+    "Mekke'ye taşınmak",
+    "İftira etmemek",
+    "Her yıl Taif'e gitmek"
+   ],
+   "dogru": 1,
+   "ipucu": "Verilen sözler günahlardan uzak durmakla ilgiliydi.",
+   "aciklama": "Yesribliler hırsızlık ve iftira gibi günahları işlemeyeceklerine söz vermiştir. (s. 130)",
+   "kavram": "Birinci Akabe Biati"
+  },
+  {
+   "soru": "İki biat arasında Yesrib'de Müslümanların artmasına en çok kim katkı sağladı?",
+   "secenekler": [
+    "Musab bin Umeyr",
+    "Zeyd bin Harise",
+    "Ebu Talib"
+   ],
+   "dogru": 0,
+   "ipucu": "Hz. Muhammed, Yesrib'e kimi göndermişti?",
+   "aciklama": "Hz. Muhammed'in gönderdiği Musab bin Umeyr, Yesriblilere İslam'ı anlatmıştır. (s. 130)",
+   "kavram": "Musab bin Umeyr"
+  },
+  {
+   "soru": "Olayların doğru sırası hangisidir?",
+   "secenekler": [
+    "İkinci Akabe Biati – Taif yolculuğu – Hüzün Yılı",
+    "Taif yolculuğu – İkinci Akabe Biati – Hüzün Yılı",
+    "Hüzün Yılı – Taif yolculuğu – İkinci Akabe Biati"
+   ],
+   "dogru": 2,
+   "ipucu": "Hz. Muhammed iki yakınını kaybettikten sonra nereye gitti?",
+   "aciklama": "Önce Hüzün Yılı, sonra Taif yolculuğu, daha sonra Akabe biatleri yaşanmıştır. (s. 129–130)",
+   "kavram": "Taif Yolculuğu"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Taif Yolculuğu": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kötülüğe iyilikle karşılık veren kim? Dokun.",
+     "cumle": "{Emre kendisine bağırana daha çok bağırdı.} {+Ceren onu üzen çocuğa “Umarım günün güzel geçer.” dedi.} {Tuna küsüp eve gitti.}"
+    }
+   },
+   "Birinci Akabe Biati": {
+    "ara": {
+     "yer": "e",
+     "soru": "Biat kelimesine en yakın davranış hangisi? Dokun.",
+     "cumle": "{+Takım, “Birbirimizi hiç kırmayacağız.” diye söz verdi.} {Takım, yeni bir top aldı.} {Takım, maçtan sonra dağıldı.}"
+    }
+   },
+   "İkinci Akabe Biati": {
+    "ara": {
+     "yer": "e",
+     "soru": "Zor durumdaki birine evini açan kim? Dokun.",
+     "cumle": "{Okan yeni gelen komşuya uzaktan baktı.} {Derya kapısını kilitledi.} {+Kerem, evi su basan arkadaşına “Bizde kalın.” dedi.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "İsra, Mescid-i Haram'dan {Mescid-i Aksa'ya|Taif'e} gece yürüyüşüdür."
+   },
+   {
+    "i": 3,
+    "c": "Medine'nin eski adı {Yesrib'dir|Akabe'dir}."
+   }
+  ]
+ }
+}

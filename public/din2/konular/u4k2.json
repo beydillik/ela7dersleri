@@ -1,0 +1,288 @@
+{
+ "id": "u4k2",
+ "unite": "4. Ünite: Peygamber Olarak Hz. Muhammed",
+ "baslik": "Gizli ve Açık Davet",
+ "sayfalar": "s. 126, 127",
+ "giris": "Vahiy bir süre kesildi, sonra yeniden geldi. Bu konuda İslam'a davetin önce gizli, sonra açıktan nasıl yapıldığını öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Fetretülvahiy",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 104) scale(1)'><path d='M-52.0,0 Q-32.24,-23.8 -20.8,-43.4 L-12.48,-51.8 Q-4.16,-70 5.2,-66.5 Q15.6,-56.0 21.84,-38.5 Q36.4,-19.6 52.0,0 Z' fill='#8f7048' stroke='#1b2340' stroke-width='1.6'/><path d='M-26.0,-21.0 l6.24,-7.0 l5.2,4.2 M15.6,-21.0 l5.2,-8.4 l6.24,7.0 M-1.04,-14.0 l5.2,-5.6000000000000005 l5.2,4.9' stroke='#7c5c38' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(62 78) scale(0.65)'><path d='M-24,2 Q-28,-22 -10,-32 Q10,-38 22,-20 Q28,-8 24,2 Z' fill='#7c5c38' stroke='#1b2340' stroke-width='1.4'/><path d='M-14,2 Q-16,-16 -3,-23 Q10,-24 14,-8 L14,2 Z' fill='#241a12'/></g><path d='M22,30 H42 M52,30 H56 M64,30 H68 M78,30 H98' stroke='#ffd166' stroke-width='5' stroke-linecap='round'/></svg>",
+   "aciklama": "İlk vahiyden sonra vahiy bir süre kesildi. Bu döneme fetretülvahiy denir.",
+   "ek": "Hz. Muhammed bu günlerde endişelendi. Sonra Müddessir suresinin ilk beş ayeti geldi ve bu dönem bitti.",
+   "akilda": "Vahye ara",
+   "soru": {
+    "soru": "Fetretülvahiy ne demektir?",
+    "secenekler": [
+     "Vahyin yazıldığı dönem",
+     "Vahyin kesildiği dönem",
+     "Vahyin bittiği dönem"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk iki cümlesini hatırla.",
+    "aciklama": "Vahyin kesildiği bu döneme fetretülvahiy denir. (s. 126)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Gizli Davet",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,92 H120 V98 Q120,120 98,120 H22 Q0,120 0,98 Z' fill='#6e5a3a'/><g transform='translate(54 98) scale(1.2)'><rect x='-26' y='-40' width='52' height='40' fill='#d9bd8c' stroke='#1b2340' stroke-width='1.3'/><path d='M-28,-40 V-46 H-20 V-42 H-12 V-46 H-4 V-42 H4 V-46 H12 V-42 H20 V-46 H28 V-40 Z' fill='#d9bd8c' stroke='#1b2340' stroke-width='1.1'/><path d='M-7,0 V-17 Q0,-25 7,-17 V0 Z' fill='#6b4a2b' stroke='#1b2340' stroke-width='.8'/><rect x='-20' y='-31' width='9' height='10' rx='1' fill='#ffe58a' stroke='#1b2340' stroke-width='.8'/><rect x='11' y='-31' width='9' height='10' rx='1' fill='#ffe58a' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(98 28) scale(0.7)'><path d='M6,-16 a17,17 0 1 0 9,27 a14,14 0 0 1 -9,-27 Z' fill='#ffe58a'/></g><circle cx='24' cy='28' r='2' fill='#fff'/><circle cx='46' cy='20' r='1.6' fill='#fff'/><circle cx='68' cy='32' r='1.6' fill='#fff'/></svg>",
+   "aciklama": "Hz. Muhammed davete yakın çevresinden başladı.",
+   "ek": "Önce ailesini, akrabalarını ve arkadaşlarını çağırdı. Bu davet yaklaşık üç yıl gizli sürdü.",
+   "akilda": "Yakınlar, üç yıl",
+   "soru": {
+    "soru": "Gizli davet yaklaşık kaç yıl sürdü?",
+    "secenekler": [
+     "Üç",
+     "On",
+     "Yirmi"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Davet yaklaşık üç yıl gizli sürmüştür. (s. 126)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "İlk Müslümanlar",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12' y='22' width='46' height='34' rx='8' fill='#2f7fb8' stroke='#fff' stroke-width='1.5'/><text x='35' y='43' text-anchor='middle' fill='#fff' font-size='9.5' font-weight='700'>eşi</text><rect x='62' y='22' width='46' height='34' rx='8' fill='#c0453f' stroke='#fff' stroke-width='1.5'/><text x='85' y='43' text-anchor='middle' fill='#fff' font-size='9.5' font-weight='700'>dostu</text><rect x='12' y='64' width='46' height='34' rx='8' fill='#2f9e6e' stroke='#fff' stroke-width='1.5'/><text x='35' y='85' text-anchor='middle' fill='#fff' font-size='9.5' font-weight='700'>kuzeni</text><rect x='62' y='64' width='46' height='34' rx='8' fill='#7a5ce0' stroke='#fff' stroke-width='1.5'/><text x='85' y='85' text-anchor='middle' fill='#fff' font-size='9.5' font-weight='700'>evlatlığı</text></svg>",
+   "aciklama": "İlk Müslümanlardan biri, eşi Hz. Hatice'dir. Amcasının oğlu Hz. Ali de onlardandır.",
+   "ek": "Yakın dostu Hz. Ebu Bekir ve evlatlığı Zeyd bin Harise de ilk Müslümanlardandır.",
+   "akilda": "Eşi, kuzeni, dostu, evlatlığı",
+   "soru": {
+    "soru": "Hz. Muhammed'in yakın dostu olan ilk Müslüman kimdir?",
+    "secenekler": [
+     "Hz. Ali",
+     "Zeyd bin Harise",
+     "Hz. Ebu Bekir"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Hz. Ebu Bekir, Hz. Muhammed'in yakın dostudur. (s. 126)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Darülerkâm",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,92 H120 V98 Q120,120 98,120 H22 Q0,120 0,98 Z' fill='#6e5a3a'/><path d='M0,92 Q26,52 58,92 Z' fill='#8f7048'/><g transform='translate(74 98) scale(1.4)'><rect x='-26' y='-40' width='52' height='40' fill='#e8cfa0' stroke='#1b2340' stroke-width='1.3'/><path d='M-28,-40 V-46 H-20 V-42 H-12 V-46 H-4 V-42 H4 V-46 H12 V-42 H20 V-46 H28 V-40 Z' fill='#e8cfa0' stroke='#1b2340' stroke-width='1.1'/><path d='M-7,0 V-17 Q0,-25 7,-17 V0 Z' fill='#6b4a2b' stroke='#1b2340' stroke-width='.8'/><rect x='-20' y='-31' width='9' height='10' rx='1' fill='#ffe58a' stroke='#1b2340' stroke-width='.8'/><rect x='11' y='-31' width='9' height='10' rx='1' fill='#ffe58a' stroke='#1b2340' stroke-width='.8'/></g></svg>",
+   "aciklama": "Darülerkâm, Erkam'ın Safa Tepesi yakınındaki evidir.",
+   "ek": "Müslümanlar gizli davet döneminde burada toplandı. Birlikte ibadet edip gelen ayetleri öğrendiler.",
+   "akilda": "Erkam'ın evi",
+   "soru": {
+    "soru": "Darülerkâm neresidir?",
+    "secenekler": [
+     "Bir ev",
+     "Bir mağara",
+     "Bir çarşı"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Darülerkâm, Erkam bin Ebülerkam'ın evidir. (s. 126)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Açık Davet",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,120 V96 Q30,52 62,60 Q96,66 120,100 V98 Q120,120 98,120 Z' fill='#a9855a'/><g transform='translate(60 56) scale(1.25)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#fff' stroke='#1b2340' stroke-width='1.2'/><path d='M-14,-24 H14 M-14,-16 H6' stroke='#1b2340' stroke-width='3' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Peygamberliğin dördüncü yılında açık davet başladı.",
+   "ek": "Hz. Muhammed önce akrabalarını yemeğe çağırdı. Amcası Ebu Leheb ona karşı çıktı. Sonra Safa Tepesi'nden bütün Mekkelilere seslendi. Mekkeliler, “Senin yalan söylediğini hiç görmedik.” dedi.",
+   "akilda": "Dördüncü yıl, Safa Tepesi",
+   "soru": {
+    "soru": "Hz. Muhammed bütün Mekkelilere nereden seslendi?",
+    "secenekler": [
+     "Uhud Dağı'ndan",
+     "Hira Mağarası'ndan",
+     "Safa Tepesi'nden"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın “bütün Mekkeliler” diyen cümlesini hatırla.",
+    "aciklama": "Hz. Muhammed, Safa Tepesi'nden bütün Mekkelilere seslenmiştir. (s. 127)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Müşriklerin Rahatsızlığı",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,92 H120 V98 Q120,120 98,120 H22 Q0,120 0,98 Z' fill='#6e5a3a'/><g transform='translate(34 98) scale(1.3)'><rect x='-11' y='-8' width='22' height='8' fill='#7d8494' stroke='#1b2340'/><path d='M-7,-8 V-30 Q0,-42 7,-30 V-8 Z' fill='#a3a9b8' stroke='#1b2340' stroke-width='1.2'/><path d='M-3,-26 L2,-20 L-2,-14' stroke='#7d8494' stroke-width='1.6' fill='none'/></g><g transform='translate(80 98) scale(0.95)'><path d='M-26,0 V-34 M26,0 V-34' stroke='#8a5a2e' stroke-width='3.5'/><path d='M-32,-32 L-24,-46 H24 L32,-32 Z' fill='#e0565b' stroke='#1b2340'/><path d='M-19,-32 L-14,-46 H-5 L-7,-32 Z M7,-32 L5,-46 H14 L19,-32 Z' fill='#fff'/><rect x='-28' y='-12' width='56' height='12' fill='#b98142' stroke='#1b2340'/><g transform='translate(-12 -11) scale(0.7)'><path d='M-15,-14 H15 L11,0 H-11 Z' fill='#b98142' stroke='#1b2340'/><path d='M-13,-9 H13 M-12,-4 H12' stroke='#8a5a2e'/><circle cx='-7' cy='-16' r='4.5' fill='#e0565b'/><circle cx='2' cy='-18' r='4.5' fill='#e08a3a'/><circle cx='9' cy='-16' r='4.5' fill='#6cc070'/></g><g transform='translate(13 -11) scale(0.7)'><path d='M-15,-14 H15 L11,0 H-11 Z' fill='#b98142' stroke='#1b2340'/><path d='M-13,-9 H13 M-12,-4 H12' stroke='#8a5a2e'/><circle cx='-7' cy='-16' r='4.5' fill='#e0565b'/><circle cx='2' cy='-18' r='4.5' fill='#e08a3a'/><circle cx='9' cy='-16' r='4.5' fill='#6cc070'/></g></g><g transform='translate(60 42) scale(0.9)'><path d='M-26,0 a11,11 0 0 1 3,-21 a15,15 0 0 1 28,-4 a12,12 0 0 1 21,12 a8,8 0 0 1 -2,13 Z' fill='#7d4a4a' stroke='#1b2340' stroke-width='1.2'/></g></svg>",
+   "aciklama": "Müşrik, Allah'a ortak koşan kişidir. Müşrikler İslam'ın yayılmasından rahatsız oldu.",
+   "ek": "Çünkü putlara tapmayı bırakmak istemiyorlardı. Ticari kazançlarını ve saygınlıklarını kaybetmekten de korkuyorlardı.",
+   "akilda": "Putlar, kazanç, saygınlık",
+   "soru": {
+    "soru": "Müşrikler neyi kaybetmekten korkuyordu?",
+    "secenekler": [
+     "Hayvanlarını",
+     "Ticari kazançlarını",
+     "Evlerini"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Müşriklerin ticari kazançları ve statüleri zarar görecekti. (s. 127)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "Kararlılık",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 44) scale(1)'><path d='M19.0,0.0 L27.0,0.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M16.5,9.5 L23.4,13.5' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M9.5,16.5 L13.5,23.4' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M0.0,19.0 L0.0,27.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-9.5,16.5 L-13.5,23.4' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-16.5,9.5 L-23.4,13.5' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-19.0,0.0 L-27.0,0.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-16.5,-9.5 L-23.4,-13.5' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-9.5,-16.5 L-13.5,-23.4' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-0.0,-19.0 L-0.0,-27.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M9.5,-16.5 L13.5,-23.4' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M16.5,-9.5 L23.4,-13.5' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/></g><circle cx='34' cy='44' r='15' fill='#ffd166'/><g transform='translate(88 46) scale(0.95)'><path d='M6,-16 a17,17 0 1 0 9,27 a14,14 0 0 1 -9,-27 Z' fill='#ffe58a'/></g><path d='M22,98 H98 M86,86 L98,98 L86,110' stroke='#57d68d' stroke-width='6' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+   "aciklama": "Müşrikler, amcası Ebu Talib'den Hz. Muhammed'i vazgeçirmesini istedi.",
+   "ek": "Hz. Muhammed, “Güneşi sağ elime, ayı da sol elime verseler hiçbir şey değişmez.” dedi. Ebu Talib de onu destekledi.",
+   "akilda": "Güneş ve ay sözü",
+   "soru": {
+    "soru": "Hz. Muhammed vazgeçmeyeceğini söyleyince Ebu Talib ne yaptı?",
+    "secenekler": [
+     "Yeğenini destekledi",
+     "Mekke'den ayrıldı",
+     "Yeğenine küstü"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Ebu Talib, yeğenini asla teslim etmeyeceğini söylemiştir. (s. 127)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "biliyorMusun": [
+  "Hz. Muhammed, Mekkelilere “Şu dağın arkasında bir düşman birliği var, desem inanır mısınız?” diye sordu. Onlar, “Evet, inanırız. Senin yalan söylediğini hiç görmedik.” dediler. (s. 127)"
+ ],
+ "akildaKalsin": [
+  "Vahye ara verilen döneme fetretülvahiy denir.",
+  "Davet, yakın çevreden başladı ve üç yıl gizli sürdü.",
+  "Müslümanlar, Darülerkâm'da toplandı.",
+  "Açık davet, peygamberliğin dördüncü yılında başladı.",
+  "Müşrikler, kazançlarını kaybetmekten korktu.",
+  "Hz. Muhammed, davetinden hiç vazgeçmedi."
+ ],
+ "sorular": [
+  {
+   "soru": "Hangisi gizli davet döneminde yaşandı?",
+   "secenekler": [
+    "Safa Tepesi'nden bütün Mekkelilere seslenmek",
+    "Ebu Leheb'in toplantıda sözü kesmesi",
+    "Erkam'ın evinde toplanmak"
+   ],
+   "dogru": 2,
+   "ipucu": "Kalabalığın duymayacağı yer hangisi?",
+   "aciklama": "Gizli davet döneminde Darülerkâm'da toplanılıyordu. (s. 126)",
+   "kavram": "Darülerkâm"
+  },
+  {
+   "soru": "Müddessir suresinin “Kalk da uyar.” (Müddessir suresi, 2. ayet) emri Hz. Muhammed'den ne istiyordu?",
+   "secenekler": [
+    "İnsanları İslam'a çağırmasını",
+    "Mekke'den taşınmasını",
+    "Mağarada kalmasını"
+   ],
+   "dogru": 0,
+   "ipucu": "Uyarmak için kiminle konuşmak gerekir?",
+   "aciklama": "Bu ayetlerden sonra Hz. Muhammed, çevresini İslam'a davet etmeye başlamıştır. (s. 126)",
+   "kavram": "Fetretülvahiy"
+  },
+  {
+   "soru": "“Ey Muhammed! Şimdi sen, sana emrolunanı açıkça ortaya koy…” (Hicr suresi, 94. ayet) Bu ayet hangi dönemle ilgilidir?",
+   "secenekler": [
+    "Cahiliye Dönemi'yle",
+    "Açık davet dönemiyle",
+    "Fetretülvahiy dönemiyle"
+   ],
+   "dogru": 1,
+   "ipucu": "Ayetteki hangi kelime sana yol gösteriyor?",
+   "aciklama": "Ayet, davetin açıkça yapılmasını ister. (s. 127)",
+   "kavram": "Açık Davet"
+  },
+  {
+   "soru": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+   "secenekler": [
+    "Hz. Ali – evlatlığı",
+    "Hz. Hatice – eşi",
+    "Hz. Ebu Bekir – yakın dostu"
+   ],
+   "dogru": 0,
+   "ipucu": "Hz. Ali kimin oğluydu?",
+   "aciklama": "Hz. Ali amcasının oğludur. Evlatlığı Zeyd bin Harise'dir. (s. 126)",
+   "kavram": "İlk Müslümanlar"
+  },
+  {
+   "soru": "Akrabalarla yapılan toplantılarda iki amca nasıl davrandı?",
+   "secenekler": [
+    "İkisi de daveti kabul etti",
+    "Ebu Talib karşı çıktı, Ebu Leheb destekledi",
+    "Ebu Leheb karşı çıktı, Ebu Talib destekledi"
+   ],
+   "dogru": 2,
+   "ipucu": "Hangi amcası onu hiç yalnız bırakmadı?",
+   "aciklama": "Ebu Leheb sözünü kesmiş, Ebu Talib yeğenini destekleyeceğini söylemiştir. (s. 127)",
+   "kavram": "Açık Davet"
+  },
+  {
+   "soru": "Mekkeliler, Hz. Muhammed'in dağın ardıyla ilgili sözüne inanacaklarını söyledi. Bunun sebebi neydi?",
+   "secenekler": [
+    "Dağın ardını görmeleri",
+    "Onun yalan söylediğini hiç görmemeleri",
+    "Ondan korkmaları"
+   ],
+   "dogru": 1,
+   "ipucu": "Onu yıllardır nasıl biri olarak tanıyorlardı?",
+   "aciklama": "Mekkeliler, “Senin yalan söylediğini hiç görmedik.” demiştir. (s. 127)",
+   "kavram": "Açık Davet"
+  },
+  {
+   "soru": "Müşrikler makam ve mevki teklif etti ama Hz. Muhammed davetinden vazgeçmedi. Bu, hangi özelliğini gösterir?",
+   "secenekler": [
+    "Kararlılığını",
+    "Zenginliğini",
+    "Yalnızlığını"
+   ],
+   "dogru": 0,
+   "ipucu": "Ne önerilirse önerilsin fikrini değiştirmeyen kişi nasıldır?",
+   "aciklama": "Hz. Muhammed davasından asla vazgeçmemiştir. (s. 127)",
+   "kavram": "Kararlılık"
+  },
+  {
+   "soru": "Allah'ın birliğine inanmaya tevhit denir. Tevhidin yayılması müşriklerin hangi alışkanlığını bitirecekti?",
+   "secenekler": [
+    "Kervanla yolculuk etmeyi",
+    "Misafir ağırlamayı",
+    "Putlara tapmayı"
+   ],
+   "dogru": 2,
+   "ipucu": "Tek Allah'a inanan kişi neyi bırakır?",
+   "aciklama": "Tevhit inancı, putperestliği terk etmeyi gerektiriyordu. (s. 127)",
+   "kavram": "Müşriklerin Rahatsızlığı"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Gizli Davet": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim en yakınlarından başladı? Dokun.",
+     "cumle": "{Ada duyuruyu okulun kapısına astı.} {+Ece haberi önce ailesine, sonra arkadaşlarına anlattı.} {Mert haberi radyoya gönderdi.}"
+    }
+   },
+   "Açık Davet": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim söyleyeceğini herkese duyurdu? Dokun.",
+     "cumle": "{+Defne sahneye çıkıp bütün okula seslendi.} {Kaan sırrını günlüğüne yazdı.} {Nil arkadaşının kulağına fısıldadı.}"
+    }
+   },
+   "Kararlılık": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim hedefinden vazgeçmedi? Dokun.",
+     "cumle": "{Bora ilk zor soruda kitabı kapattı.} {İpek iki gün koşup bıraktı.} {+Selin her gün çalıştı, zorlansa da sürdürdü.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "Müslümanlar, {Darülerkâm'da|Hira Mağarası'nda} toplandı."
+   },
+   {
+    "i": 3,
+    "c": "Açık davet, peygamberliğin {dördüncü|onuncu} yılında başladı."
+   }
+  ]
+ }
+}
