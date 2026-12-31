@@ -1,0 +1,288 @@
+{
+ "id": "u5k4",
+ "unite": "5. Ünite: Yaşayan Dünya Dinleri",
+ "baslik": "Hristiyanlık: İbadet, Mabet ve Semboller",
+ "sayfalar": "s. 172, 173, 174",
+ "giris": "Hristiyanlar nerede ve ne zaman ibadet eder? Bu konuda pazar ayinini, bayramları, kiliseleri ve Hristiyanlığın sembollerini öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Pazar Ayini",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 98) scale(1.35)'><rect x='-30' y='-58' width='60' height='58' rx='5' fill='#fff' stroke='#1b2340' stroke-width='1.3'/><path d='M-30,-53 q0,-5 5,-5 H25 q5,0 5,5 V-46 H-30 Z' fill='#e0565b'/><path d='M-15,-62 V-53 M15,-62 V-53' stroke='#1b2340' stroke-width='3' stroke-linecap='round'/><text x='0' y='-23' text-anchor='middle' fill='#1b2340' font-size='17' font-weight='700'>Pazar</text><text x='0' y='-9' text-anchor='middle' fill='#1b2340' font-size='11' font-weight='700'>ayini</text></g></svg>",
+   "aciklama": "Hristiyanların haftalık ayini pazar günü yapılır. Ayin, dinî tören demektir.",
+   "ek": "Ayinde ilahiler söylenir ve topluca dua edilir. Rahip vaaz verir, yani dinî bir konuşma yapar.",
+   "akilda": "Pazar, ilahi, vaaz",
+   "soru": {
+    "soru": "Vaaz ne demektir?",
+    "secenekler": [
+     "Dinî bayram",
+     "Dinî konuşma",
+     "Dinî kitap"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Rahip ayinde vaaz verir, yani dinî bir konuşma yapar. (s. 172)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Noel ve Paskalya",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(36 88) scale(0.82)'><rect x='-30' y='-58' width='60' height='58' rx='5' fill='#fff' stroke='#1b2340' stroke-width='1.3'/><path d='M-30,-53 q0,-5 5,-5 H25 q5,0 5,5 V-46 H-30 Z' fill='#e0565b'/><path d='M-15,-62 V-53 M15,-62 V-53' stroke='#1b2340' stroke-width='3' stroke-linecap='round'/><text x='0' y='-23' text-anchor='middle' fill='#1b2340' font-size='17' font-weight='700'>Noel</text><text x='0' y='-9' text-anchor='middle' fill='#1b2340' font-size='11' font-weight='700'>bayramı</text></g><g transform='translate(86 88) scale(0.82)'><rect x='-30' y='-58' width='60' height='58' rx='5' fill='#fff' stroke='#1b2340' stroke-width='1.3'/><path d='M-30,-53 q0,-5 5,-5 H25 q5,0 5,5 V-46 H-30 Z' fill='#e0565b'/><path d='M-15,-62 V-53 M15,-62 V-53' stroke='#1b2340' stroke-width='3' stroke-linecap='round'/><text x='0' y='-23' text-anchor='middle' fill='#1b2340' font-size='11' font-weight='700'>Paskalya</text><text x='0' y='-9' text-anchor='middle' fill='#1b2340' font-size='11' font-weight='700'>bayramı</text></g></svg>",
+   "aciklama": "Noel, Hz. İsa'nın doğum günü için kutlanır.",
+   "ek": "Paskalya da Hristiyanların kutladığı bir başka bayramdır.",
+   "akilda": "İki Hristiyan bayramı",
+   "soru": {
+    "soru": "Noel ne için kutlanır?",
+    "secenekler": [
+     "Hz. İsa'nın doğumu için",
+     "Kilisenin açılışı için",
+     "Havarilerin seçilmesi için"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Noel, Hz. İsa'nın doğum günü vesilesiyle kutlanır. (s. 172)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "Kilise",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,92 H120 V98 Q120,120 98,120 H22 Q0,120 0,98 Z' fill='#6e5a3a'/><g transform='translate(58 98) scale(1.05)'><rect x='-10' y='-30' width='46' height='30' fill='#f6e4d4' stroke='#1b2340'/><path d='M-10,-30 L-4,-44 H36 L36,-30 Z' fill='#b5654a' stroke='#1b2340'/><rect x='-32' y='-54' width='22' height='54' fill='#f6e4d4' stroke='#1b2340'/><path d='M-35,-54 L-21,-72 L-7,-54 Z' fill='#b5654a' stroke='#1b2340'/><path d='M-21,-84 V-72 M-25,-80 H-17' stroke='#ffd166' stroke-width='2.5'/><circle cx='-21' cy='-42' r='4.5' fill='#7fb3e0' stroke='#1b2340' stroke-width='.8'/><path d='M-26,0 V-14 Q-21,-21 -16,-14 V0 Z' fill='#6b4a2b'/><rect x='4' y='-22' width='7' height='12' rx='3' fill='#7fb3e0'/><rect x='20' y='-22' width='7' height='12' rx='3' fill='#7fb3e0'/></g></svg>",
+   "aciklama": "Hristiyanların ibadet yerine kilise denir.",
+   "ek": "Büyük kiliselere katedral, çok küçük kiliselere şapel denir.",
+   "akilda": "Katedral büyük, şapel küçük",
+   "soru": {
+    "soru": "Çok küçük kiliselere ne denir?",
+    "secenekler": [
+     "Katedral",
+     "Manastır",
+     "Şapel"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ikinci bölümünü hatırla.",
+    "aciklama": "Çok küçük kiliselere şapel denir. (s. 172)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Hristiyan Din Adamları",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 70) scale(1.5)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#fff' stroke='#1b2340' stroke-width='1.2'/><path d='M-16,-27 H16 M-16,-21 H16 M-16,-15 H6' stroke='#1b2340' stroke-width='3' stroke-linecap='round'/></g><g transform='translate(60 106) scale(1.3)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#8a5a2e' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g></svg>",
+   "aciklama": "Hristiyan din adamlarına papaz veya rahip denir.",
+   "ek": "Vaaz verirler ve günah çıkarma görevini yaparlar. Günah çıkarmada kişi günahını din adamına anlatır. Hristiyan inancına göre din adamı bu günahı Baba, Oğul ve Kutsal Ruh adına bağışlar.",
+   "akilda": "Papaz, rahip, günah çıkarma",
+   "soru": {
+    "soru": "Günah çıkarmada kişi günahını kime anlatır?",
+    "secenekler": [
+     "Ailesine",
+     "Din adamına",
+     "Arkadaşına"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın “günahını” diyen cümlesini hatırla.",
+    "aciklama": "Günah çıkarma, günahların kilisedeki din adamına itiraf edilmesidir. (s. 172)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Manastır",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,120 V70 Q34,30 66,46 Q100,40 120,74 V98 Q120,120 98,120 Z' fill='#5f8a5a'/><rect x='34' y='58' width='54' height='34' fill='#e6d6b8' stroke='#1b2340'/><path d='M30,58 L61,42 L92,58 Z' fill='#b5654a' stroke='#1b2340'/><rect x='41' y='64' width='7' height='9' rx='3' fill='#5d6f94'/><rect x='41' y='78' width='7' height='9' rx='3' fill='#5d6f94'/><rect x='57' y='64' width='7' height='9' rx='3' fill='#5d6f94'/><rect x='57' y='78' width='7' height='9' rx='3' fill='#5d6f94'/><rect x='73' y='64' width='7' height='9' rx='3' fill='#5d6f94'/><rect x='73' y='78' width='7' height='9' rx='3' fill='#5d6f94'/></svg>",
+   "aciklama": "Manastır, rahiplerin dünya işlerinden uzaklaşıp yaşadığı yerdir. Burada dinî eğitim de verirler.",
+   "ek": "Bu yaşayışa ruhbanlık denir. Manastırlar genelde şehrin dışına yapılır. Trabzon'daki Sümela Manastırı buna örnektir.",
+   "akilda": "Şehirden uzak, Sümela",
+   "soru": {
+    "soru": "Sümela Manastırı nerededir?",
+    "secenekler": [
+     "Trabzon'da",
+     "İzmir'de",
+     "Kudüs'te"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın Sümela'dan söz eden cümlesini hatırla.",
+    "aciklama": "Sümela Manastırı Trabzon'dadır. (s. 173)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Önemli Mekânlar",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(32 70) scale(0.8)'><path d='M0,0 C-22,-26 -18,-48 0,-48 C18,-48 22,-26 0,0 Z' fill='#e0565b' stroke='#fff' stroke-width='2'/><circle cy='-30' r='7' fill='#fff'/></g><g transform='translate(88 70) scale(0.8)'><path d='M0,0 C-22,-26 -18,-48 0,-48 C18,-48 22,-26 0,0 Z' fill='#2f9e6e' stroke='#fff' stroke-width='2'/><circle cy='-30' r='7' fill='#fff'/></g><g transform='translate(60 104) scale(0.8)'><path d='M0,0 C-22,-26 -18,-48 0,-48 C18,-48 22,-26 0,0 Z' fill='#2f7fb8' stroke='#fff' stroke-width='2'/><circle cy='-30' r='7' fill='#fff'/></g></svg>",
+   "aciklama": "Kudüs'teki Kıyamet Kilisesi, Hristiyanlar için önemli bir mekândır.",
+   "ek": "Meryem Ana Kilisesi, İzmir'in Selçuk ilçesindedir. Aziz Petrus Kilisesi ise Vatikan'dadır. Havarilerden Petrus'un burada gömülü olduğuna inanılır.",
+   "akilda": "Kudüs, Selçuk, Vatikan",
+   "soru": {
+    "soru": "Aziz Petrus Kilisesi nerededir?",
+    "secenekler": [
+     "Trabzon'da",
+     "İzmir'de",
+     "Vatikan'da"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın Petrus'tan söz eden cümlelerini hatırla.",
+    "aciklama": "Aziz Petrus Kilisesi Vatikan'dadır. (s. 173)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "Hristiyan Sembolleri",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 40) scale(0.85)'><path d='M0,-30 V32 M-19,-12 H19' stroke='#ffd166' stroke-width='9' stroke-linecap='round'/></g><g transform='translate(34 90) scale(0.8)'><path d='M-30,10 Q-2,-26 26,0 Q-2,26 -30,-10' fill='none' stroke='#7fd0f0' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(88 88) scale(0.85)'><path d='M-12,8 V20 M-3,9 V20 M9,9 V20 M17,8 V20' stroke='#c9b79c' stroke-width='4' stroke-linecap='round'/><path d='M-20,2 a9,9 0 0 1 3,-15 a10,10 0 0 1 17,-4 a10,10 0 0 1 17,5 a9,9 0 0 1 4,15 a9,9 0 0 1 -12,7 a10,10 0 0 1 -17,1 a9,9 0 0 1 -12,-9 Z' fill='#fff' stroke='#1b2340' stroke-width='1.2'/><ellipse cx='-22' cy='-8' rx='8' ry='9' fill='#e8dcc6' stroke='#1b2340' stroke-width='1.2'/><circle cx='-24' cy='-10' r='1.5' fill='#1b2340'/><path d='M-16,-14 q8,-1 7,7' fill='none' stroke='#1b2340' stroke-width='1.4'/></g></svg>",
+   "aciklama": "Haç, balık ve kuzu Hristiyanlığın başlıca sembolleridir.",
+   "ek": "Hristiyan inancına göre haç, Hz. İsa'nın çarmıha gerilmesini simgeler. Çarmıh, haç biçiminde tahtadır. Balık, Hz. İsa'nın Tanrı'nın oğlu ve kurtarıcı olduğu inancını anlatır. Kuzu ise Hz. İsa'nın insanların günahları affedilsin diye kendini feda ettiği inancını anlatır.",
+   "akilda": "Haç, balık, kuzu",
+   "soru": {
+    "soru": "Aşağıdakilerden hangisi Hristiyanlığın sembollerindendir?",
+    "secenekler": [
+     "Balık",
+     "Menora",
+     "Kipa"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Balık, Hristiyanlığın başlıca sembollerindendir. (s. 174)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "biliyorMusun": [
+  "Meryem Ana Kilisesi, Hz. Meryem adına yapılmıştır. Bugün ziyaret mekânı olarak kullanılır. (s. 173)"
+ ],
+ "akildaKalsin": [
+  "Hristiyanların haftalık ayini pazar günüdür.",
+  "Noel ve Paskalya, Hristiyan bayramlarıdır.",
+  "Hristiyanların ibadet yerine kilise denir.",
+  "Hristiyan din adamına papaz veya rahip denir.",
+  "Manastırlar genelde şehrin dışında olur.",
+  "Haç, balık ve kuzu Hristiyanlığın sembolleridir."
+ ],
+ "sorular": [
+  {
+   "soru": "Gittiğin şehirdeki en büyük kiliseyi gezdin. Böyle büyük kiliselere ne ad verilir?",
+   "secenekler": [
+    "Şapel",
+    "Katedral",
+    "Havra"
+   ],
+   "dogru": 1,
+   "ipucu": "Kilise kartının ikinci bölümünü hatırla.",
+   "aciklama": "Büyük kiliselere katedral denir. (s. 172)",
+   "kavram": "Kilise"
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi pazar ayininde yapılır?",
+   "secenekler": [
+    "İlahi söylemek",
+    "Şema Yisrael okumak",
+    "Hanuka'yı kutlamak"
+   ],
+   "dogru": 0,
+   "ipucu": "Pazar Ayini kartının ikinci bölümünü hatırla.",
+   "aciklama": "Pazar ayininde ilahiler söylenir ve topluca dua edilir. (s. 172)",
+   "kavram": "Pazar Ayini"
+  },
+  {
+   "soru": "Dünya işlerinden uzaklaşıp manastırda dinî bir hayat yaşamaya ne denir?",
+   "secenekler": [
+    "Teslis",
+    "Vaftiz",
+    "Ruhbanlık"
+   ],
+   "dogru": 2,
+   "ipucu": "Manastır kartının ikinci bölümünü hatırla.",
+   "aciklama": "Bu yaşayış tarzına ruhbanlık denir. (s. 172)",
+   "kavram": "Manastır"
+  },
+  {
+   "soru": "Manastırların genelde şehrin dışına yapılmasının sebebi nedir?",
+   "secenekler": [
+    "Günlük yaşamdan uzak olmak",
+    "Denize yakın olmak",
+    "Pazarlara yakın olmak"
+   ],
+   "dogru": 0,
+   "ipucu": "Manastır kartının ilk cümlesini hatırla.",
+   "aciklama": "Manastırlar, günlük yaşamdan uzak yerlere yapılır. (s. 173)",
+   "kavram": "Manastır"
+  },
+  {
+   "soru": "Aşağıdaki eşleştirmelerden hangisi doğrudur?",
+   "secenekler": [
+    "Kıyamet Kilisesi – Trabzon",
+    "Meryem Ana Kilisesi – İzmir",
+    "Aziz Petrus Kilisesi – Kudüs"
+   ],
+   "dogru": 1,
+   "ipucu": "Trabzon'da kilise değil, hangi yapı örnek verilmişti?",
+   "aciklama": "Meryem Ana Kilisesi, İzmir'in Selçuk ilçesindedir. (s. 173)",
+   "kavram": "Önemli Mekânlar"
+  },
+  {
+   "soru": "Haç işareti neyi simgeler?",
+   "secenekler": [
+    "Hz. İsa'nın doğumunu",
+    "Dört İncil'in yazılmasını",
+    "Hz. İsa'nın çarmıha gerilmesini"
+   ],
+   "dogru": 2,
+   "ipucu": "Hz. İsa'nın doğumu hangi bayramla ilgiliydi? Onu ele.",
+   "aciklama": "Hristiyan inancına göre haç, Hz. İsa'nın çarmıha gerilmesini simgeler. (s. 174)",
+   "kavram": "Hristiyan Sembolleri"
+  },
+  {
+   "soru": "Din, haftalık ibadet günü ve ibadet yeri hangisinde doğru eşleşmiştir?",
+   "secenekler": [
+    "Hristiyanlık – pazar – kilise",
+    "Hristiyanlık – cumartesi – kilise",
+    "Yahudilik – pazar – sinagog"
+   ],
+   "dogru": 0,
+   "ipucu": "Şabat hangi günün akşamında bitiyordu?",
+   "aciklama": "Hristiyanların haftalık ayini pazar günü kilisede yapılır. Yahudilerin haftalık ibadet günü şabattır. (s. 167, 172)",
+   "kavram": "Pazar Ayini"
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi Hristiyan bayramıdır?",
+   "secenekler": [
+    "Sukkot",
+    "Paskalya",
+    "Yom Kipur"
+   ],
+   "dogru": 1,
+   "ipucu": "Yahudi bayramlarını ele.",
+   "aciklama": "Paskalya, Hristiyanların kutladığı bir bayramdır. (s. 172)",
+   "kavram": "Noel ve Paskalya"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Kilise": {
+    "ara": {
+     "yer": "e",
+     "soru": "Çok küçük olan yer hangisi? Dokun.",
+     "cumle": "{Stadyuma binlerce kişi sığdı.} {+Kulübeye ancak iki kişi girebildi.} {Salon bir uçtan bir uca yüz metreydi.}"
+    }
+   },
+   "Manastır": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kalabalıktan uzaklaşan kim? Dokun.",
+     "cumle": "{Deniz meydandaki konsere gitti.} {Onur alışveriş merkezinde gezdi.} {+Rüya dağ evinde sessizce kitap okudu.}"
+    }
+   },
+   "Hristiyan Sembolleri": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangisinde bir sembol var? Dokun.",
+     "cumle": "{+Kalp çizimi sevgiyi anlatır.} {Bahçede bir ağaç var.} {Ekmek almaya gittik.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 3,
+    "c": "Hristiyan din adamına {papaz veya rahip|haham} denir."
+   },
+   {
+    "i": 4,
+    "c": "Manastırlar genelde şehrin {dışında|ortasında} olur."
+   }
+  ]
+ }
+}

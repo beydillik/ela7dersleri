@@ -1,0 +1,289 @@
+{
+ "id": "u5k3",
+ "unite": "5. Ünite: Yaşayan Dünya Dinleri",
+ "baslik": "Hristiyanlık: İnanç ve Kutsal Metinler",
+ "sayfalar": "s. 170, 171, 172",
+ "giris": "Hristiyanlık bugün dünyanın birçok yerinde yaygındır. Bu konuda Hz. İsa'nın havarilerini, Hristiyanların inançlarını ve kutsal metinlerini öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Hristiyanlık",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,92 H120 V98 Q120,120 98,120 H22 Q0,120 0,98 Z' fill='#6e5a3a'/><g transform='translate(58 98) scale(1.05)'><rect x='-10' y='-30' width='46' height='30' fill='#f6e4d4' stroke='#1b2340'/><path d='M-10,-30 L-4,-44 H36 L36,-30 Z' fill='#b5654a' stroke='#1b2340'/><rect x='-32' y='-54' width='22' height='54' fill='#f6e4d4' stroke='#1b2340'/><path d='M-35,-54 L-21,-72 L-7,-54 Z' fill='#b5654a' stroke='#1b2340'/><path d='M-21,-84 V-72 M-25,-80 H-17' stroke='#ffd166' stroke-width='2.5'/><circle cx='-21' cy='-42' r='4.5' fill='#7fb3e0' stroke='#1b2340' stroke-width='.8'/><path d='M-26,0 V-14 Q-21,-21 -16,-14 V0 Z' fill='#6b4a2b'/><rect x='4' y='-22' width='7' height='12' rx='3' fill='#7fb3e0'/><rect x='20' y='-22' width='7' height='12' rx='3' fill='#7fb3e0'/></g></svg>",
+   "aciklama": "Hristiyanlık, Allah'ın Hz. İsa aracılığıyla insanlara gönderdiği dindir. Bu dine inanan kişiye Hristiyan ya da Nasrani denir.",
+   "ek": "Hristiyanlık bugün Amerika ve Avrupa'da, Asya ve Afrika'nın da birçok ülkesinde yaygındır.",
+   "akilda": "Hz. İsa, Hristiyan",
+   "soru": {
+    "soru": "Nasrani kime denir?",
+    "secenekler": [
+     "Yahudi olana",
+     "Hristiyan olana",
+     "Budist olana"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Hristiyanlığa inanan kimseye Hristiyan ya da Nasrani denir. (s. 170)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Havariler",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='27' cy='34' r='7.5' fill='#ffd166'/><circle cx='49' cy='34' r='7.5' fill='#ffd166'/><circle cx='71' cy='34' r='7.5' fill='#ffd166'/><circle cx='93' cy='34' r='7.5' fill='#ffd166'/><circle cx='27' cy='56' r='7.5' fill='#ffd166'/><circle cx='49' cy='56' r='7.5' fill='#ffd166'/><circle cx='71' cy='56' r='7.5' fill='#ffd166'/><circle cx='93' cy='56' r='7.5' fill='#ffd166'/><circle cx='27' cy='78' r='7.5' fill='#ffd166'/><circle cx='49' cy='78' r='7.5' fill='#ffd166'/><circle cx='71' cy='78' r='7.5' fill='#ffd166'/><circle cx='93' cy='78' r='7.5' fill='#ffd166'/><text x='60' y='108' text-anchor='middle' fill='#ffd166' font-size='18' font-weight='700'>12</text></svg>",
+   "aciklama": "Havariler, Hz. İsa'nın kendisine yardımcı olarak seçtiği on iki kişidir.",
+   "ek": "Hz. İsa'nın vefatından sonra onun mesajlarını yaymaya devam ettiler.",
+   "akilda": "On iki yardımcı",
+   "soru": {
+    "soru": "Hz. İsa kaç havari seçmiştir?",
+    "secenekler": [
+     "Dört",
+     "Yedi",
+     "On iki"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Havariler on iki kişidir. (s. 170)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "Teslis",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 62) scale(1.15)'><circle cx='0' cy='-14' r='21' fill='none' stroke='#ffd166' stroke-width='5'/><circle cx='-14' cy='11' r='21' fill='none' stroke='#7fd0f0' stroke-width='5'/><circle cx='14' cy='11' r='21' fill='none' stroke='#8fe0b0' stroke-width='5'/></g></svg>",
+   "aciklama": "Hristiyanlar Baba, Oğul ve Kutsal Ruh adı altında, üç kişilikte tek bir Tanrı'ya inanır. Buna teslis, yani üçleme denir.",
+   "ek": "Hristiyan inancına göre Baba Tanrı'yı, Oğul Hz. İsa'yı simgeler. Kutsal Ruh ise Tanrı sevgisini kalplere yerleştiren manevi güçtür.",
+   "akilda": "Baba, Oğul, Kutsal Ruh",
+   "soru": {
+    "soru": "Hristiyan inancında Oğul kimi simgeler?",
+    "secenekler": [
+     "Hz. İsa'yı",
+     "Hz. Musa'yı",
+     "Hz. Yakup'u"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ikinci bölümünü hatırla.",
+    "aciklama": "Hristiyan inancında Oğul, Hz. İsa'yı simgeler. (s. 171)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Vaftiz",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 40) scale(1)'><g transform='scale(1.5)'><path d='M0,-18 Q14,0 10,9 Q6,17 0,17 Q-6,17 -10,9 Q-14,0 0,-18 Z' fill='#5fb4ee' stroke='#fff' stroke-width='1.6'/></g></g><path d='M22,74 H98 Q94,102 60,102 Q26,102 22,74 Z' fill='#dfe6f5' stroke='#fff' stroke-width='2'/><ellipse cx='60' cy='74' rx='38' ry='7' fill='#5fb4ee'/></svg>",
+   "aciklama": "Vaftiz, bebeğin ya da sonradan Hristiyan olan kişinin suya daldırılması veya üzerine su serpilmesidir.",
+   "ek": "Hristiyan inancına göre her çocuk, Hz. Âdem ile Hz. Havva'nın hatasından dolayı günahkâr doğar. Vaftizle bu günahın affedildiğine inanılır.",
+   "akilda": "Suyla arınma töreni",
+   "soru": {
+    "soru": "Hristiyan inancına göre vaftizle ne olur?",
+    "secenekler": [
+     "Yeni yıl başlar",
+     "Günahlar affedilir",
+     "Kişi rahip olur"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Vaftiz olan kişinin günahlarının affedildiğine inanılır. (s. 171)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Kitab-ı Mukaddes",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(36 62) scale(1.5)'><path d='M-13,-26 H11 Q13,-26 13,-24 V26 H-11 Q-13,26 -13,24 Z' fill='#8a5a2e' stroke='#fff' stroke-width='1.4'/><text x='0' y='3' text-anchor='middle' fill='#fff' font-size='4.6' font-weight='700'>Eski Ahit</text></g><g transform='translate(84 62) scale(1.5)'><path d='M-13,-26 H11 Q13,-26 13,-24 V26 H-11 Q-13,26 -13,24 Z' fill='#2f7fb8' stroke='#fff' stroke-width='1.4'/><text x='0' y='3' text-anchor='middle' fill='#fff' font-size='4.6' font-weight='700'>Yeni Ahit</text></g></svg>",
+   "aciklama": "Hristiyanların kutsal metinlerine Kitab-ı Mukaddes denir. İki bölümü vardır: Eski Ahit ve Yeni Ahit.",
+   "ek": "Eski Ahit'te Tevrat ve Mezmurlar yer alır. Bu bölüm Yahudilerle ortaktır. Yeni Ahit'e İncil de denir. Burada Hz. İsa'nın hayatı ve öğretileri anlatılır.",
+   "akilda": "Eski Ahit + Yeni Ahit",
+   "soru": {
+    "soru": "Mezmurlar nerede yer alır?",
+    "secenekler": [
+     "Eski Ahit'te",
+     "Yeni Ahit'te",
+     "Talmud'da"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ikinci bölümünü hatırla.",
+    "aciklama": "Eski Ahit'te Tevrat ve Mezmurlar yer alır. (s. 172)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Dört İncil",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(40 32) scale(0.98)'><path d='M-13,-26 H11 Q13,-26 13,-24 V26 H-11 Q-13,26 -13,24 Z' fill='#2f7fb8' stroke='#fff' stroke-width='1.4'/><text x='0' y='3' text-anchor='middle' fill='#fff' font-size='5.6' font-weight='700'>Matta</text></g><g transform='translate(80 32) scale(0.98)'><path d='M-13,-26 H11 Q13,-26 13,-24 V26 H-11 Q-13,26 -13,24 Z' fill='#c0453f' stroke='#fff' stroke-width='1.4'/><text x='0' y='3' text-anchor='middle' fill='#fff' font-size='5.6' font-weight='700'>Markos</text></g><g transform='translate(40 88) scale(0.98)'><path d='M-13,-26 H11 Q13,-26 13,-24 V26 H-11 Q-13,26 -13,24 Z' fill='#2f9e6e' stroke='#fff' stroke-width='1.4'/><text x='0' y='3' text-anchor='middle' fill='#fff' font-size='5.6' font-weight='700'>Luka</text></g><g transform='translate(80 88) scale(0.98)'><path d='M-13,-26 H11 Q13,-26 13,-24 V26 H-11 Q-13,26 -13,24 Z' fill='#7a5ce0' stroke='#fff' stroke-width='1.4'/><text x='0' y='3' text-anchor='middle' fill='#fff' font-size='5.6' font-weight='700'>Yuhanna</text></g></svg>",
+   "aciklama": "Hristiyan din adamları dört metni İncil olarak kabul etti: Matta, Markos, Luka ve Yuhanna.",
+   "ek": "Bu İnciller yazarlarının adıyla anılır. Hz. İsa hayattayken İncil yazıya geçirilmemişti. Metinler onun vefatından sonra yazıldı.",
+   "akilda": "Matta, Markos, Luka, Yuhanna",
+   "soru": {
+    "soru": "Dört İncil kimlerin adıyla anılır?",
+    "secenekler": [
+     "Şehirlerin",
+     "Meleklerin",
+     "Yazarlarının"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ikinci bölümünü hatırla.",
+    "aciklama": "Dört İncil, yazarlarının adıyla anılır. (s. 172)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "Hristiyan Ahlakı",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 60) scale(1)'><path d='M34.0,0.0 L46.0,0.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M30.6,14.8 L41.4,20.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M21.2,26.6 L28.7,36.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M7.6,33.1 L10.2,44.8' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-7.6,33.1 L-10.2,44.8' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-21.2,26.6 L-28.7,36.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-30.6,14.8 L-41.4,20.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-34.0,0.0 L-46.0,0.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-30.6,-14.8 L-41.4,-20.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-21.2,-26.6 L-28.7,-36.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-7.6,-33.1 L-10.2,-44.8' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M7.6,-33.1 L10.2,-44.8' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M21.2,-26.6 L28.7,-36.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M30.6,-14.8 L41.4,-20.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/></g><g transform='translate(60 62) scale(1.9)'><g transform='scale(1)'><path d='M0,12 C-22,-4 -14,-18 -5,-15 Q0,-13 0,-8 Q0,-13 5,-15 C14,-18 22,-4 0,12 Z' fill='#e0565b' stroke='#fff' stroke-width='1.6'/></g></g></svg>",
+   "aciklama": "Hristiyan ahlakı, İncil'deki ilkelere ve Hz. İsa'nın öğretilerine dayanır.",
+   "ek": "Temelinde sevgi, saygı ve merhamet vardır. Komşu hakkını gözetmek, başkasının hakkını almamak ve dürüst olmak da önemlidir.",
+   "akilda": "Sevgi, saygı, merhamet",
+   "soru": {
+    "soru": "Hristiyan ahlakının temelinde ne vardır?",
+    "secenekler": [
+     "Sevgi, saygı ve merhamet",
+     "Zenginlik, güç ve ün",
+     "Yarış, kazanç ve hız"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ikinci bölümünü hatırla.",
+    "aciklama": "Hz. İsa'nın öğretileri sevgi, saygı ve merhameti temel alır. (s. 171)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "biliyorMusun": [
+  "İnsanları Hristiyanlaştırmak için yapılan çalışmalara misyonerlik denir. (s. 170)",
+  "Kur'an-ı Kerim'de Hz. İsa'ya verilen ilahi kitabın adı İncil'dir. (s. 172)"
+ ],
+ "akildaKalsin": [
+  "Hristiyanlık, Hz. İsa aracılığıyla gönderilen dindir.",
+  "Hz. İsa'nın on iki yardımcısına havari denir.",
+  "Teslis, üçleme demektir.",
+  "Vaftiz, suyla yapılan bir törendir.",
+  "Kitab-ı Mukaddes, Eski Ahit ve Yeni Ahit'ten oluşur.",
+  "Dört İncil; Matta, Markos, Luka ve Yuhanna'dır."
+ ],
+ "sorular": [
+  {
+   "soru": "Teslis inancında hangi üçü bir arada yer alır?",
+   "secenekler": [
+    "Baba – Oğul – Kutsal Ruh",
+    "Matta – Markos – Luka",
+    "Tora – Neviim – Ketuvim"
+   ],
+   "dogru": 0,
+   "ipucu": "Teslis bir kitap adı mı, bir Tanrı inancı mı?",
+   "aciklama": "Teslis; Baba, Oğul ve Kutsal Ruh inancıdır. (s. 171)",
+   "kavram": "Teslis"
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi dört İncil'den biri değildir?",
+   "secenekler": [
+    "Luka",
+    "Talmud",
+    "Yuhanna"
+   ],
+   "dogru": 1,
+   "ipucu": "Hangisini Yahudilik konusunda görmüştün?",
+   "aciklama": "Talmud, Yahudiliğin sözlü kutsal metnidir. (s. 166, 172)",
+   "kavram": "Dört İncil"
+  },
+  {
+   "soru": "Hz. İsa'nın hayatını okumak isteyen biri Kitab-ı Mukaddes'in hangi bölümüne bakar?",
+   "secenekler": [
+    "Mezmurlar'a",
+    "Eski Ahit'e",
+    "Yeni Ahit'e"
+   ],
+   "dogru": 2,
+   "ipucu": "İncil, hangi bölümün öteki adıydı?",
+   "aciklama": "Yeni Ahit'te Hz. İsa'nın hayatı ve öğretileri yer alır. (s. 172)",
+   "kavram": "Kitab-ı Mukaddes"
+  },
+  {
+   "soru": "Hz. İsa'nın vefatından sonra onun mesajlarını kimler yaydı?",
+   "secenekler": [
+    "Havariler",
+    "Hahamlar",
+    "Hükümdarlar"
+   ],
+   "dogru": 0,
+   "ipucu": "Hz. İsa kendisine kimleri yardımcı seçmişti?",
+   "aciklama": "Havariler, onun mesajlarını yaymaya devam etmiştir. (s. 170)",
+   "kavram": "Havariler"
+  },
+  {
+   "soru": "Kilisede bir bebeğin üzerine su serpiliyor. Bu törenin adı nedir?",
+   "secenekler": [
+    "Şabat",
+    "Vaftiz",
+    "Hanuka"
+   ],
+   "dogru": 1,
+   "ipucu": "Kartta bebeğin suya daldırılması da anlatılıyordu.",
+   "aciklama": "Vaftiz, suya daldırma veya su serpme ile yapılır. (s. 171)",
+   "kavram": "Vaftiz"
+  },
+  {
+   "soru": "Hz. İsa hayattayken İncil'in durumu neydi?",
+   "secenekler": [
+    "Dört kitap hâlindeydi",
+    "Bütün ülkelere dağıtılmıştı",
+    "Henüz yazıya geçirilmemişti"
+   ],
+   "dogru": 2,
+   "ipucu": "Dört İncil ne zaman yazıldı?",
+   "aciklama": "Hz. İsa hayattayken İncil yazıya geçirilmemiştir. (s. 172)",
+   "kavram": "Dört İncil"
+  },
+  {
+   "soru": "Hangi davranış Hristiyan ahlakının ilkelerine uymaz?",
+   "secenekler": [
+    "Doğruyu söylemek",
+    "Başkasının hakkını almak",
+    "Komşusuna iyi davranmak"
+   ],
+   "dogru": 1,
+   "ipucu": "Hristiyan Ahlakı kartındaki ilkeleri hatırla.",
+   "aciklama": "Başkasının hakkına el uzatmamak, Hristiyan ahlakının önemli unsurlarındandır. (s. 171)",
+   "kavram": "Hristiyan Ahlakı"
+  },
+  {
+   "soru": "Yahudilik ile Hristiyanlığın ortak yönü hangisidir?",
+   "secenekler": [
+    "Tevrat'ın kutsal sayılması",
+    "Teslis inancının bulunması",
+    "Vaftiz töreninin yapılması"
+   ],
+   "dogru": 0,
+   "ipucu": "Eski Ahit'te neler yer alıyordu?",
+   "aciklama": "Eski Ahit'te Tevrat vardır ve bu bölüm Yahudilerle ortaktır. (s. 172)",
+   "kavram": "Kitab-ı Mukaddes"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Havariler": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kendine yardımcı seçen kim? Dokun.",
+     "cumle": "{Tuna her şeyi tek başına yaptı.} {+Kaptan Ezgi, “İkiniz bana yardım edin.” dedi.} {Cem oyunu uzaktan izledi.}"
+    }
+   },
+   "Dört İncil": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangisi yazarının adıyla anılıyor? Dokun.",
+     "cumle": "{Rafta kalın bir kitap vardı.} {Ansiklopedi masada duruyordu.} {+Defne'nin yazdığı şiire “Defne'nin şiiri” dedik.}"
+    }
+   },
+   "Hristiyan Ahlakı": {
+    "ara": {
+     "yer": "e",
+     "soru": "Merhametli davranan kim? Dokun.",
+     "cumle": "{+Ceren üşüyen kediye yuva yaptı.} {Emir kediyi görmezden geldi.} {Alp kapıyı kediye kapattı.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Hz. İsa'nın on iki yardımcısına {havari|haham} denir."
+   },
+   {
+    "i": 2,
+    "c": "Teslis, {üçleme|bağışlama} demektir."
+   }
+  ]
+ }
+}

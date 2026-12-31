@@ -1,0 +1,18 @@
+"""Din Kültürü 2. dönem 5. ünite (Yaşayan Dünya Dinleri) ortak çizimleri (1 Ocak 2027). _medine.py'yi içeri alır. Peygamberler ve kutsal kişiler ÇİZİLMEZ; dört dinin yapısı ve sembolü aynı özenle, aynı boyda çizilir."""
+import os, runpy
+globals().update({k: v for k, v in runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "_medine.py")).items() if not k.startswith("__")})
+sinagog, kilise = _Y["sinagog"], _Y["kilise"]
+def levhalar(): return "".join(f"<path d='M{x - 19},28 V-14 Q{x - 19},-34 {x},-34 Q{x + 19},-34 {x + 19},-14 V28 Z' fill='#d8dbe6' stroke='{KOYU}' stroke-width='1.6'/>" + "".join(f"<path d='M{x - 10},{y} H{x + 10}' stroke='#6c7590' stroke-width='3' stroke-linecap='round'/>" for y in (-18, -8, 2, 12, 22)) for x in (-21, 21))
+def menora():
+    k = "".join(f"<path d='M{-x},-30 V-26 Q{-x},{-26 + x * .95} 0,{-26 + x * .95} Q{x},{-26 + x * .95} {x},-26 V-30' fill='none' stroke='#d4a72c' stroke-width='4.5'/>" for x in (12, 24, 36))
+    return k + "<path d='M0,-30 V34 M-18,36 H18' stroke='#d4a72c' stroke-width='5.5' stroke-linecap='round'/>" + "".join(f"<path d='M{x},-47 Q{x + 5},-39 {x},-34 Q{x - 5},-39 {x},-47 Z' fill='#ffb84d'/>" for x in range(-36, 37, 12))
+def tallit(): return f"<path d='M-30,-22 H30 V22 H-30 Z' fill='#fff' stroke='{KOYU}' stroke-width='1.4'/><path d='M-22,-22 V22 M-16,-22 V22 M16,-22 V22 M22,-22 V22' stroke='#2f6fc0' stroke-width='3'/><path d='M-28,22 v8 M-24,22 v8 M24,22 v8 M28,22 v8' stroke='#fff' stroke-width='2'/>"
+def kipa(): return f"<path d='M-24,0 Q-22,-24 0,-25 Q22,-24 24,0 Q0,8 -24,0 Z' fill='#3f6fb5' stroke='{KOYU}' stroke-width='1.4'/><path d='M0,-25 V4 M-12,-21 Q-13,-8 -14,3 M12,-21 Q13,-8 14,3' stroke='#8fb4e8' stroke-width='1.6' fill='none'/>"
+def tasduvar(): return "<rect x='-46' y='-52' width='92' height='52' fill='#b9a57c'/>" + "".join(f"<rect x='{-46 + 23 * i - (11 if j % 2 else 0) + (11 if j % 2 and i == 0 else 0)}' y='{-52 + 13 * j}' width='{12 if j % 2 and i == 0 else 23}' height='13' fill='#d8c79c' stroke='#8a7850' stroke-width='1.6'/>" for j in range(4) for i in range(4)) + "".join(f"<rect x='{35}' y='{-52 + 13 * j}' width='11' height='13' fill='#d8c79c' stroke='#8a7850' stroke-width='1.6'/>" for j in (1, 3))
+def damla(k=1): return f"<g transform='scale({k})'><path d='M0,-18 Q14,0 10,9 Q6,17 0,17 Q-6,17 -10,9 Q-14,0 0,-18 Z' fill='#5fb4ee' stroke='#fff' stroke-width='1.6'/></g>"
+def hac(): return "<path d='M0,-30 V32 M-19,-12 H19' stroke='#ffd166' stroke-width='9' stroke-linecap='round'/>"
+def balikc(): return "<path d='M-30,10 Q-2,-26 26,0 Q-2,26 -30,-10' fill='none' stroke='#7fd0f0' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/>"
+def kuzu(): return f"<path d='M-12,8 V20 M-3,9 V20 M9,9 V20 M17,8 V20' stroke='#c9b79c' stroke-width='4' stroke-linecap='round'/><path d='M-20,2 a9,9 0 0 1 3,-15 a10,10 0 0 1 17,-4 a10,10 0 0 1 17,5 a9,9 0 0 1 4,15 a9,9 0 0 1 -12,7 a10,10 0 0 1 -17,1 a9,9 0 0 1 -12,-9 Z' fill='#fff' stroke='{KOYU}' stroke-width='1.2'/><ellipse cx='-22' cy='-8' rx='8' ry='9' fill='#e8dcc6' stroke='{KOYU}' stroke-width='1.2'/><circle cx='-24' cy='-10' r='1.5' fill='{KOYU}'/><path d='M-16,-14 q8,-1 7,7' fill='none' stroke='{KOYU}' stroke-width='1.4'/>"
+def uchalka(): return "".join(f"<circle cx='{x}' cy='{y}' r='21' fill='none' stroke='{r}' stroke-width='5'/>" for x, y, r in ((0, -14, "#ffd166"), (-14, 11, "#7fd0f0"), (14, 11, "#8fe0b0")))
+def cilt(renk, ad, boy=8.5): return f"<path d='M-13,-26 H11 Q13,-26 13,-24 V26 H-11 Q-13,26 -13,24 Z' fill='{renk}' stroke='#fff' stroke-width='1.4'/>" + T(0, 3, ad, boy)
+def mum(): return f"<rect x='-5' y='-8' width='10' height='30' fill='#fff8e6' stroke='{KOYU}'/><path d='M0,-24 Q7,-14 0,-9 Q-7,-14 0,-24 Z' fill='#ffb84d'/>"
