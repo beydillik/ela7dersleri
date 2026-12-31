@@ -12,6 +12,7 @@ import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from yazili import Yazili
 import cizim_tr as Z
+import cizim_mat as G   # sütun grafiği (Ek Sorular)
 
 
 def A(ad, *k): return {"ad": ad, "k": [y for x in k for y in (x if isinstance(x, list) else [x])]}
@@ -39,6 +40,7 @@ Y = Yazili("tr1", "d1y2",
     soruGiris="Bunlar <b>MEB'in yazılıya hazırlık soruları</b>. Yazılıda metinler <b>farklı olacak</b>, soruların biçimi de biraz değişebilir ama <b>konular aynı</b>. Önce <b>★★★</b> olanları yap. Metin uzunsa 🔊 ile dinleyebilirsin; önce soruyu oku, sonra metne dön.",
     giris="Yazılıda <b>7 soru</b> var ve hangi konulardan çıkacağı belli: burada 7 konu, 7 MEB sorusu var. Cevapların <b>uzun olması gerekmiyor</b>: çoğu soruda <b>2–3 kısa cümle</b> yeter. "
           "Üç sorunun b bölümü <b>aynı hazır kalıpla</b> yazılıyor, onu öğren. <b>Hiçbir soruyu boş bırakma</b>: bildiğin bir parçayı yaz.",
+    ekGiris="Bunlar <b>yeni soru biçimleri</b>: öğretmeninin verdiği kâğıttaki sorulara benziyor, metinleri farklı. Konular aynı, yalnız sorma biçimi değişik. Önce <b>★★★</b> olanları yap.",
     kapsamDisi=["İkilemeler, noktalı virgül, üç nokta (1. yazılının konusuydu)", "İsim ve fiil çekim ekleri", "Taslak yazma (Giriş – Gelişme – Sonuç)", "Kafiye, hece ölçüsü"],
     puanNotu="Provadaki puanlar tahminidir. MEB kılavuzuna göre 1 soru 10, 2 soru 12, 3 soru 14, 1 soru 24 puan; hangi sorunun kaç puan olacağı yazmıyor. Biz 24 puanı yazma sorusuna verdik.",
     kaynakNotu="Kapsam: MEB Ülke Geneli 1. Dönem 2. Ortak Yazılı Sınavlar Kılavuzu (25 Aralık 2026). Sorular: MEB “Yazılıya Hazırlanıyorum” Türkçe 7, 1. Dönem 2. Yazılı; metinler olduğu gibi, uzun sorular küçük maddelere bölündü (4. soruda her kelime ayrı madde). "
@@ -176,6 +178,7 @@ Y.formul(id="bulyaz", ad="Adı + metindeki cümle", kalip="Yolun / sanatın / te
 Y.formul(id="tamamlar", ad="Hazır cümle: birbirini tamamlar", kalip="Birbirini tamamlar. Biri …, öbürü … . Böylece anlatım daha etkili olur. (İknada: Böylece okur … ister.)", ne="“İlişkisini ve katkısını açıklayınız” sorularında: düşünceyi geliştirme, söz sanatı, ikna", ornek="Tanımlama açıklar, örnek somutlaştırır. Böylece anlatım daha etkili olur.")
 Y.formul(id="arac", ad="Araç seçme", kalip="E-posta; çünkü hızlı ve yazılı ulaşır.", ne="“Birini seçiniz, nedenini yazınız” sorularında", ornek="E-posta. İsteğimi müdüre hızlı ve yazılı ulaştırır.")
 Y.formul(id="eposta", ad="E-posta", kalip="Sayın …, merhaba. → sorun + duygu → istek → Saygılarımla. Ad, sınıf", ne="“3–4 cümlelik bir metin yazınız” sorularında", ornek="Sayın Müdürüm, merhaba. … istiyorum. Saygılarımla. Elif, 7/A")
+
 
 # ortak anahtar kökleri
 YOL = ["tanım", "örnek", "karşılaştır"]
@@ -522,5 +525,143 @@ Y.prova(id="p1", ad="Prova", sorular=[
                   M("b", "Seçtiğiniz araca uygun, 3-4 cümlelik bir metin yazınız. Metninizde duygu ve düşünceleriniz ile isteğinizin gerekçesine yer veriniz. Araca uygun selam, hitap ve bitiş ifadeleri kullanınız.",
                     "Sayın Müdürüm, merhaba. Teneffüslerde sağlıklı bir şey yemek istiyorum ama kantinde meyve bulamadığım için üzülüyorum. Meyve bizi güçlü tutar. Kantinimizde meyve de satılmasını istiyorum. Saygılarımla. Elif Yılmaz, 7/A",
                     [A("Hitap", "sayın müdür", "müdürüm", "müdürlüğüne"), A("Duygu ve gerekçe", "üzül", "çünkü", "sağlık", "seviyorum", "bulam"), A("İstek: meyve satılması", "satılmas", "satılsın", "satmas", "satabil", "meyve olmas", "meyve olsun", "meyve iste", "meyve kon"), A("Bitiş", BITIS)], "eposta", puan=18)]}])
+
+# =====================================================================
+# EK SORULAR (6) — ayrı bölüm (Kemal, 1 Ocak 2027: eskilerin çıktısı alınmıştı, karışmasın). Biçimler öğretmenin paylaştığı çalışma belgesinden
+# (LGS & Lise Hocam, 3 deneme × 7 soru; MEB değil), metinler ve grafikler bizim: belge Ela'da kâğıtta var, metni kopyalanmadı.
+# Bizde olmayan biçimler: grafikten + metinden kanıt · altı çizili söz öbeği (deyim) · karşılıkta bulunma, sevgi, karşıtlık · düzyazıda söz sanatı, abartma ·
+# sayısal veri, tanık gösterme · amaç + hedef kitle + araç. Dışarıda: anahtar kelime (3 kelime + ilişkisi: MEB soru 2 ve benzeri aynı işi yapıyor).
+# =====================================================================
+NG = "İki kanıt → “Katılmıyorum / Bence …” + “Metinde …” + “Grafikte … iken … oldu.”"
+Y.ek(id="ek1", etiket="Ek Soru 1", kisa="Metin + grafikten kanıt", kazanim=KD, oncelik=3, svg=G.sutun_svg(["1. hafta", "2. hafta", "3. hafta"], [60, 35, 12], 60, 20, "Çöpe Giden Ekmek (dilim)", "", etiket="Sütun grafiği: çöpe giden ekmek 1. hafta 60, 2. hafta 35, 3. hafta 12 dilim"),
+    bilgi="<b>Yeni:</b> Bu soruda metnin yanında bir de <b>grafik</b> var. Bir kanıtı metinden, bir kanıtı <b>grafikteki sayılardan</b> yazacaksın.",
+    metin=["Yemekhanede her gün yarım ekmekler tabaklarda kalıyordu. Aşçı Nuri Usta bir gün kapının yanına cam bir kutu koydu. Üstünde “Bugün çöpe giden ekmekler” yazıyordu. Kutu öğle bitmeden doldu. Öğrenciler önünden sessizce geçti.",
+           "Ertesi gün Can, tepsisine iki yerine bir dilim ekmek aldı. “Doymazsam yine alırım.” dedi.",
+           "Üç hafta sonra arkadaşınız Mert, “Bir kutu hiçbir şeyi değiştirmez.” dedi."],
+    maddeler=[Q(M("a", "Mert'in görüşüne katılıyor musunuz? Biri metinden, biri grafikten olmak üzere iki kanıt göstererek bir yargıya varınız.",
+        "Mert'in görüşüne katılmıyorum. Metinden kanıt: Can ertesi gün iki yerine bir dilim ekmek aldı. Grafikten kanıt: Çöpe giden ekmek 60 dilimken 12 dilime düştü. Demek ki kutu öğrencilere israfı fark ettirdi.",
+        [A("Görüşün: katılmıyorum", "katılmıyorum", "katılmam", "yanlış düşün", "haklı değil", "haksız", "doğru değil", "^hayır"), A("Metinden kanıt", "bir dilim", "tek dilim", "1 dilim", "sessiz", "az ekmek al", "kutu öğle", "hemen dol", "iki dilim al"), A("Grafikten kanıt: sayı", "#60", "#35", "#12", "altmış", "on iki", "her hafta azal", "her hafta düş"),
+         A("Yargı: kutu işe yaradı", "israf", "fark ett", "işe yarad", "işe yarıyor", "azaltt", "etkiledi", "değiştirdi", "fayda", "önle")]),
+        ["katılıyor musunuz", "Biri metinden, biri grafikten"], NG, "Katılmıyorum. Metinde Can bir dilim ekmek aldı. Grafikte 60 dilimden 12 dilime düştü. Kutu işe yaradı.",
+        ("Katılmıyorum. Çünkü bence kutu güzel.", "Katılıyorum. Grafikte ekmek artmış.", "Soru iki kanıt istiyor. Birinde sayı olmalı.", "Görüş, metinden kanıt, grafikten sayı ve yargı: dördü de var."),
+        P("Görüşün: Mert'e", "katılmıyorum", ["katılıyorum", "kızıyorum"], ["katılmıyorum", "katılmam"]),
+        P("Metinde Can ne yaptı? İki yerine", "bir dilim ekmek aldı", ["üç dilim ekmek aldı", "hiç yemek yemedi"], ["bir dilim", "tek dilim", "1 dilim"]),
+        P("Grafikte 1. hafta ile 3. haftaya bak:", "60 dilimden 12 dilime düştü", ["12 dilimden çoğaldı", "her hafta aynı kaldı"], ["#60"]),
+        P("Demek ki kutu", "işe yaradı", ["boşuna duruyor", "çok ağır"], ["işe yarad", "israf", "fark ett", "etkile"]))],
+    ikizler=[{"svg": G.sutun_svg(["Ekim", "Kasım", "Aralık"], [4, 11, 26], 30, 10, "7/B'de Bir Ayda Okunan Kitap", "", etiket="Sütun grafiği: okunan kitap Ekim 4, Kasım 11, Aralık 26"),
+        "metin": ["7/B sınıfının köşesine iki minder ve küçük bir kitap rafı konuldu. İlk günler kimse yaklaşmadı. Bir teneffüste Arda oraya oturdu, bir çizgi roman açtı. Az sonra yanına Nehir geldi. Şimdi zil çalınca öğrenciler minderde yer kapmak için koşuyor."],
+        "maddeler": [Q(M("a", "7/B öğrencilerinin okuma alışkanlığı hakkında bir çıkarım yapınız. Çıkarımınızı hem grafikten hem metinden birer kanıtla destekleyiniz.",
+            "7/B öğrencileri okumayı sevmeye başladı. Metinden kanıt: Öğrenciler minderde yer kapmak için koşuyor. Grafikten kanıt: Ekimde 4 kitap okunurken aralıkta 26 kitap okundu.",
+            [A("Çıkarım: okumayı sevdiler, çok okuyorlar", "sevmeye", "seviyor", "sevdi", "alıştı", "alışmış", "alışkanlık kazan", "alışkanlığı art", "çok okuyor", "çok kitap oku", "okumaya başla", "arttı", "artmış", "daha çok oku", "daha fazla oku"), A("Metinden kanıt", "koşuyor", "yer kap", "koşuş", "yanına nehir", "^arda", "yarış"), A("Grafikten kanıt: sayı", "#26", "#4", "#11", "yirmi altı")]),
+            ["bir çıkarım", "hem grafikten hem metinden"], "Çıkarım + iki kanıt → “Bence …” + “Metinde …” + “Grafikte … iken … oldu.”", "Okumayı sevmeye başladılar. Metinde mindere koşuyorlar. Grafikte kitap sayısı 4'ten 26'ya çıkmış.", None,
+            P("Çıkarımım: 7/B öğrencileri okumayı", "sevmeye başladı", ["bıraktı", "unuttu"], ["sev", "alış"]),
+            P("Metinde zil çalınca minderde", "yer kapmak için koşuyorlar", ["ders çalışmıyorlar", "çanta bırakıyorlar"], ["koş", "yer kap"]),
+            P("Grafikte ekimden aralığa kitap sayısı", "4 iken 26 oldu", ["hiç değişmedi", "azaldı"], ["#26"]))]}])
+
+NS = "Altı çizili söz → “… demek.” + “Metinde … yazıyor.” Kelimelerin ilk anlamına takılma."
+Y.ek(id="ek2", etiket="Ek Soru 2", kisa="Deyimin anlamı", kazanim=KT, oncelik=3, alt=["burnunda tütüyordu", "gözüne uyku girmedi"],
+    bilgi="<b>Yeni:</b> Tek kelime değil, <b>birkaç kelimelik bir söz</b> soruluyor. “Burnunda tütmek” sözünde duman yok! Anlamını <b>yanındaki cümlelerden</b> bul.",
+    metin=["Yaz tatili bitmek üzereydi. Selin üç aydır arkadaşlarını görmemişti. En çok da Ece burnunda tütüyordu. Her akşam eski fotoğraflara bakıyor, okulun açılmasını bekliyordu.",
+           "Okulun ilk gününden önceki gece gözüne uyku girmedi. Saat üçte hâlâ tavana bakıyor, sabah ne konuşacaklarını düşünüyordu."],
+    maddeler=[
+        Q(M("a", "burnunda tütüyordu: Anlamını tahmin ediniz. Tahmininizi metinden bir ifadeyle destekleyiniz.", "Tahminim: Onu çok özlüyordu. Metinde “üç aydır arkadaşlarını görmemişti” yazıyor. (“Eski fotoğraflara bakıyor” da olur.)",
+            [A("Tahmin: çok özlüyordu", "özle", "özlü", "hasret"), A("Metinden ifade", "görmemiş", "üç ay", "3 ay", "fotoğraf", "açılmasını bekl")], "tahmin"),
+          ["Anlamını tahmin ediniz", "metinden bir ifadeyle"], NS, "Çok özlüyordu. Metinde “üç aydır arkadaşlarını görmemişti” yazıyor.",
+          ("Çok özlüyordu.", "Burnu kokuyordu. Metinde “Yaz tatili bitmek üzereydi” yazıyor.", "Soru iki şey istiyor: anlamı ve metindeki ifade.", "Uzun süre görmeyince insan özler. Anlam da metinden ifade de yazılmış."),
+          P("Arkadaşından uzun süre ayrı kalan biri ne hisseder? Onu", "çok özler", ["çok korkar", "çok kıskanır"], ["özle", "özlü"]), P("Metindeki ifade: “…", "arkadaşlarını görmemişti”", ["okula erken gitti”", "yemek yemişti”"], ["görmemiş"])),
+        Q(M("b", "gözüne uyku girmedi: Anlamını tahmin ediniz. Tahmininizi metinden bir ifadeyle destekleyiniz.", "Tahminim: Uyuyamadı. Metinde “Saat üçte hâlâ tavana bakıyor” yazıyor.",
+            [A("Tahmin: uyuyamadı", "uyuyama", "uyumad", "uyumam", "uyku tutma", "uyanık", "uykusuz", "uykusu gelme", "uykusu kaç"), A("Metinden ifade", "tavan", "saat üç", "saat 3", "düşünüyor")], "tahmin"),
+          ["Anlamını tahmin ediniz", "metinden bir ifadeyle"], NS, "Uyuyamadı. Metinde “Saat üçte hâlâ tavana bakıyor” yazıyor.",
+          ("Uyuyamadı.", "Gözüne toz kaçtı. Metinde “tavana bakıyor” yazıyor.", "Anlamı yazdın. Metinden ne eklemelisin?", "Gece üçte tavana bakan kişi uyumamıştır. İki parça da var."),
+          P("Selin o gece", "uyuyamadı", ["erken yattı", "kitap okudu"], ["uyuyama", "uyumad", "uyumam"]), P("Metindeki ifade: “… hâlâ", "tavana bakıyor”", ["top oynuyor”", "okula gidiyor”"], ["tavan"]))])
+
+NK = "Teknik + ifade → önce hediye, sonra istek: karşılıkta bulunma · sevilen biri istiyor: sevgi · iki zıt durum: karşıtlık · az kaldı: kıtlık."
+NK2 = "Amacına katkısı → “Biri …, öbürü … . Böylece okur … ister.”"
+EY = ["ayraç", "ayracı", "hediye", "armağan", "sıra sizde"]; KT_ = ["30 kitap", "yer kald", "cuma", "acele", "masa kalk"]
+Y.ek(id="ek3", etiket="Ek Soru 3", kisa="İkna: 3 yeni teknik", kazanim=KI, oncelik=2,
+    bilgi="<b>Yeni teknikler:</b> Önce <b>hediye verip</b> sonra isterse <b>karşılıkta bulunma</b>. <b>Çok sevilen biri</b> isterse <b>sevgi</b>. İki <b>zıt durumu</b> yan yana koyarsa <b>karşıtlık</b>.",
+    metin=["KİTAP TAKASI", "Ayraçlarımızı beğendiniz mi? Kütüphane kolu olarak geçen ay herkese el yapımı bir ayraç hediye ettik. Şimdi sıra sizde: Okuyup bitirdiğiniz bir kitabı takas masamıza getirir misiniz? Acele edin, masada 30 kitaplık yer kaldı ve masa cuma günü kalkıyor!"],
+    maddeler=[
+        Q(M("a", "Bu metinde kullanılan iki ikna etme tekniğini belirleyiniz. Her tekniğin geçtiği ifadeyi yazınız.", "Karşılıkta bulunma: “herkese el yapımı bir ayraç hediye ettik. Şimdi sıra sizde”. Kıtlık: “masada 30 kitaplık yer kaldı ve masa cuma günü kalkıyor”.",
+            [A("Karşılıkta bulunma", "karşılık"), A("Onun ifadesi", EY), A("Kıtlık", "kıtlık", "azlık"), A("Onun ifadesi", KT_)], "bulyaz"),
+          ["iki ikna etme tekniğini", "ifadeyi yazınız"], NK, "Karşılıkta bulunma: “ayraç hediye ettik. Şimdi sıra sizde”. Kıtlık: “masada 30 kitaplık yer kaldı”.",
+          ("Karşılıkta bulunma ve kıtlık.", "Otorite: “Ayraçlarımızı beğendiniz mi?” Sevgi: “takas masamıza”.", "Tekniğin adını yazdın. Yanına ne eklemelisin?", "İki teknik, iki ifade: önce hediye verip sonra istemişler, bir de yerin az kaldığını söylemişler."),
+          P("Önce bir şey verdiler, sonra istediler. Tekniğin adı:", "karşılıkta bulunma", ["otorite", "toplumsal kanıt"], ["karşılık"]), P("Onun ifadesi: “herkese el yapımı bir", "ayraç hediye ettik”", ["masa kurduk”", "kitap okuduk”"], EY),
+          P("Yer az, süre kısa diyorlar. Tekniğin adı:", "kıtlık", ["sevgi", "otorite"], ["kıtlık"]), P("Onun ifadesi: “masada", "30 kitaplık yer kaldı”", ["çok güzel kitaplar var”", "herkes oturabilir”"], ["30 kitap", "yer kald"])),
+        Q(M("b", "Bu iki tekniğin metnin amacına nasıl hizmet ettiğini açıklayınız.", "Karşılıkta bulunma, hediye alan öğrencide yardım etme isteği uyandırır. Kıtlık, ilgiyi artırır ve hemen karar verdirir. Böylece daha çok öğrenci kitap getirir.",
+            [A("Karşılıkta bulunma ne yapar?", "yardım", "karşılık verm", "karşılığını", "iyiliğe", "istek uyan", "isteği uyan", "borçlu", "vermek ister", "vermek isti", "hediye aldığı"), A("Kıtlık ne yapar?", "hemen", "acele", "çabuk", "hızlı", "geç kalma", "kaçırma", "fırsat", "bir an önce", "ilgi", "bitmeden"), A("Amaç: kitap getirmek", "getir", "takasa kat", "ikna olur", "kitap ver")], "tamamlar"),
+          ["metnin amacına nasıl hizmet"], NK2, "Biri yardım etme isteği uyandırır, öbürü acele ettirir. Böylece okur kitap getirmek ister.",
+          ("Biri yardım etme isteği uyandırır.", "Metni süsler, okumayı uzatır.", "Teknik iki taneydi. Bir de sonucu yaz.", "İki tekniğin etkisi ve sonuç: okur kitap getirir."),
+          P("Hediye alan öğrencide ne uyanır?", "yardım etme isteği", ["uyuma isteği", "kaçma isteği"], ["yardım", "karşılık", "iyiliğe"]), P("“Az yer kaldı” sözü okuru", "acele ettirir", ["uyutur", "üzer"], ["acele", "hemen", "çabuk"]), P("Böylece okur masaya", "kitap getirmek ister", ["oturmak ister", "boya yapmak ister"], ["getir"]))],
+    ikizler=[{"metin": ["BARINAĞA BATTANİYE", "Bu çağrıyı hepimizin çok sevdiği Nermin öğretmenimiz yazdı: Çocuklar, dün barınağa uğradım. İki yavru kedi gördüm. Biri yağmurun altında, soğuktan titriyordu. Öbürü eski bir battaniyenin içinde mırlıyordu. Evinizde kullanmadığınız bir battaniye varsa benim için okula getirir misiniz?"],
+        "maddeler": [
+            Q(M("a", "Bu metinde kullanılan iki ikna etme tekniğini belirleyiniz. Her tekniğin geçtiği ifadeyi yazınız.", "Sevgi (hoşlanma): “hepimizin çok sevdiği Nermin öğretmenimiz yazdı”. Karşıtlık: “Biri yağmurun altında, soğuktan titriyordu. Öbürü eski bir battaniyenin içinde mırlıyordu.”",
+                [A("Sevgi (hoşlanma)", "sevgi", "hoşlanma"), A("Onun ifadesi", "çok sevdiği", "nermin", "benim için"), A("Karşıtlık", "karşıtlık", "zıtlık"), A("Onun ifadesi", "titriyor", "yağmurun alt", "mırlıyor", "yavru kedi")], "bulyaz"),
+              ["iki ikna etme tekniğini", "ifadeyi yazınız"], NK, "Sevgi: “hepimizin çok sevdiği Nermin öğretmenimiz”. Karşıtlık: “Biri … titriyordu. Öbürü … mırlıyordu.”", None,
+              P("İsteyen kişi çok sevilen bir öğretmen. Tekniğin adı:", "sevgi", ["kıtlık", "toplumsal kanıt"], ["sevgi", "hoşlanma"]), P("Onun ifadesi: “hepimizin", "çok sevdiği Nermin öğretmenimiz”", ["gittiği okul”", "bildiği yol”"], ["çok sevdiği", "nermin"]),
+              P("Üşüyen kedi ile ısınan kedi yan yana. Tekniğin adı:", "karşıtlık", ["toplumsal kanıt", "kıtlık"], ["karşıtlık", "zıtlık"]), P("Onun ifadesi: “Biri … soğuktan", "titriyordu. Öbürü … mırlıyordu.”", ["kaçıyordu. Öbürü yemek yiyordu.”", "korkuyordu. Öbürü oynuyordu.”"], ["titriyor"])),
+            Q(M("b", "Bu iki tekniğin metnin amacına nasıl hizmet ettiğini açıklayınız.", "Sevgi: Öğrenci, sevdiği öğretmenin isteğini geri çevirmek istemez. Karşıtlık, battaniyenin ne kadar işe yaradığını gösterir. Böylece okur battaniye getirmek ister.",
+                [A("Sevgi ne yapar?", "sevdiğ", "sevdik", "kırma", "geri çevir", "hayır de", "hayır diye", "yakın", "güven"), A("Karşıtlık ne yapar?", "fark", "işe yara", "acır", "acıma", "üzül", "gösterir", "değerini", "zor durum"), A("Amaç: battaniye getirmek", "getir", "yardım e", "kampanyaya kat", "ikna olur", "battaniye ver")], "tamamlar"),
+              ["metnin amacına nasıl hizmet"], NK2, "Biri okura sevdiği öğretmeni kırmak istemediğini hissettirir, öbürü iki kedi arasındaki farkı gösterir. Böylece okur battaniye getirmek ister.", None,
+              P("Öğrenci, çok sevilen öğretmenini", "kırmak istemez", ["hiç tanımaz", "merak etmez"], ["kırma", "geri çevir"]), P("İki kedi yan yana konunca battaniyenin", "farkı ortaya çıkar", ["rengi solar", "fiyatı düşer"], ["fark", "işe yara", "değer"]), P("Böylece okur okula", "battaniye getirmek ister", ["hiç uğramaz", "geç kalır"], ["getir"]))]}])
+
+ND = "Sanat + cümle → insan gibi: kişileştirme · olduğundan çok büyük: abartma · gibi: benzetme."
+Y.ek(id="ek4", etiket="Ek Soru 4", kisa="Hikâyede söz sanatı", kazanim=KS, oncelik=2,
+    bilgi="<b>Yeni:</b> Söz sanatı şiirde değil, bu kez <b>hikâyede</b>. <b>Abartma</b> da var: Bir şey olduğundan <b>çok daha büyük</b> anlatılıyorsa abartmadır.",
+    metin=["Kar bütün gece yağmıştı. Sabah kapıyı açtım. Evler gece boyu üşümüş, sessizce bizi bekliyordu. Dedemle yolu uzun uzun kürekledik. İçeri girdiğimde öyle acıkmıştım ki bir fırın ekmek yesem doymazdım. Babaannem çorbayı koydu. Dışarıda yine kar başlamıştı."],
+    maddeler=[
+        Q(M("a", "Metinde kullanılan iki farklı söz sanatını belirleyiniz. Bu sanatların yapıldığı cümleleri yazınız.", "Kişileştirme: “Evler gece boyu üşümüş, sessizce bizi bekliyordu.” Abartma: “İçeri girdiğimde öyle acıkmıştım ki bir fırın ekmek yesem doymazdım.”",
+            [A("Kişileştirme", "kişileştir"), A("Kişileştirme cümlesi", "üşümüş", "bizi bekliyor"), A("Abartma", "abart", "mübalağa"), A("Abartma cümlesi", "fırın ekmek", "doymazdım")], "bulyaz"),
+          ["iki farklı söz sanatını", "cümleleri yazınız"], ND, "Kişileştirme: “Evler gece boyu üşümüş, sessizce bizi bekliyordu.” Abartma: “… bir fırın ekmek yesem doymazdım.”",
+          ("Kişileştirme ve abartma.", "Benzetme: “Kar bütün gece yağmıştı.”", "Sanatın adından sonra ne yazılır?", "Evler insan gibi üşümüş, beklemiş: kişileştirme. Bir fırın ekmek, açlığı çok büyütüyor: abartma."),
+          P("Evler insan gibi davranıyor. Sanatın adı:", "kişileştirme", ["abartma", "benzetme"], ["kişileştir"]), P("Onun cümlesi: “Evler gece boyu", "üşümüş, sessizce bizi bekliyordu”", ["ışık yakmıştı”", "karların altında kalmıştı”"], ["üşümüş", "bizi bekliyor"]),
+          P("Açlığını çok büyüterek anlatıyor. Sanatın adı:", "abartma", ["kişileştirme", "benzetme"], ["abart"]), P("Onun cümlesi: “… bir fırın", "ekmek yesem doymazdım”", ["yaktık, ısındık”", "vardı köşede”"], ["ekmek"])),
+        Q(M("b", "Bu söz sanatlarının anlatıma katkılarını açıklayınız.", "Kişileştirme, evlere insan özelliği verir; manzarayı canlı gösterir. Abartma, ne kadar acıktığını güçlü anlatır. Böylece anlatım daha etkili olur.",
+            [A("Kişileştirme ne yapar?", "insan özelli", "insana özgü", "insan gibi", "insanmış", "insana benze", "canlı", "sevimli"), A("Abartma ne yapar?", "ne kadar acık", "çok acık", "çok aç", "açlığı", "güçlü anlat", "güçlendir", "büyüt", "vurgula"), A("Sonuç: daha etkili", ETKI, "güzelleş", "güzel olur", "ilgi çek", "zengin")], "tamamlar"),
+          ["anlatıma katkılarını"], "Katkısı → “Kişileştirme insan özelliği verir. Abartma … güçlü anlatır. Böylece anlatım daha etkili olur.”", "Kişileştirme evlere insan özelliği verir. Abartma ne kadar acıktığını güçlü anlatır. Böylece anlatım daha etkili olur.",
+          ("Kişileştirme evlere insan özelliği verir.", "Metni kısaltır, dersi anlatır.", "İki sanat vardı. Sonucu da ekle.", "İki sanatın işi ve sonuç: hazır cümlenin aynısı, yalnız benzetme yerine abartma geldi."),
+          P("Kişileştirme evlere ne verir?", "insan özelliği", ["yeni bir çatı", "soğuk su"], ["insan özel", "insan gibi", "canlı"]), P("Abartma, yazarın hangi durumunu anlatıyor?", "ne kadar acıktığını", ["kaç yaşında olduğunu", "nerede oturduğunu"], ["acık", "açlı"]), P("Böylece anlatım", "daha etkili olur", ["çok karışır", "yarım kalır"], ["etkili", "güzel"]))])
+
+Y.ek(id="ek5", etiket="Ek Soru 5", kisa="Sayı ve uzman sözü", kazanim=KG, oncelik=2,
+    bilgi="<b>Yeni yollar:</b> Yazar düşüncesini <b>sayılarla</b> destekliyorsa <b>sayısal verilerden yararlanma</b>. <b>Konuyu bilen birinin sözünü</b> yazıya alıyorsa <b>tanık gösterme</b>.",
+    metin=["Okula yürüyerek gelmek güzel bir alışkanlıktır. Ama bunu az kişi yapıyor. Sınıfımızda bir anket yaptık: 30 öğrencinin yalnız 9'u okula yürüyor. Beden eğitimi öğretmenimiz Murat Kaya bu konuda şöyle diyor: “Okula yürüyen öğrencim derse uyanık giriyor.” Evi yakın olanlar haftada bir gün yürümeyi deneyebilir."],
+    maddeler=[Q(M("a", "Metinde başvurulan düşünceyi geliştirme yollarından ikisini belirleyiniz. Her biri için metinden bir cümle yazınız ve bu yolun metne katkısını açıklayınız.",
+        "Sayısal verilerden yararlanma: “30 öğrencinin yalnız 9'u okula yürüyor.” Sayı verdiği için düşünceyi inandırıcı kılar. Tanık gösterme: “Okula yürüyen öğrencim derse uyanık giriyor.” Konuyu bilen birinin sözü okura güven verir.",
+        [A("Sayısal verilerden yararlanma", "sayısal", "^sayı"), A("Onun cümlesi", "#30", "#9"), A("Tanık gösterme", "tanık", "alıntı"), A("Onun cümlesi", "uyanık"), A("Katkısı: inandırıcı, güven verir", "inandır", "güven", "kanıtla", "inanır", "inanma", "ikna", ETKI)]),
+        ["ikisini belirleyiniz", "bir cümle yazınız", "katkısını açıklayınız"], "Üç parça → yolun adı + metindeki cümle + “inandırıcı olur”.",
+        "Sayısal veri: “30 öğrencinin yalnız 9'u okula yürüyor.” Tanık gösterme: “Okula yürüyen öğrencim derse uyanık giriyor.” Düşünceyi inandırıcı kılarlar.",
+        ("Sayısal veri: “30 öğrencinin yalnız 9'u okula yürüyor.”", "Benzetme: “Okula yürüyerek gelmek güzel bir alışkanlıktır.”", "Kaç yol istiyor? Katkısını da yaz.", "İki yolun adı, cümleleri ve katkısı var. Sayı da uzman sözü de yazıyı inandırıcı yapar."),
+        P("Anketin rakamları yazılmış. Yolun adı:", "sayısal verilerden yararlanma", ["benzetme", "tanımlama"], ["sayısal", "^sayı"]), P("Onun cümlesi: “… öğrencinin", "yalnız 9'u okula yürüyor”", ["hepsi çok çalışkan”", "adı bilinmiyor”"], ["#9"]),
+        P("Murat Kaya'nın sözü tırnak içinde. Yolun adı:", "tanık gösterme", ["örneklendirme", "benzetme"], ["tanık", "alıntı"]), P("Onun cümlesi: “Okula yürüyen öğrencim", "derse uyanık giriyor”", ["eve erken dönüyor”", "çok yoruluyor”"], ["uyanık"]),
+        P("Katkısı: Yazıyı", "inandırıcı yapar", ["uzun yapar", "komik yapar"], ["inandır", "güven", "etkili"]))])
+
+NY1 = "Üç satır → Amaç: ne istiyorum? · Hedef kitle: kim okuyacak? · Araç: neyle göndereceğim?"
+NY2 = "Hitap okuyana göre değişir → belediyeye “Sayın Başkanım”, arkadaşa “Merhaba arkadaşlar”."
+Y.ek(id="ek6", etiket="Ek Soru 6", kisa="Amaç, hedef kitle, araç", kazanim=KY, oncelik=3,
+    bilgi="<b>Yeni:</b> Yazmadan önce <b>amacını, hedef kitleni ve aracını</b> yazman isteniyor. <b>Hedef kitle</b>, yazını okuyacak kişidir. Bu kez okul müdürü değil. Düşün: Parkı <b>kim</b> onarabilir?",
+    metin=["Mahallenizdeki çocuk parkında salıncaklar kırık, akşamları lambalar yanmıyor. Küçük kardeşinizi parka götüremiyorsunuz. Parkın onarılmasını istiyorsunuz. Bu isteğinizi, parkı onarabilecek yere yazacaksınız."],
+    maddeler=[
+        Q(M("a", "Yazınızın amacını, hedef kitlesini ve yazma aracını / ortamını belirleyiniz.", "Amaç: Mahalledeki çocuk parkının onarılmasını istemek. Hedef kitle: Belediye başkanı (belediye). Yazma aracı: Dilekçe ya da e-posta.",
+            [A("Amaç: parkın onarılması", "onarıl", "onarım", "onarma", "tamir", "yapılmasını", "düzelt", "yenile", "bakım"), A("Hedef kitle: belediye", "belediye", "başkanım", "muhtar"), A("Araç: dilekçe, e-posta", SEC, "^mail", "mektup")]),
+          ["amacını, hedef kitlesini ve yazma aracını"], NY1, "Amaç: parkın onarılmasını istemek. Hedef kitle: belediye başkanı. Araç: e-posta.",
+          ("Hedef kitle: belediye başkanı.", "Amaç: parkta oynamak. Hedef kitle: kardeşim. Araç: telefon.", "Soru üç şey istiyor.", "Amaç, hedef kitle ve araç: üç satırın üçü de dolu."),
+          P("Amaç: Ne istiyorum? Parkın", "onarılmasını", ["kapatılmasını", "fotoğrafını"], ["onarıl", "tamir"]), P("Hedef kitle: Parkla kim ilgilenir?", "belediye başkanı", ["market sahibi", "sınıf arkadaşım"], ["belediye", "muhtar"]), P("Araç: Resmî bir yere", "e-posta ya da dilekçe", ["şiir", "bilmece"], ["e-posta", "dilekçe"])),
+        Q(M("b", "Belirlediklerinize uygun metni yazınız.", "Sayın Belediye Başkanım, merhaba. Papatya Mahallesi'nde oturuyorum, yedinci sınıfa gidiyorum. Parkımızda salıncaklar kırık, lambalar yanmıyor. Kardeşimi parka götüremediğim için üzülüyorum. Parkın onarılmasını istiyorum. Böylece bütün çocuklar güvenle oynayabilir. Teşekkür ederim. Saygılarımla. Defne Aksoy",
+            [A("Hitap", "sayın", "başkanlığına", "değerli", "saygıdeğer"), A("Sorun", "kırık", "lamba", "yanmıyor", "karanlık", "bozuk"), A("İstek", "istiyorum", "rica", "isterim", "istiyoruz", "arz eder"), A("Neden ya da yararı", "üzül", "çünkü", "böylece", "güvenl", "tehlike", "götüremiyorum", "götüremedi", "oynayam", "düşebil"), A("Bitiş", BITIS)], "eposta"),
+          ["uygun metni yazınız"], NY2, "Sayın Belediye Başkanım, merhaba. Parkımızda salıncaklar kırık. Kardeşimi götüremediğim için üzülüyorum. Parkın onarılmasını istiyorum. Saygılarımla. Defne Aksoy",
+          ("Parkımızda salıncaklar kırık. Onarılmasını istiyorum.", "Selam başkan! Park berbat, hemen yap.", "Metnin başı ve sonu var mı?", "Hitap, sorun, neden, istek ve bitiş: okul müdürüne yazdığın kalıbın aynısı, yalnız hitap değişti."),
+          P("Hitap:", "Sayın Belediye Başkanım, merhaba.", ["Selam başkan!", "Hey sen!"], ["sayın"]), P("Sorun: Parkımızda", "salıncaklar kırık", ["çiçekler açtı", "kuşlar ötüyor"], ["kırık", "lamba"]), P("Duygum: Kardeşimi parka", "götüremediğim için üzülüyorum", ["götürüp geldim", "bakarken gördüm"], ["üzül"]),
+          P("İsteğim: Parkın onarılmasını", "istiyorum", ["unuttum", "gördüm"], ["istiyor", "rica"]), P("Bitiş:", "Saygılarımla. Defne Aksoy", ["Görüşürüz!", "Hadi kaçtım."], ["saygı"]))],
+    ikizler=[{"metin": ["Okulunuzda bir satranç turnuvası yapılacak. Turnuvaya az kişi yazıldı. Sınıf arkadaşlarınızı turnuvaya davet etmek için bir metin yazacaksınız."],
+        "maddeler": [
+            Q(M("a", "Yazınızın amacını, hedef kitlesini ve yazma aracını / ortamını belirleyiniz.", "Amaç: Arkadaşlarımı satranç turnuvasına davet etmek. Hedef kitle: Sınıf arkadaşlarım. Yazma aracı: Sınıf grubu mesajı ya da okul panosu.",
+                [A("Amaç: davet etmek", "davet", "çağır", "katıl", "gelsin", "gelmeleri"), A("Hedef kitle: arkadaşlarım", "arkadaş", "sınıfım", "7/a", "öğrenciler"), A("Araç: mesaj, pano, e-posta", "mesaj", "pano", "duyuru", "afiş", "whatsapp", "^mail", "e-posta", "eposta", "e posta", "sosyal medya")]),
+              ["amacını, hedef kitlesini ve yazma aracını"], NY1, "Amaç: turnuvaya davet etmek. Hedef kitle: sınıf arkadaşlarım. Araç: sınıf grubu mesajı.", None,
+              P("Amaç: Onları turnuvaya", "davet etmek", ["küstürmek", "bırakmamak"], ["davet", "çağır"]), P("Hedef kitle: Kim okuyacak?", "sınıf arkadaşlarım", ["belediye başkanı", "komşumuz"], ["arkadaş"]), P("Araç: Sınıfa hızlı ulaşan yol:", "sınıf grubu mesajı", ["roman", "günlük"], ["mesaj", "pano"])),
+            Q(M("b", "Belirlediklerinize uygun metni yazınız.", "Merhaba arkadaşlar, okulumuzda satranç turnuvası var. Birlikte oynarsak çok eğleniriz. Bilmeyenlere ben öğretirim. Hepinizi turnuvaya davet ediyorum. Sevgiyle kalın. Defne",
+                [A("Hitap: arkadaşlara", "merhaba", "sevgili", "selam"), A("Ne var: satranç turnuvası", "satranç"), A("İstek: davet", "davet ed", "katılın", "gelin", "bekliyor", "yazılın", "katılmanızı", "gelmenizi"), A("Neden katılsınlar?", "eğlen", "çünkü", "güzel", "öğretirim", "öğreniriz", "birlikte", "beraber", "zevkli"), A("Bitiş", "sevgiyle", "sevgiler", "görüşmek üzere", "görüşürüz", "hoşça", "saygı", "teşekkür")]),
+              ["uygun metni yazınız"], NY2, "Merhaba arkadaşlar, okulumuzda satranç turnuvası var. Birlikte oynarsak çok eğleniriz. Hepinizi davet ediyorum. Sevgiyle kalın. Defne", None,
+              P("Hitap:", "Merhaba arkadaşlar,", ["Sayın Müdürüm,", "Belediye Başkanlığına"], ["merhaba", "sevgili"]), P("Okulumuzda ne var?", "satranç turnuvası", ["yağmur sesi", "yeni bir masa"], ["satranç"]), P("Neden? Hep birden oynarsak", "çok eğleniriz", ["çok üşürüz", "eve gideriz"], ["eğlen"]),
+              P("İsteğim: Hepinizi turnuvaya", "davet ediyorum", ["yasaklıyorum", "anlatmıyorum"], ["davet", "bekli"]), P("Bitiş:", "Sevgiyle kalın. Defne", ["Arz ederim.", "Bitti, son."], ["sevgi", "görüş"]))]}])
 
 Y.yaz()

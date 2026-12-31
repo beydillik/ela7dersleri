@@ -22,6 +22,7 @@
  "kapsamNot": "MEB'in hazırlık dosyasındaki <b>7 sorunun hepsi</b> burada. Yazılıda da <b>bu 7 konudan 1'er soru</b> çıkacak.",
  "soruGiris": "Bunlar <b>MEB'in yazılıya hazırlık soruları</b>. Yazılıda metinler <b>farklı olacak</b>, soruların biçimi de biraz değişebilir ama <b>konular aynı</b>. Önce <b>★★★</b> olanları yap. Metin uzunsa 🔊 ile dinleyebilirsin; önce soruyu oku, sonra metne dön.",
  "giris": "Yazılıda <b>7 soru</b> var ve hangi konulardan çıkacağı belli: burada 7 konu, 7 MEB sorusu var. Cevapların <b>uzun olması gerekmiyor</b>: çoğu soruda <b>2–3 kısa cümle</b> yeter. Üç sorunun b bölümü <b>aynı hazır kalıpla</b> yazılıyor, onu öğren. <b>Hiçbir soruyu boş bırakma</b>: bildiğin bir parçayı yaz.",
+ "ekGiris": "Bunlar <b>yeni soru biçimleri</b>: öğretmeninin verdiği kâğıttaki sorulara benziyor, metinleri farklı. Konular aynı, yalnız sorma biçimi değişik. Önce <b>★★★</b> olanları yap.",
  "kapsamDisi": [
   "İkilemeler, noktalı virgül, üç nokta (1. yazılının konusuydu)",
   "İsim ve fiil çekim ekleri",
@@ -4586,6 +4587,1681 @@
        "puan": 18
       }
      ]
+    }
+   ]
+  }
+ ],
+ "ekSorular": [
+  {
+   "ek": true,
+   "id": "ek1",
+   "etiket": "Ek Soru 1",
+   "kisa": "Metin + grafikten kanıt",
+   "kazanim": "T.O.7.8",
+   "oncelik": 3,
+   "svg": "<svg viewBox='0 0 340 222' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Sütun grafiği: çöpe giden ekmek 1. hafta 60, 2. hafta 35, 3. hafta 12 dilim' font-family='Lexend, Nunito, sans-serif'><text x='170.0' y='16' text-anchor='middle' font-size='12' font-weight='700' fill='#f5f6fa'>Çöpe Giden Ekmek (dilim)</text><text x='8' y='40' text-anchor='start' font-size='11' font-weight='500' fill='#a3abc6'></text><path d='M40 184.0 H326' stroke='#59627f' stroke-width='.8'/><text x='35' y='188.0' text-anchor='end' font-size='11' font-weight='500' fill='#a3abc6'>0</text><path d='M40 143.3 H326' stroke='#59627f' stroke-width='.8'/><text x='35' y='147.3' text-anchor='end' font-size='11' font-weight='500' fill='#a3abc6'>20</text><path d='M40 102.7 H326' stroke='#59627f' stroke-width='.8'/><text x='35' y='106.7' text-anchor='end' font-size='11' font-weight='500' fill='#a3abc6'>40</text><path d='M40 62.0 H326' stroke='#59627f' stroke-width='.8'/><text x='35' y='66.0' text-anchor='end' font-size='11' font-weight='500' fill='#a3abc6'>60</text><rect x='59.1' y='62.0' width='57.2' height='122.0' fill='#ffa26b' fill-opacity='.75' stroke='#f5f6fa' stroke-width='1'/><text x='87.7' y='177' text-anchor='middle' font-size='12.5' font-weight='700' fill='#f5f6fa'>60</text><text x='87.7' y='199' text-anchor='middle' font-size='11' font-weight='600' fill='#f5f6fa'>1. hafta</text><rect x='154.4' y='112.8' width='57.2' height='71.2' fill='#ffa26b' fill-opacity='.75' stroke='#f5f6fa' stroke-width='1'/><text x='183.0' y='177' text-anchor='middle' font-size='12.5' font-weight='700' fill='#f5f6fa'>35</text><text x='183.0' y='199' text-anchor='middle' font-size='11' font-weight='600' fill='#f5f6fa'>2. hafta</text><rect x='249.7' y='159.6' width='57.2' height='24.4' fill='#ffa26b' fill-opacity='.75' stroke='#f5f6fa' stroke-width='1'/><text x='278.3' y='154.6' text-anchor='middle' font-size='12.5' font-weight='700' fill='#f5f6fa'>12</text><text x='278.3' y='199' text-anchor='middle' font-size='11' font-weight='600' fill='#f5f6fa'>3. hafta</text><path d='M40 54 V184 H326' fill='none' stroke='#f5f6fa' stroke-width='1.6'/></svg>",
+   "bilgi": "<b>Yeni:</b> Bu soruda metnin yanında bir de <b>grafik</b> var. Bir kanıtı metinden, bir kanıtı <b>grafikteki sayılardan</b> yazacaksın.",
+   "metin": [
+    "Yemekhanede her gün yarım ekmekler tabaklarda kalıyordu. Aşçı Nuri Usta bir gün kapının yanına cam bir kutu koydu. Üstünde “Bugün çöpe giden ekmekler” yazıyordu. Kutu öğle bitmeden doldu. Öğrenciler önünden sessizce geçti.",
+    "Ertesi gün Can, tepsisine iki yerine bir dilim ekmek aldı. “Doymazsam yine alırım.” dedi.",
+    "Üç hafta sonra arkadaşınız Mert, “Bir kutu hiçbir şeyi değiştirmez.” dedi."
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "Mert'in görüşüne katılıyor musunuz? Biri metinden, biri grafikten olmak üzere iki kanıt göstererek bir yargıya varınız.",
+     "cevap": "Mert'in görüşüne katılmıyorum. Metinden kanıt: Can ertesi gün iki yerine bir dilim ekmek aldı. Grafikten kanıt: Çöpe giden ekmek 60 dilimken 12 dilime düştü. Demek ki kutu öğrencilere israfı fark ettirdi.",
+     "anahtarlar": [
+      {
+       "ad": "Görüşün: katılmıyorum",
+       "k": [
+        "katılmıyorum",
+        "katılmam",
+        "yanlış düşün",
+        "haklı değil",
+        "haksız",
+        "doğru değil",
+        "^hayır"
+       ]
+      },
+      {
+       "ad": "Metinden kanıt",
+       "k": [
+        "bir dilim",
+        "tek dilim",
+        "1 dilim",
+        "sessiz",
+        "az ekmek al",
+        "kutu öğle",
+        "hemen dol",
+        "iki dilim al"
+       ]
+      },
+      {
+       "ad": "Grafikten kanıt: sayı",
+       "k": [
+        "#60",
+        "#35",
+        "#12",
+        "altmış",
+        "on iki",
+        "her hafta azal",
+        "her hafta düş"
+       ]
+      },
+      {
+       "ad": "Yargı: kutu işe yaradı",
+       "k": [
+        "israf",
+        "fark ett",
+        "işe yarad",
+        "işe yarıyor",
+        "azaltt",
+        "etkiledi",
+        "değiştirdi",
+        "fayda",
+        "önle"
+       ]
+      }
+     ],
+     "kisaCevap": "Katılmıyorum. Metinde Can bir dilim ekmek aldı. Grafikte 60 dilimden 12 dilime düştü. Kutu işe yaradı.",
+     "tetik": [
+      "katılıyor musunuz",
+      "Biri metinden, biri grafikten"
+     ],
+     "kalipNot": "İki kanıt → “Katılmıyorum / Bence …” + “Metinde …” + “Grafikte … iken … oldu.”",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Katılmıyorum. Metinde Can bir dilim ekmek aldı. Grafikte 60 dilimden 12 dilime düştü. Kutu işe yaradı.",
+        "Katılmıyorum. Çünkü bence kutu güzel.",
+        "Katılıyorum. Grafikte ekmek artmış."
+       ],
+       "dogru": 0,
+       "ipucu": "Soru iki kanıt istiyor. Birinde sayı olmalı.",
+       "aciklama": "Görüş, metinden kanıt, grafikten sayı ve yargı: dördü de var."
+      },
+      "parcalar": [
+       {
+        "bas": "Görüşün: Mert'e",
+        "ornek": "katılmıyorum",
+        "havuz": [
+         "katılıyorum",
+         "kızıyorum"
+        ],
+        "k": [
+         "katılmıyorum",
+         "katılmam"
+        ]
+       },
+       {
+        "bas": "Metinde Can ne yaptı? İki yerine",
+        "ornek": "bir dilim ekmek aldı",
+        "havuz": [
+         "üç dilim ekmek aldı",
+         "hiç yemek yemedi"
+        ],
+        "k": [
+         "bir dilim",
+         "tek dilim",
+         "1 dilim"
+        ]
+       },
+       {
+        "bas": "Grafikte 1. hafta ile 3. haftaya bak:",
+        "ornek": "60 dilimden 12 dilime düştü",
+        "havuz": [
+         "12 dilimden çoğaldı",
+         "her hafta aynı kaldı"
+        ],
+        "k": [
+         "#60"
+        ]
+       },
+       {
+        "bas": "Demek ki kutu",
+        "ornek": "işe yaradı",
+        "havuz": [
+         "boşuna duruyor",
+         "çok ağır"
+        ],
+        "k": [
+         "işe yarad",
+         "israf",
+         "fark ett",
+         "etkile"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "ikizler": [
+    {
+     "svg": "<svg viewBox='0 0 340 222' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Sütun grafiği: okunan kitap Ekim 4, Kasım 11, Aralık 26' font-family='Lexend, Nunito, sans-serif'><text x='170.0' y='16' text-anchor='middle' font-size='12' font-weight='700' fill='#f5f6fa'>7/B'de Bir Ayda Okunan Kitap</text><text x='8' y='40' text-anchor='start' font-size='11' font-weight='500' fill='#a3abc6'></text><path d='M40 184.0 H326' stroke='#59627f' stroke-width='.8'/><text x='35' y='188.0' text-anchor='end' font-size='11' font-weight='500' fill='#a3abc6'>0</text><path d='M40 143.3 H326' stroke='#59627f' stroke-width='.8'/><text x='35' y='147.3' text-anchor='end' font-size='11' font-weight='500' fill='#a3abc6'>10</text><path d='M40 102.7 H326' stroke='#59627f' stroke-width='.8'/><text x='35' y='106.7' text-anchor='end' font-size='11' font-weight='500' fill='#a3abc6'>20</text><path d='M40 62.0 H326' stroke='#59627f' stroke-width='.8'/><text x='35' y='66.0' text-anchor='end' font-size='11' font-weight='500' fill='#a3abc6'>30</text><rect x='59.1' y='167.7' width='57.2' height='16.3' fill='#ffa26b' fill-opacity='.75' stroke='#f5f6fa' stroke-width='1'/><text x='87.7' y='162.7' text-anchor='middle' font-size='12.5' font-weight='700' fill='#f5f6fa'>4</text><text x='87.7' y='199' text-anchor='middle' font-size='11' font-weight='600' fill='#f5f6fa'>Ekim</text><rect x='154.4' y='139.3' width='57.2' height='44.7' fill='#ffa26b' fill-opacity='.75' stroke='#f5f6fa' stroke-width='1'/><text x='183.0' y='177' text-anchor='middle' font-size='12.5' font-weight='700' fill='#f5f6fa'>11</text><text x='183.0' y='199' text-anchor='middle' font-size='11' font-weight='600' fill='#f5f6fa'>Kasım</text><rect x='249.7' y='78.3' width='57.2' height='105.7' fill='#ffa26b' fill-opacity='.75' stroke='#f5f6fa' stroke-width='1'/><text x='278.3' y='177' text-anchor='middle' font-size='12.5' font-weight='700' fill='#f5f6fa'>26</text><text x='278.3' y='199' text-anchor='middle' font-size='11' font-weight='600' fill='#f5f6fa'>Aralık</text><path d='M40 54 V184 H326' fill='none' stroke='#f5f6fa' stroke-width='1.6'/></svg>",
+     "metin": [
+      "7/B sınıfının köşesine iki minder ve küçük bir kitap rafı konuldu. İlk günler kimse yaklaşmadı. Bir teneffüste Arda oraya oturdu, bir çizgi roman açtı. Az sonra yanına Nehir geldi. Şimdi zil çalınca öğrenciler minderde yer kapmak için koşuyor."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "7/B öğrencilerinin okuma alışkanlığı hakkında bir çıkarım yapınız. Çıkarımınızı hem grafikten hem metinden birer kanıtla destekleyiniz.",
+       "cevap": "7/B öğrencileri okumayı sevmeye başladı. Metinden kanıt: Öğrenciler minderde yer kapmak için koşuyor. Grafikten kanıt: Ekimde 4 kitap okunurken aralıkta 26 kitap okundu.",
+       "anahtarlar": [
+        {
+         "ad": "Çıkarım: okumayı sevdiler, çok okuyorlar",
+         "k": [
+          "sevmeye",
+          "seviyor",
+          "sevdi",
+          "alıştı",
+          "alışmış",
+          "alışkanlık kazan",
+          "alışkanlığı art",
+          "çok okuyor",
+          "çok kitap oku",
+          "okumaya başla",
+          "arttı",
+          "artmış",
+          "daha çok oku",
+          "daha fazla oku"
+         ]
+        },
+        {
+         "ad": "Metinden kanıt",
+         "k": [
+          "koşuyor",
+          "yer kap",
+          "koşuş",
+          "yanına nehir",
+          "^arda",
+          "yarış"
+         ]
+        },
+        {
+         "ad": "Grafikten kanıt: sayı",
+         "k": [
+          "#26",
+          "#4",
+          "#11",
+          "yirmi altı"
+         ]
+        }
+       ],
+       "kisaCevap": "Okumayı sevmeye başladılar. Metinde mindere koşuyorlar. Grafikte kitap sayısı 4'ten 26'ya çıkmış.",
+       "tetik": [
+        "bir çıkarım",
+        "hem grafikten hem metinden"
+       ],
+       "kalipNot": "Çıkarım + iki kanıt → “Bence …” + “Metinde …” + “Grafikte … iken … oldu.”",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "Çıkarımım: 7/B öğrencileri okumayı",
+          "ornek": "sevmeye başladı",
+          "havuz": [
+           "bıraktı",
+           "unuttu"
+          ],
+          "k": [
+           "sev",
+           "alış"
+          ]
+         },
+         {
+          "bas": "Metinde zil çalınca minderde",
+          "ornek": "yer kapmak için koşuyorlar",
+          "havuz": [
+           "ders çalışmıyorlar",
+           "çanta bırakıyorlar"
+          ],
+          "k": [
+           "koş",
+           "yer kap"
+          ]
+         },
+         {
+          "bas": "Grafikte ekimden aralığa kitap sayısı",
+          "ornek": "4 iken 26 oldu",
+          "havuz": [
+           "hiç değişmedi",
+           "azaldı"
+          ],
+          "k": [
+           "#26"
+          ]
+         }
+        ]
+       }
+      }
+     ],
+     "kazanim": "T.O.7.8",
+     "id": "ek1i1"
+    }
+   ]
+  },
+  {
+   "ek": true,
+   "id": "ek2",
+   "etiket": "Ek Soru 2",
+   "kisa": "Deyimin anlamı",
+   "kazanim": "T.O.7.4",
+   "oncelik": 3,
+   "alt": [
+    "burnunda tütüyordu",
+    "gözüne uyku girmedi"
+   ],
+   "bilgi": "<b>Yeni:</b> Tek kelime değil, <b>birkaç kelimelik bir söz</b> soruluyor. “Burnunda tütmek” sözünde duman yok! Anlamını <b>yanındaki cümlelerden</b> bul.",
+   "metin": [
+    "Yaz tatili bitmek üzereydi. Selin üç aydır arkadaşlarını görmemişti. En çok da Ece burnunda tütüyordu. Her akşam eski fotoğraflara bakıyor, okulun açılmasını bekliyordu.",
+    "Okulun ilk gününden önceki gece gözüne uyku girmedi. Saat üçte hâlâ tavana bakıyor, sabah ne konuşacaklarını düşünüyordu."
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "burnunda tütüyordu: Anlamını tahmin ediniz. Tahmininizi metinden bir ifadeyle destekleyiniz.",
+     "cevap": "Tahminim: Onu çok özlüyordu. Metinde “üç aydır arkadaşlarını görmemişti” yazıyor. (“Eski fotoğraflara bakıyor” da olur.)",
+     "anahtarlar": [
+      {
+       "ad": "Tahmin: çok özlüyordu",
+       "k": [
+        "özle",
+        "özlü",
+        "hasret"
+       ]
+      },
+      {
+       "ad": "Metinden ifade",
+       "k": [
+        "görmemiş",
+        "üç ay",
+        "3 ay",
+        "fotoğraf",
+        "açılmasını bekl"
+       ]
+      }
+     ],
+     "formul": "tahmin",
+     "kisaCevap": "Çok özlüyordu. Metinde “üç aydır arkadaşlarını görmemişti” yazıyor.",
+     "tetik": [
+      "Anlamını tahmin ediniz",
+      "metinden bir ifadeyle"
+     ],
+     "kalipNot": "Altı çizili söz → “… demek.” + “Metinde … yazıyor.” Kelimelerin ilk anlamına takılma.",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Çok özlüyordu. Metinde “üç aydır arkadaşlarını görmemişti” yazıyor.",
+        "Çok özlüyordu.",
+        "Burnu kokuyordu. Metinde “Yaz tatili bitmek üzereydi” yazıyor."
+       ],
+       "dogru": 0,
+       "ipucu": "Soru iki şey istiyor: anlamı ve metindeki ifade.",
+       "aciklama": "Uzun süre görmeyince insan özler. Anlam da metinden ifade de yazılmış."
+      },
+      "parcalar": [
+       {
+        "bas": "Arkadaşından uzun süre ayrı kalan biri ne hisseder? Onu",
+        "ornek": "çok özler",
+        "havuz": [
+         "çok korkar",
+         "çok kıskanır"
+        ],
+        "k": [
+         "özle",
+         "özlü"
+        ]
+       },
+       {
+        "bas": "Metindeki ifade: “…",
+        "ornek": "arkadaşlarını görmemişti”",
+        "havuz": [
+         "okula erken gitti”",
+         "yemek yemişti”"
+        ],
+        "k": [
+         "görmemiş"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "harf": "b",
+     "soru": "gözüne uyku girmedi: Anlamını tahmin ediniz. Tahmininizi metinden bir ifadeyle destekleyiniz.",
+     "cevap": "Tahminim: Uyuyamadı. Metinde “Saat üçte hâlâ tavana bakıyor” yazıyor.",
+     "anahtarlar": [
+      {
+       "ad": "Tahmin: uyuyamadı",
+       "k": [
+        "uyuyama",
+        "uyumad",
+        "uyumam",
+        "uyku tutma",
+        "uyanık",
+        "uykusuz",
+        "uykusu gelme",
+        "uykusu kaç"
+       ]
+      },
+      {
+       "ad": "Metinden ifade",
+       "k": [
+        "tavan",
+        "saat üç",
+        "saat 3",
+        "düşünüyor"
+       ]
+      }
+     ],
+     "formul": "tahmin",
+     "kisaCevap": "Uyuyamadı. Metinde “Saat üçte hâlâ tavana bakıyor” yazıyor.",
+     "tetik": [
+      "Anlamını tahmin ediniz",
+      "metinden bir ifadeyle"
+     ],
+     "kalipNot": "Altı çizili söz → “… demek.” + “Metinde … yazıyor.” Kelimelerin ilk anlamına takılma.",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Uyuyamadı. Metinde “Saat üçte hâlâ tavana bakıyor” yazıyor.",
+        "Uyuyamadı.",
+        "Gözüne toz kaçtı. Metinde “tavana bakıyor” yazıyor."
+       ],
+       "dogru": 0,
+       "ipucu": "Anlamı yazdın. Metinden ne eklemelisin?",
+       "aciklama": "Gece üçte tavana bakan kişi uyumamıştır. İki parça da var."
+      },
+      "parcalar": [
+       {
+        "bas": "Selin o gece",
+        "ornek": "uyuyamadı",
+        "havuz": [
+         "erken yattı",
+         "kitap okudu"
+        ],
+        "k": [
+         "uyuyama",
+         "uyumad",
+         "uyumam"
+        ]
+       },
+       {
+        "bas": "Metindeki ifade: “… hâlâ",
+        "ornek": "tavana bakıyor”",
+        "havuz": [
+         "top oynuyor”",
+         "okula gidiyor”"
+        ],
+        "k": [
+         "tavan"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ek": true,
+   "id": "ek3",
+   "etiket": "Ek Soru 3",
+   "kisa": "İkna: 3 yeni teknik",
+   "kazanim": "T.O.7.20",
+   "oncelik": 2,
+   "bilgi": "<b>Yeni teknikler:</b> Önce <b>hediye verip</b> sonra isterse <b>karşılıkta bulunma</b>. <b>Çok sevilen biri</b> isterse <b>sevgi</b>. İki <b>zıt durumu</b> yan yana koyarsa <b>karşıtlık</b>.",
+   "metin": [
+    "KİTAP TAKASI",
+    "Ayraçlarımızı beğendiniz mi? Kütüphane kolu olarak geçen ay herkese el yapımı bir ayraç hediye ettik. Şimdi sıra sizde: Okuyup bitirdiğiniz bir kitabı takas masamıza getirir misiniz? Acele edin, masada 30 kitaplık yer kaldı ve masa cuma günü kalkıyor!"
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "Bu metinde kullanılan iki ikna etme tekniğini belirleyiniz. Her tekniğin geçtiği ifadeyi yazınız.",
+     "cevap": "Karşılıkta bulunma: “herkese el yapımı bir ayraç hediye ettik. Şimdi sıra sizde”. Kıtlık: “masada 30 kitaplık yer kaldı ve masa cuma günü kalkıyor”.",
+     "anahtarlar": [
+      {
+       "ad": "Karşılıkta bulunma",
+       "k": [
+        "karşılık"
+       ]
+      },
+      {
+       "ad": "Onun ifadesi",
+       "k": [
+        "ayraç",
+        "ayracı",
+        "hediye",
+        "armağan",
+        "sıra sizde"
+       ]
+      },
+      {
+       "ad": "Kıtlık",
+       "k": [
+        "kıtlık",
+        "azlık"
+       ]
+      },
+      {
+       "ad": "Onun ifadesi",
+       "k": [
+        "30 kitap",
+        "yer kald",
+        "cuma",
+        "acele",
+        "masa kalk"
+       ]
+      }
+     ],
+     "formul": "bulyaz",
+     "kisaCevap": "Karşılıkta bulunma: “ayraç hediye ettik. Şimdi sıra sizde”. Kıtlık: “masada 30 kitaplık yer kaldı”.",
+     "tetik": [
+      "iki ikna etme tekniğini",
+      "ifadeyi yazınız"
+     ],
+     "kalipNot": "Teknik + ifade → önce hediye, sonra istek: karşılıkta bulunma · sevilen biri istiyor: sevgi · iki zıt durum: karşıtlık · az kaldı: kıtlık.",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Karşılıkta bulunma: “ayraç hediye ettik. Şimdi sıra sizde”. Kıtlık: “masada 30 kitaplık yer kaldı”.",
+        "Karşılıkta bulunma ve kıtlık.",
+        "Otorite: “Ayraçlarımızı beğendiniz mi?” Sevgi: “takas masamıza”."
+       ],
+       "dogru": 0,
+       "ipucu": "Tekniğin adını yazdın. Yanına ne eklemelisin?",
+       "aciklama": "İki teknik, iki ifade: önce hediye verip sonra istemişler, bir de yerin az kaldığını söylemişler."
+      },
+      "parcalar": [
+       {
+        "bas": "Önce bir şey verdiler, sonra istediler. Tekniğin adı:",
+        "ornek": "karşılıkta bulunma",
+        "havuz": [
+         "otorite",
+         "toplumsal kanıt"
+        ],
+        "k": [
+         "karşılık"
+        ]
+       },
+       {
+        "bas": "Onun ifadesi: “herkese el yapımı bir",
+        "ornek": "ayraç hediye ettik”",
+        "havuz": [
+         "masa kurduk”",
+         "kitap okuduk”"
+        ],
+        "k": [
+         "ayraç",
+         "ayracı",
+         "hediye",
+         "armağan",
+         "sıra sizde"
+        ]
+       },
+       {
+        "bas": "Yer az, süre kısa diyorlar. Tekniğin adı:",
+        "ornek": "kıtlık",
+        "havuz": [
+         "sevgi",
+         "otorite"
+        ],
+        "k": [
+         "kıtlık"
+        ]
+       },
+       {
+        "bas": "Onun ifadesi: “masada",
+        "ornek": "30 kitaplık yer kaldı”",
+        "havuz": [
+         "çok güzel kitaplar var”",
+         "herkes oturabilir”"
+        ],
+        "k": [
+         "30 kitap",
+         "yer kald"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "harf": "b",
+     "soru": "Bu iki tekniğin metnin amacına nasıl hizmet ettiğini açıklayınız.",
+     "cevap": "Karşılıkta bulunma, hediye alan öğrencide yardım etme isteği uyandırır. Kıtlık, ilgiyi artırır ve hemen karar verdirir. Böylece daha çok öğrenci kitap getirir.",
+     "anahtarlar": [
+      {
+       "ad": "Karşılıkta bulunma ne yapar?",
+       "k": [
+        "yardım",
+        "karşılık verm",
+        "karşılığını",
+        "iyiliğe",
+        "istek uyan",
+        "isteği uyan",
+        "borçlu",
+        "vermek ister",
+        "vermek isti",
+        "hediye aldığı"
+       ]
+      },
+      {
+       "ad": "Kıtlık ne yapar?",
+       "k": [
+        "hemen",
+        "acele",
+        "çabuk",
+        "hızlı",
+        "geç kalma",
+        "kaçırma",
+        "fırsat",
+        "bir an önce",
+        "ilgi",
+        "bitmeden"
+       ]
+      },
+      {
+       "ad": "Amaç: kitap getirmek",
+       "k": [
+        "getir",
+        "takasa kat",
+        "ikna olur",
+        "kitap ver"
+       ]
+      }
+     ],
+     "formul": "tamamlar",
+     "kisaCevap": "Biri yardım etme isteği uyandırır, öbürü acele ettirir. Böylece okur kitap getirmek ister.",
+     "tetik": [
+      "metnin amacına nasıl hizmet"
+     ],
+     "kalipNot": "Amacına katkısı → “Biri …, öbürü … . Böylece okur … ister.”",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Biri yardım etme isteği uyandırır, öbürü acele ettirir. Böylece okur kitap getirmek ister.",
+        "Biri yardım etme isteği uyandırır.",
+        "Metni süsler, okumayı uzatır."
+       ],
+       "dogru": 0,
+       "ipucu": "Teknik iki taneydi. Bir de sonucu yaz.",
+       "aciklama": "İki tekniğin etkisi ve sonuç: okur kitap getirir."
+      },
+      "parcalar": [
+       {
+        "bas": "Hediye alan öğrencide ne uyanır?",
+        "ornek": "yardım etme isteği",
+        "havuz": [
+         "uyuma isteği",
+         "kaçma isteği"
+        ],
+        "k": [
+         "yardım",
+         "karşılık",
+         "iyiliğe"
+        ]
+       },
+       {
+        "bas": "“Az yer kaldı” sözü okuru",
+        "ornek": "acele ettirir",
+        "havuz": [
+         "uyutur",
+         "üzer"
+        ],
+        "k": [
+         "acele",
+         "hemen",
+         "çabuk"
+        ]
+       },
+       {
+        "bas": "Böylece okur masaya",
+        "ornek": "kitap getirmek ister",
+        "havuz": [
+         "oturmak ister",
+         "boya yapmak ister"
+        ],
+        "k": [
+         "getir"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "ikizler": [
+    {
+     "metin": [
+      "BARINAĞA BATTANİYE",
+      "Bu çağrıyı hepimizin çok sevdiği Nermin öğretmenimiz yazdı: Çocuklar, dün barınağa uğradım. İki yavru kedi gördüm. Biri yağmurun altında, soğuktan titriyordu. Öbürü eski bir battaniyenin içinde mırlıyordu. Evinizde kullanmadığınız bir battaniye varsa benim için okula getirir misiniz?"
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Bu metinde kullanılan iki ikna etme tekniğini belirleyiniz. Her tekniğin geçtiği ifadeyi yazınız.",
+       "cevap": "Sevgi (hoşlanma): “hepimizin çok sevdiği Nermin öğretmenimiz yazdı”. Karşıtlık: “Biri yağmurun altında, soğuktan titriyordu. Öbürü eski bir battaniyenin içinde mırlıyordu.”",
+       "anahtarlar": [
+        {
+         "ad": "Sevgi (hoşlanma)",
+         "k": [
+          "sevgi",
+          "hoşlanma"
+         ]
+        },
+        {
+         "ad": "Onun ifadesi",
+         "k": [
+          "çok sevdiği",
+          "nermin",
+          "benim için"
+         ]
+        },
+        {
+         "ad": "Karşıtlık",
+         "k": [
+          "karşıtlık",
+          "zıtlık"
+         ]
+        },
+        {
+         "ad": "Onun ifadesi",
+         "k": [
+          "titriyor",
+          "yağmurun alt",
+          "mırlıyor",
+          "yavru kedi"
+         ]
+        }
+       ],
+       "formul": "bulyaz",
+       "kisaCevap": "Sevgi: “hepimizin çok sevdiği Nermin öğretmenimiz”. Karşıtlık: “Biri … titriyordu. Öbürü … mırlıyordu.”",
+       "tetik": [
+        "iki ikna etme tekniğini",
+        "ifadeyi yazınız"
+       ],
+       "kalipNot": "Teknik + ifade → önce hediye, sonra istek: karşılıkta bulunma · sevilen biri istiyor: sevgi · iki zıt durum: karşıtlık · az kaldı: kıtlık.",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "İsteyen kişi çok sevilen bir öğretmen. Tekniğin adı:",
+          "ornek": "sevgi",
+          "havuz": [
+           "kıtlık",
+           "toplumsal kanıt"
+          ],
+          "k": [
+           "sevgi",
+           "hoşlanma"
+          ]
+         },
+         {
+          "bas": "Onun ifadesi: “hepimizin",
+          "ornek": "çok sevdiği Nermin öğretmenimiz”",
+          "havuz": [
+           "gittiği okul”",
+           "bildiği yol”"
+          ],
+          "k": [
+           "çok sevdiği",
+           "nermin"
+          ]
+         },
+         {
+          "bas": "Üşüyen kedi ile ısınan kedi yan yana. Tekniğin adı:",
+          "ornek": "karşıtlık",
+          "havuz": [
+           "toplumsal kanıt",
+           "kıtlık"
+          ],
+          "k": [
+           "karşıtlık",
+           "zıtlık"
+          ]
+         },
+         {
+          "bas": "Onun ifadesi: “Biri … soğuktan",
+          "ornek": "titriyordu. Öbürü … mırlıyordu.”",
+          "havuz": [
+           "kaçıyordu. Öbürü yemek yiyordu.”",
+           "korkuyordu. Öbürü oynuyordu.”"
+          ],
+          "k": [
+           "titriyor"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "harf": "b",
+       "soru": "Bu iki tekniğin metnin amacına nasıl hizmet ettiğini açıklayınız.",
+       "cevap": "Sevgi: Öğrenci, sevdiği öğretmenin isteğini geri çevirmek istemez. Karşıtlık, battaniyenin ne kadar işe yaradığını gösterir. Böylece okur battaniye getirmek ister.",
+       "anahtarlar": [
+        {
+         "ad": "Sevgi ne yapar?",
+         "k": [
+          "sevdiğ",
+          "sevdik",
+          "kırma",
+          "geri çevir",
+          "hayır de",
+          "hayır diye",
+          "yakın",
+          "güven"
+         ]
+        },
+        {
+         "ad": "Karşıtlık ne yapar?",
+         "k": [
+          "fark",
+          "işe yara",
+          "acır",
+          "acıma",
+          "üzül",
+          "gösterir",
+          "değerini",
+          "zor durum"
+         ]
+        },
+        {
+         "ad": "Amaç: battaniye getirmek",
+         "k": [
+          "getir",
+          "yardım e",
+          "kampanyaya kat",
+          "ikna olur",
+          "battaniye ver"
+         ]
+        }
+       ],
+       "formul": "tamamlar",
+       "kisaCevap": "Biri okura sevdiği öğretmeni kırmak istemediğini hissettirir, öbürü iki kedi arasındaki farkı gösterir. Böylece okur battaniye getirmek ister.",
+       "tetik": [
+        "metnin amacına nasıl hizmet"
+       ],
+       "kalipNot": "Amacına katkısı → “Biri …, öbürü … . Böylece okur … ister.”",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "Öğrenci, çok sevilen öğretmenini",
+          "ornek": "kırmak istemez",
+          "havuz": [
+           "hiç tanımaz",
+           "merak etmez"
+          ],
+          "k": [
+           "kırma",
+           "geri çevir"
+          ]
+         },
+         {
+          "bas": "İki kedi yan yana konunca battaniyenin",
+          "ornek": "farkı ortaya çıkar",
+          "havuz": [
+           "rengi solar",
+           "fiyatı düşer"
+          ],
+          "k": [
+           "fark",
+           "işe yara",
+           "değer"
+          ]
+         },
+         {
+          "bas": "Böylece okur okula",
+          "ornek": "battaniye getirmek ister",
+          "havuz": [
+           "hiç uğramaz",
+           "geç kalır"
+          ],
+          "k": [
+           "getir"
+          ]
+         }
+        ]
+       }
+      }
+     ],
+     "kazanim": "T.O.7.20",
+     "id": "ek3i1"
+    }
+   ]
+  },
+  {
+   "ek": true,
+   "id": "ek4",
+   "etiket": "Ek Soru 4",
+   "kisa": "Hikâyede söz sanatı",
+   "kazanim": "T.O.7.19",
+   "oncelik": 2,
+   "bilgi": "<b>Yeni:</b> Söz sanatı şiirde değil, bu kez <b>hikâyede</b>. <b>Abartma</b> da var: Bir şey olduğundan <b>çok daha büyük</b> anlatılıyorsa abartmadır.",
+   "metin": [
+    "Kar bütün gece yağmıştı. Sabah kapıyı açtım. Evler gece boyu üşümüş, sessizce bizi bekliyordu. Dedemle yolu uzun uzun kürekledik. İçeri girdiğimde öyle acıkmıştım ki bir fırın ekmek yesem doymazdım. Babaannem çorbayı koydu. Dışarıda yine kar başlamıştı."
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "Metinde kullanılan iki farklı söz sanatını belirleyiniz. Bu sanatların yapıldığı cümleleri yazınız.",
+     "cevap": "Kişileştirme: “Evler gece boyu üşümüş, sessizce bizi bekliyordu.” Abartma: “İçeri girdiğimde öyle acıkmıştım ki bir fırın ekmek yesem doymazdım.”",
+     "anahtarlar": [
+      {
+       "ad": "Kişileştirme",
+       "k": [
+        "kişileştir"
+       ]
+      },
+      {
+       "ad": "Kişileştirme cümlesi",
+       "k": [
+        "üşümüş",
+        "bizi bekliyor"
+       ]
+      },
+      {
+       "ad": "Abartma",
+       "k": [
+        "abart",
+        "mübalağa"
+       ]
+      },
+      {
+       "ad": "Abartma cümlesi",
+       "k": [
+        "fırın ekmek",
+        "doymazdım"
+       ]
+      }
+     ],
+     "formul": "bulyaz",
+     "kisaCevap": "Kişileştirme: “Evler gece boyu üşümüş, sessizce bizi bekliyordu.” Abartma: “… bir fırın ekmek yesem doymazdım.”",
+     "tetik": [
+      "iki farklı söz sanatını",
+      "cümleleri yazınız"
+     ],
+     "kalipNot": "Sanat + cümle → insan gibi: kişileştirme · olduğundan çok büyük: abartma · gibi: benzetme.",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Kişileştirme: “Evler gece boyu üşümüş, sessizce bizi bekliyordu.” Abartma: “… bir fırın ekmek yesem doymazdım.”",
+        "Kişileştirme ve abartma.",
+        "Benzetme: “Kar bütün gece yağmıştı.”"
+       ],
+       "dogru": 0,
+       "ipucu": "Sanatın adından sonra ne yazılır?",
+       "aciklama": "Evler insan gibi üşümüş, beklemiş: kişileştirme. Bir fırın ekmek, açlığı çok büyütüyor: abartma."
+      },
+      "parcalar": [
+       {
+        "bas": "Evler insan gibi davranıyor. Sanatın adı:",
+        "ornek": "kişileştirme",
+        "havuz": [
+         "abartma",
+         "benzetme"
+        ],
+        "k": [
+         "kişileştir"
+        ]
+       },
+       {
+        "bas": "Onun cümlesi: “Evler gece boyu",
+        "ornek": "üşümüş, sessizce bizi bekliyordu”",
+        "havuz": [
+         "ışık yakmıştı”",
+         "karların altında kalmıştı”"
+        ],
+        "k": [
+         "üşümüş",
+         "bizi bekliyor"
+        ]
+       },
+       {
+        "bas": "Açlığını çok büyüterek anlatıyor. Sanatın adı:",
+        "ornek": "abartma",
+        "havuz": [
+         "kişileştirme",
+         "benzetme"
+        ],
+        "k": [
+         "abart"
+        ]
+       },
+       {
+        "bas": "Onun cümlesi: “… bir fırın",
+        "ornek": "ekmek yesem doymazdım”",
+        "havuz": [
+         "yaktık, ısındık”",
+         "vardı köşede”"
+        ],
+        "k": [
+         "ekmek"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "harf": "b",
+     "soru": "Bu söz sanatlarının anlatıma katkılarını açıklayınız.",
+     "cevap": "Kişileştirme, evlere insan özelliği verir; manzarayı canlı gösterir. Abartma, ne kadar acıktığını güçlü anlatır. Böylece anlatım daha etkili olur.",
+     "anahtarlar": [
+      {
+       "ad": "Kişileştirme ne yapar?",
+       "k": [
+        "insan özelli",
+        "insana özgü",
+        "insan gibi",
+        "insanmış",
+        "insana benze",
+        "canlı",
+        "sevimli"
+       ]
+      },
+      {
+       "ad": "Abartma ne yapar?",
+       "k": [
+        "ne kadar acık",
+        "çok acık",
+        "çok aç",
+        "açlığı",
+        "güçlü anlat",
+        "güçlendir",
+        "büyüt",
+        "vurgula"
+       ]
+      },
+      {
+       "ad": "Sonuç: daha etkili",
+       "k": [
+        "etkili",
+        "anlaşılır",
+        "daha açık",
+        "açık ol",
+        "açık hâle",
+        "somut hâle",
+        "somut ol",
+        "daha somut",
+        "daha güzel",
+        "inandırıcı",
+        "güzelleş",
+        "güzel olur",
+        "ilgi çek",
+        "zengin"
+       ]
+      }
+     ],
+     "formul": "tamamlar",
+     "kisaCevap": "Kişileştirme evlere insan özelliği verir. Abartma ne kadar acıktığını güçlü anlatır. Böylece anlatım daha etkili olur.",
+     "tetik": [
+      "anlatıma katkılarını"
+     ],
+     "kalipNot": "Katkısı → “Kişileştirme insan özelliği verir. Abartma … güçlü anlatır. Böylece anlatım daha etkili olur.”",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Kişileştirme evlere insan özelliği verir. Abartma ne kadar acıktığını güçlü anlatır. Böylece anlatım daha etkili olur.",
+        "Kişileştirme evlere insan özelliği verir.",
+        "Metni kısaltır, dersi anlatır."
+       ],
+       "dogru": 0,
+       "ipucu": "İki sanat vardı. Sonucu da ekle.",
+       "aciklama": "İki sanatın işi ve sonuç: hazır cümlenin aynısı, yalnız benzetme yerine abartma geldi."
+      },
+      "parcalar": [
+       {
+        "bas": "Kişileştirme evlere ne verir?",
+        "ornek": "insan özelliği",
+        "havuz": [
+         "yeni bir çatı",
+         "soğuk su"
+        ],
+        "k": [
+         "insan özel",
+         "insan gibi",
+         "canlı"
+        ]
+       },
+       {
+        "bas": "Abartma, yazarın hangi durumunu anlatıyor?",
+        "ornek": "ne kadar acıktığını",
+        "havuz": [
+         "kaç yaşında olduğunu",
+         "nerede oturduğunu"
+        ],
+        "k": [
+         "acık",
+         "açlı"
+        ]
+       },
+       {
+        "bas": "Böylece anlatım",
+        "ornek": "daha etkili olur",
+        "havuz": [
+         "çok karışır",
+         "yarım kalır"
+        ],
+        "k": [
+         "etkili",
+         "güzel"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ek": true,
+   "id": "ek5",
+   "etiket": "Ek Soru 5",
+   "kisa": "Sayı ve uzman sözü",
+   "kazanim": "T.O.7.18",
+   "oncelik": 2,
+   "bilgi": "<b>Yeni yollar:</b> Yazar düşüncesini <b>sayılarla</b> destekliyorsa <b>sayısal verilerden yararlanma</b>. <b>Konuyu bilen birinin sözünü</b> yazıya alıyorsa <b>tanık gösterme</b>.",
+   "metin": [
+    "Okula yürüyerek gelmek güzel bir alışkanlıktır. Ama bunu az kişi yapıyor. Sınıfımızda bir anket yaptık: 30 öğrencinin yalnız 9'u okula yürüyor. Beden eğitimi öğretmenimiz Murat Kaya bu konuda şöyle diyor: “Okula yürüyen öğrencim derse uyanık giriyor.” Evi yakın olanlar haftada bir gün yürümeyi deneyebilir."
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "Metinde başvurulan düşünceyi geliştirme yollarından ikisini belirleyiniz. Her biri için metinden bir cümle yazınız ve bu yolun metne katkısını açıklayınız.",
+     "cevap": "Sayısal verilerden yararlanma: “30 öğrencinin yalnız 9'u okula yürüyor.” Sayı verdiği için düşünceyi inandırıcı kılar. Tanık gösterme: “Okula yürüyen öğrencim derse uyanık giriyor.” Konuyu bilen birinin sözü okura güven verir.",
+     "anahtarlar": [
+      {
+       "ad": "Sayısal verilerden yararlanma",
+       "k": [
+        "sayısal",
+        "^sayı"
+       ]
+      },
+      {
+       "ad": "Onun cümlesi",
+       "k": [
+        "#30",
+        "#9"
+       ]
+      },
+      {
+       "ad": "Tanık gösterme",
+       "k": [
+        "tanık",
+        "alıntı"
+       ]
+      },
+      {
+       "ad": "Onun cümlesi",
+       "k": [
+        "uyanık"
+       ]
+      },
+      {
+       "ad": "Katkısı: inandırıcı, güven verir",
+       "k": [
+        "inandır",
+        "güven",
+        "kanıtla",
+        "inanır",
+        "inanma",
+        "ikna",
+        "etkili",
+        "anlaşılır",
+        "daha açık",
+        "açık ol",
+        "açık hâle",
+        "somut hâle",
+        "somut ol",
+        "daha somut",
+        "daha güzel",
+        "inandırıcı"
+       ]
+      }
+     ],
+     "kisaCevap": "Sayısal veri: “30 öğrencinin yalnız 9'u okula yürüyor.” Tanık gösterme: “Okula yürüyen öğrencim derse uyanık giriyor.” Düşünceyi inandırıcı kılarlar.",
+     "tetik": [
+      "ikisini belirleyiniz",
+      "bir cümle yazınız",
+      "katkısını açıklayınız"
+     ],
+     "kalipNot": "Üç parça → yolun adı + metindeki cümle + “inandırıcı olur”.",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Sayısal veri: “30 öğrencinin yalnız 9'u okula yürüyor.” Tanık gösterme: “Okula yürüyen öğrencim derse uyanık giriyor.” Düşünceyi inandırıcı kılarlar.",
+        "Sayısal veri: “30 öğrencinin yalnız 9'u okula yürüyor.”",
+        "Benzetme: “Okula yürüyerek gelmek güzel bir alışkanlıktır.”"
+       ],
+       "dogru": 0,
+       "ipucu": "Kaç yol istiyor? Katkısını da yaz.",
+       "aciklama": "İki yolun adı, cümleleri ve katkısı var. Sayı da uzman sözü de yazıyı inandırıcı yapar."
+      },
+      "parcalar": [
+       {
+        "bas": "Anketin rakamları yazılmış. Yolun adı:",
+        "ornek": "sayısal verilerden yararlanma",
+        "havuz": [
+         "benzetme",
+         "tanımlama"
+        ],
+        "k": [
+         "sayısal",
+         "^sayı"
+        ]
+       },
+       {
+        "bas": "Onun cümlesi: “… öğrencinin",
+        "ornek": "yalnız 9'u okula yürüyor”",
+        "havuz": [
+         "hepsi çok çalışkan”",
+         "adı bilinmiyor”"
+        ],
+        "k": [
+         "#9"
+        ]
+       },
+       {
+        "bas": "Murat Kaya'nın sözü tırnak içinde. Yolun adı:",
+        "ornek": "tanık gösterme",
+        "havuz": [
+         "örneklendirme",
+         "benzetme"
+        ],
+        "k": [
+         "tanık",
+         "alıntı"
+        ]
+       },
+       {
+        "bas": "Onun cümlesi: “Okula yürüyen öğrencim",
+        "ornek": "derse uyanık giriyor”",
+        "havuz": [
+         "eve erken dönüyor”",
+         "çok yoruluyor”"
+        ],
+        "k": [
+         "uyanık"
+        ]
+       },
+       {
+        "bas": "Katkısı: Yazıyı",
+        "ornek": "inandırıcı yapar",
+        "havuz": [
+         "uzun yapar",
+         "komik yapar"
+        ],
+        "k": [
+         "inandır",
+         "güven",
+         "etkili"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ek": true,
+   "id": "ek6",
+   "etiket": "Ek Soru 6",
+   "kisa": "Amaç, hedef kitle, araç",
+   "kazanim": "T.Y.7.1",
+   "oncelik": 3,
+   "bilgi": "<b>Yeni:</b> Yazmadan önce <b>amacını, hedef kitleni ve aracını</b> yazman isteniyor. <b>Hedef kitle</b>, yazını okuyacak kişidir. Bu kez okul müdürü değil. Düşün: Parkı <b>kim</b> onarabilir?",
+   "metin": [
+    "Mahallenizdeki çocuk parkında salıncaklar kırık, akşamları lambalar yanmıyor. Küçük kardeşinizi parka götüremiyorsunuz. Parkın onarılmasını istiyorsunuz. Bu isteğinizi, parkı onarabilecek yere yazacaksınız."
+   ],
+   "maddeler": [
+    {
+     "harf": "a",
+     "soru": "Yazınızın amacını, hedef kitlesini ve yazma aracını / ortamını belirleyiniz.",
+     "cevap": "Amaç: Mahalledeki çocuk parkının onarılmasını istemek. Hedef kitle: Belediye başkanı (belediye). Yazma aracı: Dilekçe ya da e-posta.",
+     "anahtarlar": [
+      {
+       "ad": "Amaç: parkın onarılması",
+       "k": [
+        "onarıl",
+        "onarım",
+        "onarma",
+        "tamir",
+        "yapılmasını",
+        "düzelt",
+        "yenile",
+        "bakım"
+       ]
+      },
+      {
+       "ad": "Hedef kitle: belediye",
+       "k": [
+        "belediye",
+        "başkanım",
+        "muhtar"
+       ]
+      },
+      {
+       "ad": "Araç: dilekçe, e-posta",
+       "k": [
+        "dilekçe",
+        "e-posta",
+        "eposta",
+        "e posta",
+        "sosyal medya",
+        "elektronik posta",
+        "^mail",
+        "mektup"
+       ]
+      }
+     ],
+     "kisaCevap": "Amaç: parkın onarılmasını istemek. Hedef kitle: belediye başkanı. Araç: e-posta.",
+     "tetik": [
+      "amacını, hedef kitlesini ve yazma aracını"
+     ],
+     "kalipNot": "Üç satır → Amaç: ne istiyorum? · Hedef kitle: kim okuyacak? · Araç: neyle göndereceğim?",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Amaç: parkın onarılmasını istemek. Hedef kitle: belediye başkanı. Araç: e-posta.",
+        "Hedef kitle: belediye başkanı.",
+        "Amaç: parkta oynamak. Hedef kitle: kardeşim. Araç: telefon."
+       ],
+       "dogru": 0,
+       "ipucu": "Soru üç şey istiyor.",
+       "aciklama": "Amaç, hedef kitle ve araç: üç satırın üçü de dolu."
+      },
+      "parcalar": [
+       {
+        "bas": "Amaç: Ne istiyorum? Parkın",
+        "ornek": "onarılmasını",
+        "havuz": [
+         "kapatılmasını",
+         "fotoğrafını"
+        ],
+        "k": [
+         "onarıl",
+         "tamir"
+        ]
+       },
+       {
+        "bas": "Hedef kitle: Parkla kim ilgilenir?",
+        "ornek": "belediye başkanı",
+        "havuz": [
+         "market sahibi",
+         "sınıf arkadaşım"
+        ],
+        "k": [
+         "belediye",
+         "muhtar"
+        ]
+       },
+       {
+        "bas": "Araç: Resmî bir yere",
+        "ornek": "e-posta ya da dilekçe",
+        "havuz": [
+         "şiir",
+         "bilmece"
+        ],
+        "k": [
+         "e-posta",
+         "dilekçe"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "harf": "b",
+     "soru": "Belirlediklerinize uygun metni yazınız.",
+     "cevap": "Sayın Belediye Başkanım, merhaba. Papatya Mahallesi'nde oturuyorum, yedinci sınıfa gidiyorum. Parkımızda salıncaklar kırık, lambalar yanmıyor. Kardeşimi parka götüremediğim için üzülüyorum. Parkın onarılmasını istiyorum. Böylece bütün çocuklar güvenle oynayabilir. Teşekkür ederim. Saygılarımla. Defne Aksoy",
+     "anahtarlar": [
+      {
+       "ad": "Hitap",
+       "k": [
+        "sayın",
+        "başkanlığına",
+        "değerli",
+        "saygıdeğer"
+       ]
+      },
+      {
+       "ad": "Sorun",
+       "k": [
+        "kırık",
+        "lamba",
+        "yanmıyor",
+        "karanlık",
+        "bozuk"
+       ]
+      },
+      {
+       "ad": "İstek",
+       "k": [
+        "istiyorum",
+        "rica",
+        "isterim",
+        "istiyoruz",
+        "arz eder"
+       ]
+      },
+      {
+       "ad": "Neden ya da yararı",
+       "k": [
+        "üzül",
+        "çünkü",
+        "böylece",
+        "güvenl",
+        "tehlike",
+        "götüremiyorum",
+        "götüremedi",
+        "oynayam",
+        "düşebil"
+       ]
+      },
+      {
+       "ad": "Bitiş",
+       "k": [
+        "saygılar",
+        "saygıyla",
+        "arz eder",
+        "teşekkür"
+       ]
+      }
+     ],
+     "formul": "eposta",
+     "kisaCevap": "Sayın Belediye Başkanım, merhaba. Parkımızda salıncaklar kırık. Kardeşimi götüremediğim için üzülüyorum. Parkın onarılmasını istiyorum. Saygılarımla. Defne Aksoy",
+     "tetik": [
+      "uygun metni yazınız"
+     ],
+     "kalipNot": "Hitap okuyana göre değişir → belediyeye “Sayın Başkanım”, arkadaşa “Merhaba arkadaşlar”.",
+     "basamak": {
+      "sec": {
+       "secenekler": [
+        "Sayın Belediye Başkanım, merhaba. Parkımızda salıncaklar kırık. Kardeşimi götüremediğim için üzülüyorum. Parkın onarılmasını istiyorum. Saygılarımla. Defne Aksoy",
+        "Parkımızda salıncaklar kırık. Onarılmasını istiyorum.",
+        "Selam başkan! Park berbat, hemen yap."
+       ],
+       "dogru": 0,
+       "ipucu": "Metnin başı ve sonu var mı?",
+       "aciklama": "Hitap, sorun, neden, istek ve bitiş: okul müdürüne yazdığın kalıbın aynısı, yalnız hitap değişti."
+      },
+      "parcalar": [
+       {
+        "bas": "Hitap:",
+        "ornek": "Sayın Belediye Başkanım, merhaba.",
+        "havuz": [
+         "Selam başkan!",
+         "Hey sen!"
+        ],
+        "k": [
+         "sayın"
+        ]
+       },
+       {
+        "bas": "Sorun: Parkımızda",
+        "ornek": "salıncaklar kırık",
+        "havuz": [
+         "çiçekler açtı",
+         "kuşlar ötüyor"
+        ],
+        "k": [
+         "kırık",
+         "lamba"
+        ]
+       },
+       {
+        "bas": "Duygum: Kardeşimi parka",
+        "ornek": "götüremediğim için üzülüyorum",
+        "havuz": [
+         "götürüp geldim",
+         "bakarken gördüm"
+        ],
+        "k": [
+         "üzül"
+        ]
+       },
+       {
+        "bas": "İsteğim: Parkın onarılmasını",
+        "ornek": "istiyorum",
+        "havuz": [
+         "unuttum",
+         "gördüm"
+        ],
+        "k": [
+         "istiyor",
+         "rica"
+        ]
+       },
+       {
+        "bas": "Bitiş:",
+        "ornek": "Saygılarımla. Defne Aksoy",
+        "havuz": [
+         "Görüşürüz!",
+         "Hadi kaçtım."
+        ],
+        "k": [
+         "saygı"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "ikizler": [
+    {
+     "metin": [
+      "Okulunuzda bir satranç turnuvası yapılacak. Turnuvaya az kişi yazıldı. Sınıf arkadaşlarınızı turnuvaya davet etmek için bir metin yazacaksınız."
+     ],
+     "maddeler": [
+      {
+       "harf": "a",
+       "soru": "Yazınızın amacını, hedef kitlesini ve yazma aracını / ortamını belirleyiniz.",
+       "cevap": "Amaç: Arkadaşlarımı satranç turnuvasına davet etmek. Hedef kitle: Sınıf arkadaşlarım. Yazma aracı: Sınıf grubu mesajı ya da okul panosu.",
+       "anahtarlar": [
+        {
+         "ad": "Amaç: davet etmek",
+         "k": [
+          "davet",
+          "çağır",
+          "katıl",
+          "gelsin",
+          "gelmeleri"
+         ]
+        },
+        {
+         "ad": "Hedef kitle: arkadaşlarım",
+         "k": [
+          "arkadaş",
+          "sınıfım",
+          "7/a",
+          "öğrenciler"
+         ]
+        },
+        {
+         "ad": "Araç: mesaj, pano, e-posta",
+         "k": [
+          "mesaj",
+          "pano",
+          "duyuru",
+          "afiş",
+          "whatsapp",
+          "^mail",
+          "e-posta",
+          "eposta",
+          "e posta",
+          "sosyal medya"
+         ]
+        }
+       ],
+       "kisaCevap": "Amaç: turnuvaya davet etmek. Hedef kitle: sınıf arkadaşlarım. Araç: sınıf grubu mesajı.",
+       "tetik": [
+        "amacını, hedef kitlesini ve yazma aracını"
+       ],
+       "kalipNot": "Üç satır → Amaç: ne istiyorum? · Hedef kitle: kim okuyacak? · Araç: neyle göndereceğim?",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "Amaç: Onları turnuvaya",
+          "ornek": "davet etmek",
+          "havuz": [
+           "küstürmek",
+           "bırakmamak"
+          ],
+          "k": [
+           "davet",
+           "çağır"
+          ]
+         },
+         {
+          "bas": "Hedef kitle: Kim okuyacak?",
+          "ornek": "sınıf arkadaşlarım",
+          "havuz": [
+           "belediye başkanı",
+           "komşumuz"
+          ],
+          "k": [
+           "arkadaş"
+          ]
+         },
+         {
+          "bas": "Araç: Sınıfa hızlı ulaşan yol:",
+          "ornek": "sınıf grubu mesajı",
+          "havuz": [
+           "roman",
+           "günlük"
+          ],
+          "k": [
+           "mesaj",
+           "pano"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "harf": "b",
+       "soru": "Belirlediklerinize uygun metni yazınız.",
+       "cevap": "Merhaba arkadaşlar, okulumuzda satranç turnuvası var. Birlikte oynarsak çok eğleniriz. Bilmeyenlere ben öğretirim. Hepinizi turnuvaya davet ediyorum. Sevgiyle kalın. Defne",
+       "anahtarlar": [
+        {
+         "ad": "Hitap: arkadaşlara",
+         "k": [
+          "merhaba",
+          "sevgili",
+          "selam"
+         ]
+        },
+        {
+         "ad": "Ne var: satranç turnuvası",
+         "k": [
+          "satranç"
+         ]
+        },
+        {
+         "ad": "İstek: davet",
+         "k": [
+          "davet ed",
+          "katılın",
+          "gelin",
+          "bekliyor",
+          "yazılın",
+          "katılmanızı",
+          "gelmenizi"
+         ]
+        },
+        {
+         "ad": "Neden katılsınlar?",
+         "k": [
+          "eğlen",
+          "çünkü",
+          "güzel",
+          "öğretirim",
+          "öğreniriz",
+          "birlikte",
+          "beraber",
+          "zevkli"
+         ]
+        },
+        {
+         "ad": "Bitiş",
+         "k": [
+          "sevgiyle",
+          "sevgiler",
+          "görüşmek üzere",
+          "görüşürüz",
+          "hoşça",
+          "saygı",
+          "teşekkür"
+         ]
+        }
+       ],
+       "kisaCevap": "Merhaba arkadaşlar, okulumuzda satranç turnuvası var. Birlikte oynarsak çok eğleniriz. Hepinizi davet ediyorum. Sevgiyle kalın. Defne",
+       "tetik": [
+        "uygun metni yazınız"
+       ],
+       "kalipNot": "Hitap okuyana göre değişir → belediyeye “Sayın Başkanım”, arkadaşa “Merhaba arkadaşlar”.",
+       "basamak": {
+        "parcalar": [
+         {
+          "bas": "Hitap:",
+          "ornek": "Merhaba arkadaşlar,",
+          "havuz": [
+           "Sayın Müdürüm,",
+           "Belediye Başkanlığına"
+          ],
+          "k": [
+           "merhaba",
+           "sevgili"
+          ]
+         },
+         {
+          "bas": "Okulumuzda ne var?",
+          "ornek": "satranç turnuvası",
+          "havuz": [
+           "yağmur sesi",
+           "yeni bir masa"
+          ],
+          "k": [
+           "satranç"
+          ]
+         },
+         {
+          "bas": "Neden? Hep birden oynarsak",
+          "ornek": "çok eğleniriz",
+          "havuz": [
+           "çok üşürüz",
+           "eve gideriz"
+          ],
+          "k": [
+           "eğlen"
+          ]
+         },
+         {
+          "bas": "İsteğim: Hepinizi turnuvaya",
+          "ornek": "davet ediyorum",
+          "havuz": [
+           "yasaklıyorum",
+           "anlatmıyorum"
+          ],
+          "k": [
+           "davet",
+           "bekli"
+          ]
+         },
+         {
+          "bas": "Bitiş:",
+          "ornek": "Sevgiyle kalın. Defne",
+          "havuz": [
+           "Arz ederim.",
+           "Bitti, son."
+          ],
+          "k": [
+           "sevgi",
+           "görüş"
+          ]
+         }
+        ]
+       }
+      }
+     ],
+     "kazanim": "T.Y.7.1",
+     "id": "ek6i1"
     }
    ]
   }

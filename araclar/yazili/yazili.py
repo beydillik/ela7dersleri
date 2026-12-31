@@ -75,6 +75,9 @@ class Yazili:
     def kazanim(self, **k): self.d["kazanimlar"].append(k); return k
     def formul(self, **k): self.d["formuller"].append(k); return k
     def meb(self, **k): self.d["mebSorular"].append(k); return k
+    def ek(self, **k):
+        """Ek Sorular: ayrı bölüm (menüde kendi adımı, kendi çalışma kâğıdı). Kısa cevap kartlarına, Konu Tekrarı'na ve MEB çalışma kâğıdına girmez. ikiz isteğe bağlı; `bilgi`: soru üstünde robot cümlesi."""
+        self.d.setdefault("ekSorular", []).append({"ek": True, **k}); return k
     def kuark(self, **k): self.d["kuarkHata"].append(k); return k
     def prova(self, **k): self.d["provalar"].append(k); return k
 
@@ -163,11 +166,11 @@ class Yazili:
             for c in k.get("konular", []):
                 if c not in konular: h.append(f"{k['kod']}: konu yok {c}")
         ids = set()
-        for q in d["mebSorular"]:
+        for q in d["mebSorular"] + d.get("ekSorular", []):
             if bool(q.get("ek")) != bool(q.get("etiket")) or (not q.get("ek") and not q.get("no")): h.append(q["id"] + ": no ya da (ek + etiket) gerekli")   # ek: MEB dışı, bizim yazdığımız soru
             if q["id"] in ids: h.append("id tekrar " + q["id"])
             ids.add(q["id"]); self._soru(q, q["id"], h)
-            if len(q.get("ikizler", [])) < 1 and not d.get("ikizsiz") and q.get("oncelik", 3) == 3: h.append(q["id"] + ": ikiz yok")
+            if len(q.get("ikizler", [])) < 1 and q in d["mebSorular"] and not d.get("ikizsiz") and q.get("oncelik", 3) == 3: h.append(q["id"] + ": ikiz yok")
             for i, z in enumerate(q.get("ikizler", [])):
                 z.setdefault("kazanim", q["kazanim"]); z.setdefault("id", f"{q['id']}i{i + 1}")
                 if z["id"] in ids: h.append("id tekrar " + z["id"])
@@ -191,7 +194,9 @@ class Yazili:
                     o = [x.strip() for x in b.split("|")]
                     if len(o) < 2 or len(set(o)) != len(o) or not all(o): h.append(f"{z['kod']} tekrar {j + 1}: '{b}' en az 1 çeldirici, tekrarsız")
             if z.get("tekrar") and len(z["tekrar"]) < 4: h.append(f"{z['kod']}: tekrar en az 4 cümle")
-        for q in d["mebSorular"] + [z for q0 in d["mebSorular"] for z in q0.get("ikizler", [])]:
+        for q in [z for q0 in d["mebSorular"] + d.get("ekSorular", []) for z in [q0, *(q0.get("ikizler") or [])]]:
+            for x in q.get("alt", []):
+                if x not in " ".join(q.get("metin", [])): h.append(f"{q['id']}: altı çizili '{x}' metinde yok")
             for m in q["maddeler"]:
                 for x in m.get("tetik", []):
                     if x not in m["soru"]: h.append(f"{q['id']}{m['harf']}: tetik '{x}' soru metninde yok")
@@ -235,6 +240,7 @@ class Yazili:
         print(f"kazanım {len(d['kazanimlar'])} | formül {len(d['formuller'])} | MEB soru {len(d['mebSorular'])} ({madde(d['mebSorular'])} madde) | "
               f"ikiz {len(ikiz)} ({madde(ikiz)} madde) | Kuark'ın hatası {len(d['kuarkHata'])} | prova {len(d['provalar'])} × "
               f"{[len(p['sorular']) for p in d['provalar']]} soru ({sum(madde(p['sorular']) for p in d['provalar'])} madde)")
+        if d.get("ekSorular"): ekz = [z for q in d["ekSorular"] for z in q.get("ikizler") or []]; print(f"Ek Sorular: {len(d['ekSorular'])} ({madde(d['ekSorular'])} madde) + {len(ekz)} benzer ({madde(ekz)} madde)")
         dag = [k["dogru"] for k in d["kuarkHata"]]
         bm = [m for q in d["mebSorular"] for m in q["maddeler"] if m.get("basamak")]
         print(f"basamaklı madde {len(bm)} | parça {sum(len(m['basamak']['parcalar']) for m in bm)} | kısa cevap ort. {round(sum(len(m['kisaCevap']) for m in bm) / max(1, len(bm)))} harf (örnek cevap ort. {round(sum(len(m['cevap']) for m in bm) / max(1, len(bm)))})")

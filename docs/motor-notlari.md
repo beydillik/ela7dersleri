@@ -167,3 +167,10 @@ Kemal taslakta Fen u3k1 testini denedi: son 2 soru (metinli) hâlâ "sorunun kal
 - **"Kaç tane" isteyen soruda anahtar:** sıra anahtarına ayırıcı grubu koy (`SIRA("2. çıkarım", CK, SEP, CK)`; SEP = nokta, satır, virgül). Yoksa "akraba ve komşu" tek çıkarımken iki sayılır. Soru yazdıran maddede ayırıcı "?" ya da nokta.
 - "et için" kökü "ibadet için" içinde bulunur: `^et için`. "göster" kökü kıssadaki "teslimiyet gösterdi"yi de sayar: "gösterir", "gösteriyor".
 - Animasyon `araclar/izle/din1/d1y2.py`: 10 bölüm, sahne içi robot **Lekle**. Peygamber ve melek çizilmez; kıssa sözle ve kurbanlıkla. Kâbe, tepe, çadır, zemzem ve hurma çizimleri orada.
+
+## Yazılıya Hazırlık · Ek Sorular bölümü (1 Ocak 2027, Kemal; skill'e taşınacak)
+- Neden: Türkçe öğretmeni ayrı bir çalışma belgesi verdi; eski soruların çıktısı alınmıştı. Yeni sorular mevcutlara karışmasın diye ayrı adım: menü, liste, çözüm, "Çalışma kâğıdı" hepsi kendi içinde. MEB listesi, kartlar, Konu Tekrarı, prova ve eski kâğıtlar değişmez.
+- Veri: `Y.ek(id="ek1", etiket="Ek Soru 1", kisa="listede görünen ad", kazanim, oncelik, bilgi="soru üstünde robot cümlesi (bu biçimde yeni olan ne)", metin, svg?, alt?, maddeler, ikizler?)` → `ekSorular`; üstte `ekGiris`. `ekSorular` yoksa hiçbir derste bir şey değişmez. Madde kuralları MEB sorusuyla aynı (doğrulayıcı denetler); benzer isteğe bağlı.
+- Kayıt aynı yerde (`k.meb[id]`), Yanlış Defteri ve kazanım halkası çalışır. "Bu soru senden ne istiyor?" şıklarında aynı kazanımın MEB notu kullanılmaz (aynı işi anlatır, iki doğru şık olurdu).
+- Matematikteki iki ek soru (`ek: True`, MEB listesinin içinde) ayrı bir şeydir; ona dokunulmadı.
+- tr1 d1y2: 6 ek + 3 benzer. Biçim öğretmenin belgesinden, metinler bizim (kopya yok). Kitaptaki "sevgi (hoşlanma)" = sevilen kişinin isteği (s. 99); övgü değil. "Karşılaştırma" da sayılabilecek sayı cümlesi kurma.
