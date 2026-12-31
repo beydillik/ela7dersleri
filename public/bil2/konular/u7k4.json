@@ -1,0 +1,232 @@
+{
+ "id": "u7k4",
+ "unite": "7. Ünite: Enerjinin Dönüşümü ve Tasarım",
+ "baslik": "Yenilenemez Kaynaklar ve Küresel Isınma",
+ "sayfalar": "MEB programı",
+ "giris": "Bazı enerji kaynakları bitiyor ve Dünya'yı ısıtıyor. Bunun nasıl olduğunu izleyelim.",
+ "kaynakNotu": "Yenilenemez kaynaklar, fosil yakıtlar, nükleer enerji ve küresel ısınma: MEB Teknoloji ve Tasarım Öğretmen Kılavuzu (2021), s. 137, 142, 151–153. Sera etkisi: NASA, https://science.nasa.gov/kids/earth/what-is-the-greenhouse-effect/ · Isınmanın sonuçları: NASA, https://science.nasa.gov/kids/earth/a-guide-to-climate-change/ · Konu: MEB öğretim programı (https://tymm.meb.gov.tr/teknoloji-tasarim-dersi/unite/1443). “Battaniye” benzetmesi bizimdir (NASA sera camına benzetir). Tasarruf örnekleri bizim.",
+ "kavramlar": [
+  {
+   "ad": "Yenilenemez Kaynak",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M38,18 H82 M38,102 H82' stroke='#c98f4a' stroke-width='7' stroke-linecap='round'/><path d='M42,22 H78 Q78,48 62,60 Q78,72 78,98 H42 Q42,72 58,60 Q42,48 42,22 Z' fill='#e8f3ff' fill-opacity='.8' stroke='#1b2340' stroke-width='1.6'/><path d='M52,42 H68 L60,56 Z M46,96 Q48,80 60,78 Q72,80 74,96 Z' fill='#2d2d3a'/><path d='M60,56 V80' stroke='#2d2d3a' stroke-width='2.4'/></svg>",
+   "aciklama": "Miktarı sınırlı olan, kullandıkça azalan kaynaktır.",
+   "ek": "Yerine yenisi çok uzun sürede oluşur. Bu yüzden bir gün bitebilir.",
+   "akilda": "Kullanınca azalır",
+   "soru": {
+    "soru": "Yenilenemez kaynağı kullanınca ne olur?",
+    "secenekler": [
+     "Çoğalır",
+     "Azalır",
+     "Hiç değişmez"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Yenilenemez kaynak kullandıkça azalır."
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Fosil Yakıtlar",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 46) scale(1.05)'><path d='M-22,8 L-16,-10 L-2,-14 L10,-8 L22,2 L18,14 L-12,16 Z' fill='#2d2d3a' stroke='#8d99b8' stroke-width='1.4'/><path d='M-16,-10 L-4,2 L10,-8 M-4,2 L-12,16 M-4,2 L18,14' stroke='#5c677d' stroke-width='1.4'/></g><g transform='translate(88 66) scale(1.05)'><rect x='-15' y='-40' width='30' height='40' rx='4' fill='#b0483a' stroke='#1b2340' stroke-width='1.5'/><path d='M-15,-28 H15 M-15,-13 H15' stroke='#7c2f25' stroke-width='2.4'/><g transform='translate(0 -14) scale(0.5)'><path d='M0,-20 Q18,4 0,12 Q-18,4 0,-20 Z' fill='#1b2340'/></g></g><g transform='translate(48 96) scale(0.85)'><path d='M0,14 Q-20,12 -15,-8 Q-10,-4 -8,-10 Q-6,-26 4,-32 Q4,-18 12,-12 Q22,8 0,14 Z' fill='#ff9f43' stroke='#c2410c' stroke-width='1.4'/><path d='M0,12 Q-9,8 -5,-3 Q0,-14 4,-14 Q9,8 0,12 Z' fill='#ffe58a'/></g></svg>",
+   "aciklama": "Kömür, petrol ve doğal gazdır.",
+   "ek": "Yerin altında milyonlarca yılda oluşur. Yanınca havaya karbondioksit verir.",
+   "akilda": "Kömür, petrol, doğal gaz",
+   "soru": {
+    "soru": "Hangisi fosil yakıttır?",
+    "secenekler": [
+     "Rüzgâr",
+     "Güneş",
+     "Kömür"
+    ],
+    "dogru": 2,
+    "ipucu": "Yerin altından çıkarılanı ara.",
+    "aciklama": "Kömür, petrol ve doğal gaz fosil yakıttır."
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Nükleer Enerji",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g fill='none' stroke='#8fb4ee' stroke-width='3.4'><ellipse cx='60' cy='60' rx='42' ry='16'/><ellipse cx='60' cy='60' rx='42' ry='16' transform='rotate(60 60 60)'/><ellipse cx='60' cy='60' rx='42' ry='16' transform='rotate(120 60 60)'/></g><circle cx='60' cy='60' r='9' fill='#ff9f43' stroke='#1b2340'/></svg>",
+   "aciklama": "Atomun çekirdeği bölünürken çıkan enerjidir. Yakıtı yenilenemez.",
+   "ek": "Santral, elektrik üretirken duman çıkarmaz. Ama tehlikeli atığı özenle saklanmalıdır.",
+   "akilda": "Atomun çekirdeğinden",
+   "soru": {
+    "soru": "Nükleer enerji nereden elde edilir?",
+    "secenekler": [
+     "Atomun çekirdeğinden",
+     "Denizin dalgasından",
+     "Odunun külünden"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Atomun çekirdeği bölününce enerji çıkar."
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Sera Etkisi",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='60' cy='66' r='44' fill='none' stroke='#ffb27a' stroke-width='9' stroke-opacity='.75'/><g transform='translate(60 66) scale(1)'><circle r='30' fill='#3f8fd6' stroke='#1b2340' stroke-width='2'/><g transform='scale(0.68)'><path d='M-34,-14 Q-26,-36 -8,-34 Q2,-26 -8,-18 Q-14,-6 -24,-6 Q-32,-4 -34,-14 Z M4,-6 Q18,-18 34,-8 Q38,8 22,20 Q10,34 6,18 Q-2,6 4,-6 Z M-22,14 Q-8,8 -8,22 Q-12,34 -20,28 Z' fill='#4fae6a'/></g></g><g transform='translate(22 22) scale(0.8)'><path d='M0,-14 V-23' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(0)'/><path d='M0,-14 V-23' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(45)'/><path d='M0,-14 V-23' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(90)'/><path d='M0,-14 V-23' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(135)'/><path d='M0,-14 V-23' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(180)'/><path d='M0,-14 V-23' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(225)'/><path d='M0,-14 V-23' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(270)'/><path d='M0,-14 V-23' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(315)'/><circle r='9' fill='#ffd166' stroke='#e39a1b' stroke-width='2'/></g></svg>",
+   "aciklama": "Havadaki bazı gazların, Dünya'nın ısısını tutmasıdır.",
+   "ek": "Bu etki olmasa Dünya çok soğuk olurdu. Gazlar artınca ısı da fazla tutulur.",
+   "akilda": "Isıyı tutan gazlar",
+   "soru": {
+    "soru": "Sera etkisinde ısıyı ne tutar?",
+    "secenekler": [
+     "Havadaki bazı gazlar",
+     "Denizdeki balıklar",
+     "Yerdeki taşlar"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Havadaki sera gazları ısıyı tutar."
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Küresel Isınma",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(48 64) scale(1)'><circle r='30' fill='#3f8fd6' stroke='#1b2340' stroke-width='2'/><g transform='scale(0.68)'><path d='M-34,-14 Q-26,-36 -8,-34 Q2,-26 -8,-18 Q-14,-6 -24,-6 Q-32,-4 -34,-14 Z M4,-6 Q18,-18 34,-8 Q38,8 22,20 Q10,34 6,18 Q-2,6 4,-6 Z M-22,14 Q-8,8 -8,22 Q-12,34 -20,28 Z' fill='#4fae6a'/></g></g><rect x='88' y='22' width='15' height='62' rx='7.5' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><circle cx='95.5' cy='90' r='12' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><path d='M95.5,88 V38' stroke='#e0565b' stroke-width='7' stroke-linecap='round'/></svg>",
+   "aciklama": "Dünya'nın ortalama sıcaklığının artmasıdır.",
+   "ek": "Buzullar erir, deniz yükselir, sıcak hava dalgaları artar.",
+   "akilda": "Dünya ısınıyor",
+   "soru": {
+    "soru": "Küresel ısınmada buzullara ne olur?",
+    "secenekler": [
+     "Büyür",
+     "Erir",
+     "Renk değiştirir"
+    ],
+    "dogru": 1,
+    "ipucu": "Buz ısınınca ne olur?",
+    "aciklama": "Dünya ısınınca buzullar erir."
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "Enerji Tasarrufu",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(44 82) scale(1.55)'><path d='M-6,-10 Q-6,-16 -11,-21 Q-16,-38 0,-40 Q16,-38 11,-21 Q6,-16 6,-10 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.2'/><rect x='-6' y='-10' width='12' height='9' rx='2' fill='#9aa4b8' stroke='#1b2340'/><path d='M-4,-23 L0,-17 L4,-23' stroke='#a97c00' stroke-width='1.6' fill='none'/></g><path d='M22,34 L66,84' stroke='#e0565b' stroke-width='6' stroke-linecap='round'/><g transform='translate(90 60) scale(1)'><circle cx='0' cy='0' r='14' fill='#2f9e6e' stroke='#fff' stroke-width='1.5'/><path d='M-6.3,0 l4.9,5.6 l8.4,-10.5' stroke='#fff' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g></svg>",
+   "aciklama": "Enerjiyi boşa harcamamaktır.",
+   "ek": "Boş odanın ışığını kapatmak buna örnektir. Az enerji, az yakıt demektir.",
+   "akilda": "Boşa harcama",
+   "soru": {
+    "soru": "Hangisi enerji tasarrufudur?",
+    "secenekler": [
+     "Televizyonu açık bırakmak",
+     "Pencere açıkken ısıtıcı yakmak",
+     "Boş odanın ışığını kapatmak"
+    ],
+    "dogru": 2,
+    "ipucu": "Boşa harcamayanı ara.",
+    "aciklama": "Boş odada ışık gerekmez. Kapatınca enerji boşa gitmez."
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "akildaKalsin": [
+  "Yenilenemez kaynak kullandıkça azalır.",
+  "Fosil yakıtlar: kömür, petrol, doğal gaz.",
+  "Sera gazları Dünya'nın ısısını tutar.",
+  "Fosil yakıt yanınca sera gazları artar, Dünya ısınır.",
+  "Tasarruf ve temiz enerji Dünya'yı korur."
+ ],
+ "sorular": [
+  {
+   "soru": "Bir ülke bütün elektriğini tek bir petrol yatağından üretiyor. Hangi sorunla karşılaşabilir?",
+   "secenekler": [
+    "Petrolün bir gün bitmesi",
+    "Petrolün çok ışık vermesi",
+    "Petrolün her gün yenilenmesi"
+   ],
+   "dogru": 0,
+   "ipucu": "Petrol hangi tür kaynaktır?",
+   "aciklama": "Petrol yenilenemez. Kullandıkça azalır.",
+   "kavram": "Yenilenemez Kaynak"
+  },
+  {
+   "soru": "Benzin petrolden yapılır. Benzinli araba çalışınca havaya ne karışır?",
+   "secenekler": [
+    "Yalnız temiz su",
+    "Buz",
+    "Karbondioksit"
+   ],
+   "dogru": 2,
+   "ipucu": "Fosil yakıt yanınca ne çıkıyordu?",
+   "aciklama": "Fosil yakıt yanınca havaya karbondioksit karışır.",
+   "kavram": "Fosil Yakıtlar"
+  },
+  {
+   "soru": "Nükleer santralin zor yanı hangisidir?",
+   "secenekler": [
+    "Yalnız rüzgârda çalışması",
+    "Atığının özenle saklanması",
+    "Çok duman çıkarması"
+   ],
+   "dogru": 1,
+   "ipucu": "Kartın son cümlesini düşün.",
+   "aciklama": "Nükleer atık tehlikelidir, özenle saklanmalıdır.",
+   "kavram": "Nükleer Enerji"
+  },
+  {
+   "soru": "Cam kaplı balkon güneşte ısınır, cam ısıyı içeride tutar. Dünya'da camın işini ne yapar?",
+   "secenekler": [
+    "Sera gazları",
+    "Okyanuslar",
+    "Dağlar"
+   ],
+   "dogru": 0,
+   "ipucu": "Isıyı tutan şeyi hatırla.",
+   "aciklama": "Havadaki sera gazları, cam gibi ısıyı tutar.",
+   "kavram": "Sera Etkisi"
+  },
+  {
+   "soru": "Sera gazları gereğinden çok artarsa ne olur?",
+   "secenekler": [
+    "Dünya soğur",
+    "Hiçbir şey değişmez",
+    "Dünya fazla ısınır"
+   ],
+   "dogru": 2,
+   "ipucu": "Isı daha çok mu tutulur, daha az mı?",
+   "aciklama": "Daha çok ısı tutulur ve Dünya fazla ısınır.",
+   "kavram": "Küresel Isınma"
+  },
+  {
+   "soru": "Hangisi küresel ısınmanın bir sonucudur?",
+   "secenekler": [
+    "Gecelerin uzaması",
+    "Sıcak hava dalgalarının artması",
+    "Ay'ın küçülmesi"
+   ],
+   "dogru": 1,
+   "ipucu": "Dünya'nın ortalama sıcaklığı artınca ne olur?",
+   "aciklama": "Dünya ısındıkça sıcak hava dalgaları daha sık görülür.",
+   "kavram": "Küresel Isınma"
+  },
+  {
+   "soru": "Aynı işi yapan iki buzdolabından biri daha az elektrik harcıyor. Onu seçmek neye yarar?",
+   "secenekler": [
+    "Yemeği tatlandırmaya",
+    "Enerji tasarrufuna",
+    "Fosil yakıtı artırmaya"
+   ],
+   "dogru": 1,
+   "ipucu": "Aynı iş, daha az elektrik.",
+   "aciklama": "Aynı işi az enerjiyle yapmak tasarruftur.",
+   "kavram": "Enerji Tasarrufu"
+  },
+  {
+   "soru": "Hangi ikili fosil yakıtları azaltmaya yardım eder?",
+   "secenekler": [
+    "Kömür sobası ve benzinli araba",
+    "Açık ışıklar ve uzun duş",
+    "Güneş paneli ve bisiklet"
+   ],
+   "dogru": 2,
+   "ipucu": "Yakıt yakmayanları ara.",
+   "aciklama": "Güneş paneli ve bisiklet, fosil yakıt yakmaz.",
+   "kavram": "Fosil Yakıtlar"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

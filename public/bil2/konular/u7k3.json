@@ -1,0 +1,232 @@
+{
+ "id": "u7k3",
+ "unite": "7. Ünite: Enerjinin Dönüşümü ve Tasarım",
+ "baslik": "Yenilenebilir Enerji Kaynakları",
+ "sayfalar": "MEB programı",
+ "giris": "Güneş her gün doğar, rüzgâr yeniden eser. Bitmeyen enerji kaynaklarını izleyelim.",
+ "kaynakNotu": "Kaynakların tanımları ve özellikleri: MEB Teknoloji ve Tasarım Öğretmen Kılavuzu (2021), s. 142–150. Sınıflandırma: MEB öğretim programı (https://tymm.meb.gov.tr/teknoloji-tasarim-dersi/unite/1443). Kılavuzdaki 2017 sayıları eskidiği için alınmadı.",
+ "kavramlar": [
+  {
+   "ad": "Yenilenebilir Kaynak",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 36) scale(0.85)'><path d='M0,-19 V-28' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(0)'/><path d='M0,-19 V-28' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(45)'/><path d='M0,-19 V-28' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(90)'/><path d='M0,-19 V-28' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(135)'/><path d='M0,-19 V-28' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(180)'/><path d='M0,-19 V-28' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(225)'/><path d='M0,-19 V-28' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(270)'/><path d='M0,-19 V-28' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(315)'/><circle r='14' fill='#ffd166' stroke='#e39a1b' stroke-width='2'/></g><g transform='translate(84 40) scale(0.85)'><g transform='translate(0 0) scale(1)'><path d='M-5,70 L-2.4,0 H2.4 L5,70 Z' fill='#e3e9f8' stroke='#6b7fae' stroke-width='1.4'/></g><g><path d='M-2,0 Q-9,-10 0,-26 Q5,-10 3,0 Z' transform='rotate(0)' fill='#fff' stroke='#6b7fae' stroke-width='1.4'/><path d='M-2,0 Q-9,-10 0,-26 Q5,-10 3,0 Z' transform='rotate(120)' fill='#fff' stroke='#6b7fae' stroke-width='1.4'/><path d='M-2,0 Q-9,-10 0,-26 Q5,-10 3,0 Z' transform='rotate(240)' fill='#fff' stroke='#6b7fae' stroke-width='1.4'/></g><circle r='5' fill='#9fb0d8' stroke='#1b2340'/></g><g transform='translate(34 88) scale(0.6)'><path d='M0,28 Q-30,2 0,-32 Q30,2 0,28 Z' fill='#57c07a' stroke='#1b2340' stroke-width='1.4'/><path d='M0,36 V-24 M0,14 L-11,3 M0,14 L11,3 M0,0 L-10,-10 M0,0 L10,-10 M0,-13 L-6,-20 M0,-13 L6,-20' stroke='#23683f' stroke-width='1.8' fill='none' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Kullandıkça doğada yeniden oluşan, bitmeyen kaynaktır.",
+   "ek": "Güneş, rüzgâr, su, yer altındaki ısı ve canlı atıkları böyledir.",
+   "akilda": "Kullanınca bitmez",
+   "soru": {
+    "soru": "Yenilenebilir kaynak nasıldır?",
+    "secenekler": [
+     "Doğada yeniden oluşur",
+     "Bir kez kullanılır, biter",
+     "Yalnız fabrikada yapılır"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Yenilenebilir kaynak doğada yeniden oluşur, bitmez."
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Güneş Enerjisi",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(84 32) scale(0.9)'><path d='M0,-20 V-29' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(0)'/><path d='M0,-20 V-29' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(45)'/><path d='M0,-20 V-29' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(90)'/><path d='M0,-20 V-29' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(135)'/><path d='M0,-20 V-29' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(180)'/><path d='M0,-20 V-29' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(225)'/><path d='M0,-20 V-29' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(270)'/><path d='M0,-20 V-29' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(315)'/><circle r='15' fill='#ffd166' stroke='#e39a1b' stroke-width='2'/></g><g transform='translate(54 98) scale(1.35)'><path d='M-26,0 L-16,-34 H26 L16,0 Z' fill='#24509a' stroke='#c9d3f2' stroke-width='2'/><path d='M-12.5,0 L-2.5,-34 M2,0 L12,-34 M-22.6,-11.5 H19.4 M-19.4,-22.5 H22.6' stroke='#8fb4ee' stroke-width='1.3'/></g></svg>",
+   "aciklama": "Güneş paneli, ışığı doğrudan elektriğe çevirir.",
+   "ek": "Güneş kolektörü ise suyu ısıtır.",
+   "akilda": "Panel elektrik, kolektör sıcak su",
+   "soru": {
+    "soru": "Güneş paneli ne üretir?",
+    "secenekler": [
+     "Rüzgâr",
+     "Kömür",
+     "Elektrik"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Güneş paneli ışığı elektriğe çevirir."
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Rüzgâr Enerjisi",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M6,36 h22 q8,0 6,-8 M8,54 h16 M6,72 h24' stroke='#9fd8ff' stroke-width='4' fill='none' stroke-linecap='round'/><g transform='translate(74 48) scale(1)'><path d='M-5,62 L-2.4,0 H2.4 L5,62 Z' fill='#e3e9f8' stroke='#6b7fae' stroke-width='1.4'/><g><path d='M-2,0 Q-9,-14 0,-36 Q5,-14 3,0 Z' transform='rotate(0)' fill='#fff' stroke='#6b7fae' stroke-width='1.4'/><path d='M-2,0 Q-9,-14 0,-36 Q5,-14 3,0 Z' transform='rotate(120)' fill='#fff' stroke='#6b7fae' stroke-width='1.4'/><path d='M-2,0 Q-9,-14 0,-36 Q5,-14 3,0 Z' transform='rotate(240)' fill='#fff' stroke='#6b7fae' stroke-width='1.4'/></g><circle r='5' fill='#9fb0d8' stroke='#1b2340'/></g></svg>",
+   "aciklama": "Rüzgâr türbinin kanatlarını döndürür, elektrik üretilir.",
+   "ek": "Çevre dostudur. Rüzgâr durunca üretim de durur.",
+   "akilda": "Rüzgâr → türbin",
+   "soru": {
+    "soru": "Rüzgâr türbininde rüzgâr neyi döndürür?",
+    "secenekler": [
+     "Güneşi",
+     "Kanatları",
+     "Suyu"
+    ],
+    "dogru": 1,
+    "ipucu": "Türbinin en üstünü düşün.",
+    "aciklama": "Rüzgâr, türbinin kanatlarını döndürür."
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Suyun Enerjisi",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M10,24 H50 V48 Q72,50 74,72' stroke='#3f8fd6' stroke-width='13' fill='none'/><g transform='translate(74 82) scale(1)'><g><path d='M0,0 Q9.9,-11.0 3.3,-22 L-6.2,-19.4 Q-1.1,-8.8 0,0 Z' transform='rotate(0)' fill='#ff9f43' stroke='#1b2340' stroke-width='1.2'/><path d='M0,0 Q9.9,-11.0 3.3,-22 L-6.2,-19.4 Q-1.1,-8.8 0,0 Z' transform='rotate(45)' fill='#ff9f43' stroke='#1b2340' stroke-width='1.2'/><path d='M0,0 Q9.9,-11.0 3.3,-22 L-6.2,-19.4 Q-1.1,-8.8 0,0 Z' transform='rotate(90)' fill='#ff9f43' stroke='#1b2340' stroke-width='1.2'/><path d='M0,0 Q9.9,-11.0 3.3,-22 L-6.2,-19.4 Q-1.1,-8.8 0,0 Z' transform='rotate(135)' fill='#ff9f43' stroke='#1b2340' stroke-width='1.2'/><path d='M0,0 Q9.9,-11.0 3.3,-22 L-6.2,-19.4 Q-1.1,-8.8 0,0 Z' transform='rotate(180)' fill='#ff9f43' stroke='#1b2340' stroke-width='1.2'/><path d='M0,0 Q9.9,-11.0 3.3,-22 L-6.2,-19.4 Q-1.1,-8.8 0,0 Z' transform='rotate(225)' fill='#ff9f43' stroke='#1b2340' stroke-width='1.2'/><path d='M0,0 Q9.9,-11.0 3.3,-22 L-6.2,-19.4 Q-1.1,-8.8 0,0 Z' transform='rotate(270)' fill='#ff9f43' stroke='#1b2340' stroke-width='1.2'/><path d='M0,0 Q9.9,-11.0 3.3,-22 L-6.2,-19.4 Q-1.1,-8.8 0,0 Z' transform='rotate(315)' fill='#ff9f43' stroke='#1b2340' stroke-width='1.2'/></g><circle r='4.8' fill='#3d4660' stroke='#c9d3f2'/></g></svg>",
+   "aciklama": "Yüksekten düşen su türbini döndürür. Buna hidroelektrik denir.",
+   "ek": "Denizdeki dalgalar da türbin döndürebilir.",
+   "akilda": "Düşen su → elektrik",
+   "soru": {
+    "soru": "Hidroelektrikte türbini ne döndürür?",
+    "secenekler": [
+     "Yüksekten düşen su",
+     "Yanan kömür",
+     "Esen rüzgâr"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Yüksekten düşen su türbini döndürür."
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Jeotermal Enerji",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect y='58' x='4' width='112' height='50' fill='#8a5a3c'/><ellipse cx='60' cy='94' rx='40' ry='11' fill='#e0565b'/><path d='M60,92 V46' stroke='#c9d3f2' stroke-width='9'/><path d='M60,92 V46' stroke='#ff7b54' stroke-width='4'/><g transform='translate(60 34) scale(0.9)'><path d='M-14,10 q-6,-8 0,-15 t0,-15 M0,10 q-6,-8 0,-15 t0,-15 M14,10 q-6,-8 0,-15 t0,-15' stroke='#fff' stroke-width='4' fill='none' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Yerin derinlerindeki ısıdan elde edilir.",
+   "ek": "Sıcak su ve buhar yukarı çıkar. Evleri ısıtır, elektrik üretir.",
+   "akilda": "Yerin altındaki ısı",
+   "soru": {
+    "soru": "Jeotermal enerji nereden gelir?",
+    "secenekler": [
+     "Bulutlardan",
+     "Denizin dalgasından",
+     "Yerin derinlerinden"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Jeotermal enerji, yerin derinlerindeki ısıdır."
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "Biyokütle Enerjisi",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 92) scale(0.95)'><path d='M0,0 V-60' stroke='#6b9a3f' stroke-width='5'/><path d='M0,-10 Q-24,-18 -26,-40 Q-8,-34 0,-14 Z M0,-20 Q24,-28 26,-50 Q8,-44 0,-24 Z' fill='#7fb84f' stroke='#1b2340'/><ellipse cx='5' cy='-50' rx='7' ry='15' fill='#ffd166' stroke='#1b2340'/></g><path d='M58,60 L68.0,60.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M74,60 L64.3,65.3 L64.3,54.7 Z' fill='#ffd166'/><g transform='translate(94 66) scale(1.05)'><path d='M0,14 Q-20,12 -15,-8 Q-10,-4 -8,-10 Q-6,-26 4,-32 Q4,-18 12,-12 Q22,8 0,14 Z' fill='#ff9f43' stroke='#c2410c' stroke-width='1.4'/><path d='M0,12 Q-9,8 -5,-3 Q0,-14 4,-14 Q9,8 0,12 Z' fill='#ffe58a'/></g></svg>",
+   "aciklama": "Bitki ve hayvan atıklarından elde edilir.",
+   "ek": "Mısır sapından, gübreden ve yemek atığından yakıt yapılabilir.",
+   "akilda": "Atıktan yakıt",
+   "soru": {
+    "soru": "Hangisi biyokütledir?",
+    "secenekler": [
+     "Demir çivi",
+     "Hayvan gübresi",
+     "Cam bardak"
+    ],
+    "dogru": 1,
+    "ipucu": "Canlılardan geleni ara.",
+    "aciklama": "Gübre canlılardan gelir. Ondan yakıt yapılabilir."
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "akildaKalsin": [
+  "Yenilenebilir kaynak doğada yeniden oluşur.",
+  "Güneş paneli ışığı elektriğe çevirir.",
+  "Rüzgâr ve düşen su türbini döndürür.",
+  "Jeotermal enerji yerin altından gelir.",
+  "Biyokütle: bitki ve hayvan atıklarından enerji."
+ ],
+ "sorular": [
+  {
+   "soru": "Hangi köy yenilenebilir kaynak kullanıyor?",
+   "secenekler": [
+    "Kömür sobasıyla ısınan köy",
+    "Mazotla su çeken köy",
+    "Lambalarını rüzgârla yakan köy"
+   ],
+   "dogru": 2,
+   "ipucu": "Bitmeyen kaynağı ara.",
+   "aciklama": "Rüzgâr doğada yeniden oluşur.",
+   "kavram": "Yenilenebilir Kaynak"
+  },
+  {
+   "soru": "Issız bir yaylada tek bir lamba yakılacak. Hava hep açık, rüzgâr yok. Hangisi seçilmeli?",
+   "secenekler": [
+    "Güneş paneli",
+    "Rüzgâr türbini",
+    "Baraj"
+   ],
+   "dogru": 0,
+   "ipucu": "Yaylada en çok ne var?",
+   "aciklama": "Hava açık olduğu için güneş paneli çalışır.",
+   "kavram": "Güneş Enerjisi"
+  },
+  {
+   "soru": "Güneş paneli ile güneş kolektörünün farkı nedir?",
+   "secenekler": [
+    "Panel gece, kolektör gündüz çalışır",
+    "Panel elektrik üretir, kolektör su ısıtır",
+    "Panel suda, kolektör havada durur"
+   ],
+   "dogru": 1,
+   "ipucu": "Her birinin ne işe yaradığını düşün.",
+   "aciklama": "Panel ışığı elektriğe çevirir. Kolektör suyu ısıtır.",
+   "kavram": "Güneş Enerjisi"
+  },
+  {
+   "soru": "Rüzgâr türbini kurmak için en uygun yer neresidir?",
+   "secenekler": [
+    "Sık ormanın içi",
+    "Kapalı bir otopark",
+    "Sürekli esen bir tepe"
+   ],
+   "dogru": 2,
+   "ipucu": "Kanatlar neye ihtiyaç duyar?",
+   "aciklama": "Kanatların dönmesi için sürekli rüzgâr gerekir.",
+   "kavram": "Rüzgâr Enerjisi"
+  },
+  {
+   "soru": "Hangisi gece, rüzgârsız havada da kesilmeden çalışır?",
+   "secenekler": [
+    "Güneş santrali",
+    "Jeotermal santral",
+    "Rüzgâr santrali"
+   ],
+   "dogru": 1,
+   "ipucu": "Güneşe ve rüzgâra bağlı olmayanı ara.",
+   "aciklama": "Yer altındaki ısı gece de oradadır. Santral durmadan çalışır.",
+   "kavram": "Jeotermal Enerji"
+  },
+  {
+   "soru": "Tarladan kalan mısır sapları yakıta dönüştürülüyor, okul bu yakıtla ısınıyor. Hangi enerji kullanılıyor?",
+   "secenekler": [
+    "Biyokütle",
+    "Jeotermal",
+    "Hidroelektrik"
+   ],
+   "dogru": 0,
+   "ipucu": "Yakıt neyden yapılıyor?",
+   "aciklama": "Mısır sapı biyokütledir. Ondan yakıt elde edilir.",
+   "kavram": "Biyokütle Enerjisi"
+  },
+  {
+   "soru": "Hidroelektrik santral neden yüksekte su biriktirir?",
+   "secenekler": [
+    "Su daha soğuk olsun diye",
+    "Su düşerken türbini döndürsün diye",
+    "Balıklar rahat yüzsün diye"
+   ],
+   "dogru": 1,
+   "ipucu": "Yüksekteki suda ne birikir?",
+   "aciklama": "Yüksekten düşen suyun enerjisi türbini döndürür.",
+   "kavram": "Suyun Enerjisi"
+  },
+  {
+   "soru": "Rüzgâr türbini ile barajın ortak yanı nedir?",
+   "secenekler": [
+    "İkisi de su ister",
+    "İkisi de yalnız gündüz çalışır",
+    "İkisinde de bir türbin döner"
+   ],
+   "dogru": 2,
+   "ipucu": "Rüzgâr ve su aynı işi yapar.",
+   "aciklama": "Birinde rüzgâr, öbüründe su türbini döndürür.",
+   "kavram": "Rüzgâr Enerjisi"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

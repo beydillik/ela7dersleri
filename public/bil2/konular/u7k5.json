@@ -1,0 +1,266 @@
+{
+ "id": "u7k5",
+ "unite": "7. Ünite: Enerjinin Dönüşümü ve Tasarım",
+ "baslik": "Yenilenebilir Enerjiyle Tasarlamak",
+ "sayfalar": "MEB programı",
+ "giris": "Artık kaynakları tanıyorsun. Şimdi sıra, bitmeyen enerjiyle çalışan bir ürün tasarlamakta.",
+ "kaynakNotu": "Basamaklar (kaynak seçme, var olan ürünleri inceleme, fikir, eskiz, çevre etkisi, arkadaş önerisi) ve güneş enerjili şarj cihazı, yelkenli, yel değirmeni örnekleri: MEB öğretim programı (https://tymm.meb.gov.tr/teknoloji-tasarim-dersi/unite/1443). Kaynakların özellikleri: MEB Teknoloji ve Tasarım Öğretmen Kılavuzu (2021), s. 142–148. Öteki örnekler bizim.",
+ "kavramlar": [
+  {
+   "ad": "Kaynağı Seçmek",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(28 36) scale(0.85)'><path d='M0,-17 V-26' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(0)'/><path d='M0,-17 V-26' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(45)'/><path d='M0,-17 V-26' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(90)'/><path d='M0,-17 V-26' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(135)'/><path d='M0,-17 V-26' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(180)'/><path d='M0,-17 V-26' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(225)'/><path d='M0,-17 V-26' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(270)'/><path d='M0,-17 V-26' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(315)'/><circle r='12' fill='#ffd166' stroke='#e39a1b' stroke-width='2'/></g><g transform='translate(62 48) scale(0.9)'><path d='M-5,44 L-2.4,0 H2.4 L5,44 Z' fill='#e3e9f8' stroke='#6b7fae' stroke-width='1.4'/><g><path d='M-2,0 Q-9,-9 0,-22 Q5,-9 3,0 Z' transform='rotate(0)' fill='#fff' stroke='#6b7fae' stroke-width='1.4'/><path d='M-2,0 Q-9,-9 0,-22 Q5,-9 3,0 Z' transform='rotate(120)' fill='#fff' stroke='#6b7fae' stroke-width='1.4'/><path d='M-2,0 Q-9,-9 0,-22 Q5,-9 3,0 Z' transform='rotate(240)' fill='#fff' stroke='#6b7fae' stroke-width='1.4'/></g><circle r='5' fill='#9fb0d8' stroke='#1b2340'/></g><g transform='translate(96 42) scale(1.05)'><path d='M0,-20 Q18,4 0,12 Q-18,4 0,-20 Z' fill='#5aa9ff'/></g><g transform='translate(96 92) scale(1)'><text text-anchor='middle' y='10' fill='#ffd166' font-size='30' font-weight='800'>?</text></g></svg>",
+   "aciklama": "Ürün nerede kullanılacak, orada hangi kaynak bol?",
+   "ek": "Güneşli bahçede güneş, esen tepede rüzgâr uygundur.",
+   "akilda": "Orada ne bolsa",
+   "soru": {
+    "soru": "Kaynak seçerken önce neye bakılır?",
+    "secenekler": [
+     "Ürünün rengine",
+     "Kullanılacağı yere",
+     "Kaynağın adına"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Ürünün kullanılacağı yerde hangi kaynak bolsa o uygundur."
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Var Olan Ürünleri İncelemek",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(36 58) scale(0.8)'><path d='M-26,-4 H26 L18,10 H-18 Z' fill='#a9743f' stroke='#1b2340' stroke-width='1.4'/><path d='M0,-4 V-46' stroke='#5a3a22' stroke-width='3'/><path d='M3,-46 Q26,-24 22,-8 H3 Z' fill='#fff' stroke='#1b2340' stroke-width='1.3'/><path d='M-3,-40 L-20,-8 H-3 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.3'/></g><g transform='translate(86 72) scale(0.95)'><path d='M-14,0 L-9,-40 H9 L14,0 Z' fill='#e9dcb5' stroke='#1b2340' stroke-width='1.4'/><path d='M-11,-40 L0,-52 L11,-40 Z' fill='#8a4a3a' stroke='#1b2340'/><g transform='translate(0 -40) scale(1)'><g><path d='M0,0 V-26 M0,-8 H8 V-26 H0' transform='rotate(20)' fill='#fff' stroke='#5a3a22' stroke-width='1.6'/><path d='M0,0 V-26 M0,-8 H8 V-26 H0' transform='rotate(110)' fill='#fff' stroke='#5a3a22' stroke-width='1.6'/><path d='M0,0 V-26 M0,-8 H8 V-26 H0' transform='rotate(200)' fill='#fff' stroke='#5a3a22' stroke-width='1.6'/><path d='M0,0 V-26 M0,-8 H8 V-26 H0' transform='rotate(290)' fill='#fff' stroke='#5a3a22' stroke-width='1.6'/></g></g></g><g transform='translate(60 92) scale(0.8)'><circle r='15' fill='#cfe6ff' fill-opacity='.45' stroke='#ffd166' stroke-width='4.5'/><path d='M11,11 L23,23' stroke='#ffd166' stroke-width='7' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Aynı kaynağı kullanan ürünlere bakılır.",
+   "ek": "Yelkenli, yel değirmeni ve rüzgâr türbini rüzgârı kullanır. Neyi iyi yaptıkları not edilir.",
+   "akilda": "Önce var olana bak",
+   "soru": {
+    "soru": "Var olan ürünler neden incelenir?",
+    "secenekler": [
+     "Aynısını kopyalamak için",
+     "Yarışma kazanmak için",
+     "İyi yanlarını öğrenmek için"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "İyi yanları öğrenilir, yeni fikre yardım eder."
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Fikir ve Eskiz",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='22' y='18' width='64' height='82' rx='4' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M36,80 H72 M42,80 V52 H66 V80 M36,52 L54,34 L72,52' fill='none' stroke='#1d6fa3' stroke-width='3' stroke-linejoin='round'/><g transform='rotate(38 92 62)'><rect x='87' y='30' width='11' height='46' fill='#ffd166' stroke='#1b2340'/><path d='M87,76 L92.5,90 L98,76 Z' fill='#f1d6ae' stroke='#1b2340'/></g></svg>",
+   "aciklama": "Eskiz, fikrin hızlı ve kaba çizimidir.",
+   "ek": "Parçaların adı oklarla yazılır. Beğenmezsen kolayca değiştirirsin.",
+   "akilda": "Hızlı, kaba çizim",
+   "soru": {
+    "soru": "Eskiz nedir?",
+    "secenekler": [
+     "Fikrin hızlı çizimi",
+     "Bitmiş ürün",
+     "Ürünün fiyat listesi"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Eskiz, fikrin hızlı ve kaba çizimidir."
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Güneşle Şarj",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(24 28) scale(0.85)'><path d='M0,-16 V-25' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(0)'/><path d='M0,-16 V-25' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(45)'/><path d='M0,-16 V-25' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(90)'/><path d='M0,-16 V-25' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(135)'/><path d='M0,-16 V-25' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(180)'/><path d='M0,-16 V-25' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(225)'/><path d='M0,-16 V-25' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(270)'/><path d='M0,-16 V-25' stroke='#ffb52e' stroke-width='4.5' stroke-linecap='round' transform='rotate(315)'/><circle r='11' fill='#ffd166' stroke='#e39a1b' stroke-width='2'/></g><g transform='translate(42 82) scale(0.95)'><path d='M-26,0 L-16,-34 H26 L16,0 Z' fill='#24509a' stroke='#c9d3f2' stroke-width='2'/><path d='M-12.5,0 L-2.5,-34 M2,0 L12,-34 M-22.6,-11.5 H19.4 M-19.4,-22.5 H22.6' stroke='#8fb4ee' stroke-width='1.3'/></g><path d='M66,70 L74.0,70.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M80,70 L70.3,75.3 L70.3,64.7 Z' fill='#ffd166'/><g transform='translate(98 92) scale(0.95)'><rect x='-13' y='-46' width='26' height='46' rx='4' fill='#24305a' stroke='#c9d3f2' stroke-width='2'/><rect x='-10' y='-40' width='20' height='32' fill='#9fd8ff'/><circle cy='-4' r='1.8' fill='#c9d3f2'/></g></svg>",
+   "aciklama": "Güneş paneli elektrik üretir, batarya bunu saklar.",
+   "ek": "Böylece telefon, prizden uzakta da şarj olur.",
+   "akilda": "Panel + batarya",
+   "soru": {
+    "soru": "Güneşli şarj cihazında batarya ne yapar?",
+    "secenekler": [
+     "Güneşi büyütür",
+     "Elektriği saklar",
+     "Telefonu temizler"
+    ],
+    "dogru": 1,
+    "ipucu": "Güneş batınca ne gerekir?",
+    "aciklama": "Batarya elektriği saklar. Güneş batınca da kullanılır."
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Çevreye Etkisini Düşünmek",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(42 58) scale(1)'><circle r='26' fill='#3f8fd6' stroke='#1b2340' stroke-width='2'/><g transform='scale(0.59)'><path d='M-34,-14 Q-26,-36 -8,-34 Q2,-26 -8,-18 Q-14,-6 -24,-6 Q-32,-4 -34,-14 Z M4,-6 Q18,-18 34,-8 Q38,8 22,20 Q10,34 6,18 Q-2,6 4,-6 Z M-22,14 Q-8,8 -8,22 Q-12,34 -20,28 Z' fill='#4fae6a'/></g></g><g transform='translate(90 58) scale(0.95)'><path d='M0,28 Q-30,2 0,-32 Q30,2 0,28 Z' fill='#8fe0b0' stroke='#1b2340' stroke-width='1.4'/><path d='M0,36 V-24 M0,14 L-11,3 M0,14 L11,3 M0,0 L-10,-10 M0,0 L10,-10 M0,-13 L-6,-20 M0,-13 L6,-20' stroke='#23683f' stroke-width='1.8' fill='none' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Ürün yapılırken, kullanılırken ve atılırken doğaya zarar vermemeli.",
+   "ek": "Uzun ömürlü ve geri dönüştürülebilen malzeme seçilir.",
+   "akilda": "Başından sonuna doğa dostu",
+   "soru": {
+    "soru": "Doğa dostu ürün hangi malzemeden yapılır?",
+    "secenekler": [
+     "Bir kez kullanılıp atılandan",
+     "En ağır olandan",
+     "Geri dönüştürülebilenden"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Geri dönüştürülebilen malzeme çöpü azaltır."
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "Öneri Almak",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 106) scale(1.25)'><g transform='translate(0 0) scale(1.0)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(86 106) scale(1.25)'><path d='M-9,-24 Q-11,-42 0,-41 Q11,-42 9,-24 Z' fill='#5a3a26' stroke='#1b2340' stroke-width='.8'/><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M-7,-32 Q-5,-40 0,-39 Q5,-40 7,-32 Q0,-37 -7,-32 Z' fill='#5a3a26'/></g><g transform='translate(60 56) scale(1.05)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.2'/><text x='0' y='-14' text-anchor='middle' fill='#1b2340' font-size='22' font-weight='700'>+</text></g></svg>",
+   "aciklama": "Tasarım arkadaşlara anlatılır, önerileri dinlenir.",
+   "ek": "Sonra “Yeniden yapsam neyi değiştirirdim?” diye düşünülür.",
+   "akilda": "Anlat, dinle, geliştir",
+   "soru": {
+    "soru": "Öneri alan tasarımcı sonra ne yapar?",
+    "secenekler": [
+     "Tasarımını geliştirir",
+     "Tasarımını çöpe atar",
+     "Arkadaşına küser"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Öneriler tasarımı geliştirmeye yarar."
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "akildaKalsin": [
+  "Önce ürünün kullanılacağı yerdeki kaynağa bakılır.",
+  "Var olan ürünler incelenir, iyi yanları öğrenilir.",
+  "Eskiz, fikrin hızlı ve kaba çizimidir.",
+  "Güneş paneli üretir, batarya saklar.",
+  "Öneri almak tasarımı geliştirir."
+ ],
+ "sorular": [
+  {
+   "soru": "Ormanın içinde, gölgeli ve rüzgârsız bir kulübe var. Yanından hızlı bir dere akıyor. Hangi kaynak seçilmeli?",
+   "secenekler": [
+    "Güneş",
+    "Rüzgâr",
+    "Akan su"
+   ],
+   "dogru": 2,
+   "ipucu": "Kulübenin yanında bol olan ne?",
+   "aciklama": "Dere hızlı akıyor. Akan su türbin döndürebilir.",
+   "kavram": "Kaynağı Seçmek"
+  },
+  {
+   "soru": "Bahçe lambası gece yanacak ama güneşle çalışacak. Tasarımda mutlaka ne olmalı?",
+   "secenekler": [
+    "Batarya",
+    "Yelken",
+    "Soba"
+   ],
+   "dogru": 0,
+   "ipucu": "Gece güneş yok. Elektrik nereden gelecek?",
+   "aciklama": "Batarya gündüz üretilen elektriği geceye saklar.",
+   "kavram": "Güneşle Şarj"
+  },
+  {
+   "soru": "Arya rüzgârla çalışan bir oyuncak tasarlayacak. Önce neyi incelemesi işine yarar?",
+   "secenekler": [
+    "Kömür sobasını",
+    "Fırıldağı",
+    "Masa lambasını"
+   ],
+   "dogru": 1,
+   "ipucu": "Rüzgârla döneni ara.",
+   "aciklama": "Fırıldak da rüzgârla döner. İyi yanları fikir verir.",
+   "kavram": "Var Olan Ürünleri İncelemek"
+  },
+  {
+   "soru": "Eskizde okla “Güneş ışığı buradan girer” yazıyor. Bu not ne anlatır?",
+   "secenekler": [
+    "Ürünün fiyatını",
+    "Tasarımcının adını",
+    "Enerjinin geldiği yeri"
+   ],
+   "dogru": 2,
+   "ipucu": "Ok neyi gösteriyor?",
+   "aciklama": "Not, enerjinin ürüne nereden girdiğini anlatır.",
+   "kavram": "Fikir ve Eskiz"
+  },
+  {
+   "soru": "Güneşli el feneri üç ay sonra bozulup çöpe gidiyor. Hangi yanı düzeltilmeli?",
+   "secenekler": [
+    "Dayanıklılığı",
+    "Güneşle çalışması",
+    "Işık vermesi"
+   ],
+   "dogru": 0,
+   "ipucu": "Çöpü azaltmak için ne değişmeli?",
+   "aciklama": "Uzun ömürlü ürün daha az çöp çıkarır.",
+   "kavram": "Çevreye Etkisini Düşünmek"
+  },
+  {
+   "soru": "Arkadaşı “Panelin yönü değişse daha çok güneş alır.” dedi. Tasarımcı ne yapmalı?",
+   "secenekler": [
+    "Duymamış gibi yapmalı",
+    "Öneriyi denemeli",
+    "Paneli sökmeli"
+   ],
+   "dogru": 1,
+   "ipucu": "Öneri tasarımı iyileştirir mi?",
+   "aciklama": "Öneriyi denemek tasarımı geliştirebilir.",
+   "kavram": "Öneri Almak"
+  },
+  {
+   "soru": "Hangi ürün yenilenebilir enerjiyle çalışır?",
+   "secenekler": [
+    "Mazotlu su pompası",
+    "Kömürlü ütü",
+    "Güneşli hesap makinesi"
+   ],
+   "dogru": 2,
+   "ipucu": "Kaynağı bitmeyeni ara.",
+   "aciklama": "Güneş yenilenebilir bir kaynaktır.",
+   "kavram": "Kaynağı Seçmek"
+  },
+  {
+   "soru": "Tasarımcı ürünü yapmadan önce eskiz çizdi. Bunun yararı nedir?",
+   "secenekler": [
+    "Ürünü hemen satmak",
+    "Fikri görüp kolayca değiştirmek",
+    "Hiç malzeme kullanmamak"
+   ],
+   "dogru": 1,
+   "ipucu": "Çizimde bir yanlış görsen ne yaparsın?",
+   "aciklama": "Eskizde fikir görünür ve kolayca değişir.",
+   "kavram": "Fikir ve Eskiz"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Kaynağı Seçmek": {
+    "ara": {
+     "yer": "e",
+     "soru": "Güneş için en uygun yer hangisi? Dokun.",
+     "cumle": "Elimizde {karanlık bir bodrum}, {gölgeli bir avlu} ve {+açık bir çatı} var."
+    }
+   },
+   "Fikir ve Eskiz": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim eskiz yapıyor? Dokun.",
+     "cumle": "{Batu, bitmiş lambayı paketledi.} {+Naz, aklına gelen lambayı iki dakikada karaladı.} {Ozan, lambanın tozunu aldı.}"
+    }
+   },
+   "Çevreye Etkisini Düşünmek": {
+    "ara": {
+     "yer": "e",
+     "soru": "Doğayı en çok düşünen hangisi? Dokun.",
+     "cumle": "{Selim, köpük tabak aldı.} {Kaya, her gün yeni pil attı.} {+Ada, yıllarca dayanan metal kutu seçti.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "Eskiz, fikrin hızlı ve {kaba|kusursuz} çizimidir."
+   },
+   {
+    "i": 4,
+    "c": "Öneri almak tasarımı {geliştirir|bozar}."
+   }
+  ]
+ }
+}

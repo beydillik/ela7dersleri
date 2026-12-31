@@ -1882,6 +1882,7 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .iz-sahne .acik .pilor-ic { transform: scale(1); }
 @media (prefers-reduced-motion: no-preference) {
   .iz-sahne .iz-calkala { animation: izCalkala 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: 40% 45%; }
+  .iz-sahne .iz-don { animation: izDon 3.6s linear infinite; transform-origin: 0 0; }   /* tam tur: çark, türbin (merkez 0,0) */
   .iz-sahne .iz-dondur { animation: izDondur 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
   .iz-sahne .iz-damla .dm { animation: izDamla 1.8s ease-in infinite; transform-box: fill-box; }
   .iz-sahne .iz-damla .dm:nth-child(2n) { animation-delay: .6s; }
@@ -1889,6 +1890,7 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
   .iz-sahne .iz-dalga { animation: izDalga .9s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
 }
 @keyframes izCalkala { 0%, 100% { transform: scale(1, 1) rotate(0); } 30% { transform: scale(.94, 1.05) rotate(-2deg); } 65% { transform: scale(1.04, .95) rotate(1.5deg); } }
+@keyframes izDon { to { transform: rotate(360deg); } }
 @keyframes izDondur { 0%, 100% { transform: rotate(0) translate(0, 0); } 50% { transform: rotate(14deg) translate(1px, -1px); } }
 @keyframes izDamla { 0% { transform: translate(0, 0); opacity: 0; } 20% { opacity: 1; } 100% { transform: translate(var(--dx, 0), var(--dy, 3px)); opacity: 0; } }
 @keyframes izDalga { from { transform: scale(1, 1); } to { transform: scale(1.25, .85); } }
