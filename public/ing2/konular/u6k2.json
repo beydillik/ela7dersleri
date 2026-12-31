@@ -1,0 +1,442 @@
+{
+ "id": "u6k2",
+ "unite": "Unit 6: Celebrations",
+ "baslik": "Sırayla Plan Yapma (First, Then, Finally; should)",
+ "sayfalar": "s. 102, 103, 109, 110, 111, 112, 113, 115, 116",
+ "giris": "Bir partide çok iş var. Hangisi önce, hangisi sonra? İşleri sıraya koymayı ve öneri vermeyi öğreneceğiz. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "First",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1.05)'><rect x='-28' y='-70' width='56' height='70' rx='5' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><rect x='-10' y='-75' width='20' height='9' rx='3' fill='#9aa4b8' stroke='#1b2340' stroke-width='1.6'/><rect x='-25' y='-62' width='50' height='13' rx='3' fill='#ffd166'/><rect x='-21' y='-60' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-56 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/><rect x='-21' y='-46' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-42 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/><rect x='-21' y='-32' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-28 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/><rect x='-21' y='-18' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-14 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>ilk olarak</text></svg>",
+   "aciklama": "Önce, ilk olarak. Yapılacak ilk işi söyler.",
+   "ek": "İşleri sıralarken genellikle cümlenin başına gelir.",
+   "akilda": "önce, ilk olarak",
+   "ornek": "First, prepare a guest list.",
+   "ornekTr": "Önce bir misafir listesi hazırla. (s. 102)",
+   "soru": {
+    "soru": "Kek tarifi anlatıyorsun. En baştaki işi söyleyeceksin. Hangi kelimeyle başlarsın?",
+    "secenekler": [
+     "Finally",
+     "First",
+     "After that"
+    ],
+    "dogru": 1,
+    "ipucu": "Daha hiçbir iş yapılmadı.",
+    "aciklama": "{{First}}: önce, ilk olarak. (s. 102; örnek bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Then / Next",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1.05)'><rect x='-28' y='-70' width='56' height='70' rx='5' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><rect x='-10' y='-75' width='20' height='9' rx='3' fill='#9aa4b8' stroke='#1b2340' stroke-width='1.6'/><rect x='-21' y='-60' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-56 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/><path d='M-20,-56 l3,4 l7,-9' stroke='#2f9e6e' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='-25' y='-48' width='50' height='13' rx='3' fill='#ffd166'/><rect x='-21' y='-46' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-42 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/><rect x='-21' y='-32' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-28 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/><rect x='-21' y='-18' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-14 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>sonra</text></svg>",
+   "aciklama": "Sonra. İlk işten sonra gelen işi söyler.",
+   "ek": "İkisi de aynı işi görür: {{Then, …}} ya da {{Next, …}}",
+   "akilda": "sonra",
+   "ornek": "Then, decorate the house and prepare lots of food.",
+   "ornekTr": "Sonra evi süsle ve bol bol yiyecek hazırla. (s. 111)",
+   "soru": {
+    "soru": "{{First, wash the apples. ____, cut them.}} İkinci iş için hangisi gelir?",
+    "secenekler": [
+     "Then",
+     "First",
+     "But"
+    ],
+    "dogru": 0,
+    "ipucu": "Elmalar yıkandı. Sıradaki işi söylüyorsun.",
+    "aciklama": "{{Then}}: sonra. (s. 102; cümle bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "After that",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1.05)'><rect x='-28' y='-70' width='56' height='70' rx='5' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><rect x='-10' y='-75' width='20' height='9' rx='3' fill='#9aa4b8' stroke='#1b2340' stroke-width='1.6'/><rect x='-21' y='-60' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-56 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/><path d='M-20,-56 l3,4 l7,-9' stroke='#2f9e6e' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='-21' y='-46' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-42 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/><path d='M-20,-42 l3,4 l7,-9' stroke='#2f9e6e' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='-25' y='-34' width='50' height='13' rx='3' fill='#ffd166'/><rect x='-21' y='-32' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-28 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/><rect x='-21' y='-18' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-14 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>ondan sonra</text></svg>",
+   "aciklama": "Ondan sonra. Az önce söylenen işin ardından geleni söyler.",
+   "ek": "{{after}}: sonra. {{that}}: o. Birlikte “ondan sonra”.",
+   "akilda": "ondan sonra",
+   "ornek": "After that, she will organize the food and drinks for the guests.",
+   "ornekTr": "Ondan sonra misafirler için yiyecek ve içecekleri düzenleyecek. (s. 116)",
+   "soru": {
+    "soru": "{{We cleaned the room. After that, we had tea.}} Çayı ne zaman içtiler?",
+    "secenekler": [
+     "Temizlikten önce",
+     "Temizlik yaparken",
+     "Temizlikten sonra"
+    ],
+    "dogru": 2,
+    "ipucu": "{{that}} burada temizlik işini gösteriyor.",
+    "aciklama": "{{After that}}: ondan sonra. (s. 116; cümle bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Finally",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 92) scale(1.05)'><rect x='-28' y='-70' width='56' height='70' rx='5' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><rect x='-10' y='-75' width='20' height='9' rx='3' fill='#9aa4b8' stroke='#1b2340' stroke-width='1.6'/><rect x='-21' y='-60' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-56 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/><path d='M-20,-56 l3,4 l7,-9' stroke='#2f9e6e' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='-21' y='-46' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-42 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/><path d='M-20,-42 l3,4 l7,-9' stroke='#2f9e6e' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='-21' y='-32' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-28 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/><path d='M-20,-28 l3,4 l7,-9' stroke='#2f9e6e' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='-25' y='-20' width='50' height='13' rx='3' fill='#ffd166'/><rect x='-21' y='-18' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-14 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>son olarak</text></svg>",
+   "aciklama": "Son olarak, en sonunda. Listedeki son işi söyler.",
+   "ek": "Bundan sonra yapılacak başka iş kalmaz.",
+   "akilda": "son olarak",
+   "ornek": "Finally, you should wrap the gifts and rest before the party.",
+   "ornekTr": "Son olarak hediyeleri paketlemeli ve partiden önce dinlenmelisin. (s. 103)",
+   "soru": {
+    "soru": "Dört işin üçünü anlattın, geriye bir iş kaldı. Hangi kelimeyle başlarsın?",
+    "secenekler": [
+     "Finally",
+     "First",
+     "Should"
+    ],
+    "dogru": 0,
+    "ipucu": "Bu işten sonra liste bitiyor.",
+    "aciklama": "{{Finally}}: son olarak. (s. 103; örnek bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "should",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12.0' y='23' width='96' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='44' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>should</text><g transform='translate(60 96) scale(0.85)'><circle cy='-26' r='26' fill='#ffe58a' fill-opacity='.35'/><path d='M-8,-10 Q-17,-18 -16,-28 A16,16 0 0 1 16,-28 Q17,-18 8,-10 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><rect x='-8' y='-10' width='16' height='10' rx='3' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.6'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>öneri</text></svg>",
+   "aciklama": "Öneri verir: -meli, -malı. Arkasından yalın fiil gelir.",
+   "ek": "Kişiye göre değişmez: {{she should}} deriz, sonuna {{s}} gelmez.",
+   "akilda": "yapmalısın",
+   "ornek": "Maria should prepare a guest list.",
+   "ornekTr": "Maria bir misafir listesi hazırlamalı. (s. 110)",
+   "formul": [
+    [
+     {
+      "t": "Maria",
+      "r": "ozne",
+      "alt": "kim"
+     },
+     {
+      "t": "should",
+      "r": "yard",
+      "alt": "-meli"
+     },
+     {
+      "t": "prepare",
+      "r": "fiil",
+      "alt": "yalın"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "Ablan yorgun. Ona öneri veriyorsun: {{She ____ go to bed early.}} Hangisi gelir?",
+    "secenekler": [
+     "shoulds",
+     "should to",
+     "should"
+    ],
+    "dogru": 2,
+    "ipucu": "Ek de yok, {{to}} da yok.",
+    "aciklama": "{{She should go to bed early.}} Erken yatmalı. (s. 110; cümle bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "What should I do?",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='25.0' y='11' width='70' height='30' rx='8' fill='#b8661a'/><text x='60' y='32' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>What</text><rect x='17.0' y='43' width='86' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='64' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>should</text><text x='60' y='100' text-anchor='middle' fill='#fff' font-size='19' font-weight='700'>I do ?</text></svg>",
+   "aciklama": "Ne yapmalıyım? Yardım ya da öneri isteriz.",
+   "ek": "Soruda {{should}} öznenin önüne geçer.",
+   "akilda": "ne yapmalıyım?",
+   "ornek": "What should I do first to arrange a party?",
+   "ornekTr": "Parti düzenlemek için önce ne yapmalıyım? (s. 102)",
+   "formul": [
+    [
+     {
+      "t": "What",
+      "r": "kelime",
+      "alt": "ne"
+     },
+     {
+      "t": "should",
+      "r": "yard",
+      "alt": "-meli"
+     },
+     {
+      "t": "I",
+      "r": "ozne",
+      "alt": "kim"
+     },
+     {
+      "t": "do",
+      "r": "fiil",
+      "alt": "yalın"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "“Ne almalıyım?” diye soracaksın. Hangisi doğru?",
+    "secenekler": [
+     "What I should buy?",
+     "What should I buy?",
+     "What should buy I?"
+    ],
+    "dogru": 1,
+    "ipucu": "Önce {{should}}, sonra kişi, en sonda fiil.",
+    "aciklama": "{{What should I buy?}} (s. 102; cümle bizim)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "Let's …",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='12.0' y='19' width='96' height='30' rx='8' fill='#7a5ce0'/><text x='60' y='40' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>Let's go!</text><g transform='translate(27.0 92) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(49.0 87) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(71.0 92) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(93.0 87) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e08a3a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>haydi birlikte</text></svg>",
+   "aciklama": "Haydi, yapalım! Birlikte bir şey yapmayı önerir.",
+   "ek": "Arkasından yalın fiil gelir: {{Let's go.}}",
+   "akilda": "haydi yapalım",
+   "ornek": "Let's go to the shopping mall.",
+   "ornekTr": "Haydi alışveriş merkezine gidelim. (s. 111)",
+   "soru": {
+    "soru": "“Haydi dans edelim!” diyeceksin. Hangisi doğru?",
+    "secenekler": [
+     "Let's dance!",
+     "Let's dancing!",
+     "Let's to dance!"
+    ],
+    "dogru": 0,
+    "ipucu": "Yalın fiili ara: ek yok, {{to}} yok.",
+    "aciklama": "{{Let's dance!}} (s. 111; cümle bizim)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "guest list",
+   "tr": "misafir listesi"
+  },
+  {
+   "en": "order",
+   "tr": "sipariş etmek"
+  },
+  {
+   "en": "blow up",
+   "tr": "şişirmek"
+  },
+  {
+   "en": "hang",
+   "tr": "asmak"
+  },
+  {
+   "en": "clean",
+   "tr": "temizlemek"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "First, prepare a guest list.",
+   "tr": "Önce bir misafir listesi hazırla. (s. 102)"
+  },
+  {
+   "en": "What should I do first to arrange a party?",
+   "tr": "Parti düzenlemek için önce ne yapmalıyım? (s. 102)"
+  },
+  {
+   "en": "Maria should prepare a guest list.",
+   "tr": "Maria bir misafir listesi hazırlamalı. (s. 110)"
+  },
+  {
+   "en": "Let's go to the shopping mall.",
+   "tr": "Haydi alışveriş merkezine gidelim. (s. 111)"
+  },
+  {
+   "en": "Don't forget to wrap the gifts.",
+   "tr": "Hediyeleri paketlemeyi unutma. (s. 111)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{First}}: önce, ilk olarak.",
+  "{{Then}}, {{Next}}, {{After that}}: sonra.",
+  "{{Finally}}: son olarak.",
+  "{{should}} + yalın fiil: -meli, -malı.",
+  "{{Let's}} + yalın fiil: haydi yapalım."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "family",
+    "finally",
+    "friendly"
+   ],
+   "dogru": 1,
+   "ipucu": "Kelimenin ortasını dinle.",
+   "aciklama": "Duyduğun kelime {{finally}}: son olarak.",
+   "kavram": "Finally",
+   "dinle": "finally"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "First, call your friends.",
+    "Then, call your friends.",
+    "Next, call your friends."
+   ],
+   "dogru": 0,
+   "ipucu": "Cümlenin yalnız ilk kelimesini dinle.",
+   "aciklama": "Duyduğun cümle {{First, call your friends.}} Önce arkadaşlarını ara. (cümle bizim)",
+   "kavram": "First",
+   "dinle": "First, call your friends."
+  },
+  {
+   "soru": "{{First, boil the water. Then, add the tea. Wait ten minutes. ____, drink it!}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "First",
+    "But",
+    "Finally"
+   ],
+   "dogru": 2,
+   "ipucu": "Bu işten sonra başka iş var mı?",
+   "aciklama": "Son iş: {{Finally}}. (s. 103; cümle bizim)",
+   "kavram": "Finally"
+  },
+  {
+   "soru": "{{Your room is very dirty. You ____ clean it.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "should",
+    "let's",
+    "are"
+   ],
+   "dogru": 0,
+   "ipucu": "Konuşan kişi {{you}} öznesine öneri veriyor.",
+   "aciklama": "Öneri: {{You should clean it.}} (s. 110; cümle bizim)",
+   "kavram": "should"
+  },
+  {
+   "soru": "{{My friends are coming for dinner. What ____ I cook?}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "let's",
+    "should",
+    "am"
+   ],
+   "dogru": 1,
+   "ipucu": "Arkadaşları gelecek. Yemek için öneri istiyor.",
+   "aciklama": "{{What should I cook?}} Ne pişirmeliyim? (s. 102; cümle bizim)",
+   "kavram": "What should I do?"
+  },
+  {
+   "soru": "{{It's a sunny day. ____ go to the beach!}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "Should",
+    "What",
+    "Let's"
+   ],
+   "dogru": 2,
+   "ipucu": "Konuşan kişi birlikte gitmeyi öneriyor.",
+   "aciklama": "{{Let's go}}: haydi gidelim. (s. 111; cümle bizim)",
+   "kavram": "Let's …"
+  },
+  {
+   "soru": "Arda en son ne yapıyor?",
+   "secenekler": [
+    "çiçekleri suluyor",
+    "büyükannesini arıyor",
+    "bisikletini temizliyor"
+   ],
+   "dogru": 1,
+   "ipucu": "Seçtiğin cümlenin fiilini ve kişisini oku.",
+   "aciklama": "{{Finally, he calls his grandma.}} En son büyükannesini arıyor. (metin bizim)",
+   "kavram": "Finally",
+   "metinBaslik": "Arda's Sunday",
+   "metin": [
+    "{{First, Arda makes his bed.}}",
+    "{{Then, he waters the flowers.}}",
+    "{{After that, he cleans his bike.}}",
+    "{{Finally, he calls his grandma.}}"
+   ],
+   "kanit": [
+    3
+   ],
+   "kanitIpucu": "Sıra sözlerine bak: En sondaki iş hangi sözle başlar?",
+   "serit": "Arda'nın son işi",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? İlk işi değil, sondaki işi istiyor.",
+     "Anahtar kelime: {{Finally}}, son olarak.",
+     "Kanıt: Bu sözle başlayan cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu iş listenin sonunda mı?"
+    ]
+   }
+  },
+  {
+   "soru": "Elif, Mert'e ne öneriyor?",
+   "secenekler": [
+    "ekmek almasını",
+    "battaniye getirmesini",
+    "erken gelmesini"
+   ],
+   "dogru": 0,
+   "ipucu": "{{You should}} sözünden sonrasını oku.",
+   "aciklama": "{{You should buy some bread.}} Ekmek almasını öneriyor. (metin bizim)",
+   "kavram": "should",
+   "metinBaslik": "Mert's Picnic",
+   "metin": [
+    "{{Mert is planning a picnic.}}",
+    "{{He asks Elif for help.}}",
+    "{{Elif says, “You should buy some bread.”}}",
+    "{{Mert has got a big blanket.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{should}} geçen cümleyi ara.",
+   "serit": "Elif'in önerisi",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Elif'in verdiği öneriyi istiyor.",
+     "Anahtar kelime: {{should}}, -meli.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bunu Elif mi söylüyor?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "First": {
+    "ornekTr": "Önce bir misafir listesi hazırla.",
+    "ara": {
+     "yer": "a",
+     "soru": "En başta yapılan iş hangisi? Dokun.",
+     "cumle": "{After that, stir the soup.} {+First, chop the carrots.} {Finally, turn off the cooker.}"
+    }
+   },
+   "Then / Next": {
+    "ornekTr": "Sonra evi süsle ve bol bol yiyecek hazırla."
+   },
+   "After that": {
+    "ornekTr": "Ondan sonra misafirler için yiyecek ve içecekleri düzenleyecek."
+   },
+   "Finally": {
+    "ornekTr": "Son olarak hediyeleri paketlemeli ve partiden önce dinlenmelisin."
+   },
+   "should": {
+    "ornekTr": "Maria bir misafir listesi hazırlamalı.",
+    "ara": {
+     "yer": "a",
+     "soru": "Öneri veren cümle hangisi? Dokun.",
+     "cumle": "{My sister is at school now.} {+You should drink more water.} {We went to the park.}"
+    }
+   },
+   "What should I do?": {
+    "ornekTr": "Parti düzenlemek için önce ne yapmalıyım?"
+   },
+   "Let's …": {
+    "ornekTr": "Haydi alışveriş merkezine gidelim.",
+    "ara": {
+     "yer": "a",
+     "soru": "Birlikte yapmayı öneren cümle hangisi? Dokun.",
+     "cumle": "{I played chess with Ali yesterday.} {+Let's play chess after school.} {Ali is good at chess.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "{{Finally}}: {son|ilk} olarak."
+   },
+   {
+    "i": 3,
+    "c": "{{should}} + {yalın fiil|-ing}: -meli, -malı."
+   }
+  ]
+ }
+}

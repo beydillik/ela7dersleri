@@ -13,16 +13,16 @@ def V(ad, svg, aciklama, ek, akilda, ornek, tr, soru, formul=None): return {"ad"
 def F(*p): return [{"t": t, "r": r, **({"alt": a} if a else {})} for t, r, a in p]
 def W(*p): return [{"en": a, "tr": b} for a, b in p]
 C = W
-def yaz(no, KONU):
+def yaz(no, KONU, ders="own2"):   # ders="ing2": tek kitap, konuda "s": [sayfalar]
     """Konu JSON'larını yazar, ders.json'da hazir yapar, sonra hizli/uret.py (kartlı) ve izle/uret.py (animasyonlu) üreticilerini çalıştırır."""
-    yol = f"{K}/public/own2/ders.json"; DJ = json.load(open(yol, encoding="utf-8")); U = next(u for u in DJ["uniteler"] if u["no"] == no)
+    yol = f"{K}/public/{ders}/ders.json"; DJ = json.load(open(yol, encoding="utf-8")); U = next(u for u in DJ["uniteler"] if u["no"] == no)
     for id_, d in KONU.items():
-        t = next(k for k in U["konular"] if k["id"] == id_); sb, wb = d.pop("sb"), d.pop("wb", [])
-        t["sayfalar"] = "SB s. " + ", ".join(map(str, sb)) + (" · WB s. " + ", ".join(map(str, wb)) if wb else ""); t["kaynakSayfalar"] = [[n, n] for n in sb] + [[1000 + n, 1000 + n] for n in wb]; t["hazir"] = True
+        t = next(k for k in U["konular"] if k["id"] == id_); sb, wb = d.pop("sb", None) or d.pop("s"), d.pop("wb", [])
+        t["sayfalar"] = ("SB s. " if ders == "own2" else "s. ") + ", ".join(map(str, sb)) + (" · WB s. " + ", ".join(map(str, wb)) if wb else ""); t["kaynakSayfalar"] = [[n, n] for n in sb] + [[1000 + n, 1000 + n] for n in wb]; t["hazir"] = True
         for i, k in enumerate(d["kavramlar"]): k["renk"] = RENK[i]
-        with open(f"{K}/public/own2/konular/{id_}.json", "w", encoding="utf-8") as f: json.dump({"id": id_, "unite": U["ad"], "baslik": t["baslik"], "sayfalar": t["sayfalar"], **d, "isinma": False, "eskiKonu": False}, f, ensure_ascii=False, indent=1); f.write("\n")
+        with open(f"{K}/public/{ders}/konular/{id_}.json", "w", encoding="utf-8") as f: json.dump({"id": id_, "unite": U["ad"], "baslik": t["baslik"], "sayfalar": t["sayfalar"], **d, "isinma": False, "eskiKonu": False}, f, ensure_ascii=False, indent=1); f.write("\n")
         print(id_, "kavram", len(d["kavramlar"]), "| test", len(d["sorular"]), "| doğru", [[q["dogru"] for q in L].count(i) for L in ([k["soru"] for k in d["kavramlar"]], d["sorular"]) for i in range(3)])
     with open(yol, "w", encoding="utf-8") as f: json.dump(DJ, f, ensure_ascii=False, indent=1); f.write("\n")
-    iz = [k for k in KONU if os.path.exists(f"{K}/araclar/izle/own2/{k}.py")]; hz = [k for k in KONU if k not in iz]
+    iz = [k for k in KONU if os.path.exists(f"{K}/araclar/izle/{ders}/{k}.py")]; hz = [k for k in KONU if k not in iz]
     for b, l in (("hizli", hz), ("izle", iz)):
-        if l: subprocess.run([sys.executable, "-I", f"araclar/{b}/uret.py", "own2", *l], cwd=K, check=False)
+        if l: subprocess.run([sys.executable, "-I", f"araclar/{b}/uret.py", ders, *l], cwd=K, check=False)

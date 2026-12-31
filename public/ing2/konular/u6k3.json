@@ -1,0 +1,423 @@
+{
+ "id": "u6k3",
+ "unite": "Unit 6: Celebrations",
+ "baslik": "Teklif ve Miktar (Would you like …?, a few, a little)",
+ "sayfalar": "s. 101, 103, 104, 107, 110, 112, 113, 115, 116, 190",
+ "giris": "Misafirler geldi! Onlara bir şey ikram edelim. İkram etmeyi, kabul etmeyi ya da reddetmeyi ve “birkaç”, “biraz” demeyi öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Would you like …?",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='6.0' y='13' width='108' height='30' rx='8' fill='#3b6fc4'/><text x='60' y='34' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>Would you like</text><g transform='translate(60 92) scale(1)'><ellipse rx='38' ry='7' fill='#f4f7ff' stroke='#1b2340' stroke-width='1.6'/></g><g transform='translate(60 80) scale(1)'><path d='M-26,0 L0,-26 L26,0 Z' fill='#f0d3a8' stroke='#1b2340' stroke-width='1.6'/><path d='M-26,0 H26 V5 H-26 Z' fill='#5fb36a' stroke='#1b2340' stroke-width='1.6'/><rect x='-26' y='5' width='52' height='6' rx='2' fill='#e0a552' stroke='#1b2340' stroke-width='1.6'/></g><text x='60' y='112' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>ister misin?</text></svg>",
+   "aciklama": "İster misin? Kibarca bir şey ikram ederiz.",
+   "ek": "{{Do you like tea?}} ise “Çay sever misin?” demek. Karıştırma. (kitap dışı bilgi)",
+   "akilda": "ister misin?",
+   "ornek": "Would you like some orange juice?",
+   "ornekTr": "Biraz portakal suyu ister misin? (s. 104; kısaltıldı)",
+   "formul": [
+    [
+     {
+      "t": "Would",
+      "r": "yard"
+     },
+     {
+      "t": "you",
+      "r": "ozne",
+      "alt": "kim"
+     },
+     {
+      "t": "like",
+      "r": "fiil",
+      "alt": "iste"
+     },
+     {
+      "t": "some juice",
+      "r": "diger",
+      "alt": "ne"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "Misafirine çorba ikram edeceksin. Hangisini söylersin?",
+    "secenekler": [
+     "Do you like soup?",
+     "Can you make soup?",
+     "Would you like some soup?"
+    ],
+    "dogru": 2,
+    "ipucu": "Zevkini sormuyorsun, kibarca bir şey sunuyorsun.",
+    "aciklama": "{{Would you like some soup?}} Çorba ister misin? (s. 115; örnek bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Yes, please.",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(42 44) scale(1)'><g transform='translate(0 0) scale(1.25)'><circle r='17' fill='#f0c79a' stroke='#1b2340' stroke-width='1.6'/><circle cx='-6' cy='-3' r='2.4' fill='#1b2340'/><circle cx='6' cy='-3' r='2.4' fill='#1b2340'/><path d='M-7,5 Q0,12 7,5' stroke='#1b2340' stroke-width='2.4' fill='none' stroke-linecap='round'/><path d='M-20,36 Q-20,18 0,18 Q20,18 20,36 Z' fill='#3fa35f' stroke='#1b2340' stroke-width='1.6'/></g></g><g transform='translate(92 50) scale(1)'><circle cx='0' cy='0' r='16' fill='#2f9e6e' stroke='#fff' stroke-width='1.5'/><path d='M-7.2,0 l5.6,6.4 l9.6,-12.0' stroke='#fff' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kabul</text></svg>",
+   "aciklama": "Evet, lütfen. İkramı kabul ederiz.",
+   "ek": "{{Just a little.}} Yalnızca biraz.",
+   "akilda": "evet, lütfen",
+   "ornek": "Yes, please. Just a little.",
+   "ornekTr": "Evet, lütfen. Yalnızca biraz. (s. 107)",
+   "soru": {
+    "soru": "{{Would you like some tea?}} Çay içmek istiyorsun. Ne dersin?",
+    "secenekler": [
+     "Yes, please.",
+     "No, thanks.",
+     "Not at all."
+    ],
+    "dogru": 0,
+    "ipucu": "Sana ikram edilen şeyi istiyorsun.",
+    "aciklama": "{{Yes, please.}} Evet, lütfen. (s. 104; örnek bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "No, thanks.",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(42 44) scale(1)'><g transform='translate(0 0) scale(1.25)'><circle r='17' fill='#f0c79a' stroke='#1b2340' stroke-width='1.6'/><circle cx='-6' cy='-3' r='2.4' fill='#1b2340'/><circle cx='6' cy='-3' r='2.4' fill='#1b2340'/><path d='M-7,5 Q0,12 7,5' stroke='#1b2340' stroke-width='2.4' fill='none' stroke-linecap='round'/><path d='M-20,36 Q-20,18 0,18 Q20,18 20,36 Z' fill='#c0453f' stroke='#1b2340' stroke-width='1.6'/></g></g><g transform='translate(92 50) scale(1)'><path d='M-13,-13 L13,13 M13,-13 L-13,13' stroke='#ff5c5c' stroke-width='6' stroke-linecap='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>ret</text></svg>",
+   "aciklama": "Hayır, teşekkürler. İkramı kibarca reddederiz.",
+   "ek": "{{I'm full}}: karnım tok. {{refuse}}: reddetmek.",
+   "akilda": "hayır, teşekkürler",
+   "ornek": "No, thanks. I'm full.",
+   "ornekTr": "Hayır, teşekkürler. Karnım tok. (s. 107)",
+   "soru": {
+    "soru": "{{Would you like a cookie?}} Kurabiye sevmiyorsun. Ne dersin?",
+    "secenekler": [
+     "Yes, please.",
+     "No, thanks.",
+     "Here you are."
+    ],
+    "dogru": 1,
+    "ipucu": "İkramı kibarca geri çevireceksin.",
+    "aciklama": "{{No, thanks.}} Hayır, teşekkürler. (s. 107; örnek bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "a few",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(36 78) scale(1.1)'><rect x='-4' y='-30' width='8' height='30' rx='2' fill='#4f9dff' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,-8 L4,-14 M-4,-18 L4,-24' stroke='#fff' stroke-width='2'/><path d='M0,-31 q-6,-6 0,-15 q6,9 0,15 Z' fill='#ffb03a'/></g><g transform='translate(60 78) scale(1.1)'><rect x='-4' y='-30' width='8' height='30' rx='2' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,-8 L4,-14 M-4,-18 L4,-24' stroke='#fff' stroke-width='2'/><path d='M0,-31 q-6,-6 0,-15 q6,9 0,15 Z' fill='#ffb03a'/></g><g transform='translate(84 78) scale(1.1)'><rect x='-4' y='-30' width='8' height='30' rx='2' fill='#3fa35f' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,-8 L4,-14 M-4,-18 L4,-24' stroke='#fff' stroke-width='2'/><path d='M0,-31 q-6,-6 0,-15 q6,9 0,15 Z' fill='#ffb03a'/></g><rect x='20.0' y='79' width='80' height='30' rx='8' fill='#b8661a'/><text x='60' y='100' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>a few</text></svg>",
+   "aciklama": "Birkaç. Tek tek sayabildiğimiz şeyler için.",
+   "ek": "Arkasındaki isim çoğul olur: {{a few candles}}.",
+   "akilda": "birkaç (sayılan)",
+   "ornek": "I need a lot of balloons, some sandwiches and a few candles.",
+   "ornekTr": "Çok balona, birkaç sandviçe ve birkaç muma ihtiyacım var. (s. 107)",
+   "soru": {
+    "soru": "Tabakta üç kurabiye var. Hangisi doğru?",
+    "secenekler": [
+     "a few cookies",
+     "a little cookies",
+     "a few cookie"
+    ],
+    "dogru": 0,
+    "ipucu": "Kurabiyeleri tek tek sayabilir misin? Kaç tane var, bir mi, üç mü?",
+    "aciklama": "Sayılan şeylerde {{a few}}: {{a few cookies}}. (s. 107; örnek bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "a little",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 74) scale(1.4)'><path d='M-14,-38 H14 L11,0 H-11 Z' fill='#e8f3ff' fill-opacity='.35' stroke='#e8eefc' stroke-width='2.5'/><path d='M-11.8,-11 H11.8 L10,-2 H-10 Z' fill='#fff'/></g><rect x='17.0' y='81' width='86' height='30' rx='8' fill='#3b6fc4'/><text x='60' y='102' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>a little</text></svg>",
+   "aciklama": "Biraz. Tek tek saymadığımız şeyler için: süt, su, şeker.",
+   "ek": "Arkasındaki isim çoğul olmaz: {{a little milk}}.",
+   "akilda": "biraz (sayılmayan)",
+   "ornek": "A little lemonade, then.",
+   "ornekTr": "O zaman biraz limonata. (s. 113)",
+   "soru": {
+    "soru": "Şişenin dibinde az miktarda su kaldı. Hangisi doğru?",
+    "secenekler": [
+     "a few water",
+     "a little water",
+     "a few waters"
+    ],
+    "dogru": 1,
+    "ipucu": "Suyu “bir su, iki su” diye saymadan düşün.",
+    "aciklama": "Sayılmayan şeylerde {{a little}}: {{a little water}}. (s. 113; örnek bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "a lot of",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 84) scale(1)'><g transform='translate(0 0) scale(0.9)'><g transform='translate(-16 0) scale(1)'><path d='M0,-24 q5,12 0,24' stroke='#c9d3f2' stroke-width='2' fill='none'/><ellipse cy='-42' rx='14' ry='17' fill='#4f9dff' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,-22 L0,-27 L4,-22 Z' fill='#4f9dff'/><path d='M-6,-49 q2,-5 6,-5' stroke='#fff' stroke-opacity='.7' stroke-width='3' fill='none' stroke-linecap='round'/></g><g transform='translate(16 -2) scale(1)'><path d='M0,-24 q5,12 0,24' stroke='#c9d3f2' stroke-width='2' fill='none'/><ellipse cy='-42' rx='14' ry='17' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,-22 L0,-27 L4,-22 Z' fill='#ffd166'/><path d='M-6,-49 q2,-5 6,-5' stroke='#fff' stroke-opacity='.7' stroke-width='3' fill='none' stroke-linecap='round'/></g><g transform='translate(0 4) scale(1)'><path d='M0,-24 q5,12 0,24' stroke='#c9d3f2' stroke-width='2' fill='none'/><ellipse cy='-42' rx='14' ry='17' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,-22 L0,-27 L4,-22 Z' fill='#e0565b'/><path d='M-6,-49 q2,-5 6,-5' stroke='#fff' stroke-opacity='.7' stroke-width='3' fill='none' stroke-linecap='round'/></g></g></g><g transform='translate(86 84) scale(1)'><g transform='translate(0 0) scale(0.9)'><g transform='translate(-16 0) scale(1)'><path d='M0,-24 q5,12 0,24' stroke='#c9d3f2' stroke-width='2' fill='none'/><ellipse cy='-42' rx='14' ry='17' fill='#4f9dff' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,-22 L0,-27 L4,-22 Z' fill='#4f9dff'/><path d='M-6,-49 q2,-5 6,-5' stroke='#fff' stroke-opacity='.7' stroke-width='3' fill='none' stroke-linecap='round'/></g><g transform='translate(16 -2) scale(1)'><path d='M0,-24 q5,12 0,24' stroke='#c9d3f2' stroke-width='2' fill='none'/><ellipse cy='-42' rx='14' ry='17' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,-22 L0,-27 L4,-22 Z' fill='#ffd166'/><path d='M-6,-49 q2,-5 6,-5' stroke='#fff' stroke-opacity='.7' stroke-width='3' fill='none' stroke-linecap='round'/></g><g transform='translate(0 4) scale(1)'><path d='M0,-24 q5,12 0,24' stroke='#c9d3f2' stroke-width='2' fill='none'/><ellipse cy='-42' rx='14' ry='17' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,-22 L0,-27 L4,-22 Z' fill='#e0565b'/><path d='M-6,-49 q2,-5 6,-5' stroke='#fff' stroke-opacity='.7' stroke-width='3' fill='none' stroke-linecap='round'/></g></g></g><g transform='translate(60 72) scale(1)'><g transform='translate(0 0) scale(0.9)'><g transform='translate(-16 0) scale(1)'><path d='M0,-24 q5,12 0,24' stroke='#c9d3f2' stroke-width='2' fill='none'/><ellipse cy='-42' rx='14' ry='17' fill='#4f9dff' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,-22 L0,-27 L4,-22 Z' fill='#4f9dff'/><path d='M-6,-49 q2,-5 6,-5' stroke='#fff' stroke-opacity='.7' stroke-width='3' fill='none' stroke-linecap='round'/></g><g transform='translate(16 -2) scale(1)'><path d='M0,-24 q5,12 0,24' stroke='#c9d3f2' stroke-width='2' fill='none'/><ellipse cy='-42' rx='14' ry='17' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,-22 L0,-27 L4,-22 Z' fill='#ffd166'/><path d='M-6,-49 q2,-5 6,-5' stroke='#fff' stroke-opacity='.7' stroke-width='3' fill='none' stroke-linecap='round'/></g><g transform='translate(0 4) scale(1)'><path d='M0,-24 q5,12 0,24' stroke='#c9d3f2' stroke-width='2' fill='none'/><ellipse cy='-42' rx='14' ry='17' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,-22 L0,-27 L4,-22 Z' fill='#e0565b'/><path d='M-6,-49 q2,-5 6,-5' stroke='#fff' stroke-opacity='.7' stroke-width='3' fill='none' stroke-linecap='round'/></g></g></g><rect x='17.0' y='79' width='86' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='100' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>a lot of</text></svg>",
+   "aciklama": "Çok, bir sürü. Hem sayılan hem sayılmayan şeylerle kullanılır.",
+   "ek": "{{a lot of balloons}}: bir sürü balon. {{a lot of milk}}: çok süt.",
+   "akilda": "çok, bir sürü",
+   "ornek": "We need a lot of balloons for the party.",
+   "ornekTr": "Parti için çok balona ihtiyacımız var. (s. 110)",
+   "soru": {
+    "soru": "Rafta yüzlerce kitap var. Hangisi doğru?",
+    "secenekler": [
+     "a few books",
+     "a little books",
+     "a lot of books"
+    ],
+    "dogru": 2,
+    "ipucu": "Yüzlerce kitap az mı, çok mu?",
+    "aciklama": "{{a lot of books}}: bir sürü kitap. (s. 110; örnek bizim)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "I need …",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(42 90) scale(0.95)'><rect x='-28' y='-70' width='56' height='70' rx='5' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><rect x='-10' y='-75' width='20' height='9' rx='3' fill='#9aa4b8' stroke='#1b2340' stroke-width='1.6'/><rect x='-21' y='-60' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-56 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/><rect x='-21' y='-46' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-42 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/><rect x='-21' y='-32' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-28 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/><rect x='-21' y='-18' width='9' height='9' rx='2' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><path d='M-6,-14 H19' stroke='#5c6a8c' stroke-width='3.4' stroke-linecap='round'/></g><g transform='translate(92 90) scale(1)'><path d='M-6,-52 H6 V-40 Q14,-34 14,-24 V-4 Q14,0 10,0 H-10 Q-14,0 -14,-4 V-24 Q-14,-34 -6,-40 Z' fill='#ffb03a' stroke='#1b2340' stroke-width='1.6'/><rect x='-7' y='-58' width='14' height='8' rx='2' fill='#e8eefc' stroke='#1b2340' stroke-width='1.6'/><path d='M-14,-22 H14 V-10 H-14 Z' fill='#fff' fill-opacity='.8'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>ihtiyacım var</text></svg>",
+   "aciklama": "İhtiyacım var, bana lazım.",
+   "ek": "Soru: {{What do you need?}} Neye ihtiyacın var?",
+   "akilda": "ihtiyacım var",
+   "ornek": "What do you need for the party?",
+   "ornekTr": "Parti için neye ihtiyacın var? (s. 107)",
+   "soru": {
+    "soru": "Pasta yapacaksın ama evde yumurta yok. Hangisini söylersin?",
+    "secenekler": [
+     "I need some eggs.",
+     "I have some eggs.",
+     "I sell some eggs."
+    ],
+    "dogru": 0,
+    "ipucu": "Evde yumurta var mı? Yumurtasız bu pasta olur mu?",
+    "aciklama": "{{I need some eggs.}} Yumurtaya ihtiyacım var. (s. 110; örnek bizim)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "refuse",
+   "tr": "reddetmek"
+  },
+  {
+   "en": "full",
+   "tr": "tok, dolu"
+  },
+  {
+   "en": "snack",
+   "tr": "atıştırmalık"
+  },
+  {
+   "en": "candle",
+   "tr": "mum"
+  },
+  {
+   "en": "enough",
+   "tr": "yeterli"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "What do you need for the party?",
+   "tr": "Parti için neye ihtiyacın var? (s. 107)"
+  },
+  {
+   "en": "We need a lot of balloons for the party.",
+   "tr": "Parti için çok balona ihtiyacımız var. (s. 110)"
+  },
+  {
+   "en": "Would you like some orange juice?",
+   "tr": "Biraz portakal suyu ister misin? (s. 104; kısaltıldı)"
+  },
+  {
+   "en": "I need a lot of party hats and some snacks.",
+   "tr": "Çok parti şapkasına ve biraz atıştırmalığa ihtiyacım var. (s. 107)"
+  },
+  {
+   "en": "I can have some orange juice.",
+   "tr": "Biraz portakal suyu içebilirim. (s. 104; kısaltıldı)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{Would you like …?}} İster misin?",
+  "{{Yes, please.}} kabul · {{No, thanks.}} ret.",
+  "{{a few}} sayılanlar için: {{a few candles}}.",
+  "{{a little}} sayılmayanlar için: {{a little milk}}.",
+  "{{a lot of}} çok · {{I need}} ihtiyacım var."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi sözü duydun?",
+   "secenekler": [
+    "a few",
+    "a view",
+    "a zoo"
+   ],
+   "dogru": 0,
+   "ipucu": "{{a}} sesinden sonraki ilk sese dikkat et.",
+   "aciklama": "Duyduğun söz {{a few}}: birkaç.",
+   "kavram": "a few",
+   "dinle": "a few"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "Would you like some water?",
+    "Would you like some lemonade?",
+    "Would you like some milk?"
+   ],
+   "dogru": 1,
+   "ipucu": "Cümlenin son kelimesini dinle.",
+   "aciklama": "Duyduğun cümle {{Would you like some lemonade?}} Biraz limonata ister misin? (cümle bizim)",
+   "kavram": "Would you like …?",
+   "dinle": "Would you like some lemonade?"
+  },
+  {
+   "soru": "{{There is only ____ sugar in the bowl.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "a few",
+    "a lot of",
+    "a little"
+   ],
+   "dogru": 2,
+   "ipucu": "{{only}}, yalnızca demek. {{sugar}} tek tek sayılmaz.",
+   "aciklama": "Şeker sayılmaz ve azdır: {{a little sugar}}. (s. 104; cümle bizim)",
+   "kavram": "a little"
+  },
+  {
+   "soru": "{{Oh no! It's raining. I ____ an umbrella.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "need",
+    "am",
+    "refuse"
+   ],
+   "dogru": 0,
+   "ipucu": "{{umbrella}}, şemsiye demek. Yağmurda ıslanmak istemiyor.",
+   "aciklama": "{{I need an umbrella.}} Şemsiyeye ihtiyacım var. (s. 107; cümle bizim)",
+   "kavram": "I need …"
+  },
+  {
+   "soru": "{{Forty people are coming. We need ____ chairs.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "a little",
+    "a lot of",
+    "a"
+   ],
+   "dogru": 1,
+   "ipucu": "{{chairs}}, sandalyeler demek. Kırk kişi oturacak.",
+   "aciklama": "Kırk kişi için çok sandalye: {{a lot of chairs}}. (s. 110; cümle bizim)",
+   "kavram": "a lot of"
+  },
+  {
+   "soru": "{{Would you like some pizza? ____ I had a big lunch.}} Cevap için hangisi gelir?",
+   "secenekler": [
+    "Yes, please.",
+    "Here you are.",
+    "No, thanks."
+   ],
+   "dogru": 2,
+   "ipucu": "{{I had a big lunch}}, öğle yemeğini çok yedim demek. Pizza ister mi?",
+   "aciklama": "Karnı tok, reddediyor: {{No, thanks.}} (s. 107; cümle bizim)",
+   "kavram": "No, thanks."
+  },
+  {
+   "soru": "Arda ne yemek istiyor?",
+   "secenekler": [
+    "biraz puding",
+    "biraz çorba",
+    "bir tabak pilav"
+   ],
+   "dogru": 0,
+   "ipucu": "Bir yiyeceği istemiyor, birini istiyor. Tırnak içini oku.",
+   "aciklama": "{{Just a little pudding, please.}} Biraz puding istiyor. (metin bizim)",
+   "kavram": "a little",
+   "metinBaslik": "At Grandma's House",
+   "metin": [
+    "{{Grandma made soup and pudding.}}",
+    "{{Arda doesn't want any soup.}}",
+    "{{He says, “Just a little pudding, please.”}}",
+    "{{Then, he washes the plates.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "Arda'nın söylediği sözü ara.",
+   "serit": "Arda'nın istediği yiyecek",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? İstediği yiyeceği istiyor, istemediğini değil.",
+     "Anahtar kelime: {{please}}, lütfen.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Arda bunu istiyor mu, istemiyor mu?"
+    ]
+   }
+  },
+  {
+   "soru": "Nil ile annesine ne lazım?",
+   "secenekler": [
+    "yumurta",
+    "limon",
+    "şeker"
+   ],
+   "dogru": 1,
+   "ipucu": "{{have}} var demek, {{need}} lazım demek.",
+   "aciklama": "{{They need a few lemons.}} Birkaç limon lazım. (metin bizim)",
+   "kavram": "I need …",
+   "metinBaslik": "In the Kitchen",
+   "metin": [
+    "{{Nil and her mum are making a cake.}}",
+    "{{They have a lot of eggs.}}",
+    "{{They need a few lemons.}}",
+    "{{Nil is writing a shopping list.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{need}} geçen cümleyi ara.",
+   "serit": "Nil ile annesine lazım olan şey",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Evde olanı değil, lazım olanı istiyor.",
+     "Anahtar kelime: {{need}}, ihtiyacı olmak.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bu evde var mı, yoksa lazım mı?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Would you like …?": {
+    "ek": "{{Do you like tea?}} ise “Çay sever misin?” demek. Karıştırma.",
+    "ornekTr": "Biraz portakal suyu ister misin?",
+    "ara": {
+     "yer": "a",
+     "soru": "İkram eden cümle hangisi? Dokun.",
+     "cumle": "{I don't eat chocolate.} {+Would you like some chocolate?} {The chocolate is in the box.}"
+    }
+   },
+   "Yes, please.": {
+    "ornekTr": "Evet, lütfen. Yalnızca biraz."
+   },
+   "No, thanks.": {
+    "ornekTr": "Hayır, teşekkürler. Karnım tok.",
+    "ara": {
+     "yer": "a",
+     "soru": "İkramı kabul etmeyen kim? Dokun.",
+     "cumle": "{Ece} takes two biscuits, {+Mert} says he isn't hungry, and {Nil} asks for more tea."
+    }
+   },
+   "a few": {
+    "ornekTr": "Çok balona, birkaç sandviçe ve birkaç muma ihtiyacım var."
+   },
+   "a little": {
+    "ornekTr": "O zaman biraz limonata.",
+    "ara": {
+     "yer": "a",
+     "soru": "Tek tek sayılmayan hangisi? Dokun.",
+     "cumle": "We've got {a few oranges}, {+a little honey} and {four tomatoes}."
+    }
+   },
+   "a lot of": {
+    "ornekTr": "Parti için çok balona ihtiyacımız var."
+   },
+   "I need …": {
+    "ornekTr": "Parti için neye ihtiyacın var?"
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "{{Yes, please.}} {kabul|soru} · {{No, thanks.}} ret."
+   },
+   {
+    "i": 3,
+    "c": "{{a little}} {sayılmayanlar|sayılanlar} için: {{a little milk}}."
+   }
+  ]
+ }
+}

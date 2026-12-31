@@ -1,0 +1,401 @@
+{
+ "id": "u6k1",
+ "unite": "Unit 6: Celebrations",
+ "baslik": "Parti Hazırlığı (arrange, decorate, wrap …)",
+ "sayfalar": "s. 100, 101, 103, 105, 106, 108, 109, 115, 116, 190",
+ "giris": "Parti hazırlığı başlıyor! Yer ayarlanacak, oda süslenecek, hediyeler paketlenecek. Bu işlerin İngilizcesini öğreneceğiz. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "arrange",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(36 78) scale(1.05)'><rect x='-22' y='-40' width='44' height='40' rx='4' fill='#fff' stroke='#1b2340'/><path d='M-22,-36 q0,-4 4,-4 H18 q4,0 4,4 V-29 H-22 Z' fill='#e0565b'/><path d='M-11,-44 V-36 M11,-44 V-36' stroke='#1b2340' stroke-width='2.5' stroke-linecap='round'/><rect x='-17' y='-25' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-17' y='-17' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-17' y='-9' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-8' y='-25' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-8' y='-17' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='-8' y='-9' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='1' y='-25' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='1' y='-17' width='6' height='5' rx='1' fill='#ffd166'/><rect x='1' y='-9' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='10' y='-25' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='10' y='-17' width='6' height='5' rx='1' fill='#c9d3f2'/><rect x='10' y='-9' width='6' height='5' rx='1' fill='#c9d3f2'/></g><g transform='translate(88 86) scale(1.1)'><rect x='-14' y='-52' width='28' height='52' rx='5' fill='#1b2340' stroke='#ffd166' stroke-width='3'/><circle cy='-6' r='2.5' fill='#fff'/><path d='M-6,-36 q-2,12 10,16 l3,-5 l-5,-3 l-3,2 q-3,-3 -3,-6 l3,-2 l-2,-6 Z' fill='#57d68d'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>ayarlamak</text></svg>",
+   "aciklama": "Düzenlemek, ayarlamak. Yeri, günü ve saati belirleyip hazırlığı yapmak.",
+   "ek": "{{organize}} de yakın anlamlıdır. {{arrange a party}}: parti düzenlemek.",
+   "akilda": "ayarlamak, düzenlemek",
+   "ornek": "Tom wants to arrange a birthday party for his sister.",
+   "ornekTr": "Tom kız kardeşi için bir doğum günü partisi düzenlemek istiyor. (s. 100)",
+   "soru": {
+    "soru": "Ali parti için kafeyi aradı, günü ve saati belirledi. Ali ne yapıyor?",
+    "secenekler": [
+     "He is wrapping a gift.",
+     "He is arranging a party.",
+     "He is making a cake."
+    ],
+    "dogru": 1,
+    "ipucu": "Parti daha başlamadı. Ali yer ve zaman belirliyor.",
+    "aciklama": "{{arrange a party}}: parti düzenlemek. (s. 100; örnek bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "decorate",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 30) scale(1)'><path d='M-45.0,0 Q0,20 45.0,0' stroke='#c9d3f2' stroke-width='2' fill='none'/><path d='M-43.2,3.1 H-31.8 L-37.5,20.1 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><path d='M-28.2,7.5 H-16.8 L-22.5,24.5 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><path d='M-13.2,9.7 H-1.8 L-7.5,26.7 Z' fill='#4fb8a8' stroke='#1b2340' stroke-width='1.6'/><path d='M1.8,9.7 H13.2 L7.5,26.7 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1.6'/><path d='M16.8,7.5 H28.2 L22.5,24.5 Z' fill='#ff9f5a' stroke='#1b2340' stroke-width='1.6'/><path d='M31.8,3.1 H43.2 L37.5,20.1 Z' fill='#5aa9ff' stroke='#1b2340' stroke-width='1.6'/></g><g transform='translate(34 92) scale(1)'><g transform='translate(0 0) scale(0.85)'><g transform='translate(-16 0) scale(1)'><path d='M0,-24 q5,12 0,24' stroke='#c9d3f2' stroke-width='2' fill='none'/><ellipse cy='-42' rx='14' ry='17' fill='#4f9dff' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,-22 L0,-27 L4,-22 Z' fill='#4f9dff'/><path d='M-6,-49 q2,-5 6,-5' stroke='#fff' stroke-opacity='.7' stroke-width='3' fill='none' stroke-linecap='round'/></g><g transform='translate(16 -2) scale(1)'><path d='M0,-24 q5,12 0,24' stroke='#c9d3f2' stroke-width='2' fill='none'/><ellipse cy='-42' rx='14' ry='17' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,-22 L0,-27 L4,-22 Z' fill='#ffd166'/><path d='M-6,-49 q2,-5 6,-5' stroke='#fff' stroke-opacity='.7' stroke-width='3' fill='none' stroke-linecap='round'/></g><g transform='translate(0 4) scale(1)'><path d='M0,-24 q5,12 0,24' stroke='#c9d3f2' stroke-width='2' fill='none'/><ellipse cy='-42' rx='14' ry='17' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,-22 L0,-27 L4,-22 Z' fill='#e0565b'/><path d='M-6,-49 q2,-5 6,-5' stroke='#fff' stroke-opacity='.7' stroke-width='3' fill='none' stroke-linecap='round'/></g></g></g><g transform='translate(88 92) scale(1)'><g transform='translate(0 0) scale(0.85)'><g transform='translate(-16 0) scale(1)'><path d='M0,-24 q5,12 0,24' stroke='#c9d3f2' stroke-width='2' fill='none'/><ellipse cy='-42' rx='14' ry='17' fill='#4f9dff' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,-22 L0,-27 L4,-22 Z' fill='#4f9dff'/><path d='M-6,-49 q2,-5 6,-5' stroke='#fff' stroke-opacity='.7' stroke-width='3' fill='none' stroke-linecap='round'/></g><g transform='translate(16 -2) scale(1)'><path d='M0,-24 q5,12 0,24' stroke='#c9d3f2' stroke-width='2' fill='none'/><ellipse cy='-42' rx='14' ry='17' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,-22 L0,-27 L4,-22 Z' fill='#ffd166'/><path d='M-6,-49 q2,-5 6,-5' stroke='#fff' stroke-opacity='.7' stroke-width='3' fill='none' stroke-linecap='round'/></g><g transform='translate(0 4) scale(1)'><path d='M0,-24 q5,12 0,24' stroke='#c9d3f2' stroke-width='2' fill='none'/><ellipse cy='-42' rx='14' ry='17' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/><path d='M-4,-22 L0,-27 L4,-22 Z' fill='#e0565b'/><path d='M-6,-49 q2,-5 6,-5' stroke='#fff' stroke-opacity='.7' stroke-width='3' fill='none' stroke-linecap='round'/></g></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>süslemek</text></svg>",
+   "aciklama": "Süslemek. Bir yeri güzel göstermek için bir şeyler asmak, koymak.",
+   "ek": "{{decorate the place}}: mekânı süslemek.",
+   "akilda": "süslemek",
+   "ornek": "Then, decorate the place, order the cake and buy some beverages.",
+   "ornekTr": "Sonra mekânı süsle, pastayı sipariş et ve biraz içecek al. (s. 103)",
+   "soru": {
+    "soru": "Duvarlara renkli kâğıtlar, kapıya çiçekler astınız. Ne yaptınız?",
+    "secenekler": [
+     "We decorated the room.",
+     "We ordered a cake.",
+     "We wrapped the presents."
+    ],
+    "dogru": 0,
+    "ipucu": "Oda şimdi daha güzel görünüyor.",
+    "aciklama": "{{decorate the room}}: odayı süslemek. (s. 109; örnek bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "wrap",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 84) scale(1.35)'><rect x='-22' y='-30' width='44' height='30' fill='#7a5ce0' stroke='#1b2340' stroke-width='1.6'/><rect x='-26' y='-38' width='52' height='10' rx='2' fill='#7a5ce0' stroke='#1b2340' stroke-width='1.6'/><path d='M0,-38 V0' stroke='#ffd166' stroke-width='7'/><path d='M0,-38 Q-20,-56 -15,-41 Z M0,-38 Q20,-56 15,-41 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>paketlemek</text></svg>",
+   "aciklama": "Paketlemek. Bir şeyi kâğıda sarmak.",
+   "ek": "Baştaki {{w}} okunmaz. {{gift}} ve {{present}}: hediye. (kitap dışı bilgi)",
+   "akilda": "paketlemek",
+   "ornek": "Let's wrap the gifts before the guests come.",
+   "ornekTr": "Misafirler gelmeden hediyeleri paketleyelim. (s. 100)",
+   "soru": {
+    "soru": "Oyuncağı bir kutuya koydun, kutuyu kâğıtla kapladın, kurdele taktın. Ne yaptın?",
+    "secenekler": [
+     "I decorated my room.",
+     "I bought a book.",
+     "I wrapped a present."
+    ],
+    "dogru": 2,
+    "ipucu": "Oyuncak şimdi kâğıdın içinde. Onu birine vereceksin.",
+    "aciklama": "{{wrap a present}}: hediye paketlemek. (s. 100; örnek bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "invite",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 80) scale(1.3)'><rect x='-34' y='-44' width='68' height='44' rx='4' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><rect x='-29' y='-39' width='58' height='34' rx='3' fill='none' stroke='#e0565b' stroke-width='2' stroke-dasharray='4 3'/><text x='0' y='-20' text-anchor='middle' fill='#b8434e' font-size='14' font-weight='700'>PARTY</text><path d='M-16,-12 H16' stroke='#9aa4b8' stroke-width='3' stroke-linecap='round'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>davet etmek</text></svg>",
+   "aciklama": "Davet etmek. Birine “Sen de gel” demek.",
+   "ek": "{{invitation card}}: davetiye. {{invite someone to a party}}: birini partiye davet etmek.",
+   "akilda": "davet etmek",
+   "ornek": "I am excited to invite you to my birthday party!",
+   "ornekTr": "Seni doğum günü partime davet etmek beni heyecanlandırıyor! (s. 116)",
+   "soru": {
+    "soru": "Arkadaşına “Cumartesi bize gelir misin?” yazdın. Ne yaptın?",
+    "secenekler": [
+     "I invited my friend.",
+     "I visited my friend.",
+     "I helped my friend."
+    ],
+    "dogru": 0,
+    "ipucu": "Arkadaşını evine çağırdın.",
+    "aciklama": "{{invite}}: davet etmek. (s. 116; örnek bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "guest",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 92) scale(1.1)'><rect x='-20' y='-28' width='40' height='28' fill='#f4ecd4' stroke='#1b2340'/><path d='M-25.0,-28 L0,-46 L25.0,-28 Z' fill='#c0563a' stroke='#1b2340'/><rect x='-5' y='-16' width='10' height='16' fill='#6b4a2b'/><rect x='8' y='-22' width='8' height='8' fill='#7fb3e0' stroke='#1b2340' stroke-width='.6'/></g><g transform='translate(69.0 92) scale(0.95)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(86.0 87) scale(0.95)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(103.0 92) scale(0.95)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>misafir</text></svg>",
+   "aciklama": "Misafir, davetli. Partiye ya da eve gelen kişi.",
+   "ek": "{{host}}: ev sahibi. {{guest list}}: misafir listesi.",
+   "akilda": "misafir",
+   "ornek": "First, you should prepare a guest list and the invitation cards.",
+   "ornekTr": "Önce misafir listesini ve davetiyeleri hazırlamalısın. (s. 103)",
+   "soru": {
+    "soru": "Zil çaldı. Çağırdığın arkadaşların içeri girdi. Onlar kim?",
+    "secenekler": [
+     "my hosts",
+     "my guests",
+     "my teachers"
+    ],
+    "dogru": 1,
+    "ipucu": "Ev senin. Onlar dışarıdan geldi.",
+    "aciklama": "{{guest}}: misafir. {{host}}: ev sahibi. (s. 190; örnek bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "beverage",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 90) scale(1.35)'><path d='M-14,-38 H14 L11,0 H-11 Z' fill='#e8f3ff' fill-opacity='.35' stroke='#e8eefc' stroke-width='2.5'/><path d='M-13.1,-29 H13.1 L10,-2 H-10 Z' fill='#ffb03a'/></g><g transform='translate(90 90) scale(1.15)'><path d='M-14,-40 H12 L18,-46 V-38 L16,0 H-16 Z' fill='#cfe9ff' stroke='#1b2340' stroke-width='1.6'/><path d='M-15,-26 H16 L15,-2 H-15 Z' fill='#5aa9e6'/><path d='M-15,-32 q-15,2 -12,14 q3,9 12,8' stroke='#cfe9ff' stroke-width='5' fill='none'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>içecek</text></svg>",
+   "aciklama": "İçecek. Su, süt, meyve suyu gibi içtiğimiz her şey.",
+   "ek": "{{drink}} kelimesiyle aynı anlama gelir.",
+   "akilda": "içecek",
+   "ornek": "We have a lot of food, but no beverages.",
+   "ornekTr": "Çok yiyeceğimiz var ama hiç içeceğimiz yok. (s. 100)",
+   "soru": {
+    "soru": "Susadın. Garson “Ne içersiniz?” diye sordu. Listenin hangi bölümüne bakarsın?",
+    "secenekler": [
+     "snacks",
+     "candles",
+     "beverages"
+    ],
+    "dogru": 2,
+    "ipucu": "Bu bölümdekiler bardakta gelir.",
+    "aciklama": "{{beverage}}: içecek. (s. 190; örnek bizim)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "fancy",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(38 92) scale(1)'><g transform='translate(0 0) scale(1.5)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#7a5ce0' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/><path d='M-11,-38 L-8,-50 L-3,-42 L0,-52 L3,-42 L8,-50 L11,-38 Z' fill='#ffd166' stroke='#1b2340'/></g></g><g transform='translate(86 64) scale(1)'><path d='M-26,-8 Q-28,-24 -12,-22 Q0,-18 12,-22 Q28,-24 26,-8 Q22,6 9,2 Q0,-6 -9,2 Q-22,6 -26,-8 Z' fill='#c86bd6' stroke='#1b2340' stroke-width='1.6'/><ellipse cx='-12' cy='-9' rx='6' ry='4.5' fill='#1b2340'/><ellipse cx='12' cy='-9' rx='6' ry='4.5' fill='#1b2340'/><path d='M-20,-22 Q-26,-44 -14,-46 Q-10,-34 -12,-22 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><path d='M20,-22 Q26,-44 14,-46 Q10,-34 12,-22 Z' fill='#4fb8a8' stroke='#1b2340' stroke-width='1.6'/><path d='M-6,-20 Q-4,-50 0,-52 Q4,-50 6,-20 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1.6'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kostümlü parti</text></svg>",
+   "aciklama": "Şık, süslü. {{fancy dress party}} ise herkesin kostüm giydiği partidir.",
+   "ek": "Kate'in davetiyesinde de misafirler kostüm giyebilir. (s. 106)",
+   "akilda": "süslü, kostümlü",
+   "ornek": "I'm giving a fancy dress party on Sunday.",
+   "ornekTr": "Pazar günü kostümlü bir parti veriyorum. (s. 100)",
+   "soru": {
+    "soru": "Partiye biri korsan, biri prenses kılığında geldi. Bu nasıl bir parti?",
+    "secenekler": [
+     "a fancy dress party",
+     "a pizza party",
+     "a welcome party"
+    ],
+    "dogru": 0,
+    "ipucu": "Misafirlerin ne giydiğini düşün.",
+    "aciklama": "{{fancy dress party}}: kostümlü parti. (s. 100; örnek bizim)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "organize",
+   "tr": "düzenlemek"
+  },
+  {
+   "en": "host",
+   "tr": "ev sahibi"
+  },
+  {
+   "en": "attend",
+   "tr": "katılmak"
+  },
+  {
+   "en": "invitation card",
+   "tr": "davetiye"
+  },
+  {
+   "en": "gift",
+   "tr": "hediye"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "Tom wants to arrange a birthday party.",
+   "tr": "Tom bir doğum günü partisi düzenlemek istiyor. (s. 100; kısaltıldı)"
+  },
+  {
+   "en": "Let's wrap the gifts before the guests come.",
+   "tr": "Misafirler gelmeden hediyeleri paketleyelim. (s. 100)"
+  },
+  {
+   "en": "We have a lot of food, but no beverages.",
+   "tr": "Çok yiyeceğimiz var ama hiç içeceğimiz yok. (s. 100)"
+  },
+  {
+   "en": "I'm giving a fancy dress party on Sunday.",
+   "tr": "Pazar günü kostümlü bir parti veriyorum. (s. 100)"
+  },
+  {
+   "en": "I need some balloons to decorate the room.",
+   "tr": "Odayı süslemek için birkaç balona ihtiyacım var. (s. 116; kısaltıldı)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{arrange}}: ayarlamak, düzenlemek.",
+  "{{decorate}} süslemek · {{wrap}} paketlemek.",
+  "{{invite}} davet etmek · {{guest}} misafir.",
+  "{{beverage}}: içecek.",
+  "{{fancy dress party}}: kostümlü parti."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "decide",
+    "decorate",
+    "December"
+   ],
+   "dogru": 1,
+   "ipucu": "Kaç hece duydun? Son sesi de dinle.",
+   "aciklama": "Duyduğun kelime {{decorate}}: süslemek.",
+   "kavram": "decorate",
+   "dinle": "decorate"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "Please wrap this box.",
+    "Please open this box.",
+    "Please carry this box."
+   ],
+   "dogru": 0,
+   "ipucu": "{{Please}} kelimesinden hemen sonrasını dinle.",
+   "aciklama": "Duyduğun cümle {{Please wrap this box.}} Lütfen bu kutuyu paketle. (cümle bizim)",
+   "kavram": "wrap",
+   "dinle": "Please wrap this box."
+  },
+  {
+   "soru": "{{Our new neighbour is very kind. Let's ____ her to the party.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "wrap",
+    "decorate",
+    "invite"
+   ],
+   "dogru": 2,
+   "ipucu": "{{neighbour}}, komşu demek. Komşu partiye nasıl gelir?",
+   "aciklama": "Komşuyu partiye çağırıyoruz: {{invite}}. (s. 190; cümle bizim)",
+   "kavram": "invite"
+  },
+  {
+   "soru": "{{The party starts at six. How many ____ are coming?}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "guests",
+    "candles",
+    "beverages"
+   ],
+   "dogru": 0,
+   "ipucu": "{{are coming}}, geliyor demek. Partiye kimler gelir?",
+   "aciklama": "Partiye misafirler gelir: {{guests}}. (s. 190; cümle bizim)",
+   "kavram": "guest"
+  },
+  {
+   "soru": "{{Orange juice, milk and tea are ____.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "gifts",
+    "beverages",
+    "snacks"
+   ],
+   "dogru": 1,
+   "ipucu": "Bu üçünü yer misin, içer misin?",
+   "aciklama": "Hepsi içecek: {{beverages}}. (s. 190; cümle bizim)",
+   "kavram": "beverage"
+  },
+  {
+   "soru": "{{Mum is choosing a day and a place. She wants to ____ a surprise party.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "wrap",
+    "invite",
+    "arrange"
+   ],
+   "dogru": 2,
+   "ipucu": "Parti daha başlamadı. Anne gün ve yer seçiyor.",
+   "aciklama": "Parti düzenlemek: {{arrange a party}}. (s. 100; cümle bizim)",
+   "kavram": "arrange"
+  },
+  {
+   "soru": "Bahçeyi kim süslüyor?",
+   "secenekler": [
+    "babası",
+    "erkek kardeşi",
+    "Nil"
+   ],
+   "dogru": 1,
+   "ipucu": "Bahçenin geçtiği cümlenin başını oku.",
+   "aciklama": "{{Her brother is decorating the garden.}} Bahçeyi erkek kardeşi süslüyor. (metin bizim)",
+   "kavram": "decorate",
+   "metinBaslik": "Nil's Birthday",
+   "metin": [
+    "{{It is Nil's birthday today.}}",
+    "{{Her dad is making a big cake.}}",
+    "{{Her brother is decorating the garden.}}",
+    "{{Nil is wearing her new shoes.}}"
+   ],
+   "kanit": [
+    2
+   ],
+   "kanitIpucu": "{{garden}} geçen cümleyi ara.",
+   "serit": "Bahçeyi süsleyen kişi",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Bahçeyi süsleyen kişiyi istiyor.",
+     "Anahtar kelime: {{garden}}, bahçe.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Bahçeyle ilgilenen bu kişi mi?"
+    ]
+   }
+  },
+  {
+   "soru": "Ece partide hangi kostümü giymek istiyor?",
+   "secenekler": [
+    "astronot",
+    "korsan",
+    "prenses"
+   ],
+   "dogru": 0,
+   "ipucu": "Ece'nin adının geçtiği cümlenin sonunu oku.",
+   "aciklama": "{{Ece wants to be an astronaut.}} Ece astronot olmak istiyor. (metin bizim)",
+   "kavram": "fancy",
+   "metinBaslik": "Friday Night",
+   "metin": [
+    "{{There is a fancy dress party at school on Friday.}}",
+    "{{The students are very excited.}}",
+    "{{Mert is wearing a pirate hat.}}",
+    "{{Ece wants to be an astronaut.}}"
+   ],
+   "kanit": [
+    3
+   ],
+   "kanitIpucu": "{{wants to be}} geçen cümleyi ara.",
+   "serit": "Ece'nin seçtiği kostüm",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Mert'in değil, Ece'nin kostümünü istiyor.",
+     "Anahtar kelime: {{Ece}}.",
+     "Kanıt: Bu adın geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin bunu Ece için mi söylüyor?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "wrap": {
+    "ek": "Baştaki {{w}} okunmaz. {{gift}} ve {{present}}: hediye.",
+    "ornekTr": "Misafirler gelmeden hediyeleri paketleyelim.",
+    "ara": {
+     "yer": "a",
+     "soru": "Hediyeyi paketleyen kim? Dokun.",
+     "cumle": "{Ali} is blowing up balloons, {+Nil} is putting colourful paper around the present, and {Mert} is cutting the cake."
+    }
+   },
+   "arrange": {
+    "ornekTr": "Tom kız kardeşi için bir doğum günü partisi düzenlemek istiyor."
+   },
+   "decorate": {
+    "ornekTr": "Sonra mekânı süsle, pastayı sipariş et ve biraz içecek al."
+   },
+   "invite": {
+    "ornekTr": "Seni doğum günü partime davet etmek beni heyecanlandırıyor!"
+   },
+   "guest": {
+    "ornekTr": "Önce misafir listesini ve davetiyeleri hazırlamalısın.",
+    "ara": {
+     "yer": "a",
+     "soru": "Partiye dışarıdan gelen kim? Dokun.",
+     "cumle": "{Mum} is in the kitchen, {+Aunt Selin} is at the door with a cake, and {Dad} is setting the table."
+    }
+   },
+   "beverage": {
+    "ornekTr": "Çok yiyeceğimiz var ama hiç içeceğimiz yok."
+   },
+   "fancy": {
+    "ek": "Kate'in davetiyesinde de misafirler kostüm giyebilir.",
+    "ornekTr": "Pazar günü kostümlü bir parti veriyorum.",
+    "ara": {
+     "yer": "a",
+     "soru": "Kostüm giyen kim? Dokun.",
+     "cumle": "{Mert} is wearing his school uniform, {+Ece} is dressed as a lion, and {Nil} is wearing jeans."
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "{{decorate}} {süslemek|davet etmek} · {{wrap}} paketlemek."
+   },
+   {
+    "i": 3,
+    "c": "{{beverage}}: {içecek|misafir}."
+   }
+  ]
+ }
+}

@@ -1,0 +1,446 @@
+{
+ "id": "u7k2",
+ "unite": "Unit 7: Dreams",
+ "baslik": "Geleceği Tahmin Etme (will, won't, may)",
+ "sayfalar": "s. 120, 121, 122, 123, 125, 126, 131, 132, 133, 134",
+ "giris": "100 yıl sonra ne olacak? Kesin olacak, belki olacak, hiç olmayacak… Geleceği tahmin etmeyi öğreneceğiz. Önce kartı dinle, sonra soruyu cevapla.",
+ "kavramlar": [
+  {
+   "ad": "will",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='20.0' y='21' width='80' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='42' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>will</text><g transform='translate(60 100) scale(0.72)'><path d='M0,-58 V-66' stroke='#c9d3f2' stroke-width='3'/><circle cy='-68' r='3.5' fill='#ff7a9a'/><rect x='-16' y='-58' width='32' height='24' rx='7' fill='#9fb4d8' stroke='#1b2340' stroke-width='1.6'/><circle cx='-6' cy='-47' r='3.6' fill='#1b2340'/><circle cx='6' cy='-47' r='3.6' fill='#1b2340'/><path d='M-5,-39 H5' stroke='#1b2340' stroke-width='2'/><rect x='-14' y='-32' width='28' height='25' rx='5' fill='#9fb4d8' stroke='#1b2340' stroke-width='1.6'/><path d='M-14,-26 L-24,-14 M14,-26 L24,-14 M-7,-7 V0 M7,-7 V0' stroke='#9fb4d8' stroke-width='6' stroke-linecap='round'/></g><text x='60' y='113' text-anchor='middle' fill='#ffd166' font-size='12' font-weight='700'>-ecek, -acak</text></svg>",
+   "aciklama": "Gelecekte olacağını düşündüğümüz şeyi söyler. Arkasından yalın fiil gelir.",
+   "ek": "Kişiye göre değişmez. Kısası {{'ll}}: {{I'll}}, {{you'll}}.",
+   "akilda": "-ecek, -acak",
+   "ornek": "People will find water on the other planets.",
+   "ornekTr": "İnsanlar öteki gezegenlerde su bulacak. (s. 123)",
+   "formul": [
+    [
+     {
+      "t": "People",
+      "r": "ozne",
+      "alt": "kim"
+     },
+     {
+      "t": "will",
+      "r": "yard",
+      "alt": "-ecek"
+     },
+     {
+      "t": "find",
+      "r": "fiil",
+      "alt": "yalın"
+     },
+     {
+      "t": "water",
+      "r": "diger"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "“Gelecekte bir evim olacak” diyeceksin. Hangisi doğru?",
+    "secenekler": [
+     "I will have a house.",
+     "I will to have a house.",
+     "I will having a house."
+    ],
+    "dogru": 0,
+    "ipucu": "{{will}} kelimesinden sonra yalın fiili ara: {{to}} yok, ek yok.",
+    "aciklama": "{{I will have a house.}} (s. 123; cümle bizim)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "won't",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='28.0' y='13' width='64' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='34' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>will</text><text x='60' y='58' text-anchor='middle' fill='#ffd166' font-size='17' font-weight='700'>+ not</text><rect x='15.0' y='65' width='90' height='30' rx='8' fill='#b8434e'/><text x='60' y='86' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>won't</text></svg>",
+   "aciklama": "Olumsuzu: olmayacak. {{won't}}, {{will not}} sözünün kısasıdır.",
+   "ek": "Yazarken dikkat: {{willn't}} diye bir kelime yok.",
+   "akilda": "-meyecek, -mayacak",
+   "ornek": "We won't eat food but we will feed on pills.",
+   "ornekTr": "Yemek yemeyeceğiz, haplarla besleneceğiz. (s. 123)",
+   "soru": {
+    "soru": "{{There won't be any cars in our street.}} Sokakta araba olacak mı?",
+    "secenekler": [
+     "Evet",
+     "Hayır",
+     "Belki"
+    ],
+    "dogru": 1,
+    "ipucu": "{{won't}} cümlenin anlamını ne yapıyordu?",
+    "aciklama": "{{won't}}: olmayacak. (s. 123; cümle bizim)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "Will you …?",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='25.0' y='13' width='70' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='34' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>Will</text><text x='60' y='74' text-anchor='middle' fill='#fff' font-size='21' font-weight='700'>you go</text><text x='60' y='104' text-anchor='middle' fill='#ffd166' font-size='30' font-weight='700'>?</text></svg>",
+   "aciklama": "-ecek misin? Soruda {{will}} başa geçer.",
+   "ek": "Kısa cevap: {{Yes, I will.}} {{No, I won't.}} (kitap dışı bilgi)",
+   "akilda": "yapacak mısın?",
+   "ornek": "Will you go to a university?",
+   "ornekTr": "Üniversiteye gidecek misin? (s. 120)",
+   "formul": [
+    [
+     {
+      "t": "Will",
+      "r": "yard",
+      "alt": "-ecek"
+     },
+     {
+      "t": "you",
+      "r": "ozne",
+      "alt": "kim"
+     },
+     {
+      "t": "go",
+      "r": "fiil",
+      "alt": "yalın"
+     },
+     {
+      "t": "?",
+      "r": "sonuc"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "“Bize yardım edecek misin?” diye soracaksın. Hangisi doğru?",
+    "secenekler": [
+     "Will you helping us?",
+     "Do you will help us?",
+     "Will you help us?"
+    ],
+    "dogru": 2,
+    "ipucu": "{{will}} başta, fiil yalın olmalı.",
+    "aciklama": "{{Will you help us?}} (s. 120; cümle bizim)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "may",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='25.0' y='19' width='70' height='30' rx='8' fill='#7a5ce0'/><text x='60' y='40' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>may</text><g transform='translate(60 74) scale(1)'><rect x='-42' y='-9' width='84' height='16' rx='8' fill='#2a3560' stroke='#c9d3f2' stroke-width='2'/><rect x='-40' y='-7' width='40' height='12' rx='6' fill='#b9a6f5'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>belki</text></svg>",
+   "aciklama": "Olabilir. Emin değiliz, belki olur belki olmaz.",
+   "ek": "Arkasından yalın fiil gelir: {{I may move.}}",
+   "akilda": "belki, olabilir",
+   "ornek": "I may move to a big city, and I may get married and have kids.",
+   "ornekTr": "Büyük bir şehre taşınabilirim, evlenip çocuk sahibi de olabilirim. (s. 121)",
+   "soru": {
+    "soru": "{{It may snow tonight.}} Bu gece kar yağacak mı?",
+    "secenekler": [
+     "Kesin yağacak",
+     "Belki yağacak",
+     "Kesin yağmayacak"
+    ],
+    "dogru": 1,
+    "ipucu": "Konuşan kişi bundan emin mi?",
+    "aciklama": "{{may}}: olabilir, belki. (s. 121; cümle bizim)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "probably",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='10.0' y='19' width='100' height='30' rx='8' fill='#b8661a'/><text x='60' y='40' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>probably</text><g transform='translate(60 74) scale(1)'><rect x='-42' y='-9' width='84' height='16' rx='8' fill='#2a3560' stroke='#c9d3f2' stroke-width='2'/><rect x='-40' y='-7' width='64' height='12' rx='6' fill='#ff9f5a'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>büyük ihtimalle</text></svg>",
+   "aciklama": "Muhtemelen, büyük ihtimalle. Çok olası ama yüzde yüz kesin değil.",
+   "ek": "{{will}} kelimesinden sonra gelir: {{You'll probably …}}",
+   "akilda": "muhtemelen",
+   "ornek": "You'll probably make good friends, have a family and a long life.",
+   "ornekTr": "Muhtemelen iyi arkadaşların, bir ailen ve uzun bir hayatın olacak. (s. 121)",
+   "soru": {
+    "soru": "Takımın çok iyi. Kazanacağını düşünüyorsun ama yüzde yüz emin değilsin. Hangisi uygun?",
+    "secenekler": [
+     "We will definitely win.",
+     "We won't win.",
+     "We will probably win."
+    ],
+    "dogru": 2,
+    "ipucu": "Eminliğin yüksek ama tam değil.",
+    "aciklama": "{{probably}}: muhtemelen. (s. 121; örnek bizim)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "definitely",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='8.0' y='19' width='104' height='30' rx='8' fill='#2f7a5a'/><text x='60' y='40' text-anchor='middle' fill='#fff' font-size='18' font-weight='700'>definitely</text><g transform='translate(60 74) scale(1)'><rect x='-42' y='-9' width='84' height='16' rx='8' fill='#2a3560' stroke='#c9d3f2' stroke-width='2'/><rect x='-40' y='-7' width='80' height='12' rx='6' fill='#57d68d'/></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>kesinlikle</text></svg>",
+   "aciklama": "Kesinlikle. Hiç şüphen yok.",
+   "ek": "Tek başına cevap da olur: {{Definitely!}} Kesinlikle!",
+   "akilda": "kesinlikle",
+   "ornek": "I'll definitely go to a university and get a diploma.",
+   "ornekTr": "Kesinlikle üniversiteye gideceğim ve diploma alacağım. (s. 121)",
+   "soru": {
+    "soru": "Biletini aldın, bavulun hazır. Tatile gideceğinden hiç şüphen yok. Hangisi uygun?",
+    "secenekler": [
+     "I will definitely go.",
+     "I may go.",
+     "I won't go."
+    ],
+    "dogru": 0,
+    "ipucu": "Bilet de bavul da hazır. “Belki” der misin?",
+    "aciklama": "{{definitely}}: kesinlikle. (s. 121; örnek bizim)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "I hope so.",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 52) scale(1)'><g transform='translate(0 0) scale(1.3)'><circle r='17' fill='#f0c79a' stroke='#1b2340' stroke-width='1.6'/><circle cx='-6' cy='-3' r='2.4' fill='#1b2340'/><circle cx='6' cy='-3' r='2.4' fill='#1b2340'/><path d='M-7,5 Q0,12 7,5' stroke='#1b2340' stroke-width='2.4' fill='none' stroke-linecap='round'/><path d='M-20,36 Q-20,18 0,18 Q20,18 20,36 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1.6'/></g></g><text x='60' y='110' text-anchor='middle' fill='#ffd166' font-size='13' font-weight='700'>umarım</text></svg>",
+   "aciklama": "Umarım öyle olur. İstediğin bir tahmine verdiğin cevap.",
+   "ek": "{{I hope not.}} Umarım olmaz. İstemediğin tahminde bunu söyle.",
+   "akilda": "umarım öyle olur",
+   "ornek": "I hope so. What about you?",
+   "ornekTr": "Umarım. Ya sen? (s. 133)",
+   "soru": {
+    "soru": "{{Will it be sunny at the weekend?}} Havanın güneşli olmasını istiyorsun. Ne dersin?",
+    "secenekler": [
+     "I hope not.",
+     "I hope so.",
+     "I don't think so."
+    ],
+    "dogru": 1,
+    "ipucu": "Bunun olmasını istiyorsun.",
+    "aciklama": "{{I hope so.}} Umarım öyle olur. (s. 131; örnek bizim)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "kelimeler": [
+  {
+   "en": "adopt a pet",
+   "tr": "hayvan sahiplenmek"
+  },
+  {
+   "en": "get married",
+   "tr": "evlenmek"
+  },
+  {
+   "en": "disaster",
+   "tr": "afet"
+  },
+  {
+   "en": "spaceship",
+   "tr": "uzay gemisi"
+  },
+  {
+   "en": "disappear",
+   "tr": "yok olmak"
+  }
+ ],
+ "cumleler": [
+  {
+   "en": "People will find water on the other planets.",
+   "tr": "İnsanlar öteki gezegenlerde su bulacak. (s. 123)"
+  },
+  {
+   "en": "Will you go to a university?",
+   "tr": "Üniversiteye gidecek misin? (s. 120)"
+  },
+  {
+   "en": "I may move to a big city.",
+   "tr": "Büyük bir şehre taşınabilirim. (s. 121; kısaltıldı)"
+  },
+  {
+   "en": "I'll definitely go to a university.",
+   "tr": "Kesinlikle üniversiteye gideceğim. (s. 121; kısaltıldı)"
+  },
+  {
+   "en": "Everybody will have robots.",
+   "tr": "Herkesin robotları olacak. (s. 123)"
+  }
+ ],
+ "akildaKalsin": [
+  "{{will}} + yalın fiil: -ecek, -acak.",
+  "{{won't}}: olmayacak, yapmayacak.",
+  "{{may}}: belki.",
+  "{{probably}} muhtemelen · {{definitely}} kesinlikle.",
+  "{{I hope so}} umarım olur · {{I hope not}} umarım olmaz."
+ ],
+ "sorular": [
+  {
+   "soru": "Dinle. Hangi kelimeyi duydun?",
+   "secenekler": [
+    "want",
+    "won't",
+    "went"
+   ],
+   "dogru": 1,
+   "ipucu": "Ortadaki sesi dinle: uzun mu, kısa mı?",
+   "aciklama": "Duyduğun kelime {{won't}}: olmayacak.",
+   "kavram": "won't",
+   "dinle": "won't"
+  },
+  {
+   "soru": "Dinle. Hangi cümleyi duydun?",
+   "secenekler": [
+    "Robots will cook for us.",
+    "Robots won't cook for us.",
+    "Robots may cook for us."
+   ],
+   "dogru": 0,
+   "ipucu": "{{Robots}} kelimesinden hemen sonrasını dinle.",
+   "aciklama": "Duyduğun cümle {{Robots will cook for us.}} Robotlar bizim için yemek pişirecek. (cümle bizim)",
+   "kavram": "will",
+   "dinle": "Robots will cook for us."
+  },
+  {
+   "soru": "{{I'm not sure, but I ____ visit my aunt tomorrow.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "won't",
+    "definitely",
+    "may"
+   ],
+   "dogru": 2,
+   "ipucu": "{{I'm not sure}}, emin değilim demek.",
+   "aciklama": "Emin değil: {{may}}. (s. 121; cümle bizim)",
+   "kavram": "may"
+  },
+  {
+   "soru": "{{She practises every day. She will ____ win. I'm 100% sure!}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "definitely",
+    "probably",
+    "may"
+   ],
+   "dogru": 0,
+   "ipucu": "Son cümle ne kadar emin olduğunu söylüyor.",
+   "aciklama": "Yüzde yüz emin: {{definitely}}. (s. 121; cümle bizim)",
+   "kavram": "definitely"
+  },
+  {
+   "soru": "{{In 2100, people ____ live under the sea. They will have glass houses there.}} Boşluğa hangisi gelir?",
+   "secenekler": [
+    "won't",
+    "will",
+    "are"
+   ],
+   "dogru": 1,
+   "ipucu": "İkinci cümle denizin altındaki evleri anlatıyor.",
+   "aciklama": "Yaşayacaklar: {{will live}}. (s. 123; cümle bizim)",
+   "kavram": "will"
+  },
+  {
+   "soru": "{{Will there be a big storm? ____ I want to play outside.}} Cevap için hangisi gelir?",
+   "secenekler": [
+    "I hope so.",
+    "Definitely.",
+    "I hope not."
+   ],
+   "dogru": 2,
+   "ipucu": "{{storm}}, fırtına demek. Dışarıda oynamak isteyen kişi bunu ister mi?",
+   "aciklama": "Fırtına olmasını istemiyor: {{I hope not.}} (s. 131; cümle bizim)",
+   "kavram": "I hope so."
+  },
+  {
+   "soru": "Yazar hangi tahminden emin değil?",
+   "secenekler": [
+    "uçan arabalar",
+    "Ay'daki okullar",
+    "robot arkadaşlar"
+   ],
+   "dogru": 1,
+   "ipucu": "{{will}} emin olunan tahmini söyler. Farklı kelimeyi bul.",
+   "aciklama": "{{Schools may be on the Moon.}} Okullar Ay'da olabilir, kesin değil. (metin bizim)",
+   "kavram": "may",
+   "metinBaslik": "The Year 2080",
+   "metin": [
+    "{{Cars will fly over the houses.}}",
+    "{{Schools may be on the Moon.}}",
+    "{{Everybody will have a robot friend.}}",
+    "{{People won't use paper money.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "Emin olunmayan durumlarda hangi kelimeyi kullanıyorduk? Onu ara.",
+   "serit": "Kesin söylenmeyen tahmin",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? “Belki” denilen tahmini istiyor.",
+     "Anahtar kelime: {{may}}, olabilir.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Yazar bunu kesin mi söylüyor?"
+    ]
+   }
+  },
+  {
+   "soru": "Kerem bugün hangisini yapmayacak?",
+   "secenekler": [
+    "futbol oynamak",
+    "kütüphaneye gitmek",
+    "projesini bitirmek"
+   ],
+   "dogru": 0,
+   "ipucu": "Üç iş olumlu, biri olumsuz yazılmış.",
+   "aciklama": "{{He won't play football today.}} Bugün futbol oynamayacak. (metin bizim)",
+   "kavram": "won't",
+   "metinBaslik": "Kerem's Afternoon",
+   "metin": [
+    "{{Kerem will go to the library at four.}}",
+    "{{He won't play football today.}}",
+    "{{He will finish his project.}}",
+    "{{Then, he will call his sister.}}"
+   ],
+   "kanit": [
+    1
+   ],
+   "kanitIpucu": "{{won't}} geçen cümleyi ara.",
+   "serit": "Kerem'in bugün yapmayacağı iş",
+   "yardim": {
+    "adimlar": [
+     "Soru ne istiyor? Yapacağı işi değil, yapmayacağını istiyor.",
+     "Anahtar kelime: {{won't}}, -mayacak.",
+     "Kanıt: Bu kelimenin geçtiği cümleyi bul.",
+     "Şıkları ele: Her şık için sor: Metin bunu {{will}} ile mi, {{won't}} ile mi söylüyor?"
+    ]
+   }
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Will you …?": {
+    "ek": "Kısa cevap: {{Yes, I will.}} {{No, I won't.}}",
+    "ornekTr": "Üniversiteye gidecek misin?",
+    "ara": {
+     "yer": "a",
+     "soru": "Geleceği soran cümle hangisi? Dokun.",
+     "cumle": "{Did you see the new film?} {+Will you watch the match tonight?} {Are you reading a book?}"
+    }
+   },
+   "will": {
+    "ornekTr": "İnsanlar öteki gezegenlerde su bulacak."
+   },
+   "won't": {
+    "ornekTr": "Yemek yemeyeceğiz, haplarla besleneceğiz.",
+    "ara": {
+     "yer": "a",
+     "soru": "Bugün gelmeyecek olan kim? Dokun.",
+     "cumle": "{Nil} will come at three, {+Arda} won't come today, and {Selin} will come after lunch."
+    }
+   },
+   "may": {
+    "ornekTr": "Büyük bir şehre taşınabilirim, evlenip çocuk sahibi de olabilirim.",
+    "ara": {
+     "yer": "a",
+     "soru": "Emin olmayan kim? Dokun.",
+     "cumle": "{Ali} will go to Izmir, {+Ece} may go to Izmir, and {Mert} won't go anywhere."
+    }
+   },
+   "probably": {
+    "ornekTr": "Muhtemelen iyi arkadaşların, bir ailen ve uzun bir hayatın olacak."
+   },
+   "definitely": {
+    "ornekTr": "Kesinlikle üniversiteye gideceğim ve diploma alacağım."
+   },
+   "I hope so.": {
+    "ornekTr": "Umarım. Ya sen?"
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "{{won't}}: {olmayacak, yapmayacak|olacak, yapacak}."
+   },
+   {
+    "i": 2,
+    "c": "{{may}}: {belki|kesinlikle}."
+   }
+  ]
+ }
+}

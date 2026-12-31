@@ -1,0 +1,400 @@
+{
+ "kod": "ing2",
+ "ders": "İngilizce (MEB)",
+ "sinif": "7. Sınıf",
+ "donem": "2. Dönem",
+ "gorunum": "hizli",
+ "dil": "en",
+ "okuPilot": true,
+ "kaynak": "7. Sınıf İngilizce Ders Kitabı (Bilim Kültür Yayınları)",
+ "tema": {
+  "ad": "ing",
+  "desen": "balon",
+  "font": "Fredoka:wght@400;500;600;700"
+ },
+ "bot": {
+  "ad": "Polly",
+  "dugme": "Polly'ye sor",
+  "svg": "<svg viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Polly'><circle cx='32' cy='32' r='32' fill='#1d6fa3'/><path d='M22 52 q-6 8 -2 10 q4 -2 8 -8z' fill='#f2c14e'/><path d='M27 53 q-2 9 2 10 q3 -3 3 -10z' fill='#ff7a33'/><ellipse cx='32' cy='38' rx='14' ry='17' fill='#3cc47c'/><path d='M22 34 q-6 10 4 18 q4 -10 -4 -18z' fill='#2a9a5e'/><ellipse cx='34' cy='42' rx='8' ry='10' fill='#bff0cf'/><circle cx='33' cy='22' r='12' fill='#ff5a4e'/><path d='M27 11 q2 -7 7 -6 q-2 3 -1 6z' fill='#f2c14e'/><path d='M32 10 q5 -6 9 -3 q-4 2 -5 5z' fill='#ff7a33'/><circle cx='29' cy='21' r='5' fill='#fff'/><circle cx='30' cy='21' r='2.6' fill='#1b2340'/><circle cx='31' cy='20' r='.9' fill='#fff'/><path d='M38 18 q10 2 8 12 q-3 -4 -8 -4z' fill='#f2c14e'/><path d='M38 26 q4 0 8 4 q-5 1 -8 -1z' fill='#d9a21f'/><path d='M14 30 h8 M14 30 q-4 -3 -2 -7 M14 30 q-4 3 -2 7' stroke='#f5f6fa' stroke-width='2' stroke-linecap='round' fill='none' opacity='.8'/></svg>",
+  "karsilama": "Hello! Ben Polly, İngilizce robotuyum. Şu an \"{konu}\" konusundayız. Bir kelimenin anlamını ya da bir cümleyi sorabilirsin.",
+  "oneriler": [
+   "Bu kelimeyle bir cümle kur",
+   "Bu cümle Türkçede ne demek?",
+   "Bana kolay bir soru sor",
+   "Bu konudaki önemli kelimeler neler?"
+  ],
+  "ekTalimat": "Bu bir İngilizce dersi. Açıklamaları Türkçe yap; İngilizce kelime ve cümleleri İngilizce yaz ve hemen yanına parantez içinde Türkçe anlamını ekle. Örnek cümleler kısa olsun ve kitaptaki kelimeleri kullansın. Öğrenci İngilizce yazarsa küçük hatalarını nazikçe düzelt ve doğru hâlini göster."
+ },
+ "uniteler": [
+  {
+   "ad": "Unit 6: Celebrations",
+   "no": 6,
+   "konular": [
+    {
+     "id": "u6k1",
+     "baslik": "Parti Hazırlığı (arrange, decorate, wrap …)",
+     "sayfalar": "s. 100, 101, 103, 105, 106, 108, 109, 115, 116, 190",
+     "kaynakSayfalar": [
+      [
+       100,
+       100
+      ],
+      [
+       101,
+       101
+      ],
+      [
+       103,
+       103
+      ],
+      [
+       105,
+       105
+      ],
+      [
+       106,
+       106
+      ],
+      [
+       108,
+       108
+      ],
+      [
+       109,
+       109
+      ],
+      [
+       115,
+       115
+      ],
+      [
+       116,
+       116
+      ],
+      [
+       190,
+       190
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u6k2",
+     "baslik": "Sırayla Plan Yapma (First, Then, Finally; should)",
+     "sayfalar": "s. 102, 103, 109, 110, 111, 112, 113, 115, 116",
+     "kaynakSayfalar": [
+      [
+       102,
+       102
+      ],
+      [
+       103,
+       103
+      ],
+      [
+       109,
+       109
+      ],
+      [
+       110,
+       110
+      ],
+      [
+       111,
+       111
+      ],
+      [
+       112,
+       112
+      ],
+      [
+       113,
+       113
+      ],
+      [
+       115,
+       115
+      ],
+      [
+       116,
+       116
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u6k3",
+     "baslik": "Teklif ve Miktar (Would you like …?, a few, a little)",
+     "sayfalar": "s. 101, 103, 104, 107, 110, 112, 113, 115, 116, 190",
+     "kaynakSayfalar": [
+      [
+       101,
+       101
+      ],
+      [
+       103,
+       103
+      ],
+      [
+       104,
+       104
+      ],
+      [
+       107,
+       107
+      ],
+      [
+       110,
+       110
+      ],
+      [
+       112,
+       112
+      ],
+      [
+       113,
+       113
+      ],
+      [
+       115,
+       115
+      ],
+      [
+       116,
+       116
+      ],
+      [
+       190,
+       190
+      ]
+     ],
+     "hazir": true
+    }
+   ]
+  },
+  {
+   "ad": "Unit 7: Dreams",
+   "no": 7,
+   "konular": [
+    {
+     "id": "u7k1",
+     "baslik": "Hayaller ve Tahminler (career, guess, predict …)",
+     "sayfalar": "s. 118, 119, 121, 124, 126, 127, 131, 133, 190",
+     "kaynakSayfalar": [
+      [
+       118,
+       118
+      ],
+      [
+       119,
+       119
+      ],
+      [
+       121,
+       121
+      ],
+      [
+       124,
+       124
+      ],
+      [
+       126,
+       126
+      ],
+      [
+       127,
+       127
+      ],
+      [
+       131,
+       131
+      ],
+      [
+       133,
+       133
+      ],
+      [
+       190,
+       190
+      ]
+     ],
+     "hazir": true
+    },
+    {
+     "id": "u7k2",
+     "baslik": "Geleceği Tahmin Etme (will, won't, may)",
+     "sayfalar": "s. 120, 121, 122, 123, 125, 126, 131, 132, 133, 134",
+     "kaynakSayfalar": [
+      [
+       120,
+       120
+      ],
+      [
+       121,
+       121
+      ],
+      [
+       122,
+       122
+      ],
+      [
+       123,
+       123
+      ],
+      [
+       125,
+       125
+      ],
+      [
+       126,
+       126
+      ],
+      [
+       131,
+       131
+      ],
+      [
+       132,
+       132
+      ],
+      [
+       133,
+       133
+      ],
+      [
+       134,
+       134
+      ]
+     ],
+     "hazir": true
+    }
+   ]
+  },
+  {
+   "ad": "Unit 8: Public Buildings",
+   "no": 8,
+   "konular": [
+    {
+     "id": "u8k1",
+     "baslik": "Binalar 1: Alışveriş ve Eğlence",
+     "sayfalar": "s. 135–152",
+     "kaynakSayfalar": [
+      [
+       135,
+       152
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u8k2",
+     "baslik": "Binalar 2: Resmî Yerler ve Sağlık",
+     "sayfalar": "s. 135–152",
+     "kaynakSayfalar": [
+      [
+       135,
+       152
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u8k3",
+     "baslik": "Neden Gittin? (to buy …, because …)",
+     "sayfalar": "s. 135–152",
+     "kaynakSayfalar": [
+      [
+       135,
+       152
+      ]
+     ],
+     "hazir": false
+    }
+   ]
+  },
+  {
+   "ad": "Unit 9: Environment",
+   "no": 9,
+   "konular": [
+    {
+     "id": "u9k1",
+     "baslik": "Çevre Kelimeleri (pollution, recycle …)",
+     "sayfalar": "s. 153–170",
+     "kaynakSayfalar": [
+      [
+       153,
+       170
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u9k2",
+     "baslik": "Kurallar ve Nedenleri (should, must, have to)",
+     "sayfalar": "s. 153–170",
+     "kaynakSayfalar": [
+      [
+       153,
+       170
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u9k3",
+     "baslik": "Süreç Anlatma: Ağaç Dikme, Geri Dönüşüm",
+     "sayfalar": "s. 153–170",
+     "kaynakSayfalar": [
+      [
+       153,
+       170
+      ]
+     ],
+     "hazir": false
+    }
+   ]
+  },
+  {
+   "ad": "Unit 10: Planets",
+   "no": 10,
+   "konular": [
+    {
+     "id": "u10k1",
+     "baslik": "Uzay Kelimeleri (orbit, satellite, galaxy …)",
+     "sayfalar": "s. 171–188",
+     "kaynakSayfalar": [
+      [
+       171,
+       188
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u10k2",
+     "baslik": "Gezegenleri Karşılaştırma (bigger than …)",
+     "sayfalar": "s. 171–188",
+     "kaynakSayfalar": [
+      [
+       171,
+       188
+      ]
+     ],
+     "hazir": false
+    },
+    {
+     "id": "u10k3",
+     "baslik": "Uzay Keşifleri: Geçmişi Sorma ve Anlatma",
+     "sayfalar": "s. 171–188",
+     "kaynakSayfalar": [
+      [
+       171,
+       188
+      ]
+     ],
+     "hazir": false
+    }
+   ]
+  }
+ ]
+}
