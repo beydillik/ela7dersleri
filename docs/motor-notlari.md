@@ -174,3 +174,9 @@ Kemal taslakta Fen u3k1 testini denedi: son 2 soru (metinli) hâlâ "sorunun kal
 - Kayıt aynı yerde (`k.meb[id]`), Yanlış Defteri ve kazanım halkası çalışır. "Bu soru senden ne istiyor?" şıklarında aynı kazanımın MEB notu kullanılmaz (aynı işi anlatır, iki doğru şık olurdu).
 - Matematikteki iki ek soru (`ek: True`, MEB listesinin içinde) ayrı bir şeydir; ona dokunulmadı.
 - tr1 d1y2: 6 ek + 3 benzer. Biçim öğretmenin belgesinden, metinler bizim (kopya yok). Kitaptaki "sevgi (hoşlanma)" = sevilen kişinin isteği (s. 99); övgü değil. "Karşılaştırma" da sayılabilecek sayı cümlesi kurma.
+
+## Yazılıya Hazırlık · Sosyal Bilgiler 2. yazılı, Senaryo 1 (1 Ocak 2027; skill'e taşınacak)
+- `sos1` d1y2 (`#yazili2`, 12 Ocak 2027): 7.2.1 ×1, 7.2.2 ×2, 7.3.1 ×2, 7.3.2 ×1. MEB'in 10 sorusundan 4–10 (7 soru) + 2 ek soru (Ek 1 İstanbul'un Fethi s. 97, 101; Ek 2 yenilik ve nedeni s. 126–128), 6 benzer, 7 Pusula'nın cevabı, 1 prova. ★★★ 4, 5, 7, 9, 10 · ★★ 6, 8, Ek 1, Ek 2.
+- "Devşirme" ders kitabında geçmiyor (yalnız Enderun, s. 142); bilgi MEB çözümünden. İskânın amacı "kalıcı olmak" diye öğretilmez: sorunun kendisi bunu söylüyor; "Türk nüfusunu artırmak, güvenlik".
+- Kuruluş + iş sorusunda sıra anahtarı kuruluş adlarıyla ayrılır (`SIRA("2. çalışma", IS, KUR, IS)`): tek kuruluşun iki işi iki kuruluş sayılmaz.
+- Animasyon `araclar/izle/sos1/d1y2.py`: 10 bölüm, sahne içi robot **Pusula**. Gemi, saray, sur, matbaa, fabrika, tezgâh çizimleri orada.
