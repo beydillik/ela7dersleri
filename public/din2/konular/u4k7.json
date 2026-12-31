@@ -1,0 +1,216 @@
+{
+ "id": "u4k7",
+ "unite": "4. Ünite: Peygamber Olarak Hz. Muhammed",
+ "baslik": "Bedir'den Mekke'nin Fethine",
+ "sayfalar": "s. 143, 144",
+ "giris": "Mekkeli müşrikler, Medine'deki Müslümanların peşini bırakmadı. Bu konuda Bedir'den Mekke'nin Fethi'ne kadar olanları öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Bedir Savaşı",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,92 H120 V98 Q120,120 98,120 H22 Q0,120 0,98 Z' fill='#6e5a3a'/><g transform='translate(34 74) scale(1)'><circle r='19' fill='#2f8f5b' stroke='#fff' stroke-width='2.4'/><text x='0' y='5' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>305</text></g><g transform='translate(84 70) scale(1)'><circle r='24' fill='#a3343c' stroke='#fff' stroke-width='2.4'/><text x='0' y='5' text-anchor='middle' fill='#fff' font-size='14' font-weight='700'>1000</text></g><text x='60' y='32' text-anchor='middle' fill='#ffd166' font-size='20' font-weight='700'>624</text></svg>",
+   "aciklama": "Bedir Savaşı, Mekkeli müşriklerle yapılan ilk savaştır. 624 yılında oldu.",
+   "ek": "Müşrikler bin kişiydi, Müslümanlar 305 kişi. Savaşı Müslümanlar kazandı.",
+   "akilda": "624, ilk savaş",
+   "soru": {
+    "soru": "Bedir Savaşı'nı kim kazandı?",
+    "secenekler": [
+     "Mekkeli müşrikler",
+     "Hiç kimse",
+     "Müslümanlar"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Bedir'de müşrikler ağır bir yenilgi almıştır. (s. 143)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Uhud Savaşı",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,92 H120 V98 Q120,120 98,120 H22 Q0,120 0,98 Z' fill='#6e5a3a'/><g transform='translate(46 98) scale(1)'><path d='M-46.0,0 Q-28.52,-19.720000000000002 -18.400000000000002,-35.96 L-11.04,-42.92 Q-3.68,-58 4.6000000000000005,-55.099999999999994 Q13.799999999999999,-46.400000000000006 19.32,-31.900000000000002 Q32.199999999999996,-16.240000000000002 46.0,0 Z' fill='#a9855a' stroke='#1b2340' stroke-width='1.6'/><path d='M-23.0,-17.4 l5.52,-5.800000000000001 l4.6000000000000005,3.48 M13.799999999999999,-17.4 l4.6000000000000005,-6.96 l5.52,5.800000000000001 M-0.92,-11.600000000000001 l4.6000000000000005,-4.64 l4.6000000000000005,4.0600000000000005' stroke='#7c5c38' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(92 100) scale(1)'><path d='M-23.0,0 Q-12.88,-24.48 0,-24 Q13.799999999999999,-23.52 23.0,0 Z' fill='#b98f5a' stroke='#1b2340' stroke-width='1.5'/><path d='M-9.200000000000001,-8.399999999999999 l10,-6 l9,5 M3.68,-13.200000000000001 l9,-5 l9,6' stroke='#7c5c38' stroke-width='2.2' fill='none' stroke-linecap='round'/></g><circle cx='84' cy='76' r='4' fill='#2f8f5b' stroke='#1b2340' stroke-width='2'/><circle cx='93' cy='74' r='4' fill='#2f8f5b' stroke='#1b2340' stroke-width='2'/><circle cx='102' cy='77' r='4' fill='#2f8f5b' stroke='#1b2340' stroke-width='2'/><text x='60' y='30' text-anchor='middle' fill='#ffd166' font-size='20' font-weight='700'>625</text></svg>",
+   "aciklama": "Uhud Savaşı 625 yılında oldu. Müşrikler, Bedir'in intikamını almak istiyordu.",
+   "ek": "Ayneyn Tepesi'ndeki okçulardan bazıları yerini bırakınca savaşın gidişi değişti. Hz. Hamza bu savaşta şehit oldu.",
+   "akilda": "625, okçular, Hz. Hamza",
+   "soru": {
+    "soru": "Hz. Hamza hangi savaşta şehit oldu?",
+    "secenekler": [
+     "Uhud Savaşı'nda",
+     "Bedir Savaşı'nda",
+     "Hendek Savaşı'nda"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Hz. Hamza, Uhud Savaşı'nda şehit olmuştur. (s. 143)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "Hendek Savaşı",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,92 H120 V98 Q120,120 98,120 H22 Q0,120 0,98 Z' fill='#6e5a3a'/><path d='M18,62 Q60,36 102,62' fill='none' stroke='#8a6a3c' stroke-width='22' stroke-linecap='round'/><path d='M18,62 Q60,36 102,62' fill='none' stroke='#4a3420' stroke-width='13' stroke-linecap='round'/><path d='M18,62 Q60,36 102,62' fill='none' stroke='#6b4a2b' stroke-width='3' stroke-dasharray='8 9'/><g transform='translate(46 104) scale(0.75)'><rect x='-26' y='-40' width='52' height='40' fill='#f4ecd4' stroke='#1b2340' stroke-width='1.3'/><path d='M-28,-40 V-46 H-20 V-42 H-12 V-46 H-4 V-42 H4 V-46 H12 V-42 H20 V-46 H28 V-40 Z' fill='#f4ecd4' stroke='#1b2340' stroke-width='1.1'/><path d='M-7,0 V-17 Q0,-25 7,-17 V0 Z' fill='#6b4a2b' stroke='#1b2340' stroke-width='.8'/><rect x='-20' y='-31' width='9' height='10' rx='1' fill='#5d6f94' stroke='#1b2340' stroke-width='.8'/><rect x='11' y='-31' width='9' height='10' rx='1' fill='#5d6f94' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(82 104) scale(0.75)'><rect x='-26' y='-40' width='52' height='40' fill='#e8cfa0' stroke='#1b2340' stroke-width='1.3'/><path d='M-28,-40 V-46 H-20 V-42 H-12 V-46 H-4 V-42 H4 V-46 H12 V-42 H20 V-46 H28 V-40 Z' fill='#e8cfa0' stroke='#1b2340' stroke-width='1.1'/><path d='M-7,0 V-17 Q0,-25 7,-17 V0 Z' fill='#6b4a2b' stroke='#1b2340' stroke-width='.8'/><rect x='-20' y='-31' width='9' height='10' rx='1' fill='#5d6f94' stroke='#1b2340' stroke-width='.8'/><rect x='11' y='-31' width='9' height='10' rx='1' fill='#5d6f94' stroke='#1b2340' stroke-width='.8'/></g><text x='60' y='28' text-anchor='middle' fill='#ffd166' font-size='20' font-weight='700'>627</text></svg>",
+   "aciklama": "Hendek Savaşı 627 yılında oldu. Medine'nin kuzeyine hendek, yani uzun ve derin bir çukur kazıldı.",
+   "ek": "Bu fikri Selman Farisi verdi. Müşrikler şehri kuşattı, yani çevresini sardı. Yirmi gün kadar sonra geri çekildiler.",
+   "akilda": "627, savunma savaşı",
+   "soru": {
+    "soru": "Hendek Savaşı'ndaki kuşatma ne kadar sürdü?",
+    "secenekler": [
+     "Üç yıl kadar",
+     "Yirmi gün kadar",
+     "Yedi ay kadar"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Kuşatma yirmi gün kadar sürmüştür. (s. 143)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Hudeybiye Antlaşması",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 100) scale(2)'><rect x='-11' y='-30' width='22' height='30' fill='#f3dfb0' stroke='#1b2340'/><rect x='-14' y='-34' width='28' height='6' rx='3' fill='#c98f4a' stroke='#1b2340' stroke-width='.8'/><rect x='-14' y='-3' width='28' height='6' rx='3' fill='#c98f4a' stroke='#1b2340' stroke-width='.8'/><path d='M-6,-22 H6 M-6,-16 H6 M-6,-10 H2' stroke='#8a5a2e' stroke-width='1.8'/></g><text x='60' y='26' text-anchor='middle' fill='#ffd166' font-size='20' font-weight='700'>628</text></svg>",
+   "aciklama": "Hudeybiye Antlaşması, 628 yılında Müslümanlarla Mekkeliler arasında yapıldı.",
+   "ek": "Müslümanlar o yıl Mekke'ye girmeden dönecek, ertesi yıl umre için gelebilecekti. Bu antlaşmadan sonra İslam hızla yayıldı.",
+   "akilda": "628, Mekkelilerle antlaşma",
+   "soru": {
+    "soru": "Hudeybiye Antlaşması'ndan sonra ne oldu?",
+    "secenekler": [
+     "İslam hızla yayıldı",
+     "Boykot başladı",
+     "Müslümanlar Habeşistan'a gitti"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Antlaşmadan sonra İslamiyet, Arap Yarımadası'nda hızla yayılmıştır. (s. 144)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Mekke'nin Fethi",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 62) scale(1)'><path d='M44.0,0.0 L56.0,0.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M41.3,15.0 L52.6,19.2' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M33.7,28.3 L42.9,36.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M22.0,38.1 L28.0,48.5' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M7.6,43.3 L9.7,55.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-7.6,43.3 L-9.7,55.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-22.0,38.1 L-28.0,48.5' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-33.7,28.3 L-42.9,36.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-41.3,15.0 L-52.6,19.2' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-44.0,0.0 L-56.0,0.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-41.3,-15.0 L-52.6,-19.2' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-33.7,-28.3 L-42.9,-36.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-22.0,-38.1 L-28.0,-48.5' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-7.6,-43.3 L-9.7,-55.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M7.6,-43.3 L9.7,-55.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M22.0,-38.1 L28.0,-48.5' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M33.7,-28.3 L42.9,-36.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M41.3,-15.0 L52.6,-19.2' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/></g><g transform='translate(60 96) scale(1.05)'><path d='M-34,0 V-58 H20 L34,-66 V-10 L20,0 Z' fill='#14161f' stroke='#aab4d4' stroke-width='1.6'/><path d='M20,0 V-58 L34,-66 V-10 Z' fill='#262a3a'/><path d='M-34,-48 H20 L34,-56 V-48 L20,-40 H-34 Z' fill='#d4a72c'/><rect x='-2' y='-32' width='13' height='28' fill='#d4a72c'/></g></svg>",
+   "aciklama": "Müşrikler antlaşmayı bozunca Hz. Muhammed on bin kişiyle Mekke'ye yürüdü. Mekke 630 yılında fethedildi.",
+   "ek": "Ciddi bir direniş olmadı. Hz. Muhammed, Müslümanlara düşmanlık yapan Mekkelileri affetti. Kâbe putlardan temizlendi.",
+   "akilda": "630, af",
+   "soru": {
+    "soru": "Mekke'nin Fethi'nden sonra Kâbe'de ne yapıldı?",
+    "secenekler": [
+     "Yeni bir çarşı kuruldu",
+     "Putlar temizlendi",
+     "Antlaşma imzalandı"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Kâbe ve çevresi putlardan temizlenmiştir. (s. 144)"
+   },
+   "renk": "#d9822b"
+  }
+ ],
+ "biliyorMusun": [
+  "Hudeybiye'de Kureyşliler, elçi olarak gelen Hz. Osman'a Kâbe'yi tavaf edebileceğini söyledi. Ama öteki Müslümanlara izin vermediler. Hz. Osman bu teklifi reddetti. (s. 144)"
+ ],
+ "akildaKalsin": [
+  "Bedir, Mekkeli müşriklerle yapılan ilk savaştır.",
+  "Uhud'da bazı okçular yerini bırakınca savaşın gidişi değişti.",
+  "Hendek Savaşı'nda Medine'nin kuzeyine hendek kazıldı.",
+  "Hudeybiye Antlaşması'ndan sonra İslam hızla yayıldı.",
+  "Mekke, 630 yılında fethedildi.",
+  "Hz. Muhammed, Mekkelileri affetti."
+ ],
+ "sorular": [
+  {
+   "soru": "Müşriklerin üç bin kişiyle Uhud'a gelmesinin sebebi neydi?",
+   "secenekler": [
+    "Bedir'in intikamını almak",
+    "Umre yapmak",
+    "Kaybolan kervanı aramak"
+   ],
+   "dogru": 0,
+   "ipucu": "Müşrikler bir yıl önce ne yaşamıştı?",
+   "aciklama": "Müşrikler, Bedir yenilgisinin intikamını almak istiyordu. (s. 143)",
+   "kavram": "Uhud Savaşı"
+  },
+  {
+   "soru": "Uhud'da okçulardan bazılarının yaptığı hatadan hangi ders çıkar?",
+   "secenekler": [
+    "Tepeler savaşta işe yaramaz",
+    "Verilen görevi bırakmamak gerekir",
+    "Kalabalık olan her zaman kazanır"
+   ],
+   "dogru": 1,
+   "ipucu": "Okçular neye uymadı?",
+   "aciklama": "Okçulardan bazıları talimata uymayıp yerini terk edince savaşın seyri değişmiştir. (s. 143)",
+   "kavram": "Uhud Savaşı"
+  },
+  {
+   "soru": "Hz. Muhammed, Medine'yi savunurken Selman Farisi'nin fikrini uyguladı. Bu davranış neyi gösterir?",
+   "secenekler": [
+    "Savaşmayı çok istediğini",
+    "Medine'den ayrılacağını",
+    "Danışmaya önem verdiğini"
+   ],
+   "dogru": 2,
+   "ipucu": "Karar vermeden önce arkadaşlarıyla ne yaptı?",
+   "aciklama": "Hz. Muhammed, istişareler, yani danışmalar sonucunda bu tavsiyeye uymuştur. (s. 143)",
+   "kavram": "Hendek Savaşı"
+  },
+  {
+   "soru": "Hudeybiye Antlaşması'na göre Müslümanlar ertesi yıl Mekke'de ne kadar kalabilecekti?",
+   "secenekler": [
+    "Üç gün",
+    "On yıl",
+    "Yirmi gün"
+   ],
+   "dogru": 0,
+   "ipucu": "On yıl, antlaşmanın süresiydi. Umre içinse çok daha kısa bir süre verildi.",
+   "aciklama": "Müslümanlar bir sonraki yıl umre için Mekke'de üç gün kalabilecekti. (s. 144)",
+   "kavram": "Hudeybiye Antlaşması"
+  },
+  {
+   "soru": "Hudeybiye Antlaşması ilk bakışta Müslümanların zararına görünüyordu. Neden sonunda yararlı oldu?",
+   "secenekler": [
+    "Müslümanlar o yıl umre yaptığı için",
+    "Kureyşliler Müslümanların gücünü tanıdığı için",
+    "Savaşlar bir daha hiç olmadığı için"
+   ],
+   "dogru": 1,
+   "ipucu": "Biriyle antlaşma yapmak, onu nasıl gördüğünü gösterir?",
+   "aciklama": "Antlaşma, Kureyşlilerin Müslümanların gücünü tanıdığını gösterir. (s. 144)",
+   "kavram": "Hudeybiye Antlaşması"
+  },
+  {
+   "soru": "Mekke'ye girerken Hz. Muhammed komutanlarından ne istedi?",
+   "secenekler": [
+    "Bütün evleri boşaltmalarını",
+    "Kaçanların peşinden gitmelerini",
+    "Mecbur kalmadıkça savaşmamalarını"
+   ],
+   "dogru": 2,
+   "ipucu": "Mekke fethedilirken ciddi bir direniş oldu mu?",
+   "aciklama": "Hz. Muhammed, mecbur kalmadıkça savaşmamalarını ve kaçanları bırakmalarını istemiştir. (s. 144)",
+   "kavram": "Mekke'nin Fethi"
+  },
+  {
+   "soru": "Hz. Muhammed, yıllarca Müslümanlara düşmanlık yapan Mekkelileri affetti. Bu, hangi özelliğini gösterir?",
+   "secenekler": [
+    "Merhametini",
+    "Zenginliğini",
+    "Aceleciliğini"
+   ],
+   "dogru": 0,
+   "ipucu": "Gücü varken ceza vermeyen kişi nasıldır?",
+   "aciklama": "Mekkelileri affetmesi bir merhamet örneğidir. (s. 144)",
+   "kavram": "Mekke'nin Fethi"
+  },
+  {
+   "soru": "Olayların doğru sırası hangisidir?",
+   "secenekler": [
+    "Bedir – Hendek – Uhud – Mekke'nin Fethi",
+    "Bedir – Uhud – Hendek – Mekke'nin Fethi",
+    "Hendek – Bedir – Uhud – Mekke'nin Fethi"
+   ],
+   "dogru": 1,
+   "ipucu": "Bedir'den bir yıl sonra hangi savaş oldu?",
+   "aciklama": "Bedir 624, Uhud 625, Hendek 627, Mekke'nin Fethi 630 yılındadır. (s. 143–144)",
+   "kavram": "Bedir Savaşı"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 5
+}

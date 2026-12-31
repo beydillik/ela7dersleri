@@ -1,0 +1,314 @@
+{
+ "id": "u4k9",
+ "unite": "4. Ünite: Peygamber Olarak Hz. Muhammed",
+ "baslik": "Bir Sure Öğreniyorum: Nasr Suresi",
+ "sayfalar": "s. 149, 150, 151, 152",
+ "giris": "Kur'an-ı Kerim'in kısa surelerinden birini tanıyacağız. Bu konuda Nasr suresinin adını, anlamını ve içindeki üç önemli kavramı öğreneceğiz.",
+ "kavramlar": [
+  {
+   "ad": "Nasr Suresi",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M60,40 Q38,26 16,34 V84 Q38,76 60,90 Q82,76 104,84 V34 Q82,26 60,40 Z' fill='#fff8e6' stroke='#c98f4a' stroke-width='3'/><path d='M60,40 V90' stroke='#c98f4a' stroke-width='2.5'/><g transform='translate(60 20) scale(1)'><path d='M7.0,0.0 L12.0,0.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M4.9,4.9 L8.5,8.5' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M0.0,7.0 L0.0,12.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-4.9,4.9 L-8.5,8.5' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-7.0,0.0 L-12.0,0.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-4.9,-4.9 L-8.5,-8.5' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-0.0,-7.0 L-0.0,-12.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M4.9,-4.9 L8.5,-8.5' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/></g><text x='60' y='109' text-anchor='middle' fill='#ffd166' font-size='16' font-weight='700'>Nasr</text></svg>",
+   "aciklama": "Nasr, “yardım etmek” demektir. Sure, adını ilk ayetinde geçen bu kelimeden alır.",
+   "ek": "Nasr suresi namazlarda Fatiha suresinden sonra okunur. Günlük hayatta da dua niyetiyle okunur.",
+   "akilda": "Nasr = yardım etmek",
+   "soru": {
+    "soru": "Nasr ne demektir?",
+    "secenekler": [
+     "Yardım etmek",
+     "Yolculuk etmek",
+     "Konuşma yapmak"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Nasr, “yardım etmek” anlamına gelir. (s. 149)"
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Fetih Müjdesi",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M0,92 H120 V98 Q120,120 98,120 H22 Q0,120 0,98 Z' fill='#6e5a3a'/><g transform='translate(60 100) scale(1.05)'><path d='M-34,0 V-58 H20 L34,-66 V-10 L20,0 Z' fill='#14161f' stroke='#aab4d4' stroke-width='1.6'/><path d='M20,0 V-58 L34,-66 V-10 Z' fill='#262a3a'/><path d='M-34,-48 H20 L34,-56 V-48 L20,-40 H-34 Z' fill='#d4a72c'/><rect x='-2' y='-32' width='13' height='28' fill='#d4a72c'/></g><g transform='translate(60 24) scale(1)'><path d='M12.0,0.0 L19.0,0.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M9.7,7.1 L15.4,11.2' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M3.7,11.4 L5.9,18.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-3.7,11.4 L-5.9,18.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-9.7,7.1 L-15.4,11.2' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-12.0,0.0 L-19.0,0.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-9.7,-7.1 L-15.4,-11.2' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-3.7,-11.4 L-5.9,-18.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M3.7,-11.4 L5.9,-18.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M9.7,-7.1 L15.4,-11.2' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/></g><circle cx='60' cy='24' r='8' fill='#ffd166'/></svg>",
+   "aciklama": "Nasr suresi, Mekke'nin Fethi'ni gerçekleşmeden önce müjdeledi.",
+   "ek": "Fetihten sonra insanlar akın akın, yani büyük gruplar hâlinde İslam'a girmeye başladı.",
+   "akilda": "Mekke'nin Fethi",
+   "soru": {
+    "soru": "Nasr suresi, Mekke'nin Fethi'ni ne zaman müjdeledi?",
+    "secenekler": [
+     "Fetihten yıllar sonra",
+     "Fetih gerçekleşmeden önce",
+     "Fetih günü"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Sure, fethi gerçekleşmeden önce müjdelemiştir. (s. 149)"
+   },
+   "renk": "#c0453f"
+  },
+  {
+   "ad": "Surenin Okunuşu",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M60,40 Q38,26 16,34 V84 Q38,76 60,90 Q82,76 104,84 V34 Q82,26 60,40 Z' fill='#fff8e6' stroke='#c98f4a' stroke-width='3'/><path d='M60,40 V90' stroke='#c98f4a' stroke-width='2.5'/><path d='M24,46 Q38,42 52,50 M24,56 Q38,52 52,60 M24,66 Q38,62 52,70 M68,50 Q82,42 96,46 M68,60 Q82,52 96,56 M68,70 Q82,62 96,66' stroke='#8a9ac0' stroke-width='2.6' fill='none' stroke-linecap='round'/><text x='60' y='109' text-anchor='middle' fill='#ffd166' font-size='15' font-weight='700'>3 ayet</text></svg>",
+   "aciklama": "Nasr suresi üç ayettir. Okunuşu besmeleyle başlar.",
+   "ek": "Doğru söyleyişi öğretmeninden ya da kitabının 150. sayfasındaki karekoddan dinle. Sonra sen de tekrar et.",
+   "akilda": "Üç ayet",
+   "formul": [
+    [
+     {
+      "t": "Bismillâhirraḥmânirraḥîm",
+      "r": "diger"
+     }
+    ],
+    [
+     {
+      "t": "1. İẕâcâe nasrullâhi velfetḥ",
+      "r": "kelime"
+     }
+    ],
+    [
+     {
+      "t": "2. Veraeytennâse yedḫulûne fîdînillâhi efvâcâ",
+      "r": "kelime"
+     }
+    ],
+    [
+     {
+      "t": "3. Fesebbiḥ biḥamdi rabbike vestağfirh / İnnehû kâne tevvâbâ",
+      "r": "kelime"
+     }
+    ]
+   ],
+   "soru": {
+    "soru": "Nasr suresi kaç ayettir?",
+    "secenekler": [
+     "Altı",
+     "Beş",
+     "Üç"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Nasr suresi üç ayettir. (s. 150)"
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Surenin Anlamı",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 74) scale(1.6)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#fff' stroke='#1b2340' stroke-width='1.2'/><path d='M-16,-27 H16 M-16,-21 H16 M-16,-15 H6' stroke='#2f9e6e' stroke-width='3' stroke-linecap='round'/></g><text x='60' y='104' text-anchor='middle' fill='#ffd166' font-size='12.5' font-weight='700'>Rabbine hamdet</text></svg>",
+   "aciklama": "“Allah'ın yardımı ve fetih (Mekke'nin Fethi) geldiğinde ve insanların Allah'ın dinine bölük bölük girdiğini gördüğünde Rabbine hamd ederek tespihte bulun ve O'ndan bağışlama dile. Çünkü O, tövbeleri çok kabul edendir.” (Nasr suresi, 1–3. ayetler)",
+   "ek": "Bölük bölük, grup grup demektir. Tövbe, insanın yaptığı hatadan pişman olup Allah'tan af dilemesidir.",
+   "akilda": "Hamt, tespih, bağışlanma dileme",
+   "soru": {
+    "soru": "Surenin son cümlesinde Allah'ın hangi özelliği söylenir?",
+    "secenekler": [
+     "Yağmuru yağdırması",
+     "Tövbeleri çok kabul etmesi",
+     "Her şeyi duyması"
+    ],
+    "dogru": 1,
+    "ipucu": "Anlamın “Çünkü O…” diye başlayan cümlesini hatırla.",
+    "aciklama": "Sure, “Çünkü O, tövbeleri çok kabul edendir.” diye biter. (s. 150)"
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Tespih",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 58) scale(1)'><path d='M30.0,0.0 L44.0,0.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M27.7,11.5 L40.7,16.8' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M21.2,21.2 L31.1,31.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M11.5,27.7 L16.8,40.7' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M0.0,30.0 L0.0,44.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-11.5,27.7 L-16.8,40.7' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-21.2,21.2 L-31.1,31.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-27.7,11.5 L-40.7,16.8' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-30.0,0.0 L-44.0,0.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-27.7,-11.5 L-40.7,-16.8' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-21.2,-21.2 L-31.1,-31.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-11.5,-27.7 L-16.8,-40.7' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M-0.0,-30.0 L-0.0,-44.0' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M11.5,-27.7 L16.8,-40.7' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M21.2,-21.2 L31.1,-31.1' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/><path d='M27.7,-11.5 L40.7,-16.8' stroke='#ffd166' stroke-width='3' stroke-linecap='round'/></g><circle cx='60' cy='58' r='21' fill='#ffd166'/><path d='M50,58 l7,8 l14,-16' stroke='#1b2340' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+   "aciklama": "Tespih, Allah'ı her türlü eksiklikten uzak tutmak ve O'nun yüceliğini dile getirmektir.",
+   "ek": "Hz. Aişe'nin aktardığına göre Hz. Muhammed, bu sure indikten sonra Allah'ı daha çok tespih etti.",
+   "akilda": "Eksiklikten uzak tutmak",
+   "soru": {
+    "soru": "Tespih ne demektir?",
+    "secenekler": [
+     "Allah'ı eksikliklerden uzak tutmak",
+     "Allah'tan yiyecek istemek",
+     "Kâbe'yi ziyaret etmek"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Tespih, Allah'ı her türlü eksiklikten uzak tutmaktır. (s. 149)"
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Hamt",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 58) scale(2)'><g transform='scale(1)'><path d='M0,12 C-22,-4 -14,-18 -5,-15 Q0,-13 0,-8 Q0,-13 5,-15 C14,-18 22,-4 0,12 Z' fill='#e0565b' stroke='#fff' stroke-width='1.6'/></g></g><path d='M22,98 H98' stroke='#ffd166' stroke-width='6' stroke-linecap='round'/></svg>",
+   "aciklama": "Hamt, Allah'ı övmek ve yüceltmektir. O'nun iyiliğini, güzelliğini ve üstünlüğünü dile getirmektir.",
+   "ek": "Surede bu, “Rabbine hamd ederek” sözüyle geçer.",
+   "akilda": "Allah'ı övmek",
+   "soru": {
+    "soru": "Hamt ne demektir?",
+    "secenekler": [
+     "Allah'tan af dilemek",
+     "Bir şehri fethetmek",
+     "Allah'ı övmek"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Hamt, Allah'ı övmek ve yüceltmektir. (s. 149)"
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "İstiğfar",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 46) scale(1.4)'><path d='M6,-16 a17,17 0 1 0 9,27 a14,14 0 0 1 -9,-27 Z' fill='#ffe58a'/></g><path d='M34,96 Q60,80 86,96' stroke='#8fe0b0' stroke-width='6' fill='none' stroke-linecap='round'/></svg>",
+   "aciklama": "İstiğfar, Allah'tan bağışlanma ve af dilemektir.",
+   "ek": "Surede bu, “O'ndan bağışlama dile.” sözüyle geçer.",
+   "akilda": "Af dilemek",
+   "soru": {
+    "soru": "Hangi söz istiğfara örnektir?",
+    "secenekler": [
+     "“Allah'ım, beni bağışla.”",
+     "“Yarın yola çıkıyorum.”",
+     "“Bu kitap çok güzel.”"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "İstiğfar, Allah'tan bağışlanma dilemektir. (s. 149)"
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "biliyorMusun": [
+  "Mekke'nin Fethi'nin önceden müjdelenmesi, Hz. Muhammed'in peygamberliğinin açık bir delilidir. (s. 149)"
+ ],
+ "akildaKalsin": [
+  "Nasr, yardım etmek demektir.",
+  "Nasr suresi, Mekke'nin Fethi'ni müjdeler.",
+  "Nasr suresi üç ayettir.",
+  "Tespih, Allah'ı eksikliklerden uzak tutmaktır.",
+  "Hamt, Allah'ı övmektir.",
+  "İstiğfar, Allah'tan bağışlanma dilemektir."
+ ],
+ "sorular": [
+  {
+   "soru": "Nasr suresi adını nereden alır?",
+   "secenekler": [
+    "Bir şehrin adından",
+    "Son ayetindeki bir kelimeden",
+    "İlk ayetindeki bir kelimeden"
+   ],
+   "dogru": 2,
+   "ipucu": "“Nasr” kelimesi surenin neresinde geçiyor?",
+   "aciklama": "Sure, adını ilk ayetinde geçen “nasr” kelimesinden alır. (s. 149)",
+   "kavram": "Nasr Suresi"
+  },
+  {
+   "soru": "“…insanların Allah'ın dinine bölük bölük girdiğini gördüğünde…” (Nasr suresi) Bu söz neyi anlatır?",
+   "secenekler": [
+    "Müslümanların başka şehre göç etmesini",
+    "Pek çok insanın Müslüman olmasını",
+    "Orduların şehre girmesini"
+   ],
+   "dogru": 1,
+   "ipucu": "Fetihten sonra insanlar ne yapmaya başlamıştı?",
+   "aciklama": "Fetihten sonra insanlar akın akın İslam'a girmeye başlamıştır. (s. 149–150)",
+   "kavram": "Fetih Müjdesi"
+  },
+  {
+   "soru": "Aşağıdaki eşleştirmelerden hangisi doğrudur?",
+   "secenekler": [
+    "İstiğfar – bağışlanma dilemek",
+    "Hamt – yardım etmek",
+    "Nasr – övmek"
+   ],
+   "dogru": 0,
+   "ipucu": "Nasr ve hamt kelimelerinin anlamını tek tek düşün.",
+   "aciklama": "İstiğfar bağışlanma dilemek, hamt övmek, nasr yardım etmek demektir. (s. 149)",
+   "kavram": "İstiğfar"
+  },
+  {
+   "soru": "Müslümanlar fetihten önce birçok zorlukla karşılaştı. Nasr suresine göre onlara kim yardım etti?",
+   "secenekler": [
+    "Allah",
+    "Habeş Necaşisi",
+    "Kureyşliler"
+   ],
+   "dogru": 0,
+   "ipucu": "Surenin ilk sözleri kimin yardımından söz ediyor?",
+   "aciklama": "Müslümanlar, zorluklarla mücadele ederken ilahi yardımla, yani Allah'ın yardımıyla desteklenmiştir. (s. 149)",
+   "kavram": "Nasr Suresi"
+  },
+  {
+   "soru": "Aşağıdakilerden hangisi Nasr suresi için yanlıştır?",
+   "secenekler": [
+    "Namazlarda okunur",
+    "Kur'an'ın en uzun surelerindendir",
+    "Mekke'nin Fethi'ni müjdeler"
+   ],
+   "dogru": 1,
+   "ipucu": "Surenin kaç ayet olduğunu hatırla.",
+   "aciklama": "Nasr suresi yalnız üç ayettir. (s. 150)",
+   "kavram": "Surenin Okunuşu"
+  },
+  {
+   "soru": "Sure, Müslümanlardan fetih gibi büyük bir başarıdan sonra ne yapmalarını ister?",
+   "secenekler": [
+    "Başarılarıyla övünmelerini",
+    "Yeni bir yolculuğa çıkmalarını",
+    "Allah'a hamdetmelerini"
+   ],
+   "dogru": 2,
+   "ipucu": "Surenin anlamında “Rabbine…” diye başlayan bölüm ne diyor?",
+   "aciklama": "Surede Allah'a hamdedilmesi ve O'ndan bağışlanma dilenmesi istenir. (s. 149)",
+   "kavram": "Surenin Anlamı"
+  },
+  {
+   "soru": "“Çünkü O, tövbeleri çok kabul edendir.” sözü bir Müslümana ne düşündürür?",
+   "secenekler": [
+    "Hiç hata yapmadığını",
+    "Artık çalışması gerekmediğini",
+    "Hata yapınca af dileyebileceğini"
+   ],
+   "dogru": 2,
+   "ipucu": "Tövbesi kabul edilecek kişi neyden umudunu kesmez?",
+   "aciklama": "Allah tövbeleri çok kabul edendir. Bu yüzden surede O'ndan bağışlanma dilenmesi istenir. (s. 150)",
+   "kavram": "Surenin Anlamı"
+  },
+  {
+   "soru": "Allah'ın hiçbir eksiği olmadığını dile getiren kişi hangisini yapmış olur?",
+   "secenekler": [
+    "Tespih",
+    "Tavaf",
+    "Hicret"
+   ],
+   "dogru": 0,
+   "ipucu": "Üç kavramdan hangisi “eksiklik” sözüyle açıklanıyordu?",
+   "aciklama": "Tespih, Allah'ı her türlü eksiklikten uzak tutmaktır. (s. 149)",
+   "kavram": "Tespih"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Nasr Suresi": {
+    "ara": {
+     "yer": "e",
+     "soru": "Arkadaşına destek olan kim? Dokun.",
+     "cumle": "{Sude düşen çocuğa güldü.} {+Berk, Ege'nin ağır çantasını birlikte taşıdı.} {İrem, düşen çocuğun yanından geçip gitti.}"
+    }
+   },
+   "Fetih Müjdesi": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim sevindirici bir haber verdi? Dokun.",
+     "cumle": "{+Damla, “Kuzenin yarın geliyor!” dedi.} {Yiğit, “Yarın üç sınav var.” dedi.} {Melis hiç konuşmadı.}"
+    }
+   },
+   "Surenin Anlamı": {
+    "ara": {
+     "yer": "a",
+     "soru": "Hangisi “bölük bölük” gelmeye benziyor? Dokun.",
+     "cumle": "{Kapıdan yalnız bir çocuk girdi.} {Salonda kimse yoktu.} {+Otobüslerden sınıf sınıf öğrenciler indi.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Nasr suresi, Mekke'nin {Fethi'ni|kuruluşunu} müjdeler."
+   },
+   {
+    "i": 5,
+    "c": "İstiğfar, Allah'tan {bağışlanma|yiyecek} dilemektir."
+   }
+  ]
+ }
+}
