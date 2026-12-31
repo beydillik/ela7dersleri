@@ -1,0 +1,266 @@
+{
+ "id": "u9k4",
+ "unite": "9. Ünite: Yapay Zekâ ve Akıllı Ürünler",
+ "baslik": "Hata, Ön Yargı ve Mahremiyet",
+ "sayfalar": "MEB programı",
+ "giris": "Yapay zekâ çok yararlı ama yanılabilir. Onu dikkatli kullanmanın yollarını öğrenelim.",
+ "kaynakNotu": "Halüsinasyon, algoritma ön yargısı, yüz tanıma ve mahremiyet, telif: MEB öğretim programı (https://tymm.meb.gov.tr/teknoloji-tasarim-dersi/unite/1445). Yanıltıcı cevap üretebilmesi ve paylaşılmaması gereken bilgiler: MEB, yapay zekâ veli bilgilendirme (https://velivizyon.meb.gov.tr/media/qdjb1llw/yzebeveyn.pdf). Ön yargının eğitim verisinden gelmesi, çıktıyı doğrulama ve kaynak gösterme: MEB, Eğitimde Yapay Zekâ Etik Rehberi (https://ttkbyayin.meb.gov.tr/yayin/369). Örnekler bizim.",
+ "kavramlar": [
+  {
+   "ad": "Uydurma Cevap",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(34 104) scale(1.25)'><rect x='-14' y='-26' width='28' height='22' rx='5' fill='#7d9bff' stroke='#1b2340' stroke-width='1.2'/><rect x='-11' y='-46' width='22' height='17' rx='5' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.2'/><circle cx='-4.5' cy='-38' r='2.4' fill='#1b2340'/><circle cx='4.5' cy='-38' r='2.4' fill='#1b2340'/><path d='M0,-46 V-53' stroke='#1b2340' stroke-width='2'/><circle cy='-54' r='3' fill='#ffd166'/><path d='M-14,-20 L-22,-12 M14,-20 L22,-12 M-7,-4 V0 M7,-4 V0' stroke='#1b2340' stroke-width='3.5' stroke-linecap='round'/></g><rect x='42' y='16' width='70' height='38' rx='7' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><text x='77.0' y='32.1' text-anchor='middle' fill='#1b2340' font-size='10' font-weight='700'>Penguenler</text><text x='77.0' y='45.1' text-anchor='middle' fill='#1b2340' font-size='10' font-weight='700'>çölde yaşar!</text><g transform='translate(92 74) scale(0.7)'><path d='M-11,-11 L11,11 M11,-11 L-11,11' stroke='#ff6b6b' stroke-width='7' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Yapay zekâ bazen yanlış bilgiyi doğruymuş gibi söyler. Buna halüsinasyon denir.",
+   "ek": "Olmayan bir kitabın adını bile yazabilir. Çok emin konuşur ama yanılır.",
+   "akilda": "Emin konuşur, yanılabilir",
+   "soru": {
+    "soru": "Halüsinasyon ne demektir?",
+    "secenekler": [
+     "Yanlış bilgiyi doğru gibi söylemesi",
+     "Bilgisayarın kapanması",
+     "Cevabın kısa olması"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Yapay zekâ bazen bilgi uydurur. Buna halüsinasyon denir."
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Kaynaktan Kontrol",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(38 70) scale(1.5)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#4f7cff' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(80 52) scale(1.25)'><circle r='15' fill='#cfe6ff' fill-opacity='.45' stroke='#ffd166' stroke-width='4.5'/><path d='M11,11 L23,23' stroke='#ffd166' stroke-width='7' stroke-linecap='round'/></g><circle cx='92' cy='98' r='10' fill='#2f9e6e' stroke='#fff' stroke-width='1.5'/><path d='M87.5,98 l3.5,4.0 l6.0,-7.5' stroke='#fff' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+   "aciklama": "Aldığın cevabı güvenilir bir kaynakla karşılaştırmaktır.",
+   "ek": "Ders kitabına, ansiklopediye ya da öğretmenine bakabilirsin.",
+   "akilda": "Önce kontrol et",
+   "soru": {
+    "soru": "Yapay zekânın cevabını nereden kontrol ederiz?",
+    "secenekler": [
+     "Aynı yapay zekâdan",
+     "Ders kitabından",
+     "Hiçbir yerden"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Ders kitabı güvenilir bir kaynaktır."
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Yapay Zekâda Ön Yargı",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M60,28 V98 M40,102 H80 M24,30 L96,48' stroke='#c9d3f2' stroke-width='4.5' stroke-linecap='round'/><path d='M24,30 L10,60 H38 Z M96,48 L82,78 H110 Z' fill='none' stroke='#c9d3f2' stroke-width='2.4'/><g transform='translate(24 60) scale(0.5)'><g transform='translate(0 0) scale(1.0)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e0609a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(87 78) scale(0.5)'><g transform='translate(0 0) scale(1.0)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(96 78) scale(0.5)'><g transform='translate(0 0) scale(1.0)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(105 78) scale(0.5)'><g transform='translate(0 0) scale(1.0)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g></svg>",
+   "aciklama": "Yapay zekâ, örneklerinde ne çoksa onu normal sanabilir.",
+   "ek": "Hep erkek pilot fotoğrafı gördüyse kadın pilotu tanımakta zorlanır. Bu haksız sonuçlara yol açar.",
+   "akilda": "Eksik örnek, haksız sonuç",
+   "soru": {
+    "soru": "Yapay zekâdaki ön yargı nereden gelir?",
+    "secenekler": [
+     "Ekranın renginden",
+     "İnternetin hızından",
+     "Öğrendiği örneklerden"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Örnekler tek yanlıysa sonuç da tek yanlı olur."
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Kişisel Bilgi",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(40 104) scale(1.8)'><rect x='-13' y='-46' width='26' height='46' rx='4' fill='#24305a' stroke='#c9d3f2' stroke-width='2'/><rect x='-10' y='-40' width='20' height='32' fill='#9fd8ff'/><circle cy='-4' r='1.8' fill='#c9d3f2'/></g><g transform='translate(86 62) scale(1.7)'><path d='M-9,-4 V-13 a9,9 0 0 1 18,0 V-4' stroke='#dfe6f5' stroke-width='5' fill='none'/><rect x='-14' y='-5' width='28' height='22' rx='5' fill='#ffd166' stroke='#1b2340' stroke-width='1.8'/><circle cy='4' r='3.4' fill='#1b2340'/><path d='M0,5 v6' stroke='#1b2340' stroke-width='3'/></g></svg>",
+   "aciklama": "Seni tanıtan bilgilerdir: adın, adresin, okulun, telefonun.",
+   "ek": "Bunları yapay zekâya yazma. Yazdığın başkalarının eline geçebilir.",
+   "akilda": "Bende kalsın",
+   "soru": {
+    "soru": "Hangisi kişisel bilgidir?",
+    "secenekler": [
+     "Ev adresi",
+     "Güneş'in rengi",
+     "Üçgenin kenar sayısı"
+    ],
+    "dogru": 0,
+    "ipucu": "Seni tanıtan bilgi hangisi?",
+    "aciklama": "Ev adresi seni ve aileni tanıtan bir bilgidir."
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Yüz Tanıma",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 106) scale(2.1)'><g transform='translate(0 0) scale(1.0)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#8a63e0' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><path d='M30,34 V20 H44 M76,20 H90 V34 M90,60 V74 H76 M44,74 H30 V60' stroke='#8fe0b0' stroke-width='5' fill='none' stroke-linecap='round'/></svg>",
+   "aciklama": "Kişiyi yüzünden tanıyan sistemdir. Telefonun kilidini açabilir.",
+   "ek": "Güvenlik sağlar. Ama izinsiz kullanılırsa kimin nerede olduğu izlenebilir.",
+   "akilda": "Hem kolaylık hem risk",
+   "soru": {
+    "soru": "Yüz tanımanın riski nedir?",
+    "secenekler": [
+     "Yüzümüzü değiştirmesi",
+     "İzinsiz izlenebilmemiz",
+     "Telefonu ağırlaştırması"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "İzinsiz izlenmek özel hayatımıza zarar verir."
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "Emeğe Saygı",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(40 48) scale(1.7)'><path d='M-16,2 C-18,-14 -2,-18 8,-14 C20,-9 18,6 9,5 C3,4 4,10 0,13 C-6,17 -15,12 -16,2 Z' fill='#f1d6ae' stroke='#1b2340' stroke-width='1.6'/><circle cx='-9' cy='-1' r='3' fill='#e0565b'/><circle cx='-3' cy='-9' r='3' fill='#ffd166'/><circle cx='7' cy='-8' r='3' fill='#2f9e6e'/><circle cx='-7' cy='8' r='2.6' fill='#4f7cff'/></g><rect x='16' y='80' width='88' height='24' rx='7' fill='#fff' stroke='#1b2340' stroke-width='1.5'/><text x='60.0' y='89.31' text-anchor='middle' fill='#1b2340' font-size='8.5' font-weight='700'>Yapay zekâdan</text><text x='60.0' y='100.81' text-anchor='middle' fill='#1b2340' font-size='8.5' font-weight='700'>yardım aldım.</text><g transform='translate(90 44) scale(1)'><path d='M0,16 Q-26,-2 -18,-16 Q-8,-26 0,-12 Q8,-26 18,-16 Q26,-2 0,16 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1.4'/></g></svg>",
+   "aciklama": "Başkasının resmini ya da yazısını izinsiz kendi işin gibi gösteremezsin.",
+   "ek": "Yapay zekâdan yardım aldıysan bunu da yazarsın.",
+   "akilda": "Doğruyu söyle",
+   "soru": {
+    "soru": "Ödevinde yapay zekâdan yardım aldın. Ne yaparsın?",
+    "secenekler": [
+     "Saklarım",
+     "Arkadaşım yaptı derim",
+     "Yardım aldığımı yazarım"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Yardımı yazmak dürüstlüktür."
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "akildaKalsin": [
+  "Yapay zekâ bazen bilgi uydurur.",
+  "Cevaplar güvenilir kaynaktan kontrol edilir.",
+  "Tek yanlı örnekler haksız sonuç verir.",
+  "Kişisel bilgiler yapay zekâya yazılmaz.",
+  "Yapay zekâdan alınan yardım belirtilir."
+ ],
+ "sorular": [
+  {
+   "soru": "Yapay zekâ “Ankara'nın denizi çok güzeldir.” dedi. Bu nedir?",
+   "secenekler": [
+    "İyi bir istem",
+    "Uydurma cevap",
+    "Kişisel bilgi"
+   ],
+   "dogru": 1,
+   "ipucu": "Ankara deniz kıyısında mı?",
+   "aciklama": "Ankara'nın denizi yok. Yapay zekâ yanlış bilgi vermiş.",
+   "kavram": "Uydurma Cevap"
+  },
+  {
+   "soru": "Yapay zekâ çok emin bir dille cevap verdi. Bu, cevabın doğru olduğunu gösterir mi?",
+   "secenekler": [
+    "Hayır, yine kontrol gerekir",
+    "Evet, emin olan yanılmaz",
+    "Evet, uzunsa doğrudur"
+   ],
+   "dogru": 0,
+   "ipucu": "Olmayan bir kitabın adını nasıl söylüyordu?",
+   "aciklama": "Yanlış bilgiyi de emin bir dille söyleyebilir.",
+   "kavram": "Uydurma Cevap"
+  },
+  {
+   "soru": "Yapay zekâ Selin'e bir yıl söyledi. Ders kitabında başka bir yıl yazıyor. Selin ne yapmalı?",
+   "secenekler": [
+    "Yapay zekânın yılını yazmalı",
+    "İki yılı da silip geçmeli",
+    "Ders kitabındaki yılı yazmalı"
+   ],
+   "dogru": 2,
+   "ipucu": "Hangisi güvenilir kaynaktır?",
+   "aciklama": "Yapay zekâ yanılabilir. Ders kitabı daha güvenilirdir.",
+   "kavram": "Kaynaktan Kontrol"
+  },
+  {
+   "soru": "Bir programdan “doktor” resmi istendi. Hep erkek çizdi. En olası neden ne?",
+   "secenekler": [
+    "Kadın doktor olmaması",
+    "Örneklerinde erkek doktorun çok olması",
+    "Boyasının bitmesi"
+   ],
+   "dogru": 1,
+   "ipucu": "Yapay zekâ neyi normal sanıyordu?",
+   "aciklama": "Örnekler tek yanlıysa çizim de tek yanlı olur.",
+   "kavram": "Yapay Zekâda Ön Yargı"
+  },
+  {
+   "soru": "Bir uygulama, oyun oynamak için okulunun adını soruyor. Ne yaparsın?",
+   "secenekler": [
+    "Yazmam, bir büyüğüme sorarım",
+    "Hemen yazarım",
+    "Arkadaşımın okulunu yazarım"
+   ],
+   "dogru": 0,
+   "ipucu": "Okulunun adı nasıl bir bilgidir?",
+   "aciklama": "Okul adı seni tanıtır. Önce bir büyüğe sorulur.",
+   "kavram": "Kişisel Bilgi"
+  },
+  {
+   "soru": "Hangi istem kişisel bilgi içermez?",
+   "secenekler": [
+    "Adım Ayşe Kaya, bana şiir yaz",
+    "Bizim evin adresine yol tarif et: Gül Sokak 5",
+    "Bana kış mevsimini anlatan bir şiir yaz"
+   ],
+   "dogru": 2,
+   "ipucu": "Kimseyi tanıtmayan cümleyi bul.",
+   "aciklama": "Bu istemde ad, adres ya da okul yok.",
+   "kavram": "Kişisel Bilgi"
+  },
+  {
+   "soru": "Mağaza, müşterilerin yüzünü haber vermeden kaydediyor. Buradaki sorun ne?",
+   "secenekler": [
+    "Kameranın küçük olması",
+    "İzin alınmaması",
+    "Mağazanın kalabalık olması"
+   ],
+   "dogru": 1,
+   "ipucu": "Kartta yüz tanımanın riski neydi?",
+   "aciklama": "Yüz bilgisi özeldir. İzinsiz kaydedilmez.",
+   "kavram": "Yüz Tanıma"
+  },
+  {
+   "soru": "Oğuz, bir ressamın çizimini okul dergisine koymak istiyor. Ne yapmalı?",
+   "secenekler": [
+    "İzin alıp ressamın adını yazmalı",
+    "Rengini değiştirip kendi adını yazmalı",
+    "Kimin çizdiğini söylemeden koymalı"
+   ],
+   "dogru": 0,
+   "ipucu": "Çizimde kimin emeği var?",
+   "aciklama": "Eser ressamındır. İzin alınır ve adı yazılır.",
+   "kavram": "Emeğe Saygı"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Kaynaktan Kontrol": {
+    "ara": {
+     "yer": "e",
+     "soru": "Öğrendiğini doğrulayan kim? Dokun.",
+     "cumle": "{Sude, cevabı hemen paylaştı.} {+Deniz, cevabı ansiklopediyle karşılaştırdı.} {Berk, cevabı okumadı.}"
+    }
+   },
+   "Kişisel Bilgi": {
+    "ara": {
+     "yer": "e",
+     "soru": "Yazılmaması gereken hangisi? Dokun.",
+     "cumle": "Mesajda {en sevdiği renk}, {havanın soğuk olduğu} ve {+annesinin telefon numarası} var."
+    }
+   },
+   "Emeğe Saygı": {
+    "ara": {
+     "yer": "e",
+     "soru": "Dürüst davranan kim? Dokun.",
+     "cumle": "{+Lale, fotoğrafı çekenin adını yazdı.} {Ege, bulduğu şiire kendi adını koydu.} {Efe, resmi kimin yaptığını sakladı.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "Tek yanlı örnekler {haksız|adil} sonuç verir."
+   },
+   {
+    "i": 4,
+    "c": "Yapay zekâdan alınan yardım {belirtilir|saklanır}."
+   }
+  ]
+ }
+}

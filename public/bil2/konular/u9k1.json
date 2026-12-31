@@ -1,0 +1,266 @@
+{
+ "id": "u9k1",
+ "unite": "9. Ünite: Yapay Zekâ ve Akıllı Ürünler",
+ "baslik": "Yapay Zekâ Nerede Karşımıza Çıkar?",
+ "sayfalar": "MEB programı",
+ "giris": "Yapay zekâ çoktan hayatımızda. Telefonda, oyunda, yolda… Gel, nerelerde saklandığını bulalım.",
+ "kaynakNotu": "Yapay zekânın günlük kullanımı (telefon asistanı, ürün önerisi, otonom sürüş, oyun karakteri), yararları ve zararları: MEB öğretim programı (https://tymm.meb.gov.tr/teknoloji-tasarim-dersi/unite/1445). Örneklerden öğrenme: TÜBİTAK, ortaokul yapay zekâ kitabı (https://tubitak.gov.tr/sites/default/files/yapay_zeka_ortaokul_son.pdf). Hesap makinesi karşılaştırması ve gündelik örnekler bizim.",
+ "kavramlar": [
+  {
+   "ad": "Yapay Zekâyı Ayırt Etmek",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(38 92) scale(1.35)'><rect x='-14' y='-26' width='28' height='22' rx='5' fill='#7d9bff' stroke='#1b2340' stroke-width='1.2'/><rect x='-11' y='-46' width='22' height='17' rx='5' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.2'/><circle cx='-4.5' cy='-38' r='2.4' fill='#1b2340'/><circle cx='4.5' cy='-38' r='2.4' fill='#1b2340'/><path d='M0,-46 V-53' stroke='#1b2340' stroke-width='2'/><circle cy='-54' r='3' fill='#ffd166'/><path d='M-14,-20 L-22,-12 M14,-20 L22,-12 M-7,-4 V0 M7,-4 V0' stroke='#1b2340' stroke-width='3.5' stroke-linecap='round'/></g><rect x='72' y='34' width='34' height='54' rx='5' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.5'/><rect x='77' y='40' width='24' height='11' fill='#8fe0b0'/><rect x='77' y='56' width='6' height='6' rx='1.500' fill='#24305a'/><rect x='77' y='65' width='6' height='6' rx='1.500' fill='#24305a'/><rect x='77' y='74' width='6' height='6' rx='1.500' fill='#24305a'/><rect x='86' y='56' width='6' height='6' rx='1.500' fill='#24305a'/><rect x='86' y='65' width='6' height='6' rx='1.500' fill='#24305a'/><rect x='86' y='74' width='6' height='6' rx='1.500' fill='#24305a'/><rect x='95' y='56' width='6' height='6' rx='1.500' fill='#24305a'/><rect x='95' y='65' width='6' height='6' rx='1.500' fill='#24305a'/><rect x='95' y='74' width='6' height='6' rx='1.500' fill='#24305a'/><g transform='translate(89 104) scale(0.6)'><path d='M-11,-11 L11,11 M11,-11 L-11,11' stroke='#ff6b6b' stroke-width='7' stroke-linecap='round'/></g><circle cx='38' cy='104' r='8' fill='#2f9e6e' stroke='#fff' stroke-width='1.5'/><path d='M34.4,104 l2.8,3.2 l4.8,-6.0' stroke='#fff' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+   "aciklama": "Bugünkü yapay zekâların çoğu, örneklerden öğrenir.",
+   "ek": "Hesap makinesi ise öğrenmez. Hep aynı kuralı uygular. Bu yüzden yapay zekâ sayılmaz.",
+   "akilda": "Örneklerden öğrenir",
+   "soru": {
+    "soru": "Hesap makinesi neden yapay zekâ sayılmaz?",
+    "secenekler": [
+     "Çok küçük olduğu için",
+     "Örneklerden öğrenmediği için",
+     "Pille çalıştığı için"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Hesap makinesi hep aynı kuralı uygular, yeni bir şey öğrenmez."
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Sesli Asistan",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(40 100) scale(1.6)'><rect x='-13' y='-46' width='26' height='46' rx='4' fill='#24305a' stroke='#c9d3f2' stroke-width='2'/><rect x='-10' y='-40' width='20' height='32' fill='#9fd8ff'/><circle cy='-4' r='1.8' fill='#c9d3f2'/></g><g transform='translate(86 56) scale(1.4)'><path d='M-16,-8 H-8 L3,-17 V17 L-8,8 H-16 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.2'/><path d='M9,-8 q6,8 0,16 M16,-13 q10,13 0,26' stroke='#ffd166' stroke-width='3.2' fill='none' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Söylediğini anlar ve isteğini yapar.",
+   "ek": "“Beni yedide uyandır.” dersin, alarmı kurar.",
+   "akilda": "Söyle, yapsın",
+   "soru": {
+    "soru": "Sesli asistan ne yapar?",
+    "secenekler": [
+     "Söyleneni anlayıp yapar",
+     "Telefonu şarj eder",
+     "Ekranı temizler"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Sesli asistan konuşmayı anlar ve isteneni yapar."
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Kişiye Göre Öneri",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 74) scale(1.25)'><rect x='-30' y='-50' width='60' height='40' rx='4' fill='#24305a' stroke='#c9d3f2' stroke-width='3'/><path d='M-8,-9 L-11,0 H11 L8,-9 Z' fill='#9aa4b8' stroke='#1b2340' stroke-width='.8'/><path d='M-8,-38 L8,-30 L-8,-22 Z' fill='#ffd166'/></g><g transform='translate(24 98) scale(1)'><rect x='-13' y='-9' width='26' height='18' rx='3' fill='#cfe6ff' stroke='#1b2340'/><path d='M-3,-5 L5,0 L-3,5 Z' fill='#e0565b'/></g><g transform='translate(60 98) scale(1)'><rect x='-13' y='-9' width='26' height='18' rx='3' fill='#cfe6ff' stroke='#1b2340'/><path d='M-3,-5 L5,0 L-3,5 Z' fill='#e0565b'/></g><g transform='translate(96 98) scale(1)'><rect x='-13' y='-9' width='26' height='18' rx='3' fill='#cfe6ff' stroke='#1b2340'/><path d='M-3,-5 L5,0 L-3,5 Z' fill='#e0565b'/></g></svg>",
+   "aciklama": "Daha önce baktıklarına göre yeni şeyler gösterir.",
+   "ek": "Uzay videosu izlersen karşına yine uzay videoları çıkar.",
+   "akilda": "Baktığına göre",
+   "soru": {
+    "soru": "Öneriler neye göre hazırlanır?",
+    "secenekler": [
+     "Hava durumuna",
+     "Ekranın boyuna",
+     "Daha önce baktıklarına"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Program, önceden baktıklarına benzeyenleri gösterir."
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Yolu Gören Araç",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(48 92) scale(0.72)'><path d='M-58,0 Q-62,-20 -36,-22 Q-18,-46 8,-46 Q32,-45 50,-20 Q62,-16 60,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='2'/><path d='M-26,-23 Q-14,-38 2,-39 V-23 Z M8,-39 Q26,-37 38,-22 H8 Z' fill='#cfe6ff' stroke='#1b2340'/><circle cx='-32' r='10' fill='#24304a' stroke='#c9d3f2' stroke-width='3'/><circle cx='34' r='10' fill='#24304a' stroke='#c9d3f2' stroke-width='3'/></g><path d='M92,82 q6,-9 0,-18 M101,88 q11,-15 0,-30' stroke='#8fd3ff' stroke-width='4' fill='none' stroke-linecap='round'/><path d='M4,102 H116' stroke='#fff' stroke-width='3' stroke-dasharray='12 8'/></svg>",
+   "aciklama": "Kamerasıyla yolu izler, ne yapacağına karar verir.",
+   "ek": "Önüne biri çıkarsa yavaşlar ya da durur.",
+   "akilda": "Bakar, karar verir",
+   "soru": {
+    "soru": "Bu araç yolu neyle izler?",
+    "secenekler": [
+     "Radyosuyla",
+     "Kamerasıyla",
+     "Kornasıyla"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Kamera yolu görür, bilgisayar karar verir."
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Oyundaki Rakip",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='24' y='26' width='18' height='18' fill='#8a5a2e'/><rect x='24' y='44' width='18' height='18' fill='#e9dcb5'/><rect x='24' y='62' width='18' height='18' fill='#8a5a2e'/><rect x='24' y='80' width='18' height='18' fill='#e9dcb5'/><rect x='42' y='26' width='18' height='18' fill='#e9dcb5'/><rect x='42' y='44' width='18' height='18' fill='#8a5a2e'/><rect x='42' y='62' width='18' height='18' fill='#e9dcb5'/><rect x='42' y='80' width='18' height='18' fill='#8a5a2e'/><rect x='60' y='26' width='18' height='18' fill='#8a5a2e'/><rect x='60' y='44' width='18' height='18' fill='#e9dcb5'/><rect x='60' y='62' width='18' height='18' fill='#8a5a2e'/><rect x='60' y='80' width='18' height='18' fill='#e9dcb5'/><rect x='78' y='26' width='18' height='18' fill='#e9dcb5'/><rect x='78' y='44' width='18' height='18' fill='#8a5a2e'/><rect x='78' y='62' width='18' height='18' fill='#e9dcb5'/><rect x='78' y='80' width='18' height='18' fill='#8a5a2e'/><circle cx='51' cy='71' r='7' fill='#fff' stroke='#1b2340'/><circle cx='69' cy='35' r='7' fill='#24305a' stroke='#c9d3f2'/><g transform='translate(94 108) scale(0.85)'><rect x='-14' y='-26' width='28' height='22' rx='5' fill='#7d9bff' stroke='#1b2340' stroke-width='1.2'/><rect x='-11' y='-46' width='22' height='17' rx='5' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.2'/><circle cx='-4.5' cy='-38' r='2.4' fill='#1b2340'/><circle cx='4.5' cy='-38' r='2.4' fill='#1b2340'/><path d='M0,-46 V-53' stroke='#1b2340' stroke-width='2'/><circle cy='-54' r='3' fill='#ffd166'/><path d='M-14,-20 L-22,-12 M14,-20 L22,-12 M-7,-4 V0 M7,-4 V0' stroke='#1b2340' stroke-width='3.5' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Senin hamlene bakıp kendi hamlesini seçer.",
+   "ek": "Satrançta sen atını oynarsın, o da buna göre karşılık verir.",
+   "akilda": "Hamleye hamle",
+   "soru": {
+    "soru": "Bilgisayar rakip hamlesini neye göre seçer?",
+    "secenekler": [
+     "Senin hamlene",
+     "Saatin kaç olduğuna",
+     "Masanın rengine"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Oyundaki rakip, senin yaptığına göre karşılık verir."
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "Yararı ve Zararı",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M60,30 V96 M38,100 H82 M24,40 H96' stroke='#c9d3f2' stroke-width='4.5' stroke-linecap='round'/><path d='M24,40 L8,72 H40 Z M96,40 L80,72 H112 Z' fill='none' stroke='#c9d3f2' stroke-width='2.4'/><circle cx='24' cy='62' r='8' fill='#2f9e6e' stroke='#fff' stroke-width='1.5'/><path d='M20.4,62 l2.8,3.2 l4.8,-6.0' stroke='#fff' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><g transform='translate(96 62) scale(0.55)'><path d='M-11,-11 L11,11 M11,-11 L-11,11' stroke='#ff6b6b' stroke-width='7' stroke-linecap='round'/></g></svg>",
+   "aciklama": "İşleri hızlandırır ama her şeyi ona bırakmak iyi değildir.",
+   "ek": "Bütün ödevi ona yaptırırsan ödev biter, sen öğrenemezsin.",
+   "akilda": "Yardımcı olsun, yerine geçmesin",
+   "soru": {
+    "soru": "Bütün ödevi yapay zekâya yaptırınca ne olur?",
+    "secenekler": [
+     "Daha çok öğreniriz",
+     "Ödev hiç bitmez",
+     "Biz öğrenmemiş oluruz"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Ödev biter ama düşünen biz olmayız."
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "akildaKalsin": [
+  "Yapay zekâ örneklerden öğrenir.",
+  "Sesli asistan, söyleneni anlar ve yapar.",
+  "Öneriler, önceden baktıklarına göre gelir.",
+  "Yolu gören araç, ne yapacağına karar verir.",
+  "Yapay zekâ yardımcı olur, bizim yerimize öğrenemez."
+ ],
+ "sorular": [
+  {
+   "soru": "Hangisi yapay zekâ kullanan bir programa benziyor?",
+   "secenekler": [
+    "Hep aynı saatte çalan zil",
+    "Yüzlerce kuş sesi dinleyip kuşu tanıyan uygulama",
+    "Düğmesine basınca açılan ışık"
+   ],
+   "dogru": 1,
+   "ipucu": "Hangisi örneklerden öğrenmiş?",
+   "aciklama": "Uygulama, kuş seslerini örneklerden öğrenmiş.",
+   "kavram": "Yapay Zekâyı Ayırt Etmek"
+  },
+  {
+   "soru": "Babaannen gözlüğünü bulamıyor, mesaj yazamıyor. Telefonda ona en çok ne yardım eder?",
+   "secenekler": [
+    "Sesli asistan",
+    "Oyundaki rakip",
+    "Duvar kâğıdı"
+   ],
+   "dogru": 0,
+   "ipucu": "Yazmadan istekte bulunmanın yolu ne?",
+   "aciklama": "Mesajı söyler, asistan yazıp gönderir.",
+   "kavram": "Sesli Asistan"
+  },
+  {
+   "soru": "Melis hep pasta tarifi arıyor. Uygulama ona büyük olasılıkla ne gösterir?",
+   "secenekler": [
+    "Araba lastiği",
+    "Futbol topu",
+    "Kek kalıbı"
+   ],
+   "dogru": 2,
+   "ipucu": "Aradığına en çok benzeyen hangisi?",
+   "aciklama": "Öneriler, daha önce bakılanlara benzer.",
+   "kavram": "Kişiye Göre Öneri"
+  },
+  {
+   "soru": "Hep aynı tür videoları gören Kaan ne yaparsa başka şeyler de keşfeder?",
+   "secenekler": [
+    "Farklı konuları kendisi ararsa",
+    "Aynı videoyu yeniden izlerse",
+    "Ekranı ters çevirirse"
+   ],
+   "dogru": 0,
+   "ipucu": "Öneriler neye göre geliyordu?",
+   "aciklama": "Kaan farklı şeylere bakarsa öneriler de çeşitlenir.",
+   "kavram": "Kişiye Göre Öneri"
+  },
+  {
+   "soru": "Kendi giden aracın kamerası çamurla kaplandı. Araç ne yapmalı?",
+   "secenekler": [
+    "Aynı hızla gitmeli",
+    "Kornaya basıp hızlanmalı",
+    "Güvenli bir yerde durmalı"
+   ],
+   "dogru": 2,
+   "ipucu": "Araç karar vermeden önce ne yapıyordu?",
+   "aciklama": "Yolu göremeyen araç doğru karar veremez. Durması gerekir.",
+   "kavram": "Yolu Gören Araç"
+  },
+  {
+   "soru": "Futbol oyununda bilgisayarın kalecisi, topu attığın yana atlıyor. Neden?",
+   "secenekler": [
+    "Rastgele hareket ettiği için",
+    "Yaptığın atışa göre karar verdiği için",
+    "Oyun bozulduğu için"
+   ],
+   "dogru": 1,
+   "ipucu": "Oyundaki rakip neye bakar?",
+   "aciklama": "Rakip, senin yaptığına göre karşılık verir.",
+   "kavram": "Oyundaki Rakip"
+  },
+  {
+   "soru": "Defne matematik sorusunu anlamadı. Yapay zekâyı en yararlı nasıl kullanır?",
+   "secenekler": [
+    "Çözüm yolunu anlatmasını isteyerek",
+    "Yalnız sonucu kopyalayarak",
+    "Ödevi ona bırakıp uyuyarak"
+   ],
+   "dogru": 0,
+   "ipucu": "Hangisinde Defne öğrenir?",
+   "aciklama": "Anlatımı dinleyip kendisi çözerse öğrenir.",
+   "kavram": "Yararı ve Zararı"
+  },
+  {
+   "soru": "Müzik kutusu aynı şarkıyı bin kez çaldı. Artık yapay zekâ sayılır mı?",
+   "secenekler": [
+    "Evet, çok çalıştı",
+    "Evet, şarkıyı ezberledi",
+    "Hayır, yeni bir şey öğrenmedi"
+   ],
+   "dogru": 2,
+   "ipucu": "Hesap makinesi neden yapay zekâ sayılmıyordu?",
+   "aciklama": "Müzik kutusu hep aynı işi yapar. Örneklerden öğrenmez.",
+   "kavram": "Yapay Zekâyı Ayırt Etmek"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Sesli Asistan": {
+    "ara": {
+     "yer": "e",
+     "soru": "Konuşarak iş yaptıran kim? Dokun.",
+     "cumle": "{Tuna, notunu deftere yazdı.} {+Aslı, “Işığı kapat.” dedi, ışık söndü.} {Kerem, düğmeye bastı.}"
+    }
+   },
+   "Yolu Gören Araç": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi olayda araç kendi karar verdi? Dokun.",
+     "cumle": "{Sürücü camı açtı.} {Sürücü radyoyu kapattı.} {+Araba, önüne top yuvarlanınca yavaşladı.}"
+    }
+   },
+   "Yararı ve Zararı": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim yapay zekâyı yalnız yardımcı olarak kullanıyor? Dokun.",
+     "cumle": "{+Nil, anlamadığı kelimenin anlamını sordu.} {Mert, kitabı ona özetletip hiç okumadı.} {Oya, resim ödevini ona çizdirdi.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Yapay zekâ {örneklerden|yağmurdan} öğrenir."
+   },
+   {
+    "i": 2,
+    "c": "Öneriler, önceden {baktıklarına|unuttuklarına} göre gelir."
+   }
+  ]
+ }
+}

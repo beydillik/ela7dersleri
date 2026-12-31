@@ -1,0 +1,232 @@
+{
+ "id": "u9k5",
+ "unite": "9. Ünite: Yapay Zekâ ve Akıllı Ürünler",
+ "baslik": "Akıllı Ürünler ve Tasarım",
+ "sayfalar": "MEB programı",
+ "giris": "Süpürge sandalyeye neden çarpmıyor? Kapı seni nasıl görüyor? Akıllı ürünlerin içine bakalım.",
+ "kaynakNotu": "Akıllı ürün örnekleri (temizlik robotu, aydınlatma, bebek odası izleme) ve sensör: MEB Teknoloji ve Tasarım Öğretmen Kılavuzu (2021), s. 203–205. Mahremiyet: MEB öğretim programı (https://tymm.meb.gov.tr/teknoloji-tasarim-dersi/unite/1445). Akıllı saksı, akıllı kaşık ve üç adımlı anlatım (algıla, karar ver, yap) bizim sadeleştirmemiz. Her akıllı üründe yapay zekâ bulunmaz.",
+ "kavramlar": [
+  {
+   "ad": "Akıllı Ürün",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(52 98) scale(1.15)'><rect x='-9' y='-31' width='18' height='10' rx='4' fill='#8fa3d8' stroke='#1b2340' stroke-width='1.4'/><rect x='-37' y='-23' width='74' height='19' rx='7' fill='#4b5a80' stroke='#c9d3f2' stroke-width='2'/><path d='M-30,-9 H30' stroke='#8fa3d8' stroke-width='2.4'/><path d='M34,-4 l9,4 M30,-4 l4,5 M37,-7 l10,2' stroke='#ffd166' stroke-width='2.2' stroke-linecap='round'/></g><path d='M98,72 q6,10 0,20 M107,66 q10,16 0,32' stroke='#8fd3ff' stroke-width='4' fill='none' stroke-linecap='round'/><g transform='translate(52 42) scale(1)'><path d='M-9,-20 V20' stroke='#ffd166' stroke-width='3'/><path d='M0,-20 V20' stroke='#ffd166' stroke-width='3'/><path d='M9,-20 V20' stroke='#ffd166' stroke-width='3'/><path d='M-20,-9 H20' stroke='#ffd166' stroke-width='3'/><path d='M-20,0 H20' stroke='#ffd166' stroke-width='3'/><path d='M-20,9 H20' stroke='#ffd166' stroke-width='3'/><rect x='-14' y='-14' width='28' height='28' rx='4' fill='#24305a' stroke='#c9d3f2' stroke-width='2'/><circle r='5' fill='#8fe0b0'/></g></svg>",
+   "aciklama": "Çevresini fark eden ve ona göre davranan üründür.",
+   "ek": "Robot süpürge engeli fark eder, yolunu değiştirir. Ama her akıllı ürün yapay zekâ kullanmaz.",
+   "akilda": "Fark eder, davranır",
+   "soru": {
+    "soru": "Robot süpürge neden akıllı üründür?",
+    "secenekler": [
+     "Çok pahalı olduğu için",
+     "Rengi güzel olduğu için",
+     "Engeli fark edip yolunu değiştirdiği için"
+    ],
+    "dogru": 2,
+    "ipucu": "Kart süpürgeyi nasıl anlatıyordu?",
+    "aciklama": "Çevresini fark ediyor ve ona göre davranıyor."
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Algılayıcı",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 46) scale(1.1)'><path d='M-34,0 Q0,-32 34,0 Q0,32 -34,0 Z' fill='#fff' stroke='#1b2340' stroke-width='2'/><circle r='13' fill='#5aa9ff' stroke='#1b2340' stroke-width='2'/><circle r='5' fill='#1b2340'/></g><g transform='translate(60 92) scale(0.95)'><path d='M4,-20 L-10,3 H-1 L-5,20 L11,-5 H2 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.4' stroke-linejoin='round'/></g></svg>",
+   "aciklama": "Işık, ses, sıcaklık ya da hareketi fark eden parçadır. Öbür adı sensördür.",
+   "ek": "Fark ettiğini elektrik sinyaline çevirir.",
+   "akilda": "Ürünün duyusu",
+   "soru": {
+    "soru": "Algılayıcı ne işe yarar?",
+    "secenekler": [
+     "Çevredeki değişimi fark eder",
+     "Ürünü süsler",
+     "Ürünü taşır"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Algılayıcı, ürünün gözü kulağı gibidir."
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Üç Adımda Çalışmak",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><circle cx='22' cy='50' r='17' fill='#4f8fe8' stroke='#fff' stroke-width='2'/><circle cx='60' cy='50' r='17' fill='#8a63e0' stroke='#fff' stroke-width='2'/><circle cx='98' cy='50' r='17' fill='#2f9e6e' stroke='#fff' stroke-width='2'/><text x='22' y='56' text-anchor='middle' fill='#fff' font-size='17' font-weight='700'>1</text><text x='60' y='56' text-anchor='middle' fill='#fff' font-size='17' font-weight='700'>2</text><text x='98' y='56' text-anchor='middle' fill='#fff' font-size='17' font-weight='700'>3</text><text x='22' y='86' text-anchor='middle' fill='#fff' font-size='11' font-weight='700'>algıla</text><text x='60' y='84' text-anchor='middle' fill='#fff' font-size='11' font-weight='700'>karar</text><text x='60' y='97' text-anchor='middle' fill='#fff' font-size='11' font-weight='700'>ver</text><text x='98' y='86' text-anchor='middle' fill='#fff' font-size='11' font-weight='700'>yap</text></svg>",
+   "aciklama": "Akıllı ürün önce algılar, sonra karar verir, en son yapar.",
+   "ek": "Saksıda algılayıcı kuruluğu ölçer, bilgisayar karar verir, pompa su verir.",
+   "akilda": "Algıla, karar ver, yap",
+   "soru": {
+    "soru": "Akıllı saksıda suyu veren parça hangisidir?",
+    "secenekler": [
+     "Algılayıcı",
+     "Pompa",
+     "Yaprak"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Pompa, son adım olan “yap” kısmıdır."
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Problemle Başlamak",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(44 76) scale(0.95)'><g transform='translate(0 -34) scale(0.8)'><path d='M0,0 Q2,-34 16,-44 Q34,-50 36,-30' stroke='#a39a4c' stroke-width='6' fill='none' stroke-linecap='round'/><path d='M2,-16 Q-18,-16 -22,2 Q-6,2 2,-10 Z' fill='#b5a653'/><g transform='translate(36 -22) scale(0.9)'><ellipse cy='-9' rx='5' ry='8' fill='#b98a8a' transform='rotate(0)'/><ellipse cy='-9' rx='5' ry='8' fill='#b98a8a' transform='rotate(60)'/><ellipse cy='-9' rx='5' ry='8' fill='#b98a8a' transform='rotate(120)'/><ellipse cy='-9' rx='5' ry='8' fill='#b98a8a' transform='rotate(180)'/><ellipse cy='-9' rx='5' ry='8' fill='#b98a8a' transform='rotate(240)'/><ellipse cy='-9' rx='5' ry='8' fill='#b98a8a' transform='rotate(300)'/><circle r='6' fill='#a8803a'/></g></g><g transform='translate(0 24) scale(1)'><path d='M-34,-46 H34 L26,0 H-26 Z' fill='#c9703f' stroke='#1b2340' stroke-width='2'/><rect x='-39' y='-56' width='78' height='13' rx='4' fill='#d9854f' stroke='#1b2340' stroke-width='2'/><ellipse cy='-55' rx='33' ry='4' fill='#5a3a22'/></g></g><g transform='translate(94 48) scale(0.95)'><path d='M-6,-10 Q-6,-16 -11,-21 Q-16,-38 0,-40 Q16,-38 11,-21 Q6,-16 6,-10 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.2'/><rect x='-6' y='-10' width='12' height='9' rx='2' fill='#9aa4b8' stroke='#1b2340'/><path d='M-4,-23 L0,-17 L4,-23' stroke='#a97c00' stroke-width='1.6' fill='none'/></g></svg>",
+   "aciklama": "Akıllı ürün tasarlarken önce gerçek bir sorun aranır.",
+   "ek": "“Tatilde çiçekler kuruyor.” bir sorundur. Akıllı saksı buna çözümdür.",
+   "akilda": "Önce sorun, sonra ürün",
+   "soru": {
+    "soru": "Akıllı saksı hangi soruna çözümdür?",
+    "secenekler": [
+     "Çiçeğin çok büyümesine",
+     "Saksının kırılmasına",
+     "Tatilde çiçeğin kurumasına"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Evde kimse yokken saksı kendi sular."
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Güvenli Tasarım",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(44 50) scale(1.5)'><rect x='-22' y='-14' width='34' height='26' rx='6' fill='#dfe6f5' stroke='#1b2340' stroke-width='1.8'/><circle cx='12' cy='-1' r='11' fill='#24305a' stroke='#dfe6f5' stroke-width='3'/><circle cx='13' cy='-1' r='4.500' fill='#5aa9ff'/><path d='M-8,12 V24 M-20,25 H6' stroke='#dfe6f5' stroke-width='5' stroke-linecap='round'/></g><g transform='translate(88 84) scale(1.2)'><path d='M-9,-4 V-13 a9,9 0 0 1 18,0 V-4' stroke='#dfe6f5' stroke-width='5' fill='none'/><rect x='-14' y='-5' width='28' height='22' rx='5' fill='#ffd166' stroke='#1b2340' stroke-width='1.8'/><circle cy='4' r='3.4' fill='#1b2340'/><path d='M0,5 v6' stroke='#1b2340' stroke-width='3'/></g></svg>",
+   "aciklama": "Akıllı ürün bilgi toplar. Bu bilgiyi koruyacak şifre gerekir.",
+   "ek": "Şifresi olmayan ev kamerasını yabancılar da izleyebilir.",
+   "akilda": "Bilgiyi koru",
+   "soru": {
+    "soru": "Ev kamerasına neden şifre konur?",
+    "secenekler": [
+     "Yabancılar izlemesin diye",
+     "Daha parlak çeksin diye",
+     "Daha hafif olsun diye"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Şifre, görüntüyü yalnız ailenin görmesini sağlar."
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "Akıllı Olmalı mı?",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(46 72) scale(1.25)'><path d='M0,30 V-6' stroke='#c9d3f2' stroke-width='6' stroke-linecap='round'/><ellipse cy='-20' rx='11' ry='16' fill='#dfe6f5' stroke='#1b2340' stroke-width='1.8'/></g><g transform='translate(46 30) scale(0.7)'><path d='M0,0 m-9,-6 a13,13 0 0 1 18,0 M-15,-13 a22,22 0 0 1 30,0 M-21,-20 a31,31 0 0 1 42,0' stroke='#8fe0b0' stroke-width='4' fill='none' stroke-linecap='round'/></g><g transform='translate(92 62) scale(1)'><text text-anchor='middle' y='15' fill='#ffd166' font-size='44' font-weight='800'>?</text></g></svg>",
+   "aciklama": "Her eşyanın akıllı olması gerekmez.",
+   "ek": "İnternete bağlı kaşık pil ister, bozulur, pahalıdır. Çoğumuz için bir sorunu çözmez.",
+   "akilda": "Gerçekten gerekli mi?",
+   "soru": {
+    "soru": "İnternete bağlı kaşık neden iyi bir fikir olmayabilir?",
+    "secenekler": [
+     "Kaşıklar yasak olduğu için",
+     "Bir sorunu çözmediği için",
+     "Çorba soğuduğu için"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Bir sorunu çözmüyorsa akıllı olması gereksizdir."
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "akildaKalsin": [
+  "Akıllı ürün, çevresini fark edip ona göre davranır.",
+  "Algılayıcının öbür adı sensördür.",
+  "Akıllı ürün algılar, karar verir ve yapar.",
+  "Tasarım, gerçek bir problemle başlar.",
+  "İyi tasarım, topladığı bilgiyi korur."
+ ],
+ "sorular": [
+  {
+   "soru": "Hangi beşik akıllı ürün gibi davranıyor?",
+   "secenekler": [
+    "Ayağımızla salladığımız beşik",
+    "Düğmesine basınca sallanan beşik",
+    "Bebek ağlayınca sallanan beşik"
+   ],
+   "dogru": 2,
+   "ipucu": "Hangisi çevresini fark ediyor?",
+   "aciklama": "Beşik, bebeğin sesini fark edip sallanıyor.",
+   "kavram": "Akıllı Ürün"
+  },
+  {
+   "soru": "Otomobilin farları tünele girince kendiliğinden yandı. Hangi algılayıcı çalıştı?",
+   "secenekler": [
+    "Işık algılayıcısı",
+    "Ses algılayıcısı",
+    "Sıcaklık algılayıcısı"
+   ],
+   "dogru": 0,
+   "ipucu": "Tünelde ne değişti?",
+   "aciklama": "Tünel karanlıktır. Işığın azaldığı fark edildi.",
+   "kavram": "Algılayıcı"
+  },
+  {
+   "soru": "Buzdolabı kapısı açık kalınca ötüyor. Ötme hangi adımdır?",
+   "secenekler": [
+    "Algıla",
+    "Yap",
+    "Karar ver"
+   ],
+   "dogru": 1,
+   "ipucu": "Buzdolabı açık kapıyı fark etti. Ötmeden önce başka ne oldu?",
+   "aciklama": "Önce açık kapı algılandı, sonra karar verildi. Ötmek, yapma adımıdır.",
+   "kavram": "Üç Adımda Çalışmak"
+  },
+  {
+   "soru": "Yangın alarmının algılayıcısı tozla kapandı. Ne olur?",
+   "secenekler": [
+    "Alarm daha çok öter",
+    "Yangın söner",
+    "Dumanı fark edemez, ötmez"
+   ],
+   "dogru": 2,
+   "ipucu": "İlk adım olmazsa öbürleri olur mu?",
+   "aciklama": "Algılama olmazsa karar da ses de olmaz.",
+   "kavram": "Üç Adımda Çalışmak"
+  },
+  {
+   "soru": "Görme güçlüğü çeken dedesi için baston tasarlayan Emre önce neyi düşünmeli?",
+   "secenekler": [
+    "Dedesinin yürürken ne zorluk yaşadığını",
+    "Bastonun reklamını",
+    "Bastonun kutusunu"
+   ],
+   "dogru": 0,
+   "ipucu": "Tasarım neyle başlar?",
+   "aciklama": "Önce sorun bilinir, sonra çözüm tasarlanır.",
+   "kavram": "Problemle Başlamak"
+  },
+  {
+   "soru": "Akıllı saat nerede olduğunu kaydediyor. Güvenli olması için ne gerekir?",
+   "secenekler": [
+    "Kaydı herkesin görmesi",
+    "Kaydı yalnız izin verilenlerin görmesi",
+    "Saatin büyük olması"
+   ],
+   "dogru": 1,
+   "ipucu": "Bilgiyi kim görmeli?",
+   "aciklama": "Nerede olduğun özel bir bilgidir. Korunması gerekir.",
+   "kavram": "Güvenli Tasarım"
+  },
+  {
+   "soru": "Hangisinin akıllı olması gerçekten işe yarar?",
+   "secenekler": [
+    "Kilidi telefonla açılan silgi",
+    "Mesaj atan ataş",
+    "Gaz kaçağını haber veren cihaz"
+   ],
+   "dogru": 2,
+   "ipucu": "Hangisi önemli bir sorunu çözüyor?",
+   "aciklama": "Gaz kaçağını haber vermek can korur.",
+   "kavram": "Akıllı Olmalı mı?"
+  },
+  {
+   "soru": "Sulama sistemi, yağmur yağarken de bahçeyi suluyor. Nasıl akıllı hâle gelir?",
+   "secenekler": [
+    "Yağmuru fark eden bir algılayıcı eklenirse",
+    "Hortumu boyanırsa",
+    "Daha çok su konursa"
+   ],
+   "dogru": 0,
+   "ipucu": "Sistem neyi fark edemiyor?",
+   "aciklama": "Yağmuru algılarsa sulamayı durdurmaya karar verir.",
+   "kavram": "Akıllı Ürün"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}
