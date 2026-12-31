@@ -1,0 +1,266 @@
+{
+ "id": "u8k1",
+ "unite": "8. Ünite: Bütünleşik Öğrenme: STEAM",
+ "baslik": "STEAM'in Beş Alanı",
+ "sayfalar": "MEB programı",
+ "giris": "Bir uçurtmaya beş ayrı gözle bakacağız. Her göz başka bir soru sorar.",
+ "kaynakNotu": "STEAM'in açılımı ve sanatın sonradan eklenmesi: MEB Teknoloji ve Tasarım Öğretmen Kılavuzu (2021), s. 27–28, 276. Alanların tanımlanması: MEB öğretim programı (https://tymm.meb.gov.tr/teknoloji-tasarim-dersi/unite/1444). Alanların sorduğu sorular ve uçurtma örneği bizim sadeleştirmemiz.",
+ "kavramlar": [
+  {
+   "ad": "Bilim Gözü",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(78 46) scale(1.02)'><path d='M0,-34 L24,-4 L0,34 L-24,-4 Z' fill='#e0609a' stroke='#1b2340' stroke-width='1.8'/><path d='M0,-34 L24,-4 H0 Z M0,34 L-24,-4 H0 Z' fill='#ffd166'/><path d='M0,-34 V34 M-24,-4 H24' stroke='#8a5a2e' stroke-width='2.6'/><path d='M0,34 q10,8 0,16 t0,16' stroke='#c9d3f2' stroke-width='2.4' fill='none'/><path d='M-6,44 l12,6 M-6,58 l12,6' stroke='#4f7cff' stroke-width='3.4' stroke-linecap='round'/></g><g transform='translate(32 82) scale(1.1)'><circle r='21' fill='#4f8fe8' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 11) scale(0.72)'><path d='M-6,-40 H6 V-26 L18,-4 Q19,0 14,0 H-14 Q-19,0 -18,-4 L-6,-26 Z' fill='#e8f3ff' fill-opacity='.75' stroke='#1b2340' stroke-width='1.4'/><path d='M-11,-16 H11 L17,-4 Q18,-1 14,-1 H-14 Q-18,-1 -17,-4 Z' fill='#fff3b0'/><rect x='-8' y='-43' width='16' height='5' rx='2' fill='#c9d3f2' stroke='#1b2340'/><circle cx='-3' cy='-8' r='2.5' fill='#fff' fill-opacity='.8'/><circle cx='5' cy='-11' r='1.8' fill='#fff' fill-opacity='.8'/></g></g></svg>",
+   "aciklama": "Doğayı anlamaya çalışır. “Neden böyle oluyor?” diye sorar.",
+   "ek": "Uçurtmaya bakınca “Rüzgâr onu neden kaldırıyor?” der. Cevabı gözlem ve deneyle arar.",
+   "akilda": "Neden?",
+   "soru": {
+    "soru": "Bilim gözü hangi soruyu sorar?",
+    "secenekler": [
+     "Neden böyle oluyor?",
+     "Hangi renk güzel durur?",
+     "Kaç lira tutar?"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Bilim, olayların nedenini araştırır."
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Teknoloji Gözü",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(78 46) scale(1.02)'><path d='M0,-34 L24,-4 L0,34 L-24,-4 Z' fill='#e0609a' stroke='#1b2340' stroke-width='1.8'/><path d='M0,-34 L24,-4 H0 Z M0,34 L-24,-4 H0 Z' fill='#ffd166'/><path d='M0,-34 V34 M-24,-4 H24' stroke='#8a5a2e' stroke-width='2.6'/><path d='M0,34 q10,8 0,16 t0,16' stroke='#c9d3f2' stroke-width='2.4' fill='none'/><path d='M-6,44 l12,6 M-6,58 l12,6' stroke='#4f7cff' stroke-width='3.4' stroke-linecap='round'/></g><g transform='translate(32 82) scale(1.1)'><circle r='21' fill='#8a63e0' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 1) scale(0.82)'><rect x='-14' y='-13' width='28' height='19' rx='2.5' fill='#dfe6f5' stroke='#1b2340' stroke-width='1.6'/><rect x='-11' y='-10' width='22' height='13' fill='#9fd8ff'/><path d='M-18,8 H18 L15,12 H-15 Z' fill='#aeb6c8' stroke='#1b2340' stroke-width='1.4'/></g></g></svg>",
+   "aciklama": "İşimizi kolaylaştıran araç ve yöntemlere bakar.",
+   "ek": "Uçurtmanın ipini elle toplamak yorucudur. Makara, bu işi kolaylaştırır.",
+   "akilda": "Hangi araç?",
+   "soru": {
+    "soru": "Uçurtma ipini kolayca toplamaya ne yarar?",
+    "secenekler": [
+     "Bulut",
+     "Makara",
+     "Boya"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Makara, ip toplama işini kolaylaştıran bir araçtır."
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Mühendislik Gözü",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(78 46) scale(1.02)'><path d='M0,-34 L24,-4 L0,34 L-24,-4 Z' fill='#e0609a' stroke='#1b2340' stroke-width='1.8'/><path d='M0,-34 L24,-4 H0 Z M0,34 L-24,-4 H0 Z' fill='#ffd166'/><path d='M0,-34 V34 M-24,-4 H24' stroke='#8a5a2e' stroke-width='2.6'/><path d='M0,34 q10,8 0,16 t0,16' stroke='#c9d3f2' stroke-width='2.4' fill='none'/><path d='M-6,44 l12,6 M-6,58 l12,6' stroke='#4f7cff' stroke-width='3.4' stroke-linecap='round'/></g><g transform='translate(32 82) scale(1.1)'><circle r='21' fill='#e8892f' stroke='#fff' stroke-width='2.4'/><g transform='translate(2 -1) scale(0.82)'><g transform='rotate(40)'><rect x='-3.5' y='-6' width='7' height='24' rx='3' fill='#dfe6f5' stroke='#1b2340' stroke-width='1.6'/><path d='M-9,-8 a9,9 0 0 1 5,-9 v7 h8 v-7 a9,9 0 0 1 5,9 a9,9 0 0 1 -18,0 Z' fill='#dfe6f5' stroke='#1b2340' stroke-width='1.6'/></g></g></g></svg>",
+   "aciklama": "Bilgiyi kullanıp çalışan ve sağlam bir çözüm kurar.",
+   "ek": "Çıtaları öyle bağlar ki uçurtma rüzgârda kırılmaz.",
+   "akilda": "Nasıl çalışır, nasıl dayanır?",
+   "soru": {
+    "soru": "Uçurtma rüzgârda kırılmasın diye uğraşan göz hangisi?",
+    "secenekler": [
+     "Sanat gözü",
+     "Bilim gözü",
+     "Mühendislik gözü"
+    ],
+    "dogru": 2,
+    "ipucu": "Sağlam çözüm kuran gözü ara.",
+    "aciklama": "Çalışan ve sağlam çözümü mühendislik kurar."
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Sanat Gözü",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(78 46) scale(1.02)'><path d='M0,-34 L24,-4 L0,34 L-24,-4 Z' fill='#e0609a' stroke='#1b2340' stroke-width='1.8'/><path d='M0,-34 L24,-4 H0 Z M0,34 L-24,-4 H0 Z' fill='#ffd166'/><path d='M0,-34 V34 M-24,-4 H24' stroke='#8a5a2e' stroke-width='2.6'/><path d='M0,34 q10,8 0,16 t0,16' stroke='#c9d3f2' stroke-width='2.4' fill='none'/><path d='M-6,44 l12,6 M-6,58 l12,6' stroke='#4f7cff' stroke-width='3.4' stroke-linecap='round'/></g><g transform='translate(32 82) scale(1.1)'><circle r='21' fill='#e0609a' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 1) scale(0.85)'><path d='M-16,2 C-18,-14 -2,-18 8,-14 C20,-9 18,6 9,5 C3,4 4,10 0,13 C-6,17 -15,12 -16,2 Z' fill='#f1d6ae' stroke='#1b2340' stroke-width='1.6'/><circle cx='-9' cy='-1' r='3' fill='#e0565b'/><circle cx='-3' cy='-9' r='3' fill='#ffd166'/><circle cx='7' cy='-8' r='3' fill='#2f9e6e'/><circle cx='-7' cy='8' r='2.6' fill='#4f7cff'/></g></g></svg>",
+   "aciklama": "Ürünün nasıl göründüğüne ve ne hissettirdiğine bakar.",
+   "ek": "Uçurtmanın rengini, desenini ve kuyruğunun duruşunu seçer.",
+   "akilda": "Nasıl görünür, ne hissettirir?",
+   "soru": {
+    "soru": "Sanat gözü uçurtmada neyi seçer?",
+    "secenekler": [
+     "İpin kaç metre olacağını",
+     "Rengi ve deseni",
+     "Rüzgârın hızını"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Sanat, görünüşle ve verdiği duyguyla ilgilenir."
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Matematik Gözü",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(78 46) scale(1.02)'><path d='M0,-34 L24,-4 L0,34 L-24,-4 Z' fill='#e0609a' stroke='#1b2340' stroke-width='1.8'/><path d='M0,-34 L24,-4 H0 Z M0,34 L-24,-4 H0 Z' fill='#ffd166'/><path d='M0,-34 V34 M-24,-4 H24' stroke='#8a5a2e' stroke-width='2.6'/><path d='M0,34 q10,8 0,16 t0,16' stroke='#c9d3f2' stroke-width='2.4' fill='none'/><path d='M-6,44 l12,6 M-6,58 l12,6' stroke='#4f7cff' stroke-width='3.4' stroke-linecap='round'/></g><g transform='translate(32 82) scale(1.1)'><circle r='21' fill='#2f9e6e' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 0) scale(0.88)'><g transform='rotate(-32)'><rect x='-19' y='-6' width='38' height='12' rx='2' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><path d='M-15,-6 v4' stroke='#1b2340' stroke-width='1.4'/><path d='M-10,-6 v6' stroke='#1b2340' stroke-width='1.4'/><path d='M-5,-6 v4' stroke='#1b2340' stroke-width='1.4'/><path d='M0,-6 v6' stroke='#1b2340' stroke-width='1.4'/><path d='M5,-6 v4' stroke='#1b2340' stroke-width='1.4'/><path d='M10,-6 v6' stroke='#1b2340' stroke-width='1.4'/><path d='M15,-6 v4' stroke='#1b2340' stroke-width='1.4'/></g></g></g></svg>",
+   "aciklama": "Ölçer, sayar ve hesaplar. “Ne kadar?” diye sorar.",
+   "ek": "İki yandaki kanatları eşit ölçer. Eşit olmazsa uçurtma yana yatar.",
+   "akilda": "Ne kadar?",
+   "soru": {
+    "soru": "Uçurtmanın iki yanı neden eşit ölçülür?",
+    "secenekler": [
+     "Daha pahalı olsun diye",
+     "Rengi solmasın diye",
+     "Yana yatmasın diye"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "İki yan eşit olunca uçurtma dengede uçar."
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "STEM'den STEAM'e",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><text x='60' y='48' text-anchor='middle' fill='#c9d3f2' font-size='25' font-weight='700'>STEM</text><path d='M60,56 L60.0,66.0' stroke='#ffd166' stroke-width='4' stroke-linecap='round'/><path d='M60,72 L54.7,62.3 L65.3,62.3 Z' fill='#ffd166'/><text x='60' y='100' text-anchor='middle' font-size='25' font-weight='800' font-family='sans-serif' fill='#fff'>STE<tspan fill='#ff8fc0'>A</tspan>M</text></svg>",
+   "aciklama": "Önce dört alan vardı ve adı STEM'di. Sonra sanat eklendi, STEAM oldu.",
+   "ek": "Çünkü yaratıcılık yönü eksik kalıyordu.",
+   "akilda": "Sanat sonradan geldi",
+   "soru": {
+    "soru": "Sanat STEM'e neden eklendi?",
+    "secenekler": [
+     "Matematik zor geldiği için",
+     "Yaratıcılık eksik kaldığı için",
+     "Bilim gereksiz olduğu için"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ikinci cümlesini hatırla.",
+    "aciklama": "Dört alan vardı ama yaratıcılık yönü eksikti. Bu yüzden sanat eklendi."
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "akildaKalsin": [
+  "Bilim “Neden?” diye sorar.",
+  "Teknoloji, işi kolaylaştıran araçları kullanır.",
+  "Mühendislik, çalışan ve sağlam çözüm kurar.",
+  "Sanat, görünüşe ve duyguya bakar.",
+  "Matematik ölçer ve hesaplar."
+ ],
+ "sorular": [
+  {
+   "soru": "Duru, buzun tuz dökülünce neden eridiğini merak edip deney yaptı. Hangi gözle baktı?",
+   "secenekler": [
+    "Bilim gözü",
+    "Sanat gözü",
+    "Matematik gözü"
+   ],
+   "dogru": 0,
+   "ipucu": "Duru'nun sorusundaki soru kelimesine bak.",
+   "aciklama": "“Neden?” sorusunu deneyle araştırmak bilimdir.",
+   "kavram": "Bilim Gözü"
+  },
+  {
+   "soru": "Bir köprünün ağır kamyonları taşıyabilmesi için çalışan kimdir?",
+   "secenekler": [
+    "Ressam",
+    "Mühendis",
+    "Müzisyen"
+   ],
+   "dogru": 1,
+   "ipucu": "Dayanıklı çözümü kim kurar?",
+   "aciklama": "Sağlam ve çalışan çözümü mühendis kurar.",
+   "kavram": "Mühendislik Gözü"
+  },
+  {
+   "soru": "Kitap kapağının rengi, okuyana huzur versin isteniyor. Hangi göz iş başında?",
+   "secenekler": [
+    "Matematik gözü",
+    "Teknoloji gözü",
+    "Sanat gözü"
+   ],
+   "dogru": 2,
+   "ipucu": "“Huzur” bir ölçü mü, bir duygu mu?",
+   "aciklama": "Görünüşün verdiği duyguyla sanat ilgilenir.",
+   "kavram": "Sanat Gözü"
+  },
+  {
+   "soru": "Halı odaya sığacak mı? Bunu anlamak için hangi göz gerekir?",
+   "secenekler": [
+    "Matematik gözü",
+    "Sanat gözü",
+    "Bilim gözü"
+   ],
+   "dogru": 0,
+   "ipucu": "Bunu metreyle anlarız.",
+   "aciklama": "Odayı ve halıyı ölçmek matematiktir.",
+   "kavram": "Matematik Gözü"
+  },
+  {
+   "soru": "Elle yarım saatte çırpılan krema, mikserle iki dakikada hazır oluyor. Bu neyin katkısıdır?",
+   "secenekler": [
+    "Sanatın",
+    "Teknolojinin",
+    "Tarihin"
+   ],
+   "dogru": 1,
+   "ipucu": "Mikser ne işe yaradı?",
+   "aciklama": "Mikser, işi kolaylaştıran bir araçtır. Bu teknolojidir.",
+   "kavram": "Teknoloji Gözü"
+  },
+  {
+   "soru": "Bir robot güvenli ve iyi çalışıyor. Ama görünüşü çocukları korkutuyor. Hangi alan ihmal edilmiş olabilir?",
+   "secenekler": [
+    "Matematik",
+    "Mühendislik",
+    "Sanat"
+   ],
+   "dogru": 2,
+   "ipucu": "Çocuklar neden korkuyor?",
+   "aciklama": "Robot çalışıyor. Görünüşü ve verdiği duygu eksik kalmış.",
+   "kavram": "STEM'den STEAM'e"
+  },
+  {
+   "soru": "Hangi eşleştirme doğrudur?",
+   "secenekler": [
+    "Matematik – melodiyi beğenmek",
+    "Bilim – gökkuşağının nedenini araştırmak",
+    "Sanat – yolun kaç metre olduğunu ölçmek"
+   ],
+   "dogru": 1,
+   "ipucu": "Her alanın sorusunu hatırla.",
+   "aciklama": "Bilim, “Neden?” sorusunun peşindedir.",
+   "kavram": "Bilim Gözü"
+  },
+  {
+   "soru": "Kuş evi tasarımında “Çatı yağmurda çökmesin.” deniyor. Bu cümle hangi gözden gelir?",
+   "secenekler": [
+    "Sanat gözü",
+    "Matematik gözü",
+    "Mühendislik gözü"
+   ],
+   "dogru": 2,
+   "ipucu": "Cümle güzellikten mi, sağlamlıktan mı söz ediyor?",
+   "aciklama": "Sağlamlık mühendisliğin işidir.",
+   "kavram": "Mühendislik Gözü"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Bilim Gözü": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim nedenini araştırıyor? Dokun.",
+     "cumle": "{Tuna, duvarı maviye boyadı.} {+Aslı, mumun niçin söndüğünü inceledi.} {Kerem, on adım saydı.}"
+    }
+   },
+   "Mühendislik Gözü": {
+    "ara": {
+     "yer": "e",
+     "soru": "Dayanıklılığı düşünen kim? Dokun.",
+     "cumle": "{Nil, kutuya çiçek çizdi.} {Mert, kutunun boyunu yazdı.} {+Seda, kutu ezilmesin diye köşeleri destekledi.}"
+    }
+   },
+   "Matematik Gözü": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim ölçüyor? Dokun.",
+     "cumle": "{+Oya, masaya cetvel tuttu.} {Cem, masanın rengini beğendi.} {Alp, masanın tozunu aldı.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 1,
+    "c": "Teknoloji, işi {kolaylaştıran|zorlaştıran} araçları kullanır."
+   },
+   {
+    "i": 3,
+    "c": "Sanat, görünüşe ve {duyguya|ağırlığa} bakar."
+   }
+  ]
+ }
+}

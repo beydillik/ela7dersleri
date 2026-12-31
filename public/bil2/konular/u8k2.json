@@ -1,0 +1,213 @@
+{
+ "id": "u8k2",
+ "unite": "8. Ünite: Bütünleşik Öğrenme: STEAM",
+ "baslik": "Alanlar Birlikte Çalışınca",
+ "sayfalar": "MEB programı",
+ "giris": "Su şişesi, telefon, otomobil… Hepsinin arkasında birlikte çalışan alanlar var. İzleyelim.",
+ "kaynakNotu": "Ürünleri STEAM alanlarına göre inceleme, su şişesi, telefon ve otomobil örnekleri: MEB öğretim programı (https://tymm.meb.gov.tr/teknoloji-tasarim-dersi/unite/1444). Alanların birbirini tamamlaması: MEB Teknoloji ve Tasarım Öğretmen Kılavuzu (2021), s. 27–28. Ürünlerdeki ayrıntılar (kabartma çizgiler, dokunmatik ekran, hava akışı) ve sandalye örneği bizim eklediğimiz genel bilgidir; çizimler temsilîdir.",
+ "kavramlar": [
+  {
+   "ad": "Ürüne Beş Gözle Bakmak",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 96) scale(1.9)'><path d='M-4,-34 H4 V-27 Q9,-23 9,-17 V-2 Q9,0 7,0 H-7 Q-9,0 -9,-2 V-17 Q-9,-23 -4,-27 Z' fill='#9fd8ff' stroke='#1b2340' stroke-width='1.2'/><rect x='-5' y='-39' width='10' height='6' rx='1.5' fill='#2f9e6e' stroke='#1b2340' stroke-width='.8'/><rect x='-9' y='-17' width='18' height='9' fill='#fff7e0'/><circle cy='-12.5' r='3' fill='#e0565b'/></g><g transform='translate(22 30) scale(0.55)'><circle r='21' fill='#4f8fe8' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 11) scale(0.72)'><path d='M-6,-40 H6 V-26 L18,-4 Q19,0 14,0 H-14 Q-19,0 -18,-4 L-6,-26 Z' fill='#e8f3ff' fill-opacity='.75' stroke='#1b2340' stroke-width='1.4'/><path d='M-11,-16 H11 L17,-4 Q18,-1 14,-1 H-14 Q-18,-1 -17,-4 Z' fill='#fff3b0'/><rect x='-8' y='-43' width='16' height='5' rx='2' fill='#c9d3f2' stroke='#1b2340'/><circle cx='-3' cy='-8' r='2.5' fill='#fff' fill-opacity='.8'/><circle cx='5' cy='-11' r='1.8' fill='#fff' fill-opacity='.8'/></g></g><g transform='translate(98 30) scale(0.55)'><circle r='21' fill='#8a63e0' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 1) scale(0.82)'><rect x='-14' y='-13' width='28' height='19' rx='2.5' fill='#dfe6f5' stroke='#1b2340' stroke-width='1.6'/><rect x='-11' y='-10' width='22' height='13' fill='#9fd8ff'/><path d='M-18,8 H18 L15,12 H-15 Z' fill='#aeb6c8' stroke='#1b2340' stroke-width='1.4'/></g></g><g transform='translate(18 66) scale(0.55)'><circle r='21' fill='#e8892f' stroke='#fff' stroke-width='2.4'/><g transform='translate(2 -1) scale(0.82)'><g transform='rotate(40)'><rect x='-3.5' y='-6' width='7' height='24' rx='3' fill='#dfe6f5' stroke='#1b2340' stroke-width='1.6'/><path d='M-9,-8 a9,9 0 0 1 5,-9 v7 h8 v-7 a9,9 0 0 1 5,9 a9,9 0 0 1 -18,0 Z' fill='#dfe6f5' stroke='#1b2340' stroke-width='1.6'/></g></g></g><g transform='translate(102 66) scale(0.55)'><circle r='21' fill='#e0609a' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 1) scale(0.85)'><path d='M-16,2 C-18,-14 -2,-18 8,-14 C20,-9 18,6 9,5 C3,4 4,10 0,13 C-6,17 -15,12 -16,2 Z' fill='#f1d6ae' stroke='#1b2340' stroke-width='1.6'/><circle cx='-9' cy='-1' r='3' fill='#e0565b'/><circle cx='-3' cy='-9' r='3' fill='#ffd166'/><circle cx='7' cy='-8' r='3' fill='#2f9e6e'/><circle cx='-7' cy='8' r='2.6' fill='#4f7cff'/></g></g><g transform='translate(24 100) scale(0.55)'><circle r='21' fill='#2f9e6e' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 0) scale(0.88)'><g transform='rotate(-32)'><rect x='-19' y='-6' width='38' height='12' rx='2' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><path d='M-15,-6 v4' stroke='#1b2340' stroke-width='1.4'/><path d='M-10,-6 v6' stroke='#1b2340' stroke-width='1.4'/><path d='M-5,-6 v4' stroke='#1b2340' stroke-width='1.4'/><path d='M0,-6 v6' stroke='#1b2340' stroke-width='1.4'/><path d='M5,-6 v4' stroke='#1b2340' stroke-width='1.4'/><path d='M10,-6 v6' stroke='#1b2340' stroke-width='1.4'/><path d='M15,-6 v4' stroke='#1b2340' stroke-width='1.4'/></g></g></g></svg>",
+   "aciklama": "Sıradan bir üründe bile beş alanın emeği vardır.",
+   "ek": "Su şişesinin malzemesi, ölçüsü, sağlamlığı ve rengi ayrı ayrı düşünülür.",
+   "akilda": "Bir ürün, beş alan",
+   "soru": {
+    "soru": "Şişenin kolay ezilmemesini en çok hangi alan düşünür?",
+    "secenekler": [
+     "Sanat",
+     "Tarih",
+     "Mühendislik"
+    ],
+    "dogru": 2,
+    "ipucu": "Sağlamlıkla hangi alan ilgilenir?",
+    "aciklama": "Sağlamlık mühendisliğin işidir."
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Telefondaki Alanlar",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 104) scale(2)'><rect x='-13' y='-46' width='26' height='46' rx='4' fill='#24305a' stroke='#c9d3f2' stroke-width='2'/><rect x='-10' y='-40' width='20' height='32' fill='#9fd8ff'/><circle cy='-4' r='1.8' fill='#c9d3f2'/><rect x='-8.5' y='-37' width='7' height='7' rx='2' fill='#e0565b'/><rect x='1.5' y='-37' width='7' height='7' rx='2' fill='#2f9e6e'/><rect x='-8.5' y='-27' width='7' height='7' rx='2' fill='#ffd166'/><rect x='1.5' y='-27' width='7' height='7' rx='2' fill='#8a63e0'/></g></svg>",
+   "aciklama": "Telefonda bütün alanlar küçücük bir kutuda buluşur.",
+   "ek": "Ekranın dokunmayı nasıl anladığını bilim açıklar. Fotoğrafın renklerini matematik sayıyla yazar.",
+   "akilda": "Cepte beş alan",
+   "soru": {
+    "soru": "Fotoğrafın renklerini sayıyla yazmak hangi alanın işidir?",
+    "secenekler": [
+     "Matematiğin",
+     "Sanatın",
+     "Tarihin"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Sayılarla çalışmak matematiğin işidir."
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Alanların Birbirini Etkilemesi",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 88) scale(0.82)'><path d='M-58,0 Q-62,-20 -36,-22 Q-18,-46 8,-46 Q32,-45 50,-20 Q62,-16 60,0 Z' fill='#e0565b' stroke='#1b2340' stroke-width='2'/><path d='M-26,-23 Q-14,-38 2,-39 V-23 Z M8,-39 Q26,-37 38,-22 H8 Z' fill='#cfe6ff' stroke='#1b2340'/><circle cx='-32' r='10' fill='#24304a' stroke='#c9d3f2' stroke-width='3'/><circle cx='34' r='10' fill='#24304a' stroke='#c9d3f2' stroke-width='3'/></g><path d='M8,34 Q52,14 108,40' stroke='#9fd8ff' stroke-width='4' fill='none' stroke-linecap='round'/><path d='M14,48 Q50,30 88,48' stroke='#9fd8ff' stroke-width='4' fill='none' stroke-linecap='round'/></svg>",
+   "aciklama": "Bir alanın kararı, öbür alanların işini değiştirir.",
+   "ek": "Otomobilin çatısı alçalırsa koltukların yeri de değişir. Bu yüzden ekip sürekli konuşur.",
+   "akilda": "Biri değişir, hepsi etkilenir",
+   "soru": {
+    "soru": "Tasarım ekibi neden sürekli konuşur?",
+    "secenekler": [
+     "Vakit geçirmek için",
+     "Kararlar birbirini etkilediği için",
+     "İşi yavaşlatmak için"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Bir kararı herkes bilmeli, çünkü öbür işleri de değiştirir."
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Eksik Alan",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 104) scale(1)'><path d='M-22,-34 V-86 M22,-34 V-86' stroke='#b98a4a' stroke-width='7' stroke-linecap='round'/><path d='M-22,-80 H22 M-22,-64 H22' stroke='#b98a4a' stroke-width='7'/><path d='M-22,-32 V0 M22,-32 V-14' stroke='#b98a4a' stroke-width='7' stroke-linecap='round'/><rect x='-29' y='-40' width='58' height='10' rx='4' fill='#b98a4a' stroke='#1b2340' stroke-width='1.8'/></g><path d='M22,108 H98' stroke='#5c6aa0' stroke-width='3'/><path d='M94,30 q8,8 0,16 M102,24 q12,14 0,28' stroke='#ff7b54' stroke-width='3.4' fill='none' stroke-linecap='round'/></svg>",
+   "aciklama": "Bir alan unutulursa ürün bunu belli eder.",
+   "ek": "Ölçüsü yanlış sandalye sallanır, sağlam olmayan sandalye kırılır.",
+   "akilda": "Unutulan, belli olur",
+   "soru": {
+    "soru": "Perde pencereye kısa geldi. Hangi alan ihmal edilmiş?",
+    "secenekler": [
+     "Sanat",
+     "Bilim",
+     "Matematik"
+    ],
+    "dogru": 2,
+    "ipucu": "Perdeyi dikmeden önce ne yapmalıydık?",
+    "aciklama": "Pencereyi ölçmek matematiğin işidir."
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Bütünleşik Tasarım",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60.0 30.0) scale(0.72)'><circle r='21' fill='#4f8fe8' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 11) scale(0.72)'><path d='M-6,-40 H6 V-26 L18,-4 Q19,0 14,0 H-14 Q-19,0 -18,-4 L-6,-26 Z' fill='#e8f3ff' fill-opacity='.75' stroke='#1b2340' stroke-width='1.4'/><path d='M-11,-16 H11 L17,-4 Q18,-1 14,-1 H-14 Q-18,-1 -17,-4 Z' fill='#fff3b0'/><rect x='-8' y='-43' width='16' height='5' rx='2' fill='#c9d3f2' stroke='#1b2340'/><circle cx='-3' cy='-8' r='2.5' fill='#fff' fill-opacity='.8'/><circle cx='5' cy='-11' r='1.8' fill='#fff' fill-opacity='.8'/></g></g><g transform='translate(88.5313518908538 50.72843274951461) scale(0.72)'><circle r='21' fill='#8a63e0' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 1) scale(0.82)'><rect x='-14' y='-13' width='28' height='19' rx='2.5' fill='#dfe6f5' stroke='#1b2340' stroke-width='1.6'/><rect x='-11' y='-10' width='22' height='13' fill='#9fd8ff'/><path d='M-18,8 H18 L15,12 H-15 Z' fill='#aeb6c8' stroke='#1b2340' stroke-width='1.4'/></g></g><g transform='translate(77.63535652022097 84.26920271464846) scale(0.72)'><circle r='21' fill='#e8892f' stroke='#fff' stroke-width='2.4'/><g transform='translate(2 -1) scale(0.82)'><g transform='rotate(40)'><rect x='-3.5' y='-6' width='7' height='24' rx='3' fill='#dfe6f5' stroke='#1b2340' stroke-width='1.6'/><path d='M-9,-8 a9,9 0 0 1 5,-9 v7 h8 v-7 a9,9 0 0 1 5,9 a9,9 0 0 1 -18,0 Z' fill='#dfe6f5' stroke='#1b2340' stroke-width='1.6'/></g></g></g><g transform='translate(42.3691410400472 84.27247025612046) scale(0.72)'><circle r='21' fill='#e0609a' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 1) scale(0.85)'><path d='M-16,2 C-18,-14 -2,-18 8,-14 C20,-9 18,6 9,5 C3,4 4,10 0,13 C-6,17 -15,12 -16,2 Z' fill='#f1d6ae' stroke='#1b2340' stroke-width='1.6'/><circle cx='-9' cy='-1' r='3' fill='#e0565b'/><circle cx='-3' cy='-9' r='3' fill='#ffd166'/><circle cx='7' cy='-8' r='3' fill='#2f9e6e'/><circle cx='-7' cy='8' r='2.6' fill='#4f7cff'/></g></g><g transform='translate(31.466930511043994 50.73371997302003) scale(0.72)'><circle r='21' fill='#2f9e6e' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 0) scale(0.88)'><g transform='rotate(-32)'><rect x='-19' y='-6' width='38' height='12' rx='2' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><path d='M-15,-6 v4' stroke='#1b2340' stroke-width='1.4'/><path d='M-10,-6 v6' stroke='#1b2340' stroke-width='1.4'/><path d='M-5,-6 v4' stroke='#1b2340' stroke-width='1.4'/><path d='M0,-6 v6' stroke='#1b2340' stroke-width='1.4'/><path d='M5,-6 v4' stroke='#1b2340' stroke-width='1.4'/><path d='M10,-6 v6' stroke='#1b2340' stroke-width='1.4'/><path d='M15,-6 v4' stroke='#1b2340' stroke-width='1.4'/></g></g></g><circle cx='60' cy='60' r='13' fill='#ffd166' stroke='#1b2340' stroke-width='2'/><circle cx='60' cy='60' r='9' fill='#2f9e6e' stroke='#fff' stroke-width='1.5'/><path d='M56.0,60 l3.1,3.6 l5.4,-6.8' stroke='#fff' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+   "aciklama": "Bütünleşik, parçaları birleşip tek bir bütün olmuş demektir.",
+   "ek": "Bütünleşik tasarımda alanlar sırayla değil, birlikte çalışır.",
+   "akilda": "Hepsi birlikte",
+   "soru": {
+    "soru": "“Bütünleşik” ne demektir?",
+    "secenekler": [
+     "Parçalara ayrılmış",
+     "Yarım kalmış",
+     "Birleşip bütün olmuş"
+    ],
+    "dogru": 2,
+    "ipucu": "Kelimenin içindeki “bütün” sözüne bak.",
+    "aciklama": "Bütünleşik, parçaları birleşip bütün olmuş demektir."
+   },
+   "renk": "#c2487f"
+  }
+ ],
+ "akildaKalsin": [
+  "Her ürünün arkasında birden çok alan vardır.",
+  "Telefonda beş alan küçük bir kutuda buluşur.",
+  "Bir alanın kararı öbürlerini de etkiler.",
+  "Unutulan alan, üründe belli olur.",
+  "Bütünleşik tasarımda alanlar birlikte çalışır."
+ ],
+ "sorular": [
+  {
+   "soru": "Okul çantasının askısı yumuşak, dikişi sağlam, deseni hoş. Bu bize ne gösterir?",
+   "secenekler": [
+    "Çantayı tek alanın yaptığını",
+    "Birkaç alanın birlikte çalıştığını",
+    "Çantanın kendiliğinden oluştuğunu"
+   ],
+   "dogru": 1,
+   "ipucu": "Üç özellik aynı alandan mı gelir?",
+   "aciklama": "Sağlamlık, rahatlık ve görünüş farklı alanların işidir.",
+   "kavram": "Ürüne Beş Gözle Bakmak"
+  },
+  {
+   "soru": "Bir çizgi filmde karakterlerin sevimli görünmesini kim sağlar?",
+   "secenekler": [
+    "Çizer",
+    "Elektrikçi",
+    "Matematikçi"
+   ],
+   "dogru": 0,
+   "ipucu": "Sevimli görünüş hangi alanın işi?",
+   "aciklama": "Görünüş ve duygu sanatın işidir. Bunu çizer yapar.",
+   "kavram": "Ürüne Beş Gözle Bakmak"
+  },
+  {
+   "soru": "Telefonun kamerası büyütülecek. Mühendis hemen ne düşünmelidir?",
+   "secenekler": [
+    "Kutuda başka neye yer kalacağını",
+    "Reklam şarkısını",
+    "Kutunun üstündeki yazıyı"
+   ],
+   "dogru": 0,
+   "ipucu": "Telefonun içi büyük mü, küçük mü?",
+   "aciklama": "Yer azdır. Kamera büyürse öbür parçalar da etkilenir.",
+   "kavram": "Alanların Birbirini Etkilemesi"
+  },
+  {
+   "soru": "Çizer arabaya kocaman cam çizdi. Bilim insanı “Yazın içerisi çok ısınır.” dedi. Ekip ne yapmalı?",
+   "secenekler": [
+    "Uyarıyı dinlememeli",
+    "Arabadan vazgeçmeli",
+    "Çözümü birlikte aramalı"
+   ],
+   "dogru": 2,
+   "ipucu": "İki alanın sözü de önemli.",
+   "aciklama": "Kararlar birbirini etkiler. Ekip ortak çözüm bulur.",
+   "kavram": "Alanların Birbirini Etkilemesi"
+  },
+  {
+   "soru": "Çok güzel bir vazo yapılmış ama su sızdırıyor. Hangi alan ihmal edilmiş?",
+   "secenekler": [
+    "Sanat",
+    "Mühendislik",
+    "Müzik"
+   ],
+   "dogru": 1,
+   "ipucu": "Sorun görünüşünde mi, çalışmasında mı?",
+   "aciklama": "İşini yapan, sağlam ürün mühendislik ister.",
+   "kavram": "Eksik Alan"
+  },
+  {
+   "soru": "Raf duvara eğri takılmış, kitaplar kayıyor. Hangisi unutulmuş?",
+   "secenekler": [
+    "Rafı boyamak",
+    "Kitapları okumak",
+    "Rafı ölçerek takmak"
+   ],
+   "dogru": 2,
+   "ipucu": "Eğriliği önceden nasıl fark ederdik?",
+   "aciklama": "Ölçmek unutulmuş. Ölçü matematiğin işidir.",
+   "kavram": "Eksik Alan"
+  },
+  {
+   "soru": "Hangi ekip bütünleşik çalışıyor?",
+   "secenekler": [
+    "Herkes işini gizli tutuyor",
+    "Herkes fikrini ortak tasarımda birleştiriyor",
+    "Yalnız bir kişi her şeye karar veriyor"
+   ],
+   "dogru": 1,
+   "ipucu": "“Bütün” sözünü düşün.",
+   "aciklama": "Fikirler tek bir üründe birleşiyor.",
+   "kavram": "Bütünleşik Tasarım"
+  },
+  {
+   "soru": "Dokunmayı anlayan ekranı geliştirmek için önce ne gerekir?",
+   "secenekler": [
+    "Ekranın nasıl çalıştığını araştırmak",
+    "Telefona süs takmak",
+    "Telefonu saklamak"
+   ],
+   "dogru": 0,
+   "ipucu": "Bilim hangi soruyu sorar?",
+   "aciklama": "Önce bilim araştırır, sonra ekran geliştirilir.",
+   "kavram": "Telefondaki Alanlar"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "izle": 4
+}

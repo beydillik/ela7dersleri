@@ -1,0 +1,266 @@
+{
+ "id": "u8k4",
+ "unite": "8. Ünite: Bütünleşik Öğrenme: STEAM",
+ "baslik": "STEAM ile Problem Çözmek",
+ "sayfalar": "MEB programı",
+ "giris": "Okulda bir musluk durmadan damlıyor. Bu problemi STEAM ile adım adım çözelim.",
+ "kaynakNotu": "Problemi yapılandırma, tahmin, akıl yürütme, çözümü değerlendirme ve proje önerisinin bölümleri (problem, gerekçe, hedef kitle, çözüm fikri, katkı haritası): MEB öğretim programı (https://tymm.meb.gov.tr/teknoloji-tasarim-dersi/unite/1444). Prototip, deneme ve yeniden tasarlama: MEB Scientix, STEM Eğitimi Nedir? (https://scientix.eba.gov.tr/wp-content/uploads/2025/05/STEM-egitimi-nedir.pdf). Damlayan musluk örneği bizim.",
+ "kavramlar": [
+  {
+   "ad": "Problemi Netleştirmek",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(56 66) scale(1.35)'><path d='M-24,-34 H4 Q16,-34 16,-22 V-16 H6 V-21 Q6,-25 2,-25 H-24 Z' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.3'/><path d='M-10,-34 V-42 M-19,-43 H-1' stroke='#7d8bb8' stroke-width='5' stroke-linecap='round'/><path d='M11,-10 q-7,9 0,12 q7,-3 0,-12 Z' fill='#5ec4ff' stroke='#1b2340' stroke-width='.8'/></g><g transform='translate(94 96) scale(1)'><text text-anchor='middle' y='12' fill='#ffd166' font-size='34' font-weight='800'>?</text></g></svg>",
+   "aciklama": "“Su boşa gidiyor.” demek yetmez, ne olduğu açıkça yazılır.",
+   "ek": "“İkinci kattaki musluk gece boyunca damlıyor.” gibi. Net problem daha kolay çözülür.",
+   "akilda": "Ne, nerede, ne zaman?",
+   "soru": {
+    "soru": "Problem neden açıkça yazılır?",
+    "secenekler": [
+     "Defter dolsun diye",
+     "Daha kolay çözülsün diye",
+     "Kimse anlamasın diye"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın son cümlesini hatırla.",
+    "aciklama": "Net yazılan problem daha kolay çözülür."
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "Kim İçin, Neden?",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(30 104) scale(1.05)'><g transform='translate(0 0) scale(1.0)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#4f7cff' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g></g><g transform='translate(60 104) scale(1.05)'><path d='M-9,-24 Q-11,-42 0,-41 Q11,-42 9,-24 Z' fill='#5a3a26' stroke='#1b2340' stroke-width='.8'/><g transform='translate(0 0) scale(1)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#e0609a' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><path d='M-7,-32 Q-5,-40 0,-39 Q5,-40 7,-32 Q0,-37 -7,-32 Z' fill='#5a3a26'/></g><g transform='translate(90 104) scale(1.15)'><rect x='-15' y='-22' width='10' height='17' rx='3' fill='#e0565b' stroke='#1b2340' stroke-width='.8'/><g transform='translate(0 0) scale(0.85)'><path d='M-11,0 Q-12,-24 0,-25 Q12,-24 11,0 Z' fill='#2f9e6e' stroke='#1b2340' stroke-width='1'/><circle cy='-31' r='7' fill='#e9cfa8' stroke='#1b2340' stroke-width='1'/></g><g transform='translate(9 -4) scale(0.42)'><path d='M-15,-20 H11 Q15,-20 15,-16 V0 H-11 Q-15,0 -15,-4 Z' fill='#ffd166' stroke='#1b2340'/><path d='M-15,-4 Q-15,-8 -11,-8 H15 V0 H-11 Q-15,0 -15,-4 Z' fill='#fff' stroke='#1b2340' stroke-width='.8'/></g></g><g transform='translate(60 34) scale(1.2)'><path d='M0,16 Q-26,-2 -18,-16 Q-8,-26 0,-12 Q8,-26 18,-16 Q26,-2 0,16 Z' fill='#e0565b' stroke='#1b2340' stroke-width='1.4'/></g></svg>",
+   "aciklama": "Çözüm kime yarayacak ve neden önemli, bu da yazılır.",
+   "ek": "Musluk onarılırsa okul su kazanır, herkes yararlanır.",
+   "akilda": "Yararı kime?",
+   "soru": {
+    "soru": "“Kim için?” sorusu neyi anlatır?",
+    "secenekler": [
+     "Çözümün kime yarayacağını",
+     "Ürünün rengini",
+     "Projenin kaç sayfa olduğunu"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "“Kim için?” sorusu, çözümden yararlanacak kişileri gösterir."
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Katkı Haritası",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M60,60 L60,22' stroke='#c9d3f2' stroke-width='3'/><path d='M60,60 L96,48' stroke='#c9d3f2' stroke-width='3'/><path d='M60,60 L82,91' stroke='#c9d3f2' stroke-width='3'/><path d='M60,60 L38,91' stroke='#c9d3f2' stroke-width='3'/><path d='M60,60 L24,48' stroke='#c9d3f2' stroke-width='3'/><g transform='translate(60 64) scale(0.95)'><path d='M0,-20 Q18,4 0,12 Q-18,4 0,-20 Z' fill='#5aa9ff'/></g><g transform='translate(60.0 22.0) scale(0.68)'><circle r='21' fill='#4f8fe8' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 11) scale(0.72)'><path d='M-6,-40 H6 V-26 L18,-4 Q19,0 14,0 H-14 Q-19,0 -18,-4 L-6,-26 Z' fill='#e8f3ff' fill-opacity='.75' stroke='#1b2340' stroke-width='1.4'/><path d='M-11,-16 H11 L17,-4 Q18,-1 14,-1 H-14 Q-18,-1 -17,-4 Z' fill='#fff3b0'/><rect x='-8' y='-43' width='16' height='5' rx='2' fill='#c9d3f2' stroke='#1b2340'/><circle cx='-3' cy='-8' r='2.5' fill='#fff' fill-opacity='.8'/><circle cx='5' cy='-11' r='1.8' fill='#fff' fill-opacity='.8'/></g></g><g transform='translate(96.13971239508149 48.25601481605183) scale(0.68)'><circle r='21' fill='#8a63e0' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 1) scale(0.82)'><rect x='-14' y='-13' width='28' height='19' rx='2.5' fill='#dfe6f5' stroke='#1b2340' stroke-width='1.6'/><rect x='-11' y='-10' width='22' height='13' fill='#9fd8ff'/><path d='M-18,8 H18 L15,12 H-15 Z' fill='#aeb6c8' stroke='#1b2340' stroke-width='1.4'/></g></g><g transform='translate(82.33811825894657 90.74099010522137) scale(0.68)'><circle r='21' fill='#e8892f' stroke='#fff' stroke-width='2.4'/><g transform='translate(2 -1) scale(0.82)'><g transform='rotate(40)'><rect x='-3.5' y='-6' width='7' height='24' rx='3' fill='#dfe6f5' stroke='#1b2340' stroke-width='1.6'/><path d='M-9,-8 a9,9 0 0 1 5,-9 v7 h8 v-7 a9,9 0 0 1 5,9 a9,9 0 0 1 -18,0 Z' fill='#dfe6f5' stroke='#1b2340' stroke-width='1.6'/></g></g></g><g transform='translate(37.667578650726455 90.7451289910859) scale(0.68)'><circle r='21' fill='#e0609a' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 1) scale(0.85)'><path d='M-16,2 C-18,-14 -2,-18 8,-14 C20,-9 18,6 9,5 C3,4 4,10 0,13 C-6,17 -15,12 -16,2 Z' fill='#f1d6ae' stroke='#1b2340' stroke-width='1.6'/><circle cx='-9' cy='-1' r='3' fill='#e0565b'/><circle cx='-3' cy='-9' r='3' fill='#ffd166'/><circle cx='7' cy='-8' r='3' fill='#2f9e6e'/><circle cx='-7' cy='8' r='2.6' fill='#4f7cff'/></g></g><g transform='translate(23.85811198065573 48.26271196582537) scale(0.68)'><circle r='21' fill='#2f9e6e' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 0) scale(0.88)'><g transform='rotate(-32)'><rect x='-19' y='-6' width='38' height='12' rx='2' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><path d='M-15,-6 v4' stroke='#1b2340' stroke-width='1.4'/><path d='M-10,-6 v6' stroke='#1b2340' stroke-width='1.4'/><path d='M-5,-6 v4' stroke='#1b2340' stroke-width='1.4'/><path d='M0,-6 v6' stroke='#1b2340' stroke-width='1.4'/><path d='M5,-6 v4' stroke='#1b2340' stroke-width='1.4'/><path d='M10,-6 v6' stroke='#1b2340' stroke-width='1.4'/><path d='M15,-6 v4' stroke='#1b2340' stroke-width='1.4'/></g></g></g></svg>",
+   "aciklama": "Her alanın projeye ne katacağını gösteren şemadır.",
+   "ek": "Matematik damlaları sayar, mühendislik musluğun içindeki lastik halkayı (conta) seçer, sanat uyarı afişini çizer.",
+   "akilda": "Hangi alan ne yapacak?",
+   "soru": {
+    "soru": "Katkı haritası neyi gösterir?",
+    "secenekler": [
+     "Okula giden yolu",
+     "Hava durumunu",
+     "Her alanın yapacağı işi"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Katkı haritasında alanların yapacağı işler yazar."
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Veriyle Tahmin",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M18,18 V100 H106' stroke='#c9d3f2' stroke-width='4' fill='none' stroke-linecap='round'/><rect x='26' y='78' width='14' height='20' fill='#5aa9ff'/><rect x='45' y='62' width='14' height='36' fill='#5aa9ff'/><rect x='64' y='46' width='14' height='52' fill='#5aa9ff'/><rect x='84' y='29' width='14' height='69' fill='none' stroke='#ffd166' stroke-width='3' stroke-dasharray='5 4'/><text x='91' y='24' text-anchor='middle' fill='#ffd166' font-size='16' font-weight='700'>?</text></svg>",
+   "aciklama": "Önce ölçülür, sonra ne olacağı tahmin edilir.",
+   "ek": "Bir saatte yarım bardak su birikti. On saatte beş bardak birikir diye düşünürüz.",
+   "akilda": "Ölç, sonra tahmin et",
+   "soru": {
+    "soru": "İyi bir tahmin neye dayanır?",
+    "secenekler": [
+     "Rüyaya",
+     "Ölçüme",
+     "Şansa"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Ölçülen bilgiye dayanan tahmin daha güvenilirdir."
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Denemek ve Karşılaştırmak",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(38 62) scale(0.85)'><g transform='translate(0 0) scale(1)'><path d='M-24,-34 H4 Q16,-34 16,-22 V-16 H6 V-21 Q6,-25 2,-25 H-24 Z' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.3'/><path d='M-10,-34 V-42 M-19,-43 H-1' stroke='#7d8bb8' stroke-width='5' stroke-linecap='round'/><path d='M11,-10 q-7,9 0,12 q7,-3 0,-12 Z' fill='#5ec4ff' stroke='#1b2340' stroke-width='.8'/></g></g><g transform='translate(88 62) scale(0.85)'><path d='M-24,-34 H4 Q16,-34 16,-22 V-16 H6 V-21 Q6,-25 2,-25 H-24 Z' fill='#c9d3f2' stroke='#1b2340' stroke-width='1.3'/><path d='M-10,-34 V-42 M-19,-43 H-1' stroke='#7d8bb8' stroke-width='5' stroke-linecap='round'/><path d='M11,-10 q-7,9 0,12 q7,-3 0,-12 Z' fill='#5ec4ff' stroke='#1b2340' stroke-width='.8'/></g><path d='M22,78 h22 l-4,26 h-14 Z M72,78 h22 l-4,26 h-14 Z' fill='#dfe6f5' stroke='#c9d3f2' stroke-width='1.5'/><path d='M23.500,84 h19 l-3,18 h-13 Z M75.600,99 h15 l-.6,4 h-13 Z' fill='#5aa9ff'/></svg>",
+   "aciklama": "Çözüm denenir, önceki durumla karşılaştırılır.",
+   "ek": "Yeni contadan sonra yine bir saat beklenir. Bardakta su var mı, bakılır.",
+   "akilda": "Önce ve sonra",
+   "soru": {
+    "soru": "Çözümün işe yaradığını nasıl anlarız?",
+    "secenekler": [
+     "Önceki durumla karşılaştırarak",
+     "Çözümü hiç denemeyerek",
+     "Afişe bakarak"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Önce ile sonrayı karşılaştırınca fark görünür."
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "İyileştirip Paylaşmak",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M36,40 A30,30 0 1 1 32,76' stroke='#8fe0b0' stroke-width='7' fill='none' stroke-linecap='round'/><path d='M24,44 L42,28 L46,50 Z' fill='#8fe0b0'/><g transform='translate(62 80) scale(0.95)'><path d='M-6,-10 Q-6,-16 -11,-21 Q-16,-38 0,-40 Q16,-38 11,-21 Q6,-16 6,-10 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.2'/><rect x='-6' y='-10' width='12' height='9' rx='2' fill='#9aa4b8' stroke='#1b2340'/><path d='M-4,-23 L0,-17 L4,-23' stroke='#a97c00' stroke-width='1.6' fill='none'/></g></svg>",
+   "aciklama": "Sonuç tam olmadıysa çözüm düzeltilir ve yeniden denenir.",
+   "ek": "Sonra herkese anlatılır. Başka okullar da aynı çözümü kullanabilir.",
+   "akilda": "Düzelt, dene, anlat",
+   "soru": {
+    "soru": "İlk deneme tam olmazsa ne yapılır?",
+    "secenekler": [
+     "Proje bırakılır",
+     "Sonuç gizlenir",
+     "Düzeltip yeniden denenir"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Denemeden öğrenilir, çözüm iyileştirilir."
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "akildaKalsin": [
+  "Net yazılan problem daha kolay çözülür.",
+  "Çözümün kime yarayacağı baştan yazılır.",
+  "Katkı haritası, alanların işini gösterir.",
+  "İyi tahmin ölçüme dayanır.",
+  "Çözüm denenir, düzeltilir ve paylaşılır."
+ ],
+ "sorular": [
+  {
+   "soru": "Hangi problem en net yazılmıştır?",
+   "secenekler": [
+    "Kantin sırası öğle arasında 15 dakika sürüyor",
+    "Kantinde bir sorun var",
+    "Okul daha iyi olmalı"
+   ],
+   "dogru": 0,
+   "ipucu": "Ne, nerede, ne zaman sorularının cevabını ara.",
+   "aciklama": "Ne olduğu, nerede ve ne zaman olduğu yazıyor.",
+   "kavram": "Problemi Netleştirmek"
+  },
+  {
+   "soru": "Sesli trafik ışığı tasarlayan ekip “Kim için?” kutusuna ne yazar?",
+   "secenekler": [
+    "Trafik ışığı üreten fabrika",
+    "Yolda park eden arabalar",
+    "Görme engelli yayalar"
+   ],
+   "dogru": 2,
+   "ipucu": "Işığı göremeyen ama duyabilen kim?",
+   "aciklama": "Ses, ışığı göremeyen yayalara yol gösterir.",
+   "kavram": "Kim İçin, Neden?"
+  },
+  {
+   "soru": "Çöp toplama projesinin katkı haritasında “sanat” kutusu boş. Oraya ne yazılabilir?",
+   "secenekler": [
+    "Toplanan çöpleri tartmak",
+    "Kutulara dikkat çeken desenler çizmek",
+    "Çöpün neden koktuğunu araştırmak"
+   ],
+   "dogru": 1,
+   "ipucu": "Göze hitap eden işi seç.",
+   "aciklama": "Desen ve renk sanatın katkısıdır.",
+   "kavram": "Katkı Haritası"
+  },
+  {
+   "soru": "Fidan her hafta 2 santim uzuyor. Böyle giderse dört haftada ne kadar uzar?",
+   "secenekler": [
+    "Yaklaşık 8 santim",
+    "Yaklaşık 2 santim",
+    "Hiç bilinemez"
+   ],
+   "dogru": 0,
+   "ipucu": "Her hafta aynı uzuyor.",
+   "aciklama": "4 kere 2, 8 eder. Tahmin ölçüme dayanıyor.",
+   "kavram": "Veriyle Tahmin"
+  },
+  {
+   "soru": "Sınıfın perdesi değişti. Oda serinledi mi, nasıl anlarız?",
+   "secenekler": [
+    "Perdenin rengine bakarak",
+    "Perdenin fiyatını sorarak",
+    "Önceki ve sonraki sıcaklığı karşılaştırarak"
+   ],
+   "dogru": 2,
+   "ipucu": "Önce ile sonra nasıl karşılaştırılır?",
+   "aciklama": "Aynı ölçümü önce ve sonra yaparsak farkı görürüz.",
+   "kavram": "Denemek ve Karşılaştırmak"
+  },
+  {
+   "soru": "Kuş yemliği rüzgârda devrildi. Tasarımcı için en iyi sonraki adım hangisidir?",
+   "secenekler": [
+    "Kuşları suçlamak",
+    "Tabanını genişletip yeniden denemek",
+    "Yemliği atmak"
+   ],
+   "dogru": 1,
+   "ipucu": "Denemeden ne öğrendi?",
+   "aciklama": "Sorun bulundu. Şimdi düzeltip yeniden denemeli.",
+   "kavram": "İyileştirip Paylaşmak"
+  },
+  {
+   "soru": "Ekip önce ölçüm yaptı, sonra “Haftaya 20 şişe toplarız.” dedi. Bu cümle nedir?",
+   "secenekler": [
+    "Bir şaka",
+    "Bir tahmin",
+    "Bir afiş"
+   ],
+   "dogru": 1,
+   "ipucu": "Cümle geçmişi mi, geleceği mi anlatıyor?",
+   "aciklama": "Ölçüme bakıp gelecekte olacağı söylediler. Bu tahmindir.",
+   "kavram": "Veriyle Tahmin"
+  },
+  {
+   "soru": "Proje önerisinde hangi sıra daha mantıklıdır?",
+   "secenekler": [
+    "Problem → çözüm fikri → deneme",
+    "Deneme → problem → çözüm fikri",
+    "Afiş → deneme → problem"
+   ],
+   "dogru": 0,
+   "ipucu": "Neyi çözeceğini bilmeden başlanır mı?",
+   "aciklama": "Önce problem bilinir, sonra fikir bulunur ve denenir.",
+   "kavram": "Problemi Netleştirmek"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "Problemi Netleştirmek": {
+    "ara": {
+     "yer": "e",
+     "soru": "En açık yazılan sorun hangisi? Dokun.",
+     "cumle": "{Sınıfta bir şey var.} {+Arka sıradaki pencere kapanmıyor.} {Her şey kötü.}"
+    }
+   },
+   "Veriyle Tahmin": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kim önce ölçtü? Dokun.",
+     "cumle": "{+Hasan, üç gün sıcaklığı not etti.} {Bora, gözünü kapatıp sayı söyledi.} {Esra, arkadaşına güvendi.}"
+    }
+   },
+   "Denemek ve Karşılaştırmak": {
+    "ara": {
+     "yer": "e",
+     "soru": "Işığın artıp artmadığını kim anlar? Dokun.",
+     "cumle": "{Elif yeni lambayı taktı, gitti.} {Umut eski lambayı sakladı.} {+Aylin eski lambayı ölçtü, yenisini takıp yine ölçtü.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 2,
+    "c": "Katkı haritası, alanların {işini|yaşını} gösterir."
+   },
+   {
+    "i": 3,
+    "c": "İyi {tahmin|afiş} ölçüme dayanır."
+   }
+  ]
+ }
+}

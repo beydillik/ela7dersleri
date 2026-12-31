@@ -1,0 +1,266 @@
+{
+ "id": "u8k3",
+ "unite": "8. Ünite: Bütünleşik Öğrenme: STEAM",
+ "baslik": "Proje Türleri ve Düşünme Biçimleri",
+ "sayfalar": "MEB programı",
+ "giris": "Her proje aynı biçimde yapılmaz. Proje türlerini ve işe yarayan düşünme biçimlerini tanıyalım.",
+ "kaynakNotu": "STEAM projesi ile geleneksel projenin karşılaştırılması, güçlü ve zayıf yanlar, bütüncül, eleştirel ve proje odaklı düşünme: MEB öğretim programı (https://tymm.meb.gov.tr/teknoloji-tasarim-dersi/unite/1444). Hazırlık ve iş birliği gerektirmesi: MEB Teknoloji ve Tasarım Öğretmen Kılavuzu (2021), s. 27–28. Tek doğru çözüm olmaması ve denemeden öğrenme: MEB Scientix, STEM Eğitimi Nedir? (https://scientix.eba.gov.tr/wp-content/uploads/2025/05/STEM-egitimi-nedir.pdf). Tanımlar sadeleştirildi, örnekler bizim.",
+ "kavramlar": [
+  {
+   "ad": "Geleneksel Proje",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><rect x='34' y='16' width='52' height='72' rx='4' fill='#fff' stroke='#1b2340' stroke-width='1.6'/><path d='M42,30 H78 M42,40 H78 M42,50 H78 M42,60 H78' stroke='#8a93ad' stroke-width='3' stroke-linecap='round'/><g transform='translate(60 96) scale(0.72)'><circle r='21' fill='#4f8fe8' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 11) scale(0.72)'><path d='M-6,-40 H6 V-26 L18,-4 Q19,0 14,0 H-14 Q-19,0 -18,-4 L-6,-26 Z' fill='#e8f3ff' fill-opacity='.75' stroke='#1b2340' stroke-width='1.4'/><path d='M-11,-16 H11 L17,-4 Q18,-1 14,-1 H-14 Q-18,-1 -17,-4 Z' fill='#fff3b0'/><rect x='-8' y='-43' width='16' height='5' rx='2' fill='#c9d3f2' stroke='#1b2340'/><circle cx='-3' cy='-8' r='2.5' fill='#fff' fill-opacity='.8'/><circle cx='5' cy='-11' r='1.8' fill='#fff' fill-opacity='.8'/></g></g></svg>",
+   "aciklama": "Çoğu zaman tek bir dersin konusudur, adımları baştan bellidir.",
+   "ek": "“Gezegenleri araştır, posterini hazırla.” gibi.",
+   "akilda": "Tek ders, belli yol",
+   "soru": {
+    "soru": "Geleneksel projede adımlar çoğu zaman nasıldır?",
+    "secenekler": [
+     "Baştan bellidir",
+     "Her gün değişir",
+     "Hiç yoktur"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Geleneksel projede izlenecek yol çoğu zaman bellidir."
+   },
+   "renk": "#7a5ce0"
+  },
+  {
+   "ad": "STEAM Projesi",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 76) scale(1.35)'><path d='M-6,-10 Q-6,-16 -11,-21 Q-16,-38 0,-40 Q16,-38 11,-21 Q6,-16 6,-10 Z' fill='#ffd166' stroke='#1b2340' stroke-width='1.2'/><rect x='-6' y='-10' width='12' height='9' rx='2' fill='#9aa4b8' stroke='#1b2340'/><path d='M-4,-23 L0,-17 L4,-23' stroke='#a97c00' stroke-width='1.6' fill='none'/></g><g transform='translate(22 34) scale(0.55)'><circle r='21' fill='#4f8fe8' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 11) scale(0.72)'><path d='M-6,-40 H6 V-26 L18,-4 Q19,0 14,0 H-14 Q-19,0 -18,-4 L-6,-26 Z' fill='#e8f3ff' fill-opacity='.75' stroke='#1b2340' stroke-width='1.4'/><path d='M-11,-16 H11 L17,-4 Q18,-1 14,-1 H-14 Q-18,-1 -17,-4 Z' fill='#fff3b0'/><rect x='-8' y='-43' width='16' height='5' rx='2' fill='#c9d3f2' stroke='#1b2340'/><circle cx='-3' cy='-8' r='2.5' fill='#fff' fill-opacity='.8'/><circle cx='5' cy='-11' r='1.8' fill='#fff' fill-opacity='.8'/></g></g><g transform='translate(98 34) scale(0.55)'><circle r='21' fill='#8a63e0' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 1) scale(0.82)'><rect x='-14' y='-13' width='28' height='19' rx='2.5' fill='#dfe6f5' stroke='#1b2340' stroke-width='1.6'/><rect x='-11' y='-10' width='22' height='13' fill='#9fd8ff'/><path d='M-18,8 H18 L15,12 H-15 Z' fill='#aeb6c8' stroke='#1b2340' stroke-width='1.4'/></g></g><g transform='translate(20 82) scale(0.55)'><circle r='21' fill='#e8892f' stroke='#fff' stroke-width='2.4'/><g transform='translate(2 -1) scale(0.82)'><g transform='rotate(40)'><rect x='-3.5' y='-6' width='7' height='24' rx='3' fill='#dfe6f5' stroke='#1b2340' stroke-width='1.6'/><path d='M-9,-8 a9,9 0 0 1 5,-9 v7 h8 v-7 a9,9 0 0 1 5,9 a9,9 0 0 1 -18,0 Z' fill='#dfe6f5' stroke='#1b2340' stroke-width='1.6'/></g></g></g><g transform='translate(100 82) scale(0.55)'><circle r='21' fill='#e0609a' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 1) scale(0.85)'><path d='M-16,2 C-18,-14 -2,-18 8,-14 C20,-9 18,6 9,5 C3,4 4,10 0,13 C-6,17 -15,12 -16,2 Z' fill='#f1d6ae' stroke='#1b2340' stroke-width='1.6'/><circle cx='-9' cy='-1' r='3' fill='#e0565b'/><circle cx='-3' cy='-9' r='3' fill='#ffd166'/><circle cx='7' cy='-8' r='3' fill='#2f9e6e'/><circle cx='-7' cy='8' r='2.6' fill='#4f7cff'/></g></g><g transform='translate(60 101) scale(0.55)'><circle r='21' fill='#2f9e6e' stroke='#fff' stroke-width='2.4'/><g transform='translate(0 0) scale(0.88)'><g transform='rotate(-32)'><rect x='-19' y='-6' width='38' height='12' rx='2' fill='#ffd166' stroke='#1b2340' stroke-width='1.6'/><path d='M-15,-6 v4' stroke='#1b2340' stroke-width='1.4'/><path d='M-10,-6 v6' stroke='#1b2340' stroke-width='1.4'/><path d='M-5,-6 v4' stroke='#1b2340' stroke-width='1.4'/><path d='M0,-6 v6' stroke='#1b2340' stroke-width='1.4'/><path d='M5,-6 v4' stroke='#1b2340' stroke-width='1.4'/><path d='M10,-6 v6' stroke='#1b2340' stroke-width='1.4'/><path d='M15,-6 v4' stroke='#1b2340' stroke-width='1.4'/></g></g></g></svg>",
+   "aciklama": "Gerçek bir problemle başlar, birkaç alanı birlikte kullanır.",
+   "ek": "Tek doğru cevabı yoktur. Denenir, düzeltilir, yeniden denenir.",
+   "akilda": "Gerçek problem, çok alan",
+   "soru": {
+    "soru": "STEAM projesi neyle başlar?",
+    "secenekler": [
+     "Hazır bir cevapla",
+     "Gerçek bir problemle",
+     "Bir sınavla"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "STEAM projesi gerçek bir problemi çözmek için başlar."
+   },
+   "renk": "#2f7fb8"
+  },
+  {
+   "ad": "Bütüncül Düşünme",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(60 100) scale(1.45)'><path d='M-4,0 L-3,-26 H3 L4,0 Z' fill='#8a5a2e' stroke='#1b2340' stroke-width='.8'/><circle cx='-11' cy='-33' r='13' fill='#3f9b52'/><circle cx='11' cy='-33' r='13' fill='#3f9b52'/><circle cy='-45' r='15' fill='#4fb062'/><circle cx='-14' cy='-33' r='3.6' fill='#ff7b54' stroke='#1b2340' stroke-width='.6'/><circle cx='-4' cy='-44' r='3.6' fill='#ff7b54' stroke='#1b2340' stroke-width='.6'/><circle cx='8' cy='-48' r='3.6' fill='#ff7b54' stroke='#1b2340' stroke-width='.6'/><circle cx='13' cy='-32' r='3.6' fill='#ff7b54' stroke='#1b2340' stroke-width='.6'/><circle cx='1' cy='-30' r='3.6' fill='#ff7b54' stroke='#1b2340' stroke-width='.6'/></g><path d='M8,18 H28 M8,18 V38 M112,18 H92 M112,18 V38 M8,108 H28 M8,108 V88 M112,108 H92 M112,108 V88' stroke='#ffd166' stroke-width='4.5' fill='none' stroke-linecap='round'/></svg>",
+   "aciklama": "Parçalara tek tek değil, bütüne birlikte bakmaktır.",
+   "ek": "Park tasarlarken ağacı, yolu, bankı ve gölgeyi birlikte düşünürüz.",
+   "akilda": "Resmin tamamı",
+   "soru": {
+    "soru": "Bütüncül düşünen kişi neye bakar?",
+    "secenekler": [
+     "Yalnız en küçük parçaya",
+     "Yalnız fiyata",
+     "Bütün parçalara birlikte"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "Bütüncül düşünme, resmin tamamına bakmaktır."
+   },
+   "renk": "#2f9e6e"
+  },
+  {
+   "ad": "Eleştirel Düşünme",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><g transform='translate(44 58) scale(1.35)'><path d='M-20,-34 H20 Q26,-34 26,-28 V-14 Q26,-8 20,-8 H-4 L-8,0 L-14,-8 H-20 Q-26,-8 -26,-14 V-28 Q-26,-34 -20,-34 Z' fill='#fff' stroke='#1b2340' stroke-width='1.2'/><text x='0' y='-13' text-anchor='middle' fill='#1b2340' font-size='22' font-weight='700'>?</text></g><g transform='translate(82 78) scale(1.3)'><circle r='15' fill='#cfe6ff' fill-opacity='.45' stroke='#ffd166' stroke-width='4.5'/><path d='M11,11 L23,23' stroke='#ffd166' stroke-width='7' stroke-linecap='round'/></g></svg>",
+   "aciklama": "Duyduğuna hemen inanmadan “Kanıtı ne?” diye sormaktır.",
+   "ek": "Kötülemek demek değildir. Doğruyu bulmak için sorgulamaktır.",
+   "akilda": "Kanıtı ne?",
+   "soru": {
+    "soru": "Eleştirel düşünen kişi ne yapar?",
+    "secenekler": [
+     "Herkesi kötüler",
+     "Kanıt arar",
+     "İlk duyduğuna inanır"
+    ],
+    "dogru": 1,
+    "ipucu": "Kartın sorusunu hatırla.",
+    "aciklama": "Eleştirel düşünme, kanıta bakarak karar vermektir."
+   },
+   "renk": "#d9822b"
+  },
+  {
+   "ad": "Proje Odaklı Düşünme",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M16,96 H40 V74 H64 V52 H88 V32' stroke='#8fb4ee' stroke-width='6' fill='none' stroke-linejoin='round'/><path d='M94,58 V14 M94,14 L114,22 L94,30' stroke='#ffd166' stroke-width='4.5' fill='#ffd166' stroke-linejoin='round'/><circle cx='28' cy='84' r='7' fill='#2f9e6e' stroke='#fff' stroke-width='1.5'/><path d='M24.9,84 l2.4,2.8 l4.2,-5.2' stroke='#fff' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='52' cy='62' r='7' fill='#2f9e6e' stroke='#fff' stroke-width='1.5'/><path d='M48.9,62 l2.4,2.8 l4.2,-5.2' stroke='#fff' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+   "aciklama": "Hedefi belirleyip işi küçük adımlara bölmektir.",
+   "ek": "“Ne yapacağız, kim yapacak, ne zaman bitecek?” sorularını sorar.",
+   "akilda": "Hedef, adım, süre",
+   "soru": {
+    "soru": "Proje odaklı düşünen ekip büyük işi ne yapar?",
+    "secenekler": [
+     "Küçük adımlara böler",
+     "Son güne bırakır",
+     "Unutur"
+    ],
+    "dogru": 0,
+    "ipucu": "Kartın ilk cümlesini hatırla.",
+    "aciklama": "İş küçük adımlara bölününce hedefe ulaşmak kolaylaşır."
+   },
+   "renk": "#c2487f"
+  },
+  {
+   "ad": "Güçlü ve Zayıf Yanlar",
+   "svg": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' role='img'><rect width='120' height='120' rx='22' fill='#1b2340'/><path d='M60,30 V96 M38,100 H82 M24,40 H96' stroke='#c9d3f2' stroke-width='4.5' stroke-linecap='round'/><path d='M24,40 L8,72 H40 Z M96,40 L80,72 H112 Z' fill='none' stroke='#c9d3f2' stroke-width='2.4'/><circle cx='24' cy='62' r='8' fill='#2f9e6e' stroke='#fff' stroke-width='1.5'/><path d='M20.4,62 l2.8,3.2 l4.8,-6.0' stroke='#fff' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><g transform='translate(96 62) scale(1)'><circle r='8' fill='#fff' stroke='#1b2340' stroke-width='2'/><path d='M0,0 V-5.0 M0,0 H3.6' stroke='#1b2340' stroke-width='2.4' stroke-linecap='round'/></g></svg>",
+   "aciklama": "STEAM projesi yaratıcılığı geliştirir ama uzun zaman ister.",
+   "ek": "Hazırlık ve iş birliği de gerekir. Bu yüzden iyi planlanır.",
+   "akilda": "Yaratıcı ama zaman ister",
+   "soru": {
+    "soru": "STEAM projesinin zor yanı hangisidir?",
+    "secenekler": [
+     "Yaratıcılığı azaltması",
+     "Tek başına yapılması",
+     "Uzun zaman istemesi"
+    ],
+    "dogru": 2,
+    "ipucu": "Kartın ilk cümlesinin sonunu hatırla.",
+    "aciklama": "STEAM projesi çok şey kazandırır ama zaman ister."
+   },
+   "renk": "#1f9e8f"
+  }
+ ],
+ "akildaKalsin": [
+  "Geleneksel projede yol çoğu zaman baştan bellidir.",
+  "STEAM projesi gerçek bir problemle başlar.",
+  "Bütüncül düşünme, resmin tamamına bakmaktır.",
+  "Eleştirel düşünme “Kanıtı ne?” diye sorar.",
+  "Proje odaklı düşünme, işi küçük adımlara böler."
+ ],
+ "sorular": [
+  {
+   "soru": "“Volkanlar hakkında iki sayfa yaz, resim yapıştır.” Bu hangi proje türüne benziyor?",
+   "secenekler": [
+    "STEAM projesi",
+    "Geleneksel proje",
+    "İkisi de değil"
+   ],
+   "dogru": 1,
+   "ipucu": "Yapılacaklar baştan belli mi?",
+   "aciklama": "Tek konu var ve adımlar belli. Bu geleneksel projedir.",
+   "kavram": "Geleneksel Proje"
+  },
+  {
+   "soru": "“Okul çantaları çok ağır. Çözüm tasarlayın.” Bu görev neden STEAM projesidir?",
+   "secenekler": [
+    "Tek derste kaldığı için",
+    "Gerçek bir sorunu çözdüğü için",
+    "Cevabı hazır olduğu için"
+   ],
+   "dogru": 1,
+   "ipucu": "STEAM projesi neyle başlar?",
+   "aciklama": "Ortada gerçek bir sorun var. Çözüm için birkaç alan gerekir.",
+   "kavram": "STEAM Projesi"
+  },
+  {
+   "soru": "İki grup aynı probleme farklı çözümler buldu. İkisi de işe yarıyor. Bu nasıl olur?",
+   "secenekler": [
+    "Biri mutlaka yanlıştır",
+    "Öğretmen karıştırmıştır",
+    "Tek doğru çözüm yoktur"
+   ],
+   "dogru": 2,
+   "ipucu": "STEAM projesinde kaç doğru cevap olabilir?",
+   "aciklama": "STEAM projesinde birden çok iyi çözüm olabilir.",
+   "kavram": "STEAM Projesi"
+  },
+  {
+   "soru": "Ekip bisiklet yolunu tasarlarken yayaları, ağaçları ve park yerlerini de hesaba kattı. Nasıl düşündüler?",
+   "secenekler": [
+    "Aceleci",
+    "Bütüncül",
+    "Dağınık"
+   ],
+   "dogru": 1,
+   "ipucu": "Tek şeye mi, hepsine mi baktılar?",
+   "aciklama": "Bütün parçaları birlikte düşündüler.",
+   "kavram": "Bütüncül Düşünme"
+  },
+  {
+   "soru": "Reklam “Bu kalemle herkes 100 alır.” diyor. Eleştirel düşünen Mina ne sorar?",
+   "secenekler": [
+    "Bunu nereden biliyorsunuz?",
+    "Hangi renkleri var?",
+    "Hemen alabilir miyim?"
+   ],
+   "dogru": 0,
+   "ipucu": "Kanıt isteyen soruyu bul.",
+   "aciklama": "Mina sözün kanıtını sorar.",
+   "kavram": "Eleştirel Düşünme"
+  },
+  {
+   "soru": "Sergiye üç hafta var. Ekip görev listesi yaptı, her işin biteceği günü yazdı. Hangi düşünme biçimi bu?",
+   "secenekler": [
+    "Eleştirel düşünme",
+    "Rastgele düşünme",
+    "Proje odaklı düşünme"
+   ],
+   "dogru": 2,
+   "ipucu": "Hedef, adım ve süre birlikte.",
+   "aciklama": "İş adımlara bölünmüş ve zamana yayılmış.",
+   "kavram": "Proje Odaklı Düşünme"
+  },
+  {
+   "soru": "Projeyi yarın teslim etmemiz gerekiyor. STEAM projesi neden uygun olmaz?",
+   "secenekler": [
+    "Süre yetmeyeceği için",
+    "Yaratıcılık yasak olduğu için",
+    "Alan sayısı az olduğu için"
+   ],
+   "dogru": 0,
+   "ipucu": "STEAM projesi en çok neyi ister?",
+   "aciklama": "STEAM projesinde denemek ve düzeltmek zaman alır.",
+   "kavram": "Güçlü ve Zayıf Yanlar"
+  },
+  {
+   "soru": "Arkadaşının fikrini eleştirel düşünerek değerlendiriyorsun. Hangisini söylersin?",
+   "secenekler": [
+    "“Bu çok saçma.”",
+    "“Sen anlamazsın.”",
+    "“Bunu denedin mi, sonuç ne oldu?”"
+   ],
+   "dogru": 2,
+   "ipucu": "Eleştirmek kötülemek midir?",
+   "aciklama": "Kanıtı soran, kırmayan soru eleştirel düşünmedir.",
+   "kavram": "Eleştirel Düşünme"
+  }
+ ],
+ "isinma": false,
+ "eskiKonu": false,
+ "hizli": {
+  "kart": {
+   "STEAM Projesi": {
+    "ara": {
+     "yer": "e",
+     "soru": "Hangi iş gerçek bir soruna çözüm arıyor? Dokun.",
+     "cumle": "Listede {şarkı ezberlemek}, {+rampası olmayan girişe rampa tasarlamak} ve {harita boyamak} var."
+    }
+   },
+   "Bütüncül Düşünme": {
+    "ara": {
+     "yer": "e",
+     "soru": "Resmin tamamına kim bakıyor? Dokun.",
+     "cumle": "{Ege yalnız kapıyı düşündü.} {Lale yalnız halıyı düşündü.} {+Efe odanın her yerini birlikte düşündü.}"
+    }
+   },
+   "Eleştirel Düşünme": {
+    "ara": {
+     "yer": "e",
+     "soru": "Kanıt arayan kim? Dokun.",
+     "cumle": "{Sude, haberi hemen paylaştı.} {+Deniz, haberin kaynağını kontrol etti.} {Berk, haberi okumadan geçti.}"
+    }
+   }
+  },
+  "hap": [
+   {
+    "i": 0,
+    "c": "Geleneksel projede yol {çoğu zaman|hiçbir zaman} baştan bellidir."
+   },
+   {
+    "i": 4,
+    "c": "Proje odaklı düşünme, işi küçük {adımlara|oyunlara} böler."
+   }
+  ]
+ }
+}
