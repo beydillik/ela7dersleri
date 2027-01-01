@@ -85,7 +85,32 @@
      "c": "Tam anlamını bilmesem de {tahminimi yazarım|boş bırakırım}.",
      "s": "cevap kalıbı"
     }
-   ]
+   ],
+   "hizli": {
+    "anim": 0,
+    "hap": [
+     "İki parça yaz: <b>tahminin</b> ve <b>metindeki ipucu</b>.",
+     "İpucu, kelimenin <b>yanındaki cümledir</b>. Kendi fikrin değildir."
+    ],
+    "oyun": [
+     {
+      "t": "sinav",
+      "s": "“Dedem sandalyeyi onardı. Kırık ayağını çiviledi, şimdi sapasağlam.” Onarmak ne demek?",
+      "n": "İpucu yandaki cümlede: “Kırık ayağını çiviledi.”",
+      "o": [
+       "Bozuk bir şeyi düzeltmek",
+       "Bir şeyi satın almak",
+       "Bir şeyi boyamak"
+      ]
+     },
+     {
+      "t": "dy",
+      "s": "Yakın bir anlam yazarsam da puan alırım.",
+      "d": true,
+      "n": "Tam sözlük anlamı şart değil. Tahminini mutlaka yaz."
+     }
+    ]
+   }
   },
   {
    "kod": "T.O.7.8",
@@ -151,7 +176,37 @@
      "c": "Ana fikri “{-meliyiz|-mişti}” ile bitirebilirim.",
      "s": "cevap kalıbı"
     }
-   ]
+   ],
+   "hizli": {
+    "anim": 1,
+    "hap": [
+     "Kişinin <b>ne yaptığına</b> bak, nasıl biri olduğunu söyle.",
+     "<b>Kanıt:</b> metindeki davranışı ya da sözü yaz.",
+     "Ana fikir bir <b>cümledir</b>, ders verir: “… <b>-meliyiz</b>.”"
+    ],
+    "oyun": [
+     {
+      "t": "sinav",
+      "s": "“Ece yeni gelen öğrencinin yanına oturdu, defterini paylaştı.” Ece nasıl biridir? Kanıtla yaz. Hangi cevap tam?",
+      "n": "Özellik ve kanıt birlikte olunca cevap tamdır.",
+      "o": [
+       "Yardımseverdir. Kanıt: Defterini paylaştı.",
+       "Yardımseverdir.",
+       "Ece yeni öğrencinin yanına oturdu."
+      ]
+     },
+     {
+      "t": "sinav",
+      "s": "“Kaplumbağa her gün az az yürüdü, sonunda göle ulaştı.” Ana fikir hangisi?",
+      "n": "Ana fikir ders veren bir cümledir.",
+      "o": [
+       "Sabırla çalışmalıyız.",
+       "Kaplumbağa göle ulaştı.",
+       "Sabır"
+      ]
+     }
+    ]
+   }
   },
   {
    "kod": "T.O.7.15",
@@ -208,7 +263,31 @@
      "c": "İlişkiyi anlatırken “Metnin {konusu|yazarı} …” diye başlarım.",
      "s": "cevap kalıbı"
     }
-   ]
+   ],
+   "hizli": {
+    "anim": 3,
+    "hap": [
+     "Anahtar kelime metnin <b>konusunu</b> taşır, çoğu zaman <b>sık geçer</b>.",
+     "“çok, önemli, büyük” anahtar kelime <b>değildir</b>.",
+     "İlişki cümlesi: “<b>Metnin konusu</b> … . Bu kelimeler … <b>gösterir</b>.”"
+    ],
+    "oyun": [
+     {
+      "t": "sinav",
+      "s": "“Örümcek çok sabırlıdır. Ağ örer, böcekler bu ağa takılır.” Anahtar kelimeler hangisi?",
+      "n": "Konu, örümceğin ağla böcek yakalaması. Bu üç kelime konuyu taşır.",
+      "o": [
+       "örümcek, ağ, böcek",
+       "çok, bu, örer",
+       "çok, takılır, örer"
+      ]
+     },
+     {
+      "t": "bosluk",
+      "c": "İlişkiyi anlatırken şöyle başlarım: “Metnin {konusu|yazarı|başlığı} … .”"
+     }
+    ]
+   }
   },
   {
    "kod": "T.O.7.18",
@@ -276,7 +355,42 @@
      "c": "Böylece anlatım daha açık ve {etkili|uzun} olur.",
      "s": "MEB soru 1"
     }
-   ]
+   ],
+   "hizli": {
+    "anim": 4,
+    "hap": [
+     "<b>Tanımlama:</b> “… nedir?” sorusuna cevap verir.",
+     "<b>Örneklendirme:</b> “örneğin”. <b>Karşılaştırma:</b> “daha, ise, göre”.",
+     "Yolun <b>adını</b> ve metindeki <b>cümleyi</b> yaz.",
+     "“Bu yollar birbirini <b>tamamlar</b>. Anlatım daha <b>açık ve etkili</b> olur.”"
+    ],
+    "oyun": [
+     {
+      "t": "sinav",
+      "s": "“Kamyon, motosiklete göre daha ağırdır.” Hangi yol?",
+      "n": "“göre” ve “daha” iki şeyin farkını gösterir.",
+      "o": [
+       "Karşılaştırma",
+       "Tanımlama",
+       "Örneklendirme"
+      ]
+     },
+     {
+      "t": "sinav",
+      "s": "“Termometre, sıcaklığı ölçen araçtır.” Hangi yol?",
+      "n": "“Termometre nedir?” sorusuna cevap veriyor.",
+      "o": [
+       "Tanımlama",
+       "Karşılaştırma",
+       "Örneklendirme"
+      ]
+     },
+     {
+      "t": "bosluk",
+      "c": "Bu yollar birbirini {tamamlar|bozar}. Anlatım daha açık ve {etkili|uzun} olur."
+     }
+    ]
+   }
   },
   {
    "kod": "T.O.7.19",
@@ -340,7 +454,41 @@
      "c": "Benzetme, anlatılanı {gözümüzde canlandırır|gözden saklar}.",
      "s": "MEB soru 5"
     }
-   ]
+   ],
+   "hizli": {
+    "anim": 6,
+    "hap": [
+     "<b>Kişileştirme:</b> insan olmayan bir şey <b>insan gibi</b> davranır.",
+     "<b>Benzetme:</b> “<b>gibi, sanki</b>” kelimelerini ara.",
+     "Sanatın <b>adını</b> ve <b>mısrayı</b> yaz.",
+     "Katkısı: <b>gözümüzde canlanır</b>, anlatım daha <b>etkili</b> olur."
+    ],
+    "oyun": [
+     {
+      "t": "sinav",
+      "s": "“Çiçekler küsmüş, konuşmuyor bugün.” Hangi söz sanatı?",
+      "n": "Küsmek ve konuşmak insana özgüdür.",
+      "o": [
+       "Kişileştirme",
+       "Benzetme"
+      ]
+     },
+     {
+      "t": "sinav",
+      "s": "“Kar, pamuk gibi yağıyor.” Hangi söz sanatı?",
+      "n": "“gibi” kelimesi benzetmeyi gösterir.",
+      "o": [
+       "Benzetme",
+       "Kişileştirme",
+       "Abartma"
+      ]
+     },
+     {
+      "t": "bosluk",
+      "c": "Benzetme, anlatılanı gözümüzde {canlandırır|saklar}."
+     }
+    ]
+   }
   },
   {
    "kod": "T.O.7.20",
@@ -404,7 +552,44 @@
      "c": "Tekniğin adının yanına metindeki {ifadeyi|resmi} yazarım.",
      "s": "MEB soru 6"
     }
-   ]
+   ],
+   "hizli": {
+    "anim": 8,
+    "hap": [
+     "<b>Toplumsal kanıt:</b> çok kişi yapıyor. <b>Otorite:</b> uzman söylüyor.",
+     "<b>Kıtlık:</b> az kaldı, süre bitiyor.",
+     "Tekniğin <b>adını</b> ve metindeki <b>bölümü</b> yaz.",
+     "“Bu teknikler birbirini <b>tamamlar</b>. Okur <b>ikna olur</b>.”"
+    ],
+    "oyun": [
+     {
+      "t": "sinav",
+      "s": "“Diş hekimi Ayşe Ak bu fırçayı öneriyor.” Hangi teknik?",
+      "n": "Uzman bir kişi söylüyor: otorite.",
+      "o": [
+       "Otorite",
+       "Kıtlık",
+       "Toplumsal kanıt"
+      ]
+     },
+     {
+      "t": "sinav",
+      "s": "“Konser için son 10 bilet kaldı!” Hangi teknik?",
+      "n": "Az kaldı: kıtlık.",
+      "o": [
+       "Kıtlık",
+       "Toplumsal kanıt",
+       "Otorite"
+      ]
+     },
+     {
+      "t": "dy",
+      "s": "“Sergi 5 Mart'ta açılıyor.” cümlesinde kıtlık vardır.",
+      "d": false,
+      "n": "Yalnız tarih yazması kıtlık değildir. “Son gün” ya da “az kaldı” olmalı."
+     }
+    ]
+   }
   },
   {
    "kod": "T.Y.7.1",
@@ -471,7 +656,31 @@
      "c": "Dilekçede “Gereğinin yapılmasını saygılarımla {arz ederim|bekliyorum bak}.” yazılır.",
      "s": "MEB soru 7"
     }
-   ]
+   ],
+   "hizli": {
+    "anim": 10,
+    "hap": [
+     "Aracı seç, <b>nedenini</b> yaz: “E-posta, çünkü <b>hızlı ve yazılı</b> ulaşır.”",
+     "Dört parça: <b>Hitap → Sorun ve duygum → İsteğim → Bitiş</b>",
+     "Hitap: “<b>Sayın Müdürüm, merhaba.</b>” Bitiş: “<b>Saygılarımla.</b>” Altına adın ve sınıfın."
+    ],
+    "oyun": [
+     {
+      "t": "sira",
+      "s": "Okul müdürüne e-posta yazıyorsun. Parçalara sırayla dokun.",
+      "o": [
+       "Sayın Müdürüm, merhaba.",
+       "Bahçede oturacak yer olmadığı için üzülüyorum.",
+       "Bahçeye bank konmasını istiyorum.",
+       "Saygılarımla. Defne Kaya, 7/B"
+      ]
+     },
+     {
+      "t": "bosluk",
+      "c": "E-postayı seçtim, {çünkü|ama} isteğimi {hızlı ve yazılı|geç ve eksik} ulaştırır."
+     }
+    ]
+   }
   }
  ],
  "formuller": [
@@ -3880,7 +4089,37 @@
         }
        ],
        "formul": "tahmin",
-       "puan": 5
+       "puan": 5,
+       "adim": [
+        {
+         "bas": "“ıssız” için tahminim:",
+         "ornek": "Kimsenin olmadığı, sessiz",
+         "havuz": [
+          "Kalabalık, gürültülü",
+          "Uzun ve geniş"
+         ],
+         "k": [
+          "kimse",
+          "sessiz",
+          "boş",
+          "tenha",
+          "terk edil",
+          "insan olma"
+         ]
+        },
+        {
+         "bas": "Metindeki ipucu:",
+         "ornek": "Ne bir araba geçiyor ne de bir ses duyuluyordu",
+         "havuz": [
+          "Elini zile uzattı",
+          "Komşusunun kapısının önünde"
+         ],
+         "k": [
+          "araba",
+          "ses duy"
+         ]
+        }
+       ]
       },
       {
        "harf": "b",
@@ -3908,7 +4147,40 @@
         }
        ],
        "formul": "tahmin",
-       "puan": 5
+       "puan": 5,
+       "adim": [
+        {
+         "bas": "“tereddüt etmek” için tahminim:",
+         "ornek": "Karar verememek, duraksamak",
+         "havuz": [
+          "Çok sevinmek",
+          "Hızla koşmak"
+         ],
+         "k": [
+          "karar vere",
+          "kararsız",
+          "durakla",
+          "duraksa",
+          "emin olama",
+          "çekin",
+          "ikilem",
+          "bileme",
+          "şüphe"
+         ]
+        },
+        {
+         "bas": "Metindeki ipucu:",
+         "ornek": "Elini zile uzattı, geri çekti",
+         "havuz": [
+          "Ne bir araba geçiyordu",
+          "Sokak o saatte ıssızdı"
+         ],
+         "k": [
+          "zile",
+          "geri çek"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -4065,7 +4337,57 @@
         }
        ],
        "formul": "anahtar",
-       "puan": 6
+       "puan": 6,
+       "adim": [
+        {
+         "bas": "Metin hangi hayvanı anlatıyor?",
+         "ornek": "yunus",
+         "havuz": [
+          "balina",
+          "penguen"
+         ],
+         "k": [
+          "yunus"
+         ]
+        },
+        {
+         "bas": "Yolunu neyle bulur?",
+         "ornek": "ses",
+         "havuz": [
+          "koku",
+          "renk"
+         ],
+         "k": [
+          "^ses"
+         ]
+        },
+        {
+         "bas": "Ses cisme çarpınca ne olarak geri döner?",
+         "ornek": "yankı",
+         "havuz": [
+          "ışık",
+          "rüzgâr"
+         ],
+         "k": [
+          "yankı"
+         ]
+        },
+        {
+         "bas": "Yunus böylece ne yapar?",
+         "ornek": "yer bulma",
+         "havuz": [
+          "uyuma",
+          "oyun oynama"
+         ],
+         "k": [
+          "yer bul",
+          "yerini",
+          "avlan",
+          "^balı",
+          "uzaklık"
+         ]
+        }
+       ]
       },
       {
        "harf": "b",
@@ -4110,7 +4432,53 @@
         }
        ],
        "formul": "iliski",
-       "puan": 6
+       "puan": 6,
+       "adim": [
+        {
+         "bas": "Metnin konusu:",
+         "ornek": "yunusların sesle yer bulması",
+         "havuz": [
+          "yunusların rengi",
+          "denizin derinliği"
+         ],
+         "k": [
+          "yer bul",
+          "yerini bul",
+          "yollarını",
+          "yolunu",
+          "avlan",
+          "balık bul"
+         ]
+        },
+        {
+         "bas": "Bu kelimeler neyi gösterir?",
+         "ornek": "yunusun balığı nasıl bulduğunu",
+         "havuz": [
+          "yunusun kaç yaşında olduğunu",
+          "denizin neden mavi olduğunu"
+         ],
+         "k": [
+          "bulduğu",
+          "nasıl bul",
+          "yer bul",
+          "yerini",
+          "avlan"
+         ]
+        },
+        {
+         "bas": "Cümlende kullanacağın anahtar kelimeler:",
+         "ornek": "ses ve yankı",
+         "havuz": [
+          "çok ve önemli",
+          "güzel ve büyük"
+         ],
+         "k": [
+          "^ses",
+          "yankı",
+          "yunus"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -4153,7 +4521,38 @@
         }
        ],
        "formul": "gizli",
-       "puan": 6
+       "puan": 6,
+       "adim": [
+        {
+         "bas": "Hasan Dede nasıl bir insan?",
+         "ornek": "başkalarını düşünen, cömert",
+         "havuz": [
+          "huysuz, bencil",
+          "korkak, tembel"
+         ],
+         "k": [
+          "düşün",
+          "cömert",
+          "iyi",
+          "paylaş",
+          "fedakâr",
+          "yardımsever"
+         ]
+        },
+        {
+         "bas": "Kanıt, metindeki davranışı:",
+         "ornek": "Cevizini yiyemeyeceği hâlde fidan dikiyor",
+         "havuz": [
+          "Seksen yaşında",
+          "Komşusu gülüyor"
+         ],
+         "k": [
+          "dik",
+          "fidan",
+          "gülümse"
+         ]
+        }
+       ]
       },
       {
        "harf": "b",
@@ -4182,7 +4581,38 @@
         }
        ],
        "formul": "anafikir",
-       "puan": 6
+       "puan": 6,
+       "adim": [
+        {
+         "bas": "Hasan Dede kimleri düşünüyor?",
+         "ornek": "bizden sonrakileri, çocukları",
+         "havuz": [
+          "yalnız kendini",
+          "komşusunun evini"
+         ],
+         "k": [
+          "başkalar",
+          "sonraki",
+          "gelecek",
+          "çocuk",
+          "diğer insan"
+         ]
+        },
+        {
+         "bas": "Ders veren cümleyi bitirin. Başkaları için de …",
+         "ornek": "çalışmalıyız",
+         "havuz": [
+          "çalıştı",
+          "çalışıyor"
+         ],
+         "k": [
+          "malı",
+          "meli",
+          "gerek",
+          "lazım"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -4251,7 +4681,61 @@
         }
        ],
        "formul": "bulyaz",
-       "puan": 8
+       "puan": 8,
+       "adim": [
+        {
+         "bas": "1. yolun adı:",
+         "ornek": "tanımlama",
+         "havuz": [
+          "özetleme",
+          "abartma"
+         ],
+         "k": [
+          "tanım",
+          "örnek",
+          "karşılaştır"
+         ]
+        },
+        {
+         "bas": "2. yolun adı:",
+         "ornek": "örneklendirme",
+         "havuz": [
+          "kişileştirme",
+          "özetleme"
+         ],
+         "k": [
+          "tanım",
+          "örnek",
+          "karşılaştır"
+         ]
+        },
+        {
+         "bas": "Tanımlama cümlesi (birkaç kelimesi yeter):",
+         "ornek": "Bisiklet … iki tekerlekli bir taşıttır",
+         "havuz": [
+          "Günlük işlerimizin çoğunda",
+          "Bisiklet kullanabiliriz"
+         ],
+         "k": [
+          "taşıttır",
+          "pedal",
+          "iki tekerlekli"
+         ]
+        },
+        {
+         "bas": "Örneklendirme cümlesi (birkaç kelimesi yeter):",
+         "ornek": "Örneğin okula, markete ya da parka",
+         "havuz": [
+          "Günlük işlerimizin çoğunda",
+          "Bisiklet kullanabiliriz"
+         ],
+         "k": [
+          "örneğin",
+          "okula",
+          "market"
+         ]
+        }
+       ]
       },
       {
        "harf": "b",
@@ -4294,7 +4778,50 @@
         }
        ],
        "formul": "tamamlar",
-       "puan": 6
+       "puan": 6,
+       "adim": [
+        {
+         "bas": "Bu yollar birbirini …",
+         "ornek": "tamamlar",
+         "havuz": [
+          "bozar",
+          "tekrar eder"
+         ],
+         "k": [
+          "tamamla",
+          "destekle"
+         ]
+        },
+        {
+         "bas": "Tanımlama bisikletin ne olduğunu …",
+         "ornek": "açıklar",
+         "havuz": [
+          "saklar",
+          "uzatır"
+         ],
+         "k": [
+          "açıkla",
+          "anlat",
+          "söyle"
+         ]
+        },
+        {
+         "bas": "Böylece anlatım daha …",
+         "ornek": "açık ve etkili olur",
+         "havuz": [
+          "uzun olur",
+          "karışık olur"
+         ],
+         "k": [
+          "etkili",
+          "anlaşıl",
+          "açık",
+          "somut",
+          "güzel",
+          "inandır"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -4343,7 +4870,55 @@
         }
        ],
        "formul": "bulyaz",
-       "puan": 8
+       "puan": 8,
+       "adim": [
+        {
+         "bas": "Bir mısrada deniz, insana özgü bir iş yapıyor. Bu sanatın adı:",
+         "ornek": "kişileştirme",
+         "havuz": [
+          "benzetme",
+          "abartma"
+         ],
+         "k": [
+          "kişileştir"
+         ]
+        },
+        {
+         "bas": "Kişileştirme mısrası:",
+         "ornek": "Deniz bu gece ninni söylüyor",
+         "havuz": [
+          "Ay, suda gümüş bir kayık gibi"
+         ],
+         "k": [
+          "ninni",
+          "uykuya dal",
+          "bekliyor"
+         ]
+        },
+        {
+         "bas": "“gibi” kelimesi hangi sanatı gösterir?",
+         "ornek": "benzetme",
+         "havuz": [
+          "kişileştirme",
+          "abartma"
+         ],
+         "k": [
+          "benzetme",
+          "teşbih"
+         ]
+        },
+        {
+         "bas": "Benzetme mısrası:",
+         "ornek": "Ay, suda gümüş bir kayık gibi",
+         "havuz": [
+          "Deniz bu gece ninni söylüyor",
+          "Yıldızlar uykuya dalmış çoktan"
+         ],
+         "k": [
+          "kayık"
+         ]
+        }
+       ]
       },
       {
        "harf": "b",
@@ -4379,7 +4954,49 @@
         }
        ],
        "formul": "tamamlar",
-       "puan": 6
+       "puan": 6,
+       "adim": [
+        {
+         "bas": "Kişileştirme denize ne verir?",
+         "ornek": "insan özelliği",
+         "havuz": [
+          "renk",
+          "derinlik"
+         ],
+         "k": [
+          "insan",
+          "hareket",
+          "canlı"
+         ]
+        },
+        {
+         "bas": "Benzetme Ay'ı zihnimizde …",
+         "ornek": "canlandırır",
+         "havuz": [
+          "saklar",
+          "küçültür"
+         ],
+         "k": [
+          "canlan",
+          "hayal",
+          "gözümüz"
+         ]
+        },
+        {
+         "bas": "Böylece anlatım daha …",
+         "ornek": "etkili olur",
+         "havuz": [
+          "kısa olur",
+          "karışık olur"
+         ],
+         "k": [
+          "etkili",
+          "güzel",
+          "duygu",
+          "güçlü"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -4452,7 +5069,60 @@
         }
        ],
        "formul": "bulyaz",
-       "puan": 8
+       "puan": 8,
+       "adim": [
+        {
+         "bas": "1. tekniğin adı:",
+         "ornek": "toplumsal kanıt",
+         "havuz": [
+          "benzetme",
+          "tanımlama"
+         ],
+         "k": [
+          "toplumsal kanıt",
+          "otorite",
+          "kıtlık"
+         ]
+        },
+        {
+         "bas": "2. tekniğin adı:",
+         "ornek": "otorite",
+         "havuz": [
+          "abartma",
+          "örneklendirme"
+         ],
+         "k": [
+          "toplumsal kanıt",
+          "otorite",
+          "kıtlık"
+         ]
+        },
+        {
+         "bas": "Toplumsal kanıt bölümü:",
+         "ornek": "1200 kişi katıldı",
+         "havuz": [
+          "Kayıtlar pazar günü bitiyor",
+          "Orman mühendisi Selim Kaya"
+         ],
+         "k": [
+          "1200",
+          "kişi katıl"
+         ]
+        },
+        {
+         "bas": "Otorite bölümü:",
+         "ornek": "Orman mühendisi Selim Kaya",
+         "havuz": [
+          "Kayıtlar pazar günü bitiyor",
+          "1200 kişi katıldı"
+         ],
+         "k": [
+          "mühendis",
+          "selim",
+          "toprağı koru"
+         ]
+        }
+       ]
       },
       {
        "harf": "b",
@@ -4492,7 +5162,52 @@
         }
        ],
        "formul": "tamamlar",
-       "puan": 6
+       "puan": 6,
+       "adim": [
+        {
+         "bas": "Bu teknikler birbirini …",
+         "ornek": "tamamlar",
+         "havuz": [
+          "bozar",
+          "tekrar eder"
+         ],
+         "k": [
+          "tamamla",
+          "destekle"
+         ]
+        },
+        {
+         "bas": "Okurda ne uyandırırlar?",
+         "ornek": "merak ve güven",
+         "havuz": [
+          "öfke",
+          "uyku"
+         ],
+         "k": [
+          "güven",
+          "merak",
+          "ilgi",
+          "acele",
+          "kaçırma"
+         ]
+        },
+        {
+         "bas": "Böylece okur ne yapmak ister?",
+         "ornek": "Fidan Günü'ne katılmak",
+         "havuz": [
+          "evde kalmak",
+          "uyumak"
+         ],
+         "k": [
+          "ikna",
+          "katıl",
+          "dene",
+          "gitmek",
+          "gelmek",
+          "fidan dik"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -4535,7 +5250,45 @@
         }
        ],
        "formul": "arac",
-       "puan": 6
+       "puan": 6,
+       "adim": [
+        {
+         "bas": "Seçtiğin araç:",
+         "ornek": "e-posta",
+         "havuz": [
+          "telefon",
+          "duvar yazısı"
+         ],
+         "k": [
+          "dilekçe",
+          "e-posta",
+          "eposta",
+          "e posta",
+          "mail",
+          "sosyal medya",
+          "elektronik posta"
+         ]
+        },
+        {
+         "bas": "Çünkü isteğimi müdüre …",
+         "ornek": "hızlı ve yazılı ulaştırır",
+         "havuz": [
+          "geç ulaştırır",
+          "unutturur"
+         ],
+         "k": [
+          "resmî",
+          "hızlı",
+          "yazılı",
+          "kısa süre",
+          "hemen",
+          "çabuk",
+          "çabuca",
+          "kolay",
+          "uygun"
+         ]
+        }
+       ]
       },
       {
        "harf": "b",
@@ -4584,7 +5337,69 @@
         }
        ],
        "formul": "eposta",
-       "puan": 18
+       "puan": 18,
+       "adim": [
+        {
+         "bas": "Hitap:",
+         "ornek": "Sayın Müdürüm, merhaba.",
+         "havuz": [
+          "Slm hocam",
+          "Merhaba arkadaşlar"
+         ],
+         "k": [
+          "sayın",
+          "müdürüm",
+          "müdürlüğüne"
+         ]
+        },
+        {
+         "bas": "Sorunum ve duygum:",
+         "ornek": "Kantinde meyve bulamadığım için üzülüyorum.",
+         "havuz": [
+          "Bugün hava çok güzel.",
+          "Kantin kalabalık."
+         ],
+         "k": [
+          "üzül",
+          "çünkü",
+          "sağlık",
+          "seviyorum",
+          "bulam",
+          "rahatsız",
+          "mutsuz",
+          "meyve yok"
+         ]
+        },
+        {
+         "bas": "İsteğim:",
+         "ornek": "Kantinde meyve de satılmasını istiyorum.",
+         "havuz": [
+          "Top oynamak istiyorum.",
+          "Kantin kapansın."
+         ],
+         "k": [
+          "satıl",
+          "satmas",
+          "satabil",
+          "meyve ol",
+          "meyve iste",
+          "meyve kon"
+         ]
+        },
+        {
+         "bas": "Bitiş:",
+         "ornek": "Saygılarımla. Elif Yılmaz, 7/A",
+         "havuz": [
+          "Görüşürüz.",
+          "Kendine iyi bak."
+         ],
+         "k": [
+          "saygı",
+          "arz eder",
+          "teşekkür"
+         ]
+        }
+       ]
       }
      ]
     }
@@ -6411,7 +7226,7 @@
      "id": "ek6"
     },
     {
-     "t": "kart"
+     "t": "hizli"
     }
    ],
    "birlikte": [

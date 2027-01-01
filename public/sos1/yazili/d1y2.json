@@ -110,7 +110,34 @@
      "c": "Etkiyi yazınca {çünkü|belki} ile nedenini eklerim.",
      "s": "cevap kalıbı"
     }
-   ]
+   ],
+   "hizli": {
+    "anim": 1,
+    "hap": [
+     "<b>Olumlu:</b> uzaktakilerle <b>hızlı ve kolay</b> iletişim kurarız.",
+     "<b>Olumsuz:</b> <b>aile sohbeti</b> azalır, <b>geleneklerimiz</b> zayıflar.",
+     "Her etkiyi <b>“çünkü”</b> ile yaz. Örneği <b>metinden</b> al."
+    ],
+    "oyun": [
+     {
+      "t": "sinav",
+      "s": "“Mert başka bir ülkeden oyuncak sipariş etti. Ama kendi sokak oyunlarımızı unuttu.” Olumsuz etki hangisi?",
+      "n": "Kendi kültürümüz zayıflıyor. Bu olumsuz bir etkidir.",
+      "o": [
+       "Kendi sokak oyunlarımızı unuttu.",
+       "Başka bir ülkeden sipariş verdi."
+      ]
+     },
+     {
+      "t": "bosluk",
+      "c": "Uzaktaki insanlarla {hızlı ve kolay|yavaş ve zor} iletişim kurarız. Bu {olumlu|olumsuz} bir etkidir."
+     },
+     {
+      "t": "bosluk",
+      "c": "Ali halk oyunları kursunu bıraktı, {çünkü|ama} bütün gün yabancı videolar izliyor."
+     }
+    ]
+   }
   },
   {
    "kod": "SB.7.2.2",
@@ -188,7 +215,40 @@
      "c": "Türkiye'nin yardımları dünya {barışına|savaşına} katkı sağlar.",
      "s": "s. 75"
     }
-   ]
+   ],
+   "hizli": {
+    "anim": 3,
+    "hap": [
+     "<b>Ara bulucu:</b> anlaşamayan tarafları <b>bir araya getirir</b>, barış için uğraşır.",
+     "<b>TİKA:</b> okul, hastane. <b>Türk Kızılay:</b> gıda, çadır. <b>AFAD:</b> arama kurtarma.",
+     "Sonuç cümlesi: “Türkiye <b>dünya barışına</b> katkı sağladı.”"
+    ],
+    "oyun": [
+     {
+      "t": "sinav",
+      "s": "Afette arama kurtarma yapan kuruluş hangisi?",
+      "n": "AFAD afetlerde arama kurtarma yapar.",
+      "o": [
+       "AFAD",
+       "TİKA"
+      ]
+     },
+     {
+      "t": "sinav",
+      "s": "“İki komşu ülke sınırdaki köprü için tartışıyordu. Türkiye onları görüşmeye çağırdı.” Türkiye ne oldu?",
+      "n": "Anlaşamayan iki tarafı buluşturana ara bulucu denir.",
+      "o": [
+       "Ara bulucu",
+       "Taraf",
+       "Seyirci"
+      ]
+     },
+     {
+      "t": "bosluk",
+      "c": "{TİKA|AFAD} okul ve hastane yapar. {Türk Kızılay|UNESCO} gıda ve çadır götürür."
+     }
+    ]
+   }
   },
   {
    "kod": "SB.7.3.1",
@@ -269,7 +329,37 @@
      "c": "İstanbul'un Fethi'yle {İpek Yolu|Kral Yolu} Osmanlı'nın kontrolüne geçti.",
      "s": "s. 101"
     }
-   ]
+   ],
+   "hizli": {
+    "anim": 4,
+    "hap": [
+     "<b>İskân:</b> fethedilen yere <b>yerleştirmek</b>. Amaç: orada <b>kalıcı olmak</b>.",
+     "<b>İstimalet:</b> dinine ve diline <b>karışmamak</b>. Amaç: <b>gönül kazanmak</b>.",
+     "<b>Devşirme:</b> yetenekli çocukları seçip yetiştirmek. <b>Enderun:</b> saraydaki okul."
+    ],
+    "oyun": [
+     {
+      "t": "sinav",
+      "s": "“Anadolu'dan göçen Türk aileler, yeni alınan kasabaya yerleştirildi.” Bu hangi politika?",
+      "n": "“Yerleştirildi” kelimesi iskânı gösterir.",
+      "o": [
+       "İskân",
+       "İstimalet",
+       "Devşirme"
+      ]
+     },
+     {
+      "t": "dy",
+      "s": "İstimalet, halkın dinini zorla değiştirmektir.",
+      "d": false,
+      "n": "Tam tersi: dinine ve diline karışmamaktır."
+     },
+     {
+      "t": "bosluk",
+      "c": "Enderun'da {devlet adamı|çiftçi|denizci} yetiştirilir, devlet {güçlenir|zayıflar}."
+     }
+    ]
+   }
   },
   {
    "kod": "SB.7.3.2",
@@ -354,7 +444,34 @@
      "c": "Takvim-i Vekayi, kararları halka duyuran ilk resmî {gazetedir|okuldur}.",
      "s": "s. 128"
     }
-   ]
+   ],
+   "hizli": {
+    "anim": 8,
+    "hap": [
+     "Yeniliklerin nedeni: Osmanlı, <b>Avrupa'nın gerisinde</b> kaldığını fark etti.",
+     "<b>Matbaa:</b> kitaplar ucuzladı. <b>Tulumbacılar:</b> yangınları söndürdü.",
+     "<b>Yeniçeri Ocağı</b> sık sık <b>isyan</b> ediyordu, 1826'da kaldırıldı. <b>Yeni ordu</b> kuruldu."
+    ],
+    "oyun": [
+     {
+      "t": "sinav",
+      "s": "Soru “Osmanlı niçin yenilik yaptı, nedenini yazınız.” diyor. Hangisi nedendir?",
+      "n": "Neden önce olandır. Sonuç sonra olandır.",
+      "o": [
+       "Avrupa'nın gerisinde kalmıştı.",
+       "Devlet yeniden güçlenmeye başladı."
+      ]
+     },
+     {
+      "t": "bosluk",
+      "c": "Matbaa gelince kitaplar {ucuzladı|pahalandı}, bilgi {yayıldı|azaldı}."
+     },
+     {
+      "t": "bosluk",
+      "c": "Ucuz Avrupa malları gelince Osmanlı esnafı {rekabet edemedi|zengin oldu}."
+     }
+    ]
+   }
   }
  ],
  "formuller": [
@@ -2906,7 +3023,68 @@
         }
        ],
        "formul": "artieksi",
-       "puan": 16
+       "puan": 16,
+       "adim": [
+        {
+         "bas": "Olumlu etki. Duru ne yapabiliyor?",
+         "ornek": "ablasıyla her gün görüşüyor",
+         "havuz": [
+          "erken kalkıyor",
+          "ders çalışıyor"
+         ],
+         "k": [
+          "ablası",
+          "görüş",
+          "iletişim",
+          "haberleş"
+         ]
+        },
+        {
+         "bas": "Çünkü genel ağ ile iletişim …",
+         "ornek": "hızlı ve kolay",
+         "havuz": [
+          "yavaş ve zor",
+          "pahalı"
+         ],
+         "k": [
+          "hızlı",
+          "kolay",
+          "görüntülü",
+          "çabuk"
+         ]
+        },
+        {
+         "bas": "Olumsuz etki. Ne azaldı?",
+         "ornek": "ailesiyle geçirdiği zaman",
+         "havuz": [
+          "ders sayısı",
+          "ablasıyla konuşması"
+         ],
+         "k": [
+          "dede",
+          "masal",
+          "aile",
+          "dili",
+          "türkçe",
+          "gelenek",
+          "kültür"
+         ]
+        },
+        {
+         "bas": "Çünkü Duru …",
+         "ornek": "telefonda uzun süre kalıyor",
+         "havuz": [
+          "çok uyuyor",
+          "erken kalkıyor"
+         ],
+         "k": [
+          "telefon",
+          "uzun süre",
+          "ekran",
+          "dizi"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -2949,7 +3127,46 @@
         }
        ],
        "formul": "rol",
-       "puan": 8
+       "puan": 8,
+       "adim": [
+        {
+         "bas": "Türkiye'nin rolü:",
+         "ornek": "ara bulucu",
+         "havuz": [
+          "taraf",
+          "seyirci"
+         ],
+         "k": [
+          "ara bulu",
+          "arabulu",
+          "kolaylaştırıcı",
+          "aracı ol",
+          "aracılık",
+          "barıştır",
+          "uzlaştır",
+          "^aracı"
+         ]
+        },
+        {
+         "bas": "Ne yaptı?",
+         "ornek": "iki ülkeyi aynı masada buluşturdu",
+         "havuz": [
+          "sınıra asker gönderdi",
+          "nehrin suyunu kesti"
+         ],
+         "k": [
+          "iki ülke",
+          "buluştur",
+          "davet",
+          "görüşme",
+          "ev sahipliği",
+          "bir araya",
+          "taraflar",
+          "anlaş",
+          "barıştır"
+         ]
+        }
+       ]
       },
       {
        "harf": "b",
@@ -2983,7 +3200,38 @@
         }
        ],
        "formul": "rol",
-       "puan": 8
+       "puan": 8,
+       "adim": [
+        {
+         "bas": "İki ülkeye katkısı:",
+         "ornek": "savaş önlendi, sorun çözüldü",
+         "havuz": [
+          "nehir kurudu",
+          "sınır uzadı"
+         ],
+         "k": [
+          "savaş",
+          "sorun",
+          "çatışma",
+          "suyu paylaş",
+          "anlaş"
+         ]
+        },
+        {
+         "bas": "Bölgede ve dünyada ne sağlandı?",
+         "ornek": "barış",
+         "havuz": [
+          "sıcaklık",
+          "yağmur"
+         ],
+         "k": [
+          "barış",
+          "huzur",
+          "güven",
+          "dost"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -3131,7 +3379,83 @@
         }
        ],
        "formul": "kurum",
-       "puan": 12
+       "puan": 12,
+       "adim": [
+        {
+         "bas": "Türkiye'nin 1. kuruluşu:",
+         "ornek": "TİKA",
+         "havuz": [
+          "NATO",
+          "UNESCO"
+         ],
+         "k": [
+          "^tika",
+          "kızılay",
+          "afad",
+          "ihh",
+          "diyanet vakf",
+          "maarif vakf",
+          "yunus emre",
+          "deniz feneri",
+          "beşir"
+         ]
+        },
+        {
+         "bas": "Türkiye'nin 2. kuruluşu:",
+         "ornek": "Türk Kızılay",
+         "havuz": [
+          "NATO",
+          "Avrupa Birliği"
+         ],
+         "k": [
+          "^tika",
+          "kızılay",
+          "afad",
+          "ihh",
+          "diyanet vakf",
+          "maarif vakf",
+          "yunus emre",
+          "deniz feneri",
+          "beşir"
+         ]
+        },
+        {
+         "bas": "TİKA'nın çalışması:",
+         "ornek": "okul ve hastane yapar",
+         "havuz": [
+          "uçak üretir",
+          "maç düzenler"
+         ],
+         "k": [
+          "okul",
+          "hastane",
+          "kuyu",
+          "sağlık",
+          "cihaz",
+          "eğitim",
+          "kalkınma"
+         ]
+        },
+        {
+         "bas": "Türk Kızılay'ın çalışması:",
+         "ornek": "gıda ve çadır gönderir",
+         "havuz": [
+          "film çeker",
+          "maç düzenler"
+         ],
+         "k": [
+          "gıda",
+          "çadır",
+          "giy",
+          "kıyafet",
+          "yiyecek",
+          "yemek",
+          "battaniye",
+          "ilaç",
+          "sağlık"
+         ]
+        }
+       ]
       },
       {
        "harf": "b",
@@ -3159,7 +3483,27 @@
         }
        ],
        "formul": "rol",
-       "puan": 6
+       "puan": 6,
+       "adim": [
+        {
+         "bas": "Ülkeler arasında ne artar?",
+         "ornek": "dayanışma ve dostluk",
+         "havuz": [
+          "rekabet",
+          "mesafe"
+         ],
+         "k": [
+          "dayanış",
+          "dost",
+          "kardeşlik",
+          "huzur",
+          "güven",
+          "barış",
+          "destek",
+          "yardımlaş"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -3190,7 +3534,31 @@
         }
        ],
        "formul": "politika",
-       "puan": 8
+       "puan": 8,
+       "adim": [
+        {
+         "bas": "Kiliseye ve dile dokunmadı. Bu politikanın adı:",
+         "ornek": "istimalet",
+         "havuz": [
+          "iskân",
+          "devşirme"
+         ],
+         "k": [
+          "istimalet"
+         ]
+        },
+        {
+         "bas": "Anadolu'dan aileler geldi. Bu politikanın adı:",
+         "ornek": "iskân",
+         "havuz": [
+          "istimalet",
+          "devşirme"
+         ],
+         "k": [
+          "^iskan"
+         ]
+        }
+       ]
       },
       {
        "harf": "b",
@@ -3248,7 +3616,47 @@
         }
        ],
        "formul": "politika",
-       "puan": 10
+       "puan": 10,
+       "adim": [
+        {
+         "bas": "İstimaletin amacı, halkı …",
+         "ornek": "devlete bağlamak",
+         "havuz": [
+          "korkutmak",
+          "göç ettirmek"
+         ],
+         "k": [
+          "bağlı",
+          "bağla",
+          "gönlünü",
+          "gönül",
+          "sadık",
+          "güvenini kazan",
+          "isyan et",
+          "isyan çık",
+          "huzur",
+          "sevsin",
+          "memnun",
+          "mutlu"
+         ]
+        },
+        {
+         "bas": "İskânın amacı, fethedilen yerde …",
+         "ornek": "kalıcı olmak",
+         "havuz": [
+          "kısa süre durmak",
+          "ticareti bitirmek"
+         ],
+         "k": [
+          "kalıcı",
+          "nüfus",
+          "güvenli",
+          "türk",
+          "hâkim",
+          "düzen"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -3279,7 +3687,31 @@
         }
        ],
        "formul": "katki",
-       "puan": 8
+       "puan": 8,
+       "adim": [
+        {
+         "bas": "Yetenekli çocukların seçildiği sistem:",
+         "ornek": "devşirme",
+         "havuz": [
+          "iskân",
+          "istimalet"
+         ],
+         "k": [
+          "devşirme"
+         ]
+        },
+        {
+         "bas": "Sarayın içindeki okul:",
+         "ornek": "Enderun",
+         "havuz": [
+          "Tulumbacılar Ocağı",
+          "Nizâm-ı Cedîd"
+         ],
+         "k": [
+          "enderun"
+         ]
+        }
+       ]
       },
       {
        "harf": "b",
@@ -3337,7 +3769,41 @@
         }
        ],
        "formul": "katki",
-       "puan": 8
+       "puan": 8,
+       "adim": [
+        {
+         "bas": "1. katkı. Devletin hangi ihtiyacını karşıladılar?",
+         "ornek": "nitelikli devlet adamı",
+         "havuz": [
+          "gemi",
+          "kitap"
+         ],
+         "k": [
+          "devlet adamı",
+          "yönetici",
+          "asker",
+          "ordu",
+          "yönet",
+          "vezir",
+          "komutan"
+         ]
+        },
+        {
+         "bas": "2. katkı. Merkezî otorite ne oldu?",
+         "ornek": "güçlendi",
+         "havuz": [
+          "zayıfladı",
+          "bitti"
+         ],
+         "k": [
+          "güçlen",
+          "bağlı",
+          "arttı",
+          "kuvvet",
+          "sağlam"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -3366,7 +3832,27 @@
         }
        ],
        "formul": "neden",
-       "puan": 8
+       "puan": 8,
+       "adim": [
+        {
+         "bas": "Yeniçeriler ne yapıyordu?",
+         "ornek": "sık sık isyan ediyorlardı",
+         "havuz": [
+          "kitap basıyorlardı",
+          "yangın söndürüyorlardı"
+         ],
+         "k": [
+          "isyan",
+          "disiplin",
+          "görevlerini yapm",
+          "görevini yapm",
+          "düzeni boz",
+          "bozul",
+          "ayaklan",
+          "başkaldır"
+         ]
+        }
+       ]
       },
       {
        "harf": "b",
@@ -3391,7 +3877,28 @@
         }
        ],
        "formul": "sonuc",
-       "puan": 8
+       "puan": 8,
+       "adim": [
+        {
+         "bas": "Yerine nasıl bir ordu kuruldu?",
+         "ornek": "düzenli ve disiplinli",
+         "havuz": [
+          "dağınık",
+          "yalnız denizcilerden"
+         ],
+         "k": [
+          "düzenli",
+          "disiplinli",
+          "yeni ordu",
+          "yeni bir",
+          "modern",
+          "güçlü",
+          "çağın",
+          "çağdaş",
+          "eğitimli"
+         ]
+        }
+       ]
       }
      ]
     }
@@ -3495,7 +4002,7 @@
      "t": "kuark"
     },
     {
-     "t": "kart"
+     "t": "hizli"
     }
    ],
    "birlikte": [

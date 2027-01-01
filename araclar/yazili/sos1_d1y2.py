@@ -8,7 +8,7 @@ Kemal'in çizgisi: az ama öz, alabileceği en çok puan. 7.2.1 1. yazılıda da
 Çalıştır: python3 -I araclar/yazili/sos1_d1y2.py"""
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from yazili import Yazili
+from yazili import Yazili, BOS, DY, SINAV, SIRALA
 import cizim_din as Z
 
 
@@ -370,10 +370,46 @@ Y.prova(id="p1", ad="Prova", sorular=[
                   M("b", "Bu yeniliğin Osmanlı Devleti'ne bir sonucunu yazınız.", "Daha düzenli ve disiplinli bir ordu kuruldu, devlet güçlendi. (İsyanlar azaldı da olur.)", [A("Düzenli ordu, güçlenen devlet", "düzenli ordu", "düzenli bir ordu", "düzene gir", "disiplinli", "yeni ordu", "yeni bir ordu", "modern", "güçlen", "isyanlar az", "isyanlar bit", "isyanlar sona")], "sonuc", 8)]}])
 
 # =====================================================================
+# HIZLI TEKRAR (Kemal, 2 Ocak 2027): kâğıtta provadan önce, konu başına 1 kısa animasyon + hap bilgi + mini oyun.
+# PROVA ADIMLARI: "Birlikte çöz" ekranında provadaki yanlışları adım adım tamamlamak için; sıra, maddenin anahtar sırasıyla aynı.
+# =====================================================================
+Y.adim("p1",
+    s1a=[P("Olumlu etki. Duru ne yapabiliyor?", "ablasıyla her gün görüşüyor", ["erken kalkıyor", "ders çalışıyor"], ["ablası", "görüş", "iletişim", "haberleş"]), P("Çünkü genel ağ ile iletişim …", "hızlı ve kolay", ["yavaş ve zor", "pahalı"], ["hızlı", "kolay", "görüntülü", "çabuk"]),
+         P("Olumsuz etki. Ne azaldı?", "ailesiyle geçirdiği zaman", ["ders sayısı", "ablasıyla konuşması"], ["dede", "masal", "aile", "dili", "türkçe", "gelenek", "kültür"]), P("Çünkü Duru …", "telefonda uzun süre kalıyor", ["çok uyuyor", "erken kalkıyor"], ["telefon", "uzun süre", "ekran", "dizi"])],
+    s2a=[P("Türkiye'nin rolü:", "ara bulucu", ["taraf", "seyirci"], ARA + ["^aracı"]), P("Ne yaptı?", "iki ülkeyi aynı masada buluşturdu", ["sınıra asker gönderdi", "nehrin suyunu kesti"], ["iki ülke", "buluştur", "davet", "görüşme", "ev sahipliği", "bir araya", "taraflar", "anlaş", "barıştır"])],
+    s2b=[P("İki ülkeye katkısı:", "savaş önlendi, sorun çözüldü", ["nehir kurudu", "sınır uzadı"], ["savaş", "sorun", "çatışma", "suyu paylaş", "anlaş"]), P("Bölgede ve dünyada ne sağlandı?", "barış", ["sıcaklık", "yağmur"], ["barış", "huzur", "güven", "dost"])],
+    s3a=[P("Türkiye'nin 1. kuruluşu:", "TİKA", ["NATO", "UNESCO"], ["^tika"] + KUR[1:]), P("Türkiye'nin 2. kuruluşu:", "Türk Kızılay", ["NATO", "Avrupa Birliği"], ["^tika"] + KUR[1:]),
+         P("TİKA'nın çalışması:", "okul ve hastane yapar", ["uçak üretir", "maç düzenler"], ["okul", "hastane", "kuyu", "sağlık", "cihaz", "eğitim", "kalkınma"]), P("Türk Kızılay'ın çalışması:", "gıda ve çadır gönderir", ["film çeker", "maç düzenler"], ["gıda", "çadır", "giy", "kıyafet", "yiyecek", "yemek", "battaniye", "ilaç", "sağlık"])],
+    s3b=[P("Ülkeler arasında ne artar?", "dayanışma ve dostluk", ["rekabet", "mesafe"], ["dayanış", "dost", "kardeşlik", "huzur", "güven", "barış", "destek", "yardımlaş"])],
+    s4a=[P("Kiliseye ve dile dokunmadı. Bu politikanın adı:", "istimalet", ["iskân", "devşirme"], ["istimalet"]), P("Anadolu'dan aileler geldi. Bu politikanın adı:", "iskân", ["istimalet", "devşirme"], ["^iskan"])],
+    s4b=[P("İstimaletin amacı, halkı …", "devlete bağlamak", ["korkutmak", "göç ettirmek"], BAGL), P("İskânın amacı, fethedilen yerde …", "kalıcı olmak", ["kısa süre durmak", "ticareti bitirmek"], ["kalıcı", "nüfus", "güvenli", "türk", "hâkim", "düzen"])],
+    s5a=[P("Yetenekli çocukların seçildiği sistem:", "devşirme", ["iskân", "istimalet"], ["devşirme"]), P("Sarayın içindeki okul:", "Enderun", ["Tulumbacılar Ocağı", "Nizâm-ı Cedîd"], ["enderun"])],
+    s5b=[P("1. katkı. Devletin hangi ihtiyacını karşıladılar?", "nitelikli devlet adamı", ["gemi", "kitap"], ["devlet adamı", "yönetici", "asker", "ordu", "yönet", "vezir", "komutan"]), P("2. katkı. Merkezî otorite ne oldu?", "güçlendi", ["zayıfladı", "bitti"], ["güçlen", "bağlı", "arttı", "kuvvet", "sağlam"])],
+    s6a=[P("Yeniçeriler ne yapıyordu?", "sık sık isyan ediyorlardı", ["kitap basıyorlardı", "yangın söndürüyorlardı"], ["isyan", "disiplin", "görevlerini yapm", "görevini yapm", "düzeni boz", "bozul", "ayaklan", "başkaldır"])],
+    s6b=[P("Yerine nasıl bir ordu kuruldu?", "düzenli ve disiplinli", ["dağınık", "yalnız denizcilerden"], ["düzenli", "disiplinli", "yeni ordu", "yeni bir", "modern", "güçlü", "çağın", "çağdaş", "eğitimli"])])
+
+Y.hizli(K1, 1, ["<b>Olumlu:</b> uzaktakilerle <b>hızlı ve kolay</b> iletişim kurarız.", "<b>Olumsuz:</b> <b>aile sohbeti</b> azalır, <b>geleneklerimiz</b> zayıflar.", "Her etkiyi <b>“çünkü”</b> ile yaz. Örneği <b>metinden</b> al."],
+    SINAV("“Mert başka bir ülkeden oyuncak sipariş etti. Ama kendi sokak oyunlarımızı unuttu.” Olumsuz etki hangisi?", "Kendi kültürümüz zayıflıyor. Bu olumsuz bir etkidir.", "Kendi sokak oyunlarımızı unuttu.", "Başka bir ülkeden sipariş verdi."),
+    BOS("Uzaktaki insanlarla {hızlı ve kolay|yavaş ve zor} iletişim kurarız. Bu {olumlu|olumsuz} bir etkidir."),
+    BOS("Ali halk oyunları kursunu bıraktı, {çünkü|ama} bütün gün yabancı videolar izliyor."))
+Y.hizli(K2, 3, ["<b>Ara bulucu:</b> anlaşamayan tarafları <b>bir araya getirir</b>, barış için uğraşır.", "<b>TİKA:</b> okul, hastane. <b>Türk Kızılay:</b> gıda, çadır. <b>AFAD:</b> arama kurtarma.", "Sonuç cümlesi: “Türkiye <b>dünya barışına</b> katkı sağladı.”"],
+    SINAV("Afette arama kurtarma yapan kuruluş hangisi?", "AFAD afetlerde arama kurtarma yapar.", "AFAD", "TİKA"),
+    SINAV("“İki komşu ülke sınırdaki köprü için tartışıyordu. Türkiye onları görüşmeye çağırdı.” Türkiye ne oldu?", "Anlaşamayan iki tarafı buluşturana ara bulucu denir.", "Ara bulucu", "Taraf", "Seyirci"),
+    BOS("{TİKA|AFAD} okul ve hastane yapar. {Türk Kızılay|UNESCO} gıda ve çadır götürür."))
+Y.hizli(K3, 4, ["<b>İskân:</b> fethedilen yere <b>yerleştirmek</b>. Amaç: orada <b>kalıcı olmak</b>.", "<b>İstimalet:</b> dinine ve diline <b>karışmamak</b>. Amaç: <b>gönül kazanmak</b>.", "<b>Devşirme:</b> yetenekli çocukları seçip yetiştirmek. <b>Enderun:</b> saraydaki okul."],
+    SINAV("“Anadolu'dan göçen Türk aileler, yeni alınan kasabaya yerleştirildi.” Bu hangi politika?", "“Yerleştirildi” kelimesi iskânı gösterir.", "İskân", "İstimalet", "Devşirme"),
+    DY("İstimalet, halkın dinini zorla değiştirmektir.", False, "Tam tersi: dinine ve diline karışmamaktır."),
+    BOS("Enderun'da {devlet adamı|çiftçi|denizci} yetiştirilir, devlet {güçlenir|zayıflar}."))
+Y.hizli(K4, 8, ["Yeniliklerin nedeni: Osmanlı, <b>Avrupa'nın gerisinde</b> kaldığını fark etti.", "<b>Matbaa:</b> kitaplar ucuzladı. <b>Tulumbacılar:</b> yangınları söndürdü.", "<b>Yeniçeri Ocağı</b> sık sık <b>isyan</b> ediyordu, 1826'da kaldırıldı. <b>Yeni ordu</b> kuruldu."],
+    SINAV("Soru “Osmanlı niçin yenilik yaptı, nedenini yazınız.” diyor. Hangisi nedendir?", "Neden önce olandır. Sonuç sonra olandır.", "Avrupa'nın gerisinde kalmıştı.", "Devlet yeniden güçlenmeye başladı."),
+    BOS("Matbaa gelince kitaplar {ucuzladı|pahalandı}, bilgi {yayıldı|azaldı}."),
+    BOS("Ucuz Avrupa malları gelince Osmanlı esnafı {rekabet edemedi|zengin oldu}."))
+
+# =====================================================================
 # OTURUMLAR (Kemal, 1 Ocak 2027): önce Ela tek başına, DUR, sonra birlikte
 # =====================================================================
 Y.oturum("Küreselleşme ve Türkiye'nin Rolü", [f"ht:{K1}", "soru:m4", f"ht:{K2}", "soru:m5", "soru:m6"], ["okuma:m4,m5,m6"])
 Y.oturum("Osmanlı: Büyüme ve Yenilikler", [f"ht:{K3}", "soru:m7", f"ht:{K4}", "soru:m9", "soru:m10"], ["okuma:m7,m9,m10", "soru:m8", "soru:ek1"])
-Y.oturum("Prova", ["tekrar:m8", "soru:ek2", "kuark", "kart"], ["okuma:m8", "prova:p1", "eksik"])
+Y.oturum("Prova", ["tekrar:m8", "soru:ek2", "kuark", "hizli"], ["okuma:m8", "prova:p1", "eksik"])
 
 Y.yaz()

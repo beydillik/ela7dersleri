@@ -9,7 +9,7 @@ Dinî içerik: kitap ve MEB mealleri; peygamber ve melek çizilmez; kişisel iba
 Çalıştır: python3 -I araclar/yazili/din1_d1y2.py"""
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from yazili import Yazili
+from yazili import Yazili, BOS, DY, SINAV, SIRALA
 import cizim_din as Z
 
 
@@ -363,11 +363,53 @@ Y.prova(id="p1", ad="Prova", sorular=[
                   M("b", "Yazdığınız geleneklerle ilgili iki soru yazınız.", "Bayramda kimler ziyaret edilir? Kurban eti nasıl paylaştırılır?", [A("1. soru", SK), SIRA("2. soru", SK, SS, SK)], "soru", 8)]}])
 
 # =====================================================================
+# HIZLI TEKRAR (Kemal, 2 Ocak 2027): kâğıtta provadan önce, konu başına 1 kısa animasyon + hap bilgi + mini oyun.
+# PROVA ADIMLARI: "Birlikte çöz" ekranında provadaki yanlışları adım adım tamamlamak için; sıra, maddenin anahtar sırasıyla aynı.
+# =====================================================================
+DEG = ["adil", "ahlak", "dürüst", "doğru", "sorumlu", "güven", "emanet", "adalet", "yardım", "vicdan", "merhamet"]
+FARK = ["farz", "sünnet", "zaman", "vakti", "vakit", "vakfe", "taşla", "kurban", "arafat", "belli gün", "belli", "istenen", "yıl boyu"]
+CIK = ["paylaş", "yardım", "dayanış", "cömert", "akraba", "komşu", "misafir", "ikram", "birlik", "beraber", "kardeşlik", "ortak sevinç", "bir araya", "kaynaş", "mutlu", "sevin"]
+GEL = ["hazırlı", "kıyafet", "mezar", "kabir", "tekbir", "ziyaret", "bayram namaz", "bayramlaş", "ikram", "harçlık", "şeker", "sevindir", "el öp", "elini öp", "dağıt", "paylaş", "bayramlık", "arife"]
+SORU = ["nedir", "mı?", "mu?", "mi?", "nasıl", "niçin", "neden", "^kim", "^ne ", "^neler", "^hangi", "^kaç", "nerede", "ne zaman"]
+Y.adim("p1",
+    s1a=[P("Duru, yaptıklarının melekler tarafından …", "yazıldığını bilir", ["unutulduğunu bilir", "görülmediğini bilir"], ["yazıl", "kaydedil", "kayıt", "görüldüğ", "hesap", "hesab"]),
+         P("Bu yüzden ne yapar?", "haksızlık yapmaz, cüzdanı teslim eder", ["cüzdanı saklar", "parayı harcar"], ["haksızlık", "teslim", "geri ver", "almaz", "almadı", "dürüst", "öğretmen", "götür"])],
+    s1b=[P("1. değer:", "dürüstlük", ["kıskançlık", "korku"], DEG), P("2. değer:", "sorumluluk", ["tembellik", "inat"], DEG)],
+    s2a=[P("Dünya nasıl bir yerdir?", "bir imtihan yeri", ["bir oyun yeri", "bir tatil yeri"], ["imtihan", "sınav", "karşılığ", "ödül", "mükafat"])],
+    s2b=[P("Çünkü melekler davranışlarını …", "yazar, kaydeder", ["unutur", "değiştirir"], ["yaz", "kayded", "kayıt", "not al", "görüyor", "görür"])],
+    s3a=[P("1. farz, hacca başlarken:", "ihrama girmek", ["tıraş olmak", "say yapmak"], ["ihram"]), P("2. farz, Arafat'ta beklemek. Adı:", "vakfe", ["say", "tavaf"], ["vakfe"]), P("3. farz, Kâbe'nin etrafında dönmek. Adı:", "tavaf", ["say", "vakfe"], ["tavaf"])],
+    s3b=[P("1. fark:", "Hac farzdır, umre sünnettir", ["İkisinde de tavaf var", "İkisinde de ihrama girilir"], FARK), P("2. fark:", "Hac belli günlerde, umre hac günleri dışında yıl boyunca yapılır", ["İkisinde de say var", "İkisinde de tavaf var"], FARK)],
+    s4a=[P("Hz. İbrahim ve Hz. İsmail ne yaptı?", "Allah'ın emrine teslim oldular", ["Emre karşı çıktılar", "Emri unuttular"], ["teslim", "itaat", "emrine uy", "emre uy", "boyun eğ", "emrini yerine", "emri yerine", "emrini yap"]),
+         P("Kurban kesen Müslüman neyi gösterir?", "Allah'a bağlılığını", ["zenginliğini", "gücünü"], ["bağlı", "teslim", "itaat", "rıza", "hoşnut"])],
+    s4b=[P("Amacı, neyi kazanmak?", "Allah'ın rızasını", ["çok para", "çok et"], ["rıza", "takva", "bağlı", "şükür", "yakın", "yaklaş", "hoşnut"]), P("Topluma ne kazandırır?", "paylaşma ve yardımlaşma", ["yarışma", "gösteriş"], ["paylaş", "yardım", "dayanış", "cömert", "birlik", "beraber", "kardeş"])],
+    s5a=[P("1. çıkarım (tebrike gelenleri düşün):", "Akraba ve komşu ilişkileri güçlenir", ["Evin kapısı süslendi", "Hasan amca hacdan döndü"], CIK), P("2. çıkarım (zemzem ve hurmayı düşün):", "Misafire ikram geleneği sürer", ["Hurma tatlıdır", "Zemzem sudur"], CIK),
+         P("3. çıkarım (evin şenlenmesini düşün):", "Birlik ve beraberlik oluşur", ["Akşam oldu", "Evin kapısı süslendi"], CIK)],
+    s6a=[P("1. gelenek:", "bayram ziyareti yapmak", ["okula gitmek", "spor yapmak"], GEL), P("2. gelenek:", "kurban etini dağıtmak", ["film izlemek", "yazı yazmak"], GEL)],
+    s6b=[P("1. soru (soru işaretiyle bitir):", "Bayramda kimler ziyaret edilir?", ["Bayram ziyareti", "Bayramda büyükler ziyaret edilir."], SORU), P("2. soru (soru işaretiyle bitir):", "Kurban eti nasıl paylaştırılır?", ["Kurban eti", "Kurban eti dağıtılır."], SORU)])
+
+IN_, HU_, KB_, KU_ = "DKAB.7.1.3", "DKAB.7.2.1", "DKAB.7.2.2", "DKAB.7.2.3"
+Y.hizli(IN_, 0, ["Davranışı <b>“çünkü”</b> ile bağla: “… çünkü yaptıklarının <b>yazıldığını</b> bilir.”", "Ahirette <b>hesap vereceğini</b> bilen insan kötülükten uzak durur.", "Dünya <b>imtihan</b> yeridir. Bunu bilen zorlukta <b>sabreder</b>."],
+    SINAV("Ali, kimse görmediği hâlde kopya çekmedi. Melek inancının etkisini hangi cevap tam anlatır?", "Davranış ve nedeni birlikte yazılmış.", "Kopya çekmedi, çünkü yaptıklarının yazıldığını bilir.", "Kopya çekmedi.", "Çünkü dersine çalışmış."),
+    BOS("Ahirete inanan insan kötülükten uzak durur, çünkü {hesap vereceğini|unutulacağını} bilir."),
+    BOS("İyiliğin karşılığını ahirette göreceğini bilen insan {iyilik yapar|iyilikten vazgeçer}."))
+Y.hizli(HU_, 4, ["<b>Haccın 3 farzı:</b> ihrama girmek, Arafat'ta vakfe, Kâbe'yi tavaf.", "<b>Tavaf:</b> Kâbe'nin etrafında dönmek. <b>Say:</b> Safa ile Merve arası. <b>Vakfe:</b> beklemek.", "<b>Hac farzdır</b>, belli günlerde yapılır. <b>Umre sünnettir</b>, hac günleri dışında yıl boyunca yapılır."],
+    SINAV("Safa ile Merve arasında gidip gelmenin adı ne?", "Safa ve Merve geçiyorsa cevap say.", "Say", "Tavaf", "Vakfe"),
+    SIRALA("Umre nasıl yapılır? Sırayla dokun.", "İhrama girilir", "Tavaf yapılır", "Say yapılır", "Tıraş olunur"),
+    DY("Umrede Arafat'ta vakfe yapılır.", False, "Vakfe yalnız hacda var."))
+Y.hizli(KB_, 5, ["Hz. İbrahim ve Hz. İsmail Allah'ın emrine <b>teslim oldular</b>.", "Kurban, <b>Allah'ın rızasını</b> kazanmak için kesilir.", "Topluma kazandırdığı: <b>paylaşma ve yardımlaşma</b>."],
+    SINAV("Soru “Kurban niçin kesilir?” diyor. Hangi cevap doğru?", "Et dağıtmak güzel bir sonuçtur. Asıl amaç Allah'ın rızasıdır.", "Allah'ın rızasını kazanmak için", "Yalnız et dağıtmak için"),
+    BOS("Kurban kesen Müslüman, Allah'a {bağlılığını|gücünü|zenginliğini} gösterir."),
+    DY("Kurban kesen kişi etin hepsini kendine ayırmalıdır.", False, "Et paylaşılır. Hz. Peygamber üçe bölmeyi tavsiye etmiştir: ihtiyaç sahipleri, akraba ve komşular, aile."))
+Y.hizli(KU_, 8, ["Hazır cümle: <b>Paylaşma artar. Akraba ve komşu ilişkileri güçlenir.</b>", "İki tane daha: <b>Misafire ikram sürer. Birlik ve beraberlik oluşur.</b>", "“Soru yazınız” derse <b>soru cümlesi</b> yaz: “Hacılar niçin ziyaret edilir?”"],
+    SINAV("“Çocuklar bayramda kapı kapı dolaştı, komşular onlara şeker verdi.” Hangisi bir çıkarımdır?", "Metni tekrar etme, ne kazandırdığını yaz.", "Komşuluk ilişkileri güçlenir.", "Komşular şeker verdi.", "Çocuklar kapı kapı dolaştı."),
+    SINAV("“Bayram namazıyla ilgili bir soru yazınız.” Hangisi doğru?", "Soru kelimesi ve soru işareti var.", "Bayram namazı ne zaman kılınır?", "Bayram namazı", "Bayram namazı sabah kılınır."),
+    BOS("Hac ve kurban gelenekleri paylaşmayı {artırır|azaltır}."))
+
+# =====================================================================
 # OTURUMLAR (Kemal, 1 Ocak 2027): önce Ela tek başına, DUR, sonra birlikte
 # =====================================================================
-IN_, HU_, KB_, KU_ = "DKAB.7.1.3", "DKAB.7.2.1", "DKAB.7.2.2", "DKAB.7.2.3"
 Y.oturum("İnanç, Hac ve Umre", [f"ht:{IN_}", "soru:m4", f"ht:{HU_}", "soru:m5"], ["okuma:m4,m5", "soru:ek1"])
 Y.oturum("Kurban ve Kültürümüz", ["tekrar:ek1", f"ht:{KB_}", "soru:m8", f"ht:{KU_}", "soru:m10"], ["okuma:ek1,m8,m10", "soru:m7", "soru:m9"])
-Y.oturum("Prova", ["tekrar:m7", "soru:m6", "kuark", "kart"], ["okuma:m7", "prova:p1", "eksik"])
+Y.oturum("Prova", ["tekrar:m7", "soru:m6", "kuark", "hizli"], ["okuma:m7", "prova:p1", "eksik"])
 
 Y.yaz()

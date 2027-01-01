@@ -10,7 +10,7 @@ Benzer sorular ve provadaki metinler, dörtlükler bizim yazdıklarımız.
 Çalıştır: python3 -I araclar/yazili/tr1_d1y2.py"""
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from yazili import Yazili
+from yazili import Yazili, BOS, DY, SINAV, SIRALA
 import cizim_tr as Z
 import cizim_mat as G   # sütun grafiği (Ek Sorular)
 
@@ -665,6 +665,74 @@ Y.ek(id="ek6", etiket="Ek Soru 6", kisa="Amaç, hedef kitle, araç", kazanim=KY,
               P("İsteğim: Hepinizi turnuvaya", "davet ediyorum", ["yasaklıyorum", "anlatmıyorum"], ["davet", "bekli"]), P("Bitiş:", "Sevgiyle kalın. Defne", ["Arz ederim.", "Bitti, son."], ["sevgi", "görüş"]))]}])
 
 # =====================================================================
+# HIZLI TEKRAR (Kemal, 2 Ocak 2027): kâğıtta provadan önce, konu başına 1 kısa animasyon + hap bilgi + mini oyun. Örnekler MEB ve prova metinlerinden farklı.
+# PROVA ADIMLARI: "Birlikte çöz" ekranında provadaki yanlışları adım adım tamamlamak için; sıra, maddenin anahtar sırasıyla aynı.
+# =====================================================================
+YOL = ["tanım", "örnek", "karşılaştır"]
+TEK = ["toplumsal kanıt", "otorite", "kıtlık"]
+TAMAM = ["bozar", "tekrar eder"]
+Y.adim("p1",
+    s1a=[P("“ıssız” için tahminim:", "Kimsenin olmadığı, sessiz", ["Kalabalık, gürültülü", "Uzun ve geniş"], ["kimse", "sessiz", "boş", "tenha", "terk edil", "insan olma"]),
+         P("Metindeki ipucu:", "Ne bir araba geçiyor ne de bir ses duyuluyordu", ["Elini zile uzattı", "Komşusunun kapısının önünde"], ["araba", "ses duy"])],
+    s1b=[P("“tereddüt etmek” için tahminim:", "Karar verememek, duraksamak", ["Çok sevinmek", "Hızla koşmak"], ["karar vere", "kararsız", "durakla", "duraksa", "emin olama", "çekin", "ikilem", "bileme", "şüphe"]),
+         P("Metindeki ipucu:", "Elini zile uzattı, geri çekti", ["Ne bir araba geçiyordu", "Sokak o saatte ıssızdı"], ["zile", "geri çek"])],
+    s2a=[P("Metin hangi hayvanı anlatıyor?", "yunus", ["balina", "penguen"], ["yunus"]), P("Yolunu neyle bulur?", "ses", ["koku", "renk"], ["^ses"]),
+         P("Ses cisme çarpınca ne olarak geri döner?", "yankı", ["ışık", "rüzgâr"], ["yankı"]), P("Yunus böylece ne yapar?", "yer bulma", ["uyuma", "oyun oynama"], ["yer bul", "yerini", "avlan", "^balı", "uzaklık"])],
+    s2b=[P("Metnin konusu:", "yunusların sesle yer bulması", ["yunusların rengi", "denizin derinliği"], ["yer bul", "yerini bul", "yollarını", "yolunu", "avlan", "balık bul"]),
+         P("Bu kelimeler neyi gösterir?", "yunusun balığı nasıl bulduğunu", ["yunusun kaç yaşında olduğunu", "denizin neden mavi olduğunu"], ["bulduğu", "nasıl bul", "yer bul", "yerini", "avlan"]),
+         P("Cümlende kullanacağın anahtar kelimeler:", "ses ve yankı", ["çok ve önemli", "güzel ve büyük"], ["^ses", "yankı", "yunus"])],
+    s3a=[P("Hasan Dede nasıl bir insan?", "başkalarını düşünen, cömert", ["huysuz, bencil", "korkak, tembel"], ["düşün", "cömert", "iyi", "paylaş", "fedakâr", "yardımsever"]),
+         P("Kanıt, metindeki davranışı:", "Cevizini yiyemeyeceği hâlde fidan dikiyor", ["Seksen yaşında", "Komşusu gülüyor"], ["dik", "fidan", "gülümse"])],
+    s3b=[P("Hasan Dede kimleri düşünüyor?", "bizden sonrakileri, çocukları", ["yalnız kendini", "komşusunun evini"], ["başkalar", "sonraki", "gelecek", "çocuk", "diğer insan"]),
+         P("Ders veren cümleyi bitirin. Başkaları için de …", "çalışmalıyız", ["çalıştı", "çalışıyor"], ["malı", "meli", "gerek", "lazım"])],
+    s4a=[P("1. yolun adı:", "tanımlama", ["özetleme", "abartma"], YOL), P("2. yolun adı:", "örneklendirme", ["kişileştirme", "özetleme"], YOL),
+         P("Tanımlama cümlesi (birkaç kelimesi yeter):", "Bisiklet … iki tekerlekli bir taşıttır", ["Günlük işlerimizin çoğunda", "Bisiklet kullanabiliriz"], ["taşıttır", "pedal", "iki tekerlekli"]),
+         P("Örneklendirme cümlesi (birkaç kelimesi yeter):", "Örneğin okula, markete ya da parka", ["Günlük işlerimizin çoğunda", "Bisiklet kullanabiliriz"], ["örneğin", "okula", "market"])],
+    s4b=[P("Bu yollar birbirini …", "tamamlar", TAMAM, ["tamamla", "destekle"]), P("Tanımlama bisikletin ne olduğunu …", "açıklar", ["saklar", "uzatır"], ["açıkla", "anlat", "söyle"]),
+         P("Böylece anlatım daha …", "açık ve etkili olur", ["uzun olur", "karışık olur"], ["etkili", "anlaşıl", "açık", "somut", "güzel", "inandır"])],
+    s5a=[P("Bir mısrada deniz, insana özgü bir iş yapıyor. Bu sanatın adı:", "kişileştirme", ["benzetme", "abartma"], ["kişileştir"]),
+         P("Kişileştirme mısrası:", "Deniz bu gece ninni söylüyor", ["Ay, suda gümüş bir kayık gibi"], ["ninni", "uykuya dal", "bekliyor"]),
+         P("“gibi” kelimesi hangi sanatı gösterir?", "benzetme", ["kişileştirme", "abartma"], ["benzetme", "teşbih"]),
+         P("Benzetme mısrası:", "Ay, suda gümüş bir kayık gibi", ["Deniz bu gece ninni söylüyor", "Yıldızlar uykuya dalmış çoktan"], ["kayık"])],
+    s5b=[P("Kişileştirme denize ne verir?", "insan özelliği", ["renk", "derinlik"], ["insan", "hareket", "canlı"]), P("Benzetme Ay'ı zihnimizde …", "canlandırır", ["saklar", "küçültür"], ["canlan", "hayal", "gözümüz"]),
+         P("Böylece anlatım daha …", "etkili olur", ["kısa olur", "karışık olur"], ["etkili", "güzel", "duygu", "güçlü"])],
+    s6a=[P("1. tekniğin adı:", "toplumsal kanıt", ["benzetme", "tanımlama"], TEK), P("2. tekniğin adı:", "otorite", ["abartma", "örneklendirme"], TEK),
+         P("Toplumsal kanıt bölümü:", "1200 kişi katıldı", ["Kayıtlar pazar günü bitiyor", "Orman mühendisi Selim Kaya"], ["1200", "kişi katıl"]), P("Otorite bölümü:", "Orman mühendisi Selim Kaya", ["Kayıtlar pazar günü bitiyor", "1200 kişi katıldı"], ["mühendis", "selim", "toprağı koru"])],
+    s6b=[P("Bu teknikler birbirini …", "tamamlar", TAMAM, ["tamamla", "destekle"]), P("Okurda ne uyandırırlar?", "merak ve güven", ["öfke", "uyku"], ["güven", "merak", "ilgi", "acele", "kaçırma"]),
+         P("Böylece okur ne yapmak ister?", "Fidan Günü'ne katılmak", ["evde kalmak", "uyumak"], ["ikna", "katıl", "dene", "gitmek", "gelmek", "fidan dik"])],
+    s7a=[P("Seçtiğin araç:", "e-posta", ["telefon", "duvar yazısı"], ["dilekçe", "e-posta", "eposta", "e posta", "mail", "sosyal medya", "elektronik posta"]),
+         P("Çünkü isteğimi müdüre …", "hızlı ve yazılı ulaştırır", ["geç ulaştırır", "unutturur"], ["resmî", "hızlı", "yazılı", "kısa süre", "hemen", "çabuk", "çabuca", "kolay", "uygun"])],
+    s7b=[P("Hitap:", "Sayın Müdürüm, merhaba.", ["Slm hocam", "Merhaba arkadaşlar"], ["sayın", "müdürüm", "müdürlüğüne"]),
+         P("Sorunum ve duygum:", "Kantinde meyve bulamadığım için üzülüyorum.", ["Bugün hava çok güzel.", "Kantin kalabalık."], ["üzül", "çünkü", "sağlık", "seviyorum", "bulam", "rahatsız", "mutsuz", "meyve yok"]),
+         P("İsteğim:", "Kantinde meyve de satılmasını istiyorum.", ["Top oynamak istiyorum.", "Kantin kapansın."], ["satıl", "satmas", "satabil", "meyve ol", "meyve iste", "meyve kon"]),
+         P("Bitiş:", "Saygılarımla. Elif Yılmaz, 7/A", ["Görüşürüz.", "Kendine iyi bak."], ["saygı", "arz eder", "teşekkür"])])
+
+Y.hizli(KT, 0, ["İki parça yaz: <b>tahminin</b> ve <b>metindeki ipucu</b>.", "İpucu, kelimenin <b>yanındaki cümledir</b>. Kendi fikrin değildir."],
+    SINAV("“Dedem sandalyeyi onardı. Kırık ayağını çiviledi, şimdi sapasağlam.” Onarmak ne demek?", "İpucu yandaki cümlede: “Kırık ayağını çiviledi.”", "Bozuk bir şeyi düzeltmek", "Bir şeyi satın almak", "Bir şeyi boyamak"),
+    DY("Yakın bir anlam yazarsam da puan alırım.", True, "Tam sözlük anlamı şart değil. Tahminini mutlaka yaz."))
+Y.hizli(KD, 1, ["Kişinin <b>ne yaptığına</b> bak, nasıl biri olduğunu söyle.", "<b>Kanıt:</b> metindeki davranışı ya da sözü yaz.", "Ana fikir bir <b>cümledir</b>, ders verir: “… <b>-meliyiz</b>.”"],
+    SINAV("“Ece yeni gelen öğrencinin yanına oturdu, defterini paylaştı.” Ece nasıl biridir? Kanıtla yaz. Hangi cevap tam?", "Özellik ve kanıt birlikte olunca cevap tamdır.", "Yardımseverdir. Kanıt: Defterini paylaştı.", "Yardımseverdir.", "Ece yeni öğrencinin yanına oturdu."),
+    SINAV("“Kaplumbağa her gün az az yürüdü, sonunda göle ulaştı.” Ana fikir hangisi?", "Ana fikir ders veren bir cümledir.", "Sabırla çalışmalıyız.", "Kaplumbağa göle ulaştı.", "Sabır"))
+Y.hizli(KA, 3, ["Anahtar kelime metnin <b>konusunu</b> taşır, çoğu zaman <b>sık geçer</b>.", "“çok, önemli, büyük” anahtar kelime <b>değildir</b>.", "İlişki cümlesi: “<b>Metnin konusu</b> … . Bu kelimeler … <b>gösterir</b>.”"],
+    SINAV("“Örümcek çok sabırlıdır. Ağ örer, böcekler bu ağa takılır.” Anahtar kelimeler hangisi?", "Konu, örümceğin ağla böcek yakalaması. Bu üç kelime konuyu taşır.", "örümcek, ağ, böcek", "çok, bu, örer", "çok, takılır, örer"),
+    BOS("İlişkiyi anlatırken şöyle başlarım: “Metnin {konusu|yazarı|başlığı} … .”"))
+Y.hizli(KG, 4, ["<b>Tanımlama:</b> “… nedir?” sorusuna cevap verir.", "<b>Örneklendirme:</b> “örneğin”. <b>Karşılaştırma:</b> “daha, ise, göre”.", "Yolun <b>adını</b> ve metindeki <b>cümleyi</b> yaz.", "“Bu yollar birbirini <b>tamamlar</b>. Anlatım daha <b>açık ve etkili</b> olur.”"],
+    SINAV("“Kamyon, motosiklete göre daha ağırdır.” Hangi yol?", "“göre” ve “daha” iki şeyin farkını gösterir.", "Karşılaştırma", "Tanımlama", "Örneklendirme"),
+    SINAV("“Termometre, sıcaklığı ölçen araçtır.” Hangi yol?", "“Termometre nedir?” sorusuna cevap veriyor.", "Tanımlama", "Karşılaştırma", "Örneklendirme"),
+    BOS("Bu yollar birbirini {tamamlar|bozar}. Anlatım daha açık ve {etkili|uzun} olur."))
+Y.hizli(KS, 6, ["<b>Kişileştirme:</b> insan olmayan bir şey <b>insan gibi</b> davranır.", "<b>Benzetme:</b> “<b>gibi, sanki</b>” kelimelerini ara.", "Sanatın <b>adını</b> ve <b>mısrayı</b> yaz.", "Katkısı: <b>gözümüzde canlanır</b>, anlatım daha <b>etkili</b> olur."],
+    SINAV("“Çiçekler küsmüş, konuşmuyor bugün.” Hangi söz sanatı?", "Küsmek ve konuşmak insana özgüdür.", "Kişileştirme", "Benzetme"),
+    SINAV("“Kar, pamuk gibi yağıyor.” Hangi söz sanatı?", "“gibi” kelimesi benzetmeyi gösterir.", "Benzetme", "Kişileştirme", "Abartma"),
+    BOS("Benzetme, anlatılanı gözümüzde {canlandırır|saklar}."))
+Y.hizli(KI, 8, ["<b>Toplumsal kanıt:</b> çok kişi yapıyor. <b>Otorite:</b> uzman söylüyor.", "<b>Kıtlık:</b> az kaldı, süre bitiyor.", "Tekniğin <b>adını</b> ve metindeki <b>bölümü</b> yaz.", "“Bu teknikler birbirini <b>tamamlar</b>. Okur <b>ikna olur</b>.”"],
+    SINAV("“Diş hekimi Ayşe Ak bu fırçayı öneriyor.” Hangi teknik?", "Uzman bir kişi söylüyor: otorite.", "Otorite", "Kıtlık", "Toplumsal kanıt"),
+    SINAV("“Konser için son 10 bilet kaldı!” Hangi teknik?", "Az kaldı: kıtlık.", "Kıtlık", "Toplumsal kanıt", "Otorite"),
+    DY("“Sergi 5 Mart'ta açılıyor.” cümlesinde kıtlık vardır.", False, "Yalnız tarih yazması kıtlık değildir. “Son gün” ya da “az kaldı” olmalı."))
+Y.hizli(KY, 10, ["Aracı seç, <b>nedenini</b> yaz: “E-posta, çünkü <b>hızlı ve yazılı</b> ulaşır.”", "Dört parça: <b>Hitap → Sorun ve duygum → İsteğim → Bitiş</b>", "Hitap: “<b>Sayın Müdürüm, merhaba.</b>” Bitiş: “<b>Saygılarımla.</b>” Altına adın ve sınıfın."],
+    SIRALA("Okul müdürüne e-posta yazıyorsun. Parçalara sırayla dokun.", "Sayın Müdürüm, merhaba.", "Bahçede oturacak yer olmadığı için üzülüyorum.", "Bahçeye bank konmasını istiyorum.", "Saygılarımla. Defne Kaya, 7/B"),
+    BOS("E-postayı seçtim, {çünkü|ama} isteğimi {hızlı ve yazılı|geç ve eksik} ulaştırır."))
+
+# =====================================================================
 # OTURUMLAR (Kemal, 1 Ocak 2027): önce Ela tek başına, DUR, sonra birlikte
 # =====================================================================
 KA_, GZ_, AN_, DG_, SZ_, IK_, YZ_ = "T.O.7.4", "T.O.7.8", "T.O.7.15", "T.O.7.18", "T.O.7.19", "T.O.7.20", "T.Y.7.1"
@@ -672,7 +740,7 @@ Y.oturum("Kelime Anlamı ve Anahtar Kelimeler", [f"ht:{KA_}", "soru:m4", f"ht:{A
 Y.oturum("Düşünceyi Geliştirme ve Yazma", ["soru:ek2", f"ht:{DG_}", "soru:m1", f"ht:{YZ_}"], ["okuma:ek2,m1", "soru:m7"])
 Y.oturum("Şiir ve Hikâye", ["tekrar:m7", f"ht:{SZ_}", "soru:m5", f"ht:{GZ_}"], ["okuma:m7,m5", "soru:m3"])
 Y.oturum("İkna Etme", ["tekrar:m3", f"ht:{IK_}", "soru:m6", "kuark"], ["okuma:m3,m6", "soru:ek1"])
-Y.oturum("Prova", ["soru:ek6", "kart"], ["okuma:ek6", "prova:p1", "eksik"])
+Y.oturum("Prova", ["soru:ek6", "hizli"], ["okuma:ek6", "prova:p1", "eksik"])
 Y.d["vakit"] = ["ek3", "ek4", "ek5"]
 
 Y.yaz()
