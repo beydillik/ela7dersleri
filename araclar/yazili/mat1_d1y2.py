@@ -10,7 +10,7 @@ from itertools import permutations
 import os, sys
 from itertools import permutations
 sys.path.insert(0, os.path.dirname(__file__))
-from yazili import Yazili
+from yazili import Yazili, BOS, DY, SINAV, SIRALA
 import cizim_mat as Z
 
 
@@ -431,14 +431,57 @@ Y.prova(id="p1", ad="Prova", sorular=[
      "maddeler": [M("a", "Can hangi servisi seçmelidir? Ortalama mutlak sapma değerlerini kullanarak açıklayınız.", "2. servisi seçmelidir, çünkü ortalama mutlak sapması daha küçük (1,2). Süreleri istikrarlıdır ve hepsi 25 dakikadan kısadır. 1. servis iki gün 25 dakikayı geçmiştir.",
                    [A("Karar: 2. servis", "2. servis", "2.servis", "2 servis", "ikinci"), A("Sapması küçük", "sapması küçük", "sapması daha küçük", "sapması en küçük", "sapma küçük", "sapma daha küçük", "sapması az", "sapması daha az", "sapma az", "küçük sapma", "az sapma", "sapması 1,2"), A("İstikrarlı", "istikrar", "dalgalı", "düzenli"), A("25 dakika sınırı", "25", "geç kal", "28", "26")], "karar", puan=14)]}])
 
+# Prova maddelerinin adımları (Kemal, 2 Ocak 2027: yanlışların doğrusunu babasıyla adım adım çözebilsin)
+Y.adim("p1",
+    s1a=[P("6 · 4 =", "24 cm²", ["10 cm²", "20 cm²"], k=["#24"]), P("6 · 3 =", "18 cm²", ["9 cm²", "16 cm²"], k=["#18"]), P("4 · 3 =", "12 cm²", ["7 cm²", "14 cm²"], k=["#12"])],
+    s1b=[P("Üç yüzün toplamı, 24 + 18 + 12 =", "54", ["44", "64"], k=["#54"]), P("Her yüzden iki tane var, 2 · 54 =", "108 cm²", ["56 cm²", "98 cm²"], k=["#108"])],
+    s2a=[P("Taban kare, 5 · 5 =", "25 cm²", ["10 cm²", "20 cm²"], k=["#25"]), P("Yan yüz, 5 · 8 =", "40 cm²", ["13 cm²", "45 cm²"], k=["#40"])],
+    s2b=[P("İki taban, 2 · 25 =", "50", ["27", "100"], k=["#50"]), P("Dört yan yüz, 4 · 40 =", "160", ["80", "44"], k=["#160"]), P("Toplam, 50 + 160 =", "210 cm²", ["110 cm²", "200 cm²"], k=["#210"])],
+    s3a=[P("1. odanın hacmi, 18 · 2,5 =", "45 m³", ["20,5 m³", "36 m³"], k=["#45"]), P("2. odanın hacmi, 21 · 2,5 =", "52,5 m³", ["23,5 m³", "42 m³"], k=["#52,5"]),
+         P("Sınır 50 m³. Cihazın kullanılacağı yer:", "1. oda", ["2. oda", "iki oda da"], k=["1. o", "1.o", "1 o", "#1", "birinci"]), P("Çünkü hacmi 50 m³'ten", "küçük", ["fazla", "uzun"], k=["küçük", "^az"])],
+    s4a=[P("10, 8 ve 6'yı 2'ye böl. Çıkan üç sayı:", "5, 4 ve 3", ["8, 6 ve 4", "12, 10 ve 8"], sira=["5", "4", "3"]), P("Bu üç sayının çarpımı:", "60 küp şeker", ["12 küp şeker", "30 küp şeker"], k=["#60"])],
+    s5a=[P("2300 mL, 2300 : 1000 =", "2,3 L", ["23 L", "230 L"], k=["#2,3"]), P("40 cL, 40 : 100 =", "0,4 L", ["4 L", "40 L"], k=["#0,4"]), P("3,5 dm³ (dm³ ile L aynı):", "3,5 L", ["35 L", "350 L"], k=["#3,5"]), P("700 cm³, 700 : 1000 =", "0,7 L", ["7 L", "70 L"], k=["#0,7"])],
+    s6a=[P("Küçükten büyüğe yedi sayı:", "4, 4, 4, 6, 7, 8, 9", ["4, 9, 4, 8, 6, 4, 7", "9, 8, 7, 6, 4, 4, 4"], sira=["4", "4", "4", "6", "7", "8", "9"])],
+    s6b=[P("Yedi sayının ortadakisi (4. sıradaki), ortanca:", "6", ["4", "8"], k=["#6"]), P("En çok tekrar eden sayı, tepe değer:", "4", ["9", "7"], k=["#4"]), P("Açıklık, 9 − 4 =", "5", ["13", "9"], k=["#5"])],
+    s7a=[P("Can'ın seçeceği servis:", "2. servis", ["1. servis", "ikisi de olur"], k=["2. s", "2.s", "2 s", "#2", "ikinci"]), P("Çünkü ortalama mutlak sapması daha", "küçük", ["büyük", "uzun"], k=["küçük", "^az"]),
+         P("Bu yüzden süreleri", "istikrarlı", ["dalgalı", "karışık"], k=["istikrarlı", "düzenli"]), P("1. servis iki gün 25 dakikayı geçmiş. Onu seçerse Can", "geç kalabilir", ["erken gelir", "yürüyebilir"], k=["geç kalab", "geç kalır", "geç kalac", "gecik"])])
+
 # =====================================================================
-# OTURUMLAR (Kemal, 1 Ocak 2027): önce Ela tek başına, DUR, sonra birlikte
+# HIZLI TEKRAR (Kemal, 2 Ocak 2027): kâğıtta provadan önce. Sayılar MEB sorularından, benzerlerden ve provadan farklı.
 # =====================================================================
-YA, HC, LT, OR, SP, EV = "MAT.7.4.2", "MAT.7.4.4-6", "MAT.7.4.5", "MAT.7.6.1-O", "MAT.7.6.1-K", "MAT.7.6.1-E"
-Y.oturum("Yüzey Alanı ve Hacim", [f"ht:{YA}", f"ht:{HC}", f"kuark:{YA},{HC}"], ["soru:m6", "soru:m9"])
-Y.oturum("Litre ve Ortanca", ["tekrar:m6", "tekrar:m9", f"ht:{LT}", f"ht:{OR}", f"kuark:{LT},{OR}"], ["soru:m11", "soru:m16"])
-Y.oturum("Sapma, Evren ve Örneklem", ["tekrar:m11", "tekrar:m16", f"ht:{SP}", f"ht:{EV}", "soru:ek2"], ["okuma:ek2", "soru:m18", "soru:ek1", "soru:m8"])
-Y.oturum("Prova", ["tekrar:m18", "ikiz:m6", "ikiz:m11", "kart"], ["prova:p1", "eksik"])
+Y.hizli(KA, 0, ["Kutunun <b>6 yüzü</b> var: 3 çift eş yüz.", "Yüzey alanı = <b>2 · (üç farklı yüzün toplamı)</b>. Birim cm²."],
+    BOS("Üç farklı yüzün alanını toplarım, sonra {2|3|6} ile çarparım.", "Her yüzün karşısında bir eşi var."),
+    SINAV("Kutunun ayrıtları 5, 4 ve 2 cm. Yüzey alanı soruluyor. İlk ne yaparsın?", "Yüzler 20, 10 ve 8. Toplamı 38, iki katı 76 cm².", "Üç yüzü bulurum: 5 · 4, 5 · 2, 4 · 2", "Üç ayrıtı çarparım: 5 · 4 · 2", "Üç ayrıtı toplarım: 5 + 4 + 2"),
+    DY("Kutunun dışını kâğıtla kaplamak için hacim bulunur.", False, "Kaplama yüzey alanıdır. Hacim, içini doldurmaktır."))
+Y.hizli(KH, 2, ["Hacim = <b>taban alanı · yükseklik</b>. Birim cm³ ya da m³.", "Kaç küp sığar? Her ayrıtı <b>küpün ayrıtına böl</b>, çıkan üç sayıyı <b>çarp</b>.", "Seçtiğini <b>“çünkü”</b> ile yaz."],
+    BOS("Hacim = taban alanı {·|+} yükseklik"),
+    SINAV("Bir odanın taban alanı 15 m², yüksekliği 3 m. Hacmi kaç m³?", "15 · 3 = 45. Taban alanı hazırsa hemen yükseklikle çarp.", "45 m³", "18 m³", "5 m³"),
+    SINAV("Kutunun ayrıtları 6, 4 ve 2 cm. İçine ayrıtı 2 cm olan küplerden kaç tane sığar?", "6 : 2 = 3, 4 : 2 = 2, 2 : 2 = 1. Üçünü çarp: 6 küp.", "3 · 2 · 1 = 6", "6 · 4 · 2 = 48", "6 + 4 + 2 = 12"),
+    SIRALA("“Hangi modeli seçmelidir?” sorusunda ne yaparsın? Sırayla dokun.", "Her modelin hacmini bul", "Sonuçları sınırla karşılaştır", "“… çünkü …” diye yaz"))
+Y.hizli(KD, 5, ["<b>1 dm³ = 1 L</b>. Sayı değişmez.", "<b>1 m³ = 1000 L</b>. 1000 ile çarp.", "mL ve cm³: <b>1000'e</b> böl. cL: <b>100'e</b> böl. dL: <b>10'a</b> böl."],
+    BOS("900 mL = 900 : {1000|100|10} = 0,9 L"),
+    BOS("60 cL = 60 : {100|1000|10} = 0,6 L"),
+    SINAV("0,5 m³ kaç litredir?", "1 m³ = 1000 L. 0,5 · 1000 = 500.", "500 L", "50 L", "0,5 L"),
+    DY("3,2 dm³ = 3,2 L", True, "dm³ ile litre aynıdır, sayı değişmez."))
+Y.hizli(KO, 7, ["Önce <b>küçükten büyüğe sırala</b>.", "Ortanca: <b>ortadaki</b>. Tepe değer: <b>en çok tekrar eden</b>. Açıklık: <b>en büyük − en küçük</b>.", "Uç değer varsa <b>ortancayı</b> seç."],
+    SIRALA("Ortancayı nasıl bulursun? Sırayla dokun.", "Sayıları küçükten büyüğe sırala", "Ortadaki sayıya bak", "Ortada iki sayı varsa topla, 2'ye böl"),
+    SINAV("2, 2, 5, 6, 8 sayılarının tepe değeri kaç?", "2 iki kez geçiyor. 8 en büyük sayı, 5 ortanca.", "2", "8", "5"),
+    BOS("2, 2, 5, 6, 8 için açıklık: 8 {−|+} 2 = 6"))
+Y.hizli(KG, 10, ["Sapması <b>küçükse istikrarlı</b>, büyükse dalgalı.", "Kalıp: “… daha uygun, <b>çünkü ortalama mutlak sapması daha küçük</b>.”", "Sınır verilmişse <b>sınırı geçen gün</b> var mı, ona da bak."],
+    SINAV("Yol sürelerinin ortalama mutlak sapması: 1. otobüs 1, 2. otobüs 6. Hangisi daha istikrarlı?", "Sapması küçük olan istikrarlıdır.", "1. otobüs", "2. otobüs"),
+    BOS("Sapması 1 olan, sapması 6 olandan daha uygun, {çünkü|ama|belki} sapması daha {küçük|büyük}."))
+Y.hizli(KE, 11, ["<b>Evren:</b> hepsi. <b>Örneklem:</b> seçilenler."],
+    SINAV("Okulda 500 öğrenci var. 40 öğrenciye soru soruldu. Örneklem hangisi?", "Seçilen küçük grup örneklemdir. 500 öğrenci evrendir.", "40 öğrenci", "500 öğrenci"),
+    BOS("Merak ettiğimiz grubun hepsine {evren|örneklem} denir."))
+
+# =====================================================================
+# OTURUMLAR (Kemal, 1 Ocak 2027: önce Ela tek başına, DUR, sonra birlikte; 2 Ocak 2027: Matematikte baba desteği artırıldı)
+# Tek başına yalnız animasyon (ve provadan önce Hızlı Tekrar); boşluklar, bütün sorular ve tekrarlar babasıyla. Konu konu: doldur → soru.
+# =====================================================================
+Y.oturum("Yüzey Alanı ve Hacim", [f"izle:{KA}", f"izle:{KH}"], [f"doldur:{KA}", "soru:m6", f"doldur:{KH}", "soru:m9"])
+Y.oturum("Litre ve Ortanca", [f"izle:{KD}", f"izle:{KO}"], ["tekrar:m6", f"doldur:{KD}", "soru:m11", f"doldur:{KO}", "soru:m16"])
+Y.oturum("Sapma, Evren ve Örneklem", [f"izle:{KG}", f"izle:{KE}"], ["tekrar:m11", f"doldur:{KG}", "soru:m18", f"doldur:{KE}", "soru:ek2", "soru:ek1", "soru:m8"])
+Y.oturum("Prova", ["hizli"], ["prova:p1", "eksik"])
 Y.d["vakit"] = ["m17", "m13", "m5"]
 
 Y.yaz()

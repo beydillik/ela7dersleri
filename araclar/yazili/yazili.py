@@ -64,6 +64,17 @@ def parca_ok(p, metin):
     return any(kok_bul(t, x) >= 0 for x in p.get("k", []))
 
 
+def anahtar_var(a, metin):
+    return sira_tamam(metin, a["sira"]) if a.get("sira") else any(kok_bul(sade(metin), x) >= 0 for x in a.get("k", []))
+
+
+# Hızlı Tekrar mini oyunları (kazanım.hizli.oyun)
+def BOS(c, n=None): return {"t": "bosluk", "c": c, **({"n": n} if n else {})}
+def DY(s, d, n): return {"t": "dy", "s": s, "d": d, "n": n}
+def SINAV(s, n, *o): return {"t": "sinav", "s": s, "n": n, "o": list(o)}
+def SIRALA(s, *o): return {"t": "sira", "s": s, "o": list(o)}
+
+
 class Yazili:
     def __init__(self, kod, id, **ust):
         """ust: baslik, ders, senaryo, sure, tarih, dagilim, giris, kapsamDisi, puanNotu, kaynakNotu, mebToplam, mebHaric; isteğe bağlı
@@ -83,7 +94,7 @@ class Yazili:
     def _oturumlar(self, h):
         d = self.d; O = d.get("oturumlar")
         if not O: return
-        S = {q["id"]: q for q in d["mebSorular"] + d.get("ekSorular", [])}; coz, ht = [], []
+        S = {q["id"]: q for q in d["mebSorular"] + d.get("ekSorular", [])}; coz, ht, izl, dol = [], [], [], []
         for o in O:
             for b in ("yalniz", "birlikte"):
                 gor = set()
@@ -91,9 +102,15 @@ class Yazili:
                     t, i, y = s["t"], s.get("id"), f"oturum {o['id']} {b} {s}"
                     if str(s) in gor: h.append(y + ": iki kez")
                     gor.add(str(s))
-                    if t == "ht":
+                    if t in ("ht", "izle"):   # izle: yalnız animasyon (Ela tek başına); boşlukları "doldur" adımında babasıyla
                         ht.append(i)
                         if i not in self.kodlar: h.append(y + ": konu yok")
+                        if t == "izle": izl.append(i)
+                    elif t == "doldur":
+                        dol.append(i)
+                        if i not in izl: h.append(y + ": önce izle")
+                    elif t == "hizli":
+                        if not any(k.get("hizli") for k in d["kazanimlar"]): h.append(y + ": hizli verisi yok")
                     elif t in ("soru", "tekrar", "ikiz"):
                         if i not in S: h.append(y + ": soru yok"); continue
                         if t == "soru":
@@ -101,7 +118,6 @@ class Yazili:
                             if S[i]["kazanim"] not in ht: h.append(y + ": konusu daha önce anlatılmadı")
                         elif i not in coz: h.append(y + ": soru daha önce çözülmedi")
                         if t == "ikiz" and not S[i].get("ikizler"): h.append(y + ": benzeri yok")
-                        if t == "tekrar" and b != "yalniz": h.append(y + ": tekrar yalnız bölümde olur")
                     elif t == "okuma":
                         if b != "birlikte" or any(x not in coz for x in i): h.append(y + ": okunacak soru önce yazılmalı")
                     elif t == "kuark":
@@ -110,6 +126,7 @@ class Yazili:
                         if b != "birlikte" or i not in {p["id"] for p in d["provalar"]}: h.append(y + ": prova")
                     elif t not in ("kart", "eksik"): h.append(y + ": tür?")
         if sorted(ht) != sorted(self.kodlar): h.append(f"oturum: konular {sorted(self.kodlar - set(ht))} eksik ya da iki kez")
+        if sorted(izl) != sorted(dol): h.append(f"oturum: izle {izl} ile doldur {dol} aynı konular olmalı")
         v = d.get("vakit", []); kal = [i for i in S if coz.count(i) + v.count(i) != 1]
         if kal: h.append(f"oturum: {kal} oturumlarda ya da vakit listesinde tam bir kez olmalı")
         if [i for i in v if S.get(i, {}).get("oncelik") == 3]: h.append("vakit: ★★★ soru vakit listesinde olamaz")
@@ -269,8 +286,45 @@ class Yazili:
             for q in p["sorular"]:
                 if q.get("benzer") and q["benzer"] not in {x["id"] for x in d["mebSorular"]}: h.append(f"{p['id']}: benzer '{q['benzer']}' yok")
             if d.get("dagilim") and say != d["dagilim"]: h.append(f"{p['id']}: dağılım {say} ≠ senaryo {d['dagilim']}")
-        self._oturumlar(h)
+        self._oturumlar(h); self._hizli(h)
         return h
+    def _hizli(self, h):
+        """Hızlı Tekrar verisi (kazanım.hizli) ve prova maddelerinin adımları (m.adim; Birlikte çöz ekranı)."""
+        d = self.d; Z = [z for z in d["kazanimlar"] if z.get("hizli")]; say = {}
+        if Z and len(Z) != len(d["kazanimlar"]): h.append(f"hızlı: {[z['kod'] for z in d['kazanimlar'] if not z.get('hizli')]} eksik")
+        for z in Z:
+            H, y = z["hizli"], f"hızlı {z['kisa']}"
+            if "anim" in H and H["anim"] not in z.get("anim", []): h.append(y + ": anim bu konunun bölümü değil")
+            if not 1 <= len(H["hap"]) <= 4 or not 2 <= len(H["oyun"]) <= 5: h.append(y + ": 1-4 hap, 2-5 oyun")
+            for g in H["oyun"]:
+                t = g["t"]; say[t] = say.get(t, 0) + 1
+                if t == "bosluk":
+                    B = [b.split("|") for b in re.findall(r"\{([^{}]+)\}", g["c"])]
+                    if not B or any(len(set(b)) != len(b) or len(b) < 2 for b in B): h.append(f"{y}: boşluk {g['c']}")
+                elif t == "dy":
+                    if not isinstance(g.get("d"), bool) or not g.get("n"): h.append(f"{y}: dy {g['s']}")
+                elif t in ("sinav", "sira"):
+                    if len(set(g["o"])) != len(g["o"]) or len(g["o"]) < 2 or not g.get("s") or (t == "sinav" and not g.get("n")): h.append(f"{y}: {t} {g['s']}")
+                else: h.append(f"{y}: oyun türü {t}")
+        if Z: print("hızlı tekrar:", sum(len(z["hizli"]["hap"]) for z in Z), "hap,", sum(say.values()), "mini oyun", say)
+        n = 0
+        for p in d["provalar"]:
+            for i, q in enumerate(p["sorular"]):
+                for m in q["maddeler"]:
+                    for j, a in enumerate(m.get("adim", [])):
+                        n += 1; y = f"{p['id']}-{i + 1}{m['harf']} adım {j + 1}"
+                        if not parca_ok(a, a["ornek"]): h.append(y + ": örnek kendi kontrolünü geçmiyor")
+                        if any(parca_ok(a, x) for x in a["havuz"]): h.append(y + ": çeldirici doğru sayılıyor")
+                    if m.get("adim"):
+                        tam = " ".join(a["bas"] + " " + a["ornek"] for a in m["adim"])
+                        if sum(anahtar_var(a, tam) for a in m["anahtarlar"]) < len(m["anahtarlar"]) and len(m["adim"]) != len(m["anahtarlar"]): h.append(f"{p['id']}-{i + 1}{m['harf']}: adımlar anahtarların hepsini karşılamıyor")
+        if n: print("prova adımı", n, "| adımsız madde", sum(1 for p in d["provalar"] for q in p["sorular"] for m in q["maddeler"] if not m.get("adim")))
+    def hizli(self, kod, anim, hap, *oyun):
+        next(z for z in self.d["kazanimlar"] if z["kod"] == kod)["hizli"] = {**({} if anim is None else {"anim": anim}), "hap": hap, "oyun": list(oyun)}
+    def adim(self, prova, **A):
+        """Prova maddelerine adımlar: adim("p1", s1a=[P(…)], s1b=[…])"""
+        p = next(x for x in self.d["provalar"] if x["id"] == prova)
+        for ad, l in A.items(): next(m for m in p["sorular"][int(ad[1:-1]) - 1]["maddeler"] if m["harf"] == ad[-1])["adim"] = l
 
     def yaz(self):
         h = self.dogrula()

@@ -147,7 +147,37 @@
      "c": "Yüzey alanının birimi {cm²|cm³|cm} olur.",
      "s": "s. 131"
     }
-   ]
+   ],
+   "hizli": {
+    "anim": 0,
+    "hap": [
+     "Kutunun <b>6 yüzü</b> var: 3 çift eş yüz.",
+     "Yüzey alanı = <b>2 · (üç farklı yüzün toplamı)</b>. Birim cm²."
+    ],
+    "oyun": [
+     {
+      "t": "bosluk",
+      "c": "Üç farklı yüzün alanını toplarım, sonra {2|3|6} ile çarparım.",
+      "n": "Her yüzün karşısında bir eşi var."
+     },
+     {
+      "t": "sinav",
+      "s": "Kutunun ayrıtları 5, 4 ve 2 cm. Yüzey alanı soruluyor. İlk ne yaparsın?",
+      "n": "Yüzler 20, 10 ve 8. Toplamı 38, iki katı 76 cm².",
+      "o": [
+       "Üç yüzü bulurum: 5 · 4, 5 · 2, 4 · 2",
+       "Üç ayrıtı çarparım: 5 · 4 · 2",
+       "Üç ayrıtı toplarım: 5 + 4 + 2"
+      ]
+     },
+     {
+      "t": "dy",
+      "s": "Kutunun dışını kâğıtla kaplamak için hacim bulunur.",
+      "d": false,
+      "n": "Kaplama yüzey alanıdır. Hacim, içini doldurmaktır."
+     }
+    ]
+   }
   },
   {
    "kod": "MAT.7.4.4-6",
@@ -225,7 +255,50 @@
      "c": "Seçimimin nedenini {çünkü|ama|belki} ile yazarım.",
      "s": "cevap kalıbı"
     }
-   ]
+   ],
+   "hizli": {
+    "anim": 2,
+    "hap": [
+     "Hacim = <b>taban alanı · yükseklik</b>. Birim cm³ ya da m³.",
+     "Kaç küp sığar? Her ayrıtı <b>küpün ayrıtına böl</b>, çıkan üç sayıyı <b>çarp</b>.",
+     "Seçtiğini <b>“çünkü”</b> ile yaz."
+    ],
+    "oyun": [
+     {
+      "t": "bosluk",
+      "c": "Hacim = taban alanı {·|+} yükseklik"
+     },
+     {
+      "t": "sinav",
+      "s": "Bir odanın taban alanı 15 m², yüksekliği 3 m. Hacmi kaç m³?",
+      "n": "15 · 3 = 45. Taban alanı hazırsa hemen yükseklikle çarp.",
+      "o": [
+       "45 m³",
+       "18 m³",
+       "5 m³"
+      ]
+     },
+     {
+      "t": "sinav",
+      "s": "Kutunun ayrıtları 6, 4 ve 2 cm. İçine ayrıtı 2 cm olan küplerden kaç tane sığar?",
+      "n": "6 : 2 = 3, 4 : 2 = 2, 2 : 2 = 1. Üçünü çarp: 6 küp.",
+      "o": [
+       "3 · 2 · 1 = 6",
+       "6 · 4 · 2 = 48",
+       "6 + 4 + 2 = 12"
+      ]
+     },
+     {
+      "t": "sira",
+      "s": "“Hangi modeli seçmelidir?” sorusunda ne yaparsın? Sırayla dokun.",
+      "o": [
+       "Her modelin hacmini bul",
+       "Sonuçları sınırla karşılaştır",
+       "“… çünkü …” diye yaz"
+      ]
+     }
+    ]
+   }
   },
   {
    "kod": "MAT.7.4.5",
@@ -304,7 +377,41 @@
      "c": "Yükseklik = hacim {:|·|+} taban alanı",
      "s": "s. 154"
     }
-   ]
+   ],
+   "hizli": {
+    "anim": 5,
+    "hap": [
+     "<b>1 dm³ = 1 L</b>. Sayı değişmez.",
+     "<b>1 m³ = 1000 L</b>. 1000 ile çarp.",
+     "mL ve cm³: <b>1000'e</b> böl. cL: <b>100'e</b> böl. dL: <b>10'a</b> böl."
+    ],
+    "oyun": [
+     {
+      "t": "bosluk",
+      "c": "900 mL = 900 : {1000|100|10} = 0,9 L"
+     },
+     {
+      "t": "bosluk",
+      "c": "60 cL = 60 : {100|1000|10} = 0,6 L"
+     },
+     {
+      "t": "sinav",
+      "s": "0,5 m³ kaç litredir?",
+      "n": "1 m³ = 1000 L. 0,5 · 1000 = 500.",
+      "o": [
+       "500 L",
+       "50 L",
+       "0,5 L"
+      ]
+     },
+     {
+      "t": "dy",
+      "s": "3,2 dm³ = 3,2 L",
+      "d": true,
+      "n": "dm³ ile litre aynıdır, sayı değişmez."
+     }
+    ]
+   }
   },
   {
    "kod": "MAT.7.6.1-O",
@@ -379,7 +486,40 @@
      "c": "Uç değer varsa {ortancayı|ortalamayı} seçerim, çünkü {ortanca|ortalama} uç değerden etkilenmez.",
      "s": "s. 160"
     }
-   ]
+   ],
+   "hizli": {
+    "anim": 7,
+    "hap": [
+     "Önce <b>küçükten büyüğe sırala</b>.",
+     "Ortanca: <b>ortadaki</b>. Tepe değer: <b>en çok tekrar eden</b>. Açıklık: <b>en büyük − en küçük</b>.",
+     "Uç değer varsa <b>ortancayı</b> seç."
+    ],
+    "oyun": [
+     {
+      "t": "sira",
+      "s": "Ortancayı nasıl bulursun? Sırayla dokun.",
+      "o": [
+       "Sayıları küçükten büyüğe sırala",
+       "Ortadaki sayıya bak",
+       "Ortada iki sayı varsa topla, 2'ye böl"
+      ]
+     },
+     {
+      "t": "sinav",
+      "s": "2, 2, 5, 6, 8 sayılarının tepe değeri kaç?",
+      "n": "2 iki kez geçiyor. 8 en büyük sayı, 5 ortanca.",
+      "o": [
+       "2",
+       "8",
+       "5"
+      ]
+     },
+     {
+      "t": "bosluk",
+      "c": "2, 2, 5, 6, 8 için açıklık: 8 {−|+} 2 = 6"
+     }
+    ]
+   }
   },
   {
    "kod": "MAT.7.6.1-K",
@@ -448,7 +588,30 @@
      "c": "Cevabım: “B, {çünkü|ama|belki} sapması daha küçük.”",
      "s": "cevap kalıbı"
     }
-   ]
+   ],
+   "hizli": {
+    "anim": 10,
+    "hap": [
+     "Sapması <b>küçükse istikrarlı</b>, büyükse dalgalı.",
+     "Kalıp: “… daha uygun, <b>çünkü ortalama mutlak sapması daha küçük</b>.”",
+     "Sınır verilmişse <b>sınırı geçen gün</b> var mı, ona da bak."
+    ],
+    "oyun": [
+     {
+      "t": "sinav",
+      "s": "Yol sürelerinin ortalama mutlak sapması: 1. otobüs 1, 2. otobüs 6. Hangisi daha istikrarlı?",
+      "n": "Sapması küçük olan istikrarlıdır.",
+      "o": [
+       "1. otobüs",
+       "2. otobüs"
+      ]
+     },
+     {
+      "t": "bosluk",
+      "c": "Sapması 1 olan, sapması 6 olandan daha uygun, {çünkü|ama|belki} sapması daha {küçük|büyük}."
+     }
+    ]
+   }
   },
   {
    "kod": "MAT.7.6.1-E",
@@ -499,7 +662,28 @@
      "c": "Örneklem evreni {temsil etmelidir|gizlemelidir}.",
      "s": "s. 165"
     }
-   ]
+   ],
+   "hizli": {
+    "anim": 11,
+    "hap": [
+     "<b>Evren:</b> hepsi. <b>Örneklem:</b> seçilenler."
+    ],
+    "oyun": [
+     {
+      "t": "sinav",
+      "s": "Okulda 500 öğrenci var. 40 öğrenciye soru soruldu. Örneklem hangisi?",
+      "n": "Seçilen küçük grup örneklemdir. 500 öğrenci evrendir.",
+      "o": [
+       "40 öğrenci",
+       "500 öğrenci"
+      ]
+     },
+     {
+      "t": "bosluk",
+      "c": "Merak ettiğimiz grubun hepsine {evren|örneklem} denir."
+     }
+    ]
+   }
   }
  ],
  "formuller": [
@@ -4498,7 +4682,42 @@
         }
        ],
        "formul": "yuzey",
-       "puan": 9
+       "puan": 9,
+       "adim": [
+        {
+         "bas": "6 · 4 =",
+         "ornek": "24 cm²",
+         "havuz": [
+          "10 cm²",
+          "20 cm²"
+         ],
+         "k": [
+          "#24"
+         ]
+        },
+        {
+         "bas": "6 · 3 =",
+         "ornek": "18 cm²",
+         "havuz": [
+          "9 cm²",
+          "16 cm²"
+         ],
+         "k": [
+          "#18"
+         ]
+        },
+        {
+         "bas": "4 · 3 =",
+         "ornek": "12 cm²",
+         "havuz": [
+          "7 cm²",
+          "14 cm²"
+         ],
+         "k": [
+          "#12"
+         ]
+        }
+       ]
       },
       {
        "harf": "b",
@@ -4543,7 +4762,31 @@
         }
        ],
        "formul": "yuzey",
-       "puan": 6
+       "puan": 6,
+       "adim": [
+        {
+         "bas": "Üç yüzün toplamı, 24 + 18 + 12 =",
+         "ornek": "54",
+         "havuz": [
+          "44",
+          "64"
+         ],
+         "k": [
+          "#54"
+         ]
+        },
+        {
+         "bas": "Her yüzden iki tane var, 2 · 54 =",
+         "ornek": "108 cm²",
+         "havuz": [
+          "56 cm²",
+          "98 cm²"
+         ],
+         "k": [
+          "#108"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -4575,7 +4818,31 @@
         }
        ],
        "formul": "yuzey",
-       "puan": 8
+       "puan": 8,
+       "adim": [
+        {
+         "bas": "Taban kare, 5 · 5 =",
+         "ornek": "25 cm²",
+         "havuz": [
+          "10 cm²",
+          "20 cm²"
+         ],
+         "k": [
+          "#25"
+         ]
+        },
+        {
+         "bas": "Yan yüz, 5 · 8 =",
+         "ornek": "40 cm²",
+         "havuz": [
+          "13 cm²",
+          "45 cm²"
+         ],
+         "k": [
+          "#40"
+         ]
+        }
+       ]
       },
       {
        "harf": "b",
@@ -4602,7 +4869,42 @@
         }
        ],
        "formul": "yuzey",
-       "puan": 6
+       "puan": 6,
+       "adim": [
+        {
+         "bas": "İki taban, 2 · 25 =",
+         "ornek": "50",
+         "havuz": [
+          "27",
+          "100"
+         ],
+         "k": [
+          "#50"
+         ]
+        },
+        {
+         "bas": "Dört yan yüz, 4 · 40 =",
+         "ornek": "160",
+         "havuz": [
+          "80",
+          "44"
+         ],
+         "k": [
+          "#160"
+         ]
+        },
+        {
+         "bas": "Toplam, 50 + 160 =",
+         "ornek": "210 cm²",
+         "havuz": [
+          "110 cm²",
+          "200 cm²"
+         ],
+         "k": [
+          "#210"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -4661,7 +4963,58 @@
         }
        ],
        "formul": "hacim",
-       "puan": 14
+       "puan": 14,
+       "adim": [
+        {
+         "bas": "1. odanın hacmi, 18 · 2,5 =",
+         "ornek": "45 m³",
+         "havuz": [
+          "20,5 m³",
+          "36 m³"
+         ],
+         "k": [
+          "#45"
+         ]
+        },
+        {
+         "bas": "2. odanın hacmi, 21 · 2,5 =",
+         "ornek": "52,5 m³",
+         "havuz": [
+          "23,5 m³",
+          "42 m³"
+         ],
+         "k": [
+          "#52,5"
+         ]
+        },
+        {
+         "bas": "Sınır 50 m³. Cihazın kullanılacağı yer:",
+         "ornek": "1. oda",
+         "havuz": [
+          "2. oda",
+          "iki oda da"
+         ],
+         "k": [
+          "1. o",
+          "1.o",
+          "1 o",
+          "#1",
+          "birinci"
+         ]
+        },
+        {
+         "bas": "Çünkü hacmi 50 m³'ten",
+         "ornek": "küçük",
+         "havuz": [
+          "fazla",
+          "uzun"
+         ],
+         "k": [
+          "küçük",
+          "^az"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -4758,7 +5111,39 @@
         }
        ],
        "formul": "hacim",
-       "puan": 14
+       "puan": 14,
+       "adim": [
+        {
+         "bas": "10, 8 ve 6'yı 2'ye böl. Çıkan üç sayı:",
+         "ornek": "5, 4 ve 3",
+         "havuz": [
+          "8, 6 ve 4",
+          "12, 10 ve 8"
+         ],
+         "sira": [
+          [
+           "5"
+          ],
+          [
+           "4"
+          ],
+          [
+           "3"
+          ]
+         ]
+        },
+        {
+         "bas": "Bu üç sayının çarpımı:",
+         "ornek": "60 küp şeker",
+         "havuz": [
+          "12 küp şeker",
+          "30 küp şeker"
+         ],
+         "k": [
+          "#60"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -4811,7 +5196,53 @@
         }
        ],
        "formul": "birim",
-       "puan": 14
+       "puan": 14,
+       "adim": [
+        {
+         "bas": "2300 mL, 2300 : 1000 =",
+         "ornek": "2,3 L",
+         "havuz": [
+          "23 L",
+          "230 L"
+         ],
+         "k": [
+          "#2,3"
+         ]
+        },
+        {
+         "bas": "40 cL, 40 : 100 =",
+         "ornek": "0,4 L",
+         "havuz": [
+          "4 L",
+          "40 L"
+         ],
+         "k": [
+          "#0,4"
+         ]
+        },
+        {
+         "bas": "3,5 dm³ (dm³ ile L aynı):",
+         "ornek": "3,5 L",
+         "havuz": [
+          "35 L",
+          "350 L"
+         ],
+         "k": [
+          "#3,5"
+         ]
+        },
+        {
+         "bas": "700 cm³, 700 : 1000 =",
+         "ornek": "0,7 L",
+         "havuz": [
+          "7 L",
+          "70 L"
+         ],
+         "k": [
+          "#0,7"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -4856,7 +5287,40 @@
         }
        ],
        "formul": "sirala",
-       "puan": 3
+       "puan": 3,
+       "adim": [
+        {
+         "bas": "Küçükten büyüğe yedi sayı:",
+         "ornek": "4, 4, 4, 6, 7, 8, 9",
+         "havuz": [
+          "4, 9, 4, 8, 6, 4, 7",
+          "9, 8, 7, 6, 4, 4, 4"
+         ],
+         "sira": [
+          [
+           "4"
+          ],
+          [
+           "4"
+          ],
+          [
+           "4"
+          ],
+          [
+           "6"
+          ],
+          [
+           "7"
+          ],
+          [
+           "8"
+          ],
+          [
+           "9"
+          ]
+         ]
+        }
+       ]
       },
       {
        "harf": "b",
@@ -4917,7 +5381,42 @@
         }
        ],
        "formul": "sirala",
-       "puan": 12
+       "puan": 12,
+       "adim": [
+        {
+         "bas": "Yedi sayının ortadakisi (4. sıradaki), ortanca:",
+         "ornek": "6",
+         "havuz": [
+          "4",
+          "8"
+         ],
+         "k": [
+          "#6"
+         ]
+        },
+        {
+         "bas": "En çok tekrar eden sayı, tepe değer:",
+         "ornek": "4",
+         "havuz": [
+          "9",
+          "7"
+         ],
+         "k": [
+          "#4"
+         ]
+        },
+        {
+         "bas": "Açıklık, 9 − 4 =",
+         "ornek": "5",
+         "havuz": [
+          "13",
+          "9"
+         ],
+         "k": [
+          "#5"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -4979,7 +5478,62 @@
         }
        ],
        "formul": "karar",
-       "puan": 14
+       "puan": 14,
+       "adim": [
+        {
+         "bas": "Can'ın seçeceği servis:",
+         "ornek": "2. servis",
+         "havuz": [
+          "1. servis",
+          "ikisi de olur"
+         ],
+         "k": [
+          "2. s",
+          "2.s",
+          "2 s",
+          "#2",
+          "ikinci"
+         ]
+        },
+        {
+         "bas": "Çünkü ortalama mutlak sapması daha",
+         "ornek": "küçük",
+         "havuz": [
+          "büyük",
+          "uzun"
+         ],
+         "k": [
+          "küçük",
+          "^az"
+         ]
+        },
+        {
+         "bas": "Bu yüzden süreleri",
+         "ornek": "istikrarlı",
+         "havuz": [
+          "dalgalı",
+          "karışık"
+         ],
+         "k": [
+          "istikrarlı",
+          "düzenli"
+         ]
+        },
+        {
+         "bas": "1. servis iki gün 25 dakikayı geçmiş. Onu seçerse Can",
+         "ornek": "geç kalabilir",
+         "havuz": [
+          "erken gelir",
+          "yürüyebilir"
+         ],
+         "k": [
+          "geç kalab",
+          "geç kalır",
+          "geç kalac",
+          "gecik"
+         ]
+        }
+       ]
       }
      ]
     }
@@ -4992,25 +5546,26 @@
    "ad": "Yüzey Alanı ve Hacim",
    "yalniz": [
     {
-     "t": "ht",
+     "t": "izle",
      "id": "MAT.7.4.2"
     },
     {
-     "t": "ht",
+     "t": "izle",
      "id": "MAT.7.4.4-6"
-    },
-    {
-     "t": "kuark",
-     "id": [
-      "MAT.7.4.2",
-      "MAT.7.4.4-6"
-     ]
     }
    ],
    "birlikte": [
     {
+     "t": "doldur",
+     "id": "MAT.7.4.2"
+    },
+    {
      "t": "soru",
      "id": "m6"
+    },
+    {
+     "t": "doldur",
+     "id": "MAT.7.4.4-6"
     },
     {
      "t": "soru",
@@ -5023,33 +5578,30 @@
    "ad": "Litre ve Ortanca",
    "yalniz": [
     {
-     "t": "tekrar",
-     "id": "m6"
-    },
-    {
-     "t": "tekrar",
-     "id": "m9"
-    },
-    {
-     "t": "ht",
+     "t": "izle",
      "id": "MAT.7.4.5"
     },
     {
-     "t": "ht",
+     "t": "izle",
      "id": "MAT.7.6.1-O"
-    },
-    {
-     "t": "kuark",
-     "id": [
-      "MAT.7.4.5",
-      "MAT.7.6.1-O"
-     ]
     }
    ],
    "birlikte": [
     {
+     "t": "tekrar",
+     "id": "m6"
+    },
+    {
+     "t": "doldur",
+     "id": "MAT.7.4.5"
+    },
+    {
      "t": "soru",
      "id": "m11"
+    },
+    {
+     "t": "doldur",
+     "id": "MAT.7.6.1-O"
     },
     {
      "t": "soru",
@@ -5062,36 +5614,34 @@
    "ad": "Sapma, Evren ve Örneklem",
    "yalniz": [
     {
+     "t": "izle",
+     "id": "MAT.7.6.1-K"
+    },
+    {
+     "t": "izle",
+     "id": "MAT.7.6.1-E"
+    }
+   ],
+   "birlikte": [
+    {
      "t": "tekrar",
      "id": "m11"
     },
     {
-     "t": "tekrar",
-     "id": "m16"
-    },
-    {
-     "t": "ht",
+     "t": "doldur",
      "id": "MAT.7.6.1-K"
     },
     {
-     "t": "ht",
+     "t": "soru",
+     "id": "m18"
+    },
+    {
+     "t": "doldur",
      "id": "MAT.7.6.1-E"
     },
     {
      "t": "soru",
      "id": "ek2"
-    }
-   ],
-   "birlikte": [
-    {
-     "t": "okuma",
-     "id": [
-      "ek2"
-     ]
-    },
-    {
-     "t": "soru",
-     "id": "m18"
     },
     {
      "t": "soru",
@@ -5108,19 +5658,7 @@
    "ad": "Prova",
    "yalniz": [
     {
-     "t": "tekrar",
-     "id": "m18"
-    },
-    {
-     "t": "ikiz",
-     "id": "m6"
-    },
-    {
-     "t": "ikiz",
-     "id": "m11"
-    },
-    {
-     "t": "kart"
+     "t": "hizli"
     }
    ],
    "birlikte": [
