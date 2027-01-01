@@ -9210,6 +9210,7 @@
   }
   function yzMenuGit(g) {
     const [ne, a] = g.split(":"), root = $("#yzSayfa"), D = YZ.d; YZ.ot = null;
+    if (ne === "adim") { const [, i, b, j] = g.split(":"); return yzOtCalis(root, +i, b, D.oturumlar[i][b][j]); }
     if ((ne === "meb" || ne === "ek") && a) { const q = yzTum().find(x => x.id === a); SES.dur(); clearInterval(YZ.saat); yzSoruCoz(root, q, { tur: "meb", ana: q }); return scrollTo(0, 0); }
     if (ne === "tekrar" && a) { const i = D.kazanimlar.findIndex(z => z.kod === a); if (i >= 0) return yzTekrarBasla($("#yzSayfa"), i); }
     if (ne === "prova" && a) { SES.dur(); clearInterval(YZ.saat); yzProvaCoz(root, D.provalar.find(x => x.id === a)); return scrollTo(0, 0); }
@@ -9228,7 +9229,9 @@
       ${gun !== null && gun >= 0 ? `<div class="yz-menu-sayac">${gun === 0 ? "Yazılı bugün!" : gun === 1 ? "Yazılı <b>yarın</b>!" : `Yazılıya <b>${gun}</b> gün`}</div>` : ""}
       <nav aria-label="Yazılıya Hazırlık"><ol>
         ${mi("ana", "⌂", "Başlangıç", false)}
-        ${!yzOtVar() ? "" : D.oturumlar.map((o, i) => { const y = yzOtBitti(k, o, "yalniz"), b = yzOtBitti(k, o, "birlikte"); return `<li><button class="yz-mi${y && b ? " bitti" : ""}" data-git="ot:${i}" ${ne === "ot" && alt === i ? 'aria-current="page"' : ""}><span class="yz-mno">${y && b ? "✓" : i + 1}</span><span class="yz-mi-o">${esc(o.ad)}<small>${y && b ? "bitti" : y ? "sıra birlikte" : "önce tek başına"}</small></span></button></li>`; }).join("") + `</ol><details class="yz-menu-d" ${["hatirla", "meb", "tekrar", "kuark", "ek"].includes(ne) && !YZ.ot ? "open" : ""}><summary>Bütün bölümler</summary><ol>`}
+        ${!yzOtVar() ? "" : D.oturumlar.map((o, i) => { const y = yzOtBitti(k, o, "yalniz"), b = yzOtBitti(k, o, "birlikte"), sn = yzOtSira(k), ac = ne === "ot" ? alt === i : i === (sn.y >= 0 ? sn.y : sn.b), su = YZ.ot && YZ.ot.i === i ? yzOtKey(YZ.ot.s) : "";
+          const li = kol => o[kol].map((s, j) => { const t = yzOtTamam(k, o, s), kl = yzOtKilit(k, s); return `<li><button data-git="adim:${i}:${kol}:${j}" ${kl ? "disabled" : ""} ${su === yzOtKey(s) && YZ.ot.b === kol ? 'aria-current="page"' : ""}><b>${yzOtNo(i, s)}</b><span>${yzOtAdim(s)[1]}</span>${kl ? "🔒" : t ? '<span class="yz-mini-y iyi">✓</span>' : ""}</button></li>`; }).join("");
+          return `<li><button class="yz-mi${y && b ? " bitti" : ""}" data-git="ot:${i}" ${ne === "ot" && alt === i ? 'aria-current="page"' : ""}><span class="yz-mno">${y && b ? "✓" : i + 1}</span><span class="yz-mi-o">${esc(o.ad)}<small>${y && b ? "bitti" : y ? "sıra birlikte" : "önce tek başına"}</small></span></button>${ac ? `<ul class="yz-alt-menu yz-ot-alt"><li class="bas">Ela tek başına</li>${li("yalniz")}<li class="dur"><b>DUR</b> Babanı çağır</li><li class="bas">Birlikte</li>${li("birlikte")}</ul>` : ""}</li>`; }).join("") + `</ol><details class="yz-menu-d" ${["hatirla", "meb", "tekrar", "kuark", "ek"].includes(ne) && !YZ.ot ? "open" : ""}><summary>Bütün bölümler</summary><ol>`}
         ${mi("hatirla", "1", yzHTVar() ? "Hatırla ve Tekrarla" : "Hatırla", D.kazanimlar.every(z => k.hatirla[z.kod] && (!(z.tekrar || []).length || (k.htekrar || {})[z.kod])), D.kazanimlar.map((z, i) => al(`hatirla:${i}`, z.kisa, mini((z.tekrar || []).length ? ((k.htekrar || {})[z.kod] || {}).r ?? null : yzHazir(z.kod)), alt === i)).join(""))}
         ${mi("meb", String(++no), yzSoruB(), D.mebSorular.every(q => k.meb[q.id]), D.mebSorular.map(q => al(`meb:${q.id}`, `${q.oncelik ? YZ_ONC[q.oncelik][0] + " " : ""}${q.etiket || `Soru ${q.no}`} · ${yzKaz(q.kazanim).kisa}`, mini(k.meb[q.id] ? k.meb[q.id].r : null), alt === q.id)).join(""))}
         ${yzTekrarVar() ? mi("tekrar", String(++no), "Konu Tekrarı", D.kazanimlar.every(z => (k.tekrar || {})[z.kod] || !yzTekrarSira(z.kod).length), D.kazanimlar.filter(z => yzTekrarSira(z.kod).length).map(z => al(`tekrar:${z.kod}`, z.kisa, mini(((k.tekrar || {})[z.kod] || {}).r ?? null), alt === z.kod)).join("")) : ""}
@@ -9273,7 +9276,7 @@
   const yzOtKey = s => s.t + (s.id ? ":" + [].concat(s.id).join("+") : ""), yzOtSoru = id => yzTum().find(q => q.id === id), yzOtKaz = kod => YZ.d.kazanimlar.findIndex(z => z.kod === kod);
   const yzOtAd = q => yzAdi(q).replace(/^MEB /, "");
   const yzOtAdim = s => { const q = s.t === "soru" || s.t === "tekrar" || s.t === "ikiz" ? yzOtSoru(s.id) : null, kon = q ? esc(q.kisa || yzKaz(q.kazanim).kisa) : "";
-    return { ht: () => ["🎬", `İzle ve doldur: ${esc(yzKaz(s.id).kisa)}`], soru: () => ["✏️", `${esc(yzOtAd(q))} · ${kon}`], tekrar: () => ["🔁", `Yeniden yaz: ${esc(yzOtAd(q))} · ${kon}`], ikiz: () => ["✏️", `${esc(yzOtAd(q))} benzeri · ${kon}`],
+    return { ht: () => ["🎬", `İzle ve doldur · ${esc(yzKaz(s.id).kisa)}`], soru: () => ["✏️", `${esc(yzOtAd(q))} · ${kon}`], tekrar: () => ["🔁", `Yeniden yaz: ${esc(yzOtAd(q))} · ${kon}`], ikiz: () => ["✏️", `${esc(yzOtAd(q))} benzeri · ${kon}`],
       kuark: () => ["🔧", esc(yzKuarkAd())], kart: () => ["🃏", "Kısa cevap kartları"], okuma: () => ["👀", `Yazdıklarını birlikte okuyun: ${s.id.map(x => esc(yzOtAd(yzOtSoru(x)))).join(", ")}`],
       prova: () => ["📝", "Prova, kâğıtta"], eksik: () => ["✎", "Yanlışları birlikte yeniden yazın"] }[s.t](); };
   const yzOtDk = (s, b) => { const n = id => yzOtSoru(id).maddeler.length;
@@ -9285,33 +9288,38 @@
   const yzOtSira = k => { const O = YZ.d.oturumlar, y = O.findIndex(o => !yzOtBitti(k, o, "yalniz")), b = O.findIndex(o => !yzOtBitti(k, o, "birlikte")); return { y, b: b >= 0 && yzOtBitti(k, O[b], "yalniz") ? b : -1, son: y < 0 && b < 0 }; };
   const yzOtSure = (k, o, b) => { const l = yzOtListe(k, o, b), kal = l.filter(s => !yzOtTamam(k, o, s)), dk = Math.max(5, Math.round((kal.length ? kal : l).reduce((a, s) => a + yzOtDk(s, b), 0) / 5) * 5); return `${kal.length && kal.length < l.length ? `${l.length - kal.length} / ${l.length} adım bitti · kalan` : `${l.length} adım ·`} yaklaşık ${dk} dk`; };
   const yzOtYaz = (s, r) => { const k = yzKayit.get(), o = YZ.d.oturumlar[YZ.ot.i]; k.oturum = k.oturum || {}; (k.oturum[o.id] = k.oturum[o.id] || {})[yzOtKey(s)] = { t: Date.now(), ...(r === undefined ? {} : { r: +(+r).toFixed(2) }) }; yzKayit.set(k); KAYIT.olay("yazili-oturum", { oturum: o.id, bolum: YZ.ot.b, adim: yzOtKey(s) }); };
-  const yzOtParca = (k, o, i, b, sirada) => { const ok = yzOtBitti(k, o, b); return `<button class="yz-ot-p ${b}${ok ? " bitti" : ""}${sirada ? " sirada" : ""}" data-ot="${i}:${b}"><span class="yz-no">${ok ? "✓" : b === "yalniz" ? "1" : "2"}</span><span class="yz-adim-m"><b>${yzOtKol[b]}${sirada ? ` <span class="yz-sirada">${b === "yalniz" ? "Sıradaki" : "Babanı bekliyor"}</span>` : ""}</b><small>${ok ? "bitti" : yzOtSure(k, o, b)}</small></span><span class="yz-ok" aria-hidden="true">→</span></button>`; };
-  const yzOtKartlar = k => { const s = yzOtSira(k); return `<section class="yz-otlar">${YZ.d.oturumlar.map((o, i) => `<div class="yz-ot${i === s.y || i === s.b ? " acik" : ""}"><h2>${i + 1}. oturum <small>${esc(o.ad)}</small></h2>${yzOtParca(k, o, i, "yalniz", i === s.y)}${yzOtParca(k, o, i, "birlikte", i === s.b)}</div>`).join("")}</section>
+  // Adım numarası (Kemal, 1 Ocak 2027: "şu ana maddenin şu alt maddelerini çalış" diyebilsin): oturum.adım, iki bölümde kesintisiz sayılır, kilitli tekrarlar da sayıldığı için hiç kaymaz.
+  const yzOtNo = (i, s) => { const o = YZ.d.oturumlar[i]; return `${i + 1}.${[...o.yalniz, ...o.birlikte].findIndex(x => yzOtKey(x) === yzOtKey(s)) + 1}`; };
+  const yzOtKilit = (k, s) => s.t === "tekrar" && !k.meb[s.id];
+  const yzOtIlk = (k, o, b) => { const l = yzOtListe(k, o, b); return l.find(s => !yzOtTamam(k, o, s)) || l[0]; };
+  const yzOtDur = `<div class="yz-dur-c"><b>DUR</b><span>Babanı çağır. Buradan sonrası birlikte.</span></div>`;
+  const yzOtParca = (k, o, i, b, sirada, ana) => { const ok = yzOtBitti(k, o, b), ilk = yzOtIlk(k, o, b), basladi = yzOtListe(k, o, b).some(s => yzOtTamam(k, o, s));
+    return `<section class="yz-ot-s ${b}"><h3>${yzOtKol[b]} ${sirada ? `<span class="yz-sirada">${b === "yalniz" ? "Sıradaki" : "Babanı bekliyor"}</span> ` : ""}<small>${ok ? "bitti ✓" : yzOtSure(k, o, b)}${o[b].some(s => yzOtKilit(k, s)) ? ` · ${o[b].filter(s => yzOtKilit(k, s)).length} kilitli` : ""}</small></h3>
+      <ol class="yz-ot-l">${o[b].map((s, j) => { const [ik, ad] = yzOtAdim(s), t = yzOtTamam(k, o, s), kl = yzOtKilit(k, s); return `<li><button data-adim="${i}:${b}:${j}" class="${t && !kl ? "bitti" : ""}${!ok && s === ilk && sirada ? " simdi" : ""}" ${kl ? "disabled" : ""}><span class="yz-ot-no">${yzOtNo(i, s)}</span><span aria-hidden="true">${kl ? "🔒" : t ? "✓" : ik}</span><span>${ad}${kl ? "<small>Önce babanla çözün, sonra açılır.</small>" : ""}</span></button></li>`; }).join("")}</ol>
+      ${ok ? "" : `<div class="row"><button class="btn${ana ? " primary" : ""}" data-basla="${i}:${b}">${basladi ? `Kaldığın yerden devam et: ${yzOtNo(i, ilk)}` : b === "yalniz" ? `Başla: ${yzOtNo(i, ilk)}` : `Birlikte başla: ${yzOtNo(i, ilk)}`} →</button></div>`}</section>`; };
+  const yzOtIc = (k, i, kol) => { const o = YZ.d.oturumlar[i], s = yzOtSira(k); kol = kol || (yzOtBitti(k, o, "yalniz") ? "birlikte" : "yalniz"); return `${yzOtParca(k, o, i, "yalniz", i === s.y, kol === "yalniz")}${yzOtDur}${yzOtParca(k, o, i, "birlikte", i === s.b, kol === "birlikte")}`; };
+  const yzOtKartlar = k => { const s = yzOtSira(k), ac = s.y >= 0 ? s.y : s.b; return `<section class="yz-otlar">${YZ.d.oturumlar.map((o, i) => { const bit = yzOtBitti(k, o, "yalniz") && yzOtBitti(k, o, "birlikte"), n = o.yalniz.length;
+        return `<details class="yz-ot${i === ac || i === s.b ? " acik" : ""}" data-oturum-k="${i}" ${i === ac || i === s.b ? "open" : ""}><summary><span class="yz-no">${bit ? "✓" : i + 1}</span><span><b>${esc(o.ad)}</b><small>${bit ? "bitti" : `${i + 1}.1–${i + 1}.${n} tek başına, sonra babanla`}</small></span></summary>${yzOtIc(k, i)}</details>`; }).join("")}</section>
       ${(YZ.d.vakit || []).length ? `<section class="yz-onc-kart"><b>Vakit kalırsa</b><div class="yz-onc-satir"><span>${YZ.d.vakit.map(id => `<button class="yz-onc-no" data-vakit="${esc(id)}">${esc(yzOtAd(yzOtSoru(id)))}${k.meb[id] ? " ✓" : ""}</button>`).join("")}</span><small>Oturumlar bitince. Yapmasan da olur.</small></div></section>` : ""}`; };
   function yzOtBagla(root) {
-    $$("[data-ot]", root).forEach(b => b.onclick = () => { const [i, kol] = b.dataset.ot.split(":"); yzGit(root, "ot", +i, kol); });
+    $$("[data-adim]", root).forEach(x => x.onclick = () => { const [i, b, j] = x.dataset.adim.split(":"); yzOtCalis(root, +i, b, YZ.d.oturumlar[i][b][j]); });
+    $$("[data-basla]", root).forEach(x => x.onclick = () => { const [i, b] = x.dataset.basla.split(":"); yzOtCalis(root, +i, b, yzOtIlk(yzKayit.get(), YZ.d.oturumlar[i], b)); });
     $$("[data-vakit]", root).forEach(b => b.onclick = () => { const q = yzOtSoru(b.dataset.vakit); yzSoruCoz(root, q, { tur: "meb", ana: q }); scrollTo(0, 0); });
   }
   // Oturum sayfası: iki parça, aralarında DUR çizgisi; Ela'ya "şuraya kadar" demek için.
   function yzOt(root, i = 0, kol) {
     YZ.ot = null; YZ.yer = ["ot", i];
-    const k = yzKayit.get(), o = YZ.d.oturumlar[i], yOk = yzOtBitti(k, o, "yalniz"); kol = kol || (yOk ? "birlikte" : "yalniz");
-    const parca = b => { const l = yzOtListe(k, o, b), ok = yzOtBitti(k, o, b), basladi = l.some(s => yzOtTamam(k, o, s));
-      return `<section class="stage yz-ot-s ${b}"><h3>${b === "yalniz" ? "1" : "2"}. ${yzOtKol[b]} <small>${ok ? "bitti ✓" : yzOtSure(k, o, b)}</small></h3>
-        <ol class="yz-ot-l">${l.map((s, j) => { const [ik, ad] = yzOtAdim(s), t = yzOtTamam(k, o, s); return `<li><button data-adim="${b}:${j}" class="${t ? "bitti" : ""}"><span aria-hidden="true">${t ? "✓" : ik}</span><span>${ad}</span></button></li>`; }).join("")}</ol>
-        ${ok ? "" : `<div class="row"><button class="btn${b === kol ? " primary" : ""}" data-basla="${b}">${basladi ? "Kaldığın yerden devam et" : b === "yalniz" ? "Başla" : "Birlikte başla"} →</button></div>`}</section>`; };
-    root.innerHTML = `${yzUst(`${i + 1}. oturum: ${o.ad}`)}${parca("yalniz")}<div class="yz-dur-c"><b>DUR</b><span>Buraya kadar tek başına. Buradan sonrası babanla.</span></div>${parca("birlikte")}
+    root.innerHTML = `${yzUst(`${i + 1}. oturum: ${YZ.d.oturumlar[i].ad}`)}<div class="yz-ot tek">${yzOtIc(yzKayit.get(), i, kol)}</div>
       <div class="stage-nav"><button class="btn ghost" data-yz-ana>← Başlangıç</button><span></span></div>`;
-    yzAnaBagla(root);
-    $$("[data-adim]", root).forEach(x => x.onclick = () => { const [b, j] = x.dataset.adim.split(":"); yzOtCalis(root, i, b, +j); });
-    $$("[data-basla]", root).forEach(x => x.onclick = () => { const b = x.dataset.basla, l = yzOtListe(k, o, b); yzOtCalis(root, i, b, Math.max(0, l.findIndex(s => !yzOtTamam(k, o, s)))); });
+    yzAnaBagla(root); yzOtBagla(root);
   }
-  function yzOtCalis(root, i, b, j) {
+  function yzOtCalis(root, i, b, s) {
     SES.dur(); clearInterval(YZ.saat);
-    const o = YZ.d.oturumlar[i], s = yzOtListe(yzKayit.get(), o, b)[j], q = s.id && typeof s.id === "string" ? yzOtSoru(s.id) : null; if (!s) return yzOt(root, i);
+    if (!s || yzOtKilit(yzKayit.get(), s)) return yzOt(root, i);
+    const q = s.id && typeof s.id === "string" ? yzOtSoru(s.id) : null;
     const sonra = r => { yzOtYaz(s, r); yzOtAra(root, i, b, s, r); };
     YZ.ot = { i, b, s, sonra }; YZ.yer = ["ot", i]; yzMenuCiz();
-    const coz = (soru, tur, ad) => yzSoruCoz(root, soru, { tur, ana: q, yer: ["ot", i], ot: b, baslik: `${yzOtKol[b]} · ${ad}`, sonra });
+    const coz = (soru, tur, ad) => yzSoruCoz(root, soru, { tur, ana: q, yer: ["ot", i], ot: b, baslik: `${yzOtNo(i, s)} · ${ad}`, sonra });
     ({ ht: () => yzHatirla(root, yzOtKaz(s.id)), soru: () => coz(q, "meb", yzOtAd(q)), tekrar: () => coz(q, "meb", `${yzOtAd(q)}, yeniden`),
       ikiz: () => { const gor = yzKayit.get().ikizGor, z = [...q.ikizler].sort((x, y) => (gor[x.id] || 0) - (gor[y.id] || 0))[0]; coz({ ...z, kazanim: z.kazanim || q.kazanim }, "ikiz", `${yzOtAd(q)} benzeri`); },
       kuark: () => yzKuark(root, { liste: yzOtKuark(s), sonra }), kart: () => yzKart(root, { sonra }), okuma: () => yzOtOkuma(root, s, sonra), prova: () => yzOtProva(root, i, YZ.d.provalar.find(p => p.id === s.id)),
@@ -9326,13 +9334,13 @@
     if (n >= 0) {
       const [ik, ad] = yzOtAdim(l[n]);
       root.innerHTML = `${yzUst(`${i + 1}. oturum · ${yzOtKol[b]}`)}<div class="stage"><div class="progress"><span>${bit} / ${l.length} adım bitti</span><div class="bar"><i style="width:${bit / l.length * 100}%"></i></div></div>
-        ${robotDer(`${soz} ${l[n].t === "tekrar" ? "Sıradaki soruyu babanla çözmüştünüz. Şimdi <b>kendin</b> yaz." : ""}`)}<p class="yz-ot-sonraki">${ik} <b>${ad}</b></p>
+        ${robotDer(`${soz} ${l[n].t === "tekrar" ? "Sıradaki soruyu babanla çözmüştünüz. Şimdi <b>kendin</b> yaz." : ""}`)}<p class="yz-ot-sonraki"><span class="yz-ot-no">${yzOtNo(i, l[n])}</span> ${ik} <b>${ad}</b></p>
         <div class="stage-nav"><button class="btn ghost" data-oturum>Ara ver</button><button class="btn primary" data-devam>Devam →</button></div></div>`;
     } else if (b === "yalniz") {
       const bl = yzOtListe(k, o, "birlikte"), bOk = yzOtBitti(k, o, "birlikte");
       root.innerHTML = `${yzUst(`${i + 1}. oturum`)}<div class="stage yz-dur"><div class="yz-dur-t">DUR</div><h3>Tek başına bölümün bitti!</h3>
         ${robotDer(bOk ? "Bu oturumun iki bölümü de tamam." : "Buraya kadar kendi başına geldin. Şimdi <b>babanı çağır</b>.")}
-        ${bOk ? "" : `<div class="yz-dur-l"><b>Birlikte yapacaklarınız</b><ul>${bl.map(x => { const [ik, ad] = yzOtAdim(x); return `<li>${ik} ${ad}</li>`; }).join("")}</ul></div>`}
+        ${bOk ? "" : `<div class="yz-dur-l"><b>Birlikte yapacaklarınız</b><ul>${bl.map(x => { const [ik, ad] = yzOtAdim(x); return `<li><span class="yz-ot-no">${yzOtNo(i, x)}</span> ${ik} ${ad}</li>`; }).join("")}</ul></div>`}
         <div class="row">${bOk ? "" : `<button class="btn primary" data-birlikte>Babam geldi, birlikte devam →</button>`}<button class="btn ghost" data-yz-ana>${bOk ? "Başlangıç" : "Babam şimdi gelemiyor"}</button></div></div>`;
       if (!bOk) SES.konus("Tek başına bölümün bitti. Şimdi babanı çağır.");
     } else {
@@ -9341,8 +9349,8 @@
         <div class="row"><button class="btn primary" data-yz-ana>Başlangıç</button></div></div>`;
     }
     yzAnaBagla(root); const c = (x, f) => { const e = $(x, root); if (e) e.onclick = f; };
-    c("[data-oturum]", () => yzGit(root, "ot", i)); c("[data-devam]", () => yzOtCalis(root, i, b, n));
-    c("[data-birlikte]", () => { const bl = yzOtListe(k, o, "birlikte"); yzOtCalis(root, i, "birlikte", Math.max(0, bl.findIndex(x => !yzOtTamam(k, o, x)))); });
+    c("[data-oturum]", () => yzGit(root, "ot", i)); c("[data-devam]", () => yzOtCalis(root, i, b, l[n]));
+    c("[data-birlikte]", () => yzOtCalis(root, i, "birlikte", yzOtIlk(k, o, "birlikte")));
     root.scrollIntoView({ block: "start", behavior: "smooth" });
   }
   // Birlikte okuma: site yalnız anahtar köklere bakıyor, yarım cevabı tam sayabilir; yetişkin Ela'nın yazdığını okur, parçaları düzeltir, puan buna göre güncellenir.
