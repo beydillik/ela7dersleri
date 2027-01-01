@@ -664,4 +664,15 @@ Y.ek(id="ek6", etiket="Ek Soru 6", kisa="Amaç, hedef kitle, araç", kazanim=KY,
               P("Hitap:", "Merhaba arkadaşlar,", ["Sayın Müdürüm,", "Belediye Başkanlığına"], ["merhaba", "sevgili"]), P("Okulumuzda ne var?", "satranç turnuvası", ["yağmur sesi", "yeni bir masa"], ["satranç"]), P("Neden? Hep birden oynarsak", "çok eğleniriz", ["çok üşürüz", "eve gideriz"], ["eğlen"]),
               P("İsteğim: Hepinizi turnuvaya", "davet ediyorum", ["yasaklıyorum", "anlatmıyorum"], ["davet", "bekli"]), P("Bitiş:", "Sevgiyle kalın. Defne", ["Arz ederim.", "Bitti, son."], ["sevgi", "görüş"]))]}])
 
+# =====================================================================
+# OTURUMLAR (Kemal, 1 Ocak 2027): önce Ela tek başına, DUR, sonra birlikte
+# =====================================================================
+KA_, GZ_, AN_, DG_, SZ_, IK_, YZ_ = "T.O.7.4", "T.O.7.8", "T.O.7.15", "T.O.7.18", "T.O.7.19", "T.O.7.20", "T.Y.7.1"
+Y.oturum("Kelime Anlamı ve Anahtar Kelimeler", [f"ht:{KA_}", "soru:m4", f"ht:{AN_}", "soru:m2"], ["okuma:m4,m2"])
+Y.oturum("Düşünceyi Geliştirme ve Yazma", ["soru:ek2", f"ht:{DG_}", "soru:m1", f"ht:{YZ_}"], ["okuma:ek2,m1", "soru:m7"])
+Y.oturum("Şiir ve Hikâye", ["tekrar:m7", f"ht:{SZ_}", "soru:m5", f"ht:{GZ_}"], ["okuma:m7,m5", "soru:m3"])
+Y.oturum("İkna Etme", ["tekrar:m3", f"ht:{IK_}", "soru:m6", "kuark"], ["okuma:m3,m6", "soru:ek1"])
+Y.oturum("Prova", ["soru:ek6", "kart"], ["okuma:ek6", "prova:p1", "eksik"])
+Y.d["vakit"] = ["ek3", "ek4", "ek5"]
+
 Y.yaz()

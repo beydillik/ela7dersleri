@@ -369,4 +369,11 @@ Y.prova(id="p1", ad="Prova", sorular=[
      "maddeler": [M("a", "Yeniçeri Ocağı'nın kaldırılmasının nedenini yazınız.", "Yeniçerilerin disiplini bozulmuştu, sık sık isyan ediyorlardı.", [A("İsyan, disiplinsizlik", "isyan", "disiplin", "görevlerini yapm", "düzeni boz", "başkaldır")], "neden", 8),
                   M("b", "Bu yeniliğin Osmanlı Devleti'ne bir sonucunu yazınız.", "Daha düzenli ve disiplinli bir ordu kuruldu, devlet güçlendi. (İsyanlar azaldı da olur.)", [A("Düzenli ordu, güçlenen devlet", "düzenli ordu", "düzenli bir ordu", "düzene gir", "disiplinli", "yeni ordu", "yeni bir ordu", "modern", "güçlen", "isyanlar az", "isyanlar bit", "isyanlar sona")], "sonuc", 8)]}])
 
+# =====================================================================
+# OTURUMLAR (Kemal, 1 Ocak 2027): önce Ela tek başına, DUR, sonra birlikte
+# =====================================================================
+Y.oturum("Küreselleşme ve Türkiye'nin Rolü", [f"ht:{K1}", "soru:m4", f"ht:{K2}", "soru:m5", "soru:m6"], ["okuma:m4,m5,m6"])
+Y.oturum("Osmanlı: Büyüme ve Yenilikler", [f"ht:{K3}", "soru:m7", f"ht:{K4}", "soru:m9", "soru:m10"], ["okuma:m7,m9,m10", "soru:m8", "soru:ek1"])
+Y.oturum("Prova", ["tekrar:m8", "soru:ek2", "kuark", "kart"], ["okuma:m8", "prova:p1", "eksik"])
+
 Y.yaz()

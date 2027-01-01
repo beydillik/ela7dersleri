@@ -180,3 +180,10 @@ Kemal taslakta Fen u3k1 testini denedi: son 2 soru (metinli) hâlâ "sorunun kal
 - "Devşirme" ders kitabında geçmiyor (yalnız Enderun, s. 142); bilgi MEB çözümünden. İskânın amacı "kalıcı olmak" diye öğretilmez: sorunun kendisi bunu söylüyor; "Türk nüfusunu artırmak, güvenlik".
 - Kuruluş + iş sorusunda sıra anahtarı kuruluş adlarıyla ayrılır (`SIRA("2. çalışma", IS, KUR, IS)`): tek kuruluşun iki işi iki kuruluş sayılmaz.
 - Animasyon `araclar/izle/sos1/d1y2.py`: 10 bölüm, sahne içi robot **Pusula**. Gemi, saray, sur, matbaa, fabrika, tezgâh çizimleri orada.
+
+## Yazılıya Hazırlık · Oturumlar: önce Ela tek başına, sonra birlikte (1 Ocak 2027, Kemal; skill'e taşınacak)
+- Neden: Kemal başında durmadan kendi işini yapabilsin, "şuraya kadar tek başına, buradan sonrası birlikte" diyebilsin; birlikte yapılan soruyu Ela 2. ve 3. tekrarda yalnız yapsın. Konular oturumlara bölünür (önce bütün konular, sonra bütün sorular değil): erken konular unutulmasın.
+- Veri: `Y.oturum(ad, [yalnız adımlar], [birlikte adımlar])` ve `Y.d["vakit"] = [soru id]` (vakit kalırsa; ★★★ olamaz). Adım "tür" ya da "tür:id": `ht` (animasyon + boşluklar), `soru`, `tekrar` (birlikte çözüleni yalnız yeniden yaz), `ikiz`, `kuark[:konular]`, `kart`, `okuma:id,id` (yazdıklarını birlikte oku), `prova`, `eksik`. Doğrulayıcı: her konu bir kez, her soru tam bir kez, tekrar ve okuma önceden çözülmüş soruya.
+- Kim ne yapar: animasyon, boşluk, robotun cevabını düzeltme, kart = yalnız. Türkçe/Din/Sosyal soruları = önce Ela yazar, sonra `okuma`. Matematik soruları, en zor sorular, kâğıt provası = birlikte. Sonraki oturum `tekrar` ile başlar.
+- `okuma`: site yalnız anahtar köke baktığı için yarım cevabı tam sayabilir; baba parçaları düzeltir, `meb` puanı ve Yanlış Defteri güncellenir. Bunun için yazılan cevaplar saklanır: `yazdi["<soru>|<harf>"] = {m, i, t}`.
+- `oturumlar` yoksa eski başlangıç ve menü aynen kalır. Varsa eski bölümler "Bütün bölümler" altında durur, eski kayıtlar oturumda bitmiş sayılır. Süreler tahmindir (`yzOtDk`). Olay: `yazili-oturum`.

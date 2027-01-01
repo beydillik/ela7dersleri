@@ -3447,5 +3447,121 @@
     }
    ]
   }
+ ],
+ "oturumlar": [
+  {
+   "id": "o1",
+   "ad": "İnanç, Hac ve Umre",
+   "yalniz": [
+    {
+     "t": "ht",
+     "id": "DKAB.7.1.3"
+    },
+    {
+     "t": "soru",
+     "id": "m4"
+    },
+    {
+     "t": "ht",
+     "id": "DKAB.7.2.1"
+    },
+    {
+     "t": "soru",
+     "id": "m5"
+    }
+   ],
+   "birlikte": [
+    {
+     "t": "okuma",
+     "id": [
+      "m4",
+      "m5"
+     ]
+    },
+    {
+     "t": "soru",
+     "id": "ek1"
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "ad": "Kurban ve Kültürümüz",
+   "yalniz": [
+    {
+     "t": "tekrar",
+     "id": "ek1"
+    },
+    {
+     "t": "ht",
+     "id": "DKAB.7.2.2"
+    },
+    {
+     "t": "soru",
+     "id": "m8"
+    },
+    {
+     "t": "ht",
+     "id": "DKAB.7.2.3"
+    },
+    {
+     "t": "soru",
+     "id": "m10"
+    }
+   ],
+   "birlikte": [
+    {
+     "t": "okuma",
+     "id": [
+      "ek1",
+      "m8",
+      "m10"
+     ]
+    },
+    {
+     "t": "soru",
+     "id": "m7"
+    },
+    {
+     "t": "soru",
+     "id": "m9"
+    }
+   ]
+  },
+  {
+   "id": "o3",
+   "ad": "Prova",
+   "yalniz": [
+    {
+     "t": "tekrar",
+     "id": "m7"
+    },
+    {
+     "t": "soru",
+     "id": "m6"
+    },
+    {
+     "t": "kuark"
+    },
+    {
+     "t": "kart"
+    }
+   ],
+   "birlikte": [
+    {
+     "t": "okuma",
+     "id": [
+      "m7"
+     ]
+    },
+    {
+     "t": "prova",
+     "id": "p1"
+    },
+    {
+     "t": "eksik"
+    }
+   ]
+  }
  ]
 }

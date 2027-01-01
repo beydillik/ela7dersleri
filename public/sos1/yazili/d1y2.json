@@ -3397,5 +3397,122 @@
     }
    ]
   }
+ ],
+ "oturumlar": [
+  {
+   "id": "o1",
+   "ad": "Küreselleşme ve Türkiye'nin Rolü",
+   "yalniz": [
+    {
+     "t": "ht",
+     "id": "SB.7.2.1"
+    },
+    {
+     "t": "soru",
+     "id": "m4"
+    },
+    {
+     "t": "ht",
+     "id": "SB.7.2.2"
+    },
+    {
+     "t": "soru",
+     "id": "m5"
+    },
+    {
+     "t": "soru",
+     "id": "m6"
+    }
+   ],
+   "birlikte": [
+    {
+     "t": "okuma",
+     "id": [
+      "m4",
+      "m5",
+      "m6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "ad": "Osmanlı: Büyüme ve Yenilikler",
+   "yalniz": [
+    {
+     "t": "ht",
+     "id": "SB.7.3.1"
+    },
+    {
+     "t": "soru",
+     "id": "m7"
+    },
+    {
+     "t": "ht",
+     "id": "SB.7.3.2"
+    },
+    {
+     "t": "soru",
+     "id": "m9"
+    },
+    {
+     "t": "soru",
+     "id": "m10"
+    }
+   ],
+   "birlikte": [
+    {
+     "t": "okuma",
+     "id": [
+      "m7",
+      "m9",
+      "m10"
+     ]
+    },
+    {
+     "t": "soru",
+     "id": "m8"
+    },
+    {
+     "t": "soru",
+     "id": "ek1"
+    }
+   ]
+  },
+  {
+   "id": "o3",
+   "ad": "Prova",
+   "yalniz": [
+    {
+     "t": "tekrar",
+     "id": "m8"
+    },
+    {
+     "t": "soru",
+     "id": "ek2"
+    },
+    {
+     "t": "kuark"
+    },
+    {
+     "t": "kart"
+    }
+   ],
+   "birlikte": [
+    {
+     "t": "okuma",
+     "id": [
+      "m8"
+     ]
+    },
+    {
+     "t": "prova",
+     "id": "p1"
+    },
+    {
+     "t": "eksik"
+    }
+   ]
+  }
  ]
 }

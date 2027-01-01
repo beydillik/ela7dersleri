@@ -56,7 +56,7 @@ Y = Yazili("mat1", "d1y2",
     baslik="1. Dönem 2. Yazılı", ders="Matematik", senaryo="Senaryo 3", sure=40, tarih="2027-01-04", anim="d1y2",
     dagilim={K2: 2, K4: 2, K5: 1, V: 2}, kazanimAd="konu",
     soruGiris="Bunlar <b>MEB'in yazılıya hazırlık soruları</b>; 2 “Ek Soru”yu biz yazdık. Önce <b>★★★ Banko</b> olan 5 soruyu öğren: yazılıdaki 7 sorunun 5'i bunlara benzeyebilir. Takılırsan <b>formülü ya da ilk işlemi yaz</b>: o satır da puan getirebilir.",
-    giris="Yazılıda <b>7 soru</b> var: yüzey alanı 2, hacim 2, birimler 1, veri 2. Az ama öz çalışıyoruz: önce <b>5 Banko soru</b>. Onlar tamamsa ★★ olanlara geç. Yazılıda <b>hiçbir soruyu boş bırakma</b>: formülü ya da ilk işlemi yaz.",
+    giris="Yazılıda <b>7 soru</b> var: yüzey alanı 2, hacim 2, birimler 1, veri 2. Az ama öz çalışıyoruz: <b>oturumları sırayla</b> yap. Yazılıda <b>hiçbir soruyu boş bırakma</b>: formülü ya da ilk işlemi yaz.",
     mebToplam=19,
     mebHaric=[{"no": 1, "kazanim": "MAT.7.1.4", "ad": "rasyonel sayılarla işlem problemleri"}, {"no": 2, "kazanim": "MAT.7.1.4", "ad": "rasyonel sayılarla işlem problemleri"},
               {"no": 3, "kazanim": "MAT.7.4.1", "ad": "yapıların önden, üstten, yandan görünümleri"}, {"no": 4, "kazanim": "MAT.7.4.1", "ad": "yapıların önden, üstten, yandan görünümleri"},
@@ -430,5 +430,15 @@ Y.prova(id="p1", ad="Prova", sorular=[
      "metin": ["Can okula 1. servis ya da 2. servisle gidebiliyor. Yolculuk süreleri tabloda verilmiştir. Geç kalmamak için en fazla 25 dakikada okulda olmalıdır."],
      "maddeler": [M("a", "Can hangi servisi seçmelidir? Ortalama mutlak sapma değerlerini kullanarak açıklayınız.", "2. servisi seçmelidir, çünkü ortalama mutlak sapması daha küçük (1,2). Süreleri istikrarlıdır ve hepsi 25 dakikadan kısadır. 1. servis iki gün 25 dakikayı geçmiştir.",
                    [A("Karar: 2. servis", "2. servis", "2.servis", "2 servis", "ikinci"), A("Sapması küçük", "sapması küçük", "sapması daha küçük", "sapması en küçük", "sapma küçük", "sapma daha küçük", "sapması az", "sapması daha az", "sapma az", "küçük sapma", "az sapma", "sapması 1,2"), A("İstikrarlı", "istikrar", "dalgalı", "düzenli"), A("25 dakika sınırı", "25", "geç kal", "28", "26")], "karar", puan=14)]}])
+
+# =====================================================================
+# OTURUMLAR (Kemal, 1 Ocak 2027): önce Ela tek başına, DUR, sonra birlikte
+# =====================================================================
+YA, HC, LT, OR, SP, EV = "MAT.7.4.2", "MAT.7.4.4-6", "MAT.7.4.5", "MAT.7.6.1-O", "MAT.7.6.1-K", "MAT.7.6.1-E"
+Y.oturum("Yüzey Alanı ve Hacim", [f"ht:{YA}", f"ht:{HC}", f"kuark:{YA},{HC}"], ["soru:m6", "soru:m9"])
+Y.oturum("Litre ve Ortanca", ["tekrar:m6", "tekrar:m9", f"ht:{LT}", f"ht:{OR}", f"kuark:{LT},{OR}"], ["soru:m11", "soru:m16"])
+Y.oturum("Sapma, Evren ve Örneklem", ["tekrar:m11", "tekrar:m16", f"ht:{SP}", f"ht:{EV}", "soru:ek2"], ["okuma:ek2", "soru:m18", "soru:ek1", "soru:m8"])
+Y.oturum("Prova", ["tekrar:m18", "ikiz:m6", "ikiz:m11", "kart"], ["prova:p1", "eksik"])
+Y.d["vakit"] = ["m17", "m13", "m5"]
 
 Y.yaz()

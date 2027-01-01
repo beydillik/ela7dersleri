@@ -362,4 +362,12 @@ Y.prova(id="p1", ad="Prova", sorular=[
      "maddeler": [M("a", "Kurban Bayramı'yla ilgili iki gelenek yazınız.", "Bayram ziyareti yapmak, kurban etini dağıtmak. (Bayram namazından sonra bayramlaşmak, çocuklara harçlık vermek de olur.)", [A("1. gelenek", KG, "ziyaret"), SIRA("2. gelenek", KG + ["ziyaret"], SEP + [" ve "], KG + ["ziyaret"])], "kultur", 8),
                   M("b", "Yazdığınız geleneklerle ilgili iki soru yazınız.", "Bayramda kimler ziyaret edilir? Kurban eti nasıl paylaştırılır?", [A("1. soru", SK), SIRA("2. soru", SK, SS, SK)], "soru", 8)]}])
 
+# =====================================================================
+# OTURUMLAR (Kemal, 1 Ocak 2027): önce Ela tek başına, DUR, sonra birlikte
+# =====================================================================
+IN_, HU_, KB_, KU_ = "DKAB.7.1.3", "DKAB.7.2.1", "DKAB.7.2.2", "DKAB.7.2.3"
+Y.oturum("İnanç, Hac ve Umre", [f"ht:{IN_}", "soru:m4", f"ht:{HU_}", "soru:m5"], ["okuma:m4,m5", "soru:ek1"])
+Y.oturum("Kurban ve Kültürümüz", ["tekrar:ek1", f"ht:{KB_}", "soru:m8", f"ht:{KU_}", "soru:m10"], ["okuma:ek1,m8,m10", "soru:m7", "soru:m9"])
+Y.oturum("Prova", ["tekrar:m7", "soru:m6", "kuark", "kart"], ["okuma:m7", "prova:p1", "eksik"])
+
 Y.yaz()

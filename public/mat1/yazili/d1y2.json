@@ -14,7 +14,7 @@
  },
  "kazanimAd": "konu",
  "soruGiris": "Bunlar <b>MEB'in yazılıya hazırlık soruları</b>; 2 “Ek Soru”yu biz yazdık. Önce <b>★★★ Banko</b> olan 5 soruyu öğren: yazılıdaki 7 sorunun 5'i bunlara benzeyebilir. Takılırsan <b>formülü ya da ilk işlemi yaz</b>: o satır da puan getirebilir.",
- "giris": "Yazılıda <b>7 soru</b> var: yüzey alanı 2, hacim 2, birimler 1, veri 2. Az ama öz çalışıyoruz: önce <b>5 Banko soru</b>. Onlar tamamsa ★★ olanlara geç. Yazılıda <b>hiçbir soruyu boş bırakma</b>: formülü ya da ilk işlemi yaz.",
+ "giris": "Yazılıda <b>7 soru</b> var: yüzey alanı 2, hacim 2, birimler 1, veri 2. Az ama öz çalışıyoruz: <b>oturumları sırayla</b> yap. Yazılıda <b>hiçbir soruyu boş bırakma</b>: formülü ya da ilk işlemi yaz.",
  "mebToplam": 19,
  "mebHaric": [
   {
@@ -4985,5 +4985,158 @@
     }
    ]
   }
+ ],
+ "oturumlar": [
+  {
+   "id": "o1",
+   "ad": "Yüzey Alanı ve Hacim",
+   "yalniz": [
+    {
+     "t": "ht",
+     "id": "MAT.7.4.2"
+    },
+    {
+     "t": "ht",
+     "id": "MAT.7.4.4-6"
+    },
+    {
+     "t": "kuark",
+     "id": [
+      "MAT.7.4.2",
+      "MAT.7.4.4-6"
+     ]
+    }
+   ],
+   "birlikte": [
+    {
+     "t": "soru",
+     "id": "m6"
+    },
+    {
+     "t": "soru",
+     "id": "m9"
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "ad": "Litre ve Ortanca",
+   "yalniz": [
+    {
+     "t": "tekrar",
+     "id": "m6"
+    },
+    {
+     "t": "tekrar",
+     "id": "m9"
+    },
+    {
+     "t": "ht",
+     "id": "MAT.7.4.5"
+    },
+    {
+     "t": "ht",
+     "id": "MAT.7.6.1-O"
+    },
+    {
+     "t": "kuark",
+     "id": [
+      "MAT.7.4.5",
+      "MAT.7.6.1-O"
+     ]
+    }
+   ],
+   "birlikte": [
+    {
+     "t": "soru",
+     "id": "m11"
+    },
+    {
+     "t": "soru",
+     "id": "m16"
+    }
+   ]
+  },
+  {
+   "id": "o3",
+   "ad": "Sapma, Evren ve Örneklem",
+   "yalniz": [
+    {
+     "t": "tekrar",
+     "id": "m11"
+    },
+    {
+     "t": "tekrar",
+     "id": "m16"
+    },
+    {
+     "t": "ht",
+     "id": "MAT.7.6.1-K"
+    },
+    {
+     "t": "ht",
+     "id": "MAT.7.6.1-E"
+    },
+    {
+     "t": "soru",
+     "id": "ek2"
+    }
+   ],
+   "birlikte": [
+    {
+     "t": "okuma",
+     "id": [
+      "ek2"
+     ]
+    },
+    {
+     "t": "soru",
+     "id": "m18"
+    },
+    {
+     "t": "soru",
+     "id": "ek1"
+    },
+    {
+     "t": "soru",
+     "id": "m8"
+    }
+   ]
+  },
+  {
+   "id": "o4",
+   "ad": "Prova",
+   "yalniz": [
+    {
+     "t": "tekrar",
+     "id": "m18"
+    },
+    {
+     "t": "ikiz",
+     "id": "m6"
+    },
+    {
+     "t": "ikiz",
+     "id": "m11"
+    },
+    {
+     "t": "kart"
+    }
+   ],
+   "birlikte": [
+    {
+     "t": "prova",
+     "id": "p1"
+    },
+    {
+     "t": "eksik"
+    }
+   ]
+  }
+ ],
+ "vakit": [
+  "m17",
+  "m13",
+  "m5"
  ]
 }

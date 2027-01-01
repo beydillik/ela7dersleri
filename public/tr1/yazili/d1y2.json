@@ -6265,5 +6265,175 @@
     }
    ]
   }
+ ],
+ "oturumlar": [
+  {
+   "id": "o1",
+   "ad": "Kelime Anlamı ve Anahtar Kelimeler",
+   "yalniz": [
+    {
+     "t": "ht",
+     "id": "T.O.7.4"
+    },
+    {
+     "t": "soru",
+     "id": "m4"
+    },
+    {
+     "t": "ht",
+     "id": "T.O.7.15"
+    },
+    {
+     "t": "soru",
+     "id": "m2"
+    }
+   ],
+   "birlikte": [
+    {
+     "t": "okuma",
+     "id": [
+      "m4",
+      "m2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "ad": "Düşünceyi Geliştirme ve Yazma",
+   "yalniz": [
+    {
+     "t": "soru",
+     "id": "ek2"
+    },
+    {
+     "t": "ht",
+     "id": "T.O.7.18"
+    },
+    {
+     "t": "soru",
+     "id": "m1"
+    },
+    {
+     "t": "ht",
+     "id": "T.Y.7.1"
+    }
+   ],
+   "birlikte": [
+    {
+     "t": "okuma",
+     "id": [
+      "ek2",
+      "m1"
+     ]
+    },
+    {
+     "t": "soru",
+     "id": "m7"
+    }
+   ]
+  },
+  {
+   "id": "o3",
+   "ad": "Şiir ve Hikâye",
+   "yalniz": [
+    {
+     "t": "tekrar",
+     "id": "m7"
+    },
+    {
+     "t": "ht",
+     "id": "T.O.7.19"
+    },
+    {
+     "t": "soru",
+     "id": "m5"
+    },
+    {
+     "t": "ht",
+     "id": "T.O.7.8"
+    }
+   ],
+   "birlikte": [
+    {
+     "t": "okuma",
+     "id": [
+      "m7",
+      "m5"
+     ]
+    },
+    {
+     "t": "soru",
+     "id": "m3"
+    }
+   ]
+  },
+  {
+   "id": "o4",
+   "ad": "İkna Etme",
+   "yalniz": [
+    {
+     "t": "tekrar",
+     "id": "m3"
+    },
+    {
+     "t": "ht",
+     "id": "T.O.7.20"
+    },
+    {
+     "t": "soru",
+     "id": "m6"
+    },
+    {
+     "t": "kuark"
+    }
+   ],
+   "birlikte": [
+    {
+     "t": "okuma",
+     "id": [
+      "m3",
+      "m6"
+     ]
+    },
+    {
+     "t": "soru",
+     "id": "ek1"
+    }
+   ]
+  },
+  {
+   "id": "o5",
+   "ad": "Prova",
+   "yalniz": [
+    {
+     "t": "soru",
+     "id": "ek6"
+    },
+    {
+     "t": "kart"
+    }
+   ],
+   "birlikte": [
+    {
+     "t": "okuma",
+     "id": [
+      "ek6"
+     ]
+    },
+    {
+     "t": "prova",
+     "id": "p1"
+    },
+    {
+     "t": "eksik"
+    }
+   ]
+  }
+ ],
+ "vakit": [
+  "ek3",
+  "ek4",
+  "ek5"
  ]
 }

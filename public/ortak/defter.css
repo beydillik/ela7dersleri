@@ -2283,3 +2283,36 @@ mark.yz-tetik-yanip { animation: yzYanip 1s ease-in-out infinite; }
 .film:fullscreen .film-cizgi { width: min(100%, calc((100vh - 96px) * 16 / 9)); margin: 0 auto; }
 @media (max-width: 640px) { .film-soru:not(.dokunmali) .film-panel { width: 94%; top: 2%; } .film-soru.dokunmali .film-panel { width: 30%; } .film-soru.dokunmali .film-s, .film-soru.dokunmali .film-geri { font-size: 12px; } }
 @media (prefers-reduced-motion: reduce) { .film-panel { animation: none; } }
+
+/* Yazılıya Hazırlık oturumları (1 Ocak 2027): önce Ela tek başına, DUR, sonra birlikte */
+.yz-otlar { display: grid; gap: 14px; margin: 16px 0; }
+.yz-ot { border: 2px solid var(--line); border-radius: 18px; padding: 12px; display: grid; gap: 8px; }
+.yz-ot.acik { border-color: var(--accent); }
+.yz-ot h2 { margin: 0 4px 2px; font-size: 20px; }
+.yz-ot h2 small { font-size: 17px; font-weight: 700; color: var(--muted); margin-left: 6px; }
+.yz-ot-p { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; width: 100%; text-align: left; padding: 9px 14px; border: 2px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); min-height: 56px; }
+.yz-ot-p .yz-no { width: 34px; height: 34px; font-size: 17px; }
+.yz-ot-p.birlikte .yz-no { background: var(--gold); color: #1b2340; }
+.yz-ot-p.bitti .yz-no { background: var(--ok); color: #fff; }
+.yz-ot-p.sirada { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.yz-ot-p.birlikte .yz-sirada { background: var(--gold); color: #1b2340; }
+.yz-ot-s h3 { margin: 0 0 8px; }
+.yz-ot-s h3 small { font-size: 15px; font-weight: 600; color: var(--muted); margin-left: 6px; }
+.yz-ot-l { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 6px; }
+.yz-ot-l button { display: grid; grid-template-columns: 28px 1fr; gap: 8px; align-items: center; width: 100%; text-align: left; border: 0; border-radius: 10px; padding: 8px; min-height: 44px; background: none; color: var(--ink); font-size: 17px; }
+.yz-ot-l button:hover { background: var(--accent-soft); }
+.yz-ot-l button.bitti { color: var(--muted); }
+.yz-ot-l button.bitti span:first-child { color: var(--ok); font-weight: 800; }
+.yz-dur-c { display: flex; align-items: center; gap: 12px; margin: 14px 0; padding: 10px 14px; border: 2px dashed #d6353f; border-radius: 14px; font-weight: 700; }
+.yz-dur-c b { background: #d6353f; color: #fff; border-radius: 8px; padding: 2px 12px; letter-spacing: .06em; }
+.yz-dur { text-align: center; }
+.yz-dur .row { justify-content: center; }
+.yz-dur-l { text-align: left; border: 2px solid var(--gold); border-radius: 14px; padding: 10px 16px; margin: 12px 0; }
+.yz-dur-l ul { margin: 6px 0 0; padding: 0; list-style: none; display: grid; gap: 4px; }
+.yz-dur-t { width: 110px; height: 110px; margin: 0 auto 8px; display: grid; place-items: center; background: #d6353f; color: #fff; font-weight: 900; font-size: 32px; letter-spacing: .04em; clip-path: polygon(30% 0, 70% 0, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0 70%, 0 30%); }
+.yz-ot-sonraki { font-size: 20px; margin: 12px 4px; }
+.yz-hepsi { margin-top: 18px; }
+.yz-mi-o { display: grid; line-height: 1.25; }
+.yz-mi-o small { font-weight: 600; font-size: 13px; color: var(--tebesir-soluk); }
+.yz-menu-d summary { cursor: pointer; color: var(--tebesir-soluk); font-weight: 700; padding: 10px; }
+.yz-menu-d[open] summary { color: var(--tebesir); }

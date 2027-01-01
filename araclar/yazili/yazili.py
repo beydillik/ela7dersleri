@@ -75,6 +75,45 @@ class Yazili:
     def kazanim(self, **k): self.d["kazanimlar"].append(k); return k
     def formul(self, **k): self.d["formuller"].append(k); return k
     def meb(self, **k): self.d["mebSorular"].append(k); return k
+    def oturum(self, ad, yalniz, birlikte):
+        """Oturum: önce Ela tek başına, sonra birlikte (docs/motor-notlari.md → Oturumlar). Adım metni "tür" ya da "tür:id" (okuma ve kuark'ta id'ler virgülle)."""
+        def ad_(x):
+            t, _, i = x.partition(":"); return {"t": t, **({"id": i.split(",") if t in ("okuma", "kuark") else i} if i else {})}
+        O = self.d.setdefault("oturumlar", []); O.append({"id": f"o{len(O) + 1}", "ad": ad, "yalniz": [ad_(x) for x in yalniz], "birlikte": [ad_(x) for x in birlikte]})
+    def _oturumlar(self, h):
+        d = self.d; O = d.get("oturumlar")
+        if not O: return
+        S = {q["id"]: q for q in d["mebSorular"] + d.get("ekSorular", [])}; coz, ht = [], []
+        for o in O:
+            for b in ("yalniz", "birlikte"):
+                gor = set()
+                for s in o[b]:
+                    t, i, y = s["t"], s.get("id"), f"oturum {o['id']} {b} {s}"
+                    if str(s) in gor: h.append(y + ": iki kez")
+                    gor.add(str(s))
+                    if t == "ht":
+                        ht.append(i)
+                        if i not in self.kodlar: h.append(y + ": konu yok")
+                    elif t in ("soru", "tekrar", "ikiz"):
+                        if i not in S: h.append(y + ": soru yok"); continue
+                        if t == "soru":
+                            coz.append(i)
+                            if S[i]["kazanim"] not in ht: h.append(y + ": konusu daha önce anlatılmadı")
+                        elif i not in coz: h.append(y + ": soru daha önce çözülmedi")
+                        if t == "ikiz" and not S[i].get("ikizler"): h.append(y + ": benzeri yok")
+                        if t == "tekrar" and b != "yalniz": h.append(y + ": tekrar yalnız bölümde olur")
+                    elif t == "okuma":
+                        if b != "birlikte" or any(x not in coz for x in i): h.append(y + ": okunacak soru önce yazılmalı")
+                    elif t == "kuark":
+                        if not any(k["kazanim"] in (i or self.kodlar) for k in d["kuarkHata"]): h.append(y + ": madde yok")
+                    elif t == "prova":
+                        if b != "birlikte" or i not in {p["id"] for p in d["provalar"]}: h.append(y + ": prova")
+                    elif t not in ("kart", "eksik"): h.append(y + ": tür?")
+        if sorted(ht) != sorted(self.kodlar): h.append(f"oturum: konular {sorted(self.kodlar - set(ht))} eksik ya da iki kez")
+        v = d.get("vakit", []); kal = [i for i in S if coz.count(i) + v.count(i) != 1]
+        if kal: h.append(f"oturum: {kal} oturumlarda ya da vakit listesinde tam bir kez olmalı")
+        if [i for i in v if S.get(i, {}).get("oncelik") == 3]: h.append("vakit: ★★★ soru vakit listesinde olamaz")
+        print("oturum", len(O), "| yalnız adım", [len(o["yalniz"]) for o in O], "| birlikte adım", [len(o["birlikte"]) for o in O], "| vakit kalırsa", v)
     def ek(self, **k):
         """Ek Sorular: ayrı bölüm (menüde kendi adımı, kendi çalışma kâğıdı). Kısa cevap kartlarına, Konu Tekrarı'na ve MEB çalışma kâğıdına girmez. ikiz isteğe bağlı; `bilgi`: soru üstünde robot cümlesi."""
         self.d.setdefault("ekSorular", []).append({"ek": True, **k}); return k
@@ -230,6 +269,7 @@ class Yazili:
             for q in p["sorular"]:
                 if q.get("benzer") and q["benzer"] not in {x["id"] for x in d["mebSorular"]}: h.append(f"{p['id']}: benzer '{q['benzer']}' yok")
             if d.get("dagilim") and say != d["dagilim"]: h.append(f"{p['id']}: dağılım {say} ≠ senaryo {d['dagilim']}")
+        self._oturumlar(h)
         return h
 
     def yaz(self):
