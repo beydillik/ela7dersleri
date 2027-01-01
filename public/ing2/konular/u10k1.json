@@ -346,57 +346,5 @@
  ],
  "isinma": false,
  "eskiKonu": false,
- "hizli": {
-  "kart": {
-   "universe, galaxy": {
-    "ek": "{{galaxy}} çoğul olunca {{galaxies}} yazılır.",
-    "ornekTr": "Evren büyük bir yerdir."
-   },
-   "satellite": {
-    "ek": "{{Moon}}, Ay demek. O da Dünya'nın doğal uydusudur.",
-    "ornekTr": "Göktürk-2 uydusundaki bütün sistemleri Türk mühendisler tasarladı."
-   },
-   "gravity": {
-    "ek": "Elma bu yüzden yere düşer.",
-    "ornekTr": "Newton yer çekimini keşfetti.",
-    "ara": {
-     "yer": "a",
-     "soru": "Yer çekimini hangi cümle gösteriyor? Dokun.",
-     "cumle": "{The sky is very dark tonight.} {+The cup fell off the table.} {The stars are far away.}"
-    }
-   },
-   "solar system": {
-    "ornekTr": "Güneş Sistemi'mizde sekiz gezegen var."
-   },
-   "orbit": {
-    "ornekTr": "Neptün, Güneş'in çevresinde 165 yılda bir kez döner.",
-    "ara": {
-     "yer": "a",
-     "soru": "Bir şeyin çevresinde dönen hangisi? Dokun.",
-     "cumle": "{The stars are shining.} {+The Moon goes around the Earth.} {Ali is looking at the sky.}"
-    }
-   },
-   "surface": {
-    "ornekTr": "Bilim insanları geçmişte Mars'ın yüzeyinde su olduğunu düşünüyor."
-   },
-   "meteor": {
-    "ornekTr": "Dün gece çok heyecanlıydım, çünkü meteor yağmuru izledim.",
-    "ara": {
-     "yer": "a",
-     "soru": "Gök taşı gören kim? Dokun.",
-     "cumle": "{Nil} saw a big white bird, {Mert} saw a plane, and {+Kerem} saw a burning rock in the sky."
-    }
-   }
-  },
-  "hap": [
-   {
-    "i": 0,
-    "c": "{{solar system}}: {Güneş Sistemi|güneş enerjisi}."
-   },
-   {
-    "i": 3,
-    "c": "{{gravity}} yer çekimi · {{surface}} {yüzey|yörünge}."
-   }
-  ]
- }
+ "izle": 4
 }

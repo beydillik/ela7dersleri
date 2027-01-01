@@ -303,5 +303,5 @@ for k, v in KONU.items():
     d_ = {"id": k, "unite": u, "baslik": m["baslik"], "sayfalar": m["sayfalar"], "giris": v["giris"], "kavramlar": kv, "akildaKalsin": v["akildaKalsin"], "sorular": v["sorular"], "isinma": False, "eskiKonu": False}; d_ = BIN(d_)
     open(f"{K}/public/mat2/konular/{k}.json", "w", encoding="utf-8").write(json.dumps(d_, ensure_ascii=False, indent=1) + "\n")
     s = [q["dogru"] for q in [x["soru"] for x in kv] + v["sorular"] if "dogru" in q]; print(k, "kavram", len(kv), "| Test", len(v["sorular"]), "| tuş takımı", sum("cevap" in q for q in v["sorular"]), "| doğru şık yeri", [s.count(i) for i in range(3)])
-for y, ks in (("izle", ["u6k1", "u6k3", "u6k5"]), ("hizli", ["u6k2", "u6k4", "u6k6", "u6k7"])):
+for y, ks in (("izle", ["u6k1", "u6k3", "u6k5", "u6k7"]), ("hizli", ["u6k2", "u6k4", "u6k6"])):
     if subprocess.run([sys.executable, "-I", f"{K}/araclar/{y}/uret.py", "mat2", *ks]).returncode: sys.exit(1)

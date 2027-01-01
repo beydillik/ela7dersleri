@@ -365,54 +365,5 @@
  ],
  "isinma": false,
  "eskiKonu": false,
- "hizli": {
-  "kart": {
-   "who": {
-    "ornekTr": "Halamın güzel çantalar yapan bir arkadaşı var.",
-    "ara": {
-     "yer": "a",
-     "soru": "Öğretmenin ne yaptığını hangi parça söylüyor? Dokun.",
-     "cumle": "{I like} {the teacher} {+who tells funny stories} {in class}."
-    }
-   },
-   "which": {
-    "ornekTr": "Üzücü biten kitapları sevmem."
-   },
-   "that": {
-    "ornekTr": "Bu, sana sözünü ettiğim şarkı."
-   },
-   "where": {
-    "ornekTr": "Orası amcamın çalıştığı ofis.",
-    "ara": {
-     "yer": "a",
-     "soru": "O dükkânda ne yaptığımızı hangi parça söylüyor? Dokun.",
-     "cumle": "{This is} {the shop} {+where we buy bread} {on Sundays}."
-    }
-   },
-   "when": {
-    "ornekTr": "O, okula geç kaldığımız gündü."
-   },
-   "whose": {
-    "ornekTr": "O, büyükannesiyle büyükbabası Yunanistan'a tatile giden çocuk.",
-    "ara": {
-     "yer": "a",
-     "soru": "“Bisikleti kırmızı olan” anlamını hangi parça veriyor? Dokun.",
-     "cumle": "{My friend} {+whose bike is red} {lives} {in Ankara}."
-    }
-   },
-   "why": {
-    "ornekTr": "Pasaportumu kaybettim. Bu yüzden çok üzgünüm."
-   }
-  },
-  "hap": [
-   {
-    "i": 0,
-    "c": "{{who}} {kişi|yer} için · {{which}} nesne için."
-   },
-   {
-    "i": 2,
-    "c": "{{where}} {yer|kişi} için · {{when}} zaman için."
-   }
-  ]
- }
+ "izle": 4
 }

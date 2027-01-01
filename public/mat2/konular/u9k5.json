@@ -280,39 +280,5 @@
  ],
  "isinma": false,
  "eskiKonu": false,
- "hizli": {
-  "kart": {
-   "Büyükten Küçüğü Çıkar": {
-    "ara": {
-     "yer": "e",
-     "soru": "Simidin alanı için hangi işlem gerekir? Dokun.",
-     "cumle": "Simidin ortası boş. Büyük daire ile deliğin alanını {topla} · {+çıkar} · {çarp}"
-    }
-   },
-   "Yarım ve Çeyrek Daire": {
-    "ara": {
-     "yer": "e",
-     "soru": "Bu karpuz diliminin yarıçapı hangisi? Dokun.",
-     "cumle": "Yarım daire biçimindeki karpuz diliminin düz kenarı 30 cm. Yarıçap: {30 cm} · {60 cm} · {+15 cm}"
-    }
-   },
-   "Kaç Tane Gerekir?": {
-    "ara": {
-     "yer": "e",
-     "soru": "Bölmeden önce ne yapılır? Dokun.",
-     "cumle": "Yer 3 m², karo 20 cm². {+Birimleri aynı yap} · {Hemen 3'ü 20'ye böl}"
-    }
-   }
-  },
-  "hap": [
-   {
-    "i": 1,
-    "c": "Ortası boşsa büyük alandan küçük alanı {çıkar|topla}."
-   },
-   {
-    "i": 5,
-    "c": "Bütün uzunluklar 2 katına çıkarsa alan {4|2} katına çıkar."
-   }
-  ]
- }
+ "izle": 5
 }

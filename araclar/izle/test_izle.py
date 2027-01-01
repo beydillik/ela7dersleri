@@ -12,6 +12,7 @@ import re as _re
 _ROMA = {"I": "Birinci", "II": "İkinci", "III": "Üçüncü", "IV": "Dördüncü", "V": "Beşinci", "VI": "Altıncı", "VII": "Yedinci", "VIII": "Sekizinci",
          "IX": "Dokuzuncu", "X": "Onuncu", "XI": "On birinci", "XII": "On ikinci"}
 def sesad(s):   # defter.js mathSay ile aynı: "II. Mehmed" sesli okumada "İkinci Mehmed"
+    s = _re.sub(r"%\s*(\d)", r"yüzde \1", s)   # "%100" → "yüzde 100"
     return _re.sub(r"(^|[\s(\"“])(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.(?=\s+[A-ZÇĞİÖŞÜ])", lambda m: m.group(1) + _ROMA[m.group(2)], s)
 
 KOD, KONU = sys.argv[1], sys.argv[2]

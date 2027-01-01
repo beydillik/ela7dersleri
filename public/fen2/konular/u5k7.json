@@ -250,42 +250,5 @@
  ],
  "isinma": false,
  "eskiKonu": false,
- "hizli": {
-  "kart": {
-   "Su": {
-    "ara": {
-     "yer": "a",
-     "soru": "Küçük 2 sayısı hangi atomu sayıyor? Dokun.",
-     "cumle": "H₂O yazısında önce {+hidrojenin}, sonra {oksijenin} harfi gelir.",
-     "yanlis": "Küçük sayı, solundaki harfe aittir."
-    }
-   },
-   "Karbon Dioksit": {
-    "ara": {
-     "yer": "a",
-     "soru": "İki oksijen atomu olan molekül hangisi? Dokun.",
-     "cumle": "Panoda üç kart var: {CO}, {+CO₂} ve {H₂O}.",
-     "yanlis": "O harfinin sağında 2 olanı ara."
-    }
-   },
-   "Glikoz": {
-    "ara": {
-     "yer": "e",
-     "soru": "Üç farklı element hangi formülde var? Dokun.",
-     "cumle": "Tahtada {NH₃}, {+C₆H₁₂O₆} ve {SO₂} yazıyor.",
-     "yanlis": "Farklı harfleri say: C, H ve O."
-    }
-   }
-  },
-  "hap": [
-   {
-    "i": 1,
-    "c": "Küçük sayı, {solundaki|sağındaki} atomdan kaç tane olduğunu söyler."
-   },
-   {
-    "i": 4,
-    "c": "Sofra tuzu {sodyum klorürdür|hidrojen klorürdür}: NaCl."
-   }
-  ]
- }
+ "izle": 4
 }

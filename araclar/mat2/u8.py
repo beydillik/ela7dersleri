@@ -549,5 +549,5 @@ for k, v in KONU.items():
     d_ = {"id": k, "unite": u, "baslik": m["baslik"], "sayfalar": m["sayfalar"], "giris": v["giris"], "kavramlar": kv, "akildaKalsin": v["akildaKalsin"], "sorular": v["sorular"], "isinma": False, "eskiKonu": False}; d_ = BIN(d_)
     open(f"{K}/public/mat2/konular/{k}.json", "w", encoding="utf-8").write(json.dumps(d_, ensure_ascii=False, indent=1) + "\n")
     s = [q["dogru"] for q in [x["soru"] for x in kv] + v["sorular"] if "dogru" in q]; print(k, "kavram", len(kv), "| Test", len(v["sorular"]), "| tuş takımı", sum("cevap" in q for q in v["sorular"]), "| doğru şık yeri", [s.count(i) for i in range(3)])
-for y, ks in (("izle", ["u8k2", "u8k3", "u8k6", "u8k7", "u8k10", "u8k14"]), ("hizli", ["u8k1", "u8k4", "u8k5", "u8k8", "u8k9", "u8k11", "u8k12", "u8k13"])):
+for y, ks in (("izle", ["u8k2", "u8k3", "u8k6", "u8k7", "u8k9", "u8k10", "u8k14"]), ("hizli", ["u8k1", "u8k4", "u8k5", "u8k8", "u8k11", "u8k12", "u8k13"])):
     if subprocess.run([sys.executable, "-I", f"{K}/araclar/{y}/uret.py", "mat2", *ks]).returncode: sys.exit(1)

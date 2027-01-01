@@ -33,14 +33,6 @@ KONU = {
   },
   "hap": [(1, "Toplam belliyse biri x, öteki {toplam − x|toplam + x} olur."), (4, "x'i bulunca {soruyu|denklemi} bir daha oku.")],
  },
- "u8k9": {
-  "ara": {
-   "Küçüktür, Büyüktür": ("e", "5 hangisine uyar?", "Üç yazı var: {x > 5} · {+x < 6} · {x < 4}"),
-   "En Az, En Fazla": ("e", "Hangisi “en az 30” demek?", "Sayı n olsun: {n ≤ 30} · {n < 30} · {+n ≥ 30}"),
-   "İki Sınır Arası": ("e", "Üst sınır hangisi?", "Sıcaklık s derece: {10} < {s} < {+25}"),
-  },
-  "hap": [(1, "İşaretin altında çizgi yoksa sınırdaki sayı {dâhil değildir|dâhildir}."), (5, "Önce {toplamı|sınırı} yaz, sonra sınırla karşılaştır.")],
- },
  "u8k11": {
   "ara": {
    "Yetti mi, Arttı mı?": ("e", "Para tam denk gelebilir, hangisinde?", "Tutar t, para 100 lira: {t < 100} · {+t ≤ 100} · {t > 100}"),

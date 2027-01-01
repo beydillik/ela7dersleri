@@ -228,39 +228,5 @@
  ],
  "isinma": false,
  "eskiKonu": false,
- "hizli": {
-  "kart": {
-   "Hareket Enerjisi": {
-    "ara": {
-     "yer": "e",
-     "soru": "Kinetik enerji hangisinde var? Dokun.",
-     "cumle": "Bahçede {duran bir bank}, {+dönen bir fırıldak} ve {kapalı bir kutu} var."
-    }
-   },
-   "Potansiyel Enerji": {
-    "ara": {
-     "yer": "e",
-     "soru": "Enerjiyi biriktirip bekleyen hangisi? Dokun.",
-     "cumle": "{+Sapan iyice gerildi.} {Halı yere serildi.} {Defter kapandı.}"
-    }
-   },
-   "Kimyasal Enerji": {
-    "ara": {
-     "yer": "e",
-     "soru": "İçinde enerji saklayan hangisi? Dokun.",
-     "cumle": "Masada {boş bir bardak}, {+bir dilim ekmek} ve {metal bir kaşık} duruyor."
-    }
-   }
-  },
-  "hap": [
-   {
-    "i": 0,
-    "c": "Enerji, {iş|resim} yapabilme yeteneğidir."
-   },
-   {
-    "i": 2,
-    "c": "Yüksekte duran ya da gerilmiş şeyde potansiyel enerji {birikir|kaybolur}."
-   }
-  ]
- }
+ "izle": 4
 }

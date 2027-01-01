@@ -1,5 +1,5 @@
 """Matematik 2. dönem 9. tema (daire, eşkenar dörtgen ve yamuk alanı) konu dosyaları (u9k1–u9k5; 28 Aralık 2026).
-Kullanım: python3 -I araclar/mat2/u9.py  → public/mat2/konular/u9k*.json; ardından kendiliğinden izle/uret.py (u9k1–u9k4) ve hizli/uret.py (u9k5) çalışır.
+Kullanım: python3 -I araclar/mat2/u9.py  → public/mat2/konular/u9k*.json; ardından kendiliğinden izle/uret.py (u9k1–u9k5) çalışır.
 Konu JSON'unu elle düzenleme; burada düzelt. Kitap: s. 174–206. Kitaptaki sayılar kullanılınca sayfa yazılı, öteki örnekler bizimdir (cevap anahtarı PDF'te yok). π = 3 alınır (kitap gibi).
 Yazım: 10² sesli iyi okunmaz, "10 · 10" yaz; π · r² okunur."""
 import json, os, re, runpy, subprocess, sys
@@ -201,5 +201,5 @@ for k, v in KONU.items():
     d_ = {"id": k, "unite": u, "baslik": m["baslik"], "sayfalar": m["sayfalar"], "giris": v["giris"], "kavramlar": kv, "akildaKalsin": v["akildaKalsin"], "sorular": v["sorular"], "isinma": False, "eskiKonu": False}; d_ = BIN(d_)
     open(f"{K}/public/mat2/konular/{k}.json", "w", encoding="utf-8").write(json.dumps(d_, ensure_ascii=False, indent=1) + "\n")
     s = [q["dogru"] for q in [x["soru"] for x in kv] + v["sorular"] if "dogru" in q]; print(k, "kavram", len(kv), "| Test", len(v["sorular"]), "| tuş takımı", sum("cevap" in q for q in v["sorular"]), "| doğru şık yeri", [s.count(i) for i in range(3)])
-for y, ks in (("izle", ["u9k1", "u9k2", "u9k3", "u9k4"]), ("hizli", ["u9k5"])):
+for y, ks in (("izle", ["u9k1", "u9k2", "u9k3", "u9k4", "u9k5"]),):
     if subprocess.run([sys.executable, "-I", f"{K}/araclar/{y}/uret.py", "mat2", *ks]).returncode: sys.exit(1)

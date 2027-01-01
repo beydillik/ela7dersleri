@@ -274,40 +274,5 @@
  ],
  "isinma": false,
  "eskiKonu": false,
- "hizli": {
-  "kart": {
-   "Tuzlu ve Tatlı Su": {
-    "ara": {
-     "yer": "e",
-     "soru": "Tatlı suda yüzen kim? Dokun.",
-     "cumle": "{Ada yazın Ege Denizi’nde yüzdü.} {+Kaan köydeki derede yüzdü.} {Zeynep okyanus kıyısında yüzdü.}"
-    }
-   },
-   "Atık Su": {
-    "ara": {
-     "yer": "a",
-     "soru": "Atık su hangi cümlede oluşuyor? Dokun.",
-     "cumle": "{Bulutlar denizin üstünde toplandı.} {+Annem kovadaki suyla yerleri sildi.} {Irmak taşların arasından aktı.}",
-     "yanlis": "Bir iş için kullanılıp kirlenen suyu ara."
-    }
-   },
-   "Su Arıtma Tesisi": {
-    "ara": {
-     "yer": "e",
-     "soru": "Daha az su kirleten kim? Dokun.",
-     "cumle": "{Ozan meyveleri açık musluğun altında yıkadı.} {+Nil meyveleri bir kap suda yıkadı.} {Emre bulaşık makinesini yarı boş çalıştırdı.}"
-    }
-   }
-  },
-  "hap": [
-   {
-    "i": 1,
-    "c": "Tatlı suyun en büyük kısmı {buzullardadır|göllerdedir}."
-   },
-   {
-    "i": 4,
-    "c": "Kullanılmış yağ lavaboya dökülmez, {toplama merkezine|çöp kamyonuna} verilir."
-   }
-  ]
- }
+ "izle": 4
 }

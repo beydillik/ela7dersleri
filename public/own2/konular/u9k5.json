@@ -77,11 +77,11 @@
    "ornek": "My plane gets in at five o'clock in the morning.",
    "ornekTr": "Uçağım sabahın beşinde varıyor. (WB s. 78)",
    "soru": {
-    "soru": "{{Our train gets in at 9.15.}} Saat 9.15'te ne olacak?",
+    "soru": "{{Grandma's bus gets in at 6.30.}} Saat 6.30'da ne olacak?",
     "secenekler": [
-     "Tren kalkacak.",
-     "Tren varacak.",
-     "Tren bozulacak."
+     "Otobüs kalkacak.",
+     "Otobüs varacak.",
+     "Otobüs bozulacak."
     ],
     "dogru": 1,
     "ipucu": "Yolculuğun başı mı, sonu mu?",
@@ -346,55 +346,5 @@
  ],
  "isinma": false,
  "eskiKonu": false,
- "hizli": {
-  "kart": {
-   "take off": {
-    "ek": "Kıyafet için de kullanılır: {{take off your shoes}}, ayakkabını çıkar.",
-    "ornekTr": "Uçak havalanırken hep gerilirim."
-   },
-   "check in / check out": {
-    "ornekTr": "Otelimize giriş yaptıktan sonra dinlenmek, sonra da öğle yemeği yemek istiyorum."
-   },
-   "set off": {
-    "ornekTr": "Uçağımız öğleden sonra ikide, bu yüzden on bir gibi havaalanına yola çıkmamız gerek.",
-    "ara": {
-     "yer": "a",
-     "soru": "Yola çıkan kim? Dokun.",
-     "cumle": "{Ali} is still packing his bag, {+Ece} is leaving the house with her suitcase, and {Mert} is asleep."
-    }
-   },
-   "get in": {
-    "ornekTr": "Uçağım sabahın beşinde varıyor."
-   },
-   "get back": {
-    "ornekTr": "Tatilinden döndüğünde birlikte yemek yiyelim.",
-    "ara": {
-     "yer": "a",
-     "soru": "Eve dönmüş olan kim? Dokun.",
-     "cumle": "{Selin} is still in Italy, {+Arda} came home from London last night, and {Nil} is at the airport."
-    }
-   },
-   "go away / get away": {
-    "ornekTr": "Yılda bir kez tatile gidip yeni bir yer görmek güzeldir."
-   },
-   "look around": {
-    "ornekTr": "Hepimiz turistik yerleri dolaştık.",
-    "ara": {
-     "yer": "a",
-     "soru": "Şehri dolaşan kim? Dokun.",
-     "cumle": "{Mum} is sleeping at the hotel, {+Dad} is walking through the old town, and {Ece} is swimming."
-    }
-   }
-  },
-  "hap": [
-   {
-    "i": 1,
-    "c": "{{set off}} {yola çıkmak|geri dönmek} · {{take off}} havalanmak."
-   },
-   {
-    "i": 2,
-    "c": "{{get in}} {varmak|ayrılmak} · {{get back}} geri dönmek."
-   }
-  ]
- }
+ "izle": 4
 }

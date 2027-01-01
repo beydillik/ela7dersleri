@@ -1,4 +1,4 @@
-"""⚡ Hızlı, animasyonsuz konu verisi: Matematik 2. dönem u6k2, u6k4, u6k6, u6k7 (27 Aralık 2026). Yaz: python3 -I araclar/hizli/uret.py mat2 u6k2 u6k4 (araclar/mat2/u6.py de çağırır)
+"""⚡ Hızlı, animasyonsuz konu verisi: Matematik 2. dönem u6k2, u6k4, u6k6 (27 Aralık 2026). Yaz: python3 -I araclar/hizli/uret.py mat2 u6k2 u6k4 (araclar/mat2/u6.py de çağırır)
 Biçim: araclar/hizli/tr1.py. Örnekler bizimdir, kitaptan alınmadı."""
 KONU = {
  "u6k2": {
@@ -24,13 +24,5 @@ KONU = {
    "İçler-Dışlar Çarpımı": ("e", "Hangi sayı dışlardan biridir?", "{+5} : {8} = {10} : 16"),
   },
   "hap": [(3, "Orantıda içler çarpımı dışlar çarpımına {eşittir|eşit değildir}."), (5, "Oranla paylaştırırken önce oranın sayılarını {topla|çarp}.")],
- },
- "u6k7": {
-  "ara": {
-   "Bütün, %100": ("e", "Burada bütün hangisidir?", "Sepetteki {+50 meyvenin} %40'ı elma: {20 elma}, {30 armut}."),
-   "Yüzde Kaçı?": ("e", "Hangi sayı parçadır?", "{25 öğrencilik} sınıfta {+4 öğrenci} solak."),
-   "İndirimli Fiyat": ("e", "Kasada ödenecek para hangisi?", "Eski fiyat {300 TL}, indirim {60 TL}, kalan {+240 TL}."),
-  },
-  "hap": [(0, "Yüzde problemlerinde bütün {%100'e|%10'a} karşılık gelir."), (4, "İndirimde bulduğun tutarı eski fiyattan {çıkar|böl}.")],
  },
 }

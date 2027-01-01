@@ -1,5 +1,5 @@
 """Matematik 2. dönem 5. tema konu dosyaları (u5k1–u5k4; 27 Aralık 2026). Kart ve soru çizimleri hesaplandığı için konular bu betikten yazılır.
-Kullanım: python3 -I araclar/mat2/u5.py  → public/mat2/konular/u5k*.json; ardından kendiliğinden izle/uret.py (u5k1, u5k3, u5k4) ve hizli/uret.py (u5k2) çalışır.
+Kullanım: python3 -I araclar/mat2/u5.py  → public/mat2/konular/u5k*.json; ardından kendiliğinden izle/uret.py (u5k1–u5k4) çalışır.
 Konu JSON'unu elle düzenleme; burada düzelt. Kitap: s. 16–30. Sayılı örnekler bizimdir (kitabın cevap anahtarı PDF'te yok)."""
 import json, os, runpy, subprocess, sys
 K = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -183,5 +183,5 @@ for k, v in KONU.items():
     d_ = {"id": k, "unite": u, "baslik": m["baslik"], "sayfalar": m["sayfalar"], "giris": v["giris"], "kavramlar": kv, "akildaKalsin": v["akildaKalsin"], "sorular": v["sorular"], "isinma": False, "eskiKonu": False}
     open(f"{K}/public/mat2/konular/{k}.json", "w", encoding="utf-8").write(json.dumps(d_, ensure_ascii=False, indent=1) + "\n")
     s = [q["dogru"] for q in [x["soru"] for x in kv] + v["sorular"] if "dogru" in q]; print(k, "kavram", len(kv), "| Test", len(v["sorular"]), "| tuş takımı", sum("cevap" in q for q in v["sorular"]), "| doğru şık yeri", [s.count(i) for i in range(3)])
-for y, ks in (("izle", ["u5k1", "u5k3", "u5k4"]), ("hizli", ["u5k2"])):
+for y, ks in (("izle", ["u5k1", "u5k2", "u5k3", "u5k4"]),):
     if subprocess.run([sys.executable, "-I", f"{K}/araclar/{y}/uret.py", "mat2", *ks]).returncode: sys.exit(1)

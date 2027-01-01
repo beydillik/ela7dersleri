@@ -238,40 +238,5 @@
  ],
  "isinma": false,
  "eskiKonu": false,
- "hizli": {
-  "kart": {
-   "İkizkenarın Eşit Olmayan Kenarı": {
-    "ara": {
-     "yer": "e",
-     "soru": "Dört çizgi çatının hangi kenarında üst üste gelir? Dokun.",
-     "cumle": "Çatının kenarları {5 metre}, {5 metre} ve {+8 metre} uzunluğunda.",
-     "yanlis": "Eşit olmayan kenarı ara."
-    }
-   },
-   "Eşkenar Üçgen": {
-    "ara": {
-     "yer": "e",
-     "soru": "Dört çizgi hangi levhada her kenarda çakışır? Dokun.",
-     "cumle": "{4, 4 ve 6 cm kenarlı} · {+5, 5 ve 5 cm kenarlı} · {3, 4 ve 5 cm kenarlı}"
-    }
-   },
-   "En Kısa Yol": {
-    "ara": {
-     "yer": "e",
-     "soru": "En az ip hangi yolda gider? Dokun.",
-     "cumle": "İpi köşeden {kenarın ortasına} · {+kenara dik} · {açıyı bölerek} uzatabilirsin."
-    }
-   }
-  },
-  "hap": [
-   {
-    "i": 1,
-    "c": "İkizkenar üçgende dört çizgi, {eşit olmayan|eşit} kenarda üst üste gelir."
-   },
-   {
-    "i": 4,
-    "c": "Aynı köşeden çıkan üç çizginin en kısası {yüksekliktir|kenarortaydır}."
-   }
-  ]
- }
+ "izle": 4
 }

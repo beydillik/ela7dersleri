@@ -326,52 +326,5 @@
  ],
  "isinma": false,
  "eskiKonu": false,
- "hizli": {
-  "kart": {
-   "add": {
-    "ornekTr": "Sıcak suyu fincana dök, şeker ve süt ekle."
-   },
-   "boil": {
-    "ornekTr": "Su 100 °C'de kaynar.",
-    "ara": {
-     "yer": "a",
-     "soru": "Fokurdayan sıvı hangi cümlede? Dokun.",
-     "cumle": "{The milk is cold.} {+There are bubbles in the hot water.} {The cup is empty.}"
-    }
-   },
-   "pour": {
-    "ornekTr": "Süt kaynayınca onu kahve fincanına dök."
-   },
-   "stir": {
-    "ek": "Yemek dibe yapışmasın diye karıştırırız.",
-    "ornekTr": "Bir kaşık al; tereyağını, şekeri ve sütü birkaç dakika birlikte karıştır.",
-    "ara": {
-     "yer": "a",
-     "soru": "Kaşıkla döndüren kim? Dokun.",
-     "cumle": "{Mert} eats an apple, {+Ece} turns a spoon in her soup, and {Ali} opens the fridge."
-    }
-   },
-   "cover": {
-    "ornekTr": "Bardağın üstünü kâğıtla ört ve bir gece buzdolabında beklet."
-   },
-   "freeze": {
-    "ornekTr": "Meyveli buzları yemeden önce sıvının iyice donmasını bekledik.",
-    "ara": {
-     "yer": "a",
-     "soru": "Katı hâle gelen su hangi cümlede? Dokun.",
-     "cumle": "{The tea is sweet.} {The rain is warm.} {+The lake is hard and white today.}"
-    }
-   }
-  },
-  "hap": [
-   {
-    "i": 0,
-    "c": "{{add}} eklemek · {{stir}} {karıştırmak|örtmek}."
-   },
-   {
-    "i": 2,
-    "c": "{{pour}}: {dökmek|dondurmak}, boşaltmak."
-   }
-  ]
- }
+ "izle": 4
 }

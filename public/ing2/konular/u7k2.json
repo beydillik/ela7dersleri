@@ -392,55 +392,5 @@
  ],
  "isinma": false,
  "eskiKonu": false,
- "hizli": {
-  "kart": {
-   "Will you …?": {
-    "ek": "Kısa cevap: {{Yes, I will.}} {{No, I won't.}}",
-    "ornekTr": "Üniversiteye gidecek misin?",
-    "ara": {
-     "yer": "a",
-     "soru": "Geleceği soran cümle hangisi? Dokun.",
-     "cumle": "{Did you see the new film?} {+Will you watch the match tonight?} {Are you reading a book?}"
-    }
-   },
-   "will": {
-    "ornekTr": "İnsanlar öteki gezegenlerde su bulacak."
-   },
-   "won't": {
-    "ornekTr": "Yemek yemeyeceğiz, haplarla besleneceğiz.",
-    "ara": {
-     "yer": "a",
-     "soru": "Bugün gelmeyecek olan kim? Dokun.",
-     "cumle": "{Nil} will come at three, {+Arda} won't come today, and {Selin} will come after lunch."
-    }
-   },
-   "may": {
-    "ornekTr": "Büyük bir şehre taşınabilirim, evlenip çocuk sahibi de olabilirim.",
-    "ara": {
-     "yer": "a",
-     "soru": "Emin olmayan kim? Dokun.",
-     "cumle": "{Ali} will go to Izmir, {+Ece} may go to Izmir, and {Mert} won't go anywhere."
-    }
-   },
-   "probably": {
-    "ornekTr": "Muhtemelen iyi arkadaşların, bir ailen ve uzun bir hayatın olacak."
-   },
-   "definitely": {
-    "ornekTr": "Kesinlikle üniversiteye gideceğim ve diploma alacağım."
-   },
-   "I hope so.": {
-    "ornekTr": "Umarım. Ya sen?"
-   }
-  },
-  "hap": [
-   {
-    "i": 1,
-    "c": "{{won't}}: {olmayacak, yapmayacak|olacak, yapacak}."
-   },
-   {
-    "i": 2,
-    "c": "{{may}}: {belki|kesinlikle}."
-   }
-  ]
- }
+ "izle": 4
 }

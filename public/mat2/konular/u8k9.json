@@ -275,39 +275,5 @@
  ],
  "isinma": false,
  "eskiKonu": false,
- "hizli": {
-  "kart": {
-   "Küçüktür, Büyüktür": {
-    "ara": {
-     "yer": "e",
-     "soru": "5 hangisine uyar? Dokun.",
-     "cumle": "Üç yazı var: {x > 5} · {+x < 6} · {x < 4}"
-    }
-   },
-   "En Az, En Fazla": {
-    "ara": {
-     "yer": "e",
-     "soru": "Hangisi “en az 30” demek? Dokun.",
-     "cumle": "Sayı n olsun: {n ≤ 30} · {n < 30} · {+n ≥ 30}"
-    }
-   },
-   "İki Sınır Arası": {
-    "ara": {
-     "yer": "e",
-     "soru": "Üst sınır hangisi? Dokun.",
-     "cumle": "Sıcaklık s derece: {10} < {s} < {+25}"
-    }
-   }
-  },
-  "hap": [
-   {
-    "i": 1,
-    "c": "İşaretin altında çizgi yoksa sınırdaki sayı {dâhil değildir|dâhildir}."
-   },
-   {
-    "i": 5,
-    "c": "Önce {toplamı|sınırı} yaz, sonra sınırla karşılaştır."
-   }
-  ]
- }
+ "izle": 5
 }

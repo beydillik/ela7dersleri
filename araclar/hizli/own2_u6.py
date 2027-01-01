@@ -1,14 +1,6 @@
-"""⚡ Hızlı, animasyonsuz konu verisi: Own It 2. dönem Unit 6 (u6k1, u6k2, u6k4, u6k5; 30 Aralık 2026). Yaz: python3 -I araclar/hizli/uret.py own2
+"""⚡ Hızlı, animasyonsuz konu verisi: Own It 2. dönem Unit 6 (u6k2, u6k4, u6k5; 30 Aralık 2026). Yaz: python3 -I araclar/hizli/uret.py own2
 Biçim ve kurallar ing1.py ile aynı: soru Türkçe, göster cümlesi İngilizce ve bizim."""
 KONU = {
- "u6k1": {
-  "ara": {
-   "boil": ("a", "Fokurdayan sıvı hangi cümlede?", "{The milk is cold.} {+There are bubbles in the hot water.} {The cup is empty.}"),
-   "stir": ("a", "Kaşıkla döndüren kim?", "{Mert} eats an apple, {+Ece} turns a spoon in her soup, and {Ali} opens the fridge."),
-   "freeze": ("a", "Katı hâle gelen su hangi cümlede?", "{The tea is sweet.} {The rain is warm.} {+The lake is hard and white today.}"),
-  },
-  "hap": [(0, "{{add}} eklemek · {{stir}} {karıştırmak|örtmek}."), (2, "{{pour}}: {dökmek|dondurmak}, boşaltmak.")],
- },
  "u6k2": {
   "ara": {
    "pull": ("a", "Eşyayı kendine getiren kim?", "{Mert} kicks the ball, {Ali} sits on the box, and {+Selin} brings the chair towards her."),

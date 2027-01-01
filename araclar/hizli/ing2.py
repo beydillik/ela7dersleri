@@ -33,14 +33,6 @@ KONU = {
   },
   "hap": [(1, "{{guess}}, {{predict}}: {tahmin etmek|hediye almak}."), (2, "{{believe}} {inanmak|hayal etmek} · {{receive}} almak.")],
  },
- "u7k2": {
-  "ara": {
-   "won't": ("a", "Bugün gelmeyecek olan kim?", "{Nil} will come at three, {+Arda} won't come today, and {Selin} will come after lunch."),
-   "Will you …?": ("a", "Geleceği soran cümle hangisi?", "{Did you see the new film?} {+Will you watch the match tonight?} {Are you reading a book?}"),
-   "may": ("a", "Emin olmayan kim?", "{Ali} will go to Izmir, {+Ece} may go to Izmir, and {Mert} won't go anywhere."),
-  },
-  "hap": [(1, "{{won't}}: {olmayacak, yapmayacak|olacak, yapacak}."), (2, "{{may}}: {belki|kesinlikle}.")],
- },
  "u8k1": {
   "ara": {
    "bakery": ("a", "Fırında olan kim?", "{Ali} is looking at a painting, {+Nil} is buying hot bread, and {Mert} is watching a film."),
@@ -80,14 +72,6 @@ KONU = {
    "Because …": ("a", "Nedeni hangi parça söylüyor?", "{We planted} {ten trees} {in the garden} {+because we need shade}."),
   },
   "hap": [(1, "{{must}}: kesinlikle {yapmalı|yapmamalı}."), (3, "{{have to}}: {zorunda olmak|izin istemek}.")],
- },
- "u10k1": {
-  "ara": {
-   "orbit": ("a", "Bir şeyin çevresinde dönen hangisi?", "{The stars are shining.} {+The Moon goes around the Earth.} {Ali is looking at the sky.}"),
-   "gravity": ("a", "Yer çekimini hangi cümle gösteriyor?", "{The sky is very dark tonight.} {+The cup fell off the table.} {The stars are far away.}"),
-   "meteor": ("a", "Gök taşı gören kim?", "{Nil} saw a big white bird, {Mert} saw a plane, and {+Kerem} saw a burning rock in the sky."),
-  },
-  "hap": [(0, "{{solar system}}: {Güneş Sistemi|güneş enerjisi}."), (3, "{{gravity}} yer çekimi · {{surface}} {yüzey|yörünge}.")],
  },
  "u10k3": {
   "ara": {
